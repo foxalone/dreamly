@@ -350,6 +350,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "church-bells",
     ],
   },
+  {
+    updatedAt: "2026-11-29",
+    slugs: [
+      "dark-forest",
+      "walking-in-forest",
+      "getting-lost-in-forest",
+      "burning-forest",
+      "green-forest",
+      "forest-animals",
+      "running-through-forest",
+      "enchanted-forest",
+      "walking-on-beach",
+      "empty-beach",
+      "beach-waves",
+      "stormy-beach",
+      "sunny-beach",
+      "beach-at-night",
+      "finding-something-on-beach",
+      "lost-on-beach",
+      "full-moon",
+      "crescent-moon",
+      "red-moon",
+      "moonlight",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
