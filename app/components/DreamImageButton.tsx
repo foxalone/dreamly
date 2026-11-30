@@ -196,16 +196,21 @@ export default function DreamImageButton({ dreamId, ready, feed = false, disable
   const Icon = canView ? ImageIcon : ImagePlus;
   const PublicationIcon = publishing ? LoaderCircle : published ? Trash2 : Share2;
   return <>
-    <button ref={action} type="button" title={label} aria-label={label} disabled={disabled}
+    <button ref={action} type="button" title={label} aria-label={label}
+      aria-description={canView ? undefined : copy.watch} disabled={disabled}
       className={[
         feed
-          ? "react-btn size-8 shrink-0 rounded-full border inline-flex items-center justify-center transition"
+          ? "react-btn relative size-8 shrink-0 rounded-full border inline-flex items-center justify-center transition"
           : "dream-btn inline-flex items-center gap-1.5",
         canView ? "!border-purple-500/50 !bg-purple-600/20 !text-purple-500" : feed ? "" : "dream-btn--neutral",
       ].join(" ")}
       onClick={() => void run(canView ? "view" : "create")}>
-      <Icon size={17} aria-hidden />
+      <Icon size={17} className="shrink-0" aria-hidden />
       {!feed && <span className="text-xs font-semibold">{label}</span>}
+      {!canView && <span aria-hidden dir="ltr"
+        className={`${feed ? "absolute -end-1 -top-1" : ""} shrink-0 rounded-sm bg-[#c72436] px-1 text-[8px] font-bold leading-3 text-white`}>
+        AD
+      </span>}
     </button>
     {phase && createPortal(
       <dialog ref={dialog} aria-labelledby={titleId} dir={locale === "ar" ? "rtl" : "ltr"}
