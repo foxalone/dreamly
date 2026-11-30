@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { User } from "firebase/auth";
 import { ANALYSIS_PROMO_VIDEO } from "@/lib/analysisPromo";
 
@@ -16,18 +16,10 @@ export default function AnalysisPromoVideo({
   const video = useRef<HTMLVideoElement>(null);
   const started = useRef(false);
   const pending = useRef(false);
-  const [phase, setPhase] = useState<Phase>("ready");
+  const [phase, setPhase] = useState<Phase>("loading");
   const [failed, setFailed] = useState(false);
 
-  useEffect(() => {
-    const onVisibility = () => {
-      if (document.hidden) video.current?.pause();
-    };
-    document.addEventListener("visibilitychange", onVisibility);
-    return () => document.removeEventListener("visibilitychange", onVisibility);
-  }, []);
-
-  async function requestReward(action: "start" | "complete") {
+  const requestReward = useCallback(async (action: "start" | "complete") => {
     const idToken = await user?.getIdToken();
     return fetch("/api/dreams/analysis-promo", {
       method: "POST",
@@ -36,11 +28,11 @@ export default function AnalysisPromoVideo({
       body: JSON.stringify({ platform: "web", sessionId, action, idToken, attemptId }),
       signal: AbortSignal.timeout(15_000),
     });
-  }
+  }, [user, sessionId, attemptId]);
 
-  async function play() {
+  const play = useCallback(async () => {
     const element = video.current;
-    if (!element || pending.current) return;
+    if (!element || document.hidden || !element.paused || element.ended || pending.current) return;
     pending.current = true;
     setPhase("loading");
     setFailed(false);
@@ -50,15 +42,30 @@ export default function AnalysisPromoVideo({
         if (!response.ok) throw new Error("PROMO_UNAVAILABLE");
         started.current = true;
       }
-      if (document.hidden || video.current !== element) { setPhase("ready"); return; }
+      if (document.hidden || video.current !== element) return;
       await element.play();
     } catch {
-      setFailed(true);
-      setPhase("ready");
+      if (!document.hidden && video.current === element) {
+        setFailed(true);
+        setPhase("ready");
+      }
     } finally {
       pending.current = false;
     }
-  }
+  }, [requestReward]);
+
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.hidden) video.current?.pause();
+      else void play();
+    };
+    const initialPlayback = window.setTimeout(onVisibility, 0);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.clearTimeout(initialPlayback);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
+  }, [play]);
 
   async function confirm() {
     if (!video.current?.ended || pending.current) return;
