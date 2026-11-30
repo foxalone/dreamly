@@ -375,6 +375,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "moonlight",
     ],
   },
+  {
+    updatedAt: "2026-11-30",
+    slugs: [
+      "thunder-and-lightning",
+      "caught-in-a-storm",
+      "storm-approaching",
+      "sheltering-from-storm",
+      "storm-passing",
+      "storm-at-sea",
+      "storm-and-tree",
+      "beautiful-garden",
+      "vegetable-garden",
+      "overgrown-garden",
+      "planting-a-garden",
+      "watering-a-garden",
+      "secret-garden",
+      "garden-of-eden",
+      "sinking-boat",
+      "rowing-a-boat",
+      "boat-in-storm",
+      "empty-boat",
+      "luxury-yacht",
+      "docking-a-boat",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
