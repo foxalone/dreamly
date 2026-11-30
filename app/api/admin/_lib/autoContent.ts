@@ -14,6 +14,7 @@ import {
 import { AI_VIDEO_COLLECTION } from "@/lib/adminAiVideo";
 import {
   AUTO_CONTENT_CREATED_BY,
+  AUTO_TOPIC_LOOKBACK,
   AUTO_USED_SLUGS_COLLECTION,
   autoContentPreview,
   collectUsedSlugs,
@@ -80,14 +81,14 @@ async function loadCollectionDocs(collection: string) {
  * image alone does not count: the pair then generates only the video and reuses
  * that image (see findReusableDreamImage).
  */
-export async function listUsedDictionarySlugs() {
+async function dictionaryVideoSelectionHistory() {
   const [reserved, freeVideos, aiVideos] = await Promise.all([
     loadCollectionDocs(AUTO_USED_SLUGS_COLLECTION),
     loadCollectionDocs(FREE_VIDEO_COLLECTION),
     loadCollectionDocs(AI_VIDEO_COLLECTION),
   ]);
 
-  return collectUsedSlugs({
+  const used = collectUsedSlugs({
     slugs: [
       ...reserved.map((doc) => doc.id),
       ...freeVideos.map((doc) => String(doc.get("dreamSlug") || "")),
@@ -98,6 +99,13 @@ export async function listUsedDictionarySlugs() {
       ...aiVideos.map((doc) => String(doc.get("topic") || "")),
     ],
   });
+  const recent = reserved
+    .map((doc) => ({ slug: doc.id, createdAt: doc.get("createdAt")?.toMillis?.() ?? 0 }))
+    .filter(({ slug, createdAt }) => createdAt > 0 && getDreamEntry(slug)?.slug === slug)
+    .sort((left, right) => right.createdAt - left.createdAt)
+    .slice(0, AUTO_TOPIC_LOOKBACK)
+    .map(({ slug }) => slug);
+  return { used, recent };
 }
 
 type ReusableImage = { imageJobId: string; imageUrl: string; subject: string; source: "page" | "job" };
@@ -138,8 +146,8 @@ export async function findReusableDreamImage(slug: string): Promise<ReusableImag
 }
 
 export async function previewAutoDictionaryContent() {
-  const used = await listUsedDictionarySlugs();
-  const entry = pickUnusedDictionaryEntry(used);
+  const { used, recent } = await dictionaryVideoSelectionHistory();
+  const entry = pickUnusedDictionaryEntry(used, recent);
   return {
     ...autoContentPreview(entry),
     usedCount: used.size,
@@ -179,8 +187,11 @@ export async function enqueueAutoDictionaryContent(options: {
       return { entry: autoContentPreview(requestedEntry), videoJobId, imageJobId, imageReused: Boolean(reservation.get("imageReused")), createdAt: new Date().toISOString() };
     }
   }
-  const used = await listUsedDictionarySlugs();
-  const entry = requestedEntry || pickUnusedDictionaryEntry(used);
+  let entry = requestedEntry;
+  if (!entry) {
+    const { used, recent } = await dictionaryVideoSelectionHistory();
+    entry = pickUnusedDictionaryEntry(used, recent);
+  }
   const topic = videoTopicForEntry(entry);
   const subjectSource = imageSubjectForEntry(entry);
   const promptSnapshot = await db.doc(AI_IMAGE_PROMPT_DOCUMENT).get();

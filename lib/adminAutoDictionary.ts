@@ -1,9 +1,10 @@
-import { ALL_DREAM_ENTRIES, PARENT_DREAMS, POPULAR_DREAM_SLUGS, type DreamEntry } from "@/lib/dream-dictionary";
+import { ALL_DREAM_ENTRIES, PARENT_DREAMS, POPULAR_DREAM_SLUGS, getDreamEntry, type DreamEntry } from "@/lib/dream-dictionary";
 import { findDreamEntryFromSubject } from "@/lib/dreamImageTarget";
 import { dictionarySlugFor } from "@/lib/gscVideoMatch";
 
 export const AUTO_USED_SLUGS_COLLECTION = "adminUsedDictionarySlugs";
 export const AUTO_CONTENT_CREATED_BY = "auto-dictionary";
+export const AUTO_TOPIC_LOOKBACK = 7;
 
 export function videoTopicForEntry(entry: DreamEntry) {
   return entry.title;
@@ -38,21 +39,41 @@ export function collectUsedSlugs(inputs: {
   return used;
 }
 
-export function pickUnusedDictionaryEntry(usedSlugs: Iterable<string>): DreamEntry {
-  const used = new Set(usedSlugs);
-  const unusedParents = PARENT_DREAMS.filter((entry) => !used.has(entry.slug));
-  for (const slug of POPULAR_DREAM_SLUGS) {
-    const hit = unusedParents.find((entry) => entry.slug === slug);
-    if (hit) return hit;
-  }
-  if (unusedParents.length > 0) {
-    return [...unusedParents].sort((left, right) => left.slug.localeCompare(right.slug))[0];
-  }
-  const unusedVariations = ALL_DREAM_ENTRIES
-    .filter((entry) => Boolean(entry.parentSlug) && !used.has(entry.slug))
-    .sort((left, right) => left.slug.localeCompare(right.slug));
-  if (unusedVariations[0]) return unusedVariations[0];
-  throw new Error("NO_UNUSED_DICTIONARY_ENTRY");
+function videoTopicFamilies(entry: DreamEntry) {
+  // Both reptiles have dictionary pages and variants, but make very similar videos.
+  return (entry.comboOf ?? [entry.parentSlug ?? entry.slug])
+    .map((slug) => slug === "alligator" ? "crocodile" : slug);
+}
+
+/** Recent automatic selections are passed in newest-first order. */
+export function pickUnusedDictionaryEntry(usedSlugs: Iterable<string>, recentSlugs: readonly string[] = []): DreamEntry {
+  const used = new Set([...usedSlugs, ...recentSlugs]);
+  const popular = new Set<string>(POPULAR_DREAM_SLUGS);
+  const bySlug = (left: DreamEntry, right: DreamEntry) => left.slug.localeCompare(right.slug);
+  const unused = [
+    ...POPULAR_DREAM_SLUGS.map(getDreamEntry).filter((entry): entry is DreamEntry => !!entry && !entry.parentSlug),
+    ...PARENT_DREAMS.filter((entry) => !popular.has(entry.slug)).sort(bySlug),
+    ...ALL_DREAM_ENTRIES.filter((entry) => entry.parentSlug).sort(bySlug),
+  ].filter((entry) => !used.has(entry.slug));
+  if (unused.length === 0) throw new Error("NO_UNUSED_DICTIONARY_ENTRY");
+
+  const recent = recentSlugs.map(getDreamEntry).filter((entry): entry is DreamEntry => Boolean(entry?.slug))
+    .slice(0, AUTO_TOPIC_LOOKBACK);
+  if (recent.length === 0) return unused[0];
+
+  const recentFamilies = new Set(recent.flatMap(videoTopicFamilies));
+  const previousFamilies = new Set(videoTopicFamilies(recent[0]));
+  const fresh = unused.filter((entry) => videoTopicFamilies(entry).every((family) => !recentFamilies.has(family)));
+  const different = fresh.length ? fresh : unused.filter((entry) =>
+    videoTopicFamilies(entry).every((family) => !previousFamilies.has(family)));
+  const candidates = different.length ? different : unused;
+
+  const categoryAge = (entry: DreamEntry) => {
+    const index = recent.findIndex((previous) => previous.category === entry.category);
+    return index < 0 ? recent.length : index;
+  };
+  // Sorting is stable, so category ties keep the existing popular/parent priority.
+  return candidates.sort((left, right) => categoryAge(right) - categoryAge(left))[0];
 }
 
 export function autoContentPreview(entry: DreamEntry) {
