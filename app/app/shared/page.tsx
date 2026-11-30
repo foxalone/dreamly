@@ -33,6 +33,8 @@ import { analysisPreview } from "@/lib/analysisPreview";
 import { subscribePublicWindow } from "@/lib/publicFirestoreWindow";
 import { PUBLIC_QUERY_LIMIT } from "@/lib/publicPageSize";
 import { feedPaginationCopy } from "@/lib/i18n/feedPagination";
+import { publicFeedLabels } from "@/lib/i18n/publicFeedLabels";
+import { publicFeedKind } from "@/lib/publicFeedNumbers";
 import { shareBadgeById, shareBadgeFor } from "@/lib/shareBadges";
 import { shareBadgeLabel } from "@/lib/shareBadgeLabel";
 import { reactionLabel } from "@/lib/i18n/reaction-copy";
@@ -194,11 +196,6 @@ function initialsFromEmailOrText(s: string) {
   return (a + b).slice(0, 2);
 }
 
-function getSharedTypeLabel(d: SharedDream, japanese: boolean) {
-  if (japanese) return d.sourceType === "story" ? "ストーリー" : "夢";
-  return d.sourceType === "story" ? "Story" : "Dream";
-}
-
 // The dream's own language: the server-detected `lang` when present, otherwise a
 // script-based guess. Used to hide the translate button when it would only
 // "translate" a text into the language it is already in (that call still costs
@@ -257,7 +254,7 @@ export default function SharedPage() {
   const [feedLoading, setFeedLoading] = useState(true);
   const [feedHasMore, setFeedHasMore] = useState(false);
   const [feedFailed, setFeedFailed] = useState(false);
-  const [feedTotal, setFeedTotal] = useState<number | null>(null);
+  const [feedNumbers, setFeedNumbers] = useState<Record<string, number>>({});
   const [featuredForecast, setFeaturedForecast] = useState<FeaturedForecastPreview | null>(null);
   const [featuredPublishAtMs, setFeaturedPublishAtMs] = useState<number | null>(null);
   const [attachedAnalysis, setAttachedAnalysis] = useState<Record<string, string>>({});
@@ -297,6 +294,7 @@ export default function SharedPage() {
   const translateRef = useRef<(d: SharedDream, lang?: TargetLang) => Promise<void>>(async () => {});
   const t = useMessages();
   const locale = useLocale();
+  const feedNumberFormat = useMemo(() => new Intl.NumberFormat(locale), [locale]);
 
   useEffect(() => {
     let active = true;
@@ -496,33 +494,36 @@ export default function SharedPage() {
     return () => unsub();
   }, [feedLimit]);
 
-  // Number cards against the whole public feed, including legacy shares that
-  // have no `deleted` field. Never use the size of the loaded window as a total.
-  // Membership changes refresh the total; reaction updates need no extra counts.
-  const feedMembership = JSON.stringify(items.map((item) => item.id));
+  // Numbers are keyed by document ID across the full feed. A change in the
+  // loaded window or in a reaction cannot shift the numbers of other cards.
+  const feedMembership = JSON.stringify({ ids: items.map((item) => item.id) });
   useEffect(() => {
     let cancelled = false;
     let request = 0;
-    const refreshTotal = async () => {
+    const refreshNumbers = async () => {
       const currentRequest = ++request;
       try {
-        const response = await fetch("/api/dreams/feed-count");
+        const response = await fetch("/api/dreams/feed-count", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: feedMembership,
+        });
         if (!response.ok) throw new Error("Feed count unavailable");
-        const { count } = await response.json();
+        const { numbers } = await response.json();
         if (!cancelled && currentRequest === request) {
-          setFeedTotal(Number.isSafeInteger(count) && count >= 0 ? count : null);
+          setFeedNumbers(numbers && typeof numbers === "object" ? numbers : {});
         }
       } catch (err) {
         console.warn("shared_dreams count error:", err);
-        if (!cancelled && currentRequest === request) setFeedTotal(null);
       }
     };
-    setFeedTotal(null);
-    void refreshTotal();
-    window.addEventListener("focus", refreshTotal);
+    void refreshNumbers();
+    const timer = window.setInterval(() => { if (!document.hidden) void refreshNumbers(); }, 60_000);
+    window.addEventListener("focus", refreshNumbers);
     return () => {
       cancelled = true;
-      window.removeEventListener("focus", refreshTotal);
+      window.clearInterval(timer);
+      window.removeEventListener("focus", refreshNumbers);
     };
   }, [feedMembership]);
 
@@ -936,8 +937,8 @@ export default function SharedPage() {
               const myR = my[d.id] ?? { heart: false, like: false, star: false };
               const r = d.reactions ?? {};
               const emojis = normalizeEmojis(d.emojis);
-              const sourceLabel = getSharedTypeLabel(d, japanese);
-              const sourceNum = feedTotal === null ? null : feedTotal - index;
+              const sourceLabel = publicFeedLabels[locale][publicFeedKind(d)];
+              const sourceNum = feedNumbers[d.id];
               const published = analysisPreview((d.analysisText ?? attachedAnalysis[d.id] ?? "").trim());
               const analysis = published.preview;
               const analysisHasMore = published.hasMore || d.analysisHasMore === true;
@@ -1049,7 +1050,7 @@ export default function SharedPage() {
                     ) : null}
 
                     <div className="mt-2 text-xs text-[var(--muted)]">
-                      {sourceLabel}{sourceNum !== null && sourceNum > 0 ? ` #${sourceNum}` : ""}
+                      {sourceLabel}{Number.isSafeInteger(sourceNum) && sourceNum > 0 ? <> <bdi>#{feedNumberFormat.format(sourceNum)}</bdi></> : null}
                     </div>
 
                     <div className="mt-4 w-full min-w-0 overflow-x-auto overscroll-x-contain">
