@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { auth } from "@/lib/firebase";
+import { markFreshMoonAnalysis } from "@/lib/moon/freshAnalysis";
 import { trackEvent } from "@/lib/analytics";
 import { clampDreamText } from "@/lib/dreamLength";
 import { pickDreamMapVisuals } from "@/lib/dream-map/pickDreamMapVisuals";
@@ -348,6 +349,7 @@ export function useDreamAsk({
       }
 
       const next = data.analysis.trim();
+      markFreshMoonAnalysis(attemptId);
       const nextAnalysisLang = typeof data.analysisLang === "string" ? data.analysisLang : null;
       const translatedNote = normalizeEscapeNoteCopy(data.escapeNote);
       const translatedShare = normalizeGuestShareCopy(data.guestShareCopy);

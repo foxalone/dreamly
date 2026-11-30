@@ -6,11 +6,13 @@ import { adUnlockUrl, navigateToAd, peekAdUnlockPending, setAdUnlockPending, tak
 import { trackEvent } from "@/lib/analytics";
 import { DREAM_MAX_CHARS, isDreamTooLong } from "@/lib/dreamLength";
 import { auth } from "@/lib/firebase";
+import { markFreshMoonAnalysis } from "@/lib/moon/freshAnalysis";
+import AnalysisDisplay from "@/app/components/AnalysisDisplay";
 import type { JaWebDreamSlug } from "@/lib/jaPilotPaths";
 import styles from "../pilot.module.css";
 
 type Feedback = { text: string; offerAd?: boolean };
-type Reading = { text: string; lang?: string };
+type Reading = { text: string; lang?: string; attemptId?: string };
 type AnalysisResponse = {
   analysis?: string;
   analysisLang?: string;
@@ -63,7 +65,9 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
       attempt.current = { text: dream, id: response.headers.get("X-Dreamly-Attempt") ?? attemptId };
 
       if (response.ok && typeof data.analysis === "string" && data.analysis.trim()) {
-        setReading({ text: data.analysis, lang: data.analysisLang });
+        const freshAttempt = response.headers.get("X-Dreamly-Attempt") ?? undefined;
+        markFreshMoonAnalysis(freshAttempt);
+        setReading({ text: data.analysis, lang: data.analysisLang, attemptId: freshAttempt });
         try { sessionStorage.removeItem(storageKey); } catch { /* Storage can be disabled. */ }
         trackEvent(symbol ? "symbol_dream_interpreted" : "home_dream_interpreted", {
           locale: "ja", source, guest: data.guest === true, ...(symbol ? { symbol } : {}),
@@ -172,7 +176,9 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
         {reading ? (
           <div ref={resultRef} className={styles.result}>
             <h3>あなたの夢の読み解き</h3>
-            <p lang={reading.lang}>{reading.text}</p>
+            <AnalysisDisplay attemptId={reading.attemptId} moonLocale="ja">
+              <p lang={reading.lang}>{reading.text}</p>
+            </AnalysisDisplay>
           </div>
         ) : null}
       </div>

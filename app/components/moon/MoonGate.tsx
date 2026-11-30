@@ -32,11 +32,11 @@ export default function MoonGate({ portal = false, children }: { portal?: boolea
     setUser(value); setAuthReady(true); setAccess(null); setError(false); setBusy(false);
   }), []);
   const check = useCallback(async (join = false) => {
-    if (!user) return;
+    if (!authReady) return;
     const requestGeneration = generation.current;
     setBusy(true); setError(false);
     try {
-      const result = await fetch("/api/moon", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ idToken: await user.getIdToken(), join, pins: !portal, progress: true }), cache: "no-store" });
+      const result = await fetch("/api/moon", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ idToken: await user?.getIdToken(), join, pins: !portal, progress: true }), cache: "no-store" });
       if (!result.ok) throw new Error("Moon access");
       const next: MoonAccess = await result.json();
       if (requestGeneration !== generation.current) return;
@@ -45,7 +45,7 @@ export default function MoonGate({ portal = false, children }: { portal?: boolea
       return next;
     } catch { if (requestGeneration === generation.current) setError(true); }
     finally { if (requestGeneration === generation.current) setBusy(false); }
-  }, [user, portal, locale]);
+  }, [authReady, user, portal, locale]);
   useEffect(() => {
     if (portal) return;
     void check();
@@ -54,7 +54,7 @@ export default function MoonGate({ portal = false, children }: { portal?: boolea
     return () => window.clearInterval(timer);
   }, [check, portal]);
   const unlocked = !portal && access?.joined && access.eligible;
-  const resolving = !portal && (!authReady || (user !== null && access === null && !error));
+  const resolving = !portal && (!authReady || (access === null && !error));
   useEffect(() => {
     if (open && !unlocked && !resolving) dialog.current?.showModal();
     else dialog.current?.close();
@@ -63,8 +63,6 @@ export default function MoonGate({ portal = false, children }: { portal?: boolea
     void trackMoonClick("map");
     if (!user) {
       setGuestAnalyzedCount(readHomeDreamQueue().filter(dream => dream.analysis).length);
-      setOpen(true);
-      return;
     }
     const next = await check();
     if (next?.eligible && next.joined) {

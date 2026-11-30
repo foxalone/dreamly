@@ -1,5 +1,6 @@
 "use client";
 import AnalysisDisplay from "./AnalysisDisplay";
+import { markFreshMoonAnalysis } from "@/lib/moon/freshAnalysis";
 import DreamAnalysisProgress from "./DreamAnalysisProgress";
 
 import { useEffect, useState, type FormEvent } from "react";
@@ -135,6 +136,7 @@ export default function GuestDreamJournal() {
           if (!result.ok || cancelled) continue;
           const data = await result.json();
           if (!data?.ready || typeof data.analysis !== "string" || cancelled) continue;
+          if (!dream.analysis) markFreshMoonAnalysis(dream.analysisAttemptId);
           writeHomeDreamPending(dream.text, {
             analysis: data.analysis,
             emojis: Array.isArray(data.emojis) ? data.emojis : undefined,

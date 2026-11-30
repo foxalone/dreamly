@@ -1,0 +1,149 @@
+.dialog {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: min(404px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 20px 22px 14px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #a889cf66;
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 17% 8%, #e2cfff 0 1px, transparent 2px),
+    radial-gradient(circle at 24% 27%, #ca9fff 0 1px, transparent 2px),
+    radial-gradient(circle at 35% 6%, #d2b4f9 0 1px, transparent 2px),
+    radial-gradient(circle at 76% 9%, #e2cfff 0 1px, transparent 2px),
+    radial-gradient(circle at 87% 29%, #ca9fff 0 1px, transparent 2px),
+    radial-gradient(ellipse at 50% 12%, #43216b 0%, #231634 44%, #161122 77%);
+  color: #f8f3ff;
+  color-scheme: dark;
+  text-align: center;
+  box-shadow: 0 20px 54px #070410a6, 0 0 35px #8f4bcd20;
+}
+
+.dialog::backdrop {
+  background: #090511ad;
+  backdrop-filter: blur(4px);
+}
+
+.dialog[open] {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.dialog button:focus-visible {
+  outline: 2px solid #eacaff;
+  outline-offset: 4px;
+}
+
+.art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 260px);
+  height: 143px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.orbit {
+  position: absolute;
+  top: 49px;
+  width: 92%;
+  height: 55px;
+  border: 1px solid #d0aaf768;
+  border-radius: 50%;
+  transform: rotate(-17deg);
+}
+
+.moon {
+  position: relative;
+  width: 118px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    linear-gradient(140deg, #efccff45, #9d61de50 55%, #1209218c),
+    url('/moon/lroc-color-2k.jpg') 44% 50% / auto 105%;
+  box-shadow: inset 2px 1px 7px #fae6ffa6, inset -13px -9px 22px #12091dcb, 0 0 28px #c08dfb77;
+}
+
+.art:hover .moon {
+  box-shadow: inset 2px 1px 7px #fae6ffa6, inset -13px -9px 22px #12091dcb, 0 0 38px #cea0ffb0;
+}
+
+.character {
+  position: absolute;
+  top: 89px;
+  inset-inline-end: 11%;
+  display: grid;
+  place-items: center;
+  width: 43px;
+  aspect-ratio: 1;
+  border: 1px solid #c397f5aa;
+  border-radius: 50%;
+  background: #2f1c47;
+  box-shadow: 0 3px 14px #0d061c80;
+  font-size: 24px;
+}
+
+.title {
+  margin: 5px 0 0;
+  font-size: clamp(1.43rem, 4.5vw, 1.875rem);
+  font-weight: 650;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.dialog:dir(ltr) .title {
+  letter-spacing: -.035em;
+}
+
+.body,
+.feedback {
+  max-width: 32ch;
+  margin: 0;
+  color: #d1c4e2;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.feedback { color: #ffd6e9; }
+
+.enter,
+.back {
+  min-height: 44px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.enter {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 260px);
+  margin-top: 7px;
+  border: 1px solid #c792ff75;
+  border-radius: 999px;
+  background: linear-gradient(110deg, #7933b6, #8844c5);
+  color: #fff;
+  font-weight: 650;
+}
+
+.enter:hover { background: #7430a9; }
+.enter:disabled, .art:disabled { cursor: wait; }
+
+.back {
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #d9c6ee;
+}
+
+.back:hover { background: #ffffff12; }

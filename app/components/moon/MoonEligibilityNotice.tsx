@@ -1,142 +1,136 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { onAuthStateChanged, type User } from "firebase/auth";
-import { collection, onSnapshot, query, where } from "firebase/firestore";
-import { usePathname, useSearchParams } from "next/navigation";
-import { MoonStar } from "lucide-react";
-import { auth, firestore } from "@/lib/firebase";
-import LocaleLink from "@/lib/i18n/LocaleLink";
-import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
+import { useEffect, useId, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { ArrowUpRight } from "lucide-react";
+import { auth } from "@/lib/firebase";
+import { useLocale } from "@/lib/i18n/LocaleProvider";
 import { moonAccessMessages } from "@/lib/i18n/moon-access";
-import { stripLocalePrefix } from "@/lib/i18n/path";
-import { MOON_THRESHOLD, publishedDreamCount } from "@/lib/moon/model";
+import { japaneseMoonInvitationActions, moonInvitationMessages, type MoonInvitationLocale } from "@/lib/i18n/moon-invitation";
+import { localePath } from "@/lib/i18n/path";
+import { shareBadgeById } from "@/lib/shareBadges";
+import styles from "./MoonInvitation.module.css";
 
-export default function MoonEligibilityNotice() {
-  const { path } = stripLocalePrefix(usePathname() ?? "/");
-  const searchParams = useSearchParams();
-  const preview = process.env.NODE_ENV === "development" && searchParams.get("previewMoonNotice") === "1";
-  const checkEnabled = !preview && (path.startsWith("/app/") || path === "/moon");
-  const locale = useLocale();
-  const copy = useMessages().moonEligibility;
-  const moonCopy = moonAccessMessages[locale];
+export default function MoonEligibilityNotice({ attemptId, language }: { attemptId: string; language?: MoonInvitationLocale }) {
+  const router = useRouter();
+  const siteLocale = useLocale();
+  const locale = language ?? siteLocale;
+  const copy = moonInvitationMessages[locale];
+  const moonCopy = locale === "ja" ? japaneseMoonInvitationActions : moonAccessMessages[locale];
+  const titleId = useId();
+  const bodyId = useId();
   const dialog = useRef<HTMLDialogElement>(null);
-  const completedAccounts = useRef(new Set<string>());
-  const [user, setUser] = useState<User | null>(null);
-  const [recipient, setRecipient] = useState<string | null>(null);
-  const [previewDismissed, setPreviewDismissed] = useState(false);
-  const open = preview ? !previewDismissed : !!user && recipient === user.uid;
+  const deliveryId = useRef<string | null>(null);
+  const recipient = useRef<string | null>(null);
+  const [invitation, setInvitation] = useState<{ count: number; emoji: string; siren: boolean }>();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState(false);
 
   useEffect(() => {
-    if (checkEnabled) return onAuthStateChanged(auth, setUser);
-  }, [checkEnabled]);
-
-  useEffect(() => {
-    if (!checkEnabled || !user || completedAccounts.current.has(user.uid)) return;
-    const account = user;
-
-    let disposed = false;
-    let pending = false;
-    let shouldCheck = true;
+    let stopped = false;
     let retry: number | undefined;
-    let stopWatching: (() => void) | undefined;
+    deliveryId.current ??= crypto.randomUUID();
+    const account = auth.currentUser;
+    recipient.current = account?.uid ?? null;
 
-    function scheduleCheck(delay: number) {
-      window.clearTimeout(retry);
-      retry = window.setTimeout(() => void check(), delay);
-    }
-
-    async function check() {
-      if (disposed || pending || !shouldCheck || document.hidden || auth.currentUser?.uid !== account.uid) return;
-      // Let the analysis or another open modal finish before claiming the notice.
-      if (document.querySelector(".dream-analysis-progress-bar, dialog[open], html[data-pwa-launch]")) {
-        scheduleCheck(750);
-        return;
-      }
-
-      pending = true;
-      shouldCheck = false;
+    async function check(retried = false) {
       try {
-        const response = await fetch("/api/moon/eligibility-notice", {
+        const idToken = await account?.getIdToken();
+        if (stopped || auth.currentUser?.uid !== account?.uid) return;
+        const response = await fetch("/api/moon/invitation", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ idToken: await account.getIdToken() }),
+          body: JSON.stringify({ attemptId, idToken, deliveryId: deliveryId.current }),
           cache: "no-store",
         });
-        if (!response.ok) throw new Error("Moon eligibility check failed");
-        const { status } = await response.json();
-        if (status === "show" || status === "already_shown") {
-          completedAccounts.current.add(account.uid);
-          shouldCheck = false;
-          stopWatching?.();
-          if (status === "show" && auth.currentUser?.uid === account.uid) setRecipient(account.uid);
-          return;
+        if (!response.ok) throw new Error("Moon invitation request failed");
+        const result = await response.json();
+        const badge = shareBadgeById(result.character);
+        if (!stopped && auth.currentUser?.uid === account?.uid && result.status === "show" &&
+            Number.isSafeInteger(result.count) && badge) {
+          setInvitation({ count: result.count, emoji: badge.emoji, siren: badge.id === "siren" });
         }
-        if (status !== "ineligible") throw new Error("Unexpected Moon eligibility response");
-
-        if (!disposed && !stopWatching) {
-          // Detect the next qualifying publication without polling ineligible accounts.
-          const shares = query(collection(firestore, "shared_dreams"), where("ownerUid", "==", account.uid));
-          stopWatching = onSnapshot(shares, { includeMetadataChanges: true }, (snapshot) => {
-            if (snapshot.metadata.fromCache || snapshot.metadata.hasPendingWrites) return;
-            const count = publishedDreamCount(snapshot.docs.map((doc) => ({ id: doc.id, data: doc.data() })));
-            if (count >= MOON_THRESHOLD) {
-              shouldCheck = true;
-              void check();
-            }
-          });
-        }
-        if (shouldCheck && !disposed) scheduleCheck(0);
       } catch {
-        shouldCheck = true;
-        if (!disposed) scheduleCheck(30_000);
-      } finally {
-        pending = false;
+        if (!stopped && !retried) retry = window.setTimeout(() => void check(true), 1000);
       }
     }
 
-    const onVisibilityChange = () => void check();
     void check();
-    document.addEventListener("visibilitychange", onVisibilityChange);
     return () => {
-      disposed = true;
+      stopped = true;
       window.clearTimeout(retry);
-      stopWatching?.();
-      document.removeEventListener("visibilitychange", onVisibilityChange);
     };
-  }, [checkEnabled, user]);
+  }, [attemptId]);
 
   useEffect(() => {
     const element = dialog.current;
-    if (open && element && !element.open) element.showModal();
-  }, [open]);
+    if (!invitation || !element) return;
 
-  if (!open) return null;
+    let timer: number | undefined;
+    function present() {
+      if (!element?.isConnected || element.open) return;
+      if (document.hidden || document.querySelector("dialog[open]")) {
+        timer = window.setTimeout(present, 150);
+        return;
+      }
+      element.showModal();
+    }
 
-  function dismiss() {
-    if (preview) setPreviewDismissed(true);
-    else setRecipient(null);
+    present();
+    return () => window.clearTimeout(timer);
+  }, [invitation]);
+
+  async function enterMoon() {
+    if (busy || (auth.currentUser?.uid ?? null) !== recipient.current) return;
+    setBusy(true);
+    setError(false);
+    try {
+      const idToken = await auth.currentUser?.getIdToken();
+      const response = await fetch("/api/moon", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ idToken, join: true }),
+        cache: "no-store",
+      });
+      if (!response.ok) throw new Error("Moon access unavailable");
+      const access = await response.json();
+      if (access.joined !== true && access.eligible !== false) throw new Error("Moon access unavailable");
+      dialog.current?.close();
+      router.push(localePath("/moon", locale === "ja" ? siteLocale : locale));
+    } catch {
+      setError(true);
+    } finally {
+      setBusy(false);
+    }
   }
 
+  if (!invitation) return null;
+  const count = new Intl.NumberFormat(locale).format(invitation.count);
   return (
     <dialog
       ref={dialog}
-      aria-labelledby="moon-eligibility-title"
-      aria-describedby="moon-eligibility-body"
+      className={styles.dialog}
       dir={locale === "ar" ? "rtl" : "ltr"}
-      onClose={dismiss}
-      onClick={(event) => { if (event.target === event.currentTarget) event.currentTarget.close(); }}
-      className="fixed inset-0 m-auto max-h-[calc(100%-2.5rem)] w-[calc(100%-2.5rem)] max-w-md overflow-auto rounded-3xl border border-purple-400/30 bg-[var(--card)] px-6 py-9 text-center shadow-2xl backdrop:bg-black/65 backdrop:backdrop-blur-sm sm:px-10 sm:py-12"
+      aria-labelledby={titleId}
+      aria-describedby={bodyId}
+      onClose={() => setInvitation(undefined)}
     >
-      <div>
-        <MoonStar className="mx-auto mb-5 h-10 w-10 text-purple-500" aria-hidden="true" />
-        <h2 id="moon-eligibility-title" className="text-2xl font-semibold text-[var(--text)] sm:text-3xl">{copy.title}</h2>
-        <p id="moon-eligibility-body" className="mt-3 text-sm leading-6 text-[var(--muted)] sm:text-base">{copy.body}</p>
-        <div className="mt-7 flex flex-wrap justify-center gap-3">
-          <LocaleLink href="/moon" className="dream-primary-btn" onClick={() => dialog.current?.close()}>{moonCopy.enter}</LocaleLink>
-          <button type="button" className="dream-btn dream-btn--neutral text-sm" onClick={() => dialog.current?.close()}>{moonCopy.close}</button>
-        </div>
-      </div>
+      <button type="button" className={styles.art} onClick={enterMoon} aria-label={moonCopy.enter} disabled={busy}>
+        <span className={styles.orbit} aria-hidden="true" />
+        <span className={styles.moon} aria-hidden="true" />
+        <span className={styles.character} aria-hidden="true">{invitation.emoji}</span>
+      </button>
+      <h2 id={titleId} className={styles.title}>{copy.title}</h2>
+      <p id={bodyId} className={styles.body}>
+        {copy.published(invitation.count, count)} {invitation.siren ? copy.siren : copy.place}
+      </p>
+      {error ? <p className={styles.feedback} role="alert">{moonCopy.error}</p> : null}
+      <button type="button" className={styles.enter} onClick={enterMoon} disabled={busy}>
+        {busy ? moonCopy.loading : moonCopy.enter} <ArrowUpRight size={18} aria-hidden="true" />
+      </button>
+      <button type="button" className={styles.back} onClick={() => dialog.current?.close()}>
+        {copy.back}
+      </button>
     </dialog>
   );
 }

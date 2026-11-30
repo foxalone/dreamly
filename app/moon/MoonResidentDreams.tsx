@@ -20,8 +20,7 @@ export default function MoonResidentDreams({ resident, locale, onClose }: { resi
     (async () => {
       try {
         const user = auth.currentUser;
-        if (!user) throw new Error("AUTH_REQUIRED");
-        const response = await fetch("/api/moon", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ idToken: await user.getIdToken(), resident: resident.id }), signal: controller.signal, cache: "no-store" });
+        const response = await fetch("/api/moon", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ idToken: await user?.getIdToken(), resident: resident.id }), signal: controller.signal, cache: "no-store" });
         if (!response.ok) throw new Error("DREAMS_UNAVAILABLE");
         const data = await response.json();
         if (!Array.isArray(data.dreams)) throw new Error("ACCESS_REQUIRED");

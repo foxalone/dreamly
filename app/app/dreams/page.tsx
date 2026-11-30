@@ -1,5 +1,6 @@
 "use client";
 import AnalysisDisplay from "@/app/components/AnalysisDisplay";
+import { markFreshMoonAnalysis } from "@/lib/moon/freshAnalysis";
 import AnalysisExcerpt from "@/app/components/AnalysisExcerpt";
 import DreamAnalysisProgress from "@/app/components/DreamAnalysisProgress";
 import DreamImageButton from "@/app/components/DreamImageButton";
@@ -1395,6 +1396,7 @@ export default function DreamsPage() {
       });
 
       freshDreamText.current.delete(dreamId);
+      markFreshMoonAnalysis(res.headers.get("X-Dreamly-Attempt") ?? undefined);
       setDreams((prev) => {
         const row = {
           analysisText,
