@@ -4,9 +4,9 @@ import { deleteApp, initializeApp } from "firebase-admin/app";
 import { FieldValue, getFirestore } from "firebase-admin/firestore";
 import { POST } from "../app/api/dreams/analysis-promo/route";
 import { consumeGuestAsk } from "../app/api/dreams/_lib/guestQuota";
-import { ANALYSIS_PROMO_DURATION_MS } from "./analysisPromo";
+import { ANALYSIS_PROMO_WATCH_MS } from "./analysisPromo";
 
-test("the full YourFit interval earns exactly one analysis, in the original viewer session", async (t) => {
+test("the minimum YourFit viewing time earns exactly one analysis, in the original viewer session", async (t) => {
   const app = initializeApp({ projectId: "demo-analysis-promo" }, "project-server");
   const db = getFirestore(app);
   const docs = new Map<string, Record<string, unknown>>();
@@ -55,7 +55,7 @@ test("the full YourFit interval earns exactly one analysis, in the original view
   assert.equal((await post(web, "complete")).status, 403);
   assert.deepEqual(await (await post(web, "start")).json(), { state: "playing" });
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "first_ad" });
-  t.mock.timers.tick(ANALYSIS_PROMO_DURATION_MS - 1);
+  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 1);
   assert.equal((await post(web, "complete")).status, 409);
   t.mock.timers.tick(1);
   assert.equal((await post(web, "complete", "web", other)).status, 403);
@@ -73,7 +73,7 @@ test("the full YourFit interval earns exactly one analysis, in the original view
   });
   assert.equal((await post(android, "complete", "android")).status, 403);
   assert.equal((await post(android, "start", "android")).status, 200);
-  t.mock.timers.tick(ANALYSIS_PROMO_DURATION_MS - 1);
+  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 1);
   assert.equal((await post(android, "complete", "android")).status, 409);
   t.mock.timers.tick(1);
   assert.deepEqual(await (await post(android, "complete", "android")).json(), { state: "granted" });

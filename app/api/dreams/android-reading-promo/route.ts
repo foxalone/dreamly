@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { Timestamp } from "firebase-admin/firestore";
 import { NextResponse } from "next/server";
+import { ANALYSIS_PROMO_WATCH_MS } from "@/lib/analysisPromo";
 import { readingUnlockPath } from "@/lib/analysisTranslationAccess";
 import { readFullSharedDreamAnalysis } from "@/lib/ensureSharedDreamAnalysis";
 import { readingDreamId } from "@/lib/readingAdGrant";
@@ -11,8 +12,6 @@ import { requireSignedInUid } from "../_lib/requireUser";
 
 export const runtime = "nodejs";
 
-// Keep this synchronized with the bundled 13-second YourFit clip.
-const PROMO_DURATION_MS = 13_000;
 const PROMO_SESSION_MS = 15 * 60_000;
 const PROMO_STATE = "yourfitReading";
 
@@ -64,7 +63,7 @@ export async function POST(req: Request) {
       const redeemUntilMs = now + PROMO_SESSION_MS;
       await sessions.doc(idForPromo).create({
         uid, guestId, sharedDreamId: id, state: PROMO_STATE,
-        readyAtMs: now + PROMO_DURATION_MS, redeemUntilMs, expiresAt: Timestamp.fromMillis(redeemUntilMs),
+        readyAtMs: now + ANALYSIS_PROMO_WATCH_MS, redeemUntilMs, expiresAt: Timestamp.fromMillis(redeemUntilMs),
       });
       const started = response({ sessionId: idForPromo });
       return guestId && !existingGuestId ? setGuestCookie(started, guestId) : started;

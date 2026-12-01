@@ -1,6 +1,6 @@
 import { Timestamp } from "firebase-admin/firestore";
 import { NextResponse } from "next/server";
-import { ANALYSIS_PROMO_DURATION_MS } from "@/lib/analysisPromo";
+import { ANALYSIS_PROMO_WATCH_MS } from "@/lib/analysisPromo";
 import { validRewardId } from "@/lib/rewardedReceipt";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
 import { ANDROID_AD_REDEMPTION_MS } from "../_lib/androidReward";
@@ -18,7 +18,7 @@ function reply(body: Record<string, unknown>, status = 200) {
   return NextResponse.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-/** Start playback's timer, then book one credit after the client reaches the end. */
+/** Start playback's timer, then book one credit after the minimum viewing time. */
 export async function POST(request: Request) {
   try {
     const body = await request.json().catch(() => null);
@@ -42,7 +42,7 @@ export async function POST(request: Request) {
       if (!session && platform === "web" && action === "start") {
         tx.create(ref, {
           platform, uid, guestId, state: WEB_PROMO_STATE,
-          promoReadyAtMs: now + ANALYSIS_PROMO_DURATION_MS, adDeadlineMs: now + WEB_SESSION_MS,
+          promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS, adDeadlineMs: now + WEB_SESSION_MS,
           expiresAt: Timestamp.fromMillis(now + WEB_SESSION_MS),
         });
         return "playing";
@@ -58,7 +58,7 @@ export async function POST(request: Request) {
       if (typeof session.adDeadlineMs !== "number" || now >= session.adDeadlineMs) return "denied";
       if (action === "start") {
         if (typeof session.promoReadyAtMs !== "number") {
-          tx.update(ref, { promoReadyAtMs: now + ANALYSIS_PROMO_DURATION_MS });
+          tx.update(ref, { promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS });
         }
         return "playing";
       }

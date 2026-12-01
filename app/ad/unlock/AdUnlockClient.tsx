@@ -26,7 +26,7 @@ import PlansModal from "@/app/components/PlansModal";
 import type { OneTimePurchase } from "@/app/components/OneTimePurchaseButton";
 import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
 import { isJaDreamFormPath } from "@/lib/jaPilotPaths";
-import { analysisPromoTitle } from "@/lib/i18n/yourfitPromo";
+import { yourfitPromoCopy } from "@/lib/i18n/yourfitPromo";
 import AnalysisPromoVideo from "./AnalysisPromoVideo";
 import FeaturedAyetFallback, { type FeaturedFallbackOutcome } from "./FeaturedAyetFallback";
 
@@ -477,7 +477,7 @@ export default function AdUnlockClient() {
   if (phase === "house-ad" && kind === "analysis" && user !== undefined) {
     const promo = { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: locale, format: "video" };
     return <AnalysisPromoVideo user={user} sessionId={rewardId.current} attemptId={pendingAnalysisAttemptId()}
-      title={analysisPromoTitle[locale]} watch={t.plansModal.watchAd} proceed={t.app.analyze} cancel={m.back}
+      close={yourfitPromoCopy[locale].close} watch={t.plansModal.watchAd}
       error={japanese ? japaneseAdCopy.failed : t.plansModal.adFailed} waiting={m.waiting}
       onPlay={() => {
         if (reportedPromo.current) return;
@@ -491,11 +491,6 @@ export default function AdUnlockClient() {
         setPhase("done");
         report.current?.("ad_resume_started");
         router.replace(next);
-      }}
-      onCancel={() => {
-        report.current?.("back");
-        clearAdUnlockPending("analysis");
-        router.replace(back);
       }} />;
   }
 

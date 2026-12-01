@@ -2,22 +2,29 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { User } from "firebase/auth";
-import { ANALYSIS_PROMO_VIDEO } from "@/lib/analysisPromo";
+import { X } from "lucide-react";
+import { ANALYSIS_PROMO_VIDEO, YOURFIT_CLOSE_LEAD_MS } from "@/lib/analysisPromo";
 
-type Phase = "ready" | "loading" | "playing" | "complete" | "confirming";
+type Phase = "ready" | "loading" | "playing" | "confirming";
+
+function canClose(video: HTMLVideoElement) {
+  return video.ended || (Number.isFinite(video.duration) &&
+    video.duration - video.currentTime <= YOURFIT_CLOSE_LEAD_MS / 1000);
+}
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, title, watch, proceed, cancel, error, waiting, onPlay, onEarned, onCancel,
+  user, sessionId, attemptId, close, watch, error, waiting, onPlay, onEarned,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
-  title: string; watch: string; proceed: string; cancel: string; error: string; waiting: string;
-  onPlay: () => void; onEarned: () => void; onCancel: () => void;
+  close: string; watch: string; error: string; waiting: string;
+  onPlay: () => void; onEarned: () => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
   const started = useRef(false);
   const pending = useRef(false);
   const [phase, setPhase] = useState<Phase>("loading");
   const [failed, setFailed] = useState(false);
+  const [closeAvailable, setCloseAvailable] = useState(false);
 
   const requestReward = useCallback(async (action: "start" | "complete") => {
     const idToken = await user?.getIdToken();
@@ -43,6 +50,7 @@ export default function AnalysisPromoVideo({
         started.current = true;
       }
       if (document.hidden || video.current !== element) return;
+      if (element.error) element.load();
       await element.play();
     } catch {
       if (!document.hidden && video.current === element) {
@@ -67,8 +75,20 @@ export default function AnalysisPromoVideo({
     };
   }, [play]);
 
+  useEffect(() => {
+    if (phase !== "playing" || closeAvailable) return;
+    let frame: number;
+    function checkPlayback() {
+      if (video.current && canClose(video.current)) setCloseAvailable(true);
+      else frame = window.requestAnimationFrame(checkPlayback);
+    }
+    frame = window.requestAnimationFrame(checkPlayback);
+    return () => window.cancelAnimationFrame(frame);
+  }, [phase, closeAvailable]);
+
   async function confirm() {
-    if (!video.current?.ended || pending.current) return;
+    const element = video.current;
+    if (!element || !canClose(element) || pending.current) return;
     pending.current = true;
     setPhase("confirming");
     setFailed(false);
@@ -78,33 +98,40 @@ export default function AnalysisPromoVideo({
       onEarned();
     } catch {
       setFailed(true);
-      setPhase("complete");
+      setPhase(element.paused && !element.ended ? "ready" : "playing");
     } finally {
       pending.current = false;
     }
   }
 
-  return <main className="flex min-h-screen items-center justify-center px-6">
-    <section className="w-full max-w-sm rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 text-center">
-      <h1 className="text-lg font-semibold">{title}</h1>
-      <video ref={video} src={ANALYSIS_PROMO_VIDEO} aria-label={title} muted playsInline
+  return (
+    <main className="fixed inset-0 z-50 overflow-hidden bg-black text-white">
+      <video ref={video} src={ANALYSIS_PROMO_VIDEO} aria-label="YourFit" muted playsInline
         disablePictureInPicture disableRemotePlayback preload="metadata"
-        className="mx-auto mt-3 max-h-[60dvh] w-full rounded-xl bg-black object-contain"
-        onPlaying={() => { setPhase("playing"); onPlay(); }}
+        className="absolute inset-0 size-full object-contain"
+        onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); onPlay(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
-        onEnded={() => { void confirm(); }}
+        onEnded={() => setCloseAvailable(true)}
         onError={() => { setFailed(true); setPhase("ready"); }}
       />
-      {failed ? <p role="alert" className="mt-3 text-sm text-red-500">{error}</p> : null}
-      {phase === "loading" || phase === "confirming" ? <p role="status" className="mt-3 text-sm">{waiting}</p> : null}
-      <div className="mt-3 flex flex-wrap justify-center gap-2">
-        {phase === "ready" || phase === "complete" ? (
-          <button type="button" className="dream-primary-btn px-4 py-2" onClick={() => { void (phase === "complete" ? confirm() : play()); }}>
-            {phase === "complete" ? proceed : watch}
-          </button>
-        ) : null}
-        <button type="button" className="dream-btn dream-btn--neutral px-4 py-2" onClick={onCancel}>{cancel}</button>
-      </div>
-    </section>
-  </main>;
+      {closeAvailable ? (
+        <button type="button" aria-label={close} disabled={phase === "confirming"}
+          className="absolute z-10 grid size-12 place-items-center rounded-full bg-black/75 text-white [inset-inline-end:max(1rem,env(safe-area-inset-right),env(safe-area-inset-left))] [inset-block-start:max(1rem,env(safe-area-inset-top))]"
+          onClick={() => { void confirm(); }}>
+          <X size={24} aria-hidden="true" />
+        </button>
+      ) : null}
+      {phase === "loading" || phase === "confirming" ? (
+        <p role="status" className="pointer-events-none absolute inset-x-4 bottom-6 text-center text-sm drop-shadow">{waiting}</p>
+      ) : null}
+      {(failed || (phase === "ready" && !closeAvailable)) ? (
+        <div className="absolute inset-x-4 bottom-6 text-center">
+          {failed ? <p role="alert" className="mx-auto mb-2 w-fit rounded-lg bg-black/80 px-3 py-2 text-sm">{error}</p> : null}
+          {phase === "ready" && !closeAvailable ? (
+            <button type="button" className="dream-primary-btn px-4 py-2" onClick={() => { void play(); }}>{watch}</button>
+          ) : null}
+        </div>
+      ) : null}
+    </main>
+  );
 }

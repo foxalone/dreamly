@@ -4,7 +4,7 @@ import { deleteApp, initializeApp } from "firebase-admin/app";
 import { getFirestore } from "firebase-admin/firestore";
 import { POST } from "../app/api/dreams/android-reading-promo/route";
 
-test("YourFit unlocks only the selected reading for its viewer after the video", async (t) => {
+test("YourFit unlocks only the selected reading for its viewer after the minimum viewing time", async (t) => {
   const app = initializeApp({ projectId: "demo-android-reading-promo" }, "project-server");
   t.after(() => deleteApp(app));
   const db = getFirestore(app);
@@ -59,7 +59,7 @@ test("YourFit unlocks only the selected reading for its viewer after the video",
   assert.equal((await request(dream, sessionId, other)).status, 402);
   assert.equal((await request(dream, sessionId, null)).status, 402);
   assert.equal((await request("another-dream", sessionId)).status, 402);
-  now += 12_999;
+  now += 10_999;
   const early = await request(dream, sessionId);
   assert.equal(early.status, 409);
   assert.equal((await early.json()).code, "AD_CONFIRMATION_PENDING");
