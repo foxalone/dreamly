@@ -400,6 +400,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "docking-a-boat",
     ],
   },
+  {
+    updatedAt: "2026-12-01",
+    slugs: [
+      "train-crash",
+      "wrong-train",
+      "empty-train",
+      "stopping-a-train",
+      "light-at-end-of-tunnel",
+      "dark-tunnel",
+      "endless-tunnel",
+      "blocked-tunnel",
+      "train-in-a-tunnel",
+      "exiting-a-tunnel",
+      "climbing-stairs",
+      "falling-down-stairs",
+      "endless-stairs",
+      "broken-stairs",
+      "descending-stairs",
+      "spiral-staircase",
+      "stuck-elevator",
+      "elevator-going-up",
+      "elevator-going-down",
+      "crowded-elevator",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
