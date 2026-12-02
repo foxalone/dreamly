@@ -425,6 +425,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "crowded-elevator",
     ],
   },
+  {
+    updatedAt: "2026-12-02",
+    slugs: [
+      "falling-elevator",
+      "locked-door",
+      "open-door",
+      "closed-door",
+      "door-that-wont-open",
+      "many-doors",
+      "door-and-keys",
+      "climbing-a-tree",
+      "falling-tree",
+      "fruit-tree",
+      "dead-tree",
+      "tree-in-the-house",
+      "tree-and-house",
+      "rising-sun",
+      "setting-sun",
+      "solar-eclipse",
+      "burning-sun",
+      "sun-behind-clouds",
+      "sun-and-moon",
+      "my-child",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
