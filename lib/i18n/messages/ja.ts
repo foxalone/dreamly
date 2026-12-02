@@ -148,7 +148,7 @@ export const JA_MESSAGES: UiMessages = {
     islamic: "イスラムの視点", biblical: "聖書の視点", questions: "質問", related: "関連する夢", onThisPage: "目次", parentSymbols: "主なモチーフ", browseBySymbol: "モチーフから探す",
     faithDisclaimer: "各伝統の一般的な解釈を紹介しています。信仰に関する判断には、聖典や専門家の見解、祈り、現実の状況を踏まえてください。",
     dreamCategories: "夢のカテゴリー", mostCommonTitle: "よく見る夢", mostCommonLead: "よく検索される夢をさまざまな視点から読み解きます。",
-    nightmaresTitle: "悪夢", nightmaresLead: "怖い夢を見たとき、どんな気持ちが残ったかを振り返ります。", aToZTitle: "夢占い辞典の索引", aToZLead: "夢のモチーフや場面を索引から探せます。",
+    nightmaresTitle: "悪夢", nightmaresLead: "怖い夢を見たとき、どんな気持ちが残ったかを振り返ります。", aToZTitle: "夢占い辞典の索引", aToZLead: "落ちる夢や追いかけられる夢など、気になった夢のモチーフを索引から探せます。夢の場面や気持ちによって変わる意味を見てみましょう。",
   },
   app: {
     analyze: "夢を読み解く", analyzing: "読み解いています…", analysis: "読み解き", save: "保存", saving: "保存中…", share: "共有する", sharing: "共有しています…", shared: "共有済み",

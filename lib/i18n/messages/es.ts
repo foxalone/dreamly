@@ -319,7 +319,7 @@ export const ES_MESSAGES: UiMessages = {
     nightmaresTitle: "Pesadillas",
     nightmaresLead: "Sueños inquietantes explicados sin tratar una mala noche como profecía.",
     aToZTitle: "Diccionario de sueños A–Z",
-    aToZLead: "Todos los símbolos, variaciones y combinaciones en orden alfabético.",
+    aToZLead: "Busca símbolos de sueños de la A a la Z. Explora qué puede significar soñar que caes o que te persiguen y cómo cambia la interpretación según los detalles.",
   },
   app: {
     analyze: "Analizar",

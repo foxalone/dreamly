@@ -16,7 +16,7 @@ import {
 } from "@/lib/i18n/localize-dictionary";
 import { getLocalizedGuide } from "@/lib/i18n/localize-guides";
 import { getMessages } from "@/lib/i18n/messages";
-import { absoluteLocaleUrl } from "@/lib/i18n/path";
+import { absoluteLocaleUrl, localePath } from "@/lib/i18n/path";
 import LocaleLink from "@/lib/i18n/LocaleLink";
 import GuideLinkCards from "./GuideLinkCards";
 
@@ -97,13 +97,13 @@ export function AzIndexView({ locale }: { locale: Locale }) {
             <ul className="mt-4 grid gap-x-6 gap-y-1.5 sm:grid-cols-2 lg:grid-cols-3">
               {groups.get(letter)!.map((entry) => (
                 <li key={entry.slug}>
-                  <LocaleLink
-                    href={`/dreams/${entry.slug}`}
+                  <a
+                    href={localePath(`/dreams/${entry.slug}`, locale)}
                     className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-[var(--dd-muted)] transition hover:bg-[var(--dd-surface-soft)] hover:text-[var(--dd-text)]"
                   >
                     <span aria-hidden="true">{entry.icon}</span>
                     <span className="truncate">{entry.title}</span>
-                  </LocaleLink>
+                  </a>
                 </li>
               ))}
             </ul>

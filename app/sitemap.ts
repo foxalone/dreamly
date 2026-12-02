@@ -26,22 +26,20 @@ async function sharedDreamPages(): Promise<MetadataRoute.Sitemap> {
       .collection("shared_dreams")
       .orderBy("sharedAtMs", "desc")
       .limit(1000)
+      .select("deleted", "text", "sharedAtMs")
       .get();
 
-    return snap.docs
-      .filter((d) => {
-        const data = d.data() as any;
-        return data?.deleted !== true && String(data?.text ?? "").trim().length > 0;
-      })
-      .map((d) => {
-        const ms = Number((d.data() as any)?.sharedAtMs);
-        return {
-          url: `${SITE_ORIGIN}/dream/${d.id}`,
-          ...(Number.isFinite(ms) && ms > 0 ? { lastModified: new Date(ms) } : {}),
-          changeFrequency: "weekly" as const,
-          priority: 0.5,
-        };
-      });
+    return snap.docs.flatMap((doc) => {
+      const { deleted, text, sharedAtMs } = doc.data();
+      if (deleted === true || !String(text ?? "").trim()) return [];
+      const ms = Number(sharedAtMs);
+      return [{
+        url: `${SITE_ORIGIN}/dream/${doc.id}`,
+        ...(Number.isFinite(ms) && ms > 0 ? { lastModified: new Date(ms) } : {}),
+        changeFrequency: "weekly" as const,
+        priority: 0.5,
+      }];
+    });
   } catch (e) {
     // no admin credentials (local build) or a Firestore hiccup — the static
     // pages still make a valid sitemap

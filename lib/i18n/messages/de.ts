@@ -319,7 +319,7 @@ export const DE_MESSAGES: UiMessages = {
     nightmaresTitle: "Albträume",
     nightmaresLead: "Beängstigende Träume erklärt, ohne eine schlechte Nacht zur Prophezeiung zu machen.",
     aToZTitle: "Traumlexikon A–Z",
-    aToZLead: "Jedes Symbol, jede Variante und jede Kombination in alphabetischer Ordnung.",
+    aToZLead: "Schlagen Sie Traumsymbole von A bis Z nach. Entdecken Sie mögliche Bedeutungen von Träumen vom Fallen oder von Verfolgung und erfahren Sie, welche Details die Deutung verändern.",
   },
   app: {
     analyze: "Deuten",

@@ -319,7 +319,7 @@ export const EN_MESSAGES: UiMessages = {
     nightmaresTitle: "Nightmares",
     nightmaresLead: "Frightening dreams explained without treating a bad night as a prophecy.",
     aToZTitle: "Dream dictionary A–Z",
-    aToZLead: "Every symbol, variation, and combination in alphabetical order.",
+    aToZLead: "Look up dream symbols from A to Z. Find possible meanings for common dreams like falling or being chased, and explore how details can change the interpretation.",
   },
   app: {
     analyze: "Analyze",

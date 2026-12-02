@@ -319,7 +319,7 @@ export const PT_MESSAGES: UiMessages = {
     nightmaresTitle: "Pesadelos",
     nightmaresLead: "Sonhos assustadores explicados sem tratar uma noite ruim como profecia.",
     aToZTitle: "Dicionário de sonhos A–Z",
-    aToZLead: "Todos os símbolos, variações e combinações em ordem alfabética.",
+    aToZLead: "Busque símbolos de sonhos de A a Z. Veja o que pode significar sonhar que está caindo ou sendo perseguido e como os detalhes mudam a interpretação.",
   },
   app: {
     analyze: "Analisar",
