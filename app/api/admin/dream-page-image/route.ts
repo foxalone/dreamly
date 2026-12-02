@@ -1,9 +1,9 @@
 import { FieldValue } from "firebase-admin/firestore";
 import { refreshDreamPageImageCache } from "@/app/api/admin/_lib/dreamPageImageCache";
-import { saveDreamPageImage } from "@/lib/dreamPageImageStore.mjs";
+import { removeDreamPageImage, saveDreamPageImage } from "@/lib/dreamPageImageStore.mjs";
 import { NextResponse } from "next/server";
 import { AI_IMAGE_COLLECTION } from "@/lib/adminAiImage";
-import { DREAM_PAGE_IMAGE_COLLECTION, dreamPageImageAlt } from "@/lib/dreamPageImage";
+import { dreamPageImageAlt } from "@/lib/dreamPageImage";
 import { getDreamEntry } from "@/lib/dream-dictionary";
 import { requireAdmin } from "@/app/api/admin/_lib/auth";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
@@ -72,15 +72,7 @@ export async function DELETE(request: Request) {
     await requireAdmin(request);
     const slug = readSlug(new URL(request.url).searchParams.get("slug"));
     if (!slug) return NextResponse.json({ error: "Unknown symbol" }, { status: 400 });
-    const db = adminDb();
-    const ref = db.collection(DREAM_PAGE_IMAGE_COLLECTION).doc(slug);
-    const changed = await db.runTransaction(async (transaction) => {
-      const snapshot = await transaction.get(ref);
-      if (!snapshot.exists) return false;
-      transaction.delete(ref);
-      return true;
-    });
-    if (changed) await refreshDreamPageImageCache([slug]);
+    if (await removeDreamPageImage(adminDb(), slug)) await refreshDreamPageImageCache([slug]);
     return NextResponse.json({ image: null });
   } catch (error) {
     return apiError(error);

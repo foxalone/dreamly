@@ -1,4 +1,5 @@
 import { createHash } from "crypto";
+import { gzipSync, gunzipSync } from "node:zlib";
 
 export const GSC_SYNC_DOCUMENT = "adminSystem/gscSync";
 export const GSC_QUERIES_COLLECTION = "gsc_queries";
@@ -34,6 +35,24 @@ export type GscQueryRow = {
   ctr: number;
   position: number;
 };
+
+const SNAPSHOT_PART_LIMIT = 750 * 1024; // Leave room below Firestore's document size limit.
+
+export function packGscSnapshot(rows: GscQueryRow[]): Buffer[] {
+  const bytes = gzipSync(JSON.stringify(rows));
+  if (bytes.length <= SNAPSHOT_PART_LIMIT) return [bytes];
+  if (rows.length < 2) throw new Error("Search Console row exceeds the snapshot size limit");
+  const middle = Math.floor(rows.length / 2);
+  return [...packGscSnapshot(rows.slice(0, middle)), ...packGscSnapshot(rows.slice(middle))];
+}
+
+export function shortlistGscSnapshot(parts: Buffer[], sort: "clicks" | "impressions", limit: number) {
+  return parts.flatMap((bytes) => JSON.parse(gunzipSync(bytes).toString("utf8")) as GscQueryRow[])
+    .map((row) => ({ ...row, id: gscQueryDocId(row.query) }))
+    // Keep the legacy Firestore order for ties.
+    .sort((left, right) => right[sort] - left[sort] || right.id.localeCompare(left.id))
+    .slice(0, limit);
+}
 
 export type GscDateWindow = {
   startDate: string;

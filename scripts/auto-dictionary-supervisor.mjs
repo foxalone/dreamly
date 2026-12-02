@@ -9,7 +9,7 @@ import { getFirestore } from "firebase-admin/firestore";
 const ROOT = "/Users/dimab/Documents/oneiro-web";
 const WAKE_DOCUMENT = "adminSystem/workerWake";
 const WAKE_FRESH_MS = 30 * 60 * 1000;
-const POLL_MS = 5_000;
+const WORKER_CHECK_MS = 5_000;
 const WORKERS = [
   { name: "video-worker", script: "scripts/video-worker.mjs" },
   { name: "ai-image-worker", script: "scripts/ai-image-worker.mjs" },
@@ -92,27 +92,45 @@ function startWorker(name) {
   console.log(`[supervisor] started ${name} pid ${child.pid}`);
 }
 
-async function tick(db) {
-  const snapshot = await db.doc(WAKE_DOCUMENT).get();
-  const requestedAt = snapshot.get("requestedAt")?.toMillis?.() ?? Date.parse(String(snapshot.get("requestedAt") || ""));
-  if (!Number.isFinite(requestedAt) || Date.now() - requestedAt > WAKE_FRESH_MS) return;
-  for (const worker of WORKERS) {
-    if (isWorkerRunning(worker.script)) continue;
-    startWorker(worker.name);
-  }
-}
-
 async function main() {
   process.chdir(ROOT);
-  const db = initializeFirebase();
-  console.log("[supervisor] watching adminSystem/workerWake");
-  for (;;) {
+  const wake = initializeFirebase().doc(WAKE_DOCUMENT);
+  let requestedAt = NaN;
+  let retryMs = 1_000;
+  let connected = false;
+
+  function checkWorkers() {
+    if (!Number.isFinite(requestedAt) || Date.now() - requestedAt > WAKE_FRESH_MS) return;
     try {
-      await tick(db);
+      for (const worker of WORKERS) {
+        if (!isWorkerRunning(worker.script)) startWorker(worker.name);
+      }
     } catch (error) {
-      console.error("[supervisor]", error instanceof Error ? error.message : error);
+      console.error("[supervisor] worker check failed", error);
     }
-    await new Promise((resolve) => setTimeout(resolve, POLL_MS));
+  }
+
+  // Keep restarting workers that exit during a wake window using the last
+  // observed wake timestamp. This timer only checks local processes.
+  setInterval(checkWorkers, WORKER_CHECK_MS).unref();
+  console.log(`[supervisor] watching ${WAKE_DOCUMENT}`);
+  for (;;) {
+    await new Promise((resolve) => {
+      wake.onSnapshot((snapshot) => {
+        if (!connected) console.log("[supervisor] wake listener connected");
+        connected = true;
+        retryMs = 1_000;
+        const value = snapshot.get("requestedAt");
+        requestedAt = value?.toMillis?.() ?? Date.parse(String(value || ""));
+        checkWorkers();
+      }, (error) => {
+        connected = false;
+        console.error("[supervisor] wake listener disconnected", error);
+        resolve();
+      });
+    });
+    await new Promise((resolve) => setTimeout(resolve, retryMs));
+    retryMs = Math.min(retryMs * 2, 60_000);
   }
 }
 

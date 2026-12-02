@@ -2,7 +2,7 @@
 // Generate the remaining Major Arcana with the same Vertex image endpoint as ai-image-worker.
 // Usage: node scripts/generate-tarot-deck.mjs --generate --card=magician
 //        node scripts/generate-tarot-deck.mjs --generate --all
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, mkdirSync, renameSync } from "node:fs";
 import path from "node:path";
 import nextEnv from "@next/env";
 import { cert } from "firebase-admin/app";
@@ -39,6 +39,14 @@ if (!args.has("--generate") || !selected.length || selected.some((id) => !subjec
   throw new Error("Specify --generate with --all or --card=<major-arcana-id>. Each image is a paid Vertex request.");
 }
 
+const outputDir = path.resolve("public/tarot/major-arcana");
+const targets = selected.filter((id) => {
+  if (args.has("--replace") || !existsSync(path.join(outputDir, `${id}.webp`))) return true;
+  console.log(`${id}: already exists; skipped`);
+  return false;
+});
+if (!targets.length) process.exit(0);
+
 nextEnv.loadEnvConfig(process.cwd());
 const accountPath = process.env.FIREBASE_SERVICE_ACCOUNT_PATH;
 if (!accountPath) throw new Error("FIREBASE_SERVICE_ACCOUNT_PATH is required");
@@ -50,7 +58,6 @@ const host = location === "global" ? "aiplatform.googleapis.com" : `${location}-
 const endpoint = `https://${host}/v1/projects/${encodeURIComponent(project)}/locations/${encodeURIComponent(location)}/publishers/google/models/${encodeURIComponent(model)}:generateContent`;
 const source = path.resolve("public/tarot/major-arcana/fool.webp");
 const reference = readFileSync(source).toString("base64");
-const outputDir = path.resolve("public/tarot/major-arcana");
 mkdirSync(outputDir, { recursive: true });
 const access = await cert(account).getAccessToken();
 if (!access?.access_token) throw new Error("Vertex access token unavailable");
@@ -64,7 +71,7 @@ async function generate(id) {
   const output = path.join(outputDir, `${id}.webp`);
   if (existsSync(output) && !args.has("--replace")) {
     console.log(`${id}: already exists; skipped`);
-    return;
+    return false;
   }
   const body = JSON.stringify({
     contents: [{ role: "user", parts: [
@@ -73,6 +80,7 @@ async function generate(id) {
     ] }],
     generationConfig: { responseModalities: ["TEXT", "IMAGE"], imageConfig: { aspectRatio: "9:16", imageSize: "1K" } },
   });
+  let payload;
   for (let attempt = 0; attempt < 6; attempt += 1) {
     try {
       const response = await fetch(endpoint, {
@@ -81,18 +89,13 @@ async function generate(id) {
         body,
         signal: AbortSignal.timeout(180_000),
       });
-      const payload = await response.json();
+      payload = await response.json();
       if (!response.ok) {
         const error = new Error(`HTTP ${response.status}: ${String(payload?.error?.message || "image request failed").slice(0, 240)}`);
         error.status = response.status;
         throw error;
       }
-      const image = [...(payload?.candidates?.[0]?.content?.parts || [])].reverse().map((part) => part.inlineData || part.inline_data).find((part) => part?.data);
-      if (!image) throw new Error(`No image returned (${payload?.candidates?.[0]?.finishReason || "unknown"})`);
-      const buffer = await sharp(Buffer.from(image.data, "base64")).webp({ quality: 88, effort: 6 }).toBuffer();
-      writeFileSync(output, buffer);
-      console.log(`${id}: saved ${buffer.length} bytes; ${payload?.usageMetadata?.candidatesTokenCount || "?"} output tokens`);
-      return;
+      break;
     } catch (error) {
       if (attempt === 5 || (error.status && ![429, 500, 502, 503, 504].includes(error.status))) throw new Error(`${id}: ${error.message}`);
       const waitMs = error.status === 429 ? Math.min(90_000, 20_000 * (attempt + 1)) : 2_000 * (2 ** attempt);
@@ -100,13 +103,20 @@ async function generate(id) {
       await new Promise((resolve) => setTimeout(resolve, waitMs));
     }
   }
+  const image = [...(payload?.candidates?.[0]?.content?.parts || [])].reverse().map((part) => part.inlineData || part.inline_data).find((part) => part?.data);
+  if (!image) throw new Error(`${id}: no image returned (${payload?.candidates?.[0]?.finishReason || "unknown"})`);
+  const imageTokens = payload?.usageMetadata?.candidatesTokensDetails?.find((part) => part.modality === "IMAGE")?.tokenCount;
+  console.log(`${id}: Vertex returned image; ${imageTokens ?? payload?.usageMetadata?.candidatesTokenCount ?? "?"} output tokens`);
+  const buffer = await sharp(Buffer.from(image.data, "base64")).webp({ quality: 88, effort: 6 }).toBuffer();
+  const temporary = `${output}.${process.pid}.tmp`;
+  writeFileSync(temporary, buffer);
+  renameSync(temporary, output);
+  console.log(`${id}: saved ${buffer.length} bytes`);
+  return true;
 }
 
-for (const id of selected) {
-  if (existsSync(path.join(outputDir, `${id}.webp`)) && !args.has("--replace")) {
-    console.log(`${id}: already exists; skipped`);
-    continue;
+for (const [index, id] of targets.entries()) {
+  if (await generate(id) && index < targets.length - 1) {
+    await new Promise((resolve) => setTimeout(resolve, 8_000));
   }
-  await generate(id);
-  await new Promise((resolve) => setTimeout(resolve, 8_000));
 }

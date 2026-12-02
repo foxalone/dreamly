@@ -5,10 +5,24 @@ import { guestDreamSnapshotId } from "../app/api/dreams/_lib/guestDreamSnapshot"
 import { mapCoordinates } from "./geo/mapCoordinates";
 import { resolveIpCity } from "./geo/resolveIpCity";
 import { ingestGuestDream } from "./map/ingestGuestDream";
+import { publicMapCity } from "./map/publicCityStats";
 
 const cityId = "IL|Tel Aviv";
 const cityStats = `city_emoji_stats/${cityId}`;
 const coordinates = { lat: 32.0853, lng: 34.7818 };
+
+test("public city snapshot limits coordinate precision and includes only map fields", () => {
+  assert.deepEqual(publicMapCity(cityId, {
+    ...coordinates, city: "Tel Aviv", country: "IL", privateField: "discard",
+    emojis: { "🏠": 2, "🌊": -3, "🏠 note": 7, privateText: 4 }, "emojis.🏠": "3",
+    storyEmojis: { "✨": 1, "👩‍🚀": 2, "🇮🇱": 3, "1️⃣": 4 }, "storyEmojis.🌙": 2,
+  }), {
+    lat: 32.09, lng: 34.78, id: cityId, cityId, city: "Tel Aviv", country: "IL", admin1: "",
+    emojis: { "🏠": 5 }, storyEmojis: { "✨": 1, "👩‍🚀": 2, "🇮🇱": 3, "1️⃣": 4, "🌙": 2 },
+  });
+  assert.equal(publicMapCity(cityId, { lat: 0, lng: 0 }), null);
+  assert.equal(publicMapCity(cityId, { lat: 0.001, lng: -0.002 }), null);
+});
 
 function request(lat?: string, lng?: string) {
   const headers = new Headers({

@@ -4,7 +4,6 @@ import { FieldValue, type QueryDocumentSnapshot } from "firebase-admin/firestore
 import {
   AI_IMAGE_ASPECT_RATIO,
   AI_IMAGE_COLLECTION,
-  AI_IMAGE_GEMINI_SIZE,
   AI_IMAGE_PROMPT_DOCUMENT,
   AI_IMAGE_QUALITY,
   normalizePromptTemplate,
@@ -291,7 +290,7 @@ export async function enqueueAutoDictionaryContent(options: {
       tokenUsage: null,
       providerUsage: {
         model: config.veoModel,
-        size: AI_IMAGE_GEMINI_SIZE,
+        size: process.env.VEO_DICTIONARY_IMAGE_SIZE?.trim() || "512",
         quality: AI_IMAGE_QUALITY,
         aspectRatio: AI_IMAGE_ASPECT_RATIO,
       },

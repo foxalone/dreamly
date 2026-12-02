@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { unstable_cache } from "next/cache";
 import { optionalPageData } from "@/lib/optionalPageData";
 import type { Firestore } from "firebase-admin/firestore";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
@@ -56,36 +57,29 @@ export async function readDreamPageImageAssignment(
   }
 }
 
-export const getDreamPageImage = cache((slug: string) =>
-  optionalPageData("image", () => readDreamPageImageAssignment(slug), null),
+export const DREAM_PAGE_IMAGE_CATALOG_TAG = "dream-page-image-catalog";
+
+const readCatalog = unstable_cache(async () => {
+  const snapshot = await adminDb().collection(DREAM_PAGE_IMAGE_COLLECTION)
+    .select("imageUrl", "imageJobId", "subject", "assignedAt").get();
+  return snapshot.docs.flatMap((doc) => {
+    const image = assignmentFromData(doc.id, doc.data());
+    return image ? [image] : [];
+  });
+}, [DREAM_PAGE_IMAGE_CATALOG_TAG], { tags: [DREAM_PAGE_IMAGE_CATALOG_TAG], revalidate: 86400 });
+
+export const getDreamPageImage = cache(async (slug: string) =>
+  optionalPageData("image", async () => {
+    const cleaned = slug.trim();
+    if (!cleaned || !getDreamEntry(cleaned)) return null;
+    return (await readCatalog()).find((image) => image.slug === cleaned) ?? null;
+  }, null),
 );
 
 export async function listDreamPageImageUrls(): Promise<Map<string, string>> {
-  const urls = new Map<string, string>();
-  try {
-    const snapshot = await adminDb().collection(DREAM_PAGE_IMAGE_COLLECTION).get();
-    for (const doc of snapshot.docs) {
-      const imageUrl = String(doc.data()?.imageUrl || "");
-      if (imageUrl) urls.set(doc.id, imageUrl);
-    }
-  } catch (error) {
-    console.error("[dreamPageImage:list]", error);
-  }
-  return urls;
+  return new Map((await listDreamPageImages()).map(({ slug, imageUrl }) => [slug, imageUrl]));
 }
 
-export const listDreamPageImages = cache(async (strict = false): Promise<DreamPageImageAssignment[]> => {
-  try {
-    const snapshot = await adminDb().collection(DREAM_PAGE_IMAGE_COLLECTION).get();
-    const items: DreamPageImageAssignment[] = [];
-    for (const doc of snapshot.docs) {
-      const assignment = assignmentFromData(doc.id, doc.data() as StoredAssignment | undefined);
-      if (assignment) items.push(assignment);
-    }
-    return items;
-  } catch (error) {
-    console.error("[dreamPageImage:listAll]", error);
-    if (strict) throw error;
-    return [];
-  }
-});
+export const listDreamPageImages = cache((strict = false) =>
+  strict ? readCatalog() : optionalPageData("image catalog", readCatalog, []),
+);

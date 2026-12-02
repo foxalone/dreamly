@@ -7,6 +7,7 @@ import { analysisPreview } from "@/lib/analysisPreview";
 import { PUBLIC_QUERY_LIMIT } from "@/lib/publicPageSize";
 import { authorInitials } from "@/lib/authorInitials";
 import { ensureSharedDreamAnalysis } from "@/lib/ensureSharedDreamAnalysis";
+import { readRecentPublicDreams } from "@/lib/featuredDreamRecommendations";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { SITE_URL, type Locale } from "@/lib/i18n/config";
 import { getMessages } from "@/lib/i18n/messages";
@@ -111,28 +112,16 @@ export const loadSharedDream = cache(async (id: string): Promise<PublicSharedDre
  */
 export const loadMoreDreams = cache(async (excludeId: string): Promise<MoreDream[]> => {
   try {
-    const snap = await adminFirestore()
-      .collection("shared_dreams")
-      .orderBy("sharedAtMs", "desc")
-      .limit(16)
-      .get();
-    return snap.docs
-      .filter((d) => {
-        if (d.id === excludeId) return false;
-        const data = d.data() as any;
-        return data?.deleted !== true && String(data?.text ?? "").trim().length > 0;
-      })
+    return (await readRecentPublicDreams())
+      .filter((dream) => dream.id !== excludeId && !dream.deleted && dream.text)
       .slice(0, 9)
-      .map((d) => {
-        const data = d.data() as any;
-        return {
-          id: d.id,
-          excerpt: sharedDreamExcerpt(String(data?.text ?? ""), 90),
-          emojis: normalizeEmojiNatives(data?.emojis).slice(0, 3),
-          shareBadge: str(data?.shareBadge) || null,
-          fromGuest: data?.fromGuest === true || !!str(data?.ownerGuestId),
-        };
-      });
+      .map(({ id, text, emojis, shareBadge, fromGuest }) => ({
+        id,
+        excerpt: sharedDreamExcerpt(text, 90),
+        emojis: normalizeEmojiNatives(emojis).slice(0, 3),
+        shareBadge,
+        fromGuest,
+      }));
   } catch (e) {
     console.error("loadMoreDreams failed:", e);
     return [];

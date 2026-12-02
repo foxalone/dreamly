@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { randomBytes } from "node:crypto";
 import test from "node:test";
 
 import {
@@ -8,8 +9,10 @@ import {
   gscSearchAnalyticsUrl,
   latestDateFromGscDateRows,
   normalizeGscQueryRow,
+  packGscSnapshot,
   parseGscRange,
   pickGscSite,
+  shortlistGscSnapshot,
 } from "./adminGsc";
 
 test("picks the dreamly Search Console property", () => {
@@ -98,4 +101,17 @@ test("hashes queries for Firestore document ids", () => {
   assert.equal(gscQueryDocId("dreamly ai").length, 64);
   assert.equal(gscQueryDocId("dreamly ai"), gscQueryDocId("dreamly ai"));
   assert.notEqual(gscQueryDocId("dreamly ai"), gscQueryDocId("dreamly"));
+});
+
+test("packed Search Console snapshots stay below the document limit and preserve ranking across parts", () => {
+  const rows = [
+    { query: randomBytes(440_000).toString("base64"), clicks: 2, impressions: 3, ctr: 0.5, position: 8 },
+    { query: randomBytes(440_000).toString("base64"), clicks: 1, impressions: 7, ctr: 0.25, position: 4 },
+  ];
+  const parts = packGscSnapshot(rows);
+  assert.equal(parts.length, 2);
+  assert.ok(parts.every((part) => part.length <= 750 * 1024));
+  assert.deepEqual(shortlistGscSnapshot(parts, "clicks", 1), [{ ...rows[0], id: gscQueryDocId(rows[0].query) }]);
+  assert.deepEqual(shortlistGscSnapshot(parts, "impressions", 1), [{ ...rows[1], id: gscQueryDocId(rows[1].query) }]);
+  assert.deepEqual(shortlistGscSnapshot(packGscSnapshot([]), "clicks", 10), []);
 });

@@ -4,9 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import mapboxgl from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 
-import { collection, getDocs, limit, query } from "firebase/firestore";
-import { firestore } from "@/lib/firebase";
-import { mapCoordinates } from "@/lib/geo/mapCoordinates";
+import type { PublicMapCity } from "@/lib/map/publicCityStats";
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
 import { localePath, stripLocalePrefix } from "@/lib/i18n/path";
 import { mapPopupMessages } from "@/lib/i18n/map-popup";
@@ -21,17 +19,6 @@ type MapFilter = "all" | "dreams" | "stories" | "kingdoms";
 /** A placed Dream Kingdoms building (from /api/game/kingdoms). */
 type KingdomRow = { id: string; buildingId: string; cityId: string; place: string; lat: number; lng: number };
 
-type CityEmojiDoc = {
-  cityId?: string;
-  city?: string;
-  country?: string;
-  admin1?: string;
-  lat?: number;
-  lng?: number;
-  totalDreams?: number;
-  totalStories?: number;
-};
-
 type EmojiItem = { emoji: string; count: number; rank: number };
 
 type CityRow = {
@@ -41,8 +28,6 @@ type CityRow = {
   country?: string;
   lat: number;
   lng: number;
-  totalDreams?: number;
-  totalStories?: number;
   dreamItems: EmojiItem[];
   storyItems: EmojiItem[];
 };
@@ -50,40 +35,9 @@ type CityRow = {
 const DEFAULT_CENTER: [number, number] = [-77.0369, 38.9072];
 
 // ---------- utils ----------
-function safeNum(n: any): number | null {
-  if (n == null) return null;
-  const s = String(n).trim().replace(",", ".");
-  const x = Number(s);
-  return Number.isFinite(x) ? x : null;
-}
-
-/** Support flat "emojis.🍃" keys and nested { emojis: { "🍃": n } }. */
-function extractEmojisFromDoc(
-  raw: any,
-  prefix: "emojis" | "storyEmojis"
-): Record<string, number> {
-  const out: Record<string, number> = {};
-  if (!raw || typeof raw !== "object") return out;
-
-  const dotted = `${prefix}.`;
-  for (const [key, value] of Object.entries(raw)) {
-    if (!key.startsWith(dotted)) continue;
-    const emoji = key.slice(dotted.length);
-    const num = Number(value);
-    if (emoji && Number.isFinite(num) && num > 0) out[emoji] = num;
-  }
-
-  const nested = raw[prefix];
-  if (nested && typeof nested === "object" && !Array.isArray(nested)) {
-    for (const [emoji, value] of Object.entries(nested)) {
-      const num = Number(value);
-      if (emoji && Number.isFinite(num) && num > 0) {
-        out[emoji] = (out[emoji] ?? 0) + num;
-      }
-    }
-  }
-
-  return out;
+function escapeHtml(text: string | null | undefined): string {
+  return (text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 function mergeEmojiMaps(
@@ -240,62 +194,14 @@ export default function MapPage() {
   const [filter, setFilter] = useState<MapFilter>("all");
 
   async function loadData() {
-    const q = query(collection(firestore, "city_emoji_stats"), limit(5000));
-    const snap = await getDocs(q);
-
-    const rows: CityRow[] = [];
-    let missingCoords = 0;
-    let emptyCityId = 0;
-    let emptyEmojis = 0;
-
-    snap.forEach((docSnap) => {
-      const raw = docSnap.data() as any;
-      const d = raw as CityEmojiDoc;
-
-      const cityId = String(raw.cityId ?? docSnap.id ?? "").trim();
-      if (!cityId) {
-        emptyCityId += 1;
-        return;
-      }
-
-      const coordinates = mapCoordinates(raw.lat, raw.lng);
-      if (!coordinates) {
-        missingCoords += 1;
-        return;
-      }
-      const { lat, lng } = coordinates;
-
-      const dreamMap = extractEmojisFromDoc(raw, "emojis");
-      const storyMap = extractEmojisFromDoc(raw, "storyEmojis");
-      const dreamItems = toTopItems(dreamMap, 999999999);
-      const storyItems = toTopItems(storyMap, 999999999);
-
-      if (dreamItems.length === 0 && storyItems.length === 0) {
-        emptyEmojis += 1;
-        return;
-      }
-
-      rows.push({
-        cityId,
-        city: raw.city ?? d.city,
-        admin1: raw.admin1 ?? d.admin1,
-        country: raw.country ?? d.country,
-        lat,
-        lng,
-        totalDreams: safeNum(raw.totalDreams) ?? undefined,
-        totalStories: safeNum(raw.totalStories) ?? undefined,
-        dreamItems,
-        storyItems,
-      });
-    });
-
-    dataRef.current = rows;
-    console.log("[map/debug] loaded city_emoji_stats", {
-      fetchedDocs: snap.size,
-      markerRows: rows.length,
-      missingCoords,
-      emptyCityId,
-      emptyEmojis,
+    const response = await fetch("/api/map/cities");
+    if (!response.ok) throw new Error(`Unable to load map cities: ${response.status}`);
+    const { cities }: { cities: PublicMapCity[] } = await response.json();
+    dataRef.current = cities.flatMap(({ cityId, city, admin1, country, lat, lng, emojis, storyEmojis }) => {
+      const dreamItems = toTopItems(emojis, 999999999);
+      const storyItems = toTopItems(storyEmojis, 999999999);
+      if (!dreamItems.length && !storyItems.length) return [];
+      return [{ cityId, city, admin1, country, lat, lng, dreamItems, storyItems }];
     });
   }
 
@@ -305,12 +211,14 @@ export default function MapPage() {
   }
 
   function openPopup(map: mapboxgl.Map, info: MarkerEntry["info"]) {
+    const emoji = escapeHtml(info.emoji);
+    const place = escapeHtml(info.place);
     if (info.filter === "kingdoms") {
       const locale = stripLocalePrefix(window.location.pathname).locale;
       const html = `
       <div style="font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; font-size: 13px; color: #1f2937;">
-        <div style="font-size: 18px; line-height: 1.2;">${info.emoji} <b>${info.label ?? ""}</b></div>
-        <div style="opacity: .85; margin-top: 6px;">${info.place}</div>
+        <div style="font-size: 18px; line-height: 1.2;">${emoji} <b>${escapeHtml(info.label ?? "")}</b></div>
+        <div style="opacity: .85; margin-top: 6px;">${place}</div>
         <a href="${localePath("/app/game", locale)}" style="display:inline-block; margin-top: 8px; font-weight: 600; color: #7c3aed; text-decoration: none;">
           ${locale === "ja" ? "自分の王国をつくる" : "Build your own kingdom"} →
         </a>
@@ -332,14 +240,14 @@ export default function MapPage() {
     const html = `
       <div style="font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; font-size: 13px; color: #1f2937;">
         <div style="font-size: 18px; line-height: 1.2;">
-          ${info.emoji} <b>${info.count}</b>
+          ${emoji} <b>${info.count}</b>
         </div>
         ${kindLabel ? `<div style="opacity: .7; margin-top: 4px; font-size: 11px;">${kindLabel}</div>` : ""}
         <div style="opacity: .85; margin-top: 6px;">
-          ${info.place}
+          ${place}
         </div>
         <a data-dream-meaning style="display:inline-block; margin-top: 8px; font-weight: 600; color: #7c3aed; text-decoration: none;">
-          ${info.emoji} ${locale === "ja" ? t.chrome.meaning : "Dream meaning"} →
+          ${emoji} ${locale === "ja" ? t.chrome.meaning : "Dream meaning"} →
         </a>
         <div data-emoji-dreams></div>
         <a href="${localePath("/app/dreams", locale)}" data-analyze-own-dream
@@ -380,7 +288,6 @@ export default function MapPage() {
     const list = popupRef.current.getElement()?.querySelector<HTMLDivElement>("div[data-emoji-dreams]");
     if (list) {
       const locale = stripLocalePrefix(window.location.pathname).locale;
-      const esc = (x: string) => x.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       fetch(`/api/map/emoji-dreams?e=${encodeURIComponent(info.emoji)}`)
         .then((r) => (r.ok ? r.json() : null))
         .then((res: { dreams?: { id: string; snippet: string }[] } | null) => {
@@ -391,7 +298,7 @@ export default function MapPage() {
               (d) => `
             <a href="${localePath(`/app/shared?dream=${encodeURIComponent(d.id)}`, locale)}" dir="auto"
                style="display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin-top: 6px; color: #374151; text-decoration: none; font-size: 12px; line-height: 1.4;">
-              “${esc(d.snippet)}” <span style="color:#7c3aed; white-space:nowrap;">→</span>
+              “${escapeHtml(d.snippet)}” <span style="color:#7c3aed; white-space:nowrap;">→</span>
             </a>`
             )
             .join("");
@@ -596,7 +503,8 @@ export default function MapPage() {
     });
 
     map.on("load", async () => {
-      await loadData();
+      await loadData().catch((error) => console.error("[map] city markers unavailable", error));
+      if (mapRef.current !== map) return;
       renderMarkers(map);
       map.on("zoomend", () => renderMarkers(map));
       const cityId = new URLSearchParams(window.location.search).get("city");

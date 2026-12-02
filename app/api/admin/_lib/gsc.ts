@@ -1,4 +1,4 @@
-import { createSign } from "crypto";
+import { createSign, randomUUID } from "crypto";
 import { FieldValue } from "firebase-admin/firestore";
 
 import {
@@ -13,14 +13,15 @@ import {
   GSC_TOKEN_URL,
   addUtcDays,
   gscDateWindow,
-  gscQueryDocId,
   gscRangeWindow,
   gscSearchAnalyticsUrl,
   gscSiteUrlOverride,
   latestDateFromGscDateRows,
   normalizeGscQueryRow,
+  packGscSnapshot,
   parseGscRange,
   pickGscSite,
+  shortlistGscSnapshot,
   toUtcDateKey,
   type GscQueryRow,
   type GscRangeKey,
@@ -72,7 +73,8 @@ export type GscStatus = {
   setupHint: string | null;
 };
 
-const BATCH_LIMIT = 450;
+const SNAPSHOT_RUNS = "gsc_snapshot_runs";
+const SNAPSHOT_RETENTION_MS = 3 * 24 * 60 * 60 * 1000;
 
 function pemPrivateKey(value: string) {
   return value.replace(/\\n/g, "\n");
@@ -230,66 +232,17 @@ function snapshotRowsCollection(range: GscRangeKey) {
   return adminDb().collection(GSC_SNAPSHOTS_COLLECTION).doc(range).collection("rows");
 }
 
-async function replaceRangeSnapshot(
-  range: GscRangeKey,
-  rows: GscQueryRow[],
-  meta: { siteUrl: string; startDate: string; endDate: string; latestDataDate: string; runId: string },
-) {
+async function removeOldSnapshotRuns(activeRunId: string, startedAtMs: number) {
   const db = adminDb();
-  const col = snapshotRowsCollection(range);
-  let batch = db.batch();
-  let ops = 0;
-
-  const flush = async () => {
-    if (ops === 0) return;
-    await batch.commit();
-    batch = db.batch();
-    ops = 0;
-  };
-
-  for (const row of rows) {
-    batch.set(col.doc(gscQueryDocId(row.query)), {
-      query: row.query,
-      clicks: row.clicks,
-      impressions: row.impressions,
-      ctr: row.ctr,
-      position: row.position,
-      range,
-      siteUrl: meta.siteUrl,
-      startDate: meta.startDate,
-      endDate: meta.endDate,
-      latestDataDate: meta.latestDataDate,
-      runId: meta.runId,
-      syncedAt: FieldValue.serverTimestamp(),
-    });
-    ops += 1;
-    if (ops >= BATCH_LIMIT) await flush();
+  try {
+    const oldRuns = await db.collection(SNAPSHOT_RUNS)
+      .where("startedAtMs", "<", startedAtMs - SNAPSHOT_RETENTION_MS)
+      .select().limit(8).get();
+    await Promise.all(oldRuns.docs.filter((doc) => doc.id !== activeRunId)
+      .map((doc) => db.recursiveDelete(doc.ref)));
+  } catch (error) {
+    console.warn("[gsc] old snapshot cleanup failed", error);
   }
-  await flush();
-
-  const existing = await col.select("runId").get();
-  for (const doc of existing.docs) {
-    if (doc.get("runId") !== meta.runId) {
-      batch.delete(doc.ref);
-      ops += 1;
-      if (ops >= BATCH_LIMIT) await flush();
-    }
-  }
-  await flush();
-
-  await db.collection(GSC_SNAPSHOTS_COLLECTION).doc(range).set(
-    {
-      range,
-      siteUrl: meta.siteUrl,
-      startDate: meta.startDate,
-      endDate: meta.endDate,
-      latestDataDate: meta.latestDataDate,
-      rowCount: rows.length,
-      runId: meta.runId,
-      syncedAt: FieldValue.serverTimestamp(),
-    },
-    { merge: true },
-  );
 }
 
 function parseStoredRanges(value: unknown): Partial<Record<GscRangeKey, GscRangeMeta>> {
@@ -307,17 +260,15 @@ function parseStoredRanges(value: unknown): Partial<Record<GscRangeKey, GscRange
   return ranges;
 }
 
-async function recordSyncError(message: string) {
+async function recordSyncError(message: string, runId: string) {
   try {
-    await adminDb()
-      .doc(GSC_SYNC_DOCUMENT)
-      .set(
-        {
-          lastError: message.slice(0, 500),
-          updatedAt: FieldValue.serverTimestamp(),
-        },
-        { merge: true },
-      );
+    const db = adminDb();
+    const ref = db.doc(GSC_SYNC_DOCUMENT);
+    await db.runTransaction(async (transaction) => {
+      const active = await transaction.get(ref);
+      if (String(active.get("snapshotRunId") ?? "") > runId) return;
+      transaction.set(ref, { lastError: message.slice(0, 500), updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+    });
   } catch (error) {
     console.error("[gsc] failed to record sync error", error);
   }
@@ -420,6 +371,8 @@ export async function getGscStatus(): Promise<GscStatus> {
 }
 
 export async function syncGscQueries(): Promise<GscSyncResult> {
+  const startedAtMs = Date.now();
+  const runId = `${new Date(startedAtMs).toISOString()}-${randomUUID()}`;
   try {
     const token = await getGscAccessToken();
     const availableSites = await listGscSites(token);
@@ -433,29 +386,34 @@ export async function syncGscQueries(): Promise<GscSyncResult> {
     }
 
     const latestDataDate = await detectLatestDataDate(token, siteUrl);
-    const runId = new Date().toISOString();
     const ranges = {} as Record<GscRangeKey, GscRangeMeta>;
+    const snapshotParts = {} as Record<GscRangeKey, number>;
+    const db = adminDb();
+    const run = db.collection(SNAPSHOT_RUNS).doc(runId);
+    await run.create({ startedAtMs });
 
     for (const range of GSC_RANGE_KEYS) {
       const window = gscRangeWindow(latestDataDate, range);
       const rows = await queryGscRows(token, siteUrl, window.startDate, window.endDate);
-      await replaceRangeSnapshot(range, rows, {
-        siteUrl,
-        startDate: window.startDate,
-        endDate: window.endDate,
-        latestDataDate,
-        runId,
-      });
+      const unique = [...new Map(rows.map((row) => [row.query, row])).values()];
+      const parts = packGscSnapshot(unique);
+      await Promise.all(parts.map((bytes, index) => run.collection("parts").doc(`${range}-${index}`).create({ bytes })));
+      snapshotParts[range] = parts.length;
       ranges[range] = {
         startDate: window.startDate,
         endDate: window.endDate,
-        rowCount: rows.length,
+        rowCount: unique.length,
       };
     }
 
     const day = ranges["1d"];
-    await adminDb().doc(GSC_SYNC_DOCUMENT).set(
-      {
+    const sync = db.doc(GSC_SYNC_DOCUMENT);
+    const activeRunId = await db.runTransaction(async (transaction) => {
+      const active = await transaction.get(sync);
+      const activeRun = String(active.get("snapshotRunId") ?? "");
+      if (activeRun > runId) return activeRun;
+      // Readers switch all four periods together only after every part exists.
+      transaction.set(sync, {
         siteUrl,
         latestDataDate,
         startDate: day.startDate,
@@ -463,12 +421,15 @@ export async function syncGscQueries(): Promise<GscSyncResult> {
         rowCount: day.rowCount,
         ranges,
         runId,
+        snapshotRunId: runId,
+        snapshotParts,
         lastError: null,
         syncedAt: FieldValue.serverTimestamp(),
         updatedAt: FieldValue.serverTimestamp(),
-      },
-      { merge: true },
-    );
+      }, { merge: true });
+      return runId;
+    });
+    await removeOldSnapshotRuns(activeRunId, startedAtMs);
 
     return {
       ok: true,
@@ -482,7 +443,7 @@ export async function syncGscQueries(): Promise<GscSyncResult> {
     };
   } catch (error) {
     const message = error instanceof Error ? error.message : "Search Console sync failed";
-    await recordSyncError(message);
+    await recordSyncError(message, runId);
     throw error;
   }
 }
@@ -533,13 +494,40 @@ async function listCompletedVideoTopics(): Promise<GscVideoCandidate[]> {
   return videos;
 }
 
-export async function listStoredGscQueries(
+async function readStoredGscSnapshot(
   limitN: number,
   sort: "clicks" | "impressions",
-  rangeInput?: string | null,
+  range: GscRangeKey,
 ) {
-  const range = parseGscRange(rangeInput);
-  const metaSnap = await adminDb().collection(GSC_SNAPSHOTS_COLLECTION).doc(range).get();
+  const db = adminDb();
+  const active = await db.doc(GSC_SYNC_DOCUMENT).get();
+  const runId = active.get("snapshotRunId");
+  if (typeof runId === "string" && runId) {
+    const meta = parseStoredRanges(active.get("ranges"))[range];
+    const partCount = active.get(`snapshotParts.${range}`);
+    if (!meta || !Number.isSafeInteger(partCount) || partCount <= 0) {
+      throw new Error("Missing Search Console snapshot manifest");
+    }
+    const parts = db.collection(SNAPSHOT_RUNS).doc(runId).collection("parts");
+    const documents = await db.getAll(...Array.from({ length: partCount }, (_, index) => parts.doc(`${range}-${index}`)));
+    const bytes = documents.map((document) => {
+      const value = document.get("bytes");
+      if (!(value instanceof Uint8Array)) throw new Error("Missing Search Console snapshot part");
+      return Buffer.isBuffer(value) ? value : Buffer.from(value);
+    });
+    const syncedAtMs = active.get("syncedAt")?.toMillis?.() ?? null;
+    const latestDataDate = active.get("latestDataDate");
+    return {
+      ...meta,
+      latestDataDate: typeof latestDataDate === "string" ? latestDataDate : null,
+      rows: shortlistGscSnapshot(bytes, sort, limitN).map((row) => ({
+        ...row, startDate: meta.startDate, endDate: meta.endDate, syncedAtMs,
+      })),
+    };
+  }
+
+  // Keep the existing dashboard visible until the first packed sync completes.
+  const metaSnap = await db.collection(GSC_SNAPSHOTS_COLLECTION).doc(range).get();
   const meta = metaSnap.data() || {};
   const snap = await snapshotRowsCollection(range).orderBy(sort, "desc").limit(limitN).get();
 
@@ -558,19 +546,27 @@ export async function listStoredGscQueries(
     };
   });
 
-  let videos: GscVideoCandidate[] = [];
-  try {
-    videos = await listCompletedVideoTopics();
-  } catch (error) {
-    console.error("[gsc] failed to load videos for query matching", error);
-  }
-
   return {
-    range,
     latestDataDate: typeof meta.latestDataDate === "string" ? meta.latestDataDate : null,
     startDate: typeof meta.startDate === "string" ? meta.startDate : null,
     endDate: typeof meta.endDate === "string" ? meta.endDate : null,
     rowCount: typeof meta.rowCount === "number" ? meta.rowCount : snap.size,
-    rows: attachVideosToGscQueries(rows, videos),
+    rows,
   };
+}
+
+export async function listStoredGscQueries(
+  limitN: number,
+  sort: "clicks" | "impressions",
+  rangeInput?: string | null,
+) {
+  const range = parseGscRange(rangeInput);
+  const [snapshot, videos] = await Promise.all([
+    readStoredGscSnapshot(limitN, sort, range),
+    listCompletedVideoTopics().catch((error) => {
+      console.error("[gsc] failed to load videos for query matching", error);
+      return [];
+    }),
+  ]);
+  return { ...snapshot, range, rows: attachVideosToGscQueries(snapshot.rows, videos) };
 }

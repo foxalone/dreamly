@@ -6,6 +6,7 @@ import robots from "../app/robots";
 import { readIndexNowState, submitChangedIndexNow, submitOneIndexNow } from "../app/api/admin/_lib/indexnow";
 import { refreshDreamPageImageCache } from "../app/api/admin/_lib/dreamPageImageCache";
 import { saveDreamPageImage } from "./dreamPageImageStore.mjs";
+import { dreamPageImageFixture } from "./dreamPageImageTestFixture";
 import { listPublicPages } from "./publicPages";
 import {
   INDEXNOW_BATCH_LIMIT,
@@ -248,27 +249,11 @@ test("manual single-URL test accepts one existing public page only", async () =>
 });
 
 test("a page image change pings IndexNow for the symbol + gallery pages, after the cache is refreshed", async () => {
-  const images = new Map<string, Record<string, unknown>>();
-  let hashes: Record<string, string | null> = {};
-  const invalidated: string[] = [];
+  const fixture = dreamPageImageFixture();
+  const { db, images, invalidated } = fixture;
   const notified: string[][] = [];
-  const db = {
-    doc: () => ({
-      get: async () => ({ data: () => ({ hashes: { ...hashes } }) }),
-      set: async (data: { hashes: Record<string, string | null> }) => { hashes = { ...hashes, ...data.hashes }; },
-    }),
-    collection: () => ({
-      get: async () => ({ docs: [...images].map(([id, data]) => ({ id, data: () => data })) }),
-      doc: (slug: string) => ({ get: async () => ({ data: () => images.get(slug) }), slug }),
-    }),
-    runTransaction: async (fn: (transaction: unknown) => unknown) => fn({
-      get: async (ref: { slug: string }) => ({ data: () => images.get(ref.slug) }),
-      set: (ref: { slug: string }, data: Record<string, unknown>) => images.set(ref.slug, data),
-    }),
-  } as unknown as Firestore;
   const deps = {
-    db,
-    invalidate: (path: string) => { invalidated.push(path); },
+    ...fixture,
     notify: async (paths: string[]) => { assert.ok(invalidated.length > 0); notified.push(paths); },
   };
 
@@ -286,6 +271,7 @@ test("a page image change pings IndexNow for the symbol + gallery pages, after t
 
   // A throwing notifier does not break the refresh.
   images.set("snake", { imageJobId: "job-2", imageUrl: "https://example.test/v2.png", subject: "snake" });
+  fixture.advanceHour();
   const boom = { ...deps, notify: async () => { throw new Error("indexnow down"); } };
   assert.equal((await refreshDreamPageImageCache(undefined, boom)).changed, 1);
 });

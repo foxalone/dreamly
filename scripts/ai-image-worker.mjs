@@ -311,9 +311,15 @@ function lastInlineImage(payload) {
   return null;
 }
 
-async function generateVeoImage(prompt) {
+function imageSizeForJob(job) {
+  return job.dreamSlug && job.assignToDreamPage !== false
+    ? env("VEO_DICTIONARY_IMAGE_SIZE") || "512"
+    : env("VEO_IMAGE_SIZE") || "1K";
+}
+
+async function generateVeoImage(job) {
   const { model } = veoImageConfig();
-  const imageSize = env("VEO_IMAGE_SIZE") || "1K";
+  const imageSize = imageSizeForJob(job);
   const aspectRatio = env("VEO_IMAGE_ASPECT_RATIO") || "9:16";
   const endpoint = veoImageEndpoint();
   const headers = await vertexHeaders({ "Content-Type": "application/json; charset=utf-8" });
@@ -330,7 +336,7 @@ async function generateVeoImage(prompt) {
     timeoutMs: 180_000,
   });
 
-  let payload = await requestImage(prompt);
+  let payload = await requestImage(job.prompt);
   let image = lastInlineImage(payload);
   let missingImageCostUsd = 0;
   const firstFinish = payload?.candidates?.[0]?.finishReason || "";
@@ -339,7 +345,7 @@ async function generateVeoImage(prompt) {
     console.warn(`[ai-image-worker] Vertex returned no image (${firstFinish || "no image part"}); retrying once`);
     missingImageCostUsd = veoUsageCost(payload?.usageMetadata || payload?.usage_metadata, model, false).actualCostUsd;
     await delay(2_000);
-    payload = await requestImage(`${prompt}\n\nReturn the generated image with no accompanying text.`);
+    payload = await requestImage(`${job.prompt}\n\nReturn the generated image with no accompanying text.`);
     image = lastInlineImage(payload);
   }
   if (!image) {
@@ -351,7 +357,7 @@ async function generateVeoImage(prompt) {
     buffer: Buffer.from(image.data, "base64"),
     mimeType: image.mimeType,
     tokenUsage,
-    actualCostUsd: roundUsd(missingImageCostUsd + (actualCostUsd || Number(env("VEO_IMAGE_PRICE_USD") || 0.07))),
+    actualCostUsd: roundUsd(missingImageCostUsd + (actualCostUsd || Number(env("VEO_IMAGE_PRICE_USD") || (imageSize === "512" ? 0.047 : 0.07)))),
     model,
     size: imageSize,
     quality: "default",
@@ -436,7 +442,7 @@ async function processJob(job) {
 
     await updateJob(reference, { stage: "generating", progress: 15 });
     if (job.provider !== "veo") throw new Error("Unsupported image provider");
-    const generated = await generateVeoImage(job.prompt);
+    const generated = await generateVeoImage(job);
     const mimeType = detectImageMime(generated.buffer) || generated.mimeType;
     const filePath = path.join(directory, `image.${extensionFor(mimeType)}`);
     await writeFile(filePath, generated.buffer);
@@ -520,6 +526,7 @@ async function runCheck() {
     paidGenerationEnabled: paidGenerationEnabled(),
     veoModel: veoImageConfig().model,
     veoLocation: veoImageConfig().location,
+    dictionaryImageSize: imageSizeForJob({ dreamSlug: "preview" }),
     veoPriceUsd: Number(env("VEO_IMAGE_PRICE_USD") || 0.07),
   }, null, 2));
   if (!ok) process.exitCode = 1;

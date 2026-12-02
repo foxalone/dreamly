@@ -5,49 +5,13 @@ import { refreshDreamPageImageCache } from "../app/api/admin/_lib/dreamPageImage
 import { dreamPageImageFingerprint, dreamPageImagePaths } from "./dreamPageImageCache";
 import { readDreamPageImageAssignment } from "./getDreamPageImage";
 import { saveDreamPageImage } from "./dreamPageImageStore.mjs";
+import { dreamPageImageFixture as fixture } from "./dreamPageImageTestFixture";
 import { DICTIONARY_LOCALES } from "./i18n/config";
 import { localePath } from "./i18n/path";
 import { ALL_DREAM_ENTRIES, DREAM_SLUGS } from "./dream-dictionary";
 import { getLocalizedEntry } from "./i18n/localize-dictionary";
 import { listPublicPages } from "./publicPages";
 
-type Data = Record<string, unknown>;
-function fixture() {
-  const images = new Map<string, Data>();
-  let hashes: Record<string, string | null> = {};
-  let failRead = false;
-  let stateWrites = 0;
-  const invalidated: string[] = [];
-  const db = {
-    doc: () => ({
-      get: async () => ({ data: () => ({ hashes: { ...hashes } }) }),
-      set: async (data: { hashes: Record<string, string | null> }) => {
-        hashes = { ...hashes, ...data.hashes };
-        stateWrites++;
-      },
-    }),
-    collection: () => ({
-      get: async () => {
-        if (failRead) throw new Error("source unavailable");
-        return { docs: [...images].map(([id, data]) => ({ id, data: () => data })) };
-      },
-      doc: (slug: string) => ({
-        get: async () => ({ data: () => images.get(slug) }),
-        slug,
-      }),
-    }),
-    runTransaction: async (fn: (transaction: unknown) => unknown) => fn({
-      get: async (ref: { slug: string }) => ({ data: () => images.get(ref.slug) }),
-      set: (ref: { slug: string }, data: Data) => images.set(ref.slug, data),
-    }),
-  } as unknown as Firestore;
-  return {
-    db, images, invalidated,
-    invalidate: (path: string) => { invalidated.push(path); },
-    get stateWrites() { return stateWrites; },
-    set failRead(value: boolean) { failRead = value; },
-  };
-}
 const original = { imageJobId: "job-123", imageUrl: "https://example.test/image-v1.png", subject: "snake" };
 
 test("publication, image replacement, external edit and deletion refresh all locales and sitemap", async () => {
@@ -58,12 +22,16 @@ test("publication, image replacement, external edit and deletion refresh all loc
   const expected = dreamPageImagePaths(["snake"]);
   assert.deepEqual(f.invalidated.splice(0), expected);
   assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 0, paths: 0 });
-  assert.equal(f.stateWrites, 1);
-  // Direct external writes are detected without using our save helper.
+  assert.equal(f.fullReads, 1);
+  assert.equal(f.catalogInvalidations, 1);
+  // Direct external writes are reconciled once per hour.
   f.images.set("snake", { ...original, imageUrl: "https://example.test/image-v2.png" });
+  assert.equal((await refreshDreamPageImageCache(undefined, f)).changed, 0);
+  f.advanceHour();
   assert.equal((await refreshDreamPageImageCache(undefined, f)).changed, 1);
   assert.deepEqual(f.invalidated.splice(0), expected);
   f.images.delete("snake");
+  f.advanceHour();
   assert.equal((await refreshDreamPageImageCache(undefined, f)).changed, 1);
   assert.deepEqual(f.invalidated.splice(0), expected);
   assert.equal((await refreshDreamPageImageCache(undefined, f)).changed, 0);
@@ -89,9 +57,27 @@ test("failed reads and invalidations keep the baseline for retry; never purge on
   assert.equal((await refreshDreamPageImageCache(undefined, f)).changed, 1);
   f.invalidated.length = 0;
   f.failRead = true;
+  f.advanceHour();
   await assert.rejects(refreshDreamPageImageCache(undefined, f));
   assert.deepEqual(f.invalidated, []);
   assert.equal(f.stateWrites, 1);
+});
+
+test("a write racing with refresh keeps its queue entry for the next run", async () => {
+  const f = fixture();
+  await refreshDreamPageImageCache(undefined, f);
+  await saveDreamPageImage(f.db, "snake", original, "first");
+  await refreshDreamPageImageCache(undefined, {
+    ...f,
+    invalidateCatalog: () => {
+      f.state.pending.snake = "new-write";
+      f.images.set("snake", { ...original, imageUrl: "new" });
+    },
+  });
+  assert.equal(f.state.pending.snake, "new-write");
+  assert.equal((await refreshDreamPageImageCache(undefined, f)).changed, 1);
+  assert.equal(f.state.pending.snake, undefined);
+  assert.equal(f.fullReads, 1);
 });
 
 test("worker + wait + scheduling retries preserve assignedAt and gallery order", async () => {
