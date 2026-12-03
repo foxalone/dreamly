@@ -450,6 +450,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "my-child",
     ],
   },
+  {
+    updatedAt: "2026-12-03",
+    slugs: [
+      "unknown-child",
+      "child-in-danger",
+      "talking-to-a-child",
+      "getting-divorced",
+      "parents-divorcing",
+      "divorce-papers",
+      "happy-after-divorce",
+      "fighting-over-divorce",
+      "divorce-and-wedding",
+      "house-and-water",
+      "walking-with-my-mother",
+      "mother-dying",
+      "arguing-with-mother",
+      "mother-hugging-you",
+      "becoming-a-mother",
+      "angry-mother",
+      "mother-and-father",
+      "father-dying",
+      "arguing-with-father",
+      "father-hugging-you",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
