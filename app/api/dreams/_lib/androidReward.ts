@@ -6,8 +6,12 @@ import { normalizeTranslationLanguage } from "@/lib/translationLanguage";
 
 export const ANDROID_AD_REDEMPTION_MS = 30 * 60_000;
 
-// Created in the redemption handler after validating the signed AdMob session.
-export class AndroidRewardRequest extends Request {}
+// Created by the redemption handler after validating the content-bound access session.
+export class AndroidRewardRequest extends Request {
+  constructor(input: RequestInfo | URL, init?: RequestInit, readonly paid = false) {
+    super(input, init);
+  }
+}
 
 // Created in the AppGallery endpoint. Regular analysis quotas still apply.
 export class AppGalleryAnalysisRequest extends Request {}

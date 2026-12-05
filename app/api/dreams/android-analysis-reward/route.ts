@@ -18,9 +18,10 @@ export async function POST(req: Request) {
     const body = await req.json().catch(() => null);
     if (!body || typeof body !== "object") return NextResponse.json({ code: "INVALID_REQUEST" }, { status: 400 });
     const platform = body.platform === "ios" ? "ios" : "android";
+    const target = body.rewardAction == null ? null : androidRewardTarget(body, platform);
     const petal = platform === "android" && body.adProvider === "petal";
     const unit = petal ? petalRewardUnit() : configuredAdMobUnit(platform);
-    if (!unit || (petal && body.sessionId == null && body.rewardAction == null)) {
+    if (body.sessionId == null && ((!unit && !(target?.action === "analysis" && body.purchaseFallback === true)) || (petal && body.rewardAction == null))) {
       return NextResponse.json({ code: "AD_UNAVAILABLE" }, { status: 503 });
     }
     let uid: string | null = null;
@@ -29,7 +30,6 @@ export async function POST(req: Request) {
       if ("error" in auth) return auth.error;
       uid = auth.uid;
     }
-    const target = body.rewardAction == null ? null : androidRewardTarget(body, platform);
     if (!target && (body.rewardAction != null || (platform === "ios" && body.sessionId == null))) {
       return NextResponse.json({ code: "INVALID_REQUEST" }, { status: 400 });
     }
@@ -47,6 +47,7 @@ export async function POST(req: Request) {
         return NextResponse.json({ code: "AD_SESSION_NOT_FOUND" }, { status: 404 });
       }
       const expired = session.state === "pending" ? session.adDeadlineMs < now
+        : session.state === "purchasePending" ? session.purchaseExpiresAtMs < now
         : session.rewardTarget && session.redeemUntilMs < now;
       const state = expired ? "expired" : session.state;
       return NextResponse.json({ state });
@@ -68,11 +69,11 @@ export async function POST(req: Request) {
       }
       const sessionId = randomUUID();
       await sessions.doc(sessionId).create({
-        uid, guestId, unit, platform, rewardTarget: { action: target.action, key: target.key },
+        uid, guestId, unit: unit ?? "", platform, rewardTarget: { action: target.action, key: target.key },
         state: "pending", createdAtMs: now, adDeadlineMs: now + 15 * 60_000,
         expiresAt: Timestamp.fromMillis(now + 48 * 60 * 60_000),
       });
-      const response = NextResponse.json({ state: "pending", sessionId, unit });
+      const response = NextResponse.json({ state: "pending", sessionId, unit: unit ?? "" });
       return guestId && !existingGuestId ? setGuestCookie(response, guestId) : response;
     }
 

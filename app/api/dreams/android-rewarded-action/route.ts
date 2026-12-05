@@ -47,7 +47,7 @@ export async function POST(req: Request) {
       if (data.state === "redeeming" && data.claimUntilMs > now) return { state: "busy" } as const;
       if (data.state !== "granted" && data.state !== "redeeming") return { state: "denied" } as const;
       tx.update(ref, { state: "redeeming", claimId, claimUntilMs: now + (maxDuration + 15) * 1000 });
-      return { state: "claimed" } as const;
+      return { state: "claimed", paid: data.rewardSource === "purchase" } as const;
     });
     if (claim.state === "denied") return NextResponse.json({ code: "AD_REQUIRED" }, { status: 402 });
     if (claim.state === "busy") return NextResponse.json({ code: "AD_CONFIRMATION_PENDING" }, { status: 409 });
@@ -73,7 +73,7 @@ export async function POST(req: Request) {
       response = await handlers[target.action](new AndroidRewardRequest(req.url, {
         method: "POST", headers: req.headers,
         body: JSON.stringify({ ...target.payload, ...(uid ? { idToken: body.idToken } : {}) }),
-      }));
+      }, claim.paid));
       if (response.ok) {
         if (target.action === "reading") await rememberReadingUnlock(target.payload.sharedDreamId);
         json = await response.clone().text();

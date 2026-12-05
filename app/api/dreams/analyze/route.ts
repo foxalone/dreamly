@@ -164,7 +164,7 @@ export async function POST(req: Request) {
     }, req);
 
     if (androidReward) {
-      await recordAttemptAccess(attemptId, uid, guestId, "ad_credit_used");
+      if (!req.paid) await recordAttemptAccess(attemptId, uid, guestId, "ad_credit_used");
     } else if (!uid) {
       guestId ??= newGuestId();
       clientIp = readClientIp(req);

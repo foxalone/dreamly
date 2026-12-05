@@ -13,6 +13,8 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   const db = getFirestore(app);
   const completed = db.collection("analysis_attempts").where("uid", "==", "returning-account").where("status", "==", "succeeded").select().limit(1);
   const olderReading = db.collection("users").doc("legacy-account").collection("dreams").where("analysisAtMs", ">", 0).select().limit(1);
+  const olderGuest = "f5feaf3b-c3e3-4d14-b279-faa62dd1dd39";
+  const olderGuestReading = db.collection("guest_dreams").where("guestId", "==", olderGuest).select().limit(1);
   const docs = new Map<string, Record<string, unknown>>();
   type Ref = { path: string };
   type Data = Record<string, unknown>;
@@ -37,7 +39,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   t.mock.method(db, "runTransaction", <T>(work: (tx: unknown) => Promise<T>) => {
     const result = tail.then(() => work({
       get: async (ref: Ref | Query) => ref instanceof Query
-        ? { empty: !ref.isEqual(completed) && !ref.isEqual(olderReading) }
+        ? { empty: !ref.isEqual(completed) && !ref.isEqual(olderReading) && !ref.isEqual(olderGuestReading) }
         : { exists: docs.has(ref.path), data: () => docs.get(ref.path) },
       set: save,
       update: save,
@@ -57,10 +59,11 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   const android = "b80c84ba-d52e-41cb-a63f-e3e714349a12";
   const guest = "61e8bfbc-c56d-4fc0-9cd8-69f2b8a04a02";
   const other = "5ae082db-9d07-48e8-bbb2-7156d095e111";
+  const androidFirst = "8218152a-f8fc-4f53-bf18-4248220f6941";
   const ip = "192.0.2.100";
-  const post = (sessionId: string, action: string, platform = "web", viewer = guest, idToken?: string) => POST(new Request("http://localhost/api/dreams/analysis-promo", {
+  const post = (sessionId: string, action: string, platform = "web", viewer = guest, idToken?: string, purchaseFallback = platform === "android") => POST(new Request("http://localhost/api/dreams/analysis-promo", {
     method: "POST", headers: { cookie: `dreamly_guest=${viewer}`, "x-forwarded-for": ip, "content-type": "application/json" },
-    body: JSON.stringify({ platform, sessionId, action, idToken }),
+    body: JSON.stringify({ platform, sessionId, action, idToken, purchaseFallback }),
   }));
 
   assert.equal((await post(web, "complete")).status, 403);
@@ -90,14 +93,19 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
     unit: "ca-app-pub-1234567890123456/1234567890", rewardTarget: { action: "analysis", key: "selected-dream" },
   });
   assert.equal((await post(android, "complete", "android")).status, 403);
-  assert.equal((await post(android, "start", "android")).status, 200);
+  assert.deepEqual(await (await post(android, "start", "android")).json(), { code: "ANALYSIS_PURCHASE_REQUIRED" });
+  assert.equal(docs.get(path)?.purchaseOfferedAtMs, Date.now());
+  docs.set(path, { ...docs.get(path), guestId: androidFirst });
+  assert.equal((await post(android, "start", "android", androidFirst)).status, 200);
   t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 1);
-  assert.equal((await post(android, "complete", "android")).status, 409);
+  assert.equal((await post(android, "complete", "android", androidFirst)).status, 409);
   t.mock.timers.tick(1);
-  assert.deepEqual(await (await post(android, "complete", "android")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(android, "complete", "android", androidFirst)).json(), { state: "granted" });
   assert.equal(docs.get(path)?.rewardSource, "yourfit");
   assert.equal(docs.get(path)?.state, "granted");
-  assert.deepEqual(await (await post(android, "complete", "android")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(android, "complete", "android", androidFirst)).json(), { state: "granted" });
+  const nextWeb = "31ff9fac-e393-48fb-8eb8-4f86be2cdb93";
+  assert.deepEqual(await (await post(nextWeb, "start", "web", androidFirst)).json(), { code: "YOURFIT_ALREADY_SHOWN" });
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 0);
 
   t.mock.timers.tick(11 * 60_000);
@@ -124,4 +132,14 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
     assert.ok(!docs.has(`users/${uid}/houseAdGrants/webAnalysisVideo`));
   }
   assert.equal(docs.get(`guestQuickSymbol/${googleViewer}`)?.webYourfitAnalysisShownAtMs, undefined);
+  assert.deepEqual(await (await post(nextWeb, "start", "web", olderGuest)).json(), { code: "ANALYSIS_ALREADY_USED" });
+
+  const legacyAndroid = "fa833034-826e-443c-9a31-7b7c84282a59";
+  docs.set(`androidAnalysisRewards/${legacyAndroid}`, {
+    guestId: guest, uid: null, platform: "android", state: "pending", adDeadlineMs: Date.now() + 60_000,
+    unit: "ca-app-pub-1234567890123456/1234567890", rewardTarget: { action: "analysis", key: "legacy-dream" },
+  });
+  assert.deepEqual(await (await post(legacyAndroid, "start", "android", guest, undefined, false)).json(), { state: "playing" });
+  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS);
+  assert.deepEqual(await (await post(legacyAndroid, "complete", "android", guest, undefined, false)).json(), { state: "granted" });
 });

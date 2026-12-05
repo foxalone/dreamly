@@ -1,3 +1,4 @@
+import { analysisPromo } from "../_lib/analysisPromo";
 import { NextResponse } from "next/server";
 import { validRewardId } from "@/lib/rewardedReceipt";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
@@ -15,8 +16,9 @@ function reply(body: Record<string, string>, status = 200) {
 }
 
 export async function POST(req: Request) {
+  const body = await req.clone().json().catch(() => null);
+  if (body?.purchaseFallback === true) return analysisPromo(req, true);
   try {
-    const body = await req.json().catch(() => null);
     if (!validRewardId(body?.sessionId) || (body.action !== "start" && body.action !== "complete")) {
       return reply({ code: "INVALID_REQUEST" }, 400);
     }

@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import type { DocumentData, Firestore } from "firebase-admin/firestore";
+import type { DocumentData, Firestore, Transaction } from "firebase-admin/firestore";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
 import { hasPaidAccess } from "@/lib/subscriptions/status";
 import { readingDreamId, READING_AD_GRANT_MS } from "@/lib/readingAdGrant";
@@ -97,6 +97,37 @@ export function webAnalysisVideoShown(guest: DocumentData | undefined): boolean 
     (guest?.yourfitAnalysisAccount?.source === "account" && typeof guest.yourfitAnalysisAccount.sharedDreamId === "string");
 }
 
+/** One YourFit video across web and mobile, and only before the viewer's first analysis. */
+export async function reserveFirstAnalysisPromo(db: Firestore, tx: Transaction, uid: string | null, browserGuest: string, now: number) {
+  const guestRef = db.collection("guestQuickSymbol").doc(browserGuest);
+  const userRef = uid ? db.collection("users").doc(uid) : null;
+  const grants = userRef?.collection("houseAdGrants");
+  const receiptRef = grants?.doc(WEB_ANALYSIS_VIDEO_RECEIPT);
+  const [guest, receipt, legacy, iosReceipt] = await Promise.all([
+    tx.get(guestRef), receiptRef && tx.get(receiptRef),
+    grants && tx.get(grants.doc("analysis")), grants && tx.get(grants.doc("iosAnalysis")),
+  ]);
+  const guestData = guest.data();
+  const browserSawVideo = webAnalysisVideoShown(guestData) || guestData?.iosAnalysisPromoUsed === true;
+  const accountSawVideo = !!receipt?.exists || legacy?.data()?.source === "yourfit" || iosReceipt?.data()?.iosAnalysisPromoUsed === true;
+  if (!browserSawVideo && !accountSawVideo) {
+    if (Number(guestData?.used ?? 0) > 0 || guestData?.firstAnalysisNoAd === true || legacy?.data()?.blocked === true) return "analyzed";
+    const attempts = db.collection("analysis_attempts");
+    const guestReading = attempts.where("guestId", "==", browserGuest).where("status", "==", "succeeded").select().limit(1);
+    if (!(await tx.get(guestReading)).empty) return "analyzed";
+    const guestSnapshot = db.collection("guest_dreams").where("guestId", "==", browserGuest).select().limit(1);
+    if (!(await tx.get(guestSnapshot)).empty) return "analyzed";
+    if (uid && userRef) {
+      const accountReading = attempts.where("uid", "==", uid).where("status", "==", "succeeded").select().limit(1);
+      const olderReading = userRef.collection("dreams").where("analysisAtMs", ">", 0).select().limit(1);
+      if (!(await tx.get(accountReading)).empty || !(await tx.get(olderReading)).empty) return "analyzed";
+    }
+  }
+  if (!webAnalysisVideoShown(guestData)) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
+  if (receiptRef && !receipt?.exists) tx.create(receiptRef, { shownAtMs: now });
+  return browserSawVideo || accountSawVideo ? "used" : "eligible";
+}
+
 /** Carry used trials across sign-in, and prevent logout from granting a new trial. */
 export async function inheritGuestHouseAds(uid: string, guestId: string, database?: Firestore) {
   const db = database ?? adminDb();
@@ -108,9 +139,11 @@ export async function inheritGuestHouseAds(uid: string, guestId: string, databas
     const grants = db.collection("users").doc(uid).collection("houseAdGrants");
     const refs = kinds.map(kind => grants.doc(kind));
     const videoRef = grants.doc(WEB_ANALYSIS_VIDEO_RECEIPT);
-    const [receipts, video] = await Promise.all([Promise.all(refs.map(ref => tx.get(ref))), tx.get(videoRef)]);
-    const guestSawVideo = webAnalysisVideoShown(guest);
-    const accountSawVideo = video.exists || receipts[0].data()?.source === "yourfit";
+    const [receipts, video, ios] = await Promise.all([
+      Promise.all(refs.map(ref => tx.get(ref))), tx.get(videoRef), tx.get(grants.doc("iosAnalysis")),
+    ]);
+    const guestSawVideo = webAnalysisVideoShown(guest) || guest.iosAnalysisPromoUsed === true;
+    const accountSawVideo = video.exists || receipts[0].data()?.source === "yourfit" || ios.data()?.iosAnalysisPromoUsed === true;
     if (guestSawVideo || accountSawVideo) {
       const now = Date.now();
       if (!video.exists) tx.create(videoRef, { shownAtMs: now });
