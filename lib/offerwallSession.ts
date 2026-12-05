@@ -1,4 +1,4 @@
-import { analysisAdReturnPath, markAdUnlockReady, peekAdUnlockPending } from "./adUnlock";
+import { analysisAdReturnPath, analysisPromoUrl, markAdUnlockReady, peekAdUnlockPending } from "./adUnlock";
 
 const KEY = "dreamly.offerwallSession";
 type OfferwallSession = {
@@ -9,7 +9,7 @@ type OfferwallSession = {
   next: string;
   initialEntitlement: string;
   shown: boolean;
-  status: "watching" | "completed" | "granted";
+  status: "watching" | "completed" | "granted" | "yourfit";
 };
 
 export function offerwallEntitlement(cookie: string): string {
@@ -29,7 +29,7 @@ export function readOfferwallSession(): OfferwallSession | null {
     const saved = JSON.parse(raw) as OfferwallSession;
     if (saved.pendingAtMs !== pending.atMs || saved.dreamText !== (pending.dreamText ?? "") || saved.dreamId !== pending.dreamId || typeof saved.rewardId !== "string" ||
         typeof saved.initialEntitlement !== "string" || typeof saved.shown !== "boolean" ||
-        !["watching", "completed", "granted"].includes(saved.status)) return null;
+        !["watching", "completed", "granted", "yourfit"].includes(saved.status)) return null;
     const next = analysisAdReturnPath(saved.next);
     if (pending.returnTo && pending.returnTo !== next) return null;
     return { ...saved, next };
@@ -82,5 +82,11 @@ export function recoverOfferwallSession(cookie: string) {
 /** A journal return without completion must be visible, never a silent stall. */
 export function hasUnconfirmedOfferwallReturn(text: string, cookie: string): boolean {
   const session = recoverOfferwallSession(cookie);
-  return session?.dreamText === text && session.shown && session.status === "watching";
+  return session?.dreamText === text &&
+    (session.status === "yourfit" || (session.shown && session.status === "watching"));
+}
+
+/** Retry a selected dream with YourFit if the previous Google overlay never confirmed access. */
+export function offerwallRetryUrl(url: string, dreamText: string | undefined, cookie: string): string {
+  return dreamText && hasUnconfirmedOfferwallReturn(dreamText, cookie) ? analysisPromoUrl(url) : url;
 }

@@ -14,7 +14,7 @@ export default function AdUnlockRecovery() {
     const recover = () => {
       if (navigating) return;
       const session = recoverOfferwallSession(document.cookie);
-      if (!session || session.status === "watching") return;
+      if (session?.status !== "completed" && session?.status !== "granted") return;
       if (session.status === "granted") {
         markAdUnlockReady();
         if (window.location.pathname + window.location.search === session.next) return;

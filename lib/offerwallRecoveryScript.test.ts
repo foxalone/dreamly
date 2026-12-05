@@ -7,10 +7,10 @@ test("completed receipt recovery suppresses only another Offerwall before AdSens
   const now = Date.now();
   const pending = { kind: "analysis", atMs: now, dreamText: "The dream" };
   const session = { pendingAtMs: now, dreamText: pending.dreamText, status: "completed", initialEntitlement: "old" };
-  function run(action: unknown, saved: unknown, pathname = "/ad/unlock", cookie = "FCOEC=new") {
+  function run(action: unknown, saved: unknown, pathname = "/ad/unlock", cookie = "FCOEC=new", search = "") {
     const googlefc: { MessageTypeEnum: { OFFERWALL: number }; controlledMessagingFunction?: (message: { proceed: (...args: unknown[]) => void }) => void } = { MessageTypeEnum: { OFFERWALL: 3 } };
     vm.runInNewContext(OFFERWALL_RECOVERY_SCRIPT, {
-      location: { pathname }, window: { googlefc }, document: { cookie },
+      location: { pathname, search }, URLSearchParams, window: { googlefc }, document: { cookie },
       sessionStorage: { getItem: (key: string) => JSON.stringify(key === "dreamly.adUnlock" ? action : saved) },
     });
     const calls: unknown[][] = [];
@@ -25,4 +25,8 @@ test("completed receipt recovery suppresses only another Offerwall before AdSens
   assert.deepEqual(run({ ...pending, atMs: now - 660000 }, session), []);
   assert.deepEqual(run(pending, session, "/app/dreams"), []);
   assert.deepEqual(run({ ...pending, ready: true }, null), [[false, [3]]]);
+  assert.deepEqual(run(pending, session, "/ad/unlock", "", "?kind=analysis&yourfit=1"), [[false, [3]]]);
+  assert.deepEqual(run(pending, null, "/ad/unlock", "", "?kind=analysis&yourfit=1"), [[false, [3]]]);
+  assert.deepEqual(run(pending, null, "/ad/unlock", "", "?kind=reading&yourfit=1"), []);
+  assert.deepEqual(run(pending, null, "/app/dreams", "", "?kind=analysis&yourfit=1"), []);
 });

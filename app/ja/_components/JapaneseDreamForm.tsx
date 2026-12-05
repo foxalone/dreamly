@@ -1,5 +1,6 @@
 "use client";
 
+import { offerwallRetryUrl } from "@/lib/offerwallSession";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
 import { adUnlockUrl, navigateToAd, peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
@@ -130,6 +131,7 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
 
   function openAd() {
     const dream = text.trim();
+    const url = offerwallRetryUrl(adUnlockUrl("analysis", returnTo), dream, document.cookie);
     try {
       sessionStorage.setItem(storageKey, dream);
       setAdUnlockPending({ kind: "analysis", dreamText: dream, returnTo, attemptId: attempt.current?.id });
@@ -141,7 +143,7 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
       setFeedback({ text: "広告を開けませんでした。もう一度お試しください。" });
       return;
     }
-    navigateToAd(adUnlockUrl("analysis", returnTo));
+    navigateToAd(url);
   }
 
   return (

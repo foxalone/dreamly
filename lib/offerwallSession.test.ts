@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { clearAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "./adUnlock";
-import { hasUnconfirmedOfferwallReturn, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
+import { adUnlockUrl, clearAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "./adUnlock";
+import { hasUnconfirmedOfferwallReturn, offerwallRetryUrl, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
 import { localePath } from "./i18n/path";
 
 test("a completed guest ad survives Safari back/restore and reuses its reward receipt in every locale", () => {
@@ -27,6 +27,11 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       updateOfferwallSession({ shown: true });
       assert.equal(hasUnconfirmedOfferwallReturn("The dream awaiting analysis", "FCOEC=old-entitlement"), true);
       assert.equal(hasUnconfirmedOfferwallReturn("Another dream", "FCOEC=old-entitlement"), false);
+      const url = adUnlockUrl("analysis", next);
+      const fallback = new URL(offerwallRetryUrl(url, "The dream awaiting analysis", "FCOEC=old-entitlement"), "https://dreamly.art");
+      assert.equal(fallback.searchParams.get("yourfit"), "1");
+      assert.equal(fallback.searchParams.get("next"), next);
+      assert.equal(offerwallRetryUrl(url, "Another dream", "FCOEC=old-entitlement"), url);
       // Source forms can mount before recovery. They must leave the pending
       // dream and receipt intact while Google has not confirmed completion.
       assert.equal(takeAdUnlockPending("analysis", "The dream awaiting analysis"), null);
@@ -38,6 +43,7 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       // the polling callback notices the overlay disappearing.
       const completed = recoverOfferwallSession("other=cookie; FCOEC=new-entitlement");
       assert.equal(completed?.status, "completed");
+      assert.equal(offerwallRetryUrl(url, "The dream awaiting analysis", "FCOEC=new-entitlement"), url);
       assert.equal(hasUnconfirmedOfferwallReturn("The dream awaiting analysis", "FCOEC=new-entitlement"), false);
       // Even a completed ad still needs a successful server credit grant.
       assert.equal(takeAdUnlockPending("analysis", "The dream awaiting analysis"), null);
@@ -70,6 +76,14 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       assert.equal(recoverOfferwallSession("FCOEC=late-entitlement")?.status, "completed");
       updateOfferwallSession({ status: "granted" });
       assert.ok(takeAdUnlockPending("analysis", "Ad closed during navigation", returnTo));
+
+      // A Google cookie which arrives during the fallback can't start a second grant.
+      setAdUnlockPending({ kind: "analysis", dreamText: "Dream in the YourFit player", returnTo });
+      startOfferwallSession(next, "yourfit-receipt", "");
+      updateOfferwallSession({ shown: true, status: "yourfit" });
+      assert.equal(recoverOfferwallSession("FCOEC=late-entitlement")?.status, "yourfit");
+      assert.equal(hasUnconfirmedOfferwallReturn("Dream in the YourFit player", ""), true);
+      assert.equal(takeAdUnlockPending("analysis", "Dream in the YourFit player", returnTo), null);
 
       // Unavailable/cancelled flows clear the pending action and cannot revive.
       setAdUnlockPending({ kind: "analysis", dreamText: "Another dream" });

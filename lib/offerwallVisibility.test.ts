@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { offerwallVisible } from "./offerwallVisibility";
+import { analysisOfferwallStalled, offerwallVisible } from "./offerwallVisibility";
 
 test("ad completion detects full-sized Google containers hidden directly or through a parent", () => {
   const previous = Object.getOwnPropertyDescriptor(globalThis, "getComputedStyle");
@@ -29,4 +29,13 @@ test("ad completion detects full-sized Google containers hidden directly or thro
     if (previous) Object.defineProperty(globalThis, "getComputedStyle", previous);
     else Reflect.deleteProperty(globalThis, "getComputedStyle");
   }
+});
+
+test("a stuck analysis choice falls back sooner than a Google ad the viewer opened", () => {
+  const shown = 2000;
+  assert.equal(analysisOfferwallStalled(shown + 17_999, shown, null), false);
+  assert.equal(analysisOfferwallStalled(shown + 18_000, shown, null), true);
+  const clicked = shown + 6500;
+  assert.equal(analysisOfferwallStalled(clicked + 60_000, shown, clicked), false);
+  assert.equal(analysisOfferwallStalled(clicked + 75_000, shown, clicked), true);
 });

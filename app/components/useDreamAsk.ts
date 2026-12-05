@@ -27,7 +27,7 @@ import { normalizeGuestShareCopy, type GuestShareCopy } from "@/lib/guestShareCo
 import { reportAnalysisAttempt, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { queueDreamAnalysis, takeDreamAnalysisResume } from "@/lib/dreamAnalysisHandoff";
 import { openPaywall } from "@/lib/paywall";
-import { hasUnconfirmedOfferwallReturn } from "@/lib/offerwallSession";
+import { hasUnconfirmedOfferwallReturn, offerwallRetryUrl } from "@/lib/offerwallSession";
 
 /**
  * Anonymous share right after a reading.
@@ -316,8 +316,9 @@ export function useDreamAsk({
           trackEvent("guest_limit_reached", { source });
           persistPending(dream, "");
           if (data.reason === "first_ad") {
+            const url = offerwallRetryUrl(adUnlockUrl("analysis", localePath("/app/dreams", locale)), dream, document.cookie);
             setAdUnlockPending({ kind: "analysis", dreamText: dream });
-            navigateToAd(adUnlockUrl("analysis", localePath("/app/dreams", locale)));
+            navigateToAd(url);
             return;
           }
           openPaywall({

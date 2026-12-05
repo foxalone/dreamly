@@ -20,3 +20,9 @@ export function offerwallVisible(root: Document = document): boolean {
   }
   return false;
 }
+
+/** The choice dialog can remain open even though a playable ad never started. */
+export function analysisOfferwallStalled(now: number, shownAt: number, interactedAt: number | null) {
+  // After the visitor interacts, allow enough time for a rewarded video.
+  return interactedAt === null ? now - shownAt >= 18_000 : now - interactedAt >= 75_000;
+}

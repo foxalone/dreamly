@@ -19,6 +19,14 @@ import { localePath, localeFromPathname } from "@/lib/i18n/path";
 import { isJaDreamFormPath } from "./jaPilotPaths";
 
 export const AD_UNLOCK_PATH = "/ad/unlock";
+export const YOURFIT_AD_PARAM = "yourfit";
+
+export function analysisPromoUrl(adUrl: string) {
+  const params = new URLSearchParams(adUrl.split("?")[1]);
+  params.set("kind", "analysis");
+  params.set(YOURFIT_AD_PARAM, "1");
+  return `${AD_UNLOCK_PATH}?${params}`;
+}
 
 const PENDING_KEY = "dreamly.adUnlock";
 

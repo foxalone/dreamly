@@ -8,19 +8,20 @@ import { getAdditionalUserInfo, onAuthStateChanged, type User } from "firebase/a
 import { Loader2, LogIn } from "lucide-react";
 
 import { auth } from "@/lib/firebase";
-import { analysisAdReturnPath, clearAdUnlockPending, markAdUnlockReady, clearOfferwallEntitlement, safeNext, peekAdUnlockPending } from "@/lib/adUnlock";
+import { analysisAdReturnPath, analysisPromoUrl, YOURFIT_AD_PARAM, clearAdUnlockPending, markAdUnlockReady, clearOfferwallEntitlement, safeNext, peekAdUnlockPending } from "@/lib/adUnlock";
 import { readHomeDreamQueue, writeHomeDreamPending } from "@/lib/homeDreamPending";
 import { trackAuth, trackEvent } from "@/lib/analytics";
 import { ensureUserProfileOnSignIn } from "@/lib/auth/ensureUserProfile";
 import { signInWithOptions } from "@/lib/auth/signInWithOptions";
 import { isDreamlyAndroidApp } from "@/lib/auth/isDreamlyAndroidApp";
-import { isLocale } from "@/lib/i18n/config";
+import { DEFAULT_LOCALE, isLocale } from "@/lib/i18n/config";
+import { browserLocale } from "@/lib/i18n/browser-language";
 import { getMessages } from "@/lib/i18n/messages";
 import { localeFromPathname } from "@/lib/i18n/path";
 import type { PaywallKind } from "@/lib/paywall";
 import { analysisAttemptReporter, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { hasNewOfferwallEntitlement, offerwallEntitlement, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "@/lib/offerwallSession";
-import { offerwallVisible } from "@/lib/offerwallVisibility";
+import { analysisOfferwallStalled, offerwallVisible } from "@/lib/offerwallVisibility";
 import { markLoveMatchAdReady } from "@/lib/loveMatchAd";
 import PlansModal from "@/app/components/PlansModal";
 import type { OneTimePurchase } from "@/app/components/OneTimePurchaseButton";
@@ -89,7 +90,8 @@ export default function AdUnlockClient() {
   const [featuredFallbackFinished, setFeaturedFallbackFinished] = useState(false);
   const featuredFallbackChallenge = kind === "featured" && sp.get("ayet") === "1" ? sp.get("challenge") : null;
   const showFeaturedFallback = phase === "unavailable" && user === null && featuredFallbackChallenge && !featuredFallbackFinished;
-  const watchGoogle = phase === "waiting" || phase === "showing" || (phase === "unavailable" && !!featuredFallbackChallenge);
+  const useYourfit = kind === "analysis" && sp.get(YOURFIT_AD_PARAM) === "1";
+  const watchGoogle = !useYourfit && (phase === "waiting" || phase === "showing" || (phase === "unavailable" && !!featuredFallbackChallenge));
   const handleFeaturedFallback = useCallback((outcome: FeaturedFallbackOutcome) => {
     setFeaturedFallbackFinished(true);
     if (outcome === "google-shown") setPhase("showing");
@@ -101,6 +103,7 @@ export default function AdUnlockClient() {
   }, [next, router]);
   const report = useRef<ReturnType<typeof analysisAttemptReporter> | null>(null);
   const reportedPromo = useRef(false);
+  const openingYourfit = useRef(false);
   const phaseRef = useRef(phase);
   phaseRef.current = phase;
   useEffect(() => {
@@ -113,20 +116,20 @@ export default function AdUnlockClient() {
     const leave = () => {
       const saved = recoverOfferwallSession(document.cookie);
       if (saved?.status === "completed") report.current?.("ad_overlay_closed");
-      if (phaseRef.current !== "done") report.current?.("ad_page_left");
+      if (!openingYourfit.current && phaseRef.current !== "done") report.current?.("ad_page_left");
     };
     window.addEventListener("pagehide", leave);
     return () => window.removeEventListener("pagehide", leave);
   }, [kind]);
   // Record a stalled overlay without mistaking elapsed time for ad completion.
   useEffect(() => {
-    if (phase !== "showing") return;
+    if (phase !== "showing" || kind === "analysis") return;
     const timer = setTimeout(() => {
       report.current?.("ad_stalled");
       setAdStalled(true);
     }, 180_000);
     return () => clearTimeout(timer);
-  }, [phase]);
+  }, [kind, phase]);
   useEffect(() => {
     if ((phase !== "granting" && phase !== "checking") || user !== undefined) return;
     const timer = setTimeout(() => {
@@ -145,11 +148,29 @@ export default function AdUnlockClient() {
 
   useEffect(() => {
     // A refresh after the X/grant response resumes access without another ad.
-    if (pending.current?.ready && pending.current.yourfitPromo) {
+    if (pending.current?.ready && (pending.current.yourfitPromo || useYourfit)) {
       setPhase("done");
       router.replace(next);
     }
-  }, [next, router]);
+  }, [next, router, useYourfit]);
+
+  useEffect(() => {
+    if (!useYourfit || pending.current?.ready) return;
+    const session = startOfferwallSession(next, rewardId.current, document.cookie);
+    if (session) rewardId.current = session.rewardId;
+    const recovered = recoverOfferwallSession(document.cookie);
+    if (recovered?.status === "granted") {
+      markAdUnlockReady();
+      setPhase("done");
+      router.replace(recovered.next);
+    } else if (recovered?.status === "completed") {
+      setPhase("granting");
+    } else {
+      // An entitlement arriving after this point cannot schedule a second reward.
+      updateOfferwallSession({ status: "yourfit" });
+      setPhase("checking");
+    }
+  }, [next, router, useYourfit]);
 
   useEffect(() => onAuthStateChanged(auth, (u) => setUser(u)), []);
 
@@ -186,9 +207,23 @@ export default function AdUnlockClient() {
     let seen = phase === "showing";
     let timedOut = phase === "unavailable";
     let overlayClosedAt: number | null = null;
+    let shownAt = Date.now();
+    let interactedAt: number | null = null;
+    const openYourfit = () => {
+      if (openingYourfit.current) return;
+      if (!pending.current) { setPhase("unavailable"); return; }
+      openingYourfit.current = true;
+      // Leave the Google document before playback, so a late overlay can't cover the fallback.
+      window.location.replace(analysisPromoUrl(window.location.pathname + window.location.search));
+    };
+    const markInteraction = (event: MouseEvent) => {
+      if (seen && interactedAt === null && event.target instanceof Element &&
+          event.target.closest('[class*="fc-"], [id^="fc-"]')) interactedAt = Date.now();
+    };
     const appearTimeoutMs = featuredFallbackChallenge ? FEATURED_AYET_APPEAR_TIMEOUT_MS : APPEAR_TIMEOUT_MS;
     const started = Date.now();
     const tick = () => {
+      if (openingYourfit.current) return;
       const cookie = document.cookie;
       const recovered = kind === "analysis" ? recoverOfferwallSession(cookie) : null;
       if (recovered?.status === "granted") {
@@ -205,6 +240,7 @@ export default function AdUnlockClient() {
       if (!seen) {
         if (visible) {
           seen = true;
+          shownAt = Date.now();
           if (kind === "analysis") updateOfferwallSession({ shown: true });
           trackEvent("offerwall_shown", { kind });
           report.current?.("ad_shown");
@@ -213,24 +249,31 @@ export default function AdUnlockClient() {
           timedOut = true;
           trackEvent("offerwall_unavailable", { kind });
           report.current?.("ad_unavailable");
-          setPhase(kind === "analysis" || kind === "translate" || kind === "reading" ? "checking" : "unavailable");
+          if (kind === "analysis") openYourfit();
+          else setPhase(kind === "translate" || kind === "reading" ? "checking" : "unavailable");
         }
         if (!seen) return;
       }
-      // Google owns its start button. A real click supplies browser user
-      // activation for media playback and the fullscreen history entry.
-      // A synthetic .click() cannot provide that activation in Safari.
+      const hasReceipt = kind === "analysis" && hasNewOfferwallEntitlement(cookie, initialEntitlement);
       if (visible) {
         overlayClosedAt = null;
+        if (kind === "analysis" && !hasReceipt && !document.hidden) {
+          const googleFrameFocused = document.activeElement?.closest('iframe[class*="fc-"], iframe[id^="fc-"], [class*="fc-"] iframe, [id^="fc-"] iframe');
+          if (googleFrameFocused || document.fullscreenElement) interactedAt ??= Date.now();
+          if (analysisOfferwallStalled(Date.now(), shownAt, interactedAt)) {
+            report.current?.("ad_stalled");
+            openYourfit();
+          }
+        }
         return;
       }
-      if (kind === "analysis" && !hasNewOfferwallEntitlement(cookie, initialEntitlement)) {
+      if (kind === "analysis" && !hasReceipt) {
         // The choice can close before the player opens or the entitlement
         // arrives. Allow that transition without granting on close alone.
         overlayClosedAt ??= Date.now();
         if (Date.now() - overlayClosedAt >= ENTITLEMENT_WAIT_MS) {
           report.current?.("ad_reward_failed");
-          setPhase("checking");
+          openYourfit();
         }
         return;
       }
@@ -245,10 +288,12 @@ export default function AdUnlockClient() {
     // the source page as it removes the overlay, before another frame runs.
     const observer = new MutationObserver(tick);
     observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "hidden"] });
+    if (kind === "analysis") document.addEventListener("click", markInteraction, true);
     tick();
     const id = setInterval(tick, POLL_MS);
     return () => {
       observer.disconnect();
+      document.removeEventListener("click", markInteraction, true);
       clearInterval(id);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -475,10 +520,13 @@ export default function AdUnlockClient() {
             : m.waiting;
 
   if (phase === "house-ad" && kind === "analysis" && user !== undefined) {
-    const promo = { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: locale, format: "video" };
-    return <AnalysisPromoVideo user={user} sessionId={rewardId.current} attemptId={pendingAnalysisAttemptId()}
-      close={yourfitPromoCopy[locale].close} watch={t.plansModal.watchAd}
-      error={japanese ? japaneseAdCopy.failed : t.plansModal.adFailed} waiting={m.waiting}
+    const promoLocale = browserLocale(navigator.languages?.length ? navigator.languages : [navigator.language]) ?? DEFAULT_LOCALE;
+    const promoMessages = getMessages(promoLocale);
+    const promo = { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" };
+    return <AnalysisPromoVideo user={user} sessionId={rewardId.current} attemptId={pendingAnalysisAttemptId()} locale={promoLocale}
+      close={yourfitPromoCopy[promoLocale].close} watch={promoMessages.plansModal.watchAd}
+      error={promoLocale === "ja" ? japaneseAdCopy.failed : promoMessages.plansModal.adFailed}
+      waiting={promoLocale === "ja" ? japaneseAdCopy.waiting : promoMessages.adUnlock.waiting}
       onPlay={() => {
         if (reportedPromo.current) return;
         reportedPromo.current = true;
