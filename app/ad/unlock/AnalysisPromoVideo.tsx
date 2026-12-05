@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { User } from "firebase/auth";
 import { X } from "lucide-react";
 import { LOCALE_META, type Locale } from "@/lib/i18n/config";
-import { ANALYSIS_PROMO_VIDEO, YOURFIT_CLOSE_LEAD_MS } from "@/lib/analysisPromo";
+import { analysisPromoVideo, YOURFIT_CLOSE_LEAD_MS } from "@/lib/analysisPromo";
 
 type Phase = "ready" | "loading" | "playing" | "confirming";
 
@@ -107,18 +107,14 @@ export default function AnalysisPromoVideo({
 
   return (
     <main lang={locale} dir={LOCALE_META[locale].dir} className="fixed inset-0 z-50 overflow-hidden bg-black text-white">
-      <video ref={video} src={ANALYSIS_PROMO_VIDEO} aria-label="YourFit" muted playsInline
+      <video ref={video} src={analysisPromoVideo(locale)} aria-label="YourFit" muted playsInline
         disablePictureInPicture disableRemotePlayback preload="metadata"
         className="absolute inset-0 size-full object-contain"
         onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); onPlay(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
         onEnded={() => setCloseAvailable(true)}
         onError={() => { setFailed(true); setPhase("ready"); }}
-      >
-        {locale === "en" ? null : (
-          <track default kind="subtitles" src={`/yourfit-captions/${locale}.vtt`} srcLang={locale} label={LOCALE_META[locale].nativeLabel} />
-        )}
-      </video>
+      />
       {closeAvailable ? (
         <button type="button" aria-label={close} disabled={phase === "confirming"}
           className="absolute z-10 grid size-12 place-items-center rounded-full bg-black/75 text-white [inset-inline-end:max(1rem,env(safe-area-inset-right),env(safe-area-inset-left))] [inset-block-start:max(1rem,env(safe-area-inset-top))]"

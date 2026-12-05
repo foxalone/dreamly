@@ -20,6 +20,13 @@ const nextConfig: NextConfig = {
   // Allows CI/sandbox builds to write to an alternate dist dir (defaults to .next).
   distDir: process.env.NEXT_DIST_DIR || ".next",
 
+  async headers() {
+    return [{
+      source: "/promos/yourfit/v1/:file",
+      headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+    }];
+  },
+
   async rewrites() {
     // IndexNow key verification: serve /{INDEXNOW_KEY}.txt from the env var (see app/api/indexnow/key).
     // Same validation as INDEXNOW_KEY_PATTERN in lib/indexnow.ts; kept inline so the config stays dependency-free.
