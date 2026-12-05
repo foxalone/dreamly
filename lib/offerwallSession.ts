@@ -88,5 +88,13 @@ export function hasUnconfirmedOfferwallReturn(text: string, cookie: string): boo
 
 /** Retry a selected dream with YourFit if the previous Google overlay never confirmed access. */
 export function offerwallRetryUrl(url: string, dreamText: string | undefined, cookie: string): string {
-  return dreamText && hasUnconfirmedOfferwallReturn(dreamText, cookie) ? analysisPromoUrl(url) : url;
+  if (!dreamText) return url;
+  const session = recoverOfferwallSession(cookie);
+  if (session?.dreamText !== dreamText) return url;
+  if (session.status === "yourfit") {
+    // An explicit retry after the fallback is a fresh Google attempt.
+    try { sessionStorage.removeItem(KEY); } catch { /* Storage is optional. */ }
+    return url;
+  }
+  return session.status === "watching" && session.shown ? analysisPromoUrl(url) : url;
 }

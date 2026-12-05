@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { ANALYSIS_PROMO_WATCH_MS } from "@/lib/analysisPromo";
 import { validRewardId } from "@/lib/rewardedReceipt";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
+import { WEB_ANALYSIS_VIDEO_RECEIPT, webAnalysisVideoShown } from "../_lib/accountHouseAd";
 import { ANDROID_AD_REDEMPTION_MS } from "../_lib/androidReward";
 import { markYourfitAttemptEligible, recordAttemptAccess } from "../_lib/analysisAttempts";
 import { guestAdReward, newGuestId, readClientIp, readGuestId, setGuestCookie } from "../_lib/guestQuota";
@@ -31,7 +32,9 @@ export async function POST(request: Request) {
     if (auth && "error" in auth) return auth.error;
     const uid = auth?.uid ?? null;
     const existingGuest = readGuestId(request);
-    const guestId = uid ? null : existingGuest ?? (platform === "web" && action === "start" ? newGuestId() : null);
+    const webStart = platform === "web" && action === "start";
+    const browserGuest = existingGuest ?? (webStart ? newGuestId() : null);
+    const guestId = uid ? null : browserGuest;
     if (!uid && !guestId) return reply({ code: "AD_REQUIRED" }, 402);
 
     const db = adminDb();
@@ -39,7 +42,20 @@ export async function POST(request: Request) {
     const state = await db.runTransaction(async (tx) => {
       const session = (await tx.get(ref)).data();
       const now = Date.now();
-      if (!session && platform === "web" && action === "start") {
+      if (!session && webStart) {
+        const guestRef = db.collection("guestQuickSymbol").doc(browserGuest!);
+        const grants = uid ? db.collection("users").doc(uid).collection("houseAdGrants") : null;
+        const receiptRef = grants?.doc(WEB_ANALYSIS_VIDEO_RECEIPT);
+        const [guest, receipt, legacy] = await Promise.all([
+          tx.get(guestRef), receiptRef && tx.get(receiptRef), grants && tx.get(grants.doc("analysis")),
+        ]);
+        const browserSawVideo = webAnalysisVideoShown(guest.data());
+        const accountSawVideo = !!receipt?.exists || legacy?.data()?.source === "yourfit";
+        // Reserve the only viewing before the client loads the video.
+        if (!browserSawVideo) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
+        if (receiptRef && !receipt?.exists) tx.create(receiptRef, { shownAtMs: now });
+        if (browserSawVideo || accountSawVideo) return "used";
+
         tx.create(ref, {
           platform, uid, guestId, state: WEB_PROMO_STATE,
           promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS, adDeadlineMs: now + WEB_SESSION_MS,
@@ -55,7 +71,9 @@ export async function POST(request: Request) {
       } else if (session.state !== WEB_PROMO_STATE) {
         return "denied";
       }
-      if (typeof session.adDeadlineMs !== "number" || now >= session.adDeadlineMs) return "denied";
+      if (typeof session.adDeadlineMs !== "number" || now >= session.adDeadlineMs) return webStart ? "used" : "denied";
+      if (platform === "web" && session.promoGrantBooked) return "booked";
+      if (webStart) return "used";
       if (action === "start") {
         if (typeof session.promoReadyAtMs !== "number") {
           tx.update(ref, { promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS });
@@ -70,6 +88,10 @@ export async function POST(request: Request) {
       return "granted";
     });
     if (state === "denied") return reply({ code: "AD_UNAVAILABLE" }, 403);
+    if (state === "used") {
+      const response = reply({ code: "YOURFIT_ALREADY_SHOWN" }, 403);
+      return browserGuest && !existingGuest ? setGuestCookie(response, browserGuest) : response;
+    }
     if (state === "early") return reply({ code: "AD_CONFIRMATION_PENDING" }, 409);
     if (platform === "web" && state === "playing") {
       await markYourfitAttemptEligible(body.attemptId, uid, guestId);
@@ -83,10 +105,11 @@ export async function POST(request: Request) {
       } else {
         await guestAdReward(guestId!, readClientIp(request), true, rewardId, db);
       }
+      await ref.update({ promoGrantBooked: true });
       await recordAttemptAccess(body.attemptId, uid, guestId);
     }
-    const response = reply({ state });
-    return guestId && !existingGuest ? setGuestCookie(response, guestId) : response;
+    const response = reply({ state: state === "booked" ? "granted" : state });
+    return browserGuest && !existingGuest ? setGuestCookie(response, browserGuest) : response;
   } catch {
     return reply({ code: "AD_REWARD_FAILED" }, 503);
   }

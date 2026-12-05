@@ -14,11 +14,11 @@ function canClose(video: HTMLVideoElement) {
 }
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, locale, close, watch, error, waiting, onPlay, onEarned,
+  user, sessionId, attemptId, locale, close, watch, error, waiting, onPlay, onEarned, onAlreadyShown,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
   locale: Locale; close: string; watch: string; error: string; waiting: string;
-  onPlay: () => void; onEarned: () => void;
+  onPlay: () => void; onEarned: () => void; onAlreadyShown: () => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
   const started = useRef(false);
@@ -47,8 +47,19 @@ export default function AnalysisPromoVideo({
     try {
       if (!started.current) {
         const response = await requestReward("start");
-        if (!response.ok) throw new Error("PROMO_UNAVAILABLE");
+        const result = await response.json();
+        if (video.current !== element) return;
+        if (result.code === "YOURFIT_ALREADY_SHOWN") {
+          onAlreadyShown();
+          return;
+        }
+        if (response.ok && result.state === "granted") {
+          onEarned();
+          return;
+        }
+        if (!response.ok || result.state !== "playing") throw new Error("PROMO_UNAVAILABLE");
         started.current = true;
+        element.src = analysisPromoVideo(locale);
       }
       if (document.hidden || video.current !== element) return;
       if (element.error) element.load();
@@ -61,7 +72,7 @@ export default function AnalysisPromoVideo({
     } finally {
       pending.current = false;
     }
-  }, [requestReward]);
+  }, [locale, onAlreadyShown, onEarned, requestReward]);
 
   useEffect(() => {
     const onVisibility = () => {
@@ -107,7 +118,7 @@ export default function AnalysisPromoVideo({
 
   return (
     <main lang={locale} dir={LOCALE_META[locale].dir} className="fixed inset-0 z-50 overflow-hidden bg-black text-white">
-      <video ref={video} src={analysisPromoVideo(locale)} aria-label="YourFit" muted playsInline
+      <video ref={video} aria-label="YourFit" muted playsInline
         disablePictureInPicture disableRemotePlayback preload="metadata"
         className="absolute inset-0 size-full object-contain"
         onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); onPlay(); }}

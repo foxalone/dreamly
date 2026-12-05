@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { deleteApp, initializeApp } from "firebase-admin/app";
-import { FieldValue, getFirestore } from "firebase-admin/firestore";
+import { DocumentReference, FieldValue, getFirestore } from "firebase-admin/firestore";
+import { getAuth } from "firebase-admin/auth";
+import { inheritGuestHouseAds } from "../app/api/dreams/_lib/accountHouseAd";
 import { POST } from "../app/api/dreams/analysis-promo/route";
 import { consumeGuestAsk } from "../app/api/dreams/_lib/guestQuota";
 import { ANALYSIS_PROMO_WATCH_MS } from "./analysisPromo";
@@ -25,6 +27,10 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
     }
     docs.set(ref.path, value);
   };
+  t.mock.method(DocumentReference.prototype, "update", async function (this: Ref, data: Data) {
+    save(this, data);
+  });
+  t.mock.method(getAuth(app), "verifyIdToken", async (token: string) => ({ uid: token }));
   let tail = Promise.resolve();
   t.mock.method(db, "runTransaction", <T>(work: (tx: unknown) => Promise<T>) => {
     const result = tail.then(() => work({
@@ -43,17 +49,24 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   t.after(async () => { t.mock.restoreAll(); await deleteApp(app); });
 
   const web = "e48f1078-7c52-410a-8b90-0ac82f42e90a";
+  const repeat = "7ef970a8-07b3-41bb-ad1d-f3bc6bcfe05e";
   const android = "b80c84ba-d52e-41cb-a63f-e3e714349a12";
   const guest = "61e8bfbc-c56d-4fc0-9cd8-69f2b8a04a02";
   const other = "5ae082db-9d07-48e8-bbb2-7156d095e111";
   const ip = "192.0.2.100";
-  const post = (sessionId: string, action: string, platform = "web", viewer = guest) => POST(new Request("http://localhost/api/dreams/analysis-promo", {
+  const post = (sessionId: string, action: string, platform = "web", viewer = guest, idToken?: string) => POST(new Request("http://localhost/api/dreams/analysis-promo", {
     method: "POST", headers: { cookie: `dreamly_guest=${viewer}`, "x-forwarded-for": ip, "content-type": "application/json" },
-    body: JSON.stringify({ platform, sessionId, action }),
+    body: JSON.stringify({ platform, sessionId, action, idToken }),
   }));
 
   assert.equal((await post(web, "complete")).status, 403);
-  assert.deepEqual(await (await post(web, "start")).json(), { state: "playing" });
+  const [first, second] = await Promise.all([post(web, "start"), post(repeat, "start")]);
+  assert.deepEqual(await first.json(), { state: "playing" });
+  assert.equal(second.status, 403);
+  assert.deepEqual(await second.json(), { code: "YOURFIT_ALREADY_SHOWN" });
+  assert.deepEqual(await (await post(web, "start")).json(), { code: "YOURFIT_ALREADY_SHOWN" });
+  assert.ok(!docs.has(`androidAnalysisRewards/${repeat}`));
+  assert.deepEqual(await (await post(repeat, "start", "web", other)).json(), { state: "playing" });
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "first_ad" });
   t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 1);
   assert.equal((await post(web, "complete")).status, 409);
@@ -62,6 +75,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.equal((await post(web, "complete", "android")).status, 403);
   assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
   assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(web, "start")).json(), { state: "granted" });
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 1);
   assert.ok((await consumeGuestAsk(guest, ip)).ok);
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "ip_limit" });
@@ -84,4 +98,16 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
 
   t.mock.timers.tick(11 * 60_000);
   assert.equal((await post(web, "complete")).status, 403);
+  docs.delete(`androidAnalysisRewards/${web}`);
+  assert.deepEqual(await (await post(web, "start")).json(), { code: "YOURFIT_ALREADY_SHOWN" });
+
+  const account = "yourfit-test-account";
+  const newBrowser = "ddbf84d0-fa11-4d6e-b19f-8a16772a41a6";
+  await inheritGuestHouseAds(account, guest, db);
+  assert.deepEqual(await (await post(web, "start", "web", newBrowser, account)).json(), { code: "YOURFIT_ALREADY_SHOWN" });
+  assert.deepEqual(await (await post(web, "start", "web", newBrowser)).json(), { code: "YOURFIT_ALREADY_SHOWN" });
+
+  const legacy = "24307ed8-64dd-4b94-81c3-f756580b50e4";
+  docs.set(`guestQuickSymbol/${legacy}`, { yourfitAnalysisAccount: { source: "account", sharedDreamId: "legacy-dream" } });
+  assert.deepEqual(await (await post(web, "start", "web", legacy)).json(), { code: "YOURFIT_ALREADY_SHOWN" });
 });

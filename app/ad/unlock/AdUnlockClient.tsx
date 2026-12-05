@@ -29,9 +29,10 @@ import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
 import { isJaDreamFormPath } from "@/lib/jaPilotPaths";
 import { yourfitPromoCopy } from "@/lib/i18n/yourfitPromo";
 import AnalysisPromoVideo from "./AnalysisPromoVideo";
+import DreamlyInstallDialog from "./DreamlyInstallDialog";
 import FeaturedAyetFallback, { type FeaturedFallbackOutcome } from "./FeaturedAyetFallback";
 
-type Phase = "waiting" | "showing" | "checking" | "house-ad" | "granting" | "done" | "unavailable" | "failed";
+type Phase = "waiting" | "showing" | "checking" | "house-ad" | "install-app" | "granting" | "done" | "unavailable" | "failed";
 
 // How long Google gets to render the Offerwall before we give up.
 const APPEAR_TIMEOUT_MS = 12_000;
@@ -519,10 +520,30 @@ export default function AdUnlockClient() {
             ? adStalled ? m.stalled : m.watching
             : m.waiting;
 
+  const promoLocale = typeof navigator === "undefined"
+    ? DEFAULT_LOCALE
+    : browserLocale(navigator.languages?.length ? navigator.languages : [navigator.language]) ?? DEFAULT_LOCALE;
+  const handlePromoEarned = useCallback(() => {
+    if (reportedPromo.current) {
+      trackEvent("yourfit_promo_completed", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
+    }
+    markAdUnlockReady("analysis", true);
+    setPhase("done");
+    report.current?.("ad_resume_started");
+    router.replace(next);
+  }, [next, promoLocale, router, user]);
+  const handlePromoAlreadyShown = useCallback(() => setPhase("install-app"), []);
+
+  if (phase === "install-app") {
+    return <DreamlyInstallDialog locale={locale} onClose={() => {
+      report.current?.("back");
+      clearAdUnlockPending("analysis");
+      router.replace(back);
+    }} />;
+  }
+
   if (phase === "house-ad" && kind === "analysis" && user !== undefined) {
-    const promoLocale = browserLocale(navigator.languages?.length ? navigator.languages : [navigator.language]) ?? DEFAULT_LOCALE;
     const promoMessages = getMessages(promoLocale);
-    const promo = { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" };
     return <AnalysisPromoVideo user={user} sessionId={rewardId.current} attemptId={pendingAnalysisAttemptId()} locale={promoLocale}
       close={yourfitPromoCopy[promoLocale].close} watch={promoMessages.plansModal.watchAd}
       error={promoLocale === "ja" ? japaneseAdCopy.failed : promoMessages.plansModal.adFailed}
@@ -531,15 +552,10 @@ export default function AdUnlockClient() {
         if (reportedPromo.current) return;
         reportedPromo.current = true;
         report.current?.("yourfit_promo_impression");
-        trackEvent("yourfit_promo_impression", promo);
+        trackEvent("yourfit_promo_impression", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
       }}
-      onEarned={() => {
-        trackEvent("yourfit_promo_completed", promo);
-        markAdUnlockReady("analysis", true);
-        setPhase("done");
-        report.current?.("ad_resume_started");
-        router.replace(next);
-      }} />;
+      onEarned={handlePromoEarned}
+      onAlreadyShown={handlePromoAlreadyShown} />;
   }
 
   if (phase === "house-ad" && (kind === "translate" || kind === "reading")) {

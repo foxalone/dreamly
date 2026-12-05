@@ -85,6 +85,13 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       assert.equal(hasUnconfirmedOfferwallReturn("Dream in the YourFit player", ""), true);
       assert.equal(takeAdUnlockPending("analysis", "Dream in the YourFit player", returnTo), null);
 
+      assert.equal(offerwallRetryUrl(url, "Dream in the YourFit player", "FCOEC=late-entitlement"), url);
+      assert.equal(recoverOfferwallSession("FCOEC=late-entitlement"), null);
+      const retry = startOfferwallSession(next, "google-retry", "FCOEC=late-entitlement");
+      assert.equal(retry?.rewardId, "google-retry");
+      assert.equal(retry?.status, "watching");
+      assert.equal(retry?.initialEntitlement, "late-entitlement");
+
       // Unavailable/cancelled flows clear the pending action and cannot revive.
       setAdUnlockPending({ kind: "analysis", dreamText: "Another dream" });
       startOfferwallSession(next, "cancelled-receipt", "");

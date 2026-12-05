@@ -1,5 +1,9 @@
 # Dreamly project memory
 
+## Web dream analysis ads — 2026-12-05
+
+Google is the primary provider. If Google cannot show or confirm an ad, Dreamly may show the YourFit video once per account or anonymous browser identity. Use the browser language, with English as the default. On a later Google failure, offer the Dreamly app through Apple App Store, Google Play, Amazon Appstore and Huawei AppGallery.
+
 ## Google Analytics baseline — saved at the user's request on 2026-10-22
 
 Source: GA4 property `525457490`, account `173067481`.

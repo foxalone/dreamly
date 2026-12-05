@@ -90,6 +90,13 @@ export async function recoverAccountHouseAnalysis(uid: string, target: HouseAnal
 }
 
 
+export const WEB_ANALYSIS_VIDEO_RECEIPT = "webAnalysisVideo";
+
+export function webAnalysisVideoShown(guest: DocumentData | undefined): boolean {
+  return typeof guest?.webYourfitAnalysisShownAtMs === "number" ||
+    (guest?.yourfitAnalysisAccount?.source === "account" && typeof guest.yourfitAnalysisAccount.sharedDreamId === "string");
+}
+
 /** Carry used trials across sign-in, and prevent logout from granting a new trial. */
 export async function inheritGuestHouseAds(uid: string, guestId: string, database?: Firestore) {
   const db = database ?? adminDb();
@@ -98,8 +105,17 @@ export async function inheritGuestHouseAds(uid: string, guestId: string, databas
   const fields = ["yourfitAnalysisAccount", "yourfitTranslation", "yourfitReading"] as const;
   await db.runTransaction(async tx => {
     const guest = (await tx.get(guestRef)).data() ?? {};
-    const refs = kinds.map(kind => db.collection("users").doc(uid).collection("houseAdGrants").doc(kind));
-    const receipts = await Promise.all(refs.map(ref => tx.get(ref)));
+    const grants = db.collection("users").doc(uid).collection("houseAdGrants");
+    const refs = kinds.map(kind => grants.doc(kind));
+    const videoRef = grants.doc(WEB_ANALYSIS_VIDEO_RECEIPT);
+    const [receipts, video] = await Promise.all([Promise.all(refs.map(ref => tx.get(ref))), tx.get(videoRef)]);
+    const guestSawVideo = webAnalysisVideoShown(guest);
+    const accountSawVideo = video.exists || receipts[0].data()?.source === "yourfit";
+    if (guestSawVideo || accountSawVideo) {
+      const now = Date.now();
+      if (!video.exists) tx.create(videoRef, { shownAtMs: now });
+      if (!guestSawVideo) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
+    }
     kinds.forEach((kind, index) => {
       const usedByGuest = guest[fields[index]] || (kind === "analysis" && (guest.firstAnalysisNoAd === true || Number(guest.used ?? 0) > 0));
       if (usedByGuest && !receipts[index].exists) tx.set(refs[index], { blocked: true, source: "guest", atMs: Date.now() });
