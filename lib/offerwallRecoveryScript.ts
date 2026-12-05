@@ -1,4 +1,4 @@
-import { AD_UNLOCK_PATH, YOURFIT_AD_PARAM } from "./adUnlock";
+import { AD_FALLBACK_PARAM, AD_UNLOCK_PATH, YOURFIT_AD_PARAM } from "./adUnlock";
 
 /** Runs before AdSense to prevent a second Offerwall during recovery or YourFit.
  * Uses Google's documented message-type suppression; consent remains enabled.
@@ -6,7 +6,8 @@ import { AD_UNLOCK_PATH, YOURFIT_AD_PARAM } from "./adUnlock";
 export const OFFERWALL_RECOVERY_SCRIPT = `(() => {
   if (location.pathname !== ${JSON.stringify(AD_UNLOCK_PATH)}) return;
   const params = new URLSearchParams(location.search);
-  let recover = params.get("kind") === "analysis" && params.get(${JSON.stringify(YOURFIT_AD_PARAM)}) === "1";
+  let recover = params.get(${JSON.stringify(AD_FALLBACK_PARAM)}) === "1" ||
+    (params.get("kind") === "analysis" && params.get(${JSON.stringify(YOURFIT_AD_PARAM)}) === "1");
   try {
     const pending = JSON.parse(sessionStorage.getItem("dreamly.adUnlock") || "null");
     const session = JSON.parse(sessionStorage.getItem("dreamly.offerwallSession") || "null");

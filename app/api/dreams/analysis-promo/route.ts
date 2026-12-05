@@ -51,6 +51,18 @@ export async function POST(request: Request) {
         ]);
         const browserSawVideo = webAnalysisVideoShown(guest.data());
         const accountSawVideo = !!receipt?.exists || legacy?.data()?.source === "yourfit";
+        if (!browserSawVideo && !accountSawVideo) {
+          if (Number(guest.data()?.used ?? 0) > 0 || guest.data()?.firstAnalysisNoAd === true || legacy?.data()?.blocked === true) {
+            return "analyzed";
+          }
+          if (uid) {
+            const attempts = db.collection("analysis_attempts").where("uid", "==", uid).where("status", "==", "succeeded").select().limit(1);
+            if (!(await tx.get(attempts)).empty) return "analyzed";
+            // Older journal readings predate the analysis-attempt log.
+            const dreams = db.collection("users").doc(uid).collection("dreams").where("analysisAtMs", ">", 0).select().limit(1);
+            if (!(await tx.get(dreams)).empty) return "analyzed";
+          }
+        }
         // Reserve the only viewing before the client loads the video.
         if (!browserSawVideo) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
         if (receiptRef && !receipt?.exists) tx.create(receiptRef, { shownAtMs: now });
@@ -88,8 +100,8 @@ export async function POST(request: Request) {
       return "granted";
     });
     if (state === "denied") return reply({ code: "AD_UNAVAILABLE" }, 403);
-    if (state === "used") {
-      const response = reply({ code: "YOURFIT_ALREADY_SHOWN" }, 403);
+    if (state === "used" || state === "analyzed") {
+      const response = reply({ code: state === "used" ? "YOURFIT_ALREADY_SHOWN" : "ANALYSIS_ALREADY_USED" }, 403);
       return browserGuest && !existingGuest ? setGuestCookie(response, browserGuest) : response;
     }
     if (state === "early") return reply({ code: "AD_CONFIRMATION_PENDING" }, 409);

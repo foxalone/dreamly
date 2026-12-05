@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { auth } from "@/lib/firebase";
 import { useLocale } from "@/lib/i18n/LocaleProvider";
-import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
+import { actionPurchaseCopy, analysisPurchaseCopy } from "@/lib/i18n/action-purchase";
 import type { ActionKind } from "@/lib/paypal/actionPurchase";
 import { trackEvent } from "@/lib/analytics";
 
@@ -24,6 +24,7 @@ export type OneTimePurchase = {
 export default function OneTimePurchaseButton({ purchase, className = "" }: { purchase: OneTimePurchase; className?: string }) {
   const locale = useLocale();
   const copy = actionPurchaseCopy[locale];
+  const card = purchase.kind === "analysis" ? analysisPurchaseCopy[locale] : copy;
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(false);
 
@@ -52,8 +53,8 @@ export default function OneTimePurchaseButton({ purchase, className = "" }: { pu
   return (
     <div className={className}>
       <button type="button" disabled={busy} onClick={() => void buy()} className="flex h-full w-full flex-col rounded-2xl border border-violet-400/50 bg-violet-500/10 p-4 text-start transition hover:border-violet-300 hover:bg-violet-500/15 disabled:opacity-60">
-        <span className="flex w-full items-baseline justify-between gap-2"><span className="text-base font-semibold text-[var(--text)]">{copy.title}</span><span className="text-lg font-semibold text-[var(--text)]">$0.99</span></span>
-        <span className="mb-4 mt-1 text-sm text-[var(--muted)]">{copy.description}</span>
+        <span className="flex w-full items-baseline justify-between gap-2"><span className="text-base font-semibold text-[var(--text)]">{card.title}</span><span className="text-lg font-semibold text-[var(--text)]">$0.99</span></span>
+        <span className="mb-4 mt-1 text-sm text-[var(--muted)]">{card.description}</span>
         <span className="dream-primary-btn mt-auto w-full text-center text-sm">{busy ? copy.starting : copy.buy}</span>
       </button>
       {error ? <p role="alert" className="mt-2 text-xs text-red-500">{copy.failed}</p> : null}

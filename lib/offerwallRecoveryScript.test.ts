@@ -28,5 +28,7 @@ test("completed receipt recovery suppresses only another Offerwall before AdSens
   assert.deepEqual(run(pending, session, "/ad/unlock", "", "?kind=analysis&yourfit=1"), [[false, [3]]]);
   assert.deepEqual(run(pending, null, "/ad/unlock", "", "?kind=analysis&yourfit=1"), [[false, [3]]]);
   assert.deepEqual(run(pending, null, "/ad/unlock", "", "?kind=reading&yourfit=1"), []);
+  assert.deepEqual(run(null, null, "/ad/unlock", "", "?kind=translate&fallback=1"), [[false, [3]]]);
+  assert.deepEqual(run(null, null, "/ad/unlock", "", "?kind=translate"), []);
   assert.deepEqual(run(pending, null, "/app/dreams", "", "?kind=analysis&yourfit=1"), []);
 });

@@ -1,14 +1,15 @@
 import { grantAccountHouseAd, inheritGuestHouseAds, consumeAccountHouseAnalysis, finishAccountHouseAnalysis, recoverAccountHouseAnalysis } from "../app/api/dreams/_lib/accountHouseAd";
 import { grantGuestHouseAd } from "../app/api/dreams/_lib/guestHouseAd";
+import { randomUUID } from "node:crypto";
 import { consumeGuestTranslation, hashIp } from "../app/api/dreams/_lib/guestQuota";
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { Firestore } from "firebase-admin/firestore";
-import { grantAdReward } from "../app/api/dreams/_lib/subscription";
-import { guestAdReward } from "../app/api/dreams/_lib/guestQuota";
+import { grantAdReward, grantReadingReward } from "../app/api/dreams/_lib/subscription";
+import { guestAdReward, guestReadingAd } from "../app/api/dreams/_lib/guestQuota";
 import { consumeTranslationAccess } from "../app/api/dreams/_lib/translationQuota";
 import { validRewardId } from "./rewardedReceipt";
-import { matchingTranslationAdGrant, translationAdTarget } from "./translationAdGrant";
+import { matchingTranslationAdGrant, translationAdResource, translationAdTarget } from "./translationAdGrant";
 
 const id = "dc408274-a6fd-41ba-911d-d467bf668f42";
 function fixture(failCommit = false) {
@@ -63,6 +64,36 @@ test("translation pass requires the exact dream and language and expires", () =>
   assert.equal(matchingTranslationAdGrant({ ...target, expiresAtMs: 101 }, target, 100), true);
   assert.equal(matchingTranslationAdGrant({ ...target, expiresAtMs: 100 }, target, 100), false);
   assert.equal(matchingTranslationAdGrant({ ...target, expiresAtMs: 101 }, { sharedDreamId: "dream-b", targetLang: "ru" }, 100), false);
+  assert.deepEqual(translationAdResource("comment:dream-a:comment-b"), { dreamId: "dream-a", commentId: "comment-b" });
+  assert.deepEqual(translationAdResource("analysis:dream-a"), { dreamId: "dream-a" });
+  assert.equal(translationAdResource("__adGrant"), null);
+  assert.equal(translationAdResource("comment:dream-a:../comment-b"), null);
+});
+
+test("eleven consecutive Offerwall rewards keep each translated and read target open beyond the old limits", async () => {
+  const { db, docs } = fixture();
+  const rewards = Array.from({ length: 11 }, (_, n) => ({ receipt: randomUUID(), dream: `dream-${n}`, readReceipt: randomUUID() }));
+  for (const { receipt, dream, readReceipt } of rewards) {
+    const target = { sharedDreamId: dream, targetLang: "ru" };
+    assert.equal(await grantAdReward("alice", "translate", receipt, db, target, "offerwall").then(r => "credits" in r && r.credits), 1);
+    assert.equal((await guestAdReward("guest", "test-ip", true, receipt, db, "translate", target, "offerwall")).credits, 1);
+    assert.equal(await grantReadingReward("alice", readReceipt, dream, db, "offerwall").then(r => "credits" in r && r.credits), 1);
+    assert.equal((await guestReadingAd("guest", "test-ip", true, readReceipt, dream, db, "offerwall")).credits, 1);
+    assert.equal(await grantAdReward("alice", "save", randomUUID(), db, undefined, "offerwall").then(r => "credits" in r && r.credits), Number(dream.slice(6)) + 1);
+  }
+  for (const owner of ["users/alice", "guestQuickSymbol/guest"]) {
+    for (const { dream } of rewards) {
+      assert.deepEqual(Object.keys(docs.get(`${owner}/translationUnlocks/${dream}`)?.langs as object), ["ru"]);
+      assert.ok(docs.has(`${owner}/readingUnlocks/${dream}`));
+    }
+    assert.equal(docs.has(`${owner}/readingUnlocks/__adGrant`), false);
+    assert.equal(docs.has(`${owner}/translationUnlocks/__adGrant`), false);
+  }
+  assert.ok("error" in await grantAdReward("alice", "translate", randomUUID(), db, { sharedDreamId: "native", targetLang: "ru" }));
+  const { receipt, dream } = rewards[0];
+  const replay = await grantAdReward("alice", "translate", receipt, db, { sharedDreamId: dream, targetLang: "ru" }, "offerwall");
+  assert.ok("credits" in replay && replay.credits === 1);
+  await assert.rejects(guestReadingAd("guest", "test-ip", true, receipt, dream, db, "offerwall"), /REWARD_TARGET_MISMATCH/);
 });
 
 test("concurrent duplicate signed-in grants credit once; replay returns current balance", async () => {

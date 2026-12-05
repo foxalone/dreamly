@@ -126,6 +126,7 @@ export default function LoveCompatibilityView({ locale, today }: { locale: Local
   const [accessOpen, setAccessOpen] = useState(false);
   const [pendingInput, setPendingInput] = useState<LoveMatchInput | null>(null);
   const [unlockBusy, setUnlockBusy] = useState(false);
+  const openingAd = useRef(false);
   const [purchaseOptions, setPurchaseOptions] = useState(false);
   const [saveBusy, setSaveBusy] = useState(false);
   const [localSaved, setLocalSaved] = useState(false);
@@ -161,6 +162,24 @@ export default function LoveCompatibilityView({ locale, today }: { locale: Local
     setSaved(same && stored?.accountSaved === true);
   }, [submission, userUid]);
 
+  const watchAd = useCallback(async (input: LoveMatchInput) => {
+    if (openingAd.current) return;
+    openingAd.current = true;
+    setUnlockBusy(true);
+    const stopOpeningAd = () => { openingAd.current = false; setUnlockBusy(false); };
+    try {
+      const response = await fetch("/api/love-compatibility/ad", {
+        method: "POST", headers: { "Content-Type": "application/json", "x-love-match-request": "1" },
+        body: JSON.stringify({ action: "start" }),
+      });
+      if (!response.ok) throw new Error("Ad unavailable");
+      const { challenge } = await response.json() as { challenge: string };
+      if (!saveLoveMatchPending(input, challenge)) throw new Error("Could not preserve form");
+      const params = new URLSearchParams({ kind: "love-match", challenge, next: window.location.pathname, locale });
+      navigateToAd(`/ad/unlock?${params}`, stopOpeningAd);
+    } catch { setError(copy.adUnavailable); setAccessOpen(true); setPurchaseOptions(true); stopOpeningAd(); }
+  }, [copy.adUnavailable, locale]);
+
   const runMatch = useCallback(async (input: LoveMatchInput, adChallenge?: string, purchaseOrderId?: string) => {
     const started = Date.now();
     const holdMs = cachedMatchHoldMs();
@@ -180,7 +199,7 @@ export default function LoveCompatibilityView({ locale, today }: { locale: Local
         if (adChallenge || purchaseOrderId) clearLoveMatchPending();
         if (purchaseOrderId) clearLoveMatchPurchaseOrder();
         setPendingInput(input);
-        setAccessOpen(true);
+        await watchAd(input);
         return;
       }
       if (!response.ok) {
@@ -204,7 +223,7 @@ export default function LoveCompatibilityView({ locale, today }: { locale: Local
       if (purchaseOrderId) clearLoveMatchPurchaseOrder();
     } catch { setError(copy.aiError); }
     finally { setLoading(false); }
-  }, [copy]);
+  }, [copy, watchAd]);
 
   useEffect(() => {
     const pending = peekLoveMatchPending();
@@ -252,22 +271,6 @@ export default function LoveCompatibilityView({ locale, today }: { locale: Local
     const retryPurchase = pending?.ready && pending.purchaseOrderId
       ? pending.purchaseOrderId : peekLoveMatchPurchaseOrder() ?? undefined;
     await runMatch(input, retryChallenge, retryPurchase);
-  }
-
-  async function watchAd() {
-    if (!pendingInput || unlockBusy) return;
-    setUnlockBusy(true);
-    try {
-      const response = await fetch("/api/love-compatibility/ad", {
-        method: "POST", headers: { "Content-Type": "application/json", "x-love-match-request": "1" },
-        body: JSON.stringify({ action: "start" }),
-      });
-      if (!response.ok) throw new Error("Ad unavailable");
-      const { challenge } = await response.json() as { challenge: string };
-      if (!saveLoveMatchPending(pendingInput, challenge)) throw new Error("Could not preserve form");
-      const params = new URLSearchParams({ kind: "love-match", challenge, next: window.location.pathname, locale });
-      navigateToAd(`/ad/unlock?${params}`, () => { setUnlockBusy(false); });
-    } catch { setError(copy.adUnavailable); setAccessOpen(true); setPurchaseOptions(true); setUnlockBusy(false); }
   }
 
   function subscribe() {
@@ -449,12 +452,12 @@ export default function LoveCompatibilityView({ locale, today }: { locale: Local
         <button className={styles.reveal} type="submit" disabled={loading || firstPhotoBusy || secondPhotoBusy}>{firstPhotoBusy || secondPhotoBusy ? copy.photoProcessing : copy.reveal}<span aria-hidden="true"> ✨</span></button>
       </form>
 
+      {unlockBusy && <AdWaitBar label={copy.watchAd} />}
       {accessOpen && <section className={styles.accessChoice} ref={accessRef} tabIndex={-1} aria-labelledby="love-access-title">
         <h2 id="love-access-title">{copy.accessTitle}</h2>
         <p>{copy.accessText}</p>
         <div className={styles.accessButtons}>
-          {unlockBusy && <AdWaitBar label={copy.watchAd} />}
-          <button type="button" onClick={() => void watchAd()} disabled={unlockBusy}>{copy.watchAd}</button>
+          <button type="button" onClick={() => { if (pendingInput) void watchAd(pendingInput); }} disabled={unlockBusy}>{copy.watchAd}</button>
           <button type="button" onClick={subscribe} disabled={unlockBusy}>{copy.subscribe}</button>
         </div>
       </section>}

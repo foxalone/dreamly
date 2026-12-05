@@ -15,7 +15,6 @@ import {
   writeHomeDreamPending,
   type HomeDreamPending,
 } from "@/lib/homeDreamPending";
-import { adUnlockUrl, navigateToAd, setAdUnlockPending } from "@/lib/adUnlock";
 import { readEscapePending, writeEscapePending } from "@/lib/game/escape";
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
 import { dreamAnalysisErrorMessage } from "@/lib/i18n/dreamAnalysisErrors";
@@ -26,8 +25,7 @@ import { normalizeEscapeNoteCopy, type EscapeNoteCopy } from "@/lib/escapeNote";
 import { normalizeGuestShareCopy, type GuestShareCopy } from "@/lib/guestShareCopy";
 import { reportAnalysisAttempt, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { queueDreamAnalysis, takeDreamAnalysisResume } from "@/lib/dreamAnalysisHandoff";
-import { openPaywall } from "@/lib/paywall";
-import { hasUnconfirmedOfferwallReturn, offerwallRetryUrl } from "@/lib/offerwallSession";
+import { hasUnconfirmedOfferwallReturn, openAnalysisAd } from "@/lib/offerwallSession";
 
 /**
  * Anonymous share right after a reading.
@@ -312,34 +310,11 @@ export function useDreamAsk({
         // A late quota response belongs to the journal that started it, not
         // whichever page the user has since opened.
         if (!mounted.current || window.location.pathname.replace(/\/$/, "") !== journalPath) return;
-        if (data?.code === "GUEST_LIMIT_REACHED") {
-          trackEvent("guest_limit_reached", { source });
+        if (data?.code === "GUEST_LIMIT_REACHED" || data?.code === "SUBSCRIPTION_REQUIRED" ||
+            data?.code === "INSUFFICIENT_CREDITS" || data?.code === "FREE_DAILY_LIMIT") {
+          if (data.code === "GUEST_LIMIT_REACHED") trackEvent("guest_limit_reached", { source });
           persistPending(dream, "");
-          if (data.reason === "first_ad") {
-            const url = offerwallRetryUrl(adUnlockUrl("analysis", localePath("/app/dreams", locale)), dream, document.cookie);
-            setAdUnlockPending({ kind: "analysis", dreamText: dream });
-            navigateToAd(url);
-            return;
-          }
-          openPaywall({
-            kind: "analysis", source, analysisDreamText: dream,
-            guest: {
-              reason: data.reason === "ip_limit" ? "ip_limit" : "guest_limit",
-              signIn: () => goToJournal(dream, true, true),
-            },
-            retry: () => void submitRef.current(),
-          });
-          return;
-        }
-        if (data?.code === "SUBSCRIPTION_REQUIRED" || data?.code === "INSUFFICIENT_CREDITS" || data?.code === "FREE_DAILY_LIMIT") {
-          // Same paywall as the journal: plans + "watch an ad" → re-run this reading.
-          openPaywall({
-            kind: "analysis",
-            reason: data?.code === "FREE_DAILY_LIMIT" ? "daily" : "limit",
-            source,
-            analysisDreamText: dream,
-            retry: () => void submitRef.current(),
-          });
+          openAnalysisAd(journalPath, { dreamText: dream, attemptId });
           return;
         }
         if (data?.code === "DAILY_LIMIT") {

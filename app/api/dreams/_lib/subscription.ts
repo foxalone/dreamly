@@ -249,15 +249,16 @@ export async function refundAdCredit(uid: string) {
 
 /**
  * The user finished a rewarded ad: grant one credit — an AI analysis
- * (adAnalysisCredits) or a diary save
- * (adSaveCredits, max AD_SAVE_REWARDS_PER_DAY a day). Subscribers never need it.
+ * (adAnalysisCredits), a diary save (adSaveCredits), or access to one translation.
+ * A web Offerwall receipt opens its own target and has no daily ad quota.
  */
 export async function grantAdReward(
   uid: string,
   kind: "analysis" | "save" | "translate",
   rewardId: string,
   database?: Firestore,
-  target?: TranslationAdTarget
+  target?: TranslationAdTarget,
+  source?: "offerwall",
 ): Promise<{ uid: string; credits: number; leftToday: number | null } | { error: NextResponse }> {
   if (!uid) {
     return { error: jsonError("Sign in required.", "AUTH_REQUIRED", 401) };
@@ -265,7 +266,8 @@ export async function grantAdReward(
   const db = database ?? adminDb();
   const userRef = db.collection("users").doc(uid);
   const receiptRef = userRef.collection("adRewardReceipts").doc(rewardId);
-  const translationGrantRef = userRef.collection("translationUnlocks").doc("__adGrant");
+  const webTranslation = source === "offerwall" && kind === "translate" ? target : undefined;
+  const translationGrantRef = userRef.collection("translationUnlocks").doc(webTranslation?.sharedDreamId ?? "__adGrant");
   const dayKey = utcDayKey();
   try {
     return await db.runTransaction(async (tx) => {
@@ -281,20 +283,33 @@ export async function grantAdReward(
           ? { credits: "adTranslateCredits", day: "adTranslateRewardsDayKey", today: "adTranslateRewardsTodayCount", cap: AD_TRANSLATE_REWARDS_PER_DAY }
           : { credits: "adAnalysisCredits", day: "adRewardsDayKey", today: "adRewardsTodayCount", cap: null };
       const today = String(data[f.day] ?? "") === dayKey ? toCount(data[f.today]) : 0;
-      const leftToday = f.cap === null ? null : Math.max(0, f.cap - today);
+      const leftToday = source === "offerwall" || f.cap === null ? null : Math.max(0, f.cap - today);
+      const translationOpen = webTranslation
+        ? !!translationGrant?.data()?.langs?.[webTranslation.targetLang]
+        : !!target && matchingTranslationAdGrant(translationGrant?.data(), target);
       if (receipt.exists) {
         if (receipt.data()?.kind !== kind) return { error: NextResponse.json({ code: "REWARD_KIND_MISMATCH" }, { status: 409 }) };
         if (kind === "translate" && (receipt.data()?.sharedDreamId !== target?.sharedDreamId || receipt.data()?.targetLang !== target?.targetLang)) {
           return { error: NextResponse.json({ code: "REWARD_TARGET_MISMATCH" }, { status: 409 }) };
         }
-        return { uid, credits: kind === "translate" ? Number(!!target && matchingTranslationAdGrant(translationGrant?.data(), target)) : toCount(data[f.credits]), leftToday };
+        return { uid, credits: kind === "translate" ? Number(translationOpen) : toCount(data[f.credits]), leftToday };
       }
       if (hasPaidAccess(data)) throw new Error("AD_NOT_NEEDED");
       if (leftToday === 0) throw new Error("AD_DAILY_LIMIT");
       if (kind === "translate" && !target) return { error: NextResponse.json({ code: "TRANSLATION_TARGET_REQUIRED" }, { status: 400 }) };
       const credits = toCount(data[f.credits]) + 1;
       tx.create(receiptRef, { kind, ...(kind === "translate" ? target : {}), createdAt: FieldValue.serverTimestamp() });
-      if (kind === "translate") tx.set(translationGrantRef, { ...target, expiresAtMs: Date.now() + TRANSLATION_AD_GRANT_MS });
+      if (webTranslation) {
+        if (!translationOpen) {
+          const now = Date.now();
+          tx.set(translationGrantRef, {
+            sharedDreamId: webTranslation.sharedDreamId, updatedAtMs: now,
+            langs: { [webTranslation.targetLang]: { atMs: now, source: "rewarded_ad", paid: false } },
+          }, { merge: true });
+        }
+      } else if (kind === "translate") {
+        tx.set(translationGrantRef, { ...target, expiresAtMs: Date.now() + TRANSLATION_AD_GRANT_MS });
+      }
       tx.set(
         userRef,
         {
@@ -321,12 +336,14 @@ export async function grantReadingReward(
   rewardId: string,
   sharedDreamId: string,
   database?: Firestore,
-): Promise<{ uid: string; credits: number; leftToday: number } | { error: NextResponse }> {
+  source?: "offerwall",
+): Promise<{ uid: string; credits: number; leftToday: number | null } | { error: NextResponse }> {
   if (!uid) return { error: jsonError("Sign in required.", "AUTH_REQUIRED", 401) };
   const db = database ?? adminDb();
   const userRef = db.collection("users").doc(uid);
   const receiptRef = userRef.collection("adRewardReceipts").doc(rewardId);
-  const grantRef = userRef.collection("readingUnlocks").doc("__adGrant");
+  const webReading = source === "offerwall";
+  const grantRef = userRef.collection("readingUnlocks").doc(webReading ? sharedDreamId : "__adGrant");
   const dayKey = utcDayKey();
   try {
     return await db.runTransaction(async (tx) => {
@@ -336,22 +353,27 @@ export async function grantReadingReward(
       const data = snap.exists ? ((snap.data() as Record<string, unknown>) ?? {}) : {};
       if (hasPaidAccess(data)) throw new Error("AD_NOT_NEEDED");
       const today = String(data.adReadingRewardsDayKey ?? "") === dayKey ? toCount(data.adReadingRewardsTodayCount) : 0;
+      const leftToday = source === "offerwall" ? null : Math.max(0, AD_READING_REWARDS_PER_DAY - today);
       if (receipt.exists) {
         if (receipt.data()?.kind !== "reading" || receipt.data()?.sharedDreamId !== sharedDreamId) {
           return { error: NextResponse.json({ code: "REWARD_TARGET_MISMATCH" }, { status: 409 }) };
         }
-        return { uid, credits: Number(matchingReadingAdGrant(grant.data(), sharedDreamId)), leftToday: Math.max(0, AD_READING_REWARDS_PER_DAY - today) };
+        return { uid, credits: Number(webReading ? grant.exists : matchingReadingAdGrant(grant.data(), sharedDreamId)), leftToday };
       }
-      if (today >= AD_READING_REWARDS_PER_DAY) throw new Error("AD_DAILY_LIMIT");
+      if (leftToday === 0) throw new Error("AD_DAILY_LIMIT");
       tx.create(receiptRef, { kind: "reading", sharedDreamId, createdAt: FieldValue.serverTimestamp() });
-      tx.set(grantRef, { sharedDreamId, expiresAtMs: Date.now() + READING_AD_GRANT_MS });
+      if (webReading) {
+        if (!grant.exists) tx.create(grantRef, { sharedDreamId, atMs: Date.now(), source: "rewarded_ad" });
+      } else {
+        tx.set(grantRef, { sharedDreamId, expiresAtMs: Date.now() + READING_AD_GRANT_MS });
+      }
       tx.set(userRef, {
         adReadingRewardsDayKey: dayKey,
         adReadingRewardsTodayCount: today + 1,
         adRewardAt: FieldValue.serverTimestamp(),
         updatedAt: FieldValue.serverTimestamp(),
       }, { merge: true });
-      return { uid, credits: 1, leftToday: AD_READING_REWARDS_PER_DAY - today - 1 };
+      return { uid, credits: 1, leftToday: leftToday === null ? null : leftToday - 1 };
     });
   } catch (e: unknown) {
     return quotaError(e);

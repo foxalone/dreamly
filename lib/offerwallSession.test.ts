@@ -1,11 +1,23 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { adUnlockUrl, clearAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "./adUnlock";
-import { hasUnconfirmedOfferwallReturn, offerwallRetryUrl, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
+import { clearAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "./adUnlock";
+import { hasUnconfirmedOfferwallReturn, openAnalysisAd, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
 import { localePath } from "./i18n/path";
 
-test("a completed guest ad survives Safari back/restore and reuses its reward receipt in every locale", () => {
+test("a completed guest ad survives Safari back/restore and explicit retries try Google again in every locale", (t) => {
   const previous = Object.getOwnPropertyDescriptor(globalThis, "sessionStorage");
+  let destination = "";
+  const navigation = { location: { hostname: "dreamly.art", pathname: "/", assign: (url: string) => { destination = url; } }, addEventListener() {}, removeEventListener() {} };
+  const restoreWindow = Object.getOwnPropertyDescriptor(globalThis, "window");
+  const restoreDocument = Object.getOwnPropertyDescriptor(globalThis, "document");
+  Object.defineProperty(globalThis, "window", { configurable: true, value: navigation });
+  Object.defineProperty(globalThis, "document", { configurable: true, value: { getElementById: () => null, cookie: "" } });
+  t.after(() => {
+    if (restoreWindow) Object.defineProperty(globalThis, "window", restoreWindow);
+    else Reflect.deleteProperty(globalThis, "window");
+    if (restoreDocument) Object.defineProperty(globalThis, "document", restoreDocument);
+    else Reflect.deleteProperty(globalThis, "document");
+  });
   const values = new Map<string, string>();
   Object.defineProperty(globalThis, "sessionStorage", { configurable: true, value: {
     getItem: (key: string) => values.get(key) ?? null,
@@ -16,6 +28,7 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
     for (const locale of ["en", "es", "ar", "pt", "de", "ru", "ja"] as const) {
       values.clear();
       const next = locale === "ja" ? "/ja/dreams/earthquake" : localePath("/app/dreams", locale);
+      navigation.location.pathname = next;
       const returnTo = locale === "ja" ? next : undefined;
       setAdUnlockPending({ kind: "analysis", dreamText: "The dream awaiting analysis", returnTo });
       const session = startOfferwallSession(next, "receipt-for-this-ad", "FCOEC=old-entitlement");
@@ -27,11 +40,6 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       updateOfferwallSession({ shown: true });
       assert.equal(hasUnconfirmedOfferwallReturn("The dream awaiting analysis", "FCOEC=old-entitlement"), true);
       assert.equal(hasUnconfirmedOfferwallReturn("Another dream", "FCOEC=old-entitlement"), false);
-      const url = adUnlockUrl("analysis", next);
-      const fallback = new URL(offerwallRetryUrl(url, "The dream awaiting analysis", "FCOEC=old-entitlement"), "https://dreamly.art");
-      assert.equal(fallback.searchParams.get("yourfit"), "1");
-      assert.equal(fallback.searchParams.get("next"), next);
-      assert.equal(offerwallRetryUrl(url, "Another dream", "FCOEC=old-entitlement"), url);
       // Source forms can mount before recovery. They must leave the pending
       // dream and receipt intact while Google has not confirmed completion.
       assert.equal(takeAdUnlockPending("analysis", "The dream awaiting analysis"), null);
@@ -43,7 +51,6 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       // the polling callback notices the overlay disappearing.
       const completed = recoverOfferwallSession("other=cookie; FCOEC=new-entitlement");
       assert.equal(completed?.status, "completed");
-      assert.equal(offerwallRetryUrl(url, "The dream awaiting analysis", "FCOEC=new-entitlement"), url);
       assert.equal(hasUnconfirmedOfferwallReturn("The dream awaiting analysis", "FCOEC=new-entitlement"), false);
       // Even a completed ad still needs a successful server credit grant.
       assert.equal(takeAdUnlockPending("analysis", "The dream awaiting analysis"), null);
@@ -85,7 +92,11 @@ test("a completed guest ad survives Safari back/restore and reuses its reward re
       assert.equal(hasUnconfirmedOfferwallReturn("Dream in the YourFit player", ""), true);
       assert.equal(takeAdUnlockPending("analysis", "Dream in the YourFit player", returnTo), null);
 
-      assert.equal(offerwallRetryUrl(url, "Dream in the YourFit player", "FCOEC=late-entitlement"), url);
+      openAnalysisAd(next, { dreamText: "Dream in the YourFit player", returnTo });
+      const url = new URL(destination, "https://dreamly.art");
+      assert.equal(url.pathname, "/ad/unlock");
+      assert.equal(url.searchParams.get("next"), next);
+      assert.equal(url.searchParams.has("yourfit"), false);
       assert.equal(recoverOfferwallSession("FCOEC=late-entitlement"), null);
       const retry = startOfferwallSession(next, "google-retry", "FCOEC=late-entitlement");
       assert.equal(retry?.rewardId, "google-retry");

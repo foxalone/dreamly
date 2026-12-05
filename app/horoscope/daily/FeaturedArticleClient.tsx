@@ -7,7 +7,7 @@ import Link from "next/link";
 import { onAuthStateChanged, type User } from "firebase/auth";
 import { ArrowLeft, ArrowUpRight, BriefcaseBusiness, Heart, Languages, Leaf, MoonStar, Play, Sparkles } from "lucide-react";
 import { auth } from "@/lib/firebase";
-import { clearOfferwallEntitlement, navigateToAd } from "@/lib/adUnlock";
+import { navigateToAd } from "@/lib/adUnlock";
 import { localePath } from "@/lib/i18n/path";
 import type { Locale } from "@/lib/i18n/config";
 import { featuredCopy } from "@/lib/i18n/featured-horoscope";
@@ -57,7 +57,7 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
     setTranslationError(null);
     try {
       const response = await fetch("/api/featured-horoscope/translate", { method: "POST", headers: await headersFor(account), body: JSON.stringify({ day: forecast.day, lang }) });
-      if (response.status === 402) { setLocked("translate"); return; }
+      if (response.status === 402) { setLocked("translate"); return "ad-required"; }
       if (!response.ok) throw new Error("Translation failed");
       const data = await response.json() as { translation?: Content };
       if (!data.translation?.opening?.trim()) throw new Error("Empty translation");
@@ -142,13 +142,17 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
       });
       if (!response.ok) throw new Error("Ad unavailable");
       const { challenge, ayetFallback } = await response.json() as { challenge: string; ayetFallback?: boolean };
-      clearOfferwallEntitlement();
       const next = localePath(`/horoscope/daily/${forecast.day}`, locale) + (purpose === "translate" ? `?translate=${targetLang}` : "");
       const params = new URLSearchParams({ kind: "featured", challenge, next, locale });
       if (ayetFallback) params.set("ayet", "1");
       navigateToAd(`/ad/unlock?${params}`, () => { setBusy(false); });
     } catch { setBusy(false); setError(true); setPurchasePurpose(purpose); }
     finally { setPreparingAd(false); }
+  }
+
+  async function requestTranslation() {
+    if (translated) { setTranslated(null); return; }
+    if (await translate(user ?? null, targetLang) === "ad-required") await watchAd("translate");
   }
 
   const name = horoscopeCopy[locale].signs[forecast.sign];
@@ -184,7 +188,7 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
         ) : null}
 
         {full ? <>
-          {targetLang !== "en" && rewardDeadline === null ? <div className="mt-8 flex justify-end"><button type="button" disabled={actionBusy} aria-busy={translationBusy} onClick={() => translated ? setTranslated(null) : void translate(user ?? null, targetLang)} className="inline-flex items-center gap-2 rounded-full border border-violet-300/35 bg-violet-300/10 px-4 py-2 text-sm font-semibold text-violet-100 disabled:opacity-60"><Languages size={16} aria-hidden />{translated ? t.showEnglish : t.translate.replace("{language}", TRANSLATION_LANGUAGES[targetLang])}</button></div> : null}
+          {targetLang !== "en" && rewardDeadline === null ? <div className="mt-8 flex justify-end"><button type="button" disabled={actionBusy} aria-busy={translationBusy} onClick={() => void requestTranslation()} className="inline-flex items-center gap-2 rounded-full border border-violet-300/35 bg-violet-300/10 px-4 py-2 text-sm font-semibold text-violet-100 disabled:opacity-60"><Languages size={16} aria-hidden />{translated ? t.showEnglish : t.translate.replace("{language}", TRANSLATION_LANGUAGES[targetLang])}</button></div> : null}
           {locked === "translate" ? <div className="mt-4 rounded-2xl border border-violet-300/25 bg-[#18122d] p-5"><p>{t.translateLocked}</p><div className="mt-4 flex flex-wrap gap-3"><button type="button" disabled={actionBusy} onClick={() => void watchAd("translate")} className="rounded-full bg-violet-400 px-4 py-2 font-semibold text-[#120c24]">{t.watchAd}</button><Link href={localePath("/app/upgrade", locale)} className="rounded-full border border-white/25 px-4 py-2 font-semibold">{t.subscribe}</Link></div></div> : null}
           <article className="mt-5 space-y-5" lang={translated ? targetLang : "en"} dir={translated && (targetLang === "ar" || targetLang === "he") ? "rtl" : "ltr"}>
             <section className="rounded-3xl border border-white/10 bg-white/[.045] p-6 text-lg leading-8 text-white/85 sm:p-9"><p>{content?.opening}</p></section>

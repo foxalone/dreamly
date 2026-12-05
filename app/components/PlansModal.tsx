@@ -15,6 +15,7 @@ import CheckoutLegalConsent from "./CheckoutLegalConsent";
 type Props = {
   open: boolean;
   onClose: () => void;
+  onPlanSelected?: () => void;
   /** GA4 `upgrade_prompt` source, e.g. "feed_translate". */
   source: string;
   title: string;
@@ -49,7 +50,7 @@ function fmtMoney(price: string, currency: string) {
  * (e.g. the second translation of the day). Picking a plan sends the user
  * to /app/upgrade?pkg=<plan>, where the PayPal checkout lives.
  */
-export default function PlansModal({ open, onClose, source, title, body, rewarded, oneTime }: Props) {
+export default function PlansModal({ open, onClose, onPlanSelected = onClose, source, title, body, rewarded, oneTime }: Props) {
   const router = useRouter();
   const locale = useLocale();
   const t = useMessages();
@@ -79,7 +80,7 @@ export default function PlansModal({ open, onClose, source, title, body, rewarde
       item_list_name: "Subscription plans",
       items: [subscriptionItem(id, p.price)],
     });
-    onClose();
+    onPlanSelected();
     router.push(localePath(`/app/upgrade?pkg=${id}`, locale));
   }
 
@@ -143,8 +144,8 @@ export default function PlansModal({ open, onClose, source, title, body, rewarde
           {rewarded || oneTime ? t.plansModal.chooseAccess : t.plansModal.choosePlan}
         </div>
         <div className={`mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2 ${rewarded || oneTime ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
-          {plans}
           {oneTime ? <OneTimePurchaseButton purchase={oneTime} /> : null}
+          {plans}
           {rewarded ? (
             <RewardedAdButton
               label={t.plansModal.adCardCta}

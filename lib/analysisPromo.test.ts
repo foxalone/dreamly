@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { deleteApp, initializeApp } from "firebase-admin/app";
-import { DocumentReference, FieldValue, getFirestore } from "firebase-admin/firestore";
+import { DocumentReference, FieldValue, Query, getFirestore } from "firebase-admin/firestore";
 import { getAuth } from "firebase-admin/auth";
 import { inheritGuestHouseAds } from "../app/api/dreams/_lib/accountHouseAd";
 import { POST } from "../app/api/dreams/analysis-promo/route";
@@ -11,6 +11,8 @@ import { ANALYSIS_PROMO_WATCH_MS } from "./analysisPromo";
 test("the minimum YourFit viewing time earns exactly one analysis, in the original viewer session", async (t) => {
   const app = initializeApp({ projectId: "demo-analysis-promo" }, "project-server");
   const db = getFirestore(app);
+  const completed = db.collection("analysis_attempts").where("uid", "==", "returning-account").where("status", "==", "succeeded").select().limit(1);
+  const olderReading = db.collection("users").doc("legacy-account").collection("dreams").where("analysisAtMs", ">", 0).select().limit(1);
   const docs = new Map<string, Record<string, unknown>>();
   type Ref = { path: string };
   type Data = Record<string, unknown>;
@@ -34,7 +36,9 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   let tail = Promise.resolve();
   t.mock.method(db, "runTransaction", <T>(work: (tx: unknown) => Promise<T>) => {
     const result = tail.then(() => work({
-      get: async (ref: Ref) => ({ exists: docs.has(ref.path), data: () => docs.get(ref.path) }),
+      get: async (ref: Ref | Query) => ref instanceof Query
+        ? { empty: !ref.isEqual(completed) && !ref.isEqual(olderReading) }
+        : { exists: docs.has(ref.path), data: () => docs.get(ref.path) },
       set: save,
       update: save,
       create: (ref: Ref, data: Data) => {
@@ -110,4 +114,14 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   const legacy = "24307ed8-64dd-4b94-81c3-f756580b50e4";
   docs.set(`guestQuickSymbol/${legacy}`, { yourfitAnalysisAccount: { source: "account", sharedDreamId: "legacy-dream" } });
   assert.deepEqual(await (await post(web, "start", "web", legacy)).json(), { code: "YOURFIT_ALREADY_SHOWN" });
+
+  const googleViewer = "dd6bd676-606e-4d91-9a64-03b2d8c0d741";
+  docs.set(`guestQuickSymbol/${googleViewer}`, { used: 1 });
+  assert.deepEqual(await (await post(web, "start", "web", googleViewer)).json(), { code: "ANALYSIS_ALREADY_USED" });
+  for (const uid of ["returning-account", "legacy-account"]) {
+    assert.deepEqual(await (await post(web, "start", "web", googleViewer, uid)).json(), { code: "ANALYSIS_ALREADY_USED" });
+    assert.deepEqual(await (await post(web, "start", "web", "c1a552cd-d2e8-4e7f-bec8-be0331b9892d", uid)).json(), { code: "ANALYSIS_ALREADY_USED" });
+    assert.ok(!docs.has(`users/${uid}/houseAdGrants/webAnalysisVideo`));
+  }
+  assert.equal(docs.get(`guestQuickSymbol/${googleViewer}`)?.webYourfitAnalysisShownAtMs, undefined);
 });

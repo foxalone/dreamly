@@ -2,7 +2,9 @@
 
 ## Web dream analysis ads — 2026-12-05
 
-Google is the primary provider. If Google cannot show or confirm an ad, Dreamly may show the YourFit video once per account or anonymous browser identity. Use the browser language, with English as the default. On a later Google failure, offer the Dreamly app through Apple App Store, Google Play, Amazon Appstore and Huawei AppGallery.
+Open Google directly when a web analysis needs an unlock. If Google cannot show or confirm an ad, use the YourFit video for the first analysis and at most once per account or anonymous browser identity. Use the browser language, with English as the default. After a prior analysis or YourFit viewing, offer the existing $0.99 single interpretation before the monthly and yearly subscriptions.
+
+For web rewarded actions, try Google for every new unlock, including consecutive actions and manual retries. Offerwall rewards for saves, readings and translations have no daily ad quota. Reading and translation access stays attached to the exact content and language that earned it. Web images use their existing Google Publisher Tag slot and remain subject to the site's generation budget.
 
 ## Google Analytics baseline — saved at the user's request on 2026-10-22
 

@@ -79,7 +79,7 @@ test('ad challenges expire after ten minutes and never cross the UTC day; admiss
  const s=setup(),actor={guestId:'g'};
  const {challenge}=await startHoroscopeAd(actor,'aries','b',s.deps);
  s.advance(600001);await assert.rejects(completeHoroscopeAd(actor,challenge,s.deps),{code:'AD_CHALLENGE_INVALID'});
- for(let i=0;i<5;i++)await startHoroscopeAd(actor,'aries','b',s.deps);
+ for(let i=0;i<60;i++)await startHoroscopeAd(actor,'aries','b',s.deps);
  await assert.rejects(startHoroscopeAd(actor,'aries','b',s.deps),{code:'RATE_LIMITED'});
  const t=setup();t.advance(12*3600000-1000);
  const late=await startHoroscopeAd(actor,'aries','b',t.deps);t.advance(1001);
@@ -106,7 +106,8 @@ test('protected server reads and generation/status API check access before stora
  const route=readFileSync('app/api/horoscope/request/route.ts','utf8');
  assert.equal((route.match(/if \(!requestHasHoroscopeAccess/g)||[]).length,2);
  const ad=readFileSync('app/ad/unlock/AdUnlockClient.tsx','utf8');
- assert.ok(ad.includes('(kind === "horoscope" || kind === "featured" || kind === "tarot" || kind === "love-match") && !entitled ? "failed"'));
+ assert.ok(ad.indexOf('if (!hasReceipt)') > 0);
+ assert.ok(ad.indexOf('if (!hasReceipt)') < ad.indexOf('setPhase("granting");', ad.indexOf('if (!hasReceipt)')));
  assert.ok(ad.includes('kind !== "analysis") return;')); // horoscope never receives no-fill fallback
  const endpoint=readFileSync('app/api/horoscope/ad/route.ts','utf8');
  assert.ok(endpoint.indexOf("if(!cookieFromRequest(request,'FCOEC'))")<endpoint.indexOf('await completeHoroscopeAd'));

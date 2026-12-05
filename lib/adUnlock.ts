@@ -20,6 +20,7 @@ import { isJaDreamFormPath } from "./jaPilotPaths";
 
 export const AD_UNLOCK_PATH = "/ad/unlock";
 export const YOURFIT_AD_PARAM = "yourfit";
+export const AD_FALLBACK_PARAM = "fallback";
 
 export function analysisPromoUrl(adUrl: string) {
   const params = new URLSearchParams(adUrl.split("?")[1]);
@@ -37,6 +38,7 @@ export type AdUnlockPending = {
   /** The Japanese form owns its own ad return and its server attempt. */
   returnTo?: string;
   attemptId?: string;
+  analysisLens?: import("@/lib/dream-lenses").DreamLens;
   quickSymbol?: { query: string; lens: import("@/lib/dream-lenses").DreamLens };
   /** feed translation: the shared dream to translate when back */
   dreamId?: string;
@@ -49,6 +51,7 @@ export type AdUnlockPending = {
   feedLimit?: number;
   /** Keep an unsaved journal entry across the Offerwall's full navigation. */
   draft?: { text: string; tab: "DREAMS" | "STORIES" | "JOURNAL"; usedVoice: boolean };
+  quickSymbolSave?: { query: string; answer: string; matched: boolean; slug: string | null; cost: number; lens: import("@/lib/dream-lenses").DreamLens };
   /** Set only after the server confirms ad access or the first-free fallback. */
   ready?: boolean;
   yourfitPromo?: boolean;
@@ -57,6 +60,7 @@ export type AdUnlockPending = {
 
 /** Keep feedback visible while the browser waits for the Offerwall document. */
 export function navigateToAd(url: string, onLeave?: () => void) {
+  clearOfferwallEntitlement();
   const notice = document.getElementById("ad-navigation-notice");
   if (notice) notice.hidden = false;
   const hide = () => { if (notice) notice.hidden = true; };

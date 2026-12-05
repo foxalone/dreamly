@@ -1,9 +1,9 @@
 "use client";
 
-import { offerwallRetryUrl } from "@/lib/offerwallSession";
+import { openAnalysisAd } from "@/lib/offerwallSession";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
-import { adUnlockUrl, navigateToAd, peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
+import { peekAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
 import { trackEvent } from "@/lib/analytics";
 import { DREAM_MAX_CHARS, isDreamTooLong } from "@/lib/dreamLength";
 import { auth } from "@/lib/firebase";
@@ -12,7 +12,7 @@ import AnalysisDisplay from "@/app/components/AnalysisDisplay";
 import type { JaWebDreamSlug } from "@/lib/jaPilotPaths";
 import styles from "../pilot.module.css";
 
-type Feedback = { text: string; offerAd?: boolean };
+type Feedback = { text: string };
 type Reading = { text: string; lang?: string; attemptId?: string };
 type AnalysisResponse = {
   analysis?: string;
@@ -76,9 +76,11 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
         return;
       }
 
-      if (data.code === "GUEST_LIMIT_REACHED" || data.code === "SUBSCRIPTION_REQUIRED") {
-        setFeedback({ text: "短い広告を最後まで見ると、夢を読み解けます。", offerAd: true });
-        trackEvent(data.code === "GUEST_LIMIT_REACHED" ? "guest_limit_reached" : "upgrade_prompt", { locale: "ja", source });
+      if (data.code === "GUEST_LIMIT_REACHED" || data.code === "SUBSCRIPTION_REQUIRED" ||
+          data.code === "INSUFFICIENT_CREDITS" || data.code === "FREE_DAILY_LIMIT") {
+        if (data.code === "GUEST_LIMIT_REACHED") trackEvent("guest_limit_reached", { locale: "ja", source });
+        sessionStorage.setItem(storageKey, dream);
+        openAnalysisAd(returnTo, { dreamText: dream, returnTo, attemptId: attempt.current.id });
       } else {
         setFeedback({ text: requestFailed });
       }
@@ -90,7 +92,7 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
         setBusy(false);
       }
     }
-  }, [source, storageKey, symbol]);
+  }, [returnTo, source, storageKey, symbol]);
 
   useEffect(() => {
     if (reading) resultRef.current?.scrollIntoView({ block: "nearest" });
@@ -127,23 +129,6 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
     const dream = text.trim();
     trackEvent("ja_dream_analysis_started", { locale: "ja", source, ...(symbol ? { symbol } : {}) });
     void analyze(dream, attempt.current?.text === dream ? attempt.current.id : undefined);
-  }
-
-  function openAd() {
-    const dream = text.trim();
-    const url = offerwallRetryUrl(adUnlockUrl("analysis", returnTo), dream, document.cookie);
-    try {
-      sessionStorage.setItem(storageKey, dream);
-      setAdUnlockPending({ kind: "analysis", dreamText: dream, returnTo, attemptId: attempt.current?.id });
-    } catch {
-      setFeedback({ text: "広告のあとに夢の内容を復元できません。ブラウザの設定をご確認ください。" });
-      return;
-    }
-    if (peekAdUnlockPending("analysis")?.returnTo !== returnTo) {
-      setFeedback({ text: "広告を開けませんでした。もう一度お試しください。" });
-      return;
-    }
-    navigateToAd(url);
   }
 
   return (
@@ -184,11 +169,6 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
           </div>
         ) : null}
       </div>
-      {feedback?.offerAd ? (
-        <div className={styles.formActions}>
-          <button type="button" onClick={openAd}>広告を見て続ける</button>
-        </div>
-      ) : null}
     </section>
   );
 }

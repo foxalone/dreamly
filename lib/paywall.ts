@@ -1,8 +1,9 @@
+import { adUnlockUrl, navigateToAd } from "./adUnlock";
+import { trackEvent } from "./analytics";
+
 /**
- * One paywall for the whole site. Any page or hook that hits a limit calls
- * openPaywall(...); <PaywallHost/> (mounted once in app/layout.tsx) shows the
- * plans modal with the same texts and the same "watch an ad" button
- * everywhere, then runs `retry` after a rewarded ad was granted.
+ * Open the Google Offerwall for a locked action with a known target.
+ * PaywallHost handles requests that do not specify a target for the ad.
  *
  * kinds:
  *  - "analysis"  — AI interpretation (diary, homepage Ask, inline prompts, quick symbol)
@@ -39,6 +40,11 @@ export type PaywallRequest = {
 let listener: ((req: PaywallRequest) => void) | null = null;
 
 export function openPaywall(req: PaywallRequest) {
+  if (typeof window !== "undefined" && (req.kind === "save" || req.translation || req.reading)) {
+    trackEvent("rewarded_ad_open", { source: req.source, kind: req.kind });
+    navigateToAd(adUnlockUrl(req.kind, undefined, req.translation, req.reading));
+    return;
+  }
   if (listener) listener(req);
   else if (typeof window !== "undefined") window.location.href = "/app/upgrade";
 }

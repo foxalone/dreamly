@@ -247,8 +247,9 @@ export default function DreamImageButton({ dreamId, ready, feed = false, disable
           </>}
           {phase === "error" && <>
             <p role="alert" className="mt-4 text-sm text-[var(--muted)]">{copy[error]}</p>
-            {error === "failed" && (
-              <button type="button" className="dream-btn dream-btn--neutral mt-5" onClick={() => void run("retry")}>{copy.retry}</button>
+            {error !== "pending" && (
+              <button type="button" className="dream-btn dream-btn--neutral mt-5"
+                onClick={() => void run(error === "failed" ? "retry" : "create")}>{copy.retry}</button>
             )}
           </>}
         </div>

@@ -2,7 +2,7 @@ import { FieldValue, type Firestore } from "firebase-admin/firestore";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
 import { readGuestId } from "@/app/api/dreams/_lib/guestQuota";
 import { readingDreamId } from "@/lib/readingAdGrant";
-import { translationAdTarget } from "@/lib/translationAdGrant";
+import { translationAdResource, translationAdTarget } from "@/lib/translationAdGrant";
 import { isSign, utcDay } from "@/lib/horoscope/model";
 import { subjectOf, type HoroscopeActor } from "@/lib/horoscope/access";
 import { earliestWorldDay, featuredSubject, readFeatured } from "@/lib/featuredHoroscope";
@@ -99,12 +99,17 @@ export async function ensureActionPurchasable(actor: ActionActor, guestId: strin
   const db = adminDb();
   if ("uid" in actor && hasPaidAccess((await db.doc(`users/${actor.uid}`).get()).data())) throw new Error("ALREADY_SUBSCRIBED");
   if (target.kind === "translate" || target.kind === "reading") {
-    const id = target.kind === "translate" && target.sharedDreamId.startsWith("analysis:") ? target.sharedDreamId.slice(9) : target.sharedDreamId;
-    if (!readingDreamId(id)) throw new Error("INVALID_TARGET");
-    const dream = await db.doc(`shared_dreams/${id}`).get();
+    const resource = target.kind === "translate" ? translationAdResource(target.sharedDreamId) : { dreamId: target.sharedDreamId };
+    if (!resource || !readingDreamId(resource.dreamId) || resource.dreamId === "__adGrant") throw new Error("INVALID_TARGET");
+    const dreamRef = db.doc(`shared_dreams/${resource.dreamId}`);
+    const dream = await dreamRef.get();
     if (!dream.exists || dream.data()?.deleted === true) throw new Error("INVALID_TARGET");
+    if ("commentId" in resource && resource.commentId) {
+      const comment = await dreamRef.collection("comments").doc(resource.commentId).get();
+      if (!comment.exists || comment.data()?.deleted === true || !String(comment.data()?.text ?? "").trim()) throw new Error("INVALID_TARGET");
+    }
     const owner = "uid" in actor ? `users/${actor.uid}` : `guestQuickSymbol/${actor.guestId}`;
-    if (target.kind === "reading" && (await db.doc(`${owner}/readingUnlocks/${id}`).get()).exists) throw new Error("ALREADY_UNLOCKED");
+    if (target.kind === "reading" && (await db.doc(`${owner}/readingUnlocks/${resource.dreamId}`).get()).exists) throw new Error("ALREADY_UNLOCKED");
     if (target.kind === "translate" && await readTranslationUnlock(db, actor, target.sharedDreamId, target.targetLang)) throw new Error("ALREADY_UNLOCKED");
   }
   if (target.kind === "horoscope" && (await horoscopeAccessInfo(actor, target.sign as import("@/lib/horoscope/model").Sign)).unlocked) throw new Error("ALREADY_UNLOCKED");

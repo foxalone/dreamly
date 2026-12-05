@@ -3,6 +3,8 @@ import { NextResponse } from "next/server";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
 import { newGuestId, readGuestId, setGuestCookie } from "@/app/api/dreams/_lib/guestQuota";
 import { cookieFromRequest } from "@/lib/horoscope/access-cookie";
+import { offerwallReceiptId } from "@/app/api/dreams/_lib/offerwallReward";
+import { WEB_AD_STARTS_PER_MINUTE } from "@/lib/rewardedReceipt";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -36,35 +38,38 @@ export async function POST(request: Request) {
         : "local";
       const day = new Date().toISOString().slice(0, 10);
       const bucket = createHmac("sha256", secret).update(`love-ad:${network}:${day}`).digest("hex");
-      const usageBucket = createHmac("sha256", secret).update(`love-match:${network}:${day}`).digest("hex");
       const challenge = randomUUID(), now = Date.now();
+      const minute = Math.floor(now / 60_000);
       const entitlementAtStart = cookieFromRequest(request, "FCOEC") || "";
       const allowed = await db.runTransaction(async transaction => {
         const ref = db.collection("loveMatchAdLimits").doc(bucket);
-        const usageRef = db.collection("loveMatchDailyLimits").doc(usageBucket);
-        const [snapshot, usage] = await Promise.all([transaction.get(ref), transaction.get(usageRef)]);
-        if (Number(usage.data()?.count ?? 0) >= 10) return "daily";
-        const count = Number(snapshot.data()?.count ?? 0);
-        if (count >= 20) return "starts";
-        transaction.set(ref, { count: count + 1, day, updatedAt: now }, { merge: true });
+        const snapshot = await transaction.get(ref);
+        const count = snapshot.data()?.minute === minute ? Number(snapshot.data()?.count ?? 0) : 0;
+        if (count >= WEB_AD_STARTS_PER_MINUTE) return false;
+        transaction.set(ref, { minute, count: count + 1, day, updatedAt: now }, { merge: true });
         transaction.set(db.collection("loveMatchAdChallenges").doc(challenge), {
           guestId, createdAt: now, expiresAt: now + 10 * 60_000, completed: false, used: false, entitlementAtStart,
         });
-        return "ok";
+        return true;
       });
-      if (allowed !== "ok") return NextResponse.json({ error: "RATE_LIMITED" }, { status: 429, headers });
+      if (!allowed) return NextResponse.json({ error: "RATE_LIMITED" }, { status: 429, headers });
       return setGuestCookie(NextResponse.json({ challenge }, { headers }), guestId);
     }
     if (body.action !== "complete" || typeof body.challenge !== "string" || !/^[0-9a-f-]{36}$/.test(body.challenge) || Object.keys(body).some(key => !["action", "challenge"].includes(key))) {
       return NextResponse.json({ error: "INVALID_REQUEST" }, { status: 400, headers });
     }
     const entitlement = cookieFromRequest(request, "FCOEC");
-    if (!readGuestId(request) || !entitlement) return NextResponse.json({ error: "AD_NOT_COMPLETED" }, { status: 403, headers });
+    const receiptId = offerwallReceiptId(request);
+    if (!readGuestId(request) || !entitlement || !receiptId) return NextResponse.json({ error: "AD_NOT_COMPLETED" }, { status: 403, headers });
     const completed = await db.runTransaction(async transaction => {
       const ref = db.collection("loveMatchAdChallenges").doc(body.challenge as string);
-      const snapshot = await transaction.get(ref);
+      const receiptRef = db.collection("guestQuickSymbol").doc(guestId).collection("adRewardReceipts").doc(receiptId);
+      const [snapshot, receipt] = await Promise.all([transaction.get(ref), transaction.get(receiptRef)]);
       const data = snapshot.data();
       if (!data || data.guestId !== guestId || data.expiresAt <= Date.now() || data.used || data.entitlementAtStart === entitlement) return false;
+      if (receipt.exists) return data.completed === true && receipt.get("challenge") === ref.id;
+      if (data.completed === true) return false;
+      transaction.create(receiptRef, { kind: "love-match", challenge: ref.id, createdAtMs: Date.now() });
       transaction.set(ref, { completed: true, completedAt: Date.now() }, { merge: true });
       return true;
     });

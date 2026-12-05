@@ -6,7 +6,6 @@ import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
 import { localePath } from "@/lib/i18n/path";
 import type { PaywallRequest } from "@/lib/paywall";
 import { adUnlockUrl, navigateToAd, setAdUnlockPending } from "@/lib/adUnlock";
-import { offerwallRetryUrl } from "@/lib/offerwallSession";
 import { reportAnalysisAttempt } from "@/lib/reportAnalysisAttempt";
 import { trackEvent } from "@/lib/analytics";
 import PlansModal from "./PlansModal";
@@ -94,9 +93,8 @@ export default function GuestAnalysisLimitModal({ request, onClose }: {
     const next = kind === "analysis" && request.analysisDreamText
       ? localePath("/app/dreams", locale)
       : undefined;
-    let url = adUnlockUrl(kind, next, request.translation, request.reading);
+    const url = adUnlockUrl(kind, next, request.translation, request.reading);
     if (kind === "analysis") {
-      url = offerwallRetryUrl(url, request.analysisDreamText, document.cookie);
       setAdUnlockPending({ kind: "analysis", dreamText: request.analysisDreamText, quickSymbol: request.analysisQuickSymbol });
     }
     if (kind === "reading" && request.reading?.sharedDreamId) setAdUnlockPending({ kind: "reading", dreamId: request.reading.sharedDreamId });

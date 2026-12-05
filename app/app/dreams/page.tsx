@@ -49,6 +49,7 @@ import { formatMessage } from "@/lib/i18n/messages";
 import { useDreamLens } from "@/app/components/DreamLensChips";
 import { openPaywall } from "@/lib/paywall";
 import { peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
+import { openAnalysisAd } from "@/lib/offerwallSession";
 import { type DreamLens } from "@/lib/dream-lenses";
 import { requestSharedDreamLang } from "@/lib/requestSharedDreamLang";
 import {
@@ -446,6 +447,7 @@ export default function DreamsPage() {
   const [usedVoice, setUsedVoice] = useState(false);
 
   const [saving, setSaving] = useState(false);
+  const [resumeAdSave, setResumeAdSave] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -456,9 +458,10 @@ export default function DreamsPage() {
     setTab(pending.draft.tab);
     setUsedVoice(pending.draft.usedVoice);
     setOpen(true);
+    setResumeAdSave(pending.ready === true);
   }, []);
 
-  const [resumeAnalysis, setResumeAnalysis] = useState<{ id: string; lens?: DreamLens } | null>(null);
+  const [resumeAnalysis, setResumeAnalysis] = useState<{ id: string; lens?: DreamLens; attemptId?: string } | null>(null);
   const resumedAnalyses = useRef(new Set<string>());
   const repairedRoots = useRef(new Set<string>());
   const [dreams, setDreams] = useState<Dream[]>([]);
@@ -1049,7 +1052,7 @@ export default function DreamsPage() {
   }
 
   const saveRef = useRef<() => Promise<void>>(async () => {});
-  const analyzeRef = useRef<(id: string, opts?: { lens?: DreamLens }) => Promise<void>>(async () => {});
+  const analyzeRef = useRef<(id: string, opts?: { lens?: DreamLens; attemptId?: string }) => Promise<void>>(async () => {});
   const freshDreamText = useRef(new Map<string, string>());
   const seededDreams = useRef(new Map<string, Dream>());
   const autoSharedIds = useRef(new Set<string>());
@@ -1136,7 +1139,7 @@ export default function DreamsPage() {
       return id;
     } catch (e: any) {
       if (e?.message === "SAVE_IP_LIMIT") {
-        // Free saves for today on this network are gone: offer an ad or a plan.
+        // Keep the exact draft through the Offerwall navigation.
         setSaving(false);
         setAdUnlockPending({
           kind: "save",
@@ -1309,7 +1312,7 @@ export default function DreamsPage() {
     }
   }
 
-  async function analyzeDream(dreamId: string, opts: { lens?: DreamLens } = {}) {
+  async function analyzeDream(dreamId: string, opts: { lens?: DreamLens; attemptId?: string } = {}) {
     const analysisLens = opts.lens ?? lens;
     const u = auth.currentUser;
     if (!u) return;
@@ -1336,7 +1339,7 @@ export default function DreamsPage() {
     setError(null);
     setAnalysisBusyId(dreamId);
 
-    let requestAttemptId = dream?.analysisAttemptId;
+    let requestAttemptId = opts.attemptId ?? dream?.analysisAttemptId;
     let requestToken: string | undefined;
     let requestRejected = false;
     try {
@@ -1367,11 +1370,13 @@ export default function DreamsPage() {
         if (data2?.code === "DAILY_LIMIT") {
           throw new Error("DAILY_LIMIT");
         }
-        if (data2?.code === "FREE_DAILY_LIMIT") {
-          throw new Error("FREE_DAILY_LIMIT");
-        }
-        if (data2?.code === "SUBSCRIPTION_REQUIRED" || data2?.code === "INSUFFICIENT_CREDITS" || res.status === 402) {
-          throw new Error("SUBSCRIPTION_REQUIRED");
+        if (data2?.code === "FREE_DAILY_LIMIT" || data2?.code === "SUBSCRIPTION_REQUIRED" ||
+            data2?.code === "INSUFFICIENT_CREDITS" || res.status === 402) {
+          const journalPath = localePath("/app/dreams", locale);
+          if (uid2 === auth.currentUser?.uid && journalPath === window.location.pathname.replace(/\/$/, "")) {
+            openAnalysisAd(journalPath, { dreamId, attemptId: requestAttemptId, analysisLens });
+          }
+          return;
         }
         if (data2?.code === "AUTH_REQUIRED" || res.status === 401) {
           throw new Error((japanese ? "ログインが必要です。" : "Sign in required."));
@@ -1457,23 +1462,7 @@ export default function DreamsPage() {
       openAnalysis(dreamId);
     } catch (e: any) {
       if (requestAttemptId && !requestRejected) reportAnalysisAttempt("analysis_client_failed", undefined, requestAttemptId, requestToken);
-      if (e?.message === "SUBSCRIPTION_REQUIRED" || e?.message === "INSUFFICIENT_CREDITS_ANALYZE") {
-        openPaywall({
-          kind: "analysis",
-          reason: "limit",
-          source: "dream_analysis",
-          analysisDreamId: dreamId,
-          retry: () => void analyzeRef.current(dreamId, opts),
-        });
-      } else if (e?.message === "FREE_DAILY_LIMIT") {
-        openPaywall({
-          kind: "analysis",
-          reason: "daily",
-          source: "dream_analysis",
-          analysisDreamId: dreamId,
-          retry: () => void analyzeRef.current(dreamId, opts),
-        });
-      } else if (e?.message === "DAILY_LIMIT") {
+      if (e?.message === "DAILY_LIMIT") {
         setError(dailyLimitCopy);
       } else {
         setError(e?.message ?? (japanese ? "夢を読み解けませんでした。" : "Failed to analyze dream."));
@@ -1508,6 +1497,12 @@ export default function DreamsPage() {
   saveRef.current = submitComposer;
 
   useEffect(() => {
+    if (!uid || !resumeAdSave) return;
+    setResumeAdSave(false);
+    void saveRef.current();
+  }, [resumeAdSave, uid]);
+
+  useEffect(() => {
     if (!uid || billingLoading) return;
     const resumeAd = () => {
       const pending = peekAdUnlockPending("analysis");
@@ -1515,7 +1510,7 @@ export default function DreamsPage() {
       if (!takeAdUnlockPending("analysis")) return;
       // A previous queued run may have opened the paywall for this same dream.
       resumedAnalyses.current.delete(`${uid}:${pending.dreamId}`);
-      setResumeAnalysis({ id: pending.dreamId });
+      setResumeAnalysis({ id: pending.dreamId, lens: pending.analysisLens, attemptId: pending.attemptId });
     };
     resumeAd();
     window.addEventListener("pageshow", resumeAd);
@@ -1530,7 +1525,7 @@ export default function DreamsPage() {
     if (resumedAnalyses.current.has(key)) return;
     resumedAnalyses.current.add(key);
     setResumeAnalysis(null);
-    void analyzeRef.current(resumeAnalysis.id, { lens: resumeAnalysis.lens });
+    void analyzeRef.current(resumeAnalysis.id, resumeAnalysis);
   }, [uid, resumeAnalysis, billingLoading, dreams, analysisBusyId, deletingId, sharingId, rootsBusyId]);
 
   useEffect(() => {

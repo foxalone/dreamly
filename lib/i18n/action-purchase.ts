@@ -1,5 +1,15 @@
 import type { Locale } from "./config";
 
+export const analysisPurchaseCopy: Record<Locale, { title: string; description: string }> = {
+  en: { title: "Single interpretation", description: "Unlock this dream interpretation with a one-time payment." },
+  es: { title: "Una interpretación", description: "Desbloquea la interpretación de este sueño con un solo pago." },
+  ar: { title: "تفسير واحد", description: "افتح تفسير هذا الحلم بدفعة واحدة." },
+  pt: { title: "Uma interpretação", description: "Acesse a interpretação deste sonho com um pagamento único." },
+  de: { title: "Einzelne Traumdeutung", description: "Schalte diese Traumdeutung mit einer einmaligen Zahlung frei." },
+  ru: { title: "Разовый анализ", description: "Откройте анализ этого сна разовым платежом." },
+  ja: { title: "夢の読み解き1回分", description: "今回の夢の読み解きを1回分だけ購入できます。" },
+};
+
 type Copy = {
   title: string;
   description: string;

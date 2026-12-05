@@ -1,6 +1,7 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { adminFirestore } from '@/lib/firebaseAdmin';
 import { hasPaidAccess } from '@/lib/subscriptions/status';
+import { WEB_AD_STARTS_PER_MINUTE } from '@/lib/rewardedReceipt';
 import { isSign, utcDay, type Sign } from './model';
 
 export type HoroscopeActor = { uid: string } | { guestId: string };
@@ -52,8 +53,8 @@ export async function startHoroscopeAd(actor: HoroscopeActor, sign: Sign, bucket
     const [rate,grant]=await Promise.all([tx.get(rateRef),tx.get(grantRef)]);
     if (grant.exists) throw new HoroscopeAccessError(409,'ALREADY_UNLOCKED');
     const minute=Math.floor(now/60000),used=rate.data()?.minute===minute?count(rate.data()?.count):0;
-    if(used>=5||count(rate.data()?.dailyCount)>=60) throw new HoroscopeAccessError(429,'RATE_LIMITED');
-    tx.set(rateRef,{minute,count:used+1,dailyCount:count(rate.data()?.dailyCount)+1});
+    if(used>=WEB_AD_STARTS_PER_MINUTE) throw new HoroscopeAccessError(429,'RATE_LIMITED');
+    tx.set(rateRef,{minute,count:used+1});
     tx.set(db.doc(`horoscope_ad_challenges/${challenge}`),{subject,sign,day,createdAt:now,expiresAt:Math.min(now+10*60000,Date.parse(`${day}T00:00:00Z`)+86400000),used:false});
   });
   return {challenge,day};

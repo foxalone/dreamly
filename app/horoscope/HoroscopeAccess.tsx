@@ -10,7 +10,7 @@ import { trackEvent } from '@/lib/analytics';
 import { trackHoroscopeMoreClick } from '@/lib/trackHoroscopeMoreClick';
 import { signInWithOptions } from '@/lib/auth/signInWithOptions';
 import { ensureUserProfileOnSignIn } from '@/lib/auth/ensureUserProfile';
-import { clearOfferwallEntitlement, navigateToAd } from '@/lib/adUnlock';
+import { navigateToAd } from '@/lib/adUnlock';
 import { localePath } from '@/lib/i18n/path';
 import type { Locale } from '@/lib/i18n/config';
 import type { Sign } from '@/lib/horoscope/model';
@@ -54,7 +54,6 @@ export function HoroscopeAccess({locale,sign,sessionOnly=false,preview}:{locale:
       if(!response.ok){if(response.status===402){setInfo(old=>old?{...old,freeLeft:0}:old);return;}if(response.status===409){router.refresh();return;}throw new Error('Access');}
       const result=await response.json();
       if(ad){
-        clearOfferwallEntitlement();
         const params=new URLSearchParams({kind:'horoscope',challenge:result.challenge,next:localePath(`/horoscope/${sign}`,locale),locale});
         navigateToAd(`/ad/unlock?${params}`);return;
       }
@@ -74,7 +73,12 @@ export function HoroscopeAccess({locale,sign,sessionOnly=false,preview}:{locale:
   const guest=user==null,free=!!user&&!!info&&info.freeLeft>0;
   const message=user===undefined?t.busy:guest?t.guest:info?free?(info.tier==='paid'?t.paid:t.member):t.limit:t.busy;
   return <>
-    {preview?<AnalysisExcerpt variant="horoscope" className="" text={preview.join(' ').replace(/[.!?؟。]+$/u,'')} more={t.more} morePrefix="... " moreTitle={t.modalTitle.replace('{sign}',horoscopeCopy[locale].signs[sign])} onMore={()=>{trackEvent('horoscope_more_click',{sign,locale});void trackHoroscopeMoreClick(sign);setOpen(true);}}/>:null}
+    {preview?<AnalysisExcerpt variant="horoscope" className="" text={preview.join(' ').replace(/[.!?؟。]+$/u,'')} more={t.more} morePrefix="... " moreTitle={t.modalTitle.replace('{sign}',horoscopeCopy[locale].signs[sign])} onMore={()=>{
+      trackEvent('horoscope_more_click',{sign,locale});
+      void trackHoroscopeMoreClick(sign);
+      setOpen(true);
+      if(user===null||info?.freeLeft===0) void perform(true);
+    }}/> : null}
     {typeof document!=='undefined'&&open&&!plansOpen?createPortal(<div className="hc-access-overlay" role="presentation" onClick={()=>{if(!busy)setOpen(false);}}>
       <section className="hc-access-dialog" role="dialog" aria-modal="true" aria-labelledby="horoscope-access-title" dir={locale==='ar'?'rtl':undefined} onClick={event=>event.stopPropagation()} aria-busy={busy}>
         <button type="button" className="hc-access-close" aria-label={t.close} disabled={busy} onClick={()=>setOpen(false)}><X size={20} aria-hidden/></button>

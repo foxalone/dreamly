@@ -2,7 +2,7 @@
 
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
 import { localePath } from "@/lib/i18n/path";
-import { peekAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
+import { peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending, type AdUnlockPending } from "@/lib/adUnlock";
 import { queueDreamAnalysis } from "@/lib/dreamAnalysisHandoff";
 import { writeHomeDreamPending } from "@/lib/homeDreamPending";
 import { openPaywall } from "@/lib/paywall";
@@ -145,14 +145,7 @@ export default function QuickSymbolFab() {
     return () => window.removeEventListener(QUICK_SYMBOL_OPEN_EVENT, onOpen);
   }, []);
 
-  async function saveToDiary(params: {
-    query: string;
-    answer: string;
-    matched: boolean;
-    slug: string | null;
-    cost: number;
-    lens: DreamLens;
-  }) {
+  async function saveToDiary(params: NonNullable<AdUnlockPending["quickSymbolSave"]>) {
     const u = auth.currentUser;
     if (!u) return;
 
@@ -165,7 +158,8 @@ export default function QuickSymbolFab() {
     if (!slot.ok) {
       const data = await slot.json().catch(() => ({}));
       if (data?.code === "SAVE_IP_LIMIT") {
-        openPaywall({ kind: "save", source: "quick_symbol_save", retry: () => void saveToDiary(params) });
+        setAdUnlockPending({ kind: "save", quickSymbolSave: params });
+        openPaywall({ kind: "save", source: "quick_symbol_save" });
         return;
       }
       throw new Error(String(data?.error ?? "save slot failed"));
@@ -312,6 +306,17 @@ export default function QuickSymbolFab() {
   // After sign-in or ad return: restore the exact query and lens.
   useEffect(() => {
     if (!authReady || resumeStarted.current) return;
+    const pendingSave = peekAdUnlockPending("save");
+    if (user && pendingSave?.ready && pendingSave.quickSymbolSave && takeAdUnlockPending("save")) {
+      resumeStarted.current = true;
+      const saved = pendingSave.quickSymbolSave;
+      setQuery(saved.query);
+      setLens(saved.lens);
+      setResult({ matched: saved.matched, cost: saved.cost, answer: saved.answer, href: saved.slug ? localePath(`/dreams/${saved.slug}`, locale) : null });
+      setOpen(true);
+      void saveToDiary(saved).catch(() => setError(t.plansModal.adFailed));
+      return;
+    }
     const action = peekAdUnlockPending("analysis");
     // Keep an interrupted ad pending until recovery has booked its credit.
     if (action && !action.ready) return;

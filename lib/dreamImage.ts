@@ -10,7 +10,6 @@ const MINUTE = 60_000;
 const LEASE_MS = 2 * MINUTE;
 const AD_SESSION_MS = 8 * MINUTE;
 const IMAGE_LIMIT_BYTES = 700_000;
-const WEB_REWARD_DAILY_LIMIT = 3;
 
 type MobilePlatform = "android" | "ios";
 type Platform = "web" | MobilePlatform;
@@ -167,7 +166,7 @@ export async function readGalleryImage(id: string, thumb: boolean) {
 
 export async function createImageAttempt(uid: string, id: string, platform: Platform, scope: ImageScope = "journal", provider?: "petal") {
   const db = adminDb();
-  const { owner, dream, job } = references(uid, id, scope);
+  const { dream, job } = references(uid, id, scope);
   const attemptId = randomUUID();
   return db.runTransaction(async tx => {
     const [entry, image] = await tx.getAll(dream, job);
@@ -183,12 +182,6 @@ export async function createImageAttempt(uid: string, id: string, platform: Plat
     const budget = dailyBudget(now);
     if (current?.state !== "saved" && Number((await tx.get(budget.ref)).data()?.count ?? 0) >= budget.limit) {
       throw new DreamImageError("IMAGE_LIMIT", 429);
-    }
-    if (webPath) {
-      const allowance = owner.collection("dreamImageDailyBudgets").doc(budget.day);
-      if (Number((await tx.get(allowance)).get("webRewards") ?? 0) >= WEB_REWARD_DAILY_LIMIT) {
-        throw new DreamImageError("IMAGE_LIMIT", 429);
-      }
     }
     if ((current?.attemptedAt ?? 0) > now - 5000) throw new DreamImageError("PLEASE_RETRY", 429);
     tx.set(job, { attemptedAt: now }, { merge: true });
@@ -230,7 +223,7 @@ export async function claimWebImageReward(uid: string, id: string, attemptId: st
   const path = imageWebAdPath();
   if (!path) throw new DreamImageError("AD_UNAVAILABLE", 503);
   const db = adminDb();
-  const { owner, dream, job } = references(uid, id, scope);
+  const { dream, job } = references(uid, id, scope);
   const attempt = db.collection("dreamImageAdAttempts").doc(attemptId);
   await db.runTransaction(async tx => {
     const [entry, image, session] = await tx.getAll(dream, job, attempt);
@@ -242,14 +235,8 @@ export async function claimWebImageReward(uid: string, id: string, attemptId: st
     if (image.get("rewarded") === true) return;
     if (session.get("claimedAt")) throw new DreamImageError("AD_UNVERIFIED", 403);
 
-    // Web GPT reports the reward in the browser. This quota bounds the cost of client-reported grants.
-    const { day } = dailyBudget(now);
-    const allowance = owner.collection("dreamImageDailyBudgets").doc(day);
-    const used = Number((await tx.get(allowance)).get("webRewards") ?? 0);
-    if (used >= WEB_REWARD_DAILY_LIMIT) throw new DreamImageError("IMAGE_LIMIT", 429);
     const saved = image.get("state") === "saved";
     if (saved && scope === "journal") await publishAutomaticImage(tx, dream, entry.data(), image.data());
-    tx.set(allowance, { webRewards: used + 1 }, { merge: true });
     tx.update(attempt, { claimedAt: now });
     tx.set(job, { rewarded: true, rewardedAt: now }, { merge: true });
     if (saved) tx.update(dream, scope === "feed" ? { adminFeedImageReady: true } : { dreamImageReady: true });

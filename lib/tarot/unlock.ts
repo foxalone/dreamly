@@ -2,6 +2,7 @@ import { createHash, randomUUID } from "node:crypto";
 import type { Firestore } from "firebase-admin/firestore";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
 import { hasPaidAccess } from "@/lib/subscriptions/status";
+import { WEB_AD_STARTS_PER_MINUTE } from "@/lib/rewardedReceipt";
 import type { MajorArcanaId } from "./deck";
 
 export type TarotActor = { uid: string } | { guestId: string };
@@ -76,8 +77,8 @@ export async function startTarotAd(actor: TarotActor, guestId: string, day: stri
     ]);
     if ((grant.exists && grant.data()?.cardId === cardId) || (guestGrant?.exists && guestGrant.data()?.cardId === cardId)) throw new TarotUnlockError(409, "ALREADY_UNLOCKED");
     const minute = Math.floor(now / 60_000), used = rate.data()?.minute === minute ? count(rate.data()?.count) : 0;
-    if (used >= 5 || count(rate.data()?.dailyCount) >= 60) throw new TarotUnlockError(429, "RATE_LIMITED");
-    tx.set(rateRef, { minute, count: used + 1, dailyCount: count(rate.data()?.dailyCount) + 1 });
+    if (used >= WEB_AD_STARTS_PER_MINUTE) throw new TarotUnlockError(429, "RATE_LIMITED");
+    tx.set(rateRef, { minute, count: used + 1 });
     tx.set(db.doc(`tarot_ad_challenges/${challenge}`), { subject, guestSubject, day, cardId, createdAt: now, expiresAt: Math.min(now + 10 * 60_000, Date.parse(`${day}T00:00:00Z`) + 86_400_000), used: false });
   });
   return { challenge, day };

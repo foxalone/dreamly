@@ -185,9 +185,10 @@ export async function guestAdReward(
   rewardId?: string,
   database?: Firestore,
   kind: GuestAdKind = "analysis",
-  target?: TranslationAdTarget
+  target?: TranslationAdTarget,
+  source?: "offerwall",
 ) {
-  return guestAdRewardForNetwork(guestId, hashIp(ip), grant, rewardId, database, kind, target);
+  return guestAdRewardForNetwork(guestId, hashIp(ip), grant, rewardId, database, kind, target, source);
 }
 
 /** AdMob callbacks arrive from Google, so use the guest's network hash captured before showing the ad. */
@@ -199,6 +200,7 @@ export async function guestAdRewardForNetwork(
   database?: Firestore,
   kind: GuestAdKind = "analysis",
   target?: TranslationAdTarget,
+  source?: "offerwall",
 ) {
   const db = database ?? adminDb();
   const dayKey = utcDayKey();
@@ -207,35 +209,46 @@ export async function guestAdRewardForNetwork(
   const ipRef = db.collection("guestQuickSymbolIp").doc(`${networkHash}_${dayKey}`);
   return db.runTransaction(async (tx) => {
     const receiptRef = grant && rewardId ? guestRef.collection("adRewardReceipts").doc(rewardId) : null;
+    const webTranslation = source === "offerwall" && kind === "translate" ? target : undefined;
+    const unlockRef = webTranslation ? guestRef.collection("translationUnlocks").doc(webTranslation.sharedDreamId) : null;
+    const unlocked = unlockRef ? await tx.get(unlockRef) : null;
     const receipt = receiptRef ? await tx.get(receiptRef) : null;
     const guest = (await tx.get(guestRef)).data() ?? {};
     const network = (await tx.get(ipRef)).data() ?? {};
     const today = guest[f.dayKey] === dayKey ? Number(guest[f.today] ?? 0) : 0;
     const ipToday = Number(network[f.today] ?? 0);
-    const leftToday = f.perDay === null ? null : Math.max(0, f.perDay - Math.max(today, ipToday));
+    const leftToday = source === "offerwall" || f.perDay === null ? null : Math.max(0, f.perDay - Math.max(today, ipToday));
     const credits = kind === "translate"
-      ? Number(!!target && matchingTranslationAdGrant(guest.translationAdGrant, target))
+      ? Number(webTranslation ? !!unlocked?.data()?.langs?.[webTranslation.targetLang] : !!target && matchingTranslationAdGrant(guest.translationAdGrant, target))
       : Math.max(0, Number(guest[f.credits] ?? 0));
     if (receipt?.exists) {
+      if ((receipt.data()?.kind ?? "analysis") !== kind) throw new Error("REWARD_KIND_MISMATCH");
       if (kind === "translate" && (receipt.data()?.sharedDreamId !== target?.sharedDreamId || receipt.data()?.targetLang !== target?.targetLang)) throw new Error("REWARD_TARGET_MISMATCH");
       return { credits, leftToday, replayed: true };
     }
     if (grant && !receiptRef) throw new Error("INVALID_REWARD_ID");
     if (grant && kind === "translate" && !target) throw new Error("TRANSLATION_TARGET_REQUIRED");
     if (kind === "translate") {
-      if (!grant || leftToday === null || leftToday === 0) return { credits, leftToday };
+      if (!grant || leftToday === 0) return { credits, leftToday };
       tx.create(receiptRef!, { kind, ...target, createdAt: FieldValue.serverTimestamp() });
+      if (webTranslation && unlockRef && !credits) {
+        const now = Date.now();
+        tx.set(unlockRef, {
+          sharedDreamId: webTranslation.sharedDreamId, updatedAtMs: now,
+          langs: { [webTranslation.targetLang]: { atMs: now, source: "rewarded_ad", paid: false } },
+        }, { merge: true });
+      }
       tx.set(guestRef, {
-        translationAdGrant: { ...target, expiresAtMs: Date.now() + TRANSLATION_AD_GRANT_MS },
+        ...(webTranslation ? {} : { translationAdGrant: { ...target, expiresAtMs: Date.now() + TRANSLATION_AD_GRANT_MS } }),
         adTranslateCredits: 0,
         [f.dayKey]: dayKey,
         [f.today]: today + 1,
       }, { merge: true });
       tx.set(ipRef, { [f.today]: ipToday + 1 }, { merge: true });
-      return { credits: 1, leftToday: leftToday - 1 };
+      return { credits: 1, leftToday: leftToday === null ? null : leftToday - 1 };
     }
     if (!grant) return { credits, leftToday };
-    tx.create(receiptRef!, { createdAt: FieldValue.serverTimestamp() });
+    tx.create(receiptRef!, { kind, createdAt: FieldValue.serverTimestamp() });
     tx.set(guestRef, {
       [f.credits]: credits + 1,
       [f.dayKey]: dayKey,
@@ -254,6 +267,7 @@ export async function guestReadingAd(
   rewardId: string | undefined,
   sharedDreamId: string,
   database?: Firestore,
+  source?: "offerwall",
 ) {
   const db = database ?? adminDb();
   const dayKey = utcDayKey();
@@ -261,27 +275,30 @@ export async function guestReadingAd(
   const ipRef = db.collection("guestQuickSymbolIp").doc(`${hashIp(ip)}_${dayKey}`);
   return db.runTransaction(async (tx) => {
     const receiptRef = grant && rewardId ? guestRef.collection("adRewardReceipts").doc(rewardId) : null;
+    const unlockRef = source === "offerwall" && sharedDreamId ? guestRef.collection("readingUnlocks").doc(sharedDreamId) : null;
+    const unlocked = unlockRef ? await tx.get(unlockRef) : null;
     const receipt = receiptRef ? await tx.get(receiptRef) : null;
     const guest = (await tx.get(guestRef)).data() ?? {};
     const network = (await tx.get(ipRef)).data() ?? {};
     const today = guest.adReadingRewardsDayKey === dayKey ? Number(guest.adReadingRewardsTodayCount ?? 0) : 0;
     const ipToday = Number(network.adReadingRewardsTodayCount ?? 0);
-    const leftToday = Math.max(0, AD_READING_REWARDS_PER_DAY - Math.max(today, ipToday));
-    const credits = Number(matchingReadingAdGrant(guest.readingAdGrant, sharedDreamId));
+    const leftToday = source === "offerwall" ? null : Math.max(0, AD_READING_REWARDS_PER_DAY - Math.max(today, ipToday));
+    const credits = Number(unlockRef ? !!unlocked?.exists : matchingReadingAdGrant(guest.readingAdGrant, sharedDreamId));
     if (receipt?.exists) {
-      if (receipt.data()?.sharedDreamId !== sharedDreamId) throw new Error("REWARD_TARGET_MISMATCH");
+      if (receipt.data()?.kind !== "reading" || receipt.data()?.sharedDreamId !== sharedDreamId) throw new Error("REWARD_TARGET_MISMATCH");
       return { credits, leftToday, replayed: true };
     }
     if (!grant || leftToday === 0) return { credits, leftToday };
     if (!receiptRef) throw new Error("INVALID_REWARD_ID");
     tx.create(receiptRef, { kind: "reading", sharedDreamId, createdAt: FieldValue.serverTimestamp() });
+    if (unlockRef && !unlocked?.exists) tx.create(unlockRef, { sharedDreamId, atMs: Date.now(), source: "rewarded_ad" });
     tx.set(guestRef, {
-      readingAdGrant: { sharedDreamId, expiresAtMs: Date.now() + READING_AD_GRANT_MS },
+      ...(unlockRef ? {} : { readingAdGrant: { sharedDreamId, expiresAtMs: Date.now() + READING_AD_GRANT_MS } }),
       adReadingRewardsDayKey: dayKey,
       adReadingRewardsTodayCount: today + 1,
     }, { merge: true });
     tx.set(ipRef, { adReadingRewardsTodayCount: ipToday + 1 }, { merge: true });
-    return { credits: 1, leftToday: leftToday - 1 };
+    return { credits: 1, leftToday: leftToday === null ? null : leftToday - 1 };
   });
 }
 

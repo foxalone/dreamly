@@ -5,8 +5,8 @@ import { guestAdReward, guestReadingAd, normalizeGuestAdKind, readClientIp, read
 
 import { readingDreamId } from "@/lib/readingAdGrant";
 import { validRewardId } from "@/lib/rewardedReceipt";
-import { translationAdTarget } from "@/lib/translationAdGrant";
-import { offerwallAnalysisReceiptId } from "../_lib/offerwallReward";
+import { translationAdResource, translationAdTarget } from "@/lib/translationAdGrant";
+import { offerwallReceiptId } from "../_lib/offerwallReward";
 
 /**
  * GET  ?kind=analysis|translate      → { credits, leftToday } (null leftToday for unlimited analysis ads)
@@ -30,25 +30,28 @@ async function handle(req: Request, grant: boolean) {
       return NextResponse.json({ code: "AD_UNVERIFIED" }, { status: 403 });
     }
     if (grant && !validRewardId(body.rewardId)) return NextResponse.json({ code: "INVALID_REWARD_ID" }, { status: 400 });
+    const receiptId = grant ? offerwallReceiptId(req) : undefined;
+    if (grant && !receiptId) return NextResponse.json({ code: "AD_UNVERIFIED" }, { status: 403 });
     const query = new URL(req.url).searchParams;
     const requestedKind = grant ? body.kind : query.get("kind");
+    if (requestedKind != null && requestedKind !== "analysis" && requestedKind !== "translate" && requestedKind !== "reading") {
+      return NextResponse.json({ code: "INVALID_KIND" }, { status: 400 });
+    }
     if (requestedKind === "reading") {
       const sharedDreamId = readingDreamId(grant ? body.sharedDreamId : query.get("sharedDreamId"));
-      if (grant && !sharedDreamId) return NextResponse.json({ code: "READING_TARGET_REQUIRED" }, { status: 400 });
-      const result = await guestReadingAd(guestId, readClientIp(req), grant, body.rewardId, sharedDreamId ?? "", undefined);
+      if (grant && (!sharedDreamId || sharedDreamId === "__adGrant")) return NextResponse.json({ code: "READING_TARGET_REQUIRED" }, { status: 400 });
+      const result = await guestReadingAd(guestId, readClientIp(req), grant, receiptId ?? undefined, sharedDreamId ?? "", undefined, "offerwall");
       if (grant && result.credits === 0 && !result.replayed) {
         return NextResponse.json({ code: "AD_DAILY_LIMIT" }, { status: 429 });
       }
       return NextResponse.json(result, { headers: { "Cache-Control": "no-store" } });
     }
     const kind = normalizeGuestAdKind(requestedKind);
-    const receiptId = grant && kind === "analysis" ? offerwallAnalysisReceiptId(req) : body.rewardId;
-    if (grant && !receiptId) return NextResponse.json({ code: "AD_UNVERIFIED" }, { status: 403 });
     const target = kind === "translate"
       ? translationAdTarget(grant ? body.sharedDreamId : query.get("sharedDreamId"), grant ? body.targetLang : query.get("targetLang"))
       : null;
-    if (grant && kind === "translate" && !target) return NextResponse.json({ code: "TRANSLATION_TARGET_REQUIRED" }, { status: 400 });
-    const result = await guestAdReward(guestId, readClientIp(req), grant, receiptId, undefined, kind, target ?? undefined);
+    if (grant && kind === "translate" && (!target || !translationAdResource(target.sharedDreamId))) return NextResponse.json({ code: "TRANSLATION_TARGET_REQUIRED" }, { status: 400 });
+    const result = await guestAdReward(guestId, readClientIp(req), grant, receiptId ?? undefined, undefined, kind, target ?? undefined, "offerwall");
     if (grant && result.credits === 0 && !result.replayed) {
       return NextResponse.json({ code: "AD_DAILY_LIMIT" }, { status: 429 });
     }

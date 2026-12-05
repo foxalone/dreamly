@@ -1,11 +1,11 @@
 "use client";
 
 import AdWaitBar from "@/app/components/AdWaitBar";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { User } from "firebase/auth";
 import { auth } from "@/lib/firebase";
-import { clearOfferwallEntitlement, navigateToAd } from "@/lib/adUnlock";
+import { navigateToAd } from "@/lib/adUnlock";
 import { ensureUserProfileOnSignIn } from "@/lib/auth/ensureUserProfile";
 import { signInWithOptions } from "@/lib/auth/signInWithOptions";
 import type { Locale } from "@/lib/i18n/config";
@@ -27,6 +27,7 @@ export function TarotAccessDialog({ day, cardId, locale, onClose }: Props) {
   const [openingAd, setOpeningAd] = useState(false);
   const [plans, setPlans] = useState(false);
   const [purchaseFallback, setPurchaseFallback] = useState(false);
+  const startedAd = useRef(false);
   const returnTo = window.location.pathname + window.location.search + window.location.hash;
   const readingUrl = `${localePath(`/tarot/${day}/${cardId}`, locale)}?${new URLSearchParams({ back: returnTo })}`;
 
@@ -94,7 +95,7 @@ export function TarotAccessDialog({ day, cardId, locale, onClose }: Props) {
     } finally { setBusy(false); }
   }
 
-  async function watchAd() {
+  const watchAd = useCallback(async () => {
     if (busy) return;
     setBusy(true); setError(false); setOpeningAd(true);
     try {
@@ -107,12 +108,17 @@ export function TarotAccessDialog({ day, cardId, locale, onClose }: Props) {
       if (!response.ok) throw new Error("ad start failed");
       const result = await response.json() as { challenge: string };
       if (!result.challenge) throw new Error("ad challenge missing");
-      clearOfferwallEntitlement();
       const query = new URLSearchParams({ kind: "tarot", challenge: result.challenge, next: readingUrl, back: returnTo, locale });
       // The AdSense Offerwall runs on a document load, and a client route change leaves this dialog mounted.
       navigateToAd(`/ad/unlock?${query.toString()}`, () => { setOpeningAd(false); setBusy(false); });
     } catch { setOpeningAd(false); setError(true); setBusy(false); setPurchaseFallback(true); setPlans(true); }
-  }
+  }, [busy, cardId, day, headersFor, load, locale, readingUrl, returnTo]);
+
+  useEffect(() => {
+    if (!info || info.unlocked || info.tier === "paid" || busy || startedAd.current) return;
+    startedAd.current = true;
+    void watchAd();
+  }, [busy, info, watchAd]);
 
   const description = info?.tier === "guest" ? copy.guest : copy.adOrPlan;
   return createPortal(<>

@@ -7,8 +7,8 @@ import { grantAdReward, grantReadingReward } from "../_lib/subscription";
 
 import { readingDreamId } from "@/lib/readingAdGrant";
 import { validRewardId } from "@/lib/rewardedReceipt";
-import { translationAdTarget } from "@/lib/translationAdGrant";
-import { offerwallAnalysisReceiptId } from "../_lib/offerwallReward";
+import { translationAdResource, translationAdTarget } from "@/lib/translationAdGrant";
+import { offerwallReceiptId } from "../_lib/offerwallReward";
 
 type Body = { checkOnly?: unknown; noAdAvailable?: unknown; dreamText?: unknown; dreamId?: unknown; attemptId?: unknown; idToken?: unknown; kind?: unknown; rewardId?: unknown; sharedDreamId?: unknown; targetLang?: unknown };
 
@@ -28,19 +28,22 @@ async function grantReward(req: Request) {
       return NextResponse.json({ yourfitPromo: allowed }, { status: allowed ? 200 : 403, headers: { "Cache-Control": "no-store" } });
     }
     if (!validRewardId(body.rewardId)) return NextResponse.json({ code: "INVALID_REWARD_ID" }, { status: 400 });
+    if (body.kind != null && body.kind !== "analysis" && body.kind !== "save" && body.kind !== "translate" && body.kind !== "reading") {
+      return NextResponse.json({ code: "INVALID_KIND" }, { status: 400 });
+    }
+    const receiptId = offerwallReceiptId(req);
+    if (!receiptId) return NextResponse.json({ code: "AD_UNVERIFIED" }, { status: 403 });
     if (body.kind === "reading") {
       const sharedDreamId = readingDreamId(body.sharedDreamId);
-      if (!sharedDreamId) return NextResponse.json({ code: "READING_TARGET_REQUIRED" }, { status: 400 });
-      const reading = await grantReadingReward(auth.uid, body.rewardId, sharedDreamId);
+      if (!sharedDreamId || sharedDreamId === "__adGrant") return NextResponse.json({ code: "READING_TARGET_REQUIRED" }, { status: 400 });
+      const reading = await grantReadingReward(auth.uid, receiptId, sharedDreamId, undefined, "offerwall");
       if ("error" in reading) return reading.error;
       return NextResponse.json({ ok: true, credits: reading.credits, leftToday: reading.leftToday });
     }
     const kind = body.kind === "save" ? "save" : body.kind === "translate" ? "translate" : "analysis";
-    const receiptId = kind === "analysis" ? offerwallAnalysisReceiptId(req) : body.rewardId;
-    if (!receiptId) return NextResponse.json({ code: "AD_UNVERIFIED" }, { status: 403 });
     const target = kind === "translate" ? translationAdTarget(body.sharedDreamId, body.targetLang) : null;
-    if (kind === "translate" && !target) return NextResponse.json({ code: "TRANSLATION_TARGET_REQUIRED" }, { status: 400 });
-    const res = await grantAdReward(auth.uid, kind, receiptId, undefined, target ?? undefined);
+    if (kind === "translate" && (!target || !translationAdResource(target.sharedDreamId))) return NextResponse.json({ code: "TRANSLATION_TARGET_REQUIRED" }, { status: 400 });
+    const res = await grantAdReward(auth.uid, kind, receiptId, undefined, target ?? undefined, "offerwall");
     if ("error" in res) return res.error;
     if (kind === "analysis") await recordAttemptAccess(body.attemptId, auth.uid, readGuestId(req));
     return NextResponse.json({ ok: true, credits: res.credits, leftToday: res.leftToday });

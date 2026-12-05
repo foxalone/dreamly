@@ -1,4 +1,4 @@
-import { analysisAdReturnPath, analysisPromoUrl, markAdUnlockReady, peekAdUnlockPending } from "./adUnlock";
+import { adUnlockUrl, analysisAdReturnPath, markAdUnlockReady, navigateToAd, peekAdUnlockPending, setAdUnlockPending, type AdUnlockPending } from "./adUnlock";
 
 const KEY = "dreamly.offerwallSession";
 type OfferwallSession = {
@@ -86,15 +86,9 @@ export function hasUnconfirmedOfferwallReturn(text: string, cookie: string): boo
     (session.status === "yourfit" || (session.shown && session.status === "watching"));
 }
 
-/** Retry a selected dream with YourFit if the previous Google overlay never confirmed access. */
-export function offerwallRetryUrl(url: string, dreamText: string | undefined, cookie: string): string {
-  if (!dreamText) return url;
-  const session = recoverOfferwallSession(cookie);
-  if (session?.dreamText !== dreamText) return url;
-  if (session.status === "yourfit") {
-    // An explicit retry after the fallback is a fresh Google attempt.
-    try { sessionStorage.removeItem(KEY); } catch { /* Storage is optional. */ }
-    return url;
-  }
-  return session.status === "watching" && session.shown ? analysisPromoUrl(url) : url;
+/** Keep the selected dream and its analysis settings through the ad or checkout. */
+export function openAnalysisAd(next: string, pending: Pick<AdUnlockPending, "dreamText" | "dreamId" | "attemptId" | "returnTo" | "analysisLens">) {
+  try { sessionStorage.removeItem(KEY); } catch { /* Storage is optional. */ }
+  setAdUnlockPending({ kind: "analysis", ...pending });
+  navigateToAd(adUnlockUrl("analysis", next));
 }

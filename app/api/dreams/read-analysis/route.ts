@@ -5,7 +5,7 @@ import { readFullSharedDreamAnalysis } from "@/lib/ensureSharedDreamAnalysis";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { matchingReadingAdGrant, readingDreamId } from "@/lib/readingAdGrant";
 import { hasPaidAccess } from "@/lib/subscriptions/status";
-import { readGuestId } from "../_lib/guestQuota";
+import { newGuestId, readGuestId, setGuestCookie } from "../_lib/guestQuota";
 import { requireSignedInUid } from "../_lib/requireUser";
 import { AndroidRewardRequest } from "../_lib/androidReward";
 
@@ -74,7 +74,8 @@ export async function POST(req: Request) {
       if (opened) return NextResponse.json({ analysis });
     }
 
-    return NextResponse.json({ code: "GUEST_AD_REQUIRED" }, { status: 402 });
+    const response = NextResponse.json({ code: "GUEST_AD_REQUIRED" }, { status: 402 });
+    return guestId ? response : setGuestCookie(response, newGuestId());
   } catch (e) {
     console.error(e);
     return NextResponse.json({ error: e instanceof Error ? e.message : "Server error" }, { status: 500 });

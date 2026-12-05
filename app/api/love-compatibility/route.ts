@@ -95,7 +95,7 @@ export async function POST(request: Request) {
       const validPurchase = !!purchaseData && purchaseData.guestId === guestId && purchaseData.uid === buyerUid && purchaseData.used !== true;
       const validAd = !!grantData && grantData.guestId === guestId && grantData.completed === true && grantData.used !== true && grantData.expiresAt > Date.now();
       if (!paid && !localTesting && !validPurchase && !validAd) return "access";
-      if (!localTesting && Number(snapshot.data()?.count ?? 0) >= (paid || validPurchase ? 50 : 10)) return "limit";
+      if (!localTesting && !validAd && Number(snapshot.data()?.count ?? 0) >= 50) return "limit";
       transaction.set(ref, { count: FieldValue.increment(1), day, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
       if (validPurchase && purchaseRef) transaction.set(purchaseRef, { used: true, usedAt: Date.now() }, { merge: true });
       else if (grantRef) transaction.set(grantRef, { used: true, usedAt: Date.now() }, { merge: true });
