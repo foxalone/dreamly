@@ -14,11 +14,11 @@ function canClose(video: HTMLVideoElement) {
 }
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, locale, close, watch, error, waiting, onPlay, onEarned, onPaidOptions,
+  user, sessionId, attemptId, locale, close, watch, error, waiting, onPlay, onEarned, onAlreadyShown, onPaidOptions,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
   locale: Locale; close: string; watch: string; error: string; waiting: string;
-  onPlay: () => void; onEarned: () => void; onPaidOptions: () => void;
+  onPlay: () => void; onEarned: () => void; onAlreadyShown: () => void; onPaidOptions: () => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
   const started = useRef(false);
@@ -49,7 +49,11 @@ export default function AnalysisPromoVideo({
         const response = await requestReward("start");
         const result = await response.json();
         if (video.current !== element) return;
-        if (result.code === "YOURFIT_ALREADY_SHOWN" || result.code === "ANALYSIS_ALREADY_USED") {
+        if (result.code === "YOURFIT_ALREADY_SHOWN") {
+          onAlreadyShown();
+          return;
+        }
+        if (result.code === "ANALYSIS_ALREADY_USED") {
           onPaidOptions();
           return;
         }
@@ -72,7 +76,7 @@ export default function AnalysisPromoVideo({
     } finally {
       pending.current = false;
     }
-  }, [locale, onPaidOptions, onEarned, requestReward]);
+  }, [locale, onAlreadyShown, onEarned, onPaidOptions, requestReward]);
 
   useEffect(() => {
     const onVisibility = () => {

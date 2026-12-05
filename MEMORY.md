@@ -2,7 +2,7 @@
 
 ## Web dream analysis ads — 2026-12-05
 
-Open Google directly when a web analysis needs an unlock. If Google cannot show or confirm an ad, use the YourFit video for the first analysis and at most once per account or anonymous browser identity. Use the browser language, with English as the default. After a prior analysis or YourFit viewing, offer the existing $0.99 single interpretation before the monthly and yearly subscriptions.
+Open Google directly when a web analysis needs an unlock. If Google cannot show or confirm an ad, use the YourFit video for the first analysis and at most once per account or anonymous browser identity. Use the browser language, with English as the default. If YourFit has already been shown and Google fails again, offer the Dreamly download dialog with App Store, Google Play, Amazon Appstore and Huawei AppGallery. If YourFit is unavailable because a prior analysis was completed without it, offer the existing $0.99 single interpretation before the monthly and yearly subscriptions.
 
 For web rewarded actions, try Google for every new unlock, including consecutive actions and manual retries. Offerwall rewards for saves, readings and translations have no daily ad quota. Reading and translation access stays attached to the exact content and language that earned it. Web images use their existing Google Publisher Tag slot and remain subject to the site's generation budget.
 

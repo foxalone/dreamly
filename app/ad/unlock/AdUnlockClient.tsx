@@ -30,9 +30,10 @@ import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
 import { isJaDreamFormPath } from "@/lib/jaPilotPaths";
 import { yourfitPromoCopy } from "@/lib/i18n/yourfitPromo";
 import AnalysisPromoVideo from "./AnalysisPromoVideo";
+import DreamlyInstallDialog from "./DreamlyInstallDialog";
 import FeaturedAyetFallback, { type FeaturedFallbackOutcome } from "./FeaturedAyetFallback";
 
-type Phase = "waiting" | "showing" | "checking" | "house-ad" | "analysis-payment" | "granting" | "done" | "unavailable" | "failed";
+type Phase = "waiting" | "showing" | "checking" | "house-ad" | "install-app" | "analysis-payment" | "granting" | "done" | "unavailable" | "failed";
 
 // How long Google gets to render the Offerwall before we give up.
 const APPEAR_TIMEOUT_MS = 12_000;
@@ -531,16 +532,22 @@ export default function AdUnlockClient() {
     report.current?.("ad_resume_started");
     router.replace(next);
   }, [next, promoLocale, router, user]);
+  const showInstallDialog = useCallback(() => setPhase("install-app"), []);
+  const closeAnalysisFallback = () => {
+    report.current?.("back");
+    clearAdUnlockPending("analysis");
+    router.replace(back);
+  };
   const showAnalysisPayment = useCallback(() => setPhase("analysis-payment"), []);
+
+  if (phase === "install-app") {
+    return <DreamlyInstallDialog locale={locale} onClose={closeAnalysisFallback} />;
+  }
 
   if (phase === "analysis-payment") {
     return <main lang={locale} dir={localeDir(locale)}>
       <LocaleProvider locale={locale} messages={t}>
-        <PlansModal open onClose={() => {
-          report.current?.("back");
-          clearAdUnlockPending("analysis");
-          router.replace(back);
-        }} onPlanSelected={() => clearAdUnlockPending("analysis")} source="ad_unavailable_analysis" title={t.plansModal.saveTitle}
+        <PlansModal open onClose={closeAnalysisFallback} onPlanSelected={() => clearAdUnlockPending("analysis")} source="ad_unavailable_analysis" title={t.plansModal.saveTitle}
           body={t.plansModal.unlimitedNote} oneTime={oneTime} />
       </LocaleProvider>
     </main>;
@@ -559,6 +566,7 @@ export default function AdUnlockClient() {
         trackEvent("yourfit_promo_impression", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
       }}
       onEarned={handlePromoEarned}
+      onAlreadyShown={showInstallDialog}
       onPaidOptions={showAnalysisPayment} />;
   }
 
