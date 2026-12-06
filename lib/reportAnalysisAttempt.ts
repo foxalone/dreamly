@@ -17,15 +17,19 @@ export function reportAnalysisAttempt(event: AttemptEvent, dreamText?: string, e
 /** Find the attempt for the selected pending dream only. */
 export function pendingAnalysisAttemptId(dreamText?: string) {
   const action = peekAdUnlockPending("analysis");
+  if (action?.attemptId && (dreamText === undefined || action.dreamText === dreamText)) return action.attemptId;
   const text = dreamText ?? action?.dreamText;
-  if (text && action?.dreamText === text && action.attemptId) return action.attemptId;
   return text ? readHomeDreamQueue().find((item) => item.text === text)?.analysisAttemptId : undefined;
 }
 
 /** Capture the ID before sign-in/import/navigation removes the pending dream. */
-export function analysisAttemptReporter(dreamText?: string) {
-  const text = dreamText ?? peekAdUnlockPending("analysis")?.dreamText;
-  const id = text ? pendingAnalysisAttemptId(text)
+export function analysisAttemptReporter(dreamText?: string, getIdToken?: () => Promise<string | undefined>) {
+  const id = dreamText !== undefined || peekAdUnlockPending("analysis") ? pendingAnalysisAttemptId(dreamText)
     : readHomeDreamQueue().find((item) => item.resumeAnalysis && item.analysisAttemptId && !item.analysis)?.analysisAttemptId;
-  return (event: AttemptEvent, details?: { httpStatus?: number }) => { if (id) reportAnalysisAttempt(event, undefined, id, undefined, details); };
+  const token = id && getIdToken ? Promise.resolve().then(getIdToken).catch(() => undefined) : undefined;
+  return (event: AttemptEvent, details?: { httpStatus?: number }) => {
+    if (!id) return;
+    if (token) void token.then((idToken) => reportAnalysisAttempt(event, undefined, id, idToken, details));
+    else reportAnalysisAttempt(event, undefined, id, undefined, details);
+  };
 }

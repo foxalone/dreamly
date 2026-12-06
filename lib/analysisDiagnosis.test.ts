@@ -27,6 +27,15 @@ test("known technical failures, limits and confirmed cancellation remain distinc
   assert.equal(analysisDiagnosis(limited, now).kind, "access");
 });
 
+test("the final YourFit eligibility result explains access after a Google player timeout", () => {
+  const attempt = row(["analysis_submitted", "credits_required", "ad_page_opened", "ad_shown", "ad_player_start_timeout"], { status: "blocked", reason: "credits_required", httpStatus: 402 });
+  assert.equal(analysisDiagnosis(attempt, now).evidence?.event, "ad_player_start_timeout");
+  attempt.events!.push({ event: "yourfit_analysis_already_used", atMs: now, httpStatus: 403 });
+  const result = analysisDiagnosis(attempt, now);
+  assert.equal(result.kind, "access");
+  assert.equal(result.evidence?.event, "yourfit_analysis_already_used");
+});
+
 test("recovered ad failure is superseded by access, then confirmed display", () => {
   const attempt = row(["ad_unavailable", "guest_free_access", "ad_resume_started"]);
   assert.equal(analysisDiagnosis(attempt, now).code, "resume_missing");

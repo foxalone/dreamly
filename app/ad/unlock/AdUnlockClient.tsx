@@ -113,7 +113,10 @@ export default function AdUnlockClient() {
   phaseRef.current = phase;
   useEffect(() => {
     if (kind !== "analysis" || report.current) return;
-    report.current = analysisAttemptReporter();
+    report.current = analysisAttemptReporter(undefined, async () => {
+      await auth.authStateReady();
+      return auth.currentUser?.getIdToken();
+    });
     report.current("ad_page_opened");
   }, [kind]);
   useEffect(() => {
@@ -247,7 +250,6 @@ export default function AdUnlockClient() {
         setPhase("granting");
         return;
       }
-      if (playerVisible) playerShownAt ??= now;
       if (!seen) {
         if (visible) {
           seen = true;
@@ -263,11 +265,16 @@ export default function AdUnlockClient() {
           noGoogleAd();
         }
       }
+      if (playerVisible && playerShownAt === null) {
+        playerShownAt = now;
+        report.current?.("ad_player_opened");
+      }
       const hasReceipt = hasNewOfferwallEntitlement(cookie, initialEntitlement);
       if (isAnalysis && !timedOut && !hasReceipt && !document.hidden &&
           (playerShownAt === null || visible) && analysisOfferwallStalled(now, started, playerShownAt)) {
         timedOut = true;
-        if (seen) report.current?.("ad_stalled");
+        if (playerShownAt !== null) report.current?.("ad_stalled");
+        else if (seen) report.current?.("ad_player_start_timeout");
         else {
           trackEvent("offerwall_unavailable", { kind });
           report.current?.("ad_unavailable");
@@ -556,13 +563,19 @@ export default function AdUnlockClient() {
     report.current?.("ad_resume_started");
     router.replace(next);
   }, [next, promoLocale, router, user]);
-  const showInstallDialog = useCallback(() => setPhase("install-app"), []);
+  const showInstallDialog = useCallback(() => {
+    report.current?.("yourfit_already_shown", { httpStatus: 403 });
+    setPhase("install-app");
+  }, []);
   const closeAnalysisFallback = () => {
     report.current?.("back");
     clearAdUnlockPending("analysis");
     router.replace(back);
   };
-  const showAnalysisPayment = useCallback(() => setPhase("analysis-payment"), []);
+  const showAnalysisPayment = useCallback(() => {
+    report.current?.("yourfit_analysis_already_used", { httpStatus: 403 });
+    setPhase("analysis-payment");
+  }, []);
 
   if (phase === "install-app") {
     return <DreamlyInstallDialog locale={locale} onClose={closeAnalysisFallback} />;

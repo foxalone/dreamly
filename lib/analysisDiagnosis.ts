@@ -21,7 +21,9 @@ export function analysisDiagnosis(row: DiagnosisRow, now = Date.now()) {
     return result("unlock_rejected", "service");
   }
   const grant = last("ad_access_granted", "ad_reward_confirmed", "auth_succeeded", "guest_free_access");
-  const failure = last("ad_grant_rejected", "ad_grant_network_failed", "ad_grant_timeout", "ad_auth_timeout", "ad_reward_failed", "auth_unauthorized_domain", "auth_disabled", "auth_network_failed", "auth_popup_blocked", "auth_failed", "ad_unavailable");
+  const failure = last("ad_grant_rejected", "ad_grant_network_failed", "ad_grant_timeout", "ad_auth_timeout", "ad_reward_failed", "auth_unauthorized_domain", "auth_disabled", "auth_network_failed", "auth_popup_blocked", "auth_failed", "ad_unavailable", "ad_player_start_timeout");
+  const promoUnavailable = last("yourfit_already_shown", "yourfit_analysis_already_used");
+  if (promoUnavailable > Math.max(grant, failure)) return result("access_blocked", "access", events[promoUnavailable]);
   if (failure > grant) return events[failure]?.httpStatus === 429
     ? result("access_blocked", "access", events[failure]) : result("flow_failed", "service", events[failure]);
   if (["ad_unavailable", "ad_reward_failed", "auth_unauthorized_domain", "auth_disabled", "auth_network_failed", "auth_popup_blocked", "auth_failed", "ad_grant_rejected", "ad_grant_timeout", "ad_grant_network_failed", "ad_auth_timeout"].includes(row.reason) && grant < 0) return result("flow_failed", "service", { event: row.reason });
