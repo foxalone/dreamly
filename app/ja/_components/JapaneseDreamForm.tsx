@@ -1,6 +1,6 @@
 "use client";
 
-import { openAnalysisAd } from "@/lib/offerwallSession";
+import { analysisRequiresAd, openAnalysisAd } from "@/lib/offerwallSession";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
 import { peekAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
@@ -76,8 +76,7 @@ export default function JapaneseDreamForm({ returnTo, symbol }: { returnTo: stri
         return;
       }
 
-      if (data.code === "GUEST_LIMIT_REACHED" || data.code === "SUBSCRIPTION_REQUIRED" ||
-          data.code === "INSUFFICIENT_CREDITS" || data.code === "FREE_DAILY_LIMIT") {
+      if (analysisRequiresAd(data.code, response.status)) {
         if (data.code === "GUEST_LIMIT_REACHED") trackEvent("guest_limit_reached", { locale: "ja", source });
         sessionStorage.setItem(storageKey, dream);
         openAnalysisAd(returnTo, { dreamText: dream, returnTo, attemptId: attempt.current.id });

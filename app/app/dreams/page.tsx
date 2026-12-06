@@ -49,7 +49,7 @@ import { formatMessage } from "@/lib/i18n/messages";
 import { useDreamLens } from "@/app/components/DreamLensChips";
 import { openPaywall } from "@/lib/paywall";
 import { peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
-import { openAnalysisAd } from "@/lib/offerwallSession";
+import { analysisRequiresAd, openAnalysisAd } from "@/lib/offerwallSession";
 import { type DreamLens } from "@/lib/dream-lenses";
 import { requestSharedDreamLang } from "@/lib/requestSharedDreamLang";
 import {
@@ -1370,8 +1370,7 @@ export default function DreamsPage() {
         if (data2?.code === "DAILY_LIMIT") {
           throw new Error("DAILY_LIMIT");
         }
-        if (data2?.code === "FREE_DAILY_LIMIT" || data2?.code === "SUBSCRIPTION_REQUIRED" ||
-            data2?.code === "INSUFFICIENT_CREDITS" || res.status === 402) {
+        if (analysisRequiresAd(data2?.code, res.status)) {
           const journalPath = localePath("/app/dreams", locale);
           if (uid2 === auth.currentUser?.uid && journalPath === window.location.pathname.replace(/\/$/, "")) {
             openAnalysisAd(journalPath, { dreamId, attemptId: requestAttemptId, analysisLens });

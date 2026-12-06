@@ -25,7 +25,7 @@ import { normalizeEscapeNoteCopy, type EscapeNoteCopy } from "@/lib/escapeNote";
 import { normalizeGuestShareCopy, type GuestShareCopy } from "@/lib/guestShareCopy";
 import { reportAnalysisAttempt, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { queueDreamAnalysis, takeDreamAnalysisResume } from "@/lib/dreamAnalysisHandoff";
-import { hasUnconfirmedOfferwallReturn, openAnalysisAd } from "@/lib/offerwallSession";
+import { analysisRequiresAd, hasUnconfirmedOfferwallReturn, openAnalysisAd } from "@/lib/offerwallSession";
 
 /**
  * Anonymous share right after a reading.
@@ -310,11 +310,10 @@ export function useDreamAsk({
         // A late quota response belongs to the journal that started it, not
         // whichever page the user has since opened.
         if (!mounted.current || window.location.pathname.replace(/\/$/, "") !== journalPath) return;
-        if (data?.code === "GUEST_LIMIT_REACHED" || data?.code === "SUBSCRIPTION_REQUIRED" ||
-            data?.code === "INSUFFICIENT_CREDITS" || data?.code === "FREE_DAILY_LIMIT") {
-          if (data.code === "GUEST_LIMIT_REACHED") trackEvent("guest_limit_reached", { source });
+        if (analysisRequiresAd(data?.code, res.status)) {
+          if (data?.code === "GUEST_LIMIT_REACHED") trackEvent("guest_limit_reached", { source });
           persistPending(dream, "");
-          openAnalysisAd(journalPath, { dreamText: dream, attemptId });
+          openAnalysisAd(journalPath, { dreamText: dream, attemptId, analysisLens: lens });
           return;
         }
         if (data?.code === "DAILY_LIMIT") {

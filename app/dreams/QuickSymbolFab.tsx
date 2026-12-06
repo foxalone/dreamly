@@ -5,6 +5,7 @@ import { localePath } from "@/lib/i18n/path";
 import { peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending, type AdUnlockPending } from "@/lib/adUnlock";
 import { queueDreamAnalysis } from "@/lib/dreamAnalysisHandoff";
 import { writeHomeDreamPending } from "@/lib/homeDreamPending";
+import { analysisRequiresAd, openAnalysisAd } from "@/lib/offerwallSession";
 import { openPaywall } from "@/lib/paywall";
 
 import { useEffect, useRef, useState } from "react";
@@ -230,9 +231,12 @@ export default function QuickSymbolFab() {
       const data = await res.json().catch(() => ({}));
 
       if (!res.ok) {
-        if (["GUEST_LIMIT_REACHED", "AUTH_REQUIRED", "SUBSCRIPTION_REQUIRED", "INSUFFICIENT_CREDITS", "FREE_DAILY_LIMIT"].includes(data?.code)) {
-          // AI interpretations are continued and displayed in Dreams, including
-          // when the short-symbol endpoint first discovers an access requirement.
+        if (analysisRequiresAd(data?.code, res.status)) {
+          writeHomeDreamPending(q, { analysis: "", resumeAnalysis: false, lang: locale, lens: nextLens, shareToFeed: false });
+          openAnalysisAd(localePath("/app/dreams", locale), { dreamText: q, analysisLens: nextLens });
+          return;
+        }
+        if (data?.code === "AUTH_REQUIRED") {
           router.push(queueDreamAnalysis(q, locale, nextLens, false));
           return;
         }

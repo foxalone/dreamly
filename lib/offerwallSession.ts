@@ -92,3 +92,8 @@ export function openAnalysisAd(next: string, pending: Pick<AdUnlockPending, "dre
   setAdUnlockPending({ kind: "analysis", ...pending });
   navigateToAd(adUnlockUrl("analysis", next));
 }
+
+export function analysisRequiresAd(code: unknown, status: number): boolean {
+  return status === 402 || code === "GUEST_LIMIT_REACHED" || code === "SUBSCRIPTION_REQUIRED" ||
+    code === "INSUFFICIENT_CREDITS" || code === "FREE_DAILY_LIMIT";
+}

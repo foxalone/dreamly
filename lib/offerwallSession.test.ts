@@ -1,8 +1,19 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { clearAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "./adUnlock";
-import { hasUnconfirmedOfferwallReturn, openAnalysisAd, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
+import { analysisRequiresAd, hasUnconfirmedOfferwallReturn, openAnalysisAd, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
 import { localePath } from "./i18n/path";
+
+test("analysis entry points distinguish advertising access from sign-in, quota, and server failures", () => {
+  assert.equal(analysisRequiresAd("GUEST_LIMIT_REACHED", 401), true);
+  assert.equal(analysisRequiresAd("SUBSCRIPTION_REQUIRED", 402), true);
+  assert.equal(analysisRequiresAd("FREE_DAILY_LIMIT", 402), true);
+  assert.equal(analysisRequiresAd("INSUFFICIENT_CREDITS", 402), true);
+  assert.equal(analysisRequiresAd(undefined, 402), true);
+  assert.equal(analysisRequiresAd("AUTH_REQUIRED", 401), false);
+  assert.equal(analysisRequiresAd("DAILY_LIMIT", 429), false);
+  assert.equal(analysisRequiresAd("AI_UNAVAILABLE", 503), false);
+});
 
 test("a completed guest ad survives Safari back/restore and explicit retries try Google again in every locale", (t) => {
   const previous = Object.getOwnPropertyDescriptor(globalThis, "sessionStorage");
