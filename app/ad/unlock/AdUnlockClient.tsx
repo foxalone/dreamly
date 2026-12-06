@@ -14,7 +14,7 @@ import { trackAuth, trackEvent } from "@/lib/analytics";
 import { ensureUserProfileOnSignIn } from "@/lib/auth/ensureUserProfile";
 import { signInWithOptions } from "@/lib/auth/signInWithOptions";
 import { isDreamlyAndroidApp } from "@/lib/auth/isDreamlyAndroidApp";
-import { DEFAULT_LOCALE, isLocale, localeDir } from "@/lib/i18n/config";
+import { DEFAULT_LOCALE, isLocale } from "@/lib/i18n/config";
 import { LocaleProvider } from "@/lib/i18n/LocaleProvider";
 import { browserLocale } from "@/lib/i18n/browser-language";
 import { getMessages } from "@/lib/i18n/messages";
@@ -30,10 +30,9 @@ import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
 import { isJaDreamFormPath } from "@/lib/jaPilotPaths";
 import { yourfitPromoCopy } from "@/lib/i18n/yourfitPromo";
 import AnalysisPromoVideo from "./AnalysisPromoVideo";
-import DreamlyInstallDialog from "./DreamlyInstallDialog";
 import FeaturedAyetFallback, { type FeaturedFallbackOutcome } from "./FeaturedAyetFallback";
 
-type Phase = "waiting" | "showing" | "checking" | "house-ad" | "install-app" | "analysis-payment" | "granting" | "done" | "unavailable" | "failed";
+type Phase = "waiting" | "showing" | "checking" | "house-ad" | "granting" | "done" | "unavailable" | "failed";
 
 // How long Google gets to render the Offerwall before we give up.
 const APPEAR_TIMEOUT_MS = 12_000;
@@ -563,37 +562,20 @@ export default function AdUnlockClient() {
     report.current?.("ad_resume_started");
     router.replace(next);
   }, [next, promoLocale, router, user]);
-  const showInstallDialog = useCallback(() => {
-    report.current?.("yourfit_already_shown", { httpStatus: 403 });
-    setPhase("install-app");
+  const reportPromoFailure = useCallback((httpStatus: number) => {
+    report.current?.("ad_grant_rejected", { httpStatus });
   }, []);
   const closeAnalysisFallback = () => {
     report.current?.("back");
     clearAdUnlockPending("analysis");
     router.replace(back);
   };
-  const showAnalysisPayment = useCallback(() => {
-    report.current?.("yourfit_analysis_already_used", { httpStatus: 403 });
-    setPhase("analysis-payment");
-  }, []);
-
-  if (phase === "install-app") {
-    return <DreamlyInstallDialog locale={locale} onClose={closeAnalysisFallback} />;
-  }
-
-  if (phase === "analysis-payment") {
-    return <main lang={locale} dir={localeDir(locale)}>
-      <LocaleProvider locale={locale} messages={t}>
-        <PlansModal open onClose={closeAnalysisFallback} onPlanSelected={() => clearAdUnlockPending("analysis")} source="ad_unavailable_analysis" title={t.plansModal.saveTitle}
-          body={t.plansModal.unlimitedNote} oneTime={oneTime} />
-      </LocaleProvider>
-    </main>;
-  }
 
   if (phase === "house-ad" && kind === "analysis" && user !== undefined) {
     const promoMessages = getMessages(promoLocale);
     return <AnalysisPromoVideo user={user} sessionId={rewardId.current} attemptId={pendingAnalysisAttemptId()} locale={promoLocale}
       close={yourfitPromoCopy[promoLocale].close} watch={promoMessages.plansModal.watchAd}
+      back={promoLocale === "ja" ? japaneseAdCopy.back : promoMessages.adUnlock.back}
       error={promoLocale === "ja" ? japaneseAdCopy.failed : promoMessages.plansModal.adFailed}
       waiting={promoLocale === "ja" ? japaneseAdCopy.waiting : promoMessages.adUnlock.waiting}
       onPlay={() => {
@@ -603,8 +585,8 @@ export default function AdUnlockClient() {
         trackEvent("yourfit_promo_impression", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
       }}
       onEarned={handlePromoEarned}
-      onAlreadyShown={showInstallDialog}
-      onPaidOptions={showAnalysisPayment} />;
+      onCancel={closeAnalysisFallback}
+      onFailure={reportPromoFailure} />;
   }
 
   if (phase === "house-ad" && (kind === "translate" || kind === "reading")) {
@@ -647,7 +629,7 @@ export default function AdUnlockClient() {
                 <span>{t.common.signIn}</span>
               </button>
             ) : null}
-            {!japanese && phase === "unavailable" && !showPaidChoices ? (
+            {kind !== "analysis" && !japanese && phase === "unavailable" && !showPaidChoices ? (
               <button type="button" className="dream-btn dream-btn--neutral mt-3 w-full" onClick={() => setShowPaidChoices(true)}>{actionPurchaseCopy[locale].title} · $0.99</button>
             ) : null}
           </>
@@ -656,7 +638,7 @@ export default function AdUnlockClient() {
       </div>
       <LocaleProvider locale={locale} messages={t}>
         <PlansModal
-          open={!japanese && !showFeaturedFallback && phase === "unavailable" && showPaidChoices}
+          open={kind !== "analysis" && !japanese && !showFeaturedFallback && phase === "unavailable" && showPaidChoices}
           onClose={() => setShowPaidChoices(false)}
           source={`ad_unavailable_${kind}`}
           title={kind === "translate" ? t.plansModal.translateTitle : kind === "reading" ? t.plansModal.readingTitle : kind === "save" ? t.plansModal.savesLimitTitle : m.title}

@@ -258,7 +258,7 @@ export async function grantAdReward(
   rewardId: string,
   database?: Firestore,
   target?: TranslationAdTarget,
-  source?: "offerwall",
+  source?: "offerwall" | "yourfit",
 ): Promise<{ uid: string; credits: number; leftToday: number | null } | { error: NextResponse }> {
   if (!uid) {
     return { error: jsonError("Sign in required.", "AUTH_REQUIRED", 401) };
@@ -297,7 +297,8 @@ export async function grantAdReward(
       if (hasPaidAccess(data)) throw new Error("AD_NOT_NEEDED");
       if (leftToday === 0) throw new Error("AD_DAILY_LIMIT");
       if (kind === "translate" && !target) return { error: NextResponse.json({ code: "TRANSLATION_TARGET_REQUIRED" }, { status: 400 }) };
-      const credits = toCount(data[f.credits]) + 1;
+      const balance = toCount(data[f.credits]);
+      const credits = source === "yourfit" && kind === "analysis" && balance > 0 ? balance : balance + 1;
       tx.create(receiptRef, { kind, ...(kind === "translate" ? target : {}), createdAt: FieldValue.serverTimestamp() });
       if (webTranslation) {
         if (!translationOpen) {

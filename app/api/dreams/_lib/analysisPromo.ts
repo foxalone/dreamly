@@ -1,11 +1,12 @@
-import { Timestamp } from "firebase-admin/firestore";
+import { Timestamp, type Firestore } from "firebase-admin/firestore";
 import { NextResponse } from "next/server";
 import { ANALYSIS_PROMO_WATCH_MS } from "@/lib/analysisPromo";
+import { ownsAnalysisAttempt } from "@/lib/analysisAttempts";
 import { validRewardId } from "@/lib/rewardedReceipt";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
-import { reserveFirstAnalysisPromo } from "./accountHouseAd";
+import { markWebAnalysisVideoShown, reserveFirstAnalysisPromo } from "./accountHouseAd";
 import { ANDROID_AD_REDEMPTION_MS } from "./androidReward";
-import { markYourfitAttemptEligible, recordAttemptAccess } from "./analysisAttempts";
+import { recordAttemptAccess } from "./analysisAttempts";
 import { guestAdReward, newGuestId, readClientIp, readGuestId, setGuestCookie } from "./guestQuota";
 import { requireSignedInUid } from "./requireUser";
 import { grantAdReward } from "./subscription";
@@ -15,6 +16,57 @@ const WEB_PROMO_STATE = "yourfitAnalysis";
 
 function reply(body: Record<string, unknown>, status = 200) {
   return NextResponse.json(body, { status, headers: { "Cache-Control": "no-store" } });
+}
+
+async function webAnalysisPromo(
+  request: Request, db: Firestore, sessionId: string, action: "start" | "complete", attemptId: unknown,
+  uid: string | null, existingGuest: string | null, browserGuest: string | null,
+) {
+  const guestId = uid ? null : browserGuest;
+  const ref = db.collection("androidAnalysisRewards").doc(sessionId);
+  const result = await db.runTransaction(async tx => {
+    const session = (await tx.get(ref)).data();
+    const now = Date.now();
+    if (!session && action === "start" && browserGuest && typeof attemptId === "string" && /^[a-f0-9]{64}$/.test(attemptId)) {
+      const attemptRef = db.collection("analysis_attempts").doc(attemptId);
+      const attempt = (await tx.get(attemptRef)).data();
+      if (!attempt || !ownsAnalysisAttempt(attempt, uid, guestId) || attempt.status === "succeeded" ||
+          ![401, 402].includes(attempt.httpStatus) || !Number.isInteger(attempt.requestCount) || attempt.requestCount < 1 ||
+          typeof attempt.startedAtMs !== "number" || now - attempt.startedAtMs >= WEB_SESSION_MS) return { state: "denied" } as const;
+      await markWebAnalysisVideoShown(db, tx, uid, browserGuest, now);
+      if (attempt.yourfitEligible !== true) tx.update(attemptRef, { yourfitEligible: true });
+      tx.create(ref, {
+        platform: "web", uid, guestId, state: WEB_PROMO_STATE, analysisAttemptId: attemptId, requestCount: attempt.requestCount,
+        promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS, adDeadlineMs: now + WEB_SESSION_MS,
+        expiresAt: Timestamp.fromMillis(now + WEB_SESSION_MS),
+      });
+      return { state: "playing" } as const;
+    }
+    if (!session || session.platform !== "web" || session.uid !== uid || session.guestId !== guestId ||
+        session.state !== WEB_PROMO_STATE || typeof session.adDeadlineMs !== "number" || now >= session.adDeadlineMs ||
+        (session.analysisAttemptId && session.analysisAttemptId !== attemptId)) return { state: "denied" } as const;
+    if (session.promoGrantBooked) return { state: "booked" } as const;
+    if (action === "start") return { state: "playing" } as const;
+    if (typeof session.promoReadyAtMs !== "number") return { state: "denied" } as const;
+    if (now < session.promoReadyAtMs) return { state: "early" } as const;
+    return { state: "granted", attemptId: session.analysisAttemptId, requestCount: session.requestCount } as const;
+  });
+  if (result.state === "denied") return reply({ code: "AD_UNAVAILABLE" }, 403);
+  if (result.state === "early") return reply({ code: "AD_CONFIRMATION_PENDING" }, 409);
+  if (result.state === "granted") {
+    // Tabs and retries for the same blocked request redeem a single credit.
+    const rewardId = result.attemptId ? `yourfit_${result.attemptId}_${result.requestCount}` : `yourfit_${sessionId}`;
+    if (uid) {
+      const grant = await grantAdReward(uid, "analysis", rewardId, db, undefined, "yourfit");
+      if ("error" in grant && (await grant.error.clone().json()).code !== "AD_NOT_NEEDED") return grant.error;
+    } else {
+      await guestAdReward(guestId!, readClientIp(request), true, rewardId, db, "analysis", undefined, "yourfit");
+    }
+    await ref.update({ promoGrantBooked: true });
+    await recordAttemptAccess(result.attemptId, uid, guestId, "ad_access_granted", undefined, db);
+  }
+  const response = reply({ state: result.state === "booked" ? "granted" : result.state });
+  return browserGuest && !existingGuest ? setGuestCookie(response, browserGuest) : response;
 }
 
 /** Start playback's timer, then book one credit after the minimum viewing time. */
@@ -38,32 +90,16 @@ export async function analysisPromo(request: Request, iosRoute = false) {
     if (!uid && !guestId) return reply({ code: "AD_REQUIRED" }, 402);
 
     const db = adminDb();
+    if (platform === "web") return await webAnalysisPromo(request, db, sessionId, action, body.attemptId, uid, existingGuest, browserGuest);
     const ref = db.collection("androidAnalysisRewards").doc(sessionId);
     const state = await db.runTransaction(async (tx) => {
       const session = (await tx.get(ref)).data();
       const now = Date.now();
-      if (!session && webStart) {
-        const availability = await reserveFirstAnalysisPromo(db, tx, uid, browserGuest!, now);
-        if (availability !== "eligible") return availability;
-        tx.create(ref, {
-          platform, uid, guestId, state: WEB_PROMO_STATE,
-          promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS, adDeadlineMs: now + WEB_SESSION_MS,
-          expiresAt: Timestamp.fromMillis(now + WEB_SESSION_MS),
-        });
-        return "playing";
-      }
       if (!session || (session.platform ?? "android") !== platform || session.uid !== uid || session.guestId !== guestId) return "denied";
-      if (platform !== "web") {
-        if (session.rewardTarget?.action !== "analysis" ||
-            (legacyAndroid && !String(session.unit ?? "").startsWith("ca-app-pub-"))) return "denied";
-        if (["granted", "redeeming", "redeemed"].includes(session.state) && session.redeemUntilMs > now) return "granted";
-        if (session.state !== "pending") return "denied";
-      } else if (session.state !== WEB_PROMO_STATE) {
-        return "denied";
-      }
-      if (typeof session.adDeadlineMs !== "number" || now >= session.adDeadlineMs) return webStart ? "used" : "denied";
-      if (platform === "web" && session.promoGrantBooked) return "booked";
-      if (webStart) return "used";
+      if (session.rewardTarget?.action !== "analysis" ||
+          (legacyAndroid && !String(session.unit ?? "").startsWith("ca-app-pub-"))) return "denied";
+      if (["granted", "redeeming", "redeemed"].includes(session.state) && session.redeemUntilMs > now) return "granted";
+      if (session.state !== "pending" || typeof session.adDeadlineMs !== "number" || now >= session.adDeadlineMs) return "denied";
       if (legacyAndroid && action === "start") {
         if (typeof session.promoReadyAtMs !== "number") tx.update(ref, { promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS });
         return "playing";
@@ -80,38 +116,19 @@ export async function analysisPromo(request: Request, iosRoute = false) {
         tx.update(ref, { promoGuestId: browserGuest, promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS });
         return "playing";
       }
-      if (typeof session.promoReadyAtMs !== "number" ||
-          (platform !== "web" && !legacyAndroid && (!browserGuest || session.promoGuestId !== browserGuest))) return "denied";
+      if (typeof session.promoReadyAtMs !== "number" || (!legacyAndroid && (!browserGuest || session.promoGuestId !== browserGuest))) return "denied";
       if (now < session.promoReadyAtMs) return "early";
-      if (platform !== "web") {
-        tx.update(ref, { state: "granted", completedAtMs: now, redeemUntilMs: now + ANDROID_AD_REDEMPTION_MS, rewardSource: "yourfit" });
-      }
+      tx.update(ref, { state: "granted", completedAtMs: now, redeemUntilMs: now + ANDROID_AD_REDEMPTION_MS, rewardSource: "yourfit" });
       return "granted";
     });
     if (state === "denied") return reply({ code: "AD_UNAVAILABLE" }, 403);
     if (state === "used" || state === "analyzed") {
-      const code = platform === "web" ? (state === "used" ? "YOURFIT_ALREADY_SHOWN" : "ANALYSIS_ALREADY_USED")
-        : body.purchaseFallback === true ? "ANALYSIS_PURCHASE_REQUIRED" : "AD_UNAVAILABLE";
+      const code = body.purchaseFallback === true ? "ANALYSIS_PURCHASE_REQUIRED" : "AD_UNAVAILABLE";
       const response = reply({ code }, 403);
       return browserGuest && !existingGuest ? setGuestCookie(response, browserGuest) : response;
     }
     if (state === "early") return reply({ code: "AD_CONFIRMATION_PENDING" }, 409);
-    if (platform === "web" && state === "playing") {
-      await markYourfitAttemptEligible(body.attemptId, uid, guestId);
-    }
-    if (platform === "web" && state === "granted") {
-      // A lost response or a second Complete request reuses the same credit.
-      const rewardId = `yourfit_${sessionId}`;
-      if (uid) {
-        const grant = await grantAdReward(uid, "analysis", rewardId, db);
-        if ("error" in grant && (await grant.error.clone().json()).code !== "AD_NOT_NEEDED") return grant.error;
-      } else {
-        await guestAdReward(guestId!, readClientIp(request), true, rewardId, db);
-      }
-      await ref.update({ promoGrantBooked: true });
-      await recordAttemptAccess(body.attemptId, uid, guestId);
-    }
-    const response = reply({ state: state === "booked" ? "granted" : state });
+    const response = reply({ state });
     return browserGuest && !existingGuest ? setGuestCookie(response, browserGuest) : response;
   } catch {
     return reply({ code: "AD_REWARD_FAILED" }, 503);

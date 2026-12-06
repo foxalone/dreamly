@@ -24,12 +24,15 @@ import {
   setGuestCookie,
 } from "../_lib/guestQuota";
 import { dreamLensPrompt, parseDreamLens } from "@/lib/dream-lenses";
+import { isLocale } from "@/lib/i18n/config";
+import { finishAnalysisAttempt, startAnalysisAttempt } from "../_lib/analysisAttempts";
 
 export const runtime = "nodejs";
 
 type Body = {
   query?: string;
   lens?: string;
+  lang?: string;
   idToken?: string;
 };
 
@@ -135,6 +138,19 @@ export async function POST(req: Request) {
     const finish = <T extends NextResponse>(res: T): T =>
       guestId ? setGuestCookie(res, guestId) : res;
 
+    async function adRequired(res: NextResponse) {
+      if (res.status !== 401 && res.status !== 402) return finish(res);
+      const startedAt = Date.now();
+      const lang = isLocale(body.lang) ? body.lang : "en";
+      const attemptId = await startAnalysisAttempt({ text: query, lang, lens, uid, guestId, source: "quick_symbol" }, req);
+      if (attemptId) {
+        const data = await res.clone().json().catch(() => ({}));
+        await finishAnalysisAttempt(attemptId, res.status, data.code, data, startedAt);
+        res.headers.set("X-Dreamly-Attempt", attemptId);
+      }
+      return finish(res);
+    }
+
     const match = findBestDreamMatch(query, lens);
 
     // Strong dictionary match → free
@@ -168,7 +184,7 @@ export async function POST(req: Request) {
     if (isGuest && guestId) {
       const booked = await consumeGuestAsk(guestId, clientIp);
       if (!booked.ok) {
-        return finish(
+        return adRequired(
           NextResponse.json(
             {
               error: "Watch a short ad to interpret your dream.",
@@ -182,7 +198,7 @@ export async function POST(req: Request) {
       guestBooking = booked;
     } else if (uid) {
       const access = await consumeAnalysisAccess(uid);
-      if ("error" in access) return access.error;
+      if ("error" in access) return adRequired(access.error);
       charge = access.charge;
     }
 

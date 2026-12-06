@@ -1,6 +1,6 @@
 import AdNavigationNotice from "./components/AdNavigationNotice";
+import AdSenseLoader from "./components/AdSenseLoader";
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import "./fonts.css";
 import "./globals.css";
 import InstallPwaBanner from "./components/InstallPwaBanner";
@@ -95,14 +95,8 @@ export default function RootLayout({
             <PaywallHost />
           </PwaLaunch>
         </AppI18n>
-        {/* AdSense inserts scripts into head; start it only after React hydrates that markup. */}
-        <Script
-          id="adsense-loader"
-          strategy="afterInteractive"
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2484539106050736"
-          crossOrigin="anonymous"
-        />
+        {/* Insert Google's unmodified head tag after React hydrates the document. */}
+        <AdSenseLoader />
       </body>
     </html>
   );

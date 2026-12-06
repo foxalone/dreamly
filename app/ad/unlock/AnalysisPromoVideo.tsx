@@ -14,11 +14,11 @@ function canClose(video: HTMLVideoElement) {
 }
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, locale, close, watch, error, waiting, onPlay, onEarned, onAlreadyShown, onPaidOptions,
+  user, sessionId, attemptId, locale, close, watch, back, error, waiting, onPlay, onEarned, onCancel, onFailure,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
-  locale: Locale; close: string; watch: string; error: string; waiting: string;
-  onPlay: () => void; onEarned: () => void; onAlreadyShown: () => void; onPaidOptions: () => void;
+  locale: Locale; close: string; watch: string; back: string; error: string; waiting: string;
+  onPlay: () => void; onEarned: () => void; onCancel: () => void; onFailure: (status: number) => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
   const started = useRef(false);
@@ -49,19 +49,14 @@ export default function AnalysisPromoVideo({
         const response = await requestReward("start");
         const result = await response.json();
         if (video.current !== element) return;
-        if (result.code === "YOURFIT_ALREADY_SHOWN") {
-          onAlreadyShown();
-          return;
-        }
-        if (result.code === "ANALYSIS_ALREADY_USED") {
-          onPaidOptions();
-          return;
-        }
         if (response.ok && result.state === "granted") {
           onEarned();
           return;
         }
-        if (!response.ok || result.state !== "playing") throw new Error("PROMO_UNAVAILABLE");
+        if (!response.ok || result.state !== "playing") {
+          if (!response.ok) onFailure(response.status);
+          throw new Error("PROMO_UNAVAILABLE");
+        }
         started.current = true;
         element.src = analysisPromoVideo(locale);
       }
@@ -76,7 +71,7 @@ export default function AnalysisPromoVideo({
     } finally {
       pending.current = false;
     }
-  }, [locale, onAlreadyShown, onEarned, onPaidOptions, requestReward]);
+  }, [locale, onEarned, onFailure, requestReward]);
 
   useEffect(() => {
     const onVisibility = () => {
@@ -110,7 +105,10 @@ export default function AnalysisPromoVideo({
     setFailed(false);
     try {
       const response = await requestReward("complete");
-      if (!response.ok) throw new Error("PROMO_REWARD_FAILED");
+      if (!response.ok) {
+        onFailure(response.status);
+        throw new Error("PROMO_REWARD_FAILED");
+      }
       onEarned();
     } catch {
       setFailed(true);
@@ -146,6 +144,7 @@ export default function AnalysisPromoVideo({
           {phase === "ready" && !closeAvailable ? (
             <button type="button" className="dream-primary-btn px-4 py-2" onClick={() => { void play(); }}>{watch}</button>
           ) : null}
+          {failed ? <button type="button" className="dream-btn dream-btn--neutral px-4 py-2" onClick={onCancel}>{back}</button> : null}
         </div>
       ) : null}
     </main>

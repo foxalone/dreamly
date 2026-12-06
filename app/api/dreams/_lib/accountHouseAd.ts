@@ -97,6 +97,15 @@ export function webAnalysisVideoShown(guest: DocumentData | undefined): boolean 
     (guest?.yourfitAnalysisAccount?.source === "account" && typeof guest.yourfitAnalysisAccount.sharedDreamId === "string");
 }
 
+/** Keep the original one-time markers for the native trial flow. */
+export async function markWebAnalysisVideoShown(db: Firestore, tx: Transaction, uid: string | null, guestId: string, now: number) {
+  const guestRef = db.collection("guestQuickSymbol").doc(guestId);
+  const receiptRef = uid ? db.collection("users").doc(uid).collection("houseAdGrants").doc(WEB_ANALYSIS_VIDEO_RECEIPT) : null;
+  const [guest, receipt] = await Promise.all([tx.get(guestRef), receiptRef ? tx.get(receiptRef) : null]);
+  if (!webAnalysisVideoShown(guest.data())) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
+  if (receiptRef && !receipt?.exists) tx.create(receiptRef, { shownAtMs: now });
+}
+
 /** One YourFit video across web and mobile, and only before the viewer's first analysis. */
 export async function reserveFirstAnalysisPromo(db: Firestore, tx: Transaction, uid: string | null, browserGuest: string, now: number) {
   const guestRef = db.collection("guestQuickSymbol").doc(browserGuest);

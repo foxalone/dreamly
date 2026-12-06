@@ -141,10 +141,10 @@ export async function reportAttemptEvent(id: string, uid: string | null, guestId
 }
 
 /** Server evidence of granted/rejected access or a consumed quota slot, with ownership checked. */
-export async function recordAttemptAccess(id: unknown, uid: string | null, guestId: string | null, event: "ad_access_granted" | "guest_free_access" | "ad_credit_used" | "ad_grant_rejected" = "ad_access_granted", details?: unknown) {
+export async function recordAttemptAccess(id: unknown, uid: string | null, guestId: string | null, event: "ad_access_granted" | "guest_free_access" | "ad_credit_used" | "ad_grant_rejected" = "ad_access_granted", details?: unknown, database?: Firestore) {
   if (typeof id !== "string" || !/^[a-f0-9]{64}$/.test(id)) return;
   try {
-    const db = adminFirestore();
+    const db = database ?? adminFirestore();
     const ref = db.collection("analysis_attempts").doc(id);
     await db.runTransaction(async (tx) => {
       const row = (await tx.get(ref)).data();
@@ -153,18 +153,4 @@ export async function recordAttemptAccess(id: unknown, uid: string | null, guest
       tx.update(ref, { events: appendAttemptEvent(row, event, "server", now, attemptEventDetails(details)), updatedAtMs: now });
     });
   } catch (error) { console.warn("Analysis access logging failed", error); }
-}
-
-
-/** Eligibility is not a grant: it only permits recording the pre-result promotion. */
-export async function markYourfitAttemptEligible(id: unknown, uid: string | null, guestId: string | null) {
-  if (typeof id !== "string" || !/^[a-f0-9]{64}$/.test(id)) return;
-  try {
-    const db = adminFirestore();
-    const ref = db.collection("analysis_attempts").doc(id);
-    await db.runTransaction(async tx => {
-      const row = (await tx.get(ref)).data();
-      if (row && ownsAnalysisAttempt(row, uid, guestId)) tx.update(ref, { yourfitEligible: true });
-    });
-  } catch (error) { console.warn("YourFit eligibility logging failed", error); }
 }

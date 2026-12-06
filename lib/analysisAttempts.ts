@@ -33,7 +33,7 @@ export function analysisAttemptContext(
   headers: Headers,
   geo: { cityId: string; city: string; country: string; admin1: string; source: string } | null,
 ) {
-  const sources = ["home_ask", "guest_journal", "dictionary_search", "symbol_inline", "journal", "android"];
+  const sources = ["home_ask", "guest_journal", "dictionary_search", "symbol_inline", "quick_symbol", "journal", "android"];
   const country = geo?.country || (headers.get("x-vercel-ip-country") ?? "").trim().toUpperCase();
   return {
     cityId: geo?.cityId ?? null, city: geo?.city ?? null,

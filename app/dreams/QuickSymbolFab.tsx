@@ -226,14 +226,15 @@ export default function QuickSymbolFab() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "same-origin",
-        body: JSON.stringify(idToken ? { query: q, lens: nextLens, idToken } : { query: q, lens: nextLens }),
+        body: JSON.stringify({ query: q, lens: nextLens, lang: locale, ...(idToken ? { idToken } : {}) }),
       });
       const data = await res.json().catch(() => ({}));
 
       if (!res.ok) {
         if (analysisRequiresAd(data?.code, res.status)) {
-          writeHomeDreamPending(q, { analysis: "", resumeAnalysis: false, lang: locale, lens: nextLens, shareToFeed: false });
-          openAnalysisAd(localePath("/app/dreams", locale), { dreamText: q, analysisLens: nextLens });
+          const attemptId = res.headers.get("X-Dreamly-Attempt") ?? undefined;
+          writeHomeDreamPending(q, { analysis: "", resumeAnalysis: false, lang: locale, lens: nextLens, shareToFeed: false, analysisAttemptId: attemptId });
+          openAnalysisAd(localePath("/app/dreams", locale), { dreamText: q, analysisLens: nextLens, attemptId });
           return;
         }
         if (data?.code === "AUTH_REQUIRED") {

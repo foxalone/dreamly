@@ -186,7 +186,7 @@ export async function guestAdReward(
   database?: Firestore,
   kind: GuestAdKind = "analysis",
   target?: TranslationAdTarget,
-  source?: "offerwall",
+  source?: "offerwall" | "yourfit",
 ) {
   return guestAdRewardForNetwork(guestId, hashIp(ip), grant, rewardId, database, kind, target, source);
 }
@@ -200,7 +200,7 @@ export async function guestAdRewardForNetwork(
   database?: Firestore,
   kind: GuestAdKind = "analysis",
   target?: TranslationAdTarget,
-  source?: "offerwall",
+  source?: "offerwall" | "yourfit",
 ) {
   const db = database ?? adminDb();
   const dayKey = utcDayKey();
@@ -248,14 +248,15 @@ export async function guestAdRewardForNetwork(
       return { credits: 1, leftToday: leftToday === null ? null : leftToday - 1 };
     }
     if (!grant) return { credits, leftToday };
+    const nextCredits = source === "yourfit" && credits > 0 ? credits : credits + 1;
     tx.create(receiptRef!, { kind, createdAt: FieldValue.serverTimestamp() });
     tx.set(guestRef, {
-      [f.credits]: credits + 1,
+      [f.credits]: nextCredits,
       [f.dayKey]: dayKey,
       [f.today]: today + 1,
     }, { merge: true });
     tx.set(ipRef, { [f.today]: ipToday + 1 }, { merge: true });
-    return { credits: credits + 1, leftToday };
+    return { credits: nextCredits, leftToday };
   });
 }
 
