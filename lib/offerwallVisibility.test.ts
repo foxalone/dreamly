@@ -56,12 +56,12 @@ test("a preloaded or hidden Google player does not count as a displayed ad", () 
   }
 });
 
-test("analysis gives Google five seconds to open its player and lets it finish once shown", () => {
+test("analysis gives Google two seconds to open its player and lets it finish once shown", () => {
   const started = 2_000;
-  assert.equal(analysisOfferwallStalled(started + 4_999, started, null), false);
-  assert.equal(analysisOfferwallStalled(started + 5_000, started, null), true);
-  const playerShown = started + 4_900;
-  assert.equal(analysisOfferwallStalled(started + 5_000, started, playerShown), false);
+  assert.equal(analysisOfferwallStalled(started + 1_999, started, null), false);
+  assert.equal(analysisOfferwallStalled(started + 2_000, started, null), true);
+  const playerShown = started + 1_900;
+  assert.equal(analysisOfferwallStalled(started + 2_000, started, playerShown), false);
   assert.equal(analysisOfferwallStalled(playerShown + 74_999, started, playerShown), false);
   assert.equal(analysisOfferwallStalled(playerShown + 75_000, started, playerShown), true);
 });

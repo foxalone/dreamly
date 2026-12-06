@@ -1,6 +1,6 @@
 import { isOfferwallElement } from "./adUnlock";
 
-export const ANALYSIS_OFFERWALL_START_TIMEOUT_MS = 5_000;
+export const ANALYSIS_OFFERWALL_START_TIMEOUT_MS = 2_000;
 export const OFFERWALL_PLAYBACK_TIMEOUT_MS = 75_000;
 
 function isVisibleOverlay(element: HTMLElement): boolean {
