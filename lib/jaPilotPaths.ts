@@ -475,6 +475,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "father-hugging-you",
     ],
   },
+  {
+    updatedAt: "2026-12-06",
+    slugs: [
+      "walking-in-mud",
+      "sinking-in-mud",
+      "dead-snake",
+      "many-snakes",
+      "big-snake",
+      "snakes-in-water",
+      "pulling-teeth",
+      "rotten-teeth",
+      "losing-teeth",
+      "big-fish",
+      "catching-fish",
+      "fish-in-clear-water",
+      "fish-tank",
+      "flying-bird",
+      "bird-nest",
+      "singing-bird",
+      "flock-of-birds",
+      "white-horse",
+      "riding-horse",
+      "wild-horse",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
