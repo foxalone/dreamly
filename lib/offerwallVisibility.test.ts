@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { analysisOfferwallStalled, offerwallVisible } from "./offerwallVisibility";
+import { analysisOfferwallStalled, offerwallPlayerVisible, offerwallVisible } from "./offerwallVisibility";
 
 test("ad completion detects full-sized Google containers hidden directly or through a parent", () => {
   const previous = Object.getOwnPropertyDescriptor(globalThis, "getComputedStyle");
@@ -31,11 +31,37 @@ test("ad completion detects full-sized Google containers hidden directly or thro
   }
 });
 
-test("a stuck analysis choice falls back sooner than a Google ad the viewer opened", () => {
-  const shown = 2000;
-  assert.equal(analysisOfferwallStalled(shown + 17_999, shown, null), false);
-  assert.equal(analysisOfferwallStalled(shown + 18_000, shown, null), true);
-  const clicked = shown + 6500;
-  assert.equal(analysisOfferwallStalled(clicked + 60_000, shown, clicked), false);
-  assert.equal(analysisOfferwallStalled(clicked + 75_000, shown, clicked), true);
+test("a preloaded or hidden Google player does not count as a displayed ad", () => {
+  const previous = Object.getOwnPropertyDescriptor(globalThis, "getComputedStyle");
+  Object.defineProperty(globalThis, "getComputedStyle", {
+    configurable: true, value: () => ({ display: "block", visibility: "visible", opacity: "1" }),
+  });
+  const player = { parentElement: null, hidden: false, getBoundingClientRect: () => ({ width: 900, height: 700 }) };
+  let ariaHidden = true;
+  const root = {
+    querySelectorAll: (selector: string) => {
+      assert.equal(selector, '[data-slotcar-rewarded="true"][aria-hidden="false"]');
+      return ariaHidden ? [] : [player];
+    },
+  } as unknown as Document;
+  try {
+    assert.equal(offerwallPlayerVisible(root), false);
+    ariaHidden = false;
+    assert.equal(offerwallPlayerVisible(root), true);
+    player.hidden = true;
+    assert.equal(offerwallPlayerVisible(root), false);
+  } finally {
+    if (previous) Object.defineProperty(globalThis, "getComputedStyle", previous);
+    else Reflect.deleteProperty(globalThis, "getComputedStyle");
+  }
+});
+
+test("analysis gives Google five seconds to open its player and lets it finish once shown", () => {
+  const started = 2_000;
+  assert.equal(analysisOfferwallStalled(started + 4_999, started, null), false);
+  assert.equal(analysisOfferwallStalled(started + 5_000, started, null), true);
+  const playerShown = started + 4_900;
+  assert.equal(analysisOfferwallStalled(started + 5_000, started, playerShown), false);
+  assert.equal(analysisOfferwallStalled(playerShown + 74_999, started, playerShown), false);
+  assert.equal(analysisOfferwallStalled(playerShown + 75_000, started, playerShown), true);
 });

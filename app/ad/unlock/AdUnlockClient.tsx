@@ -22,7 +22,7 @@ import { localeFromPathname } from "@/lib/i18n/path";
 import type { PaywallKind } from "@/lib/paywall";
 import { analysisAttemptReporter, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { hasNewOfferwallEntitlement, offerwallEntitlement, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "@/lib/offerwallSession";
-import { analysisOfferwallStalled, offerwallVisible } from "@/lib/offerwallVisibility";
+import { ANALYSIS_OFFERWALL_START_TIMEOUT_MS, OFFERWALL_PLAYBACK_TIMEOUT_MS, analysisOfferwallStalled, offerwallPlayerVisible, offerwallVisible } from "@/lib/offerwallVisibility";
 import { markLoveMatchAdReady } from "@/lib/loveMatchAd";
 import PlansModal from "@/app/components/PlansModal";
 import type { OneTimePurchase } from "@/app/components/OneTimePurchaseButton";
@@ -38,6 +38,7 @@ type Phase = "waiting" | "showing" | "checking" | "house-ad" | "install-app" | "
 // How long Google gets to render the Offerwall before we give up.
 const APPEAR_TIMEOUT_MS = 12_000;
 const FEATURED_AYET_APPEAR_TIMEOUT_MS = 6_000;
+const CHOICE_TIMEOUT_MS = 18_000;
 const ENTITLEMENT_WAIT_MS = 5_000;
 const POLL_MS = 300;
 const GOOGLE_RETURN_KEY = "dreamly:adGoogleReturn";
@@ -194,7 +195,8 @@ export default function AdUnlockClient() {
   // Watch the DOM for the Offerwall overlay.
   useEffect(() => {
     if (!watchGoogle) return;
-    const saved = kind === "analysis" ? startOfferwallSession(next, rewardId.current, document.cookie) : null;
+    const isAnalysis = kind === "analysis";
+    const saved = isAnalysis ? startOfferwallSession(next, rewardId.current, document.cookie) : null;
     if (saved) rewardId.current = saved.rewardId;
     const initialEntitlement = saved?.initialEntitlement ?? offerwallEntitlement(document.cookie);
     // A remembered appearance is not completion: after a reload Google may
@@ -204,6 +206,7 @@ export default function AdUnlockClient() {
     let overlayClosedAt: number | null = null;
     let shownAt = Date.now();
     let interactedAt: number | null = null;
+    let playerShownAt: number | null = null;
     const noGoogleAd = () => {
       if (openingFallback.current) return;
       // The featured forecast's signed fallback can still yield to a late Google ad.
@@ -213,8 +216,10 @@ export default function AdUnlockClient() {
       }
       openingFallback.current = true;
       const url = new URL(window.location.href);
-      if (kind === "analysis") window.location.replace(analysisPromoUrl(url.pathname + url.search));
-      else {
+      if (isAnalysis) {
+        updateOfferwallSession({ status: "yourfit" });
+        window.location.replace(analysisPromoUrl(url.pathname + url.search));
+      } else {
         url.searchParams.set(AD_FALLBACK_PARAM, "1");
         window.location.replace(url.pathname + url.search);
       }
@@ -227,42 +232,57 @@ export default function AdUnlockClient() {
     const started = Date.now();
     const tick = () => {
       if (openingFallback.current) return;
+      const now = Date.now();
       const cookie = document.cookie;
-      const recovered = kind === "analysis" ? recoverOfferwallSession(cookie) : null;
+      const recovered = isAnalysis ? recoverOfferwallSession(cookie) : null;
       if (recovered?.status === "granted") {
         markAdUnlockReady();
         setPhase("done");
         router.replace(recovered.next);
         return;
       }
-      const visible = offerwallVisible();
+      const playerVisible = isAnalysis && offerwallPlayerVisible();
+      const visible = playerVisible || offerwallVisible();
       if (recovered?.status === "completed" && !visible) {
         setPhase("granting");
         return;
       }
+      if (playerVisible) playerShownAt ??= now;
       if (!seen) {
         if (visible) {
           seen = true;
-          shownAt = Date.now();
-          if (kind === "analysis") updateOfferwallSession({ shown: true });
+          shownAt = now;
+          if (isAnalysis) updateOfferwallSession({ shown: true });
           trackEvent("offerwall_shown", { kind });
           report.current?.("ad_shown");
           setPhase("showing");
-        } else if (!timedOut && Date.now() - started >= appearTimeoutMs) {
+        } else if (!isAnalysis && !timedOut && now - started >= appearTimeoutMs) {
           timedOut = true;
           trackEvent("offerwall_unavailable", { kind });
           report.current?.("ad_unavailable");
           noGoogleAd();
         }
-        if (!seen) return;
       }
       const hasReceipt = hasNewOfferwallEntitlement(cookie, initialEntitlement);
+      if (isAnalysis && !timedOut && !hasReceipt && !document.hidden &&
+          (playerShownAt === null || visible) && analysisOfferwallStalled(now, started, playerShownAt)) {
+        timedOut = true;
+        if (seen) report.current?.("ad_stalled");
+        else {
+          trackEvent("offerwall_unavailable", { kind });
+          report.current?.("ad_unavailable");
+        }
+        noGoogleAd();
+        return;
+      }
+      if (!seen || (isAnalysis && playerShownAt === null && !hasReceipt)) return;
       if (visible) {
         overlayClosedAt = null;
-        if (!hasReceipt && !document.hidden) {
+        if (!isAnalysis && !hasReceipt && !document.hidden) {
           const googleFrameFocused = document.activeElement?.closest('iframe[class*="fc-"], iframe[id^="fc-"], [class*="fc-"] iframe, [id^="fc-"] iframe');
-          if (googleFrameFocused || document.fullscreenElement) interactedAt ??= Date.now();
-          if (analysisOfferwallStalled(Date.now(), shownAt, interactedAt)) {
+          if (googleFrameFocused || document.fullscreenElement) interactedAt ??= now;
+          const stalled = interactedAt === null ? now - shownAt >= CHOICE_TIMEOUT_MS : now - interactedAt >= OFFERWALL_PLAYBACK_TIMEOUT_MS;
+          if (stalled) {
             report.current?.("ad_stalled");
             noGoogleAd();
           }
@@ -272,14 +292,14 @@ export default function AdUnlockClient() {
       if (!hasReceipt) {
         // The choice can close before the player opens or the entitlement
         // arrives. Allow that transition without granting on close alone.
-        overlayClosedAt ??= Date.now();
-        if (Date.now() - overlayClosedAt >= ENTITLEMENT_WAIT_MS) {
+        overlayClosedAt ??= now;
+        if (now - overlayClosedAt >= ENTITLEMENT_WAIT_MS) {
           report.current?.("ad_reward_failed");
           noGoogleAd();
         }
         return;
       }
-      if (kind === "analysis") updateOfferwallSession({ status: "completed" });
+      if (isAnalysis) updateOfferwallSession({ status: "completed" });
       report.current?.("ad_overlay_closed");
       setPhase("granting");
     };
@@ -288,13 +308,17 @@ export default function AdUnlockClient() {
     // Do not defer this to requestAnimationFrame: Google may navigate/restore
     // the source page as it removes the overlay, before another frame runs.
     const observer = new MutationObserver(tick);
-    observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "hidden"] });
-    document.addEventListener("click", markInteraction, true);
+    observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "style", "hidden", "aria-hidden", "data-slotcar-rewarded"] });
+    if (isAnalysis) document.addEventListener("visibilitychange", tick);
+    else document.addEventListener("click", markInteraction, true);
     tick();
+    const startTimeout = isAnalysis ? setTimeout(tick, ANALYSIS_OFFERWALL_START_TIMEOUT_MS) : undefined;
     const id = setInterval(tick, POLL_MS);
     return () => {
       observer.disconnect();
-      document.removeEventListener("click", markInteraction, true);
+      if (isAnalysis) document.removeEventListener("visibilitychange", tick);
+      else document.removeEventListener("click", markInteraction, true);
+      clearTimeout(startTimeout);
       clearInterval(id);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

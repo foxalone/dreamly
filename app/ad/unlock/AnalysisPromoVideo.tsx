@@ -127,7 +127,7 @@ export default function AnalysisPromoVideo({
         className="absolute inset-0 size-full object-contain"
         onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); onPlay(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
-        onEnded={() => setCloseAvailable(true)}
+        onEnded={() => { setCloseAvailable(true); void confirm(); }}
         onError={() => { setFailed(true); setPhase("ready"); }}
       />
       {closeAvailable ? (

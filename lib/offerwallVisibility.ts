@@ -1,28 +1,39 @@
 import { isOfferwallElement } from "./adUnlock";
 
+export const ANALYSIS_OFFERWALL_START_TIMEOUT_MS = 5_000;
+export const OFFERWALL_PLAYBACK_TIMEOUT_MS = 75_000;
+
+function isVisibleOverlay(element: HTMLElement): boolean {
+  const rect = element.getBoundingClientRect();
+  if (rect.width * rect.height <= 10_000) return false;
+  for (let ancestor: HTMLElement | null = element; ancestor; ancestor = ancestor.parentElement) {
+    const style = getComputedStyle(ancestor);
+    if (ancestor.hidden || style.display === "none" || style.visibility === "hidden" ||
+        style.visibility === "collapse" || style.opacity === "0" || style.contentVisibility === "hidden") return false;
+  }
+  return true;
+}
+
 /** Google can leave full-sized fc containers mounted after hiding the ad. */
 export function offerwallVisible(root: Document = document): boolean {
   const nodes = root.querySelectorAll<HTMLElement>('[class*="fc-"], [id^="fc-"]');
   for (const el of nodes) {
-    if (!isOfferwallElement(el)) continue;
-    const rect = el.getBoundingClientRect();
-    if (rect.width * rect.height <= 10_000) continue;
-    let visible = true;
-    for (let ancestor: HTMLElement | null = el; ancestor; ancestor = ancestor.parentElement) {
-      const style = getComputedStyle(ancestor);
-      if (ancestor.hidden || style.display === "none" || style.visibility === "hidden" ||
-          style.visibility === "collapse" || style.opacity === "0" || style.contentVisibility === "hidden") {
-        visible = false;
-        break;
-      }
-    }
-    if (visible) return true;
+    if (isOfferwallElement(el) && isVisibleOverlay(el)) return true;
   }
   return false;
 }
 
-/** The choice dialog can remain open even though a playable ad never started. */
-export function analysisOfferwallStalled(now: number, shownAt: number, interactedAt: number | null) {
-  // After the visitor interacts, allow enough time for a rewarded video.
-  return interactedAt === null ? now - shownAt >= 18_000 : now - interactedAt >= 75_000;
+/** AdSense exposes the fullscreen rewarded player separately from the choice dialog. */
+export function offerwallPlayerVisible(root: Document = document): boolean {
+  const players = root.querySelectorAll<HTMLElement>('[data-slotcar-rewarded="true"][aria-hidden="false"]');
+  for (const player of players) {
+    if (isVisibleOverlay(player)) return true;
+  }
+  return false;
+}
+
+export function analysisOfferwallStalled(now: number, startedAt: number, playerShownAt: number | null) {
+  return playerShownAt === null
+    ? now - startedAt >= ANALYSIS_OFFERWALL_START_TIMEOUT_MS
+    : now - playerShownAt >= OFFERWALL_PLAYBACK_TIMEOUT_MS;
 }
