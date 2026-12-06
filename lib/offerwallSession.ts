@@ -1,4 +1,4 @@
-import { adUnlockUrl, analysisAdReturnPath, markAdUnlockReady, navigateToAd, peekAdUnlockPending, setAdUnlockPending, type AdUnlockPending } from "./adUnlock";
+import { adUnlockUrl, analysisAdReturnPath, keepPendingAnalysisForGoogle, markAdUnlockReady, navigateToAd, peekAdUnlockPending, setAdUnlockPending, type AdUnlockPending } from "./adUnlock";
 
 const KEY = "dreamly.offerwallSession";
 type OfferwallSession = {
@@ -62,6 +62,7 @@ export function updateOfferwallSession(update: Partial<Pick<OfferwallSession, "s
   const session = readOfferwallSession();
   if (session) {
     save({ ...session, ...update });
+    if (update.shown) keepPendingAnalysisForGoogle();
     if (update.status === "granted") markAdUnlockReady();
   }
 }

@@ -55,6 +55,7 @@ export type AdUnlockPending = {
   /** Set only after the server confirms ad access or the first-free fallback. */
   ready?: boolean;
   yourfitPromo?: boolean;
+  googleOfferwallShown?: boolean;
   atMs: number;
 };
 
@@ -147,6 +148,18 @@ export function markAdUnlockReady(kind?: PaywallKind, yourfitPromo = false) {
   } catch { /* Storage may be unavailable. */ }
 }
 
+export function keepPendingAnalysisForGoogle() {
+  try {
+    const pending = peekAdUnlockPending("analysis");
+    if (pending) sessionStorage.setItem(PENDING_KEY, JSON.stringify({ ...pending, googleOfferwallShown: true }));
+  } catch { /* Storage may be unavailable. */ }
+}
+
+function pendingIsCurrent(pending: AdUnlockPending) {
+  return typeof pending.atMs === "number" && (Date.now() - pending.atMs <= 10 * 60_000 ||
+    (pending.kind === "analysis" && pending.googleOfferwallShown === true));
+}
+
 /** Consume a confirmed retry or restore an unsaved journal draft. */
 export function takeAdUnlockPending(kind?: PaywallKind, dreamText?: string, returnTo?: string): AdUnlockPending | null {
   try {
@@ -159,7 +172,7 @@ export function takeAdUnlockPending(kind?: PaywallKind, dreamText?: string, retu
     if (dreamText !== undefined && p.dreamText && p.dreamText !== dreamText) return null;
     if (p?.kind !== "save" && p?.ready !== true) return null;
     sessionStorage.removeItem(PENDING_KEY);
-    if (!p || typeof p.atMs !== "number" || Date.now() - p.atMs > 10 * 60_000) return null;
+    if (!p || !pendingIsCurrent(p)) return null;
     return p;
   } catch {
     return null;
@@ -172,7 +185,7 @@ export function peekAdUnlockPending(kind?: PaywallKind): AdUnlockPending | null 
     const raw = sessionStorage.getItem(PENDING_KEY);
     if (!raw) return null;
     const p = JSON.parse(raw) as AdUnlockPending;
-    return p && (!kind || p.kind === kind) && typeof p.atMs === "number" && Date.now() - p.atMs <= 10 * 60_000 ? p : null;
+    return p && (!kind || p.kind === kind) && pendingIsCurrent(p) ? p : null;
   } catch {
     return null;
   }

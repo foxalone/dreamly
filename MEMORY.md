@@ -2,7 +2,7 @@
 
 ## Web dream analysis ads — 2026-12-06
 
-Open Google directly when a web analysis needs an unlock. If Google cannot show or confirm an ad, automatically play YourFit for the pending analysis, including for returning viewers. Use the browser language, with English as the default. Confirming the video grants access to one analysis, with server-side ownership and replay checks. The advertising page does not open payment options automatically.
+Open Google directly when a web analysis needs an unlock. Give the Google Offerwall five seconds to appear. Once it appears, leave the ad and its completion to Google without a playback timeout. If Google does not appear, play YourFit once per UTC day for the account or guest browser, using the browser language with English as the default. A confirmed video grants one analysis; Google ad unlocks are repeatable. Show subscription plans when Google did not appear and YourFit was already shown that day.
 
 For web rewarded actions, try Google for every new unlock, including consecutive actions and manual retries. Offerwall rewards for saves, readings and translations have no daily ad quota. Reading and translation access stays attached to the exact content and language that earned it. Web images use their existing Google Publisher Tag slot and remain subject to the site's generation budget.
 

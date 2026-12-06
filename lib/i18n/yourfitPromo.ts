@@ -10,6 +10,16 @@ export const yourfitPromoCopy: Record<Locale, { label: string; body: string; cta
   ru: { close: "Закрыть рекламу", countdown: "Закрыть через {seconds} с", label: "Промо", body: "Записывайте тренировки и следите за прогрессом.", cta: "Открыть YourFit" },
 };
 
+export const yourfitDailyLimitCopy: Record<Locale, string> = {
+  ja: "現在Googleの広告はなく、本日のYourFit広告はすでに表示されています。",
+  en: "No Google ad is available right now, and YourFit has already been shown today.",
+  es: "Ahora no hay anuncios de Google disponibles y hoy ya se mostró el anuncio de YourFit.",
+  ar: "لا تتوفر إعلانات Google حاليًا، وقد ظهر إعلان YourFit اليوم بالفعل.",
+  pt: "Não há anúncios do Google disponíveis agora, e o anúncio da YourFit já foi exibido hoje.",
+  de: "Derzeit ist keine Google-Anzeige verfügbar. Die YourFit-Werbung wurde heute bereits gezeigt.",
+  ru: "Сейчас Google не показал рекламу, а реклама YourFit сегодня уже была показана.",
+};
+
 export const yourfitEventCopy: Record<Locale, Record<"yourfit_analysis_ready" | "yourfit_promo_impression" | "yourfit_promo_click", string>> = {
   ja: { yourfit_analysis_ready: "広告がない場合の初回解釈とYourFit紹介を準備", yourfit_promo_impression: "YourFitカードをブラウザーに表示", yourfit_promo_click: "YourFitリンクをクリック" },
   en: { yourfit_analysis_ready: "First no-ad interpretation prepared with YourFit promotion", yourfit_promo_impression: "YourFit card visible in the browser", yourfit_promo_click: "YourFit link clicked" },

@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import type { DocumentData, Firestore, Transaction } from "firebase-admin/firestore";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
-import { hasPaidAccess } from "@/lib/subscriptions/status";
+import { hasPaidAccess, utcDayKey } from "@/lib/subscriptions/status";
 import { readingDreamId, READING_AD_GRANT_MS } from "@/lib/readingAdGrant";
 import { translationAdTarget, TRANSLATION_AD_GRANT_MS } from "@/lib/translationAdGrant";
 
@@ -97,13 +97,38 @@ export function webAnalysisVideoShown(guest: DocumentData | undefined): boolean 
     (guest?.yourfitAnalysisAccount?.source === "account" && typeof guest.yourfitAnalysisAccount.sharedDreamId === "string");
 }
 
-/** Keep the original one-time markers for the native trial flow. */
-export async function markWebAnalysisVideoShown(db: Firestore, tx: Transaction, uid: string | null, guestId: string, now: number) {
+const WEB_YOURFIT_RESERVATION_MS = 30_000;
+
+function latestWebVideoShownAt(guest: DocumentData | undefined, account: DocumentData | undefined): number {
+  const guestTime = guest?.webYourfitDailyShownAtMs ?? guest?.webYourfitAnalysisShownAtMs;
+  const accountTime = account?.webYourfitDailyShownAtMs ?? account?.shownAtMs;
+  return Math.max(typeof guestTime === "number" ? guestTime : 0, typeof accountTime === "number" ? accountTime : 0);
+}
+
+/** Only the reserved tab can start a daily promo. A failed load can be retried. */
+export async function claimDailyWebAnalysisPromo(
+  db: Firestore, tx: Transaction, uid: string | null, guestId: string, sessionId: string, now: number, shown: boolean,
+): Promise<"ready" | "used-today" | "reserved"> {
   const guestRef = db.collection("guestQuickSymbol").doc(guestId);
   const receiptRef = uid ? db.collection("users").doc(uid).collection("houseAdGrants").doc(WEB_ANALYSIS_VIDEO_RECEIPT) : null;
   const [guest, receipt] = await Promise.all([tx.get(guestRef), receiptRef ? tx.get(receiptRef) : null]);
-  if (!webAnalysisVideoShown(guest.data())) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
-  if (receiptRef && !receipt?.exists) tx.create(receiptRef, { shownAtMs: now });
+  const guestData = guest.data();
+  const receiptData = receipt?.data();
+  if (utcDayKey(new Date(latestWebVideoShownAt(guestData, receiptData))) === utcDayKey(new Date(now))) return "used-today";
+  if ([guestData, receiptData].some(data => data?.webYourfitReservation?.sessionId !== sessionId &&
+      Number(data?.webYourfitReservation?.expiresAtMs ?? 0) > now)) return "reserved";
+  const fields = shown
+    ? { webYourfitDailyShownAtMs: now, webYourfitReservation: null }
+    : { webYourfitReservation: { sessionId, expiresAtMs: now + WEB_YOURFIT_RESERVATION_MS } };
+  tx.set(guestRef, {
+    ...fields,
+    ...(shown && !webAnalysisVideoShown(guestData) ? { webYourfitAnalysisShownAtMs: now } : {}),
+  }, { merge: true });
+  if (receiptRef) tx.set(receiptRef, {
+    ...fields,
+    ...(shown && typeof receiptData?.shownAtMs !== "number" ? { shownAtMs: now } : {}),
+  }, { merge: true });
+  return "ready";
 }
 
 /** One YourFit video across web and mobile, and only before the viewer's first analysis. */
@@ -118,7 +143,7 @@ export async function reserveFirstAnalysisPromo(db: Firestore, tx: Transaction, 
   ]);
   const guestData = guest.data();
   const browserSawVideo = webAnalysisVideoShown(guestData) || guestData?.iosAnalysisPromoUsed === true;
-  const accountSawVideo = !!receipt?.exists || legacy?.data()?.source === "yourfit" || iosReceipt?.data()?.iosAnalysisPromoUsed === true;
+  const accountSawVideo = typeof receipt?.data()?.shownAtMs === "number" || legacy?.data()?.source === "yourfit" || iosReceipt?.data()?.iosAnalysisPromoUsed === true;
   if (!browserSawVideo && !accountSawVideo) {
     if (Number(guestData?.used ?? 0) > 0 || guestData?.firstAnalysisNoAd === true || legacy?.data()?.blocked === true) return "analyzed";
     const attempts = db.collection("analysis_attempts");
@@ -133,7 +158,7 @@ export async function reserveFirstAnalysisPromo(db: Firestore, tx: Transaction, 
     }
   }
   if (!webAnalysisVideoShown(guestData)) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
-  if (receiptRef && !receipt?.exists) tx.create(receiptRef, { shownAtMs: now });
+  if (receiptRef && typeof receipt?.data()?.shownAtMs !== "number") tx.set(receiptRef, { shownAtMs: now }, { merge: true });
   return browserSawVideo || accountSawVideo ? "used" : "eligible";
 }
 
@@ -152,11 +177,20 @@ export async function inheritGuestHouseAds(uid: string, guestId: string, databas
       Promise.all(refs.map(ref => tx.get(ref))), tx.get(videoRef), tx.get(grants.doc("iosAnalysis")),
     ]);
     const guestSawVideo = webAnalysisVideoShown(guest) || guest.iosAnalysisPromoUsed === true;
-    const accountSawVideo = video.exists || receipts[0].data()?.source === "yourfit" || ios.data()?.iosAnalysisPromoUsed === true;
+    const videoData = video.data();
+    const accountSawVideo = typeof videoData?.shownAtMs === "number" || receipts[0].data()?.source === "yourfit" || ios.data()?.iosAnalysisPromoUsed === true;
+    const latestShownAtMs = latestWebVideoShownAt(guest, videoData);
     if (guestSawVideo || accountSawVideo) {
       const now = Date.now();
-      if (!video.exists) tx.create(videoRef, { shownAtMs: now });
-      if (!guestSawVideo) tx.set(guestRef, { webYourfitAnalysisShownAtMs: now }, { merge: true });
+      if (typeof videoData?.shownAtMs !== "number" || (latestShownAtMs && videoData?.webYourfitDailyShownAtMs !== latestShownAtMs)) {
+        tx.set(videoRef, { shownAtMs: videoData?.shownAtMs ?? now, ...(latestShownAtMs ? { webYourfitDailyShownAtMs: latestShownAtMs } : {}) }, { merge: true });
+      }
+      if (!guestSawVideo || (latestShownAtMs && guest.webYourfitDailyShownAtMs !== latestShownAtMs)) {
+        tx.set(guestRef, {
+          ...(!guestSawVideo ? { webYourfitAnalysisShownAtMs: now } : {}),
+          ...(latestShownAtMs ? { webYourfitDailyShownAtMs: latestShownAtMs } : {}),
+        }, { merge: true });
+      }
     }
     kinds.forEach((kind, index) => {
       const usedByGuest = guest[fields[index]] || (kind === "analysis" && (guest.firstAnalysisNoAd === true || Number(guest.used ?? 0) > 0));

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { analysisOfferwallStalled, offerwallPlayerVisible, offerwallVisible } from "./offerwallVisibility";
+import { analysisOfferwallUnavailable, offerwallPlayerVisible, offerwallVisible } from "./offerwallVisibility";
 
 test("ad completion detects full-sized Google containers hidden directly or through a parent", () => {
   const previous = Object.getOwnPropertyDescriptor(globalThis, "getComputedStyle");
@@ -56,12 +56,10 @@ test("a preloaded or hidden Google player does not count as a displayed ad", () 
   }
 });
 
-test("analysis gives Google two seconds to open its player and lets it finish once shown", () => {
+test("analysis waits five seconds for Google and has no timeout after Google opens", () => {
   const started = 2_000;
-  assert.equal(analysisOfferwallStalled(started + 1_999, started, null), false);
-  assert.equal(analysisOfferwallStalled(started + 2_000, started, null), true);
-  const playerShown = started + 1_900;
-  assert.equal(analysisOfferwallStalled(started + 2_000, started, playerShown), false);
-  assert.equal(analysisOfferwallStalled(playerShown + 74_999, started, playerShown), false);
-  assert.equal(analysisOfferwallStalled(playerShown + 75_000, started, playerShown), true);
+  assert.equal(analysisOfferwallUnavailable(started + 4_999, started, false), false);
+  assert.equal(analysisOfferwallUnavailable(started + 5_000, started, false), true);
+  assert.equal(analysisOfferwallUnavailable(started + 5_000, started, true), false);
+  assert.equal(analysisOfferwallUnavailable(started + 180_000, started, true), false);
 });

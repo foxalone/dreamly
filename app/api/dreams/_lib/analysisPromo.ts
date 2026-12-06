@@ -4,7 +4,7 @@ import { ANALYSIS_PROMO_WATCH_MS } from "@/lib/analysisPromo";
 import { ownsAnalysisAttempt } from "@/lib/analysisAttempts";
 import { validRewardId } from "@/lib/rewardedReceipt";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
-import { markWebAnalysisVideoShown, reserveFirstAnalysisPromo } from "./accountHouseAd";
+import { claimDailyWebAnalysisPromo, reserveFirstAnalysisPromo } from "./accountHouseAd";
 import { ANDROID_AD_REDEMPTION_MS } from "./androidReward";
 import { recordAttemptAccess } from "./analysisAttempts";
 import { guestAdReward, newGuestId, readClientIp, readGuestId, setGuestCookie } from "./guestQuota";
@@ -19,7 +19,7 @@ function reply(body: Record<string, unknown>, status = 200) {
 }
 
 async function webAnalysisPromo(
-  request: Request, db: Firestore, sessionId: string, action: "start" | "complete", attemptId: unknown,
+  request: Request, db: Firestore, sessionId: string, action: "start" | "shown" | "complete", attemptId: unknown,
   uid: string | null, existingGuest: string | null, browserGuest: string | null,
 ) {
   const guestId = uid ? null : browserGuest;
@@ -33,10 +33,12 @@ async function webAnalysisPromo(
       if (!attempt || !ownsAnalysisAttempt(attempt, uid, guestId) || attempt.status === "succeeded" ||
           ![401, 402].includes(attempt.httpStatus) || !Number.isInteger(attempt.requestCount) || attempt.requestCount < 1 ||
           typeof attempt.startedAtMs !== "number" || now - attempt.startedAtMs >= WEB_SESSION_MS) return { state: "denied" } as const;
-      await markWebAnalysisVideoShown(db, tx, uid, browserGuest, now);
+      const daily = await claimDailyWebAnalysisPromo(db, tx, uid, browserGuest, sessionId, now, false);
+      if (daily !== "ready") return { state: daily } as const;
       if (attempt.yourfitEligible !== true) tx.update(attemptRef, { yourfitEligible: true });
       tx.create(ref, {
-        platform: "web", uid, guestId, state: WEB_PROMO_STATE, analysisAttemptId: attemptId, requestCount: attempt.requestCount,
+        platform: "web", uid, guestId, promoGuestId: browserGuest, state: WEB_PROMO_STATE,
+        analysisAttemptId: attemptId, requestCount: attempt.requestCount,
         promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS, adDeadlineMs: now + WEB_SESSION_MS,
         expiresAt: Timestamp.fromMillis(now + WEB_SESSION_MS),
       });
@@ -47,12 +49,23 @@ async function webAnalysisPromo(
         (session.analysisAttemptId && session.analysisAttemptId !== attemptId)) return { state: "denied" } as const;
     if (session.promoGrantBooked) return { state: "booked" } as const;
     if (action === "start") return { state: "playing" } as const;
+    if (action === "shown") {
+      // Older in-flight sessions already booked their view before deployment.
+      if (!session.promoGuestId || typeof session.promoShownAtMs === "number") return { state: "playing" } as const;
+      const daily = await claimDailyWebAnalysisPromo(db, tx, uid, session.promoGuestId, sessionId, now, true);
+      if (daily !== "ready") return { state: daily } as const;
+      tx.update(ref, { promoShownAtMs: now });
+      return { state: "playing" } as const;
+    }
     if (typeof session.promoReadyAtMs !== "number") return { state: "denied" } as const;
+    if (session.promoGuestId && typeof session.promoShownAtMs !== "number") return { state: "early" } as const;
     if (now < session.promoReadyAtMs) return { state: "early" } as const;
     return { state: "granted", attemptId: session.analysisAttemptId, requestCount: session.requestCount } as const;
   });
   if (result.state === "denied") return reply({ code: "AD_UNAVAILABLE" }, 403);
   if (result.state === "early") return reply({ code: "AD_CONFIRMATION_PENDING" }, 409);
+  if (result.state === "reserved") return reply({ code: "YOURFIT_START_PENDING" }, 409);
+  if (result.state === "used-today") return reply({ code: "YOURFIT_DAILY_LIMIT" }, 429);
   if (result.state === "granted") {
     // Tabs and retries for the same blocked request redeem a single credit.
     const rewardId = result.attemptId ? `yourfit_${result.attemptId}_${result.requestCount}` : `yourfit_${sessionId}`;
@@ -74,7 +87,7 @@ export async function analysisPromo(request: Request, iosRoute = false) {
   try {
     const body = await request.json().catch(() => null);
     const platform = iosRoute ? "ios" : body?.platform;
-    if (!validRewardId(body?.sessionId) || (body.action !== "start" && body.action !== "complete") ||
+    if (!validRewardId(body?.sessionId) || (body.action !== "start" && body.action !== "complete" && !(platform === "web" && body.action === "shown")) ||
         (platform !== "web" && platform !== "android" && !iosRoute)) {
       return reply({ code: "INVALID_REQUEST" }, 400);
     }

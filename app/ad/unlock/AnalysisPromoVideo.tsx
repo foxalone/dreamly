@@ -14,20 +14,21 @@ function canClose(video: HTMLVideoElement) {
 }
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, locale, close, watch, back, error, waiting, onPlay, onEarned, onCancel, onFailure,
+  user, sessionId, attemptId, locale, close, watch, back, error, waiting, onPlay, onEarned, onDailyLimit, onCancel, onFailure,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
   locale: Locale; close: string; watch: string; back: string; error: string; waiting: string;
-  onPlay: () => void; onEarned: () => void; onCancel: () => void; onFailure: (status: number) => void;
+  onPlay: () => void; onEarned: () => void; onDailyLimit: () => void; onCancel: () => void; onFailure: (status: number) => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
   const started = useRef(false);
+  const shown = useRef<Promise<boolean> | null>(null);
   const pending = useRef(false);
   const [phase, setPhase] = useState<Phase>("loading");
   const [failed, setFailed] = useState(false);
   const [closeAvailable, setCloseAvailable] = useState(false);
 
-  const requestReward = useCallback(async (action: "start" | "complete") => {
+  const requestReward = useCallback(async (action: "start" | "shown" | "complete") => {
     const idToken = await user?.getIdToken();
     return fetch("/api/dreams/analysis-promo", {
       method: "POST",
@@ -49,6 +50,10 @@ export default function AnalysisPromoVideo({
         const response = await requestReward("start");
         const result = await response.json();
         if (video.current !== element) return;
+        if (result.code === "YOURFIT_DAILY_LIMIT") {
+          onDailyLimit();
+          return;
+        }
         if (response.ok && result.state === "granted") {
           onEarned();
           return;
@@ -71,7 +76,35 @@ export default function AnalysisPromoVideo({
     } finally {
       pending.current = false;
     }
-  }, [locale, onEarned, onFailure, requestReward]);
+  }, [locale, onDailyLimit, onEarned, onFailure, requestReward]);
+
+  const recordPlayback = useCallback(() => {
+    if (shown.current) return shown.current;
+    const request = requestReward("shown").then(async (response) => {
+      if (response.ok) {
+        onPlay();
+        return true;
+      }
+      const result = await response.json().catch(() => ({}));
+      if (result.code === "YOURFIT_DAILY_LIMIT") {
+        video.current?.pause();
+        onDailyLimit();
+        return false;
+      }
+      onFailure(response.status);
+      throw new Error("PROMO_PLAYBACK_NOT_CONFIRMED");
+    }).catch(() => {
+      video.current?.pause();
+      setFailed(true);
+      setPhase("ready");
+      return false;
+    });
+    shown.current = request;
+    void request.then((recorded) => {
+      if (!recorded && shown.current === request) shown.current = null;
+    });
+    return request;
+  }, [onDailyLimit, onFailure, onPlay, requestReward]);
 
   useEffect(() => {
     const onVisibility = () => {
@@ -104,6 +137,7 @@ export default function AnalysisPromoVideo({
     setPhase("confirming");
     setFailed(false);
     try {
+      if (!await recordPlayback()) return;
       const response = await requestReward("complete");
       if (!response.ok) {
         onFailure(response.status);
@@ -123,7 +157,7 @@ export default function AnalysisPromoVideo({
       <video ref={video} aria-label="YourFit" muted playsInline
         disablePictureInPicture disableRemotePlayback preload="metadata"
         className="absolute inset-0 size-full object-contain"
-        onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); onPlay(); }}
+        onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); void recordPlayback(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
         onEnded={() => { setCloseAvailable(true); void confirm(); }}
         onError={() => { setFailed(true); setPhase("ready"); }}

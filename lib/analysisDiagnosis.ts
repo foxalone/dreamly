@@ -22,7 +22,7 @@ export function analysisDiagnosis(row: DiagnosisRow, now = Date.now()) {
   }
   const grant = last("ad_access_granted", "ad_reward_confirmed", "auth_succeeded", "guest_free_access");
   const failure = last("ad_grant_rejected", "ad_grant_network_failed", "ad_grant_timeout", "ad_auth_timeout", "ad_reward_failed", "auth_unauthorized_domain", "auth_disabled", "auth_network_failed", "auth_popup_blocked", "auth_failed", "ad_unavailable", "ad_player_start_timeout");
-  const promoUnavailable = last("yourfit_already_shown", "yourfit_analysis_already_used");
+  const promoUnavailable = last("yourfit_already_shown", "yourfit_analysis_already_used", "yourfit_daily_limit");
   if (promoUnavailable > Math.max(grant, failure)) return result("access_blocked", "access", events[promoUnavailable]);
   if (failure > grant) return events[failure]?.httpStatus === 429
     ? result("access_blocked", "access", events[failure]) : result("flow_failed", "service", events[failure]);

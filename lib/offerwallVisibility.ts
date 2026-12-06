@@ -1,6 +1,6 @@
 import { isOfferwallElement } from "./adUnlock";
 
-export const ANALYSIS_OFFERWALL_START_TIMEOUT_MS = 2_000;
+export const ANALYSIS_OFFERWALL_START_TIMEOUT_MS = 5_000;
 export const OFFERWALL_PLAYBACK_TIMEOUT_MS = 75_000;
 
 function isVisibleOverlay(element: HTMLElement): boolean {
@@ -23,6 +23,14 @@ export function offerwallVisible(root: Document = document): boolean {
   return false;
 }
 
+export function analysisOfferwallVisible(root: Document = document): boolean {
+  const choices = root.querySelectorAll<HTMLElement>(".fc-monetization-dialog, .fc-rewarded-ad-button");
+  for (const choice of choices) {
+    if (isVisibleOverlay(choice.closest<HTMLElement>(".fc-monetization-dialog, .fc-dialog") ?? choice)) return true;
+  }
+  return false;
+}
+
 /** AdSense exposes the fullscreen rewarded player separately from the choice dialog. */
 export function offerwallPlayerVisible(root: Document = document): boolean {
   const players = root.querySelectorAll<HTMLElement>('[data-slotcar-rewarded="true"][aria-hidden="false"]');
@@ -32,8 +40,6 @@ export function offerwallPlayerVisible(root: Document = document): boolean {
   return false;
 }
 
-export function analysisOfferwallStalled(now: number, startedAt: number, playerShownAt: number | null) {
-  return playerShownAt === null
-    ? now - startedAt >= ANALYSIS_OFFERWALL_START_TIMEOUT_MS
-    : now - playerShownAt >= OFFERWALL_PLAYBACK_TIMEOUT_MS;
+export function analysisOfferwallUnavailable(now: number, startedAt: number, offerwallShown: boolean) {
+  return !offerwallShown && now - startedAt >= ANALYSIS_OFFERWALL_START_TIMEOUT_MS;
 }

@@ -30,6 +30,7 @@ test("a completed guest ad survives Safari back/restore and explicit retries try
     else Reflect.deleteProperty(globalThis, "document");
   });
   const values = new Map<string, string>();
+  t.mock.timers.enable({ apis: ["Date"], now: new Date("2026-11-28T12:00:00Z") });
   Object.defineProperty(globalThis, "sessionStorage", { configurable: true, value: {
     getItem: (key: string) => values.get(key) ?? null,
     setItem: (key: string, value: string) => { values.set(key, value); },
@@ -128,6 +129,15 @@ test("a completed guest ad survives Safari back/restore and explicit retries try
       values.set("dreamly.adUnlock", JSON.stringify({ ...pending, atMs: Date.now() - 11 * 60_000 }));
       assert.equal(recoverOfferwallSession("FCOEC=another-entitlement"), null);
       assert.equal(hasUnconfirmedOfferwallReturn("A newly submitted dream", ""), false);
+
+      setAdUnlockPending({ kind: "analysis", dreamText: "Waiting for Google", returnTo });
+      startOfferwallSession(next, "slow-receipt", "FCOEC=old");
+      updateOfferwallSession({ shown: true });
+      t.mock.timers.tick(12 * 60_000);
+      assert.equal(recoverOfferwallSession("FCOEC=old")?.status, "watching");
+      assert.equal(recoverOfferwallSession("FCOEC=late")?.status, "completed");
+      updateOfferwallSession({ status: "granted" });
+      assert.ok(takeAdUnlockPending("analysis", "Waiting for Google", returnTo));
     }
   } finally {
     if (previous) Object.defineProperty(globalThis, "sessionStorage", previous);

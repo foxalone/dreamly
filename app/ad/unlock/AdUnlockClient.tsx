@@ -22,17 +22,17 @@ import { localeFromPathname } from "@/lib/i18n/path";
 import type { PaywallKind } from "@/lib/paywall";
 import { analysisAttemptReporter, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { hasNewOfferwallEntitlement, offerwallEntitlement, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "@/lib/offerwallSession";
-import { ANALYSIS_OFFERWALL_START_TIMEOUT_MS, OFFERWALL_PLAYBACK_TIMEOUT_MS, analysisOfferwallStalled, offerwallPlayerVisible, offerwallVisible } from "@/lib/offerwallVisibility";
+import { ANALYSIS_OFFERWALL_START_TIMEOUT_MS, OFFERWALL_PLAYBACK_TIMEOUT_MS, analysisOfferwallUnavailable, analysisOfferwallVisible, offerwallPlayerVisible, offerwallVisible } from "@/lib/offerwallVisibility";
 import { markLoveMatchAdReady } from "@/lib/loveMatchAd";
 import PlansModal from "@/app/components/PlansModal";
 import type { OneTimePurchase } from "@/app/components/OneTimePurchaseButton";
 import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
 import { isJaDreamFormPath } from "@/lib/jaPilotPaths";
-import { yourfitPromoCopy } from "@/lib/i18n/yourfitPromo";
+import { yourfitDailyLimitCopy, yourfitPromoCopy } from "@/lib/i18n/yourfitPromo";
 import AnalysisPromoVideo from "./AnalysisPromoVideo";
 import FeaturedAyetFallback, { type FeaturedFallbackOutcome } from "./FeaturedAyetFallback";
 
-type Phase = "waiting" | "showing" | "checking" | "house-ad" | "granting" | "done" | "unavailable" | "failed";
+type Phase = "waiting" | "showing" | "checking" | "house-ad" | "subscription" | "granting" | "done" | "unavailable" | "failed";
 
 // How long Google gets to render the Offerwall before we give up.
 const APPEAR_TIMEOUT_MS = 12_000;
@@ -63,9 +63,7 @@ function kindFrom(value: string | null): PaywallKind | "horoscope" | "featured" 
 }
 
 /**
- * Waits for the AdSense Offerwall to show and close on this page, then books
- * the selected action (same routes as the GPT rewarded flow) and goes back.
- * "Closed" means watched: the Offerwall is published without a dismiss option.
+ * Waits for a verified AdSense entitlement, books the selected action and returns to it.
  */
 export default function AdUnlockClient() {
   const router = useRouter();
@@ -201,14 +199,14 @@ export default function AdUnlockClient() {
     const saved = isAnalysis ? startOfferwallSession(next, rewardId.current, document.cookie) : null;
     if (saved) rewardId.current = saved.rewardId;
     const initialEntitlement = saved?.initialEntitlement ?? offerwallEntitlement(document.cookie);
-    // A remembered appearance is not completion: after a reload Google may
-    // still need to resume an unfinished ad.
-    let seen = phase === "showing";
+    // A remembered appearance disables fallback after a reload. A new
+    // entitlement is still required to resume analysis.
+    let seen = phase === "showing" || saved?.shown === true;
     let timedOut = phase === "unavailable";
     let overlayClosedAt: number | null = null;
     let shownAt = Date.now();
     let interactedAt: number | null = null;
-    let playerShownAt: number | null = null;
+    let playerShown = false;
     const noGoogleAd = () => {
       if (openingFallback.current) return;
       // The featured forecast's signed fallback can still yield to a late Google ad.
@@ -244,7 +242,7 @@ export default function AdUnlockClient() {
         return;
       }
       const playerVisible = isAnalysis && offerwallPlayerVisible();
-      const visible = playerVisible || offerwallVisible();
+      const visible = isAnalysis ? playerVisible || analysisOfferwallVisible() : offerwallVisible();
       if (recovered?.status === "completed" && !visible) {
         setPhase("granting");
         return;
@@ -264,24 +262,19 @@ export default function AdUnlockClient() {
           noGoogleAd();
         }
       }
-      if (playerVisible && playerShownAt === null) {
-        playerShownAt = now;
+      if (playerVisible && !playerShown) {
+        playerShown = true;
         report.current?.("ad_player_opened");
       }
       const hasReceipt = hasNewOfferwallEntitlement(cookie, initialEntitlement);
-      if (isAnalysis && !timedOut && !hasReceipt && !document.hidden &&
-          (playerShownAt === null || visible) && analysisOfferwallStalled(now, started, playerShownAt)) {
+      if (isAnalysis && !timedOut && !hasReceipt && !document.hidden && analysisOfferwallUnavailable(now, started, seen)) {
         timedOut = true;
-        if (playerShownAt !== null) report.current?.("ad_stalled");
-        else if (seen) report.current?.("ad_player_start_timeout");
-        else {
-          trackEvent("offerwall_unavailable", { kind });
-          report.current?.("ad_unavailable");
-        }
+        trackEvent("offerwall_unavailable", { kind });
+        report.current?.("ad_unavailable");
         noGoogleAd();
         return;
       }
-      if (!seen || (isAnalysis && playerShownAt === null && !hasReceipt)) return;
+      if (!seen) return;
       if (visible) {
         overlayClosedAt = null;
         if (!isAnalysis && !hasReceipt && !document.hidden) {
@@ -296,6 +289,7 @@ export default function AdUnlockClient() {
         return;
       }
       if (!hasReceipt) {
+        if (isAnalysis) return;
         // The choice can close before the player opens or the entitlement
         // arrives. Allow that transition without granting on close alone.
         overlayClosedAt ??= now;
@@ -565,11 +559,28 @@ export default function AdUnlockClient() {
   const reportPromoFailure = useCallback((httpStatus: number) => {
     report.current?.("ad_grant_rejected", { httpStatus });
   }, []);
+  const showSubscription = useCallback(() => {
+    report.current?.("yourfit_daily_limit", { httpStatus: 429 });
+    setPhase("subscription");
+  }, []);
   const closeAnalysisFallback = () => {
     report.current?.("back");
     clearAdUnlockPending("analysis");
     router.replace(back);
   };
+
+  if (phase === "subscription") return (
+    <LocaleProvider locale={locale} messages={t}>
+      <PlansModal
+        open
+        onClose={closeAnalysisFallback}
+        onPlanSelected={() => clearAdUnlockPending("analysis")}
+        source="yourfit_daily_limit"
+        title={t.plansModal.saveTitle}
+        body={yourfitDailyLimitCopy[locale]}
+      />
+    </LocaleProvider>
+  );
 
   if (phase === "house-ad" && kind === "analysis" && user !== undefined) {
     const promoMessages = getMessages(promoLocale);
@@ -585,6 +596,7 @@ export default function AdUnlockClient() {
         trackEvent("yourfit_promo_impression", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
       }}
       onEarned={handlePromoEarned}
+      onDailyLimit={showSubscription}
       onCancel={closeAnalysisFallback}
       onFailure={reportPromoFailure} />;
   }

@@ -80,20 +80,32 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.equal((await post(web, "start", "web", other, undefined, false, guestAttempt)).status, 403);
   const [first, second] = await Promise.all([post(web, "start"), post(repeat, "start")]);
   assert.deepEqual(await first.json(), { state: "playing" });
-  assert.deepEqual(await second.json(), { state: "playing" });
+  assert.equal(second.status, 409);
+  assert.deepEqual(await second.json(), { code: "YOURFIT_START_PENDING" });
   assert.deepEqual(await (await post(web, "start")).json(), { state: "playing" });
+  assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.webYourfitDailyShownAtMs, undefined);
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "first_ad" });
-  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 1);
+  t.mock.timers.tick(31_000);
   assert.equal((await post(web, "complete")).status, 409);
+  assert.deepEqual(await (await post(repeat, "start")).json(), { state: "playing" });
+  assert.equal((await post(web, "shown")).status, 409);
+  assert.deepEqual(await (await post(repeat, "shown")).json(), { state: "playing" });
+  assert.deepEqual(await (await post(repeat, "shown")).json(), { state: "playing" });
+  const another = "1fa00dd0-c57c-481d-a275-ad774dda2306";
+  const dailyLimit = await post(another, "start");
+  assert.equal(dailyLimit.status, 429);
+  assert.deepEqual(await dailyLimit.json(), { code: "YOURFIT_DAILY_LIMIT" });
+  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 1);
+  assert.equal((await post(repeat, "complete")).status, 409);
   t.mock.timers.tick(1);
-  assert.equal((await post(web, "complete", "web", other)).status, 403);
-  assert.equal((await post(web, "complete", "android")).status, 403);
-  assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
-  assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
-  assert.deepEqual(await (await post(web, "start")).json(), { state: "granted" });
+  assert.equal((await post(repeat, "complete", "web", other)).status, 403);
+  assert.equal((await post(repeat, "complete", "android")).status, 403);
+  assert.deepEqual(await (await post(repeat, "complete")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(repeat, "complete")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(repeat, "start")).json(), { state: "granted" });
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 1);
   assert.ok((await consumeGuestAsk(guest, ip)).ok);
-  assert.deepEqual(await (await post(repeat, "complete")).json(), { state: "granted" });
+  assert.equal((await post(web, "complete")).status, 409);
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 0);
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "ip_limit" });
 
@@ -116,7 +128,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.deepEqual(await (await post(android, "complete", "android", androidFirst)).json(), { state: "granted" });
   const nextWeb = "31ff9fac-e33f-4b94-81c3-f756580b50e4";
   seedAttempt(androidFirst);
-  assert.deepEqual(await (await post(nextWeb, "start", "web", androidFirst)).json(), { state: "playing" });
+  assert.deepEqual(await (await post(nextWeb, "start", "web", androidFirst)).json(), { code: "YOURFIT_DAILY_LIMIT" });
   assert.equal(docs.get(`guestQuickSymbol/${androidFirst}`)?.adAnalysisCredits, undefined);
 
   t.mock.timers.tick(11 * 60_000);
@@ -124,22 +136,31 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   docs.delete(`androidAnalysisRewards/${web}`);
   assert.equal((await post(web, "start")).status, 403);
   seedAttempt(guest, undefined, 2);
-  assert.deepEqual(await (await post(web, "start")).json(), { state: "playing" });
-  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS);
-  assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
-  assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 1);
+  assert.equal((await post(web, "start")).status, 429);
 
   const account = "returning-account";
   const newBrowser = "ddbf84d0-fa11-4d6e-b19f-8a16772a41a6";
   await inheritGuestHouseAds(account, guest, db);
+  seedAttempt(newBrowser, account);
+  assert.equal((await post(nextWeb, "start", "web", newBrowser, account)).status, 429);
+
+  t.mock.timers.setTime(Date.parse("2026-11-29T00:00:01Z"));
+  seedAttempt(guest, undefined, 3);
+  assert.deepEqual(await (await post(web, "start")).json(), { state: "playing" });
+  assert.deepEqual(await (await post(web, "shown")).json(), { state: "playing" });
+  t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS);
+  assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
+  assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 1);
+
   docs.set(`users/${account}`, { adAnalysisCredits: 1 });
   seedAttempt(newBrowser, account);
-  docs.delete(`androidAnalysisRewards/${nextWeb}`);
   assert.equal((await post(nextWeb, "start", "web", newBrowser, "another-account")).status, 403);
   assert.deepEqual(await (await post(nextWeb, "start", "web", newBrowser, account)).json(), { state: "playing" });
+  assert.deepEqual(await (await post(nextWeb, "shown", "web", newBrowser, account)).json(), { state: "playing" });
   t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS);
   assert.deepEqual(await (await post(nextWeb, "complete", "web", newBrowser, account)).json(), { state: "granted" });
   assert.equal(docs.get(`users/${account}`)?.adAnalysisCredits, 1, "parallel unlocks do not accumulate fallback credits");
+  assert.equal((await post(another, "start", "web", other, account, false, keyFor(newBrowser, account))).status, 429);
 
   const legacyAndroid = "fa833034-826e-443c-9a31-7b7c84282a59";
   docs.set(`androidAnalysisRewards/${legacyAndroid}`, {
