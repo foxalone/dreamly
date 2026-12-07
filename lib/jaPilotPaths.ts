@@ -550,6 +550,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "wild-horse",
     ],
   },
+  {
+    updatedAt: "2026-12-07",
+    slugs: [
+      "black-horse",
+      "injured-horse",
+      "horse-race",
+      "horse-chasing-you",
+      "black-wolf",
+      "white-wolf",
+      "wolf-attack",
+      "pack-of-wolves",
+      "friendly-wolf",
+      "dead-wolf",
+      "howling-wolf",
+      "wolf-chasing-you",
+      "black-bear",
+      "brown-bear",
+      "bear-attack",
+      "friendly-bear",
+      "baby-bear",
+      "dead-bear",
+      "giant-bear",
+      "running-from-bear",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
