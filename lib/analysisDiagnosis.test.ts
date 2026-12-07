@@ -47,6 +47,10 @@ test("confirmed YourFit playback supersedes the Google timeout until access is g
   assert.deepEqual(analysisDiagnosis(attempt, now + 61_000), { code: "yourfit_unconfirmed", kind: "unknown" });
   attempt.events!.push({ event: "ad_page_left", atMs: now + 12_000 });
   assert.deepEqual(analysisDiagnosis(attempt, now + 12_000), { code: "yourfit_unconfirmed", kind: "unknown" });
+  const left = { ...attempt, events: [...attempt.events!, { event: "yourfit_left_without_click", atMs: now + 14_000 }] };
+  assert.deepEqual(analysisDiagnosis(left, now + 14_000), { code: "yourfit_left_without_click", kind: "access" });
+  left.events.push({ event: "yourfit_close_clicked", atMs: now + 15_000 });
+  assert.equal(analysisDiagnosis(left, now + 15_000).code, "yourfit_unconfirmed");
   assert.equal(analysisDiagnosis({ ...attempt, events: [...attempt.events!, { event: "ad_grant_rejected", atMs: now + 13_000, httpStatus: 503 }] }, now + 13_000).code, "flow_failed");
   const retry = { ...attempt, reason: "ad_required", events: [...attempt.events!, { event: "analysis_retried", atMs: now + 13_000 }] };
   assert.equal(analysisDiagnosis(retry, now + 13_000).code, "pending");

@@ -19,7 +19,7 @@ function reply(body: Record<string, unknown>, status = 200) {
 }
 
 async function webAnalysisPromo(
-  request: Request, db: Firestore, sessionId: string, action: "start" | "shown" | "complete", attemptId: unknown,
+  request: Request, db: Firestore, sessionId: string, action: "start" | "shown" | "confirm", attemptId: unknown,
   uid: string | null, existingGuest: string | null, browserGuest: string | null,
 ) {
   const guestId = uid ? null : browserGuest;
@@ -39,7 +39,7 @@ async function webAnalysisPromo(
       tx.create(ref, {
         platform: "web", uid, guestId, promoGuestId: browserGuest, state: WEB_PROMO_STATE,
         analysisAttemptId: attemptId, requestCount: attempt.requestCount,
-        promoReadyAtMs: now + ANALYSIS_PROMO_WATCH_MS, adDeadlineMs: now + WEB_SESSION_MS,
+        adDeadlineMs: now + WEB_SESSION_MS,
         expiresAt: Timestamp.fromMillis(now + WEB_SESSION_MS),
       });
       return { state: "playing" } as const;
@@ -63,13 +63,13 @@ async function webAnalysisPromo(
       }
       return { state: "playing" } as const;
     }
-    if (typeof session.promoReadyAtMs !== "number") return { state: "denied" } as const;
-    if (session.promoGuestId && typeof session.promoShownAtMs !== "number") return { state: "early" } as const;
-    if (now < session.promoReadyAtMs) return { state: "early" } as const;
+    if (typeof session.promoShownAtMs !== "number") return { state: "early", retryAfterMs: null } as const;
+    const retryAfterMs = session.promoShownAtMs + ANALYSIS_PROMO_WATCH_MS - now;
+    if (retryAfterMs > 0) return { state: "early", retryAfterMs } as const;
     return { state: "granted", attemptId: session.analysisAttemptId, requestCount: session.requestCount } as const;
   });
   if (result.state === "denied") return reply({ code: "AD_UNAVAILABLE" }, 403);
-  if (result.state === "early") return reply({ code: "AD_CONFIRMATION_PENDING" }, 409);
+  if (result.state === "early") return reply({ code: "AD_CONFIRMATION_PENDING", retryAfterMs: result.retryAfterMs }, 409);
   if (result.state === "reserved") return reply({ code: "YOURFIT_START_PENDING" }, 409);
   if (result.state === "used-today") return reply({ code: "YOURFIT_DAILY_LIMIT" }, 429);
   if (result.state === "granted") {
@@ -93,7 +93,8 @@ export async function analysisPromo(request: Request, iosRoute = false) {
   try {
     const body = await request.json().catch(() => null);
     const platform = iosRoute ? "ios" : body?.platform;
-    if (!validRewardId(body?.sessionId) || (body.action !== "start" && body.action !== "complete" && !(platform === "web" && body.action === "shown")) ||
+    const validAction = platform === "web" ? ["start", "shown", "confirm"].includes(body?.action) : ["start", "complete"].includes(body?.action);
+    if (!validRewardId(body?.sessionId) || !validAction ||
         (platform !== "web" && platform !== "android" && !iosRoute)) {
       return reply({ code: "INVALID_REQUEST" }, 400);
     }

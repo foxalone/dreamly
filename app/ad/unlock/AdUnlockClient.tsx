@@ -559,6 +559,8 @@ export default function AdUnlockClient() {
   const reportPromoFailure = useCallback((httpStatus: number) => {
     report.current?.("ad_grant_rejected", { httpStatus });
   }, []);
+  const reportPromoCloseClick = useCallback(() => report.current?.("yourfit_close_clicked"), []);
+  const reportPromoLeftWithoutClick = useCallback(() => report.current?.("yourfit_left_without_click"), []);
   const showSubscription = useCallback(() => {
     report.current?.("yourfit_daily_limit", { httpStatus: 429 });
     setPhase("subscription");
@@ -598,6 +600,8 @@ export default function AdUnlockClient() {
       onEarned={handlePromoEarned}
       onDailyLimit={showSubscription}
       onCancel={closeAnalysisFallback}
+      onCloseClick={reportPromoCloseClick}
+      onLeaveWithoutConfirmation={reportPromoLeftWithoutClick}
       onFailure={reportPromoFailure} />;
   }
 

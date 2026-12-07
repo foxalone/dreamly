@@ -26,6 +26,9 @@ export function analysisDiagnosis(row: DiagnosisRow, now = Date.now()) {
   if (promoUnavailable > Math.max(grant, failure)) return result("access_blocked", "access", events[promoUnavailable]);
   const promoPlayback = events.findLastIndex(e => e.event === "yourfit_playback_started" && e.source === "server");
   if (grant < 0 && failure >= 0 && ["ad_unavailable", "ad_player_start_timeout"].includes(events[failure].event) && promoPlayback > failure) {
+    if (last("yourfit_left_without_click") > Math.max(promoPlayback, last("yourfit_close_clicked"))) {
+      return result("yourfit_left_without_click", "access");
+    }
     const unconfirmed = last("ad_page_left", "back") > promoPlayback || age > 60_000;
     return result(unconfirmed ? "yourfit_unconfirmed" : "yourfit_playing", unconfirmed ? "unknown" : "pending");
   }

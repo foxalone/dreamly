@@ -4,23 +4,25 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { User } from "firebase/auth";
 import { X } from "lucide-react";
 import { LOCALE_META, type Locale } from "@/lib/i18n/config";
-import { analysisPromoVideo, YOURFIT_CLOSE_LEAD_MS } from "@/lib/analysisPromo";
+import { analysisPromoVideo, ANALYSIS_PROMO_WATCH_MS } from "@/lib/analysisPromo";
 
 type Phase = "ready" | "loading" | "playing" | "confirming";
 
 function canClose(video: HTMLVideoElement) {
-  return video.ended || (Number.isFinite(video.duration) &&
-    video.duration - video.currentTime <= YOURFIT_CLOSE_LEAD_MS / 1000);
+  return video.currentTime >= ANALYSIS_PROMO_WATCH_MS / 1000;
 }
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, locale, close, watch, back, error, waiting, onPlay, onEarned, onDailyLimit, onCancel, onFailure,
+  user, sessionId, attemptId, locale, close, watch, back, error, waiting, onPlay, onEarned, onDailyLimit, onCancel, onFailure, onCloseClick, onLeaveWithoutConfirmation,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
   locale: Locale; close: string; watch: string; back: string; error: string; waiting: string;
   onPlay: () => void; onEarned: () => void; onDailyLimit: () => void; onCancel: () => void; onFailure: (status: number) => void;
+  onCloseClick: () => void; onLeaveWithoutConfirmation: () => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
+  const closeButton = useRef<HTMLButtonElement>(null);
+  const closeClicked = useRef(false);
   const started = useRef(false);
   const shown = useRef<Promise<boolean> | null>(null);
   const pending = useRef(false);
@@ -28,13 +30,14 @@ export default function AnalysisPromoVideo({
   const [failed, setFailed] = useState(false);
   const [closeAvailable, setCloseAvailable] = useState(false);
 
-  const requestReward = useCallback(async (action: "start" | "shown" | "complete") => {
+  const requestReward = useCallback(async (action: "start" | "shown" | "confirm") => {
     const idToken = await user?.getIdToken();
     return fetch("/api/dreams/analysis-promo", {
       method: "POST",
       credentials: "same-origin",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ platform: "web", sessionId, action, idToken, attemptId }),
+      keepalive: action === "confirm",
       signal: AbortSignal.timeout(15_000),
     });
   }, [user, sessionId, attemptId]);
@@ -130,15 +133,36 @@ export default function AnalysisPromoVideo({
     return () => window.cancelAnimationFrame(frame);
   }, [phase, closeAvailable]);
 
+  useEffect(() => {
+    const leave = () => {
+      if (closeButton.current && !closeClicked.current) onLeaveWithoutConfirmation();
+    };
+    window.addEventListener("pagehide", leave);
+    return () => window.removeEventListener("pagehide", leave);
+  }, [onLeaveWithoutConfirmation]);
+
   async function confirm() {
     const element = video.current;
     if (!element || !canClose(element) || pending.current) return;
+    if (!closeClicked.current) {
+      closeClicked.current = true;
+      onCloseClick();
+    }
     pending.current = true;
     setPhase("confirming");
     setFailed(false);
+    element.pause();
     try {
       if (!await recordPlayback()) return;
-      const response = await requestReward("complete");
+      let response = await requestReward("confirm");
+      if (response.status === 409) {
+        const { retryAfterMs } = await response.json();
+        if (typeof retryAfterMs === "number" && retryAfterMs > 0 && retryAfterMs <= ANALYSIS_PROMO_WATCH_MS) {
+          await new Promise<void>(resolve => window.setTimeout(resolve, retryAfterMs));
+          if (video.current !== element) return;
+          response = await requestReward("confirm");
+        }
+      }
       if (!response.ok) {
         onFailure(response.status);
         throw new Error("PROMO_REWARD_FAILED");
@@ -159,11 +183,11 @@ export default function AnalysisPromoVideo({
         className="absolute inset-0 size-full object-contain"
         onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); void recordPlayback(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
-        onEnded={() => { setCloseAvailable(true); void confirm(); }}
+        onEnded={event => setCloseAvailable(canClose(event.currentTarget))}
         onError={() => { setFailed(true); setPhase("ready"); }}
       />
       {closeAvailable ? (
-        <button type="button" aria-label={close} disabled={phase === "confirming"}
+        <button ref={closeButton} type="button" aria-label={close} disabled={phase === "confirming"}
           className="absolute z-10 grid size-12 place-items-center rounded-full bg-black/75 text-white [inset-inline-end:max(1rem,env(safe-area-inset-right),env(safe-area-inset-left))] [inset-block-start:max(1rem,env(safe-area-inset-top))]"
           onClick={() => { void confirm(); }}>
           <X size={24} aria-hidden="true" />

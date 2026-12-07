@@ -129,6 +129,8 @@ export async function reportAttemptEvent(id: string, uid: string | null, guestId
       if (row.yourfitEligible !== true && row.yourfitPromo !== true) return false;
       if (event === "yourfit_promo_impression" && row.yourfitImpressionAtMs) return true;
     }
+    if ((event === "yourfit_close_clicked" || event === "yourfit_left_without_click") &&
+        typeof row.yourfitPlaybackStartedAtMs !== "number") return false;
     const update = clientAttemptUpdate(row, event);
     const now = Date.now();
     if (event === "analysis_displayed" && (row.status !== "succeeded" || row.displayedAtMs)) return true;

@@ -92,7 +92,7 @@ export default function AnalysisAttempts() {
         {!visible.length && !loading ? <p className="text-sm text-[var(--muted)]">{t.empty}</p> : null}
         {visible.map((row) => {
           const diagnosis = analysisDiagnosis(row, now);
-          const showYourFitOutcome = diagnosis.code === "yourfit_playing" || diagnosis.code === "yourfit_unconfirmed";
+          const showYourFitOutcome = ["yourfit_playing", "yourfit_unconfirmed", "yourfit_left_without_click"].includes(diagnosis.code);
           const statusText = showYourFitOutcome ? diagnosisCopy[diagnosis.code]
             : row.displayedAtMs ? t.reasons.analysis_displayed : reason(row);
           const platform = dreamPlatform(row.platform) ?? (row.source === "android" ? "android" : row.userAgent ? platformFromAgent(row.userAgent) : undefined);

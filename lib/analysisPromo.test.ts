@@ -75,7 +75,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   }));
 
   assert.equal((await post(web, "start")).status, 403);
-  assert.equal((await post(web, "complete")).status, 403);
+  assert.equal((await post(web, "confirm")).status, 403);
   const guestAttempt = seedAttempt(guest);
   assert.equal((await post(web, "start", "web", other, undefined, false, guestAttempt)).status, 403);
   const [first, second] = await Promise.all([post(web, "start"), post(repeat, "start")]);
@@ -87,7 +87,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.equal(docs.get(`analysis_attempts/${guestAttempt}`)?.yourfitPlaybackStartedAtMs, undefined);
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "first_ad" });
   t.mock.timers.tick(31_000);
-  assert.equal((await post(web, "complete")).status, 409);
+  assert.equal((await post(web, "confirm")).status, 409);
   assert.deepEqual(await (await post(repeat, "start")).json(), { state: "playing" });
   assert.equal((await post(web, "shown")).status, 409);
   assert.deepEqual(await (await post(repeat, "shown")).json(), { state: "playing" });
@@ -101,16 +101,21 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.equal(dailyLimit.status, 429);
   assert.deepEqual(await dailyLimit.json(), { code: "YOURFIT_DAILY_LIMIT" });
   t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS - 2);
-  assert.equal((await post(repeat, "complete")).status, 409);
+  const early = await post(repeat, "confirm");
+  assert.equal(early.status, 409);
+  assert.deepEqual(await early.json(), { code: "AD_CONFIRMATION_PENDING", retryAfterMs: 1 });
   t.mock.timers.tick(1);
-  assert.equal((await post(repeat, "complete", "web", other)).status, 403);
+  assert.equal(Date.now() - shownAt, 11_000);
+  assert.equal((await post(repeat, "confirm", "web", other)).status, 403);
   assert.equal((await post(repeat, "complete", "android")).status, 403);
-  assert.deepEqual(await (await post(repeat, "complete")).json(), { state: "granted" });
-  assert.deepEqual(await (await post(repeat, "complete")).json(), { state: "granted" });
+  assert.equal((await post(repeat, "complete")).status, 400, "the previous automatic web completion cannot grant a reward");
+  assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, undefined);
+  assert.deepEqual(await (await post(repeat, "confirm")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(repeat, "confirm")).json(), { state: "granted" });
   assert.deepEqual(await (await post(repeat, "start")).json(), { state: "granted" });
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 1);
   assert.ok((await consumeGuestAsk(guest, ip)).ok);
-  assert.equal((await post(web, "complete")).status, 409);
+  assert.equal((await post(web, "confirm")).status, 409);
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 0);
   assert.deepEqual(await consumeGuestAsk(guest, ip), { ok: false, reason: "ip_limit" });
 
@@ -137,7 +142,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.equal(docs.get(`guestQuickSymbol/${androidFirst}`)?.adAnalysisCredits, undefined);
 
   t.mock.timers.tick(11 * 60_000);
-  assert.equal((await post(web, "complete")).status, 403);
+  assert.equal((await post(web, "confirm")).status, 403);
   docs.delete(`androidAnalysisRewards/${web}`);
   assert.equal((await post(web, "start")).status, 403);
   seedAttempt(guest, undefined, 2);
@@ -154,7 +159,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.deepEqual(await (await post(web, "start")).json(), { state: "playing" });
   assert.deepEqual(await (await post(web, "shown")).json(), { state: "playing" });
   t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS);
-  assert.deepEqual(await (await post(web, "complete")).json(), { state: "granted" });
+  assert.deepEqual(await (await post(web, "confirm")).json(), { state: "granted" });
   assert.equal(docs.get(`guestQuickSymbol/${guest}`)?.adAnalysisCredits, 1);
 
   docs.set(`users/${account}`, { adAnalysisCredits: 1 });
@@ -163,7 +168,7 @@ test("the minimum YourFit viewing time earns exactly one analysis, in the origin
   assert.deepEqual(await (await post(nextWeb, "start", "web", newBrowser, account)).json(), { state: "playing" });
   assert.deepEqual(await (await post(nextWeb, "shown", "web", newBrowser, account)).json(), { state: "playing" });
   t.mock.timers.tick(ANALYSIS_PROMO_WATCH_MS);
-  assert.deepEqual(await (await post(nextWeb, "complete", "web", newBrowser, account)).json(), { state: "granted" });
+  assert.deepEqual(await (await post(nextWeb, "confirm", "web", newBrowser, account)).json(), { state: "granted" });
   assert.equal(docs.get(`users/${account}`)?.adAnalysisCredits, 1, "parallel unlocks do not accumulate fallback credits");
   assert.equal((await post(another, "start", "web", other, account, false, keyFor(newBrowser, account))).status, 429);
 
