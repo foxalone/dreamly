@@ -36,6 +36,24 @@ test("the final YourFit eligibility result explains access after a Google player
   assert.equal(result.evidence?.event, "yourfit_analysis_already_used");
 });
 
+test("confirmed YourFit playback supersedes the Google timeout until access is granted", () => {
+  const attempt = row(["analysis_submitted", "ad_required", "ad_unavailable", "ad_page_opened"], { reason: "ad_unavailable" });
+  const playback = { event: "yourfit_playback_started", atMs: now, source: "server" };
+  assert.equal(analysisDiagnosis(attempt, now).code, "flow_failed");
+  attempt.events!.push({ ...playback, source: "browser" });
+  assert.equal(analysisDiagnosis(attempt, now).code, "flow_failed");
+  attempt.events!.push(playback);
+  assert.deepEqual(analysisDiagnosis(attempt, now), { code: "yourfit_playing", kind: "pending" });
+  assert.deepEqual(analysisDiagnosis(attempt, now + 61_000), { code: "yourfit_unconfirmed", kind: "unknown" });
+  attempt.events!.push({ event: "ad_page_left", atMs: now + 12_000 });
+  assert.deepEqual(analysisDiagnosis(attempt, now + 12_000), { code: "yourfit_unconfirmed", kind: "unknown" });
+  assert.equal(analysisDiagnosis({ ...attempt, events: [...attempt.events!, { event: "ad_grant_rejected", atMs: now + 13_000, httpStatus: 503 }] }, now + 13_000).code, "flow_failed");
+  const retry = { ...attempt, reason: "ad_required", events: [...attempt.events!, { event: "analysis_retried", atMs: now + 13_000 }] };
+  assert.equal(analysisDiagnosis(retry, now + 13_000).code, "pending");
+  attempt.events!.push({ event: "ad_access_granted", atMs: now + 13_000, source: "server" });
+  assert.equal(analysisDiagnosis(attempt, now + 13_000).code, "pending");
+});
+
 test("recovered ad failure is superseded by access, then confirmed display", () => {
   const attempt = row(["ad_unavailable", "guest_free_access", "ad_resume_started"]);
   assert.equal(analysisDiagnosis(attempt, now).code, "resume_missing");

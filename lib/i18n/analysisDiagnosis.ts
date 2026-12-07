@@ -18,6 +18,8 @@ const adminEnglish = {
     "resume_missing": "Access or sign-in succeeded, but no subsequent analysis result was recorded. Check automatic resume and connectivity.",
     "server_unfinished": "The server request has no recorded result after two minutes. A timeout, process failure or logging gap is possible.",
     "ad_unfinished": "The ad overlay appeared, but no successful unlock was recorded. It may have stalled, the page may have closed, or tracking may be incomplete. These events do not establish an IP or ad frequency limit.",
+    "yourfit_playing": "Google timed out. YourFit started and viewing confirmation is pending.",
+    "yourfit_unconfirmed": "YourFit started after Google timed out, but viewing was not confirmed.",
     "access_unknown": "Access remained incomplete with no recorded explanation. There is no evidence that the user chose to leave.",
     "unlock_rejected": "Access or sign-in was confirmed before this retry, but the server requested access again. Investigate session continuity and credit consumption."
   };
@@ -43,6 +45,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "resume_missing": "El acceso se completó, pero no se registró un resultado posterior. Revisa la reanudación automática y la conexión.",
     "server_unfinished": "La solicitud del servidor lleva más de dos minutos sin resultado registrado. Puede haber una espera agotada, un fallo o un vacío en el registro.",
     "ad_unfinished": "Apareció el anuncio, pero no se registró el desbloqueo. Pudo trabarse, cerrarse la página o faltar eventos. Estos eventos no confirman un límite por IP ni por frecuencia de anuncios.",
+    "yourfit_playing": "Se agotó la espera de Google. YourFit empezó a reproducirse y la confirmación está pendiente.",
+    "yourfit_unconfirmed": "YourFit empezó a reproducirse tras agotarse la espera de Google, pero no se confirmó la visualización.",
     "access_unknown": "El acceso quedó incompleto sin explicación registrada. No hay evidencia de que la persona decidiera irse.",
     "unlock_rejected": "Se confirmó el acceso antes de este reintento, pero el servidor volvió a pedirlo. Revisa la continuidad de la sesión y el consumo de créditos."
   },
@@ -64,6 +68,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "resume_missing": "نجح الوصول أو الدخول، لكن لم تُسجّل نتيجة تحليل لاحقة. راجع الاستئناف التلقائي والاتصال.",
     "server_unfinished": "مرّت دقيقتان دون تسجيل نتيجة طلب الخادم. قد تكون المهلة انتهت أو تعطلت العملية أو انقطع التسجيل.",
     "ad_unfinished": "ظهر الإعلان لكن لم يُسجّل فتح الوصول بنجاح. ربما تعلّق الإعلان أو أُغلقت الصفحة أو نقصت الأحداث. لا تثبت هذه الأحداث وجود حد لعنوان IP أو لتكرار الإعلانات.",
+    "yourfit_playing": "انتهت مهلة إعلان Google. بدأ تشغيل YourFit وتأكيد المشاهدة قيد الانتظار.",
+    "yourfit_unconfirmed": "بدأ تشغيل YourFit بعد انتهاء مهلة إعلان Google، لكن لم تتأكد المشاهدة.",
     "access_unknown": "لم يكتمل الوصول ولا يوجد تفسير مسجّل. لا دليل على أن المستخدم اختار المغادرة.",
     "unlock_rejected": "تأكد الوصول أو الدخول قبل إعادة المحاولة، لكن الخادم طلب الوصول مجددًا. راجع استمرار الجلسة واستهلاك الرصيد."
   },
@@ -85,6 +91,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "resume_missing": "O acesso ou login foi concluído, mas não houve resultado posterior registrado. Verifique a retomada automática e a conexão.",
     "server_unfinished": "A solicitação está há mais de dois minutos sem resultado registrado. Pode haver tempo esgotado, falha ou lacuna no registro.",
     "ad_unfinished": "O anúncio apareceu, mas o desbloqueio não foi registrado. Ele pode ter travado, a página pode ter fechado ou podem faltar eventos. Esses eventos não confirmam um limite por IP nem de frequência de anúncios.",
+    "yourfit_playing": "O tempo de espera pelo anúncio do Google acabou. O YourFit começou a ser reproduzido e a confirmação está pendente.",
+    "yourfit_unconfirmed": "O YourFit começou a ser reproduzido após o tempo de espera pelo anúncio do Google se esgotar, mas a visualização não foi confirmada.",
     "access_unknown": "O acesso ficou incompleto sem explicação registrada. Não há evidência de que a pessoa decidiu sair.",
     "unlock_rejected": "O acesso ou login foi confirmado antes desta tentativa, mas o servidor voltou a exigir acesso. Verifique a sessão e o consumo de créditos."
   },
@@ -106,6 +114,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "resume_missing": "Zugang oder Anmeldung war erfolgreich, aber kein späteres Analyseergebnis wurde erfasst. Automatische Fortsetzung und Verbindung prüfen.",
     "server_unfinished": "Seit über zwei Minuten fehlt ein Ergebnis der Serveranfrage. Zeitüberschreitung, Prozessfehler oder eine Erfassungslücke sind möglich.",
     "ad_unfinished": "Die Werbung erschien, aber keine erfolgreiche Freigabe wurde erfasst. Die Werbung könnte hängen, die Seite geschlossen worden sein oder Ereignisse fehlen. Diese Ereignisse belegen weder ein IP-Limit noch eine Begrenzung der Werbehäufigkeit.",
+    "yourfit_playing": "Die Wartezeit für die Google-Anzeige ist abgelaufen. YourFit wurde gestartet, die Wiedergabebestätigung steht noch aus.",
+    "yourfit_unconfirmed": "Nach Ablauf der Wartezeit für die Google-Anzeige startete YourFit, aber die Wiedergabe wurde nicht bestätigt.",
     "access_unknown": "Der Zugang blieb ohne erfasste Erklärung unvollständig. Ein freiwilliges Verlassen ist nicht belegt.",
     "unlock_rejected": "Zugang oder Anmeldung wurde vor diesem Versuch bestätigt, aber der Server verlangte erneut Zugang. Sitzung und Guthabenverbrauch prüfen."
   },
@@ -127,6 +137,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "resume_missing": "Доступ выдан или вход выполнен, но последующий результат анализа не записан. Проверьте автоматическое продолжение и соединение.",
     "server_unfinished": "Более двух минут нет результата запроса к серверу. Возможен тайм-аут, сбой процесса или пробел в журнале.",
     "ad_unfinished": "Рекламное окно появилось, но успешная выдача доступа не записана. Реклама могла зависнуть, страница могла закрыться, либо не все события записались. Эти события не подтверждают ограничение по IP или частоте показа рекламы.",
+    "yourfit_playing": "После тайм-аута Google запустился YourFit. Ожидается подтверждение просмотра.",
+    "yourfit_unconfirmed": "После тайм-аута Google запустился YourFit, но просмотр не был подтверждён.",
     "access_unknown": "Доступ остался незавершённым без записанного объяснения. Нет доказательств, что пользователь решил уйти.",
     "unlock_rejected": "Перед повторным запросом доступ или вход был подтверждён, но сервер снова потребовал доступ. Проверьте сохранение сессии и списание кредитов."
   }

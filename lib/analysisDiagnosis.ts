@@ -24,6 +24,11 @@ export function analysisDiagnosis(row: DiagnosisRow, now = Date.now()) {
   const failure = last("ad_grant_rejected", "ad_grant_network_failed", "ad_grant_timeout", "ad_auth_timeout", "ad_reward_failed", "auth_unauthorized_domain", "auth_disabled", "auth_network_failed", "auth_popup_blocked", "auth_failed", "ad_unavailable", "ad_player_start_timeout");
   const promoUnavailable = last("yourfit_already_shown", "yourfit_analysis_already_used", "yourfit_daily_limit");
   if (promoUnavailable > Math.max(grant, failure)) return result("access_blocked", "access", events[promoUnavailable]);
+  const promoPlayback = events.findLastIndex(e => e.event === "yourfit_playback_started" && e.source === "server");
+  if (grant < 0 && failure >= 0 && ["ad_unavailable", "ad_player_start_timeout"].includes(events[failure].event) && promoPlayback > failure) {
+    const unconfirmed = last("ad_page_left", "back") > promoPlayback || age > 60_000;
+    return result(unconfirmed ? "yourfit_unconfirmed" : "yourfit_playing", unconfirmed ? "unknown" : "pending");
+  }
   if (failure > grant) return events[failure]?.httpStatus === 429
     ? result("access_blocked", "access", events[failure]) : result("flow_failed", "service", events[failure]);
   if (["ad_unavailable", "ad_reward_failed", "auth_unauthorized_domain", "auth_disabled", "auth_network_failed", "auth_popup_blocked", "auth_failed", "ad_grant_rejected", "ad_grant_timeout", "ad_grant_network_failed", "ad_auth_timeout"].includes(row.reason) && grant < 0) return result("flow_failed", "service", { event: row.reason });

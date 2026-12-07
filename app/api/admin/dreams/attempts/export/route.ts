@@ -1,5 +1,6 @@
 import { requireAdmin } from "@/app/api/admin/_lib/auth";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
+import { readAdminAnalysisAttempts } from "@/app/api/admin/_lib/analysisAttempts";
 import { analysisAttemptsCsv } from "@/lib/analysisAttemptsCsv";
 
 export const runtime = "nodejs";
@@ -9,8 +10,7 @@ export async function GET(req: Request) {
   catch { return Response.json({ error: "Forbidden" }, { status: 403 }); }
 
   try {
-    const snap = await adminDb().collection("analysis_attempts").orderBy("updatedAtMs", "desc").limit(100).get();
-    const rows = snap.docs.map((doc) => ({ id: doc.id, ...doc.data() })) as Parameters<typeof analysisAttemptsCsv>[0];
+    const rows = await readAdminAnalysisAttempts(adminDb(), 100);
     const date = new Date().toISOString().slice(0, 10);
     return new Response(analysisAttemptsCsv(rows), {
       headers: {

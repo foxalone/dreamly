@@ -52,9 +52,15 @@ async function webAnalysisPromo(
     if (action === "shown") {
       // Older in-flight sessions already booked their view before deployment.
       if (!session.promoGuestId || typeof session.promoShownAtMs === "number") return { state: "playing" } as const;
+      const attemptRef = typeof session.analysisAttemptId === "string" && /^[a-f0-9]{64}$/.test(session.analysisAttemptId)
+        ? db.collection("analysis_attempts").doc(session.analysisAttemptId) : null;
+      const attempt = attemptRef ? (await tx.get(attemptRef)).data() : undefined;
       const daily = await claimDailyWebAnalysisPromo(db, tx, uid, session.promoGuestId, sessionId, now, true);
       if (daily !== "ready") return { state: daily } as const;
       tx.update(ref, { promoShownAtMs: now });
+      if (attemptRef && attempt && ownsAnalysisAttempt(attempt, uid, guestId) && attempt.requestCount === session.requestCount) {
+        tx.update(attemptRef, { yourfitPlaybackStartedAtMs: now, updatedAtMs: now });
+      }
       return { state: "playing" } as const;
     }
     if (typeof session.promoReadyAtMs !== "number") return { state: "denied" } as const;

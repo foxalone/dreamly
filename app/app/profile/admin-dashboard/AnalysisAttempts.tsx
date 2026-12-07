@@ -92,6 +92,9 @@ export default function AnalysisAttempts() {
         {!visible.length && !loading ? <p className="text-sm text-[var(--muted)]">{t.empty}</p> : null}
         {visible.map((row) => {
           const diagnosis = analysisDiagnosis(row, now);
+          const showYourFitOutcome = diagnosis.code === "yourfit_playing" || diagnosis.code === "yourfit_unconfirmed";
+          const statusText = showYourFitOutcome ? diagnosisCopy[diagnosis.code]
+            : row.displayedAtMs ? t.reasons.analysis_displayed : reason(row);
           const platform = dreamPlatform(row.platform) ?? (row.source === "android" ? "android" : row.userAgent ? platformFromAgent(row.userAgent) : undefined);
           const authEvent = [...(row.events ?? [])].reverse().find((item) => item.event.startsWith("auth_"))?.event
             ?? (row.lastEvent?.startsWith("auth_") ? row.lastEvent : undefined);
@@ -111,10 +114,10 @@ export default function AnalysisAttempts() {
             </p>
             {row.emojis?.length ? <p className="mt-2">{row.emojis.map((e) => e.native).join(" ")}</p> : null}
             <p dir="auto" className="mt-2 whitespace-pre-wrap break-words">{row.text}</p>
-            <p className={`mt-2 font-medium ${row.status === "succeeded" ? "text-green-500" : "text-amber-500"}`}>{row.displayedAtMs ? t.reasons.analysis_displayed : reason(row)}</p>
+            <p className={`mt-2 font-medium ${row.status === "succeeded" ? "text-green-500" : "text-amber-500"}`}>{statusText}</p>
             <div className={`mt-2 rounded-lg border p-2 ${diagnosis.kind === "service" ? "border-red-500/50" : "border-[var(--border)]"}`}>
               <p className="font-medium">{diagnosisCopy.title}: {diagnosisCopy[diagnosis.kind]}</p>
-              {diagnosis.code !== diagnosis.kind ? <p className="mt-1 text-xs">{diagnosisCopy[diagnosis.code]}</p> : null}
+              {diagnosis.code !== diagnosis.kind && !showYourFitOutcome ? <p className="mt-1 text-xs">{diagnosisCopy[diagnosis.code]}</p> : null}
               {diagnosis.evidence ? <p className="mt-1 text-xs font-medium">
                 {t.reasons[diagnosis.evidence.event as keyof typeof t.reasons] ?? t.reasons.unknown}
                 {diagnosis.evidence.httpStatus ? ` · HTTP ${diagnosis.evidence.httpStatus}` : ""}

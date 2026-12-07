@@ -92,7 +92,7 @@ export async function startAnalysisAttempt(input: AnalysisIdentity & { uid: stri
     const ref = db.collection("analysis_attempts").doc(id);
     await db.runTransaction(async (tx) => {
       const before = (await tx.get(ref)).data();
-      tx.set(ref, { text: input.text, uid: input.uid, guestId: input.guestId, lang: input.lang, lens: input.lens, ...context, ...analysisAttemptResult({}), guestResponse: null, yourfitPromo: false, yourfitEligible: false, yourfitImpressionAtMs: null, displayedAtMs: null, events: appendAttemptEvent(before ?? {}, before ? "analysis_retried" : "analysis_submitted", "server", now), httpStatus: null, durationMs: null, lastEvent: null, startedAtMs: now, status: "processing", reason: "processing", clientReported: false, createdAtMs: before?.createdAtMs ?? now, updatedAtMs: now, requestCount: (Number(before?.requestCount) || 0) + 1 }, { merge: true });
+      tx.set(ref, { text: input.text, uid: input.uid, guestId: input.guestId, lang: input.lang, lens: input.lens, ...context, ...analysisAttemptResult({}), guestResponse: null, yourfitPromo: false, yourfitEligible: false, yourfitImpressionAtMs: null, yourfitPlaybackStartedAtMs: null, displayedAtMs: null, events: appendAttemptEvent(before ?? {}, before ? "analysis_retried" : "analysis_submitted", "server", now), httpStatus: null, durationMs: null, lastEvent: null, startedAtMs: now, status: "processing", reason: "processing", clientReported: false, createdAtMs: before?.createdAtMs ?? now, updatedAtMs: now, requestCount: (Number(before?.requestCount) || 0) + 1 }, { merge: true });
     });
     return id;
   } catch (error) { console.warn("Analysis attempt logging failed", error); return null; }
