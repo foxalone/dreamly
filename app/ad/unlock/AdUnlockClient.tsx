@@ -552,10 +552,12 @@ export default function AdUnlockClient() {
       trackEvent("yourfit_promo_completed", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
     }
     markAdUnlockReady("analysis", true);
+  }, [promoLocale, user]);
+  const continueAfterPromo = useCallback(() => {
     setPhase("done");
     report.current?.("ad_resume_started");
     router.replace(next);
-  }, [next, promoLocale, router, user]);
+  }, [next, router]);
   const reportPromoFailure = useCallback((httpStatus: number) => {
     report.current?.("ad_grant_rejected", { httpStatus });
   }, []);
@@ -588,6 +590,7 @@ export default function AdUnlockClient() {
     const promoMessages = getMessages(promoLocale);
     return <AnalysisPromoVideo user={user} sessionId={rewardId.current} attemptId={pendingAnalysisAttemptId()} locale={promoLocale}
       close={yourfitPromoCopy[promoLocale].close} watch={promoMessages.plansModal.watchAd}
+      retry={yourfitPromoCopy[promoLocale].retry}
       back={promoLocale === "ja" ? japaneseAdCopy.back : promoMessages.adUnlock.back}
       error={promoLocale === "ja" ? japaneseAdCopy.failed : promoMessages.plansModal.adFailed}
       waiting={promoLocale === "ja" ? japaneseAdCopy.waiting : promoMessages.adUnlock.waiting}
@@ -598,10 +601,11 @@ export default function AdUnlockClient() {
         trackEvent("yourfit_promo_impression", { campaign: "analysis_no_ad", placement: `${user ? "account" : "guest"}_dream_result`, language: promoLocale, format: "video" });
       }}
       onEarned={handlePromoEarned}
+      onContinue={continueAfterPromo}
       onDailyLimit={showSubscription}
       onCancel={closeAnalysisFallback}
       onCloseClick={reportPromoCloseClick}
-      onLeaveWithoutConfirmation={reportPromoLeftWithoutClick}
+      onLeaveWithoutClick={reportPromoLeftWithoutClick}
       onFailure={reportPromoFailure} />;
   }
 

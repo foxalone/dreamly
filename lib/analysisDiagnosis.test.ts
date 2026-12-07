@@ -49,13 +49,18 @@ test("confirmed YourFit playback supersedes the Google timeout until access is g
   assert.deepEqual(analysisDiagnosis(attempt, now + 12_000), { code: "yourfit_unconfirmed", kind: "unknown" });
   const left = { ...attempt, events: [...attempt.events!, { event: "yourfit_left_without_click", atMs: now + 14_000 }] };
   assert.deepEqual(analysisDiagnosis(left, now + 14_000), { code: "yourfit_left_without_click", kind: "access" });
+  const grant = { event: "ad_access_granted", atMs: now + 13_000, source: "server" };
+  const rewarded = { ...attempt, events: [...attempt.events!, grant, left.events.at(-1)!] };
+  assert.deepEqual(analysisDiagnosis(rewarded, now + 14_000), { code: "yourfit_rewarded_left_without_click", kind: "access" });
   left.events.push({ event: "yourfit_close_clicked", atMs: now + 15_000 });
   assert.equal(analysisDiagnosis(left, now + 15_000).code, "yourfit_unconfirmed");
   assert.equal(analysisDiagnosis({ ...attempt, events: [...attempt.events!, { event: "ad_grant_rejected", atMs: now + 13_000, httpStatus: 503 }] }, now + 13_000).code, "flow_failed");
   const retry = { ...attempt, reason: "ad_required", events: [...attempt.events!, { event: "analysis_retried", atMs: now + 13_000 }] };
   assert.equal(analysisDiagnosis(retry, now + 13_000).code, "pending");
-  attempt.events!.push({ event: "ad_access_granted", atMs: now + 13_000, source: "server" });
-  assert.equal(analysisDiagnosis(attempt, now + 13_000).code, "pending");
+  attempt.events!.push(grant);
+  assert.equal(analysisDiagnosis(attempt, now + 13_000).code, "yourfit_rewarded");
+  attempt.events!.push({ event: "yourfit_close_clicked", atMs: now + 14_000, source: "browser" });
+  assert.equal(analysisDiagnosis(attempt, now + 14_000).code, "pending");
 });
 
 test("recovered ad failure is superseded by access, then confirmed display", () => {

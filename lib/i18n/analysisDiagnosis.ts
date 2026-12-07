@@ -21,6 +21,8 @@ const adminEnglish = {
     "yourfit_playing": "Google timed out. YourFit started and viewing confirmation is pending.",
     "yourfit_unconfirmed": "YourFit started after Google timed out, but viewing was not confirmed.",
     "yourfit_left_without_click": "The viewer left YourFit after the close button appeared, without clicking it.",
+    "yourfit_rewarded": "YourFit reward granted.",
+    "yourfit_rewarded_left_without_click": "YourFit reward granted. The viewer left without clicking the close button.",
     "access_unknown": "Access remained incomplete with no recorded explanation. There is no evidence that the user chose to leave.",
     "unlock_rejected": "Access or sign-in was confirmed before this retry, but the server requested access again. Investigate session continuity and credit consumption."
   };
@@ -49,6 +51,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "yourfit_playing": "Se agotó la espera de Google. YourFit empezó a reproducirse y la confirmación está pendiente.",
     "yourfit_unconfirmed": "YourFit empezó a reproducirse tras agotarse la espera de Google, pero no se confirmó la visualización.",
     "yourfit_left_without_click": "La persona salió de YourFit después de que apareciera el botón de cierre, sin pulsarlo.",
+    "yourfit_rewarded": "Se concedió la recompensa de YourFit.",
+    "yourfit_rewarded_left_without_click": "Se concedió la recompensa de YourFit. La persona salió sin pulsar el botón de cierre.",
     "access_unknown": "El acceso quedó incompleto sin explicación registrada. No hay evidencia de que la persona decidiera irse.",
     "unlock_rejected": "Se confirmó el acceso antes de este reintento, pero el servidor volvió a pedirlo. Revisa la continuidad de la sesión y el consumo de créditos."
   },
@@ -73,6 +77,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "yourfit_playing": "انتهت مهلة إعلان Google. بدأ تشغيل YourFit وتأكيد المشاهدة قيد الانتظار.",
     "yourfit_unconfirmed": "بدأ تشغيل YourFit بعد انتهاء مهلة إعلان Google، لكن لم تتأكد المشاهدة.",
     "yourfit_left_without_click": "غادر المستخدم صفحة YourFit بعد ظهور زر الإغلاق دون النقر عليه.",
+    "yourfit_rewarded": "مُنحت مكافأة YourFit.",
+    "yourfit_rewarded_left_without_click": "مُنحت مكافأة YourFit. غادر المستخدم دون النقر على زر الإغلاق.",
     "access_unknown": "لم يكتمل الوصول ولا يوجد تفسير مسجّل. لا دليل على أن المستخدم اختار المغادرة.",
     "unlock_rejected": "تأكد الوصول أو الدخول قبل إعادة المحاولة، لكن الخادم طلب الوصول مجددًا. راجع استمرار الجلسة واستهلاك الرصيد."
   },
@@ -97,6 +103,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "yourfit_playing": "O tempo de espera pelo anúncio do Google acabou. O YourFit começou a ser reproduzido e a confirmação está pendente.",
     "yourfit_unconfirmed": "O YourFit começou a ser reproduzido após o tempo de espera pelo anúncio do Google se esgotar, mas a visualização não foi confirmada.",
     "yourfit_left_without_click": "A pessoa saiu do YourFit depois que o botão de fechar apareceu, sem clicar nele.",
+    "yourfit_rewarded": "A recompensa do YourFit foi concedida.",
+    "yourfit_rewarded_left_without_click": "A recompensa do YourFit foi concedida. A pessoa saiu sem clicar no botão de fechar.",
     "access_unknown": "O acesso ficou incompleto sem explicação registrada. Não há evidência de que a pessoa decidiu sair.",
     "unlock_rejected": "O acesso ou login foi confirmado antes desta tentativa, mas o servidor voltou a exigir acesso. Verifique a sessão e o consumo de créditos."
   },
@@ -121,6 +129,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "yourfit_playing": "Die Wartezeit für die Google-Anzeige ist abgelaufen. YourFit wurde gestartet, die Wiedergabebestätigung steht noch aus.",
     "yourfit_unconfirmed": "Nach Ablauf der Wartezeit für die Google-Anzeige startete YourFit, aber die Wiedergabe wurde nicht bestätigt.",
     "yourfit_left_without_click": "Der Nutzer verließ YourFit, nachdem die Schaltfläche zum Schließen erschienen war, ohne darauf zu klicken.",
+    "yourfit_rewarded": "Die YourFit-Prämie wurde gewährt.",
+    "yourfit_rewarded_left_without_click": "Die YourFit-Prämie wurde gewährt. Der Nutzer verließ die Seite ohne Klick auf die Schaltfläche zum Schließen.",
     "access_unknown": "Der Zugang blieb ohne erfasste Erklärung unvollständig. Ein freiwilliges Verlassen ist nicht belegt.",
     "unlock_rejected": "Zugang oder Anmeldung wurde vor diesem Versuch bestätigt, aber der Server verlangte erneut Zugang. Sitzung und Guthabenverbrauch prüfen."
   },
@@ -145,6 +155,8 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "yourfit_playing": "После тайм-аута Google запустился YourFit. Ожидается подтверждение просмотра.",
     "yourfit_unconfirmed": "После тайм-аута Google запустился YourFit, но просмотр не был подтверждён.",
     "yourfit_left_without_click": "Гость ушёл после появления крестика YourFit, не нажав на него.",
+    "yourfit_rewarded": "Награда YourFit начислена.",
+    "yourfit_rewarded_left_without_click": "Награда YourFit начислена. Гость ушёл без нажатия на крестик.",
     "access_unknown": "Доступ остался незавершённым без записанного объяснения. Нет доказательств, что пользователь решил уйти.",
     "unlock_rejected": "Перед повторным запросом доступ или вход был подтверждён, но сервер снова потребовал доступ. Проверьте сохранение сессии и списание кредитов."
   }

@@ -13,12 +13,12 @@ function canClose(video: HTMLVideoElement) {
 }
 
 export default function AnalysisPromoVideo({
-  user, sessionId, attemptId, locale, close, watch, back, error, waiting, onPlay, onEarned, onDailyLimit, onCancel, onFailure, onCloseClick, onLeaveWithoutConfirmation,
+  user, sessionId, attemptId, locale, close, watch, retry, back, error, waiting, onPlay, onEarned, onContinue, onDailyLimit, onCancel, onFailure, onCloseClick, onLeaveWithoutClick,
 }: {
   user: User | null; sessionId: string; attemptId?: string;
-  locale: Locale; close: string; watch: string; back: string; error: string; waiting: string;
-  onPlay: () => void; onEarned: () => void; onDailyLimit: () => void; onCancel: () => void; onFailure: (status: number) => void;
-  onCloseClick: () => void; onLeaveWithoutConfirmation: () => void;
+  locale: Locale; close: string; watch: string; retry: string; back: string; error: string; waiting: string;
+  onPlay: () => void; onEarned: () => void; onContinue: () => void; onDailyLimit: () => void; onCancel: () => void; onFailure: (status: number) => void;
+  onCloseClick: () => void; onLeaveWithoutClick: () => void;
 }) {
   const video = useRef<HTMLVideoElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
@@ -59,6 +59,7 @@ export default function AnalysisPromoVideo({
         }
         if (response.ok && result.state === "granted") {
           onEarned();
+          onContinue();
           return;
         }
         if (!response.ok || result.state !== "playing") {
@@ -79,7 +80,7 @@ export default function AnalysisPromoVideo({
     } finally {
       pending.current = false;
     }
-  }, [locale, onDailyLimit, onEarned, onFailure, requestReward]);
+  }, [locale, onContinue, onDailyLimit, onEarned, onFailure, requestReward]);
 
   const recordPlayback = useCallback(() => {
     if (shown.current) return shown.current;
@@ -123,35 +124,19 @@ export default function AnalysisPromoVideo({
   }, [play]);
 
   useEffect(() => {
-    if (phase !== "playing" || closeAvailable) return;
-    let frame: number;
-    function checkPlayback() {
-      if (video.current && canClose(video.current)) setCloseAvailable(true);
-      else frame = window.requestAnimationFrame(checkPlayback);
-    }
-    frame = window.requestAnimationFrame(checkPlayback);
-    return () => window.cancelAnimationFrame(frame);
-  }, [phase, closeAvailable]);
-
-  useEffect(() => {
     const leave = () => {
-      if (closeButton.current && !closeClicked.current) onLeaveWithoutConfirmation();
+      if (closeButton.current && !closeClicked.current) onLeaveWithoutClick();
     };
     window.addEventListener("pagehide", leave);
     return () => window.removeEventListener("pagehide", leave);
-  }, [onLeaveWithoutConfirmation]);
+  }, [onLeaveWithoutClick]);
 
-  async function confirm() {
+  const earnReward = useCallback(async () => {
     const element = video.current;
-    if (!element || !canClose(element) || pending.current) return;
-    if (!closeClicked.current) {
-      closeClicked.current = true;
-      onCloseClick();
-    }
+    if (!element || !canClose(element) || closeAvailable || pending.current) return;
     pending.current = true;
     setPhase("confirming");
     setFailed(false);
-    element.pause();
     try {
       if (!await recordPlayback()) return;
       let response = await requestReward("confirm");
@@ -168,13 +153,28 @@ export default function AnalysisPromoVideo({
         throw new Error("PROMO_REWARD_FAILED");
       }
       onEarned();
+      // A visible close button means the server has already booked the reward.
+      setCloseAvailable(true);
+      setPhase(element.paused ? "ready" : "playing");
     } catch {
+      element.pause();
       setFailed(true);
-      setPhase(element.paused && !element.ended ? "ready" : "playing");
+      setPhase("ready");
     } finally {
       pending.current = false;
     }
-  }
+  }, [closeAvailable, onEarned, onFailure, recordPlayback, requestReward]);
+
+  useEffect(() => {
+    if (phase !== "playing" || closeAvailable || failed) return;
+    let frame: number;
+    function checkPlayback() {
+      if (video.current && canClose(video.current)) void earnReward();
+      else frame = window.requestAnimationFrame(checkPlayback);
+    }
+    frame = window.requestAnimationFrame(checkPlayback);
+    return () => window.cancelAnimationFrame(frame);
+  }, [phase, closeAvailable, failed, earnReward]);
 
   return (
     <main lang={locale} dir={LOCALE_META[locale].dir} className="fixed inset-0 z-50 overflow-hidden bg-black text-white">
@@ -183,13 +183,18 @@ export default function AnalysisPromoVideo({
         className="absolute inset-0 size-full object-contain"
         onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); void recordPlayback(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
-        onEnded={event => setCloseAvailable(canClose(event.currentTarget))}
+        onEnded={() => { if (!failed) void earnReward(); }}
         onError={() => { setFailed(true); setPhase("ready"); }}
       />
       {closeAvailable ? (
         <button ref={closeButton} type="button" aria-label={close} disabled={phase === "confirming"}
           className="absolute z-10 grid size-12 place-items-center rounded-full bg-black/75 text-white [inset-inline-end:max(1rem,env(safe-area-inset-right),env(safe-area-inset-left))] [inset-block-start:max(1rem,env(safe-area-inset-top))]"
-          onClick={() => { void confirm(); }}>
+          onClick={() => {
+            if (closeClicked.current) return;
+            closeClicked.current = true;
+            onCloseClick();
+            onContinue();
+          }}>
           <X size={24} aria-hidden="true" />
         </button>
       ) : null}
@@ -200,7 +205,10 @@ export default function AnalysisPromoVideo({
         <div className="absolute inset-x-4 bottom-6 text-center">
           {failed ? <p role="alert" className="mx-auto mb-2 w-fit rounded-lg bg-black/80 px-3 py-2 text-sm">{error}</p> : null}
           {phase === "ready" && !closeAvailable ? (
-            <button type="button" className="dream-primary-btn px-4 py-2" onClick={() => { void play(); }}>{watch}</button>
+            <button type="button" className="dream-primary-btn px-4 py-2" onClick={() => {
+              if (video.current && canClose(video.current)) void earnReward();
+              else void play();
+            }}>{failed ? retry : watch}</button>
           ) : null}
           {failed ? <button type="button" className="dream-btn dream-btn--neutral px-4 py-2" onClick={onCancel}>{back}</button> : null}
         </div>
