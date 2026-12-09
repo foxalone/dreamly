@@ -4,6 +4,8 @@ import { defineSecret } from "firebase-functions/params";
 import { initializeApp } from "firebase-admin/app";
 import { getFirestore, FieldValue } from "firebase-admin/firestore";
 
+export { notifyNewFeedDream } from "./feedNotifications";
+
 initializeApp();
 const db = getFirestore();
 
