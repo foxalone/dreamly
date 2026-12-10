@@ -49,6 +49,12 @@ import { absoluteLocaleUrl } from "@/lib/i18n/path";
 import { getCtrExperimentMeta } from "@/lib/seo/ctr-experiment";
 import LocaleLink from "@/lib/i18n/LocaleLink";
 
+function localizedImageAlt(locale: Locale, name: string): string | undefined {
+  if (locale === "fr" || locale === "ja") {
+    return formatMessage(getMessages(locale).gallery.alt, { name });
+  }
+}
+
 function InterpretationSection({
   id,
   eyebrow,
@@ -113,7 +119,7 @@ export async function dreamSymbolMetadata(symbol: string, locale: Locale): Promi
         url: pageImage.imageUrl,
         width: DREAM_PAGE_IMAGE_WIDTH,
         height: DREAM_PAGE_IMAGE_HEIGHT,
-        alt: pageImage.alt || dreamPageImageAlt(entry.name),
+        alt: localizedImageAlt(locale, entry.name) || pageImage.alt || dreamPageImageAlt(entry.name),
       }
     : null;
 
@@ -164,13 +170,14 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
   const pageImage = await getDreamPageImage(entry.slug);
   const pageVideo = await getDreamPageVideo(entry.slug);
   const pageUrl = absoluteLocaleUrl(`/dreams/${entry.canonicalSlug}`, locale);
+  const imageAlt = localizedImageAlt(locale, entry.name);
   const articleImage = pageImage?.imageUrl
     ? {
         "@type": "ImageObject",
         url: pageImage.imageUrl,
         width: DREAM_PAGE_IMAGE_WIDTH,
         height: DREAM_PAGE_IMAGE_HEIGHT,
-        caption: pageImage.alt || dreamPageImageAlt(entry.name),
+        caption: imageAlt || pageImage.alt || dreamPageImageAlt(entry.name),
       }
     : {
         "@type": "ImageObject",
@@ -340,7 +347,7 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
                 <DreamPageVideoWatchButton />
               </div>
               <div>
-                <DreamPageImageFrame />
+                <DreamPageImageFrame localizedAlt={imageAlt} />
                 <div className="space-y-5 text-[15px] leading-7 text-[var(--dd-text-soft)] sm:text-base sm:leading-8">
                   {openingParagraph ? (
                     japaneseFormSlug ? (

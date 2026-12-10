@@ -286,7 +286,7 @@ export function DreamPageImagePickerButton() {
   );
 }
 
-export function DreamPageImageFrame() {
+export function DreamPageImageFrame({ localizedAlt }: { localizedAlt?: string }) {
   const locale = useLocale();
   const { image, isAdmin, openPicker } = usePageImage();
   if (!image?.imageUrl) return null;
@@ -295,7 +295,7 @@ export function DreamPageImageFrame() {
     <figure className="relative mb-8 max-w-lg overflow-hidden rounded-[1.6rem] border border-[var(--dd-border)] bg-[var(--dd-surface-soft)]">
       <img
         src={image.imageUrl}
-        alt={image.alt || fallbackAlt}
+        alt={localizedAlt || image.alt || fallbackAlt}
         width={DREAM_PAGE_IMAGE_WIDTH}
         height={DREAM_PAGE_IMAGE_HEIGHT}
         className="aspect-[3/4] w-full object-cover"
