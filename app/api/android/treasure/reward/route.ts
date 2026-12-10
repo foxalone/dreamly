@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { Timestamp } from "firebase-admin/firestore";
+import { configuredAdMobUnit } from "@/lib/admobSsv";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
 import { readGuestId } from "@/app/api/dreams/_lib/guestQuota";
 import { completeHoroscopeAd, HoroscopeAccessError, subjectOf } from "@/lib/horoscope/access";
@@ -8,7 +9,7 @@ import { utcDay } from "@/lib/horoscope/model";
 import { petalRewardUnit } from "@/lib/petalSsv";
 import { completeTarotAd, tarotSubject, TarotUnlockError } from "@/lib/tarot/unlock";
 import { requireTarotDraw, tarotActor, tarotSecret, tarotUnlockResponse } from "@/lib/tarot/unlock-http";
-import { rewardHeaders, rewardSessions, treasureRewardUnit, validTreasureChallenge } from "./session";
+import { rewardHeaders, rewardSessions, treasureRewardData, treasureRewardUnit, validTreasureChallenge } from "./session";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -23,12 +24,14 @@ const reply = (status: number, body: object) => NextResponse.json(body, { status
 const fail = (status: number, code: string) => reply(status, { code });
 
 export async function POST(request: Request) {
-  const unit = request.headers.get("x-dreamly-ad-provider") === "petal" ? petalRewardUnit() : treasureRewardUnit();
+  const ios = request.headers.get("x-dreamly-ios") === "1";
+  const android = request.headers.get("x-dreamly-android") === "1";
+  if (ios === android || request.headers.get("sec-fetch-site") === "cross-site") return fail(403, "FORBIDDEN");
+  const platform = ios ? "ios" : "android";
+  const petal = android && request.headers.get("x-dreamly-ad-provider") === "petal";
+  const unit = ios ? configuredAdMobUnit("ios") : petal ? petalRewardUnit() : treasureRewardUnit();
   if (!unit) return fail(503, "AD_UNAVAILABLE");
   try {
-    if (request.headers.get("x-dreamly-android") !== "1" || request.headers.get("sec-fetch-site") === "cross-site") {
-      return fail(403, "FORBIDDEN");
-    }
     const text = await request.text();
     if (text.length > 512) return fail(400, "INVALID_REQUEST");
     const input = JSON.parse(text);
@@ -80,21 +83,21 @@ export async function POST(request: Request) {
     const session = db.collection(rewardSessions).doc(challenge);
     if (action === "complete") {
       const receipt = (await session.get()).data();
-      if (!receipt || receipt.kind !== feature || receipt.owner !== owner || receipt.unit !== unit) return fail(403, "AD_SESSION_NOT_FOUND");
+      if (!receipt || receipt.kind !== feature || receipt.owner !== owner || receipt.unit !== unit || (receipt.platform ?? "android") !== platform) return fail(403, "AD_SESSION_NOT_FOUND");
       if (receipt.state !== "verified") return fail(409, "AD_PENDING");
       return await finish();
     }
     if (grant.used) return fail(409, "AD_CHALLENGE_INVALID");
     const state = await db.runTransaction(async transaction => {
       const current = (await transaction.get(session)).data();
-      if (current) return current.kind === feature && current.owner === owner && current.unit === unit ? current.state : null;
+      if (current) return current.kind === feature && current.owner === owner && current.unit === unit && (current.platform ?? "android") === platform ? current.state : null;
       transaction.create(session, {
-        kind: feature, owner, unit, state: "pending", createdAtMs: now, deadlineMs: grant.expiresAt,
+        kind: feature, owner, unit, platform, state: "pending", createdAtMs: now, deadlineMs: grant.expiresAt,
         expiresAt: Timestamp.fromMillis(grant.expiresAt + 48 * 60 * 60_000),
       });
       return "pending";
     });
-    return state ? reply(200, { state, sessionId: challenge, unit }) : fail(409, "AD_CHALLENGE_INVALID");
+    return state ? reply(200, { state, sessionId: ios ? treasureRewardData(challenge) : challenge, unit }) : fail(409, "AD_CHALLENGE_INVALID");
   } catch (error) {
     if (error instanceof HoroscopeAccessError || error instanceof TarotUnlockError) return fail(error.status, error.code);
     return error instanceof SyntaxError ? fail(400, "INVALID_REQUEST") : fail(503, "UNAVAILABLE");

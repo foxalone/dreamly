@@ -1,4 +1,5 @@
 import { adMobTimestampMs, configuredAdMobUnit, matchesAdMobUnit, verifyAdMobCallback } from "@/lib/admobSsv";
+import { iosTreasureChallenge, rewardSessions } from "@/app/api/android/treasure/reward/session";
 import { validRewardId } from "@/lib/rewardedReceipt";
 import { ANDROID_AD_REDEMPTION_MS } from "../../_lib/androidReward";
 import { adminDb } from "../../../admin/_lib/firebaseAdmin";
@@ -25,7 +26,9 @@ export async function GET(req: Request) {
       return new Response(null, { status: 400 });
     }
 
-    if (!validRewardId(sessionId)) return new Response(null, { status: 200 });
+    const challenge = iosTreasureChallenge(sessionId);
+    if (challenge && (!iosUnit || !matchesAdMobUnit(adUnit, iosUnit))) return new Response(null, { status: 400 });
+    if (!challenge && !validRewardId(sessionId)) return new Response(null, { status: 200 });
     const transactionId = params.get("transaction_id");
     const time = adMobTimestampMs(params.get("timestamp"));
     if (!transactionId || !/^[0-9a-f]{16,128}$/i.test(transactionId) ||
@@ -34,6 +37,19 @@ export async function GET(req: Request) {
     }
 
     const db = adminDb();
+    if (challenge) {
+      const ref = db.collection(rewardSessions).doc(challenge);
+      await db.runTransaction(async transaction => {
+        const session = (await transaction.get(ref)).data();
+        const now = Date.now();
+        if (!session || session.platform !== "ios" || session.unit !== iosUnit || session.state !== "pending" ||
+            time < session.createdAtMs - 60_000 || time > session.deadlineMs || now > session.deadlineMs) return;
+        transaction.update(ref, { state: "verified", transactionId, verifiedAtMs: now });
+      });
+      return new Response(null, { status: 200 });
+    }
+
+    if (!validRewardId(sessionId)) return new Response(null, { status: 200 });
     const ref = db.collection("androidAnalysisRewards").doc(sessionId);
     const session = (await ref.get()).data();
     const unit = session?.platform === "ios" ? iosUnit : androidUnit;

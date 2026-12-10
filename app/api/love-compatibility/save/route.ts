@@ -24,8 +24,11 @@ export async function POST(request: Request) {
     body = JSON.parse(text);
   } catch { return NextResponse.json({ error: "INVALID_REQUEST" }, { status: 400, headers }); }
   if (!body || typeof body !== "object") return NextResponse.json({ error: "INVALID_REQUEST" }, { status: 400, headers });
-  const { idToken, input, match } = body as Record<string, unknown>;
+  const { idToken, input, match, resultOnly } = body as Record<string, unknown>;
   if (typeof idToken !== "string" || idToken.length > 5000 || !validLoveMatchInput(input) || !validAiLoveMatch(match)) {
+    return NextResponse.json({ error: "INVALID_REQUEST" }, { status: 400, headers });
+  }
+  if (resultOnly === true && (input.firstPhoto || input.secondPhoto || input.firstStory || input.secondStory)) {
     return NextResponse.json({ error: "INVALID_REQUEST" }, { status: 400, headers });
   }
   for (const photo of [input.firstPhoto, input.secondPhoto]) {
@@ -41,7 +44,13 @@ export async function POST(request: Request) {
 
   const savedPaths: string[] = [];
   try {
-    const id = createHash("sha256").update(loveMatchCanonical(input)).digest("hex");
+    const hash = createHash("sha256").update(loveMatchCanonical(input));
+    if (resultOnly === true) {
+      const { overall, summary, scores, strength, growth, reflection } = match;
+      const dimensions = scores.map(({ dimension, score }) => [dimension, score]).sort();
+      hash.update(JSON.stringify([overall, summary, dimensions, strength, growth, reflection]));
+    }
+    const id = hash.digest("hex");
     const matchRef = adminDb().collection("users").doc(uid).collection("loveMatches").doc(id);
     if ((await matchRef.get()).exists) return NextResponse.json({ saved: true, id }, { headers });
     const bucket = getStorage(ensureAdmin()).bucket();

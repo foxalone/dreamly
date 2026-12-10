@@ -9,3 +9,15 @@ export function treasureRewardUnit() {
 export function validTreasureChallenge(value: unknown): value is string {
   return typeof value === "string" && /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(value);
 }
+
+const iosRewardPrefix = "treasure:";
+
+export function treasureRewardData(challenge: string) {
+  return iosRewardPrefix + challenge;
+}
+
+export function iosTreasureChallenge(data: string | null) {
+  if (!data?.startsWith(iosRewardPrefix)) return null;
+  const challenge = data.slice(iosRewardPrefix.length);
+  return validTreasureChallenge(challenge) ? challenge : null;
+}
