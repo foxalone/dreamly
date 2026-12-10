@@ -63,4 +63,12 @@ export const notFoundCopy: Record<Locale, NotFoundCopy> = {
     feed: "Лента снов", feedDetail: "Узнайте, что снится другим",
     horoscope: "Гороскоп", horoscopeDetail: "Узнайте, что говорят звёзды сегодня",
   },
+  fr: {
+    eyebrow: "404 · Perdue dans le cosmos", title: "Cette page s'est échappée vers la Lune.",
+    description: "Nous ne l'avons pas trouvée à cette adresse. Choisissez un chemin et nous vous ramènerons parmi les étoiles.",
+    next: "Choisissez votre prochaine étape",
+    home: "Accueil Dreamly", homeDetail: "Repartir depuis le début",
+    feed: "Fil des rêves", feedDetail: "Découvrir ce dont rêvent les autres",
+    horoscope: "Horoscope", horoscopeDetail: "Explorer vos étoiles aujourd'hui",
+  },
 };

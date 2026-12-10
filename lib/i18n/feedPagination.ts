@@ -14,4 +14,5 @@ export const feedPaginationCopy: Record<Locale, Copy> = {
   pt: { loadMore: "Carregar mais sonhos", loading: "Carregando sonhos…", error: "Não foi possível carregar os sonhos. Tente novamente." },
   de: { loadMore: "Weitere Träume laden", loading: "Träume werden geladen…", error: "Die Träume konnten nicht geladen werden. Bitte versuche es erneut." },
   ru: { loadMore: "Загрузить ещё сны", loading: "Загрузка снов…", error: "Не удалось загрузить сны. Попробуйте ещё раз." },
+  fr: { loadMore: "Charger plus de rêves", loading: "Chargement des rêves…", error: "Impossible de charger les rêves. Veuillez réessayer." },
 };

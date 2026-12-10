@@ -8,4 +8,5 @@ export const adMessages: Record<Locale, { label: string; preview: string }> = {
   pt: { label: "Publicidade", preview: "Prévia do anúncio" },
   de: { label: "Werbung", preview: "Anzeigenvorschau" },
   ru: { label: "Реклама", preview: "Предпросмотр рекламы" },
+  fr: { label: "Publicité", preview: "Aperçu de l’annonce" },
 };

@@ -1,4 +1,4 @@
-import { DICTIONARY_LOCALES, type Locale } from '@/lib/i18n/config';
+import type { Locale } from '@/lib/i18n/config';
 
 export const SIGNS = ['aries','taurus','gemini','cancer','leo','virgo','libra','scorpio','sagittarius','capricorn','aquarius','pisces'] as const;
 export type Sign = typeof SIGNS[number];
@@ -32,8 +32,11 @@ export function validateReadings(value: unknown, signs: readonly Sign[] = SIGNS)
   if (new Set(signs.map(sign => data[sign].general)).size !== signs.length) throw new HoroscopeValidationError('Repeated readings');
   return value as Readings;
 }
+// Version 1 forecasts stored a single edition with these six languages.
+const LEGACY_EDITION_LOCALES = ['en', 'es', 'ar', 'pt', 'de', 'ru'] as const;
+
 export function completeLocales(value: Partial<Record<Locale, Readings>>) {
-  return DICTIONARY_LOCALES.every(locale => {
+  return LEGACY_EDITION_LOCALES.every(locale => {
     try {
       const readings = validateReadings(value[locale]);
       for (const sign of SIGNS) {
@@ -51,6 +54,7 @@ export function validateLocalizedReadings(value: unknown, locale: Locale, source
     es: /\b(el|la|los|las|y|tu|tus|que|una|con|para|hoy)\b/gi,
     pt: /\b(o|a|os|as|e|seu|sua|que|uma|com|para|hoje|você)\b/gi,
     de: /\b(der|die|das|und|du|dein|deine|mit|heute|ein|eine|zu)\b/gi,
+    fr: /\b(le|la|les|et|votre|vos|vous|avec|aujourd['’]hui|un|une|pour|dans)\b/gi,
   };
   for (const sign of signs) {
     const reading = data[sign];

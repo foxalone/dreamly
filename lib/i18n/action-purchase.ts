@@ -8,6 +8,7 @@ export const analysisPurchaseCopy: Record<Locale, { title: string; description: 
   de: { title: "Einzelne Traumdeutung", description: "Schalte diese Traumdeutung mit einer einmaligen Zahlung frei." },
   ru: { title: "Разовый анализ", description: "Откройте анализ этого сна разовым платежом." },
   ja: { title: "夢の読み解き1回分", description: "今回の夢の読み解きを1回分だけ購入できます。" },
+  fr: { title: "Interprétation unique", description: "Débloquez l’interprétation de ce rêve avec un paiement unique." },
 };
 
 type Copy = {
@@ -54,5 +55,9 @@ export const actionPurchaseCopy: Record<Locale, Copy> = {
   ru: {
     title: "Разовый доступ", description: "Откройте только это действие за $0.99. Без подписки и повторных списаний.", buy: "Открыть за $0.99", starting: "Открываем PayPal…", failed: "Не удалось начать покупку. Попробуйте ещё раз.", unavailable: "Сейчас нет доступной рекламы. Выберите разовый доступ или подписку.",
     returnTitle: "Ваш разовый доступ", confirming: "Подтверждаем платёж PayPal…", completed: "Оплата подтверждена. Открываем выбранное…", cancelled: "Покупка отменена. Доступ не оплачен.", expired: "Срок доступа к этому дневному материалу истёк до списания. Плата не взималась.", retry: "Повторить подтверждение", back: "Назад",
+  },
+  fr: {
+    title: "Accès ponctuel", description: "Débloquez cette action pour 0,99 $. Sans abonnement ni prélèvement récurrent.", buy: "Débloquer pour 0,99 $", starting: "Ouverture de PayPal…", failed: "Impossible de lancer l’achat. Veuillez réessayer.", unavailable: "Aucune publicité n’est disponible pour le moment. Choisissez un accès ponctuel ou un abonnement.",
+    returnTitle: "Votre accès ponctuel", confirming: "Confirmation de votre paiement PayPal…", completed: "Paiement confirmé. Ouverture de votre sélection…", cancelled: "Achat annulé. Aucun frais n’a été facturé.", expired: "Ce contenu du jour a expiré avant la capture du paiement. Aucun frais n’a été prélevé.", retry: "Réessayer la confirmation", back: "Retour",
   },
 };

@@ -101,6 +101,18 @@ export const loveCompatibilityCopy: Record<Locale, Copy> = {
     reflectionTitle: "Вопрос для вашей ситуации", reflections: { together: "Что помогает каждому из вас чувствовать, что его слышат, когда дел становится слишком много?", dating: "Какой темп сближения комфортен вам обоим?", crush: "Какой небольшой и уважительный шаг поможет понять, взаимна ли симпатия?", ex: "Чему эта связь научила вас в отношении того, что вам нужно сейчас?", curious: "Какие качества для вас важнее всего в отношениях?" },
     startOver: "Проверить другую пару", youFallback: "Вы", themFallback: "Другой человек",
   },
+  fr: {
+    seoTitle: "Compatibilité amoureuse : zodiaque et numérologie | Dreamly", seoDescription: "Explorez une compatibilité symbolique grâce aux signes du zodiaque et aux chemins de vie. Comparez six thèmes de relation et trouvez une question pour lancer la conversation.",
+    eyebrow: "DREAMLY · COMPATIBILITÉ AMOUREUSE", title: "Explorez votre connexion",
+    yourName: "Votre prénom", theirName: "Son prénom", nameOptional: "Facultatif", yourBirthday: "Votre date de naissance", theirBirthday: "Sa date de naissance",
+    statusLabel: "Où en êtes-vous ?", statuses: { together: "En couple", dating: "On se fréquente", crush: "J'ai un coup de cœur", ex: "Ex-partenaire", curious: "Juste par curiosité" },
+    reveal: "Découvrir notre compatibilité", dateError: "Saisissez deux dates de naissance valides qui ne sont pas dans le futur.",
+    resultEyebrow: "VOTRE COMPATIBILITÉ", resultTitle: "{you} et {them}", overallMatch: "Compatibilité globale", yourSign: "Votre signe", theirSign: "Son signe", lifePath: "Chemin de vie {number}",
+    dimensionsTitle: "Votre connexion en un coup d'œil", dimensions: { emotional: "Connexion émotionnelle", communication: "Communication", romance: "Romance et passion", trust: "Confiance et stabilité", longTerm: "Potentiel à long terme", values: "Valeurs partagées" },
+    strengthTitle: "Là où vous pouvez vous retrouver", strengthText: "{dimension} se démarque dans cette lecture symbolique. Comment cela se traduit-il pour chacun de vous dans la vraie vie ?", growthTitle: "Un sujet à aborder", growthText: "{dimension} invite à la discussion. Demandez-vous de quoi chacun a besoin plutôt que de prendre ce score comme un verdict.",
+    reflectionTitle: "Une question pour votre situation", reflections: { together: "Qu'est-ce qui vous aide tous les deux à vous sentir compris quand le quotidien s'accélère ?", dating: "Quel rythme est confortable pour chacun de vous pendant que vous apprenez à vous connaître ?", crush: "Quel petit pas respectueux pourrait vous aider à savoir si l'intérêt est réciproque ?", ex: "Qu'est-ce que cette relation vous a appris sur ce dont vous avez besoin aujourd'hui ?", curious: "Quelles qualités comptent le plus pour vous dans une relation ?" },
+    startOver: "Essayer une autre compatibilité", youFallback: "Vous", themFallback: "L'autre personne",
+  },
 };
 
 type AiCopy = {
@@ -149,6 +161,11 @@ export const loveMatchProfileCopy: Record<Locale, ProfileCopy> = {
     empty: "Сохраните разбор в аккаунте, чтобы увидеть его здесь.",
     loading: "Загружаем ваши разборы…", error: "Не удалось загрузить разборы.", retry: "Повторить", close: "Закрыть", open: "Открыть {you} и {them}",
     remove: "Удалить {you} и {them}", confirmTitle: "Удалить этот разбор?", confirmBody: "{you} и {them} исчезнут из профиля.", confirmDelete: "Удалить", cancel: "Отмена", deleteError: "Не удалось удалить разбор. Попробуйте снова.",
+  },
+  fr: {
+    empty: "Enregistrez une compatibilité dans votre compte pour la voir ici.",
+    loading: "Chargement de vos compatibilités…", error: "Impossible de charger vos compatibilités.", retry: "Réessayer", close: "Fermer", open: "Ouvrir {you} et {them}",
+    remove: "Supprimer {you} et {them}", confirmTitle: "Supprimer cette compatibilité ?", confirmBody: "{you} et {them} seront retirés de votre profil.", confirmDelete: "Supprimer", cancel: "Annuler", deleteError: "Impossible de supprimer cette compatibilité. Veuillez réessayer.",
   },
 };
 
@@ -215,5 +232,14 @@ export const loveMatchAiCopy: Record<Locale, AiCopy> = {
     yourGenderLabel: "ВЫ", theirGenderLabel: "ДРУГОЙ", genders: { woman: "Женщина", man: "Мужчина" },
     yourStory: "О вас", theirStory: "О другом человеке", yourStoryHint: "Что для вас важно в этой связи?", theirStoryHint: "Что вы знаете об этом человеке и ваших отношениях?",
     genderError: "Выберите вариант для каждого человека.", loading: "Ваша совместимость готовится", loadingBody: "Подождите немного — мы готовим ваш результат.", aiError: "Сейчас не удалось создать разбор. Попробуйте ещё раз.", rateError: "Лимит разборов на сегодня исчерпан. Вернитесь завтра.", summaryTitle: "Ваш разбор",
+  },
+  fr: {
+    yourPhoto: "Votre photo", theirPhoto: "Sa photo", addPhoto: "Ajouter une photo", changePhoto: "Changer la photo", removePhoto: "Supprimer", photoProcessing: "Préparation de la photo…",
+    photoError: "Choisissez une photo JPEG, PNG ou WebP de moins de 8 Mo.", yourPhotoInvalid: "Votre photo ne montre pas une personne. Love Match ne peut pas comparer une personne avec un animal ou un objet. Veuillez la remplacer.", theirPhotoInvalid: "Sa photo ne montre pas une personne. Love Match ne peut pas comparer une personne avec un animal ou un objet. Veuillez la remplacer.", photoInvalidTitle: "Veuillez remplacer la photo", photoInvalidDismiss: "Compris",
+    accessTitle: "Débloquer cette compatibilité", accessText: "Regardez une pub pour cette analyse ou utilisez un abonnement.", watchAd: "Regarder une pub", subscribe: "Voir l'abonnement", adUnavailable: "La pub n'a pas été terminée ou est indisponible. Réessayez ou utilisez un abonnement.",
+    saveLocal: "Enregistrer", savedLocal: "Enregistré", saveSignIn: "Se connecter et enregistrer", saveToAccount: "Enregistrer dans le compte", saving: "Enregistrement…", saved: "Enregistré dans votre compte", saveError: "Impossible d'enregistrer cette compatibilité. Veuillez réessayer.",
+    yourGenderLabel: "VOUS", theirGenderLabel: "L'AUTRE", genders: { woman: "Femme", man: "Homme" },
+    yourStory: "À propos de vous", theirStory: "À propos de l'autre personne", yourStoryHint: "Qu'est-ce qui compte pour vous dans cette connexion ?", theirStoryHint: "Que savez-vous de cette personne et de votre relation ?",
+    genderError: "Choisissez un genre pour les deux personnes.", loading: "Votre compatibilité est en cours", loadingBody: "Veuillez patienter pendant que nous préparons votre résultat.", aiError: "Impossible de créer la lecture pour le moment. Veuillez réessayer.", rateError: "La limite de lectures du jour est atteinte. Revenez demain.", summaryTitle: "Votre lecture",
   },
 };

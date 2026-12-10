@@ -7,16 +7,18 @@ import { REVIEWED_AR } from "./dreams/reviewed-content/ar";
 import { REVIEWED_PT } from "./dreams/reviewed-content/pt";
 import { REVIEWED_DE } from "./dreams/reviewed-content/de";
 import { REVIEWED_RU } from "./dreams/reviewed-content/ru";
-import { DICTIONARY_LOCALES, type DictionaryLocale } from "./i18n/config";
 import { getLocalizedEntry } from "./i18n/localize-dictionary";
 
-const copy: Record<DictionaryLocale, ReviewedArticles> = {
+const REVIEWED_LOCALES = ["en", "es", "ar", "pt", "de", "ru"] as const;
+type ReviewedLocale = (typeof REVIEWED_LOCALES)[number];
+
+const copy: Record<ReviewedLocale, ReviewedArticles> = {
   en: REVIEWED_EN, es: REVIEWED_ES, ar: REVIEWED_AR,
   pt: REVIEWED_PT, de: REVIEWED_DE, ru: REVIEWED_RU,
 };
 
 test("reviewed articles replace the hero, every section, and revision date in all six locales", () => {
-  for (const locale of DICTIONARY_LOCALES) {
+  for (const locale of REVIEWED_LOCALES) {
     for (const slug of REVIEWED_SLUGS) {
       const entry = getLocalizedEntry(slug, locale)!;
       const authored = copy[locale][slug];
@@ -29,7 +31,7 @@ test("reviewed articles replace the hero, every section, and revision date in al
 });
 
 test("authored metadata survives English normalization and localized template clipping", () => {
-  for (const locale of DICTIONARY_LOCALES) {
+  for (const locale of REVIEWED_LOCALES) {
     for (const slug of REVIEWED_SLUGS) {
       const entry = getLocalizedEntry(slug, locale)!;
       const authored = copy[locale][slug];

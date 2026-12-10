@@ -30,7 +30,7 @@ export type AiLoveMatch = {
 };
 
 const localeNames: Record<Locale, string> = {
-  en: "English", es: "Spanish", ar: "Arabic", pt: "Brazilian Portuguese", de: "German", ru: "Russian", ja: "natural Japanese",
+  en: "English", es: "Spanish", ar: "Arabic", pt: "Brazilian Portuguese", de: "German", ru: "Russian", ja: "natural Japanese", fr: "French",
 };
 
 /** Stable identity of a reading. Same entered data must hash to the same stored answer. */

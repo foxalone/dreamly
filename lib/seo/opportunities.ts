@@ -1,4 +1,6 @@
 /** Shared serializable contracts and conservative GSC calculations. No browser/server dependencies. */
+import { localeFromPathname } from "../i18n/path";
+
 export type Metrics = { clicks: number; impressions: number; position: number; ctr: number };
 export type SearchRow = Metrics & { page: string; query: string; date: string };
 export type Report = { id: string; name: string; importedAt: string; start: string; end: string; chunks: number; rowCount: number; warnings: string[] };
@@ -36,7 +38,7 @@ export function groupedPages(rows: SearchRow[]) {
 }
 export function opportunities(rows: SearchRow[], min = 6, max = 15, impressions = 300, gap = .1) {
   const pages = groupedPages(rows);
-  const language = (u: string) => new URL(u).pathname.match(/^\/(es|ar|pt|de|ru)\//)?.[1] || 'en';
+  const language = (u: string) => localeFromPathname(new URL(u).pathname);
   const languages = new Map(pages.map(p => [p.url, language(p.url)]));
   return pages.map(p => {
     // Compare only same-language pages, close ranks, and meaningful samples. Exclude self.

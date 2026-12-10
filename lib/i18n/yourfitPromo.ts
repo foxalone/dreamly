@@ -8,6 +8,7 @@ export const yourfitPromoCopy: Record<Locale, { label: string; body: string; cta
   pt: { retry: "Tentar novamente", close: "Fechar anúncio", countdown: "Fechar em {seconds} segundos", label: "Publicidade", body: "Registre seus treinos e acompanhe seu progresso.", cta: "Abrir YourFit" },
   de: { retry: "Erneut versuchen", close: "Werbung schließen", countdown: "Schließen in {seconds} Sekunden", label: "Werbung", body: "Halte dein Training fest und verfolge deine Fortschritte.", cta: "YourFit öffnen" },
   ru: { retry: "Повторить", close: "Закрыть рекламу", countdown: "Закрыть через {seconds} с", label: "Промо", body: "Записывайте тренировки и следите за прогрессом.", cta: "Открыть YourFit" },
+  fr: { retry: "Réessayer", close: "Fermer la publicité", countdown: "Fermer dans {seconds} secondes", label: "Promotion", body: "Suivez vos entraînements et observez vos progrès.", cta: "Ouvrir YourFit" },
 };
 
 export const yourfitDailyLimitCopy: Record<Locale, string> = {
@@ -18,6 +19,7 @@ export const yourfitDailyLimitCopy: Record<Locale, string> = {
   pt: "Não há anúncios do Google disponíveis agora, e o anúncio da YourFit já foi exibido hoje.",
   de: "Derzeit ist keine Google-Anzeige verfügbar. Die YourFit-Werbung wurde heute bereits gezeigt.",
   ru: "Сейчас Google не показал рекламу, а реклама YourFit сегодня уже была показана.",
+  fr: "Aucune annonce Google n'est disponible pour le moment, et YourFit a déjà été affiché aujourd'hui.",
 };
 
 export const yourfitEventCopy: Record<Locale, Record<"yourfit_analysis_ready" | "yourfit_promo_impression" | "yourfit_promo_click", string>> = {
@@ -28,4 +30,5 @@ export const yourfitEventCopy: Record<Locale, Record<"yourfit_analysis_ready" | 
   pt: { yourfit_analysis_ready: "Primeira interpretação sem anúncio preparada com promoção do YourFit", yourfit_promo_impression: "Cartão do YourFit visível no navegador", yourfit_promo_click: "Clique no link do YourFit" },
   de: { yourfit_analysis_ready: "Erste Deutung bei fehlender Anzeige mit YourFit-Werbung erstellt", yourfit_promo_impression: "YourFit-Karte im Browser sichtbar", yourfit_promo_click: "YourFit-Link angeklickt" },
   ru: { yourfit_analysis_ready: "Первое толкование при отсутствии рекламы подготовлено с промо YourFit", yourfit_promo_impression: "Карточка YourFit показана в браузере", yourfit_promo_click: "Нажатие на ссылку YourFit" },
+  fr: { yourfit_analysis_ready: "Première interprétation sans annonce préparée avec la promotion YourFit", yourfit_promo_impression: "Carte YourFit visible dans le navigateur", yourfit_promo_click: "Lien YourFit cliqué" },
 };

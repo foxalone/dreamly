@@ -18,7 +18,7 @@ test("publication, image replacement, external edit and deletion refresh all loc
   const f = fixture();
   assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 0, paths: 0 });
   await saveDreamPageImage(f.db, "snake", original, "2026-09-13T10:00:00Z");
-  assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 1, paths: 15 });
+  assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 1, paths: 17 });
   const expected = dreamPageImagePaths(["snake"]);
   assert.deepEqual(f.invalidated.splice(0), expected);
   assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 0, paths: 0 });
@@ -40,10 +40,10 @@ test("publication, image replacement, external edit and deletion refresh all loc
 test("admin refresh acknowledges the change so the next cron does not invalidate twice", async () => {
   const f = fixture();
   f.images.set("snake", original);
-  assert.equal((await refreshDreamPageImageCache(["snake"], f)).paths, 15);
+  assert.equal((await refreshDreamPageImageCache(["snake"], f)).paths, 17);
   assert.equal((await refreshDreamPageImageCache(undefined, f)).paths, 0);
   f.images.delete("snake");
-  assert.equal((await refreshDreamPageImageCache(["snake"], f)).paths, 15);
+  assert.equal((await refreshDreamPageImageCache(["snake"], f)).paths, 17);
   assert.equal((await refreshDreamPageImageCache(undefined, f)).paths, 0);
 });
 
@@ -92,10 +92,10 @@ test("worker + wait + scheduling retries preserve assignedAt and gallery order",
 test("batch invalidation deduplicates gallery/sitemap and ignores unknown database slugs", async () => {
   const f = fixture();
   for (const slug of ["snake", "house", "not-a-real-dream-symbol"]) f.images.set(slug, original);
-  // Both snake and house now have Japanese pages: 14 articles, 7 galleries, 1 sitemap.
-  assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 2, paths: 22 });
-  assert.equal(f.invalidated.length, 22);
-  assert.equal(new Set(f.invalidated).size, 22);
+  // Both snake and house now have Japanese and French pages: 16 articles, 8 galleries, 1 sitemap.
+  assert.deepEqual(await refreshDreamPageImageCache(undefined, f), { changed: 2, paths: 25 });
+  assert.equal(f.invalidated.length, 25);
+  assert.equal(new Set(f.invalidated).size, 25);
   assert.ok(f.invalidated.includes("/ja/dreams/house"));
   assert.ok(f.invalidated.includes("/ja/dreams/snake"));
   assert.ok(!f.invalidated.some((path) => path === "/" || path.includes("not-a-real") || path.startsWith("/en/")));

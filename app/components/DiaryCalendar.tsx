@@ -13,6 +13,7 @@ const INTL: Record<Locale, string> = {
   de: "de",
   ru: "ru",
   ja: "ja-JP",
+  fr: "fr",
 };
 
 /** en/US and ja/JP weeks start Sunday, Arabic weeks start Saturday, the rest Monday. */
@@ -24,6 +25,7 @@ const WEEK_START: Record<Locale, number> = {
   de: 1,
   ru: 1,
   ja: 0,
+  fr: 1,
 };
 
 function pad(n: number) {

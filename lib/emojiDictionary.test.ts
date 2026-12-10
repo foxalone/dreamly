@@ -31,7 +31,7 @@ test("the backlog has unique canonical icons and omits unusable flag and keycap 
 });
 
 test("new admin copy covers each recognized locale", () => {
-  assert.deepEqual(Object.keys(emojiDictionaryCopy).sort(), ["ar", "de", "en", "es", "ja", "pt", "ru"]);
+  assert.deepEqual(Object.keys(emojiDictionaryCopy).sort(), ["ar", "de", "en", "es", "fr", "ja", "pt", "ru"]);
   for (const copy of Object.values(emojiDictionaryCopy)) for (const value of Object.values(copy)) assert.ok(value.trim());
 });
 

@@ -7,13 +7,14 @@ export const TRANSLATION_LANGUAGES = {
   ru: "Русский",
   he: "עברית",
   ja: "日本語",
+  fr: "Français",
 } as const;
 
 export type TranslationLanguage = keyof typeof TRANSLATION_LANGUAGES;
 
 export const TRANSLATION_LANGUAGE_LABELS: Record<TranslationLanguage, string> = {
   en: "English", es: "Spanish", ar: "Arabic", pt: "Brazilian Portuguese",
-  de: "German", ru: "Russian", he: "Hebrew", ja: "Japanese",
+  de: "German", ru: "Russian", he: "Hebrew", ja: "Japanese", fr: "French",
 };
 
 export function normalizeTranslationLanguage(value: unknown): TranslationLanguage | null {

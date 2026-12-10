@@ -300,4 +300,52 @@ export const MUSIC_CONTENT: Record<DictionaryLocale, ReturnType<typeof article>>
       ["هل يفسر هذا المقال حلمي كله؟", "يساعد على تأمل رمز واحد. ولرؤية أوسع، سجّل في Dreamly المكان والأشخاص والأحداث والمشاعر ثم انظر إليها معاً."],
     ],
   ),
+  fr: article(
+    "Rêver de musique : chansons, chant et notes de musique",
+    "Que peut signifier la musique en rêve ? Explorez les chansons familières, le chant, les concerts, la musique forte et les notes selon quatre perspectives.",
+    {
+      introduction: [
+        "Dans un rêve, la musique peut donner forme à un ressenti avant même que les mots n’arrivent. Une chanson connue peut ramener une relation ou une ancienne version de vous-même ; une mélodie inconnue peut accompagner une humeur que vous commencez tout juste à reconnaître. Les indices les plus utiles restent ce que la musique vous a fait sentir, qui l’a choisie et si vous pouviez écouter, chanter ou l’éteindre. Les notes de musique symbolisent le son et l’expression, non la promesse d’un événement précis.",
+        "Partez de la scène plutôt que d’un dictionnaire universel des chansons. De la musique à un [mariage](/dreams/wedding), dans une [église](/dreams/church), via un [téléphone](/dreams/phone) ou venue d’un [oiseau qui chante](/dreams/singing-bird) ne raconte pas la même histoire. Si une parole compte, notez exactement les mots dont vous vous souvenez sans chercher à les compléter après le réveil.",
+      ],
+      general: [
+        "Une musique agréable peut évoquer l’appartenance, le soulagement, une fête partagée ou l’envie d’un rythme plus doux. Une musique agressive, déformée ou subie peut faire écho à une intrusion, à une pression ou à l’impression que l’humeur d’autrui occupe tout l’espace. Une chanson triste peut aussi réconforter. Demandez-vous si le son soutenait votre émotion ou vous dictait ce que vous deviez ressentir.",
+        "Votre rôle compte tout autant. Choisir un morceau diffère de ne pas pouvoir l’arrêter ; chanter seul diffère de se produire devant une foule. Une scène peut placer la reconnaissance et l’exposition au centre, surtout si une [célébrité](/dreams/celebrity) est présente. Répéter dans une [école](/dreams/school) peut mettre en jeu l’apprentissage ou l’évaluation plutôt que la notoriété.",
+        "Des notes écrites, une partition illisible, un instrument cassé ou une chanson qui s’interrompt juste avant la fin peuvent suggérer une expression qui cherche une autre forme ou une conversation inachevée. Ce sont des pistes à confronter à votre réalité. Aucune règle fiable ne fait d’un air joyeux une bonne nouvelle ni d’un air mineur un présage de perte.",
+      ],
+      psychological: [
+        "Une lecture personnelle commence par vos associations : quand avez-vous entendu cette chanson pour la dernière fois, et à qui pensez-vous ? Un air lié à l’enfance peut raviver la sécurité, la gêne, la nostalgie ou les attentes familiales. Une musique entendue dans la journée, un appareil proche ou un concert récent peut aussi fournir une source toute simple au rêve ; chaque détail n’a pas besoin d’une explication cachée.",
+        "Observez les décalages émotionnels. Un refrain gai sur une scène inquiétante peut ressembler à la pression de paraître aller bien quand vous luttez. Une berceuse associée à votre [mère](/dreams/mother) ou à un [enfant](/dreams/child) peut toucher au réconfort et à la responsabilité. Si la musique accompagnait des [pleurs](/dreams/crying), demandez-vous ce qu’elle vous a permis de ressentir plutôt que de voir la tristesse comme une prédiction.",
+      ],
+      spiritual: [
+        "Comme métaphore spirituelle, la musique peut inviter à réfléchir à l’écoute, à l’harmonie, au silence et au rythme auquel vous vivez. L’harmonie n’exige pas que chacun chante la même note : un ensemble en rêve peut poser la question de la coopération sans renoncer à votre propre voix. Il s’agit d’une lecture réflexive, non de la preuve d’un message surnaturel.",
+        "Demandez-vous à quoi ressemblait le silence après la chanson. Un silence apaisant diffère d’un abandon soudain. Notez dans Dreamly l’ambiance de la mélodie, les personnes présentes et ce qui a changé quand le son s’est arrêté. Comparer ces détails au fil du temps révèle vos propres associations mieux qu’une définition figée de 🎶.",
+      ],
+      islamic: [
+        "Pour un lecteur musulman, entendre de la musique en rêve n’établit pas en soi la bonne fortune, une faute ni le statut religieux de quiconque. L’emoji est une étiquette moderne, non un signe d’interprétation figé. Réfléchissez au lieu, à votre ressenti et à ce que la scène met en lumière : distraction, célébration, compagnie ou question de conscience.",
+        "Distinguez une chanson de la parole, de la récitation et d’autres sons entendus : ils ne sont pas interchangeables. Si la scène se déroule dans un lieu religieux, tenez compte du lieu autant que du son. Un rêve seul ne tranche pas une règle religieuse ni ne justifie une accusation ; les questions de pratique relèvent d’un conseiller fiable et qualifié.",
+      ],
+      biblical: [
+        "Une lecture chrétienne peut aborder la musique à travers la louange, la gratitude, la lamentation et la vie en communauté. Un chant offre une manière de nommer la peine autant que la joie. Ce sont des associations possibles pour la réflexion spirituelle, non un code biblique faisant de chaque mélodie un message ou une prédiction.",
+        "Si le rêve se déroule dans une [église](/dreams/church), observez si le chant évoque l’accueil, l’obligation ou l’exclusion. Une fausse note ne prouve pas un échec spirituel, et un beau chœur ne valide pas automatiquement une décision. Laissez la réflexion mener vers une prière sincère, un échange honnête et des actes évaluables dans la vie quotidienne.",
+      ],
+    },
+    [
+      ["Entendre une chanson préférée", "Un souvenir personnel, une relation ou une humeur peut revenir. Identifiez la période de vie que vous y associez."],
+      ["Chanter seul", "Le désir d’exprimer quelque chose en privé, ou le plaisir d’avoir une voix sans avoir besoin de public."],
+      ["Chanter sur scène et oublier les paroles", "L’exposition, le regard des autres ou la pression de réussir peuvent compter plus que la chanson elle-même."],
+      ["Une musique forte impossible à arrêter", "Une exigence subie ou l’humeur d’autrui peut sembler difficile à tenir hors de votre espace."],
+      ["Une chanson triste qui réconforte", "Faire place au chagrin ou à la tendresse, plutôt qu’un avertissement qu’un malheur va arriver."],
+      ["Une mélodie inconnue", "Un sentiment naissant, de la curiosité ou une scène créative sans référence évidente dans la vie éveillée."],
+      ["Lire des notes ou jouer d’un instrument", "Apprendre, se coordonner et trouver une forme praticable pour ce que vous souhaitez exprimer."],
+      ["La musique s’arrête brusquement", "Une interruption, un échange inachevé ou le passage soudain d’une activité partagée à la solitude."],
+    ],
+    [
+      ["Que signifie 🎶 sur la carte Dreamly ?", "L’icône signale le thème de la musique ou des notes musicales associé à un rêve. Elle renvoie vers cet article général et ne révèle pas le rêve complet d’une autre personne."],
+      ["Entendre de la musique en rêve est-il bon signe ?", "Elle n’a pas de valeur positive ou négative fixe. Savoir si le son semblait bienvenu, intrusif, joyeux ou triste offre un meilleur point de départ."],
+      ["Les paroles d’une chanson prédisent-elles l’avenir ?", "Des paroles retenues ne constituent pas une information fiable sur l’avenir. Comparez-les plutôt à vos souvenirs et à votre situation actuelle."],
+      ["Et si je me réveille avec une chanson en tête ?", "Notez ce dont vous vous souvenez et vérifiez si vous l’avez entendue récemment. Qu’un air reste en mémoire n’établit pas en soi un message particulier."],
+      ["Cet article peut-il interpréter tout mon rêve ?", "Il propose des pistes autour d’un symbole. Pour une réflexion plus complète, notez dans Dreamly le lieu, les personnes, les événements et vos émotions afin de les lire ensemble."],
+    ],
+  ),
 };

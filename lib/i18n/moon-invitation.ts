@@ -64,6 +64,13 @@ export const moonInvitationMessages: Record<MoonInvitationLocale, Copy> = {
     siren: "月には、あなたのセイレーンの居場所があります。",
     back: "夢の分析に戻る",
   },
+  fr: {
+    title: "La Lune vous appelle",
+    published: (_, count) => `Vous avez déjà partagé ${count} rêves.`,
+    place: "Une place attend votre personnage sur la Lune.",
+    siren: "Une place attend votre Sirène sur la Lune.",
+    back: "Retour à mon analyse",
+  },
 };
 
 export const japaneseMoonInvitationActions = {

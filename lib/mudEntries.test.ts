@@ -34,6 +34,6 @@ test("all eighteen mud articles have native prose, discoverable names and sitema
         );
       }
     }
-    assert.equal(intros.size, 6);
+    assert.equal(intros.size, DICTIONARY_LOCALES.length);
   }
 });

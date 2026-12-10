@@ -9,4 +9,5 @@ export const randomDreamMessages: Record<Locale, Copy> = {
   pt: { title: "Sonhos pelo mundo", read: "Ler sonho", loading: "Carregando sonhos…", feed: "Explorar os sonhos compartilhados" },
   de: { title: "Träume aus aller Welt", read: "Traum lesen", loading: "Träume werden geladen…", feed: "Geteilte Träume entdecken" },
   ru: { title: "Сны со всего мира", read: "Прочитать сон", loading: "Загружаем сны…", feed: "Открыть ленту снов" },
+  fr: { title: "Rêves du monde entier", read: "Lire le rêve", loading: "Chargement des rêves…", feed: "Explorer le fil des rêves" },
 };

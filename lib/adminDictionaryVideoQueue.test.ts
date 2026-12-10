@@ -16,7 +16,7 @@ test("gray before selection; yellow while waiting, processing or failed; green o
 });
 
 test("queue controls and explanations are available in each recognized locale", () => {
-  assert.deepEqual(Object.keys(dictionaryVideoQueueCopy).sort(), ["ar", "de", "en", "es", "ja", "pt", "ru"]);
+  assert.deepEqual(Object.keys(dictionaryVideoQueueCopy).sort(), ["ar", "de", "en", "es", "fr", "ja", "pt", "ru"]);
   for (const copy of Object.values(dictionaryVideoQueueCopy)) {
     for (const value of Object.values(copy)) assert.ok(value.trim().length > 0);
   }

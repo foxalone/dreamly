@@ -10,4 +10,5 @@ export const mapPopupMessages: Record<Locale, Copy> = {
   pt: { analyzeDream: "Analise seu próprio sonho!" },
   de: { analyzeDream: "Lass deinen eigenen Traum deuten!" },
   ru: { analyzeDream: "Проанализируйте свой сон!" },
+  fr: { analyzeDream: "Analysez votre propre rêve !" },
 };

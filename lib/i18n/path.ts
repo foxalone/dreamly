@@ -1,6 +1,7 @@
 import {
   DEFAULT_LOCALE,
   LOCALE_META,
+  LOCALE_PREFIX_PATTERN,
   PREFIX_LOCALES,
   SITE_URL,
   type Locale,
@@ -8,7 +9,7 @@ import {
 } from "./config";
 import { jaPilotAlternate } from "../jaPilotPaths";
 
-const PREFIX_RE = /^\/(es|ar|pt|de|ru|ja)(?=\/|$)/;
+const PREFIX_RE = new RegExp(`^/(${LOCALE_PREFIX_PATTERN})(?=/|$)`);
 
 /** Paths that must never get a locale prefix. */
 export function isLocaleExemptPath(pathname: string): boolean {

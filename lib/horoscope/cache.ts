@@ -21,5 +21,5 @@ export function selectForecast(today: string, current: unknown): { forecast: For
   return { forecast, stale: false };
 }
 
-/** A page may publish one requested combination without requiring 72 readings. */
+/** A page may publish one requested combination without requiring all readings. */
 export type ForecastEdition = { day: string; publishedAt?: string; sky: Sky; locales: Partial<Record<Locale, Partial<Readings>>> };

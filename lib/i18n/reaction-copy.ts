@@ -9,6 +9,7 @@ const LABELS: Record<Locale, Record<ReactionKey, string>> = {
   pt: { heart: "Amei", like: "Gostei", star: "Favorito" },
   de: { heart: "Herz", like: "Gefällt mir", star: "Favorit" },
   ru: { heart: "Нравится", like: "Одобряю", star: "Избранное" },
+  fr: { heart: "Cœur", like: "J'aime", star: "Favori" },
 };
 
 export function reactionLabel(locale: Locale, key: ReactionKey): string {

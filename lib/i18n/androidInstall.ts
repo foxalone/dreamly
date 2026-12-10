@@ -14,4 +14,5 @@ export const androidInstallCopy: Partial<Record<Locale, AndroidInstallCopy>> = {
   pt: { title: "O Dreamly é melhor no Android", get: "Baixe o Dreamly no Google Play", close: "Fechar aviso do Android", badge: "pt-br" },
   de: { title: "Dreamly ist auf Android besser", get: "Dreamly bei Google Play herunterladen", close: "Android-Hinweis schließen", badge: "de" },
   ru: { title: "Dreamly лучше на Android", get: "Скачать Dreamly в Google Play", close: "Закрыть баннер Android", badge: "ru" },
+  fr: { title: "Dreamly est encore mieux sur Android", get: "Télécharger Dreamly sur Google Play", close: "Fermer la bannière Android", badge: "fr" },
 };

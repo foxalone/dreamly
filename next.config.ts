@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { execFileSync } from "node:child_process";
+import { LOCALE_PREFIX_PATTERN } from "./lib/i18n/config";
 
 function resolveBuildCommit(): string {
   const deploymentSha = process.env.VERCEL_GIT_COMMIT_SHA || process.env.GITHUB_SHA || "";
@@ -54,7 +55,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/:locale(es|ar|pt|de|ru|ja)/app",
+        source: `/:locale(${LOCALE_PREFIX_PATTERN})/app`,
         destination: "/:locale/app/dreams",
         permanent: true,
       },
@@ -65,7 +66,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/:locale(es|ar|pt|de|ru|ja)/dreams/categories",
+        source: `/:locale(${LOCALE_PREFIX_PATTERN})/dreams/categories`,
         destination: "/:locale/dreams",
         permanent: true,
       },

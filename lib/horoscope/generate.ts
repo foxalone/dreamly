@@ -5,7 +5,7 @@ import type { Locale } from '@/lib/i18n/config';
 import type { Sky } from './astronomy';
 import { HoroscopeValidationError, schemaForSigns, validateGeneratedReadings, type Readings, type Reading, type Sign } from './model';
 
-const languages: Record<Locale, string> = { en: 'US English', es: 'Latin American Spanish', ar: 'Modern Standard Arabic', pt: 'Brazilian Portuguese', de: 'Standard German', ru: 'natural literary Russian', ja: 'natural Japanese suitable for a Japanese reader' };
+const languages: Record<Locale, string> = { en: 'US English', es: 'Latin American Spanish', ar: 'Modern Standard Arabic', pt: 'Brazilian Portuguese', de: 'Standard German', ru: 'natural literary Russian', ja: 'natural Japanese suitable for a Japanese reader', fr: 'natural Standard French' };
 export const MAX_OUTPUT_TOKENS = 5000;
 /** Exactly one requested sign and language; called only by the claimed job worker. */
 export async function generateReading(day: string, sign: Sign, locale: Locale, sky: Sky, master?: Reading, suppliedClient?: OpenAI) {

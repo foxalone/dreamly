@@ -53,4 +53,10 @@ export const tarotReadingCopy: Record<Locale, ReadingCopy> = {
     resources: "Деньги и ресурсы", innerLife: "Внутренний мир", reflection: "Вопрос на сегодня", prompt: "Какой небольшой выбор вы можете сделать сегодня, опираясь на эту мысль?",
     note: "Здесь Таро служит поводом для размышления, а не предсказанием или заменой профессионального совета.", description: "Осмыслите сегодняшнюю карту Таро через отношения, работу, ресурсы и внутренний мир.",
   },
+  fr: {
+    back: "Retour", eyebrow: "Votre carte du jour", heading: "Un regard plus attentif sur votre carte",
+    subtitle: "Une image, plusieurs façons de réfléchir à la journée.", relationships: "Relations", work: "Travail et direction",
+    resources: "Argent et ressources", innerLife: "Vie intérieure", reflection: "Une question à garder en tête", prompt: "Quel petit choix pouvez-vous faire aujourd'hui avec cette perspective ?",
+    note: "Ici, le tarot est un outil de réflexion, pas une prédiction ni un substitut à un avis professionnel.", description: "Explorez la carte de tarot du jour à travers les relations, le travail, les ressources et la vie intérieure.",
+  },
 };

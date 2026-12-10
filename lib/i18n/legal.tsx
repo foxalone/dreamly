@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { PrivacyJa, RefundJa, TermsJa } from "./legal-ja";
+import { PrivacyFr, RefundFr, TermsFr } from "./legal-fr";
 import LocaleLink from "@/lib/i18n/LocaleLink";
 import { SUPPORT_EMAIL, type Locale } from "./config";
 import { accountDeletion } from "./account-deletion";
@@ -26,6 +27,8 @@ export function legalUpdatedLabel(locale: Locale): string {
       return "6 сентября 2026 г.";
     case "ja":
       return "2026年9月6日";
+    case "fr":
+      return "6 septembre 2026";
     default:
       return "September 6, 2026";
   }
@@ -39,6 +42,7 @@ export function purchaseLegalUpdatedLabel(locale: Locale): string {
     case "de": return "6. November 2026";
     case "ru": return "6 ноября 2026 г.";
     case "ja": return "2026年11月6日";
+    case "fr": return "6 novembre 2026";
     default: return "November 6, 2026";
   }
 }
@@ -73,6 +77,8 @@ function PrivacyDetails({ locale }: { locale: Locale }): ReactNode {
       return <PrivacyRu />;
     case "ja":
       return <PrivacyJa />;
+    case "fr":
+      return <PrivacyFr />;
     default:
       return <PrivacyEn />;
   }
@@ -92,6 +98,8 @@ export function TermsBody({ locale }: { locale: Locale }): ReactNode {
       return <TermsRu />;
     case "ja":
       return <TermsJa />;
+    case "fr":
+      return <TermsFr />;
     default:
       return <TermsEn />;
   }
@@ -111,6 +119,8 @@ export function RefundBody({ locale }: { locale: Locale }): ReactNode {
       return <RefundRu />;
     case "ja":
       return <RefundJa />;
+    case "fr":
+      return <RefundFr />;
     default:
       return <RefundEn />;
   }

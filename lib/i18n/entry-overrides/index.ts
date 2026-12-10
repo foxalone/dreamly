@@ -3,6 +3,7 @@ import type { EntryL10nOverride } from "./types";
 import { ENTRY_OVERRIDES_AR } from "./ar";
 import { ENTRY_OVERRIDES_DE } from "./de";
 import { ENTRY_OVERRIDES_ES } from "./es";
+import { ENTRY_OVERRIDES_FR } from "./fr";
 import { ENTRY_OVERRIDES_PT } from "./pt";
 import { ENTRY_OVERRIDES_RU } from "./ru";
 
@@ -12,6 +13,7 @@ export const ENTRY_OVERRIDES: Record<Exclude<DictionaryLocale, "en">, Record<str
   pt: ENTRY_OVERRIDES_PT,
   de: ENTRY_OVERRIDES_DE,
   ru: ENTRY_OVERRIDES_RU,
+  fr: ENTRY_OVERRIDES_FR,
 };
 
 export function getEntryOverride(locale: Locale, slug: string): EntryL10nOverride | undefined {

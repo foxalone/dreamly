@@ -9,4 +9,5 @@ export const browserLanguageMessages: Record<Locale, { title: string; action: st
   pt: { title: "O Dreamly está disponível em português", action: "Mudar para português", dismiss: "Fechar sugestão de idioma" },
   de: { title: "Dreamly gibt es auch auf Deutsch", action: "Zu Deutsch wechseln", dismiss: "Sprachvorschlag schließen" },
   ru: { title: "Dreamly доступен на русском", action: "Перейти на русский", dismiss: "Закрыть предложение языка" },
+  fr: { title: "Dreamly est disponible en français", action: "Passer en français", dismiss: "Fermer la suggestion de langue" },
 };

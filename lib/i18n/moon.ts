@@ -44,4 +44,10 @@ export const moonMessages: Record<Locale, MoonCopy> = {
     zoomIn: "Приблизить", zoomOut: "Отдалить", loading: "Загружаем Луну…", error: "Не удалось загрузить лунный глобус. Проверьте подключение и поддержку WebGL в браузере.",
     retry: "Попробовать снова", imagery: "Снимки поверхности", globe: "Интерактивный лунный глобус", credits: "Источники изображений",
   },
+  fr: {
+    title: "La Lune", description: "Explorez un globe lunaire avec des images de surface prises par la sonde Lunar Reconnaissance Orbiter de la NASA.",
+    preview: "Aperçu", hint: "Faites glisser pour tourner · Faites défiler ou pincez pour zoomer", near: "Face visible", far: "Face cachée", reset: "Réinitialiser la vue",
+    zoomIn: "Zoomer", zoomOut: "Dézoomer", loading: "Chargement de la Lune…", error: "Impossible de charger le globe lunaire. Vérifiez votre connexion et la prise en charge de WebGL.",
+    retry: "Réessayer", imagery: "Images de surface", globe: "Globe lunaire interactif", credits: "Crédits des images",
+  },
 };

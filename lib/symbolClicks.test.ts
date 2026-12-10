@@ -16,6 +16,7 @@ const opts = {
 };
 
 test("splitLocalePath strips locale prefix and trailing slash", () => {
+  assert.deepEqual(splitLocalePath("/fr/dreams/snake/?q=serpent"), { locale: "fr", path: "/dreams/snake" });
   assert.deepEqual(splitLocalePath("/ru/dreams/snake/"), { locale: "ru", path: "/dreams/snake" });
   assert.deepEqual(splitLocalePath("/dreams?q=x"), { locale: "en", path: "/dreams" });
   assert.deepEqual(splitLocalePath("/ru"), { locale: "ru", path: "/" });

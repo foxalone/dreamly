@@ -10,4 +10,5 @@ export const homeUniverseMessages: Record<Locale, Copy> = {
   pt: { eyebrow: "O universo Dreamly", title: "Da Terra à Lua", description: "Transforme seus sonhos em criaturas e encha a Terra de vida.", earth: "Explorar a Terra", moon: "Explorar a Lua", pause: "Pausar animação", play: "Reproduzir animação" },
   de: { eyebrow: "Das Dreamly-Universum", title: "Von der Erde zum Mond", description: "Verwandle deine Träume in Wesen und erwecke die Erde zum Leben.", earth: "Die Erde erkunden", moon: "Den Mond erkunden", pause: "Animation pausieren", play: "Animation abspielen" },
   ru: { eyebrow: "Вселенная Dreamly", title: "С Земли на Луну", description: "Превращайте сны в существ и заселяйте Землю.", earth: "Исследовать Землю", moon: "Исследовать Луну", pause: "Приостановить анимацию", play: "Продолжить анимацию" },
+  fr: { eyebrow: "L'univers Dreamly", title: "De la Terre à la Lune", description: "Transformez vos rêves en créatures et donnez vie à la Terre.", earth: "Explorer la Terre", moon: "Explorer la Lune", pause: "Mettre l'animation en pause", play: "Lancer l'animation" },
 };

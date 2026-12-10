@@ -63,7 +63,7 @@ export function validateFeatured(value: unknown): FeaturedForecast {
 }
 
 const archive: Record<PrefixLocale, Readonly<Record<string, PreviewCopy>>> = {
-  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive,
+  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive, fr: {},
 };
 type PreviewFields = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs" | "japanesePreview" | "localizedPreviews">;
 

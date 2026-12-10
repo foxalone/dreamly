@@ -48,4 +48,10 @@ export const dreamersGalleryCopy: Record<Locale, GalleryCopy> = {
     like: "イラストにいいね", unlike: "いいねを取り消す", publish: "ギャラリーに公開", unpublish: "ギャラリーから削除",
     publicationFailed: "公開設定を変更できませんでした。もう一度お試しください。",
   },
+  fr: {
+    dictionary: "Dictionnaire", dreamers: "Vos rêves", empty: "Aucune illustration de rêve n’a encore été partagée.",
+    loading: "Chargement des illustrations…", more: "Charger plus", retry: "Réessayer", unavailable: "La galerie est temporairement indisponible.",
+    like: "Aimer l’illustration", unlike: "Ne plus aimer l’illustration", publish: "Publier dans la galerie", unpublish: "Retirer de la galerie",
+    publicationFailed: "Impossible de modifier la visibilité dans la galerie. Veuillez réessayer.",
+  },
 };

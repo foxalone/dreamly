@@ -26,8 +26,9 @@ function readings(locale: Locale = 'en'): Readings {
     de: 'Heute kannst du deine Pläne mit Ruhe betrachten und dir die Zeit nehmen die du für deine Gedanken und deine Erholung brauchst.',
     ja: '今日は少し立ち止まって、これからの予定を落ち着いて見直してみましょう。自分の気持ちに耳を傾け、無理なく過ごしてください。',
     ru: 'Сегодня можно спокойно обдумать свои планы и прислушаться к себе чтобы найти время для отдыха общения и небольшого шага к ясности.',
+    fr: "Aujourd'hui vous pouvez prendre le temps de réfléchir à vos projets avec calme et d'écouter ce dont vous avez besoin pour votre équilibre.",
   }[locale];
-  const title = {en:'A thoughtful moment for your day', es:'Un momento de calma para hoy', ar:'لحظة تأمل هادئة في هذا اليوم', pt:'Um momento de calma para hoje', de:'Ein ruhiger Moment für deinen Tag', ru:'Спокойное время для размышлений о дне', ja:'今日は少し立ち止まって考える日'}[locale];
+  const title = {en:'A thoughtful moment for your day', es:'Un momento de calma para hoy', ar:'لحظة تأمل هادئة في هذا اليوم', pt:'Um momento de calma para hoje', de:'Ein ruhiger Moment für deinen Tag', ru:'Спокойное время для размышлений о дне', ja:'今日は少し立ち止まって考える日', fr:'Un moment de calme pour votre journée'}[locale];
   return Object.fromEntries(SIGNS.map((sign,index) => [sign, {
     ...Object.fromEntries(FIELDS.map(field => [field, field === 'general' ? `${index + 1}. ${Array(3).fill(prose).join(' ')}\n\n${Array(3).fill(prose).join(' ')}` : `${index + 1}. ${prose}`])), headline: title,
   }])) as Readings;
@@ -86,6 +87,9 @@ test('all ten actual geocentric positions are finite; Mercury retrograde works a
 test('cached forecasts never relabel stale dates, partial and future results are rejected', () => {
   const previous = forecast('2026-10-24'), today = forecast();
   assert.deepEqual(selectForecast(today.day,today),{ forecast:today,stale:false });
+  const legacy = forecast();
+  delete (legacy.locales as Partial<Forecast['locales']>).fr;
+  assert.deepEqual(selectForecast(legacy.day,legacy),{ forecast:legacy,stale:false });
   assert.deepEqual(selectForecast(today.day,previous),{ forecast:null,stale:false });
   assert.deepEqual(selectForecast(today.day,{ complete:false }),{ forecast:null,stale:false });
   assert.equal(selectForecast(today.day,forecast('2026-10-26')).forecast,null);
@@ -148,7 +152,7 @@ function api(failArabic = false) {
   const client = { chat:{ completions:{ create:async (request:{messages:Array<{content:string}>; response_format:{json_schema:{schema:{required:string[]}}}}) => {
     const prompt = request.messages[0].content; calls.push(prompt);
     if (failArabic && prompt.includes('Modern Standard Arabic')) throw new Error('Provider unavailable');
-    const locale: Locale = prompt.includes('Modern Standard Arabic') ? 'ar' : prompt.includes('Latin American Spanish') ? 'es' : prompt.includes('Brazilian Portuguese') ? 'pt' : prompt.includes('Standard German') ? 'de' : prompt.includes('natural literary Russian') ? 'ru' : 'en';
+    const locale: Locale = prompt.includes('Modern Standard Arabic') ? 'ar' : prompt.includes('Latin American Spanish') ? 'es' : prompt.includes('Brazilian Portuguese') ? 'pt' : prompt.includes('Standard German') ? 'de' : prompt.includes('natural literary Russian') ? 'ru' : prompt.includes('French') ? 'fr' : 'en';
     const data = readings(locale);
     return { choices:[{ finish_reason:'stop',message:{content:JSON.stringify(Object.fromEntries(request.response_format.json_schema.schema.required.map(sign => [sign, data[sign as keyof Readings]])))} }] };
   } } } } as unknown as OpenAI;
@@ -396,6 +400,11 @@ test('admin recovery expedites failure and grants at most one extra attempt with
   await assert.rejects(expediteRetry(jobId(DAY,'leo','en'),s.dependencies),{status:409});
   s.docs.set(`horoscope_usage/${DAY}`,{attempts:DAILY_ATTEMPT_LIMIT});
   await assert.rejects(expediteRetry(jobId(DAY,'leo','en'),s.dependencies),{status:429});
+  const french = setup();
+  await requestReading('leo','fr','test',french.dependencies);
+  french.docs.set(jobPath('fr'),{...french.docs.get(jobPath('fr')),status:'failed',attempts:1,nextAttemptAt:NOW+60000});
+  await expediteRetry(jobId(DAY,'leo','fr'),french.dependencies);
+  assert.equal((french.docs.get(jobPath('fr')) as {nextAttemptAt:number}).nextAttemptAt,NOW);
 });
 
 

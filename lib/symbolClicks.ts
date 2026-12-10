@@ -3,6 +3,8 @@
  * Pure helpers shared by the client tracker, the logging API and the admin tab.
  */
 
+import { stripLocalePrefix } from "./i18n/path";
+
 export const SYMBOL_CLICK_SOURCES = [
   "home",
   "dictionary",
@@ -24,16 +26,11 @@ export const SYMBOL_CLICK_SOURCE_LABELS: Record<SymbolClickSource, string> = {
   other: "Other",
 };
 
-const LOCALE_PREFIX_RE = /^\/(es|ar|pt|de|ru)(?=\/|$)/;
-
 /** Strip the locale prefix and trailing slash: "/ru/dreams/snake/" → { locale: "ru", path: "/dreams/snake" }. */
 export function splitLocalePath(pathname: string): { locale: string; path: string } {
   const raw = String(pathname || "/").split(/[?#]/)[0] || "/";
-  const match = raw.match(LOCALE_PREFIX_RE);
-  const locale = match ? match[1] : "en";
-  let path = match ? raw.slice(match[0].length) || "/" : raw;
-  if (path.length > 1) path = path.replace(/\/+$/, "") || "/";
-  return { locale, path };
+  const { locale, path } = stripLocalePrefix(raw);
+  return { locale, path: path.replace(/\/+$/, "") || "/" };
 }
 
 /** "/dreams/snake" (any locale) → "snake"; anything deeper or elsewhere → null. */

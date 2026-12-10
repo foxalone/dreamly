@@ -76,6 +76,15 @@ const dailyFocus: Record<Locale, readonly Focus[]> = {
     ["Сегодня обратите внимание, на что уходит ваша энергия.", "Что заслуживает внимания, а что может подождать?"],
     ["Сегодня оставьте место для тихой перемены курса.", "Какое прежнее убеждение вы готовы пересмотреть?"],
   ],
+  fr: [
+    ["Aujourd’hui, prêtez attention à une conversation qui mériterait plus de franchise.", "Que diriez-vous si vous parliez avec à la fois bienveillance et clarté ?"],
+    ["Aujourd’hui, concentrez-vous sur un petit geste qui rapproche un projet plus vaste.", "Quel premier pas est à votre portée dès maintenant ?"],
+    ["Aujourd’hui, observez la frontière entre donner et vous épuiser.", "Où une limite posée avec douceur vous donnerait-elle plus d’air ?"],
+    ["Aujourd’hui, misez sur la patience : laissez mûrir une idée utile avant d’agir.", "Qu’est-ce qui pourrait s’éclaircir si vous lui laissiez un peu de temps ?"],
+    ["Aujourd’hui, regardez une situation familière du point de vue d’une autre personne.", "Qu’est-ce qui change lorsque vous adoptez un autre regard ?"],
+    ["Aujourd’hui, observez l’énergie que vous consacrez à ce qui compte vraiment.", "Qu’est-ce qui mérite votre attention, et qu’est-ce qui peut attendre ?"],
+    ["Aujourd’hui, faites de la place à un changement de cap en douceur.", "Quelle ancienne certitude êtes-vous prêt à réexaminer ?"],
+  ],
 };
 
 export function focusForDay(day: string, locale: Locale): Focus {
@@ -116,6 +125,9 @@ const dailyAngles: Record<Locale, readonly string[]> = {
   ru: [
     "Сделайте небольшой шаг, прежде чем требовать полной уверенности.", "Примените сегодня навык, который у вас уже есть.", "Дайте тихому впечатлению улечься, прежде чем объяснять его.", "Позаботьтесь о том, что растёт, не торопя его.", "Обозначьте полезную границу яснее.", "Выслушайте совет и решите, что из него вам подходит.", "Выбирайте в согласии со своими ценностями, а не только с желанием.", "Направьте противоречивые приоритеты к одной цели.", "Ответьте на сопротивление терпением, а не нажимом.", "Оставьте себе тишину, чтобы услышать собственное суждение.", "Подстройте один план под перемену, которая уже происходит.", "Проверьте факты, прежде чем называть решение справедливым.", "Остановитесь, чтобы увидеть ситуацию под другим углом.", "Освободите место, закрыв завершённую главу.", "Соедините два рабочих подхода, не бросаясь в крайности.", "Назовите повторяющийся шаблон, прежде чем он сделает выбор за вас.", "Укрепите непрочное, прежде чем строить дальше.", "Поддержите маленькую надежду конкретным действием.", "Проверьте предположение, прежде чем идти за сильным чувством.", "Позвольте явному успеху стать заметным и разделите его.", "Возьмите урок из прошлого, не позволяя ему определять вас.", "Признайте завершённое, прежде чем начинать снова.",
   ],
+  fr: [
+    "Commencez par un geste modeste avant d’exiger des certitudes.", "Mettez à profit une compétence que vous possédez déjà.", "Laissez reposer une impression discrète avant de l’expliquer.", "Prenez soin de ce qui grandit sans le brusquer.", "Donnez une forme claire à une limite utile.", "Écoutez un conseil, puis décidez de ce qui vous convient encore.", "Choisissez selon vos valeurs, pas seulement selon l’attirance.", "Donnez une même direction à des priorités concurrentes.", "Accueillez une résistance avec patience plutôt qu’en forçant.", "Prenez assez de recul pour entendre votre propre jugement.", "Adaptez un plan au tournant qui se présente.", "Vérifiez les faits avant de qualifier un choix d’équitable.", "Faites une pause assez longue pour voir un autre angle.", "Faites de la place en refermant un chapitre achevé.", "Combinez deux approches viables plutôt que de courir aux extrêmes.", "Nommez un schéma avant qu’il ne choisisse à votre place.", "Consolidez ce qui vacille avant d’ajouter une nouvelle couche.", "Protégez une petite source d’espoir par un geste concret.", "Vérifiez une supposition avant de suivre une émotion forte.", "Laissez une réussite claire être vue et partagée.", "Tirez parti d’une ancienne leçon sans qu’elle vous définisse.", "Reconnaissez ce qui est achevé avant de repartir.",
+  ],
 };
 
 const dailyLenses: Record<Locale, Pick<DailyTarotReading, "relationships" | "work" | "resources" | "innerLife">> = {
@@ -126,6 +138,7 @@ const dailyLenses: Record<Locale, Pick<DailyTarotReading, "relationships" | "wor
   pt: { relationships: "Em uma conversa de hoje, abra espaço para ouvir o que importa aos dois lados.", work: "Escolha uma tarefa prática que faça o dia avançar e defina o próximo passo.", resources: "Antes de gastar tempo ou dinheiro, veja se a escolha apoia sua direção de longo prazo.", innerLife: "Observe sua primeira reação à carta e o que ela convida você a notar." },
   de: { relationships: "Lass in einem Gespräch heute Raum für das, was beiden Seiten wichtig ist.", work: "Wähle eine praktische Aufgabe, die deinen Tag voranbringt, und bestimme den nächsten Schritt.", resources: "Prüfe vor dem Einsatz von Zeit oder Geld, ob die Wahl zu deiner längerfristigen Richtung passt.", innerLife: "Achte auf deine erste Reaktion auf die Karte und darauf, was sie in den Blick rückt." },
   ru: { relationships: "В сегодняшнем разговоре найдите место для того, что важно обеим сторонам.", work: "Выберите одно полезное дело и определите для него ясный следующий шаг.", resources: "Прежде чем тратить время или деньги, проверьте, поддерживает ли выбор ваш долгосрочный путь.", innerLife: "Заметьте свою первую реакцию на карту и то, к чему она привлекает внимание." },
+  fr: { relationships: "Dans un échange aujourd’hui, laissez la place d’entendre ce qui compte pour chacun.", work: "Choisissez une tâche concrète qui fait avancer votre journée et fixez-lui une prochaine étape claire.", resources: "Avant de dépenser du temps ou de l’argent, vérifiez si ce choix soutient votre cap à plus long terme.", innerLife: "Observez votre première réaction face à la carte et ce qu’elle vous invite à remarquer." },
 };
 
 /** Stable daily copy, kept distinct from the public card guide, if text generation is unavailable. */

@@ -221,6 +221,41 @@ const FAITH: Record<DictionaryLocale, Record<FaithSlug, FaithCopy>> = {
       ],
     },
   },
+  fr: {
+    biblical: {
+      heading: "Significations bibliques des rêves",
+      perspectiveLabel: "Lecture biblique",
+      seoTitle: "Signification biblique des rêves : Écriture, sagesse et espérance",
+      seoDescription:
+        "Rêver de serpent, d’eau, de mort, de feu ou de mariage à la lumière des Écritures — sagesse et espérance plutôt qu’un code figé.",
+      intro: [
+        "Les Écritures accordent de l’importance à certains rêves — les gerbes de Joseph, les vaches de Pharaon, les avertissements donnés aux mages — sans jamais affirmer que tout rêve est un message. Une lecture biblique d’un rêve d’aujourd’hui reste donc prudente : elle pèse le symbole à la lumière des thèmes bibliques, de la situation du rêveur, de la prière et du conseil avisé, plutôt que de le lire comme une prophétie personnelle.",
+        "Chaque symbole ci-dessous renvoie vers une réflexion biblique complète aux côtés des lectures psychologique, spirituelle et islamique, afin d’examiner un même rêve sous plusieurs angles avant de conclure.",
+      ],
+    },
+    islamic: {
+      heading: "Significations islamiques des rêves",
+      perspectiveLabel: "Lecture islamique",
+      seoTitle: "Signification islamique des rêves : symboles et lectures",
+      seoDescription:
+        "Rêver de serpent, d’eau, de dents, de feu ou de mariage dans la tradition islamique — sans prendre l’image pour un verdict.",
+      intro: [
+        "La tradition islamique distingue trois sortes de rêves : les rêves véridiques perçus comme une bonne nouvelle, ceux qui naissent de soi et des préoccupations quotidiennes, et les rêves troublants. L’interprétation s’aborde avec humilité : un rêve ne constitue jamais un savoir certain sur l’invisible, ne sert pas de preuve contre autrui et ne se confie qu’à une personne digne de confiance.",
+        "Chaque symbole ci-dessous renvoie vers une réflexion islamique complète présentée aux côtés des lectures psychologique, spirituelle et biblique, pour que l’interprétation reste posée plutôt qu’anxiogène.",
+      ],
+    },
+    spiritual: {
+      heading: "Significations spirituelles des rêves",
+      perspectiveLabel: "Lecture spirituelle",
+      seoTitle: "Signification spirituelle des rêves : croissance et attention",
+      seoDescription:
+        "Rêver de serpent, d’eau, d’anges, de feu ou de mort comme une invitation à réfléchir — et non comme une prédiction.",
+      intro: [
+        "Une lecture spirituelle pose une autre question que la prédiction : non pas « que va-t-il arriver ? », mais « quelle qualité cette période de ma vie m’invite-t-elle à cultiver ? » Patience, courage, lâcher-prise, protection, gratitude, discernement — un symbole marquant indique souvent l’endroit où l’une d’elles est nécessaire.",
+        "Chaque symbole ci-dessous renvoie vers une réflexion spirituelle complète aux côtés des lectures psychologique, islamique et biblique, afin d’approfondir la conscience plutôt que d’alimenter la peur.",
+      ],
+    },
+  },
 };
 
 export function getFaithCopy(locale: Locale, slug: FaithSlug): FaithCopy {

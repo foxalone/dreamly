@@ -151,7 +151,7 @@ export async function processRequested(day: string, sign: Sign, locale: Locale, 
   await processJob(jobId(day, sign, 'en'), dependencies);
   if (locale !== 'en') await processJob(jobId(day, sign, locale), dependencies);
 }
-/** Durable recovery scans only today's explicitly requested jobs (at most 72). */
+/** Durable recovery scans only today's explicitly requested jobs (one per sign and locale). */
 export async function drainRequestedJobs(dependencies: Dependencies = {}) {
   const { db, now } = context(dependencies), deadline = now() + 220_000;
   const day = utcDay(new Date(now()));
@@ -170,7 +170,8 @@ export async function drainRequestedJobs(dependencies: Dependencies = {}) {
 /** Authenticated recovery never resets attempts or the global budget; at most one extra attempt. */
 export async function expediteRetry(id: string, dependencies: Dependencies = {}) {
   const { db, now } = context(dependencies);
-  if (!/^\d{4}-\d{2}-\d{2}_[a-z]+_(en|es|ar|pt|de|ru)$/.test(id)) throw new HoroscopeRequestError(400, 'INVALID_JOB');
+  const match = /^\d{4}-\d{2}-\d{2}_[a-z]+_([a-z]+)$/.exec(id);
+  if (!isLocale(match?.[1])) throw new HoroscopeRequestError(400, 'INVALID_JOB');
   await db.runTransaction(async tx => {
     const ref = db.doc(path(id));
     const [snapshot, budget] = await Promise.all([tx.get(ref), tx.get(db.doc(`horoscope_usage/${utcDay(new Date(now()))}`))]);

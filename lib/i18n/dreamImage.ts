@@ -55,4 +55,11 @@ export const dreamImageCopy: Record<Locale, Copy> = {
     pending: "広告の視聴を確認しています。少し待ってから、もう一度画像を開いてください。",
     failed: "画像を作成できませんでした。もう一度お試しください。", retry: "もう一度試す", close: "閉じる",
   },
+  fr: {
+    create: "Créer une image", createWithAd: "Visualiser le rêve", view: "Voir l’image", title: "Votre rêve en image",
+    watch: "Regarder la publicité", preparingAd: "Préparation de la publicité…", generating: "Illustration de votre rêve", waiting: "Nous préparons votre image. Cela peut prendre un instant.",
+    unavailable: "Aucune publicité disponible pour le moment. Réessayez plus tard.", interrupted: "Regardez la publicité jusqu’au bout pour débloquer votre image.",
+    pending: "Nous confirmons encore la publicité. Rouvrez l’image de ce rêve dans un instant.",
+    failed: "Impossible de créer l’image. Vous pouvez réessayer ici.", retry: "Réessayer", close: "Fermer",
+  },
 };

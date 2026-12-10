@@ -82,4 +82,15 @@ export const adminChartsCopy: Record<Locale, Copy> = {
     refresh: "Обновить",
     unknown: "—",
   },
+  fr: {
+    tab: "Charts",
+    subtitle: "Totaux quotidiens sur un même graphique",
+    title: "Totaux quotidiens",
+    note: "Chaque point correspond au total de ce jour. Les rêves, histoires, le journal, les partages, les commentaires et les XP suivent la date de création dans votre fuseau horaire. Les clics représentent la variation depuis le dernier total enregistré. Les clics de traduction, d’horoscope et de tarot sont enregistrés par jour depuis la mise en ligne de ce graphique.",
+    loading: "Chargement…",
+    error: "Impossible de charger le graphique.",
+    empty: "Activez une métrique pour l’afficher.",
+    refresh: "Actualiser",
+    unknown: "—",
+  },
 };

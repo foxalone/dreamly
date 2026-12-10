@@ -10,4 +10,5 @@ export const ADMIN_DREAM_TABS_COPY: Record<Locale, { label: string; dreams: stri
   pt: { label: "Gerenciamento de sonhos", dreams: "Lista de sonhos", comments: "Comentários" },
   de: { label: "Traumverwaltung", dreams: "Traumliste", comments: "Kommentare" },
   ru: { label: "Управление снами", dreams: "Список снов", comments: "Комментарии" },
+  fr: { label: "Gestion des rêves", dreams: "Liste des rêves", comments: "Commentaires" },
 };

@@ -101,6 +101,20 @@ const JA: Record<DreamCategory, CategoryCopy> = {
   spiritual: { label: "神話や不思議な存在の夢", description: "神話の生き物や、ふだんは出会えない存在が現れる夢を扱います。" },
 };
 
+const FR: Record<DreamCategory, CategoryCopy> = {
+  animals: { label: "Rêves d’animaux", description: "Instinct, confiance, limites, protection et part indomptée de soi." },
+  body: { label: "Rêves du corps", description: "Confiance en soi, santé, expression, identité et maîtrise personnelle." },
+  water: { label: "Rêves d’eau", description: "Émotion, intuition, changement, purification et ce qui bouge sous la surface." },
+  "life-events": { label: "Rêves d’événements de vie", description: "Débuts, fins, responsabilité, relations, valeur et transitions." },
+  "fear-nightmares": { label: "Peurs et cauchemars", description: "Pression, évitement, insécurité, vulnérabilité et besoin de refuge." },
+  places: { label: "Rêves de lieux", description: "Appartenance, mémoire, structure intérieure, intimité et repères affectifs." },
+  movement: { label: "Rêves de mouvement", description: "Liberté, direction, ambition, contrôle, avancée et changement de regard." },
+  objects: { label: "Rêves d’objets et de valeur", description: "Sécurité, opportunité, estime de soi, ressources et priorités concrètes." },
+  people: { label: "Rêves de personnes et de relations", description: "Amour, famille, attachement, trahison, manque et liens qui façonnent l’identité." },
+  nature: { label: "Rêves de nature et de catastrophes", description: "Force élémentaire, bouleversement, renouveau et événements qui dépassent notre contrôle." },
+  spiritual: { label: "Rêves spirituels et surnaturels", description: "Foi, invisible, protection, peur de l’au-delà et messages intérieurs." },
+};
+
 const ALL: Record<Locale, Record<DreamCategory, CategoryCopy>> = {
   ja: JA,
   en: EN,
@@ -109,6 +123,7 @@ const ALL: Record<Locale, Record<DreamCategory, CategoryCopy>> = {
   pt: PT,
   de: DE,
   ru: RU,
+  fr: FR,
 };
 
 export function getCategoryCopy(locale: Locale, category: DreamCategory): CategoryCopy {
