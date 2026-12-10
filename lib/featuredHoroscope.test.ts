@@ -19,14 +19,15 @@ test("the model-generated sample has every section", () => {
   assert.notEqual(item.model, "sample");
 });
 
-test("every archived edition has public headlines and teasers in all six translated languages", async () => {
+test("the public archive contains translated headlines and teasers for every expected edition", async () => {
   const { PREFIX_LOCALES } = await import("./i18n/config");
   const { isLocalizedPreview, publicFeatured } = await import("./featuredHoroscope");
   const start = Date.parse("2026-11-05T00:00:00Z");
-  for (const lang of PREFIX_LOCALES.filter((l) => l !== "fr")) {
+  for (const lang of PREFIX_LOCALES) {
     const { default: archive } = await import(`./featured-horoscope-${lang}-public.json`);
-    assert.equal(Object.keys(archive).length, 36, lang);
-    for (let offset = 0; offset < 36; offset++) {
+    const editions = lang === "fr" ? 37 : 36;
+    assert.equal(Object.keys(archive).length, editions, lang);
+    for (let offset = 0; offset < editions; offset++) {
       const day = new Date(start + offset * 86_400_000).toISOString().slice(0, 10);
       const copy = archive[day];
       assert.deepEqual(Object.keys(copy).sort(), ["headline", "teaser"]);

@@ -4,6 +4,7 @@ import { translationMatchesTarget } from "@/lib/translationScript";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { SIGNS, isSign, type Sign } from "@/lib/horoscope/model";
 import { isPrefixLocale, type Locale, type PrefixLocale } from "@/lib/i18n/config";
+import frenchArchive from "@/lib/featured-horoscope-fr-public.json";
 import germanArchive from "@/lib/featured-horoscope-de-public.json";
 import spanishArchive from "@/lib/featured-horoscope-es-public.json";
 import arabicArchive from "@/lib/featured-horoscope-ar-public.json";
@@ -63,7 +64,7 @@ export function validateFeatured(value: unknown): FeaturedForecast {
 }
 
 const archive: Record<PrefixLocale, Readonly<Record<string, PreviewCopy>>> = {
-  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive, fr: {},
+  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive, fr: frenchArchive,
 };
 type PreviewFields = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs" | "japanesePreview" | "localizedPreviews">;
 
