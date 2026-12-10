@@ -16,21 +16,21 @@ function SupportEmail() {
 export function legalUpdatedLabel(locale: Locale): string {
   switch (locale) {
     case "es":
-      return "6 de septiembre de 2026";
+      return "10 de diciembre de 2026";
     case "ar":
-      return "6 سبتمبر 2026";
+      return "10 ديسمبر 2026";
     case "pt":
-      return "6 de setembro de 2026";
+      return "10 de dezembro de 2026";
     case "de":
-      return "6. September 2026";
+      return "10. Dezember 2026";
     case "ru":
-      return "6 сентября 2026 г.";
+      return "10 декабря 2026 г.";
     case "ja":
-      return "2026年9月6日";
+      return "2026年12月10日";
     case "fr":
-      return "6 septembre 2026";
+      return "10 décembre 2026";
     default:
-      return "September 6, 2026";
+      return "December 10, 2026";
   }
 }
 
@@ -59,8 +59,79 @@ function AccountDeletion({ locale }: { locale: Locale }) {
   );
 }
 
+const featurePrivacy = {
+  en: {
+    title: "Love compatibility and Dream Kingdoms",
+    processing: "When you request a Love compatibility reading, we process the two dates of birth, the selected genders and relationship status, and any names, descriptions or photos you choose to provide. We send these details to OpenAI to generate the reading and check any selected photos. The iPhone app asks for your permission before sending them. Share another person’s information or photo only with their permission.",
+    storage: "Dreamly may keep a cached copy of the generated reading. If you choose to save it to your account on iPhone, we privately store the result and basic details, including any supplied names, dates of birth, gender selections and relationship status. This account save excludes the original descriptions and photos. OpenAI may retain API content for safety and abuse monitoring under its data controls.",
+    kingdoms: "Dream Kingdoms stores progress, creatures and buildings with a guest identifier or your account so progress can be restored and synced. A building can be placed using the city associated with your account or an approximate city derived from your IP address. The public map shows building types, counts and approximate locations.",
+    providerPolicy: "OpenAI API data controls",
+  },
+  es: {
+    title: "Compatibilidad amorosa y Dream Kingdoms",
+    processing: "Cuando solicita una lectura de compatibilidad amorosa, tratamos las dos fechas de nacimiento, los géneros y el estado de la relación seleccionados, y los nombres, descripciones o fotos que decida aportar. Enviamos estos datos a OpenAI para generar la lectura y revisar las fotos seleccionadas. La aplicación para iPhone le pide permiso antes de enviarlos. Comparta los datos o la foto de otra persona solo con su permiso.",
+    storage: "Dreamly puede conservar una copia de la lectura generada en caché. Si elige guardarla en su cuenta desde el iPhone, guardamos de forma privada el resultado y los datos básicos, incluidos los nombres que haya introducido, las fechas de nacimiento, los géneros seleccionados y el estado de la relación. Este guardado excluye las descripciones y fotos originales. OpenAI puede conservar el contenido de la API para garantizar la seguridad y detectar abusos, conforme a sus controles de datos.",
+    kingdoms: "Dream Kingdoms guarda el progreso, las criaturas y los edificios con un identificador de invitado o con su cuenta para restaurar y sincronizar el progreso. Para situar un edificio, podemos usar la ciudad asociada a su cuenta o una ciudad aproximada deducida de su dirección IP. El mapa público muestra los tipos y las cantidades de edificios, así como sus ubicaciones aproximadas.",
+    providerPolicy: "Controles de datos de la API de OpenAI",
+  },
+  ar: {
+    title: "التوافق العاطفي وDream Kingdoms",
+    processing: "عند طلب قراءة للتوافق العاطفي، نعالج تاريخي الميلاد وخيارات الجنس وحالة العلاقة والأسماء والأوصاف والصور التي تختار تقديمها. نرسل هذه البيانات إلى OpenAI لإعداد القراءة وفحص الصور المختارة. يطلب تطبيق iPhone إذنك قبل الإرسال. لا تشارك معلومات شخص آخر أو صورته إلا بإذنه.",
+    storage: "قد تحتفظ Dreamly بنسخة من القراءة الناتجة في ذاكرة التخزين المؤقت. إذا اخترت حفظها في حسابك على iPhone، فإننا نحفظ النتيجة والبيانات الأساسية بشكل خاص، بما فيها الأسماء التي أدخلتها وتاريخا الميلاد وخيارات الجنس وحالة العلاقة. لا يتضمن الحفظ في الحساب الأوصاف أو الصور الأصلية. وقد تحتفظ OpenAI بمحتوى واجهة برمجة التطبيقات لأغراض السلامة ورصد إساءة الاستخدام وفقًا لضوابطها الخاصة بالبيانات.",
+    kingdoms: "تربط Dream Kingdoms التقدم والمخلوقات والمباني بمعرّف ضيف أو بحسابك حتى يمكنك استعادة التقدم ومزامنته. قد يُوضَع المبنى في المدينة المرتبطة بحسابك أو في مدينة تقريبية تُستدلّ من عنوان IP. وتعرض الخريطة العامة أنواع المباني وأعدادها ومواقعها التقريبية.",
+    providerPolicy: "ضوابط البيانات في واجهة OpenAI البرمجية",
+  },
+  pt: {
+    title: "Compatibilidade amorosa e Dream Kingdoms",
+    processing: "Quando você pede uma leitura de compatibilidade amorosa, tratamos as duas datas de nascimento, os gêneros e a situação do relacionamento selecionados e os nomes, relatos ou fotos que você decidir fornecer. Enviamos esses dados à OpenAI para gerar a leitura e verificar as fotos selecionadas. O app para iPhone solicita sua permissão antes do envio. Só compartilhe dados ou fotos de outra pessoa com a permissão dela.",
+    storage: "A Dreamly pode manter uma cópia da leitura gerada em cache. Se você optar por salvá-la na sua conta pelo iPhone, armazenamos de forma privada o resultado e os dados básicos, incluindo os nomes informados, as datas de nascimento, os gêneros selecionados e a situação do relacionamento. Esse salvamento não inclui os relatos nem as fotos originais. A OpenAI pode reter conteúdo da API para fins de segurança e monitoramento de abusos, de acordo com seus controles de dados.",
+    kingdoms: "Dream Kingdoms salva o progresso, as criaturas e os edifícios com um identificador de visitante ou com sua conta para restaurar e sincronizar o progresso. Para posicionar um edifício, podemos usar a cidade associada à sua conta ou uma cidade aproximada estimada pelo endereço IP. O mapa público mostra os tipos, as quantidades e as localizações aproximadas dos edifícios.",
+    providerPolicy: "Controles de dados da API da OpenAI",
+  },
+  de: {
+    title: "Liebeskompatibilität und Dream Kingdoms",
+    processing: "Wenn Sie eine Liebeskompatibilitätsanalyse anfordern, verarbeiten wir beide Geburtsdaten, die ausgewählten Geschlechtsangaben und den Beziehungsstatus sowie alle Namen, Beschreibungen oder Fotos, die Sie freiwillig angeben. Wir senden diese Angaben an OpenAI, um die Analyse zu erstellen und ausgewählte Fotos zu prüfen. Die iPhone-App bittet vor der Übermittlung um Ihre Einwilligung. Geben Sie Daten oder Fotos einer anderen Person nur mit deren Einwilligung weiter.",
+    storage: "Dreamly kann eine Kopie der erstellten Analyse im Cache aufbewahren. Wenn Sie sie auf dem iPhone in Ihrem Konto speichern, speichern wir das Ergebnis und die Grundangaben vertraulich. Dazu zählen gegebenenfalls die eingegebenen Namen, die Geburtsdaten, die ausgewählten Geschlechtsangaben und der Beziehungsstatus. Die ursprünglichen Beschreibungen und Fotos sind nicht Teil dieser Kontospeicherung. OpenAI kann API-Inhalte gemäß seinen Datenkontrollen für Sicherheitszwecke und zur Überwachung von Missbrauch aufbewahren.",
+    kingdoms: "Dream Kingdoms speichert Spielfortschritt, Kreaturen und Gebäude unter einer Gastkennung oder Ihrem Konto, um den Fortschritt wiederherzustellen und zu synchronisieren. Für die Platzierung eines Gebäudes können wir die in Ihrem Konto hinterlegte Stadt oder eine anhand Ihrer IP-Adresse geschätzte Stadt verwenden. Auf der öffentlichen Karte sind die Gebäudetypen, ihre Anzahl und ihre ungefähren Standorte zu sehen.",
+    providerPolicy: "Datenkontrollen für die OpenAI-API",
+  },
+  ru: {
+    title: "Совместимость и Dream Kingdoms",
+    processing: "Когда вы запрашиваете разбор совместимости, мы обрабатываем две даты рождения, выбранные пол и статус отношений, а также имена, описания и фотографии, если вы решите их добавить. Мы передаём эти данные в OpenAI для создания разбора и проверки выбранных фотографий. Приложение для iPhone запрашивает ваше согласие перед передачей. Указывайте данные другого человека и добавляйте его фото только с его согласия.",
+    storage: "Dreamly может хранить копию готового разбора в кэше. Если вы решите сохранить его в аккаунте с iPhone, мы приватно сохраним результат и основные сведения, включая указанные имена, даты рождения, выбранные пол и статус отношений. Исходные описания и фотографии в аккаунт при этом не сохраняются. OpenAI может хранить содержимое API-запросов для обеспечения безопасности и выявления злоупотреблений согласно своим правилам обработки данных.",
+    kingdoms: "Dream Kingdoms хранит прогресс, существ и постройки под гостевым идентификатором или в привязке к аккаунту, чтобы можно было восстановить и синхронизировать прогресс. Для размещения постройки может использоваться город из аккаунта или приблизительный город, определённый по IP-адресу. На общедоступной карте видны типы и количество построек и их примерное местоположение.",
+    providerPolicy: "Правила обработки данных в API OpenAI",
+  },
+  ja: {
+    title: "相性診断とDream Kingdoms",
+    processing: "相性診断をリクエストすると、入力された2人の生年月日、選択した性別と関係の状況、および任意で追加した名前、説明文、写真を処理します。診断の作成と選択された写真の確認のため、これらの情報をOpenAIに送信します。iPhoneアプリでは、送信前に同意を求めます。他の人の情報や写真は、本人の許可を得た場合に限り共有してください。",
+    storage: "Dreamlyは、生成した診断結果のコピーをキャッシュに保持することがあります。iPhoneからアカウントへの保存を選んだ場合は、結果と基本情報（入力された名前、生年月日、選択した性別と関係の状況）を非公開で保存します。この保存には元の説明文や写真は含まれません。OpenAIは、定められたデータ管理方針に従い、安全確保と不正利用の監視のためにAPIのコンテンツを保持する場合があります。",
+    kingdoms: "Dream Kingdomsでは、ゲームの進行状況や生き物、建物をゲスト識別子またはアカウントに紐づけて保存し、復元や同期に使用します。建物の配置には、アカウントに登録された都市、またはIPアドレスから推定した都市を使用する場合があります。公開マップには、建物の種類、数、おおよその位置が表示されます。",
+    providerPolicy: "OpenAI APIのデータ管理",
+  },
+  fr: {
+    title: "Compatibilité amoureuse et Dream Kingdoms",
+    processing: "Lorsque vous demandez une lecture de compatibilité amoureuse, nous traitons les deux dates de naissance, les genres et la situation amoureuse sélectionnés, ainsi que les noms, descriptions ou photos que vous choisissez de fournir. Nous envoyons ces informations à OpenAI pour produire la lecture et vérifier les photos sélectionnées. L’app iPhone vous demande votre accord avant l’envoi. Partagez les informations ou la photo d’une autre personne uniquement avec son accord.",
+    storage: "Dreamly peut mettre en cache une copie de la lecture générée. Si vous choisissez de l’enregistrer dans votre compte sur iPhone, nous conservons en privé le résultat et les informations de base, dont les noms saisis, les dates de naissance, les genres sélectionnés et la situation amoureuse. Les descriptions et les photos d’origine sont exclues de cet enregistrement. OpenAI peut conserver le contenu transmis à son API à des fins de sécurité et de surveillance des abus, selon ses règles de gestion des données.",
+    kingdoms: "Dream Kingdoms enregistre la progression, les créatures et les bâtiments avec un identifiant d’invité ou avec votre compte afin de restaurer et synchroniser la progression. Un bâtiment peut être placé dans la ville associée à votre compte ou dans une ville approximative déduite de votre adresse IP. La carte publique montre le type, le nombre et l’emplacement approximatif des bâtiments.",
+    providerPolicy: "Gestion des données par l’API d’OpenAI",
+  },
+} satisfies Record<Locale, { title: string; processing: string; storage: string; kingdoms: string; providerPolicy: string }>;
+
+function FeaturePrivacy({ locale }: { locale: Locale }) {
+  const copy = featurePrivacy[locale];
+  return (
+    <section id="game-privacy" className="scroll-mt-6 space-y-3">
+      <h2>{copy.title}</h2>
+      <p>{copy.processing}</p>
+      <p>{copy.storage} <a href="https://developers.openai.com/api/docs/guides/your-data">{copy.providerPolicy}</a></p>
+      <p>{copy.kingdoms}</p>
+    </section>
+  );
+}
+
 export function PrivacyBody({ locale }: { locale: Locale }): ReactNode {
-  return <><AccountDeletion locale={locale} /><PrivacyDetails locale={locale} /></>;
+  return <><AccountDeletion locale={locale} /><FeaturePrivacy locale={locale} /><PrivacyDetails locale={locale} /></>;
 }
 
 function PrivacyDetails({ locale }: { locale: Locale }): ReactNode {

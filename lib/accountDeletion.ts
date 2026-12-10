@@ -1,4 +1,6 @@
 import { FieldPath, FieldValue, type DocumentReference, type Firestore } from "firebase-admin/firestore";
+import { ESCAPE_STASH_COLLECTION, PLAYER_COLLECTION } from "@/app/api/game/_lib/player";
+import { KINGDOM_COLLECTION } from "./game/kingdomPlacement";
 import { galleryHeartCollection, safeHeartCount, USER_GALLERY_HEARTS_COLLECTION } from "./galleryHearts";
 
 const reactionKeys = ["heart", "like", "star"] as const;
@@ -38,6 +40,28 @@ async function removePublicContributions(db: Firestore, post: DocumentReference,
       }
     });
   }
+}
+
+async function purgeKingdomAccount(db: Firestore, uid: string, deadline: number) {
+  const ownerKey = `u_${uid}`;
+  const players = db.collection(PLAYER_COLLECTION);
+  const batchSize = 100;
+  const buildings = db.collection(KINGDOM_COLLECTION).where("ownerKey", "==", ownerKey).limit(batchSize);
+  // Guest merge retains the old player doc with a direct account link.
+  const mergedSaves = players.where("mergedInto", "==", uid).limit(batchSize);
+
+  while (Date.now() < deadline) {
+    const finished = await db.runTransaction(async tx => {
+      const [placed, merged] = await Promise.all([tx.get(buildings), tx.get(mergedSaves)]);
+      for (const doc of [...placed.docs, ...merged.docs]) tx.delete(doc.ref);
+      if (placed.size === batchSize || merged.size === batchSize) return false;
+      tx.delete(players.doc(ownerKey));
+      tx.delete(db.collection(ESCAPE_STASH_COLLECTION).doc(ownerKey));
+      return true;
+    });
+    if (finished) return true;
+  }
+  return false;
 }
 
 export async function purgeDreamlyAccount(
@@ -81,6 +105,8 @@ export async function purgeDreamlyAccount(
       if (counter.exists) tx.update(total, { count: Math.max(0, safeHeartCount(counter.get("count")) - 1) });
     });
   }
+
+  if (!await purgeKingdomAccount(db, uid, deadline)) return false;
 
   // The user's journal and illustration bytes are stored under users/{uid}.
   await db.recursiveDelete(user);

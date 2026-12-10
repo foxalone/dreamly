@@ -42,6 +42,16 @@ function stubAccount(t: TestContext, provider: string) {
     collection: () => ({ get: async () => ({ docs: [] }) }),
   };
   const emptyPage = { get: async () => ({ empty: true }) };
+  const kingdomDocs = new Map<string, Record<string, string>>([
+    ["kingdom_players/u_caller", { ownerKey: "u_caller" }],
+    ["kingdom_escapes/u_caller", { uid: "caller" }],
+    ["kingdom_buildings/u_caller_hut", { ownerKey: "u_caller" }],
+    ["kingdom_players/g_merged", { mergedInto: "caller" }],
+    ["kingdom_players/u_other", { ownerKey: "u_other" }],
+    ["kingdom_buildings/u_other_hut", { ownerKey: "u_other" }],
+    ["kingdom_players/g_other", { mergedInto: "other" }],
+    ["kingdom_players/g_unlinked", { ownerKey: "g_unlinked" }],
+  ]);
   const verify = t.mock.method(auth, "verifyIdToken", async (token: string) => {
     assert.equal(token, "valid");
     return {
@@ -66,6 +76,23 @@ function stubAccount(t: TestContext, provider: string) {
         return privateDoc;
       } };
     }
+    if (["kingdom_players", "kingdom_escapes", "kingdom_buildings"].includes(name)) {
+      return {
+        doc: (id: string) => ({ path: `${name}/${id}` }),
+        where: (field: string, operator: string, value: string) => {
+          assert.equal(operator, "==");
+          return {
+            limit: (size: number) => ({ get: async () => {
+              const docs = [...kingdomDocs.entries()]
+                .filter(([path, data]) => path.startsWith(name + "/") && data[field] === value)
+                .slice(0, size)
+                .map(([path]) => ({ ref: { path } }));
+              return { size: docs.length, docs };
+            } }),
+          };
+        },
+      };
+    }
     assert.equal(name, "shared_dreams");
     return { orderBy: () => ({ select: () => ({ limit: () => emptyPage }) }) };
   });
@@ -73,21 +100,31 @@ function stubAccount(t: TestContext, provider: string) {
     operation({
       get: (ref: typeof job) => ref.get(),
       set: (_ref: typeof job, data: object) => { Object.assign(record, data); },
+      delete: (ref: { path: string }) => { kingdomDocs.delete(ref.path); },
     }));
   const purges: string[] = [];
   t.mock.method(db, "recursiveDelete", async (ref: { path: string }) => { purges.push(ref.path); });
   const deletes: string[] = [];
   t.mock.method(auth, "deleteUser", async (id: string) => { deletes.push(id); });
-  return { deletes, purges, verify };
+  return { deletes, purges, verify, kingdomDocs };
 }
 
 test("an authenticated request deletes only the token owner's private account", async t => {
   const fixture = stubAccount(t, "password");
+  for (let index = 0; index < 101; index++) {
+    fixture.kingdomDocs.set("kingdom_players/g_extra_" + index, { mergedInto: "caller" });
+  }
   const response = await POST(post({}, "valid"));
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { deleted: true });
   assert.deepEqual(fixture.purges, ["users/caller"]);
   assert.deepEqual(fixture.deletes, ["caller"]);
+  assert.deepEqual([...fixture.kingdomDocs.keys()], [
+    "kingdom_players/u_other",
+    "kingdom_buildings/u_other_hut",
+    "kingdom_players/g_other",
+    "kingdom_players/g_unlinked",
+  ]);
   assert.deepEqual(fixture.verify.mock.calls.map(call => call.arguments[1]), [undefined, true]);
 });
 
