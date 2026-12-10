@@ -1,7 +1,10 @@
 import type { Locale } from "./i18n/config";
 
+const LOCALIZED_PROMO_LOCALES = new Set<Locale>(["en", "es", "ar", "pt", "de", "ru", "ja"]);
+
 export function analysisPromoVideo(locale: Locale): string {
-  return `/promos/yourfit/v1/yourfit-${locale}.mp4`;
+  const videoLocale = LOCALIZED_PROMO_LOCALES.has(locale) ? locale : "en";
+  return `/promos/yourfit/v1/yourfit-${videoLocale}.mp4`;
 }
 
 // The localized web clips and the Google Play clip all run for 13 seconds.

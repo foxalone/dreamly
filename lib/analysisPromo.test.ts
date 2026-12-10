@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
+import { existsSync } from "node:fs";
 import test from "node:test";
 import { deleteApp, initializeApp } from "firebase-admin/app";
 import { DocumentReference, FieldValue, Query, getFirestore } from "firebase-admin/firestore";
@@ -7,7 +8,17 @@ import { getAuth } from "firebase-admin/auth";
 import { inheritGuestHouseAds } from "../app/api/dreams/_lib/accountHouseAd";
 import { POST } from "../app/api/dreams/analysis-promo/route";
 import { consumeGuestAsk } from "../app/api/dreams/_lib/guestQuota";
-import { ANALYSIS_PROMO_WATCH_MS } from "./analysisPromo";
+import { analysisPromoVideo, ANALYSIS_PROMO_WATCH_MS } from "./analysisPromo";
+import { LOCALES } from "./i18n/config";
+
+test("every web locale selects an existing YourFit video", () => {
+  for (const locale of LOCALES) {
+    const expectedLocale = locale === "fr" ? "en" : locale;
+    const video = analysisPromoVideo(locale);
+    assert.equal(video, `/promos/yourfit/v1/yourfit-${expectedLocale}.mp4`, locale);
+    assert.ok(existsSync(new URL(`../public${video}`, import.meta.url)), video);
+  }
+});
 
 test("the minimum YourFit viewing time earns exactly one analysis, in the original viewer session", async (t) => {
   const app = initializeApp({ projectId: "demo-analysis-promo" }, "project-server");
