@@ -1,4 +1,4 @@
-import { getDoc, doc, serverTimestamp, setDoc, updateDoc } from "firebase/firestore";
+import { getDoc, doc, serverTimestamp, setDoc, updateDoc, writeBatch } from "firebase/firestore";
 import type { User } from "firebase/auth";
 import { firestore } from "@/lib/firebase";
 import { trackEvent } from "@/lib/analytics";
@@ -115,14 +115,15 @@ async function shareImportedDream(
   const sharedId = `${user.uid}_${dreamId}`;
   const text = pending.text;
 
-  await updateDoc(doc(firestore, "users", user.uid, "dreams", dreamId), {
+  const batch = writeBatch(firestore);
+  batch.update(doc(firestore, "users", user.uid, "dreams", dreamId), {
     shared: true,
     sharedAtMs: nowMs,
     sharedAt: serverTimestamp(),
     updatedAt: serverTimestamp(),
   });
 
-  await setDoc(doc(firestore, "shared_dreams", sharedId), {
+  batch.set(doc(firestore, "shared_dreams", sharedId), {
     ownerUid: user.uid,
     ownerDreamId: dreamId,
     ownerStoryId: null,
@@ -158,6 +159,7 @@ async function shareImportedDream(
         }
       : {}),
   });
+  await batch.commit();
 
   // The journal can finish its background visual repair while this share is
   // being created. Re-read the saved dream after publishing so the public copy
@@ -214,9 +216,7 @@ async function claimGuestShare(user: User, dreamId: string, guestSharedId: strin
   return Number.isFinite(count) ? count : null;
 }
 
-async function importOnce(user: User): Promise<HomeDreamImportResult> {
-  // Keep the entry durable until Firestore confirms the save.
-  const pending = readHomeDreamQueue()[0];
+async function importDream(user: User, pending?: HomeDreamPending, fromQueue = true): Promise<HomeDreamImportResult> {
   const text = pending?.text.trim() ?? "";
   if (!pending || !text) return { status: "empty" };
 
@@ -226,7 +226,11 @@ async function importOnce(user: User): Promise<HomeDreamImportResult> {
   const createdAtMs = pending.createdAtMs || nowMs;
   // Deterministic id: re-running the import overwrites the same dream instead of
   // adding another one.
-  const dreamId = `home_${createdAtMs}`;
+  const dreamId = !fromQueue && pending.analysisAttemptId
+    ? `home_analysis_${pending.analysisAttemptId}`
+    : `home_${createdAtMs}`;
+  // A completed anonymous share can be claimed even if the checkbox was later cleared.
+  const wantsShare = pending.shareToFeed !== false || !!pending.guestSharedId;
   // Every dream goes on the map (anonymously, emojis only); the feed share is the visitor's choice.
   // Same save rule as the journal (5 free a day per network, then an ad):
   // take the slot on the server before writing.
@@ -234,13 +238,22 @@ async function importOnce(user: User): Promise<HomeDreamImportResult> {
     // A reload after the remote save must not consume another slot or overwrite it.
     const existing = await getDoc(doc(firestore, "users", user.uid, "dreams", dreamId));
     if (existing.exists()) {
-      bindAdUnlockDream(text, dreamId);
-      removeHomeDreamPending(pending);
+      const saved = existing.data();
+      let shared = saved.shared === true;
+      let shareCount: number | null | undefined;
+      if (fromQueue) {
+        bindAdUnlockDream(text, dreamId);
+        removeHomeDreamPending(pending);
+      } else if (wantsShare && !shared && saved.deleted !== true) {
+        const [visuals, city] = await Promise.all([resolveVisuals(pending), resolveImportCity(pending)]);
+        shareCount = await shareImportedDream(user, dreamId, { ...pending, city }, visuals);
+        shared = true;
+      }
       return {
-        status: "imported", dreamId, shared: existing.data().shared === true,
-        analysis: existing.data().analysisText || undefined,
-        resumeAnalysis: pending.resumeAnalysis === true && !existing.data().analysisText,
-        lens: pending.lens,
+        status: "imported", dreamId, shared,
+        analysis: saved.analysisText || undefined,
+        resumeAnalysis: pending.resumeAnalysis === true && !saved.analysisText,
+        lens: pending.lens, shareCount,
       };
     }
     const idToken = await user.getIdToken();
@@ -314,11 +327,12 @@ async function importOnce(user: User): Promise<HomeDreamImportResult> {
         : {}),
     });
 
-    bindAdUnlockDream(text, dreamId);
-    removeHomeDreamPending(pending);
+    if (fromQueue) {
+      bindAdUnlockDream(text, dreamId);
+      removeHomeDreamPending(pending);
+    }
 
-    // An explicit anonymous share as a guest counts even with the map box unticked.
-    const wantsShare = pending.shareToFeed !== false || !!pending.guestSharedId;
+    let shared = false;
     let shareCount: number | null | undefined;
     if (wantsShare) {
       try {
@@ -329,22 +343,21 @@ async function importOnce(user: User): Promise<HomeDreamImportResult> {
           claimed !== false
             ? claimed
             : await shareImportedDream(user, dreamId, { ...pending, city: city ?? pending.city }, visuals);
+        shared = true;
       } catch (e) {
         console.warn("home dream map share failed", e);
       }
     }
-    {
-      if (visuals.emojis.length > 0) {
-        try {
-          await ingestDreamForMap({
-            uid: user.uid,
-            dreamId,
-            sourceType: "dream",
-            skipCity: pending.guestMapIngested === true,
-          });
-        } catch (e) {
-          console.warn("home dream map ingest failed", e);
-        }
+    if (fromQueue && visuals.emojis.length > 0) {
+      try {
+        await ingestDreamForMap({
+          uid: user.uid,
+          dreamId,
+          sourceType: "dream",
+          skipCity: pending.guestMapIngested === true,
+        });
+      } catch (e) {
+        console.warn("home dream map ingest failed", e);
       }
     }
 
@@ -352,14 +365,14 @@ async function importOnce(user: User): Promise<HomeDreamImportResult> {
       content_type: "dream",
       input_method: "home_ask",
       word_count: countWords(text),
-      shared_to_map: true,
-      shared_to_feed: wantsShare,
+      shared_to_map: fromQueue,
+      shared_to_feed: shared,
     });
 
     return {
       status: "imported",
       dreamId,
-      shared: wantsShare,
+      shared,
       analysis: analysis || undefined,
       resumeAnalysis: pending.resumeAnalysis === true && !analysis,
       lens: pending.lens,
@@ -371,12 +384,21 @@ async function importOnce(user: User): Promise<HomeDreamImportResult> {
   }
 }
 
+/** Save and publish one completed reading with no journal queue side effects. */
+export async function importAnalyzedDreamForFeed(user: User, dream: HomeDreamPending): Promise<HomeDreamImportResult> {
+  const publish = () => importDream(user, { ...dream, shareToFeed: true }, false);
+  if (typeof navigator !== "undefined" && navigator.locks && dream.analysisAttemptId) {
+    return await navigator.locks.request(`dreamly:share-analysis:${dream.analysisAttemptId}`, publish);
+  }
+  return publish();
+}
+
 export function importHomeDreamPending(user: User): Promise<HomeDreamImportResult[]> {
   if (inFlight) return inFlight;
   const drain = async () => {
     const results: HomeDreamImportResult[] = [];
     while (true) {
-      const result = await importOnce(user);
+      const result = await importDream(user, readHomeDreamQueue()[0]);
       results.push(result);
       if (result.status !== "imported") return results;
     }

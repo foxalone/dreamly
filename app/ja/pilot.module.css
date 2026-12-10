@@ -11,7 +11,7 @@
   font-family: Geist, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
 }
 
-.site :is(a, button, textarea):focus-visible {
+.site :is(a, button, textarea, input):focus-visible {
   outline: 2px solid var(--pilot-accent);
   outline-offset: 4px;
 }
@@ -107,6 +107,23 @@
   display: block;
   font-weight: 600;
   margin-bottom: .5rem;
+}
+
+.formCard .shareChoice {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  margin-block: .25rem 0;
+  font-size: .9rem;
+  cursor: pointer;
+}
+
+.shareChoice input {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  accent-color: var(--pilot-accent);
 }
 
 .formCard textarea {
