@@ -71,6 +71,19 @@ const LENSES: Record<DictionaryLocale, Record<DreamCategory, Lens>> = {
     nature: { psychological: "الفيضان والتغيّر المفاجئ وقوى خارج السيطرة ومناخًا عاطفيًا لموسم من الحياة", spiritual: "الدهشة والتسليم والتطهير والتجديد بعد الاضطراب واحترام ما لا يُؤمر", biblical: "الخلق والقضاء والرحمة والامتحان والمأوى والثقة وسط العاصفة" },
     spiritual: { psychological: "ذاكرة لم تُعالَج وخوف المجهول والضمير وشوق الحماية وصراعًا داخليًا صار صورة", spiritual: "التمييز بين الخوف والهداية والحماية والانتباه الروحي وطلب معنى وراء المادة", biblical: "التمييز الروحي والحماية والرسل والتجربة واختبار كل انطباع بالحكمة والكتاب" },
   },
+  ja: {
+    animals: { psychological: "本能、愛着、信頼、危険察知、思考より先に起きる反応", spiritual: "見極め、自然な知恵、守り、制御しきれないものとの誠実な向き合い方", biblical: "知恵、委ねられた務め、欲求、守り、動物の振る舞いが映す倫理的な示唆" },
+    body: { psychological: "自己イメージ、伝える力、体調や健康への意識、傷つきやすさ、自分で動ける感覚", spiritual: "心身の調和、誠実さ、謙虚さ、意味を宿す器としての体へのいたわり", biblical: "責任をもって生きる体、言葉の力、人間のもろさ、知恵をもって用いる力" },
+    water: { psychological: "感情、記憶、気持ちの調整、不確かさ、言葉より先に映像として現れる思い", spiritual: "浄化、刷新、手放し、深み、移り変わる時期をくぐり抜ける力", biblical: "創造、清め、生ける水、混沌、試練、避難所、新しくされる命" },
+    "life-events": { psychological: "自己の節目、愛着、責任、喪失の悲しみ、希望、終わりと始まりのあいだの緊張", spiritual: "移行期、委ねること、再生、歩みの意味、生まれるものと去るものへの丁寧な向き合い方", biblical: "約束、限りある命、誠実な責任、新しい命、悲しみ、見極めを伴う希望" },
+    "fear-nightmares": { psychological: "ストレス、回避、コントロール感の低下、神経の高ぶり、目を背けるほど大きくなる課題", spiritual: "勇気、心の避難所、境界線、正直さ、賢明な用心と恐れに支配された行動の違い", biblical: "恐れ、避難所、勇気、試練、忍耐、現実的な知恵と結びついた信頼" },
+    places: { psychological: "記憶、居場所、安心感、家族のパターン、自分らしさ、心を支える内面の土台", spiritual: "基盤、もてなし、聖域、受け継いだもの、これからの成長に向けて整える内なる空間", biblical: "家、土台、避難所、忠実な管理、受け継ぐもの、人生を築く基盤の確かさ" },
+    movement: { psychological: "主体性、目標、方向性、逃避、手応え、変化の中を進む自信", spiritual: "呼びかけ、視野の広がり、自由、地に足のついた前進、ひらめきと行動の一致", biblical: "歩み、導き、新たになる力、謙虚さ、健やかな道を選ぶ知恵" },
+    objects: { psychological: "価値観、安心感、機会、自己評価、不足感、身近な資源に重ねる意味", spiritual: "大切なものを扱う姿勢、感謝、執着、分かち合い、本当に価値あるものの見極め", biblical: "忠実な管理、備え、宝、公正、足るを知ること、資源と人格の関わり" },
+    people: { psychological: "愛着、恋しさ、未整理の記憶、投影、人間関係が映し出す自己像", spiritual: "愛、許し、誠実さ、古い結びつきをほどくこと、人との関わり方への率直なまなざし", biblical: "約束、誠実、家族を敬う心、和解、行動となって表れる愛" },
+    nature: { psychological: "圧倒される感覚、急な変化、自分の力の及ばない出来事、今の時期を包む心の空気", spiritual: "畏敬、委ねること、浄化、揺さぶりの後の刷新、思い通りにならないものへの敬意", biblical: "創造、裁きとあわれみ、試練、守り、嵐のただ中での信頼" },
+    spiritual: { psychological: "未処理の記憶、未知への不安、良心、守られたい願い、形を帯びた内面の葛藤", spiritual: "恐れと導きの見極め、守り、静かな気づき、目に見えるものを超えた意味の探求", biblical: "霊的な見極め、守り、使い、試み、印象を知恵と聖書に照らして確かめる姿勢" },
+  },
   fr: {
     animals: { psychological: "l’instinct, l’attachement, la confiance, la vigilance face au danger et les réactions qui précèdent la réflexion", spiritual: "le discernement, la sagesse naturelle, la protection et une relation respectueuse à ce qui reste indompté", biblical: "la sagesse, la responsabilité, le désir, la protection et le sens moral que révèle le comportement de l’animal" },
     body: { psychological: "l’image de soi, la communication, la santé, la vulnérabilité et le désir de rester capable d’agir", spiritual: "l’incarnation, l’intégrité, l’humilité et le soin du corps à travers lequel le sens s’exprime", biblical: "le corps comme responsabilité vécue, le pouvoir de la parole, la fragilité humaine et la force exercée avec sagesse" },
@@ -118,10 +131,25 @@ function titleCase(value: string) {
   );
 }
 
+const FRENCH_ASPIRATED_H = new Set([
+  "hache", "haie", "haine", "hamster", "hanche", "hangar", "haricot", "harnais", "harpe",
+  "hasard", "hâte", "hausse", "haut", "havre", "hérisson", "héron", "héros", "hêtre",
+  "heurter", "hibou", "hiérarchie", "hocher", "homard", "honte", "horde", "hors", "hotte",
+  "houle", "housse", "hublot", "huche", "huée", "huit", "huppe", "hure", "hurlement",
+  "hurler", "hutte", "hyène",
+]);
+
 function frenchDreamSubject(name: string): string {
   if (name.startsWith("le ")) return `du ${name.slice(3)}`;
   if (name.startsWith("les ")) return `des ${name.slice(4)}`;
   if (/^[aàâäæeéèêëiîïoôöœuùûüyÿ]/iu.test(name)) return `d’${name}`;
+  if (/^h/iu.test(name)) {
+    const firstWord = name.split(/[\s’'-]/)[0]?.toLowerCase() ?? "";
+    const singular = firstWord.endsWith("s") && firstWord.length > 3 ? firstWord.slice(0, -1) : firstWord;
+    if (!FRENCH_ASPIRATED_H.has(firstWord) && !FRENCH_ASPIRATED_H.has(singular)) {
+      return `d’${name}`;
+    }
+  }
   return `de ${name}`;
 }
 
@@ -138,6 +166,8 @@ export function localizedTitle(locale: DictionaryLocale, name: string): string {
       return `К чему снится ${name}`;
     case "ar":
       return `تفسير حلم ${name}`;
+    case "ja":
+      return `${name}の夢の意味`;
     case "fr":
       return `Rêver ${frenchDreamSubject(name)} : signification`;
     default:
@@ -147,7 +177,7 @@ export function localizedTitle(locale: DictionaryLocale, name: string): string {
 
 export function localizedSeoTitle(locale: DictionaryLocale, name: string, hook: string, titleOverride?: string): string {
   const title = titleOverride ?? localizedTitle(locale, name);
-  const parts = hook.split(",").map((part) => part.trim()).filter(Boolean);
+  const parts = hook.split(/[,、]/).map((part) => part.trim()).filter(Boolean);
   const short = parts[0] || hook;
   if (locale === "ru") {
     // Russian: "К чему снится лошадь — сила, влечение" reads better than a colon and a single word.
@@ -156,6 +186,10 @@ export function localizedSeoTitle(locale: DictionaryLocale, name: string, hook: 
     if (parts.length > 1 && withTwo.length <= 70) return withTwo;
     const withOne = `${title} — ${short}`;
     return withOne.length <= 70 ? withOne : title;
+  }
+  if (locale === "ja") {
+    const full = `${title}｜${short}`;
+    return full.length <= 70 ? full : title;
   }
   const separator = locale === "fr" ? " — " : ": ";
   const full = `${title}${separator}${short}`;
@@ -172,6 +206,7 @@ function buildLocalizedSeoDescription(locale: DictionaryLocale, name: string, me
     de: `Träume von ${name} deuten oft auf ${clean} — keine Vorhersage. Psychologische, spirituelle, islamische und biblische Lesarten.`,
     ru: `${ruTitle}: чаще всего это ${clean}. Психологическое, духовное, исламское и библейское толкование — без предсказаний.`,
     ar: `حلم ${name} كثيرًا ما يشير إلى ${clean} — وليس نبوءة. قراءات نفسية وروحية وإسلامية وكتابية.`,
+    ja: `${name}の夢は「${clean}」を映すことが多く、未来の予言ではありません。心理学・スピリチュアル・イスラム・聖書の視点で解説します。`,
     fr: `Rêver ${frenchDreamSubject(name)} évoque souvent ${clean} — sans valeur de prédiction. Lectures psychologique, spirituelle, islamique et biblique.`,
   };
   const text = map[locale];
@@ -180,17 +215,17 @@ function buildLocalizedSeoDescription(locale: DictionaryLocale, name: string, me
 
 export function localizedSeoDescription(locale: DictionaryLocale, name: string, meaning: string, titleOverride?: string): string {
   const MAX = 170;
-  const full = meaning.replace(/\.+$/, "").trim();
+  const full = meaning.replace(/[.。]+$/, "").trim();
   const text = buildLocalizedSeoDescription(locale, name, full, titleOverride);
   if (text.length <= MAX) return text;
   // Too long: drop trailing themes from the meaning hook (at its own commas)
   // so the description stays a complete sentence instead of being cut mid-word.
   const cuts: number[] = [];
-  for (const match of full.matchAll(/[,;،؛]/g)) {
+  for (const match of full.matchAll(/[,;،؛、・]/g)) {
     if (match.index !== undefined) cuts.push(match.index);
   }
   for (let i = cuts.length - 1; i >= 0; i -= 1) {
-    const shorter = full.slice(0, cuts[i]).replace(/[\s,;،؛]+$/u, "").replace(/\s+(and|y|e|und|и|و|et)$/u, "");
+    const shorter = full.slice(0, cuts[i]).replace(/[\s,;،؛、・]+$/u, "").replace(/\s+(and|y|e|und|и|و|et)$/u, "");
     if (!shorter) continue;
     const candidate = buildLocalizedSeoDescription(locale, name, shorter, titleOverride);
     if (candidate.length <= MAX) return candidate;
@@ -209,14 +244,16 @@ export function localizedAliases(locale: DictionaryLocale, name: string, extra: 
     de: [name, `Traum von ${name}`, `${name} Traumdeutung`, `Bedeutung Traum ${name}`],
     ru: [name, (titleOverride ?? localizedTitle("ru", name)).toLowerCase(), `${name} во сне`, `сонник ${name}`, `толкование сна ${name}`],
     ar: [name, `تفسير حلم ${name}`, `حلم ${name}`, `رؤية ${name} في المنام`],
+    ja: [name, `${name}の夢`, `${name} 夢占い`, `${name}の夢の意味`],
     fr: [name, `rêver ${frenchDreamSubject(name)}`, `rêve ${frenchDreamSubject(name)}`, localizedTitle("fr", name).toLowerCase()],
   };
   return Array.from(new Set([...core[locale], ...extra]));
 }
 
 export function localizedShortMeaning(locale: DictionaryLocale, summary: string): string {
-  const trimmed = summary.replace(/\.+$/, "").trim();
+  const trimmed = summary.replace(/[.。]+$/, "").trim();
   if (locale === "en") return `${titleCase(trimmed)}.`;
+  if (locale === "ja") return `${trimmed}。`;
   return `${trimmed.charAt(0).toUpperCase()}${trimmed.slice(1)}.`;
 }
 
@@ -263,6 +300,8 @@ function parentLine(locale: DictionaryLocale, parent: string): string {
       return `В соннике эта сцена относится к теме «${parent}». Сравните её с другими снами об этом образе: чем отличались обстоятельства и ваши ощущения?`;
     case "ar":
       return `يندرج هذا المشهد ضمن موضوع «${parent}» في قاموس الأحلام، وتُبرز تفاصيله ما يميّزه عن أحلام أخرى تتناول الموضوع نفسه.`;
+    case "ja":
+      return `この夢は夢辞典の「${parent}」という大きなテーマに連なる場面です。細かな状況の違いが、この夢ならではのニュアンスを映し出します。`;
     case "fr":
       return `Ce rêve s’inscrit dans un thème plus large du dictionnaire : « ${parent} ». Les détails de la scène lui donnent sa nuance propre.`;
     default:
@@ -282,6 +321,8 @@ function coreThemes(locale: DictionaryLocale, summary: string): string {
       return `Главные темы здесь — ${summary}.`;
     case "ar":
       return `من موضوعاته الأساسية ${summary}.`;
+    case "ja":
+      return `背景にある主なテーマは「${summary}」です。`;
     case "fr":
       return `Ses thèmes de fond incluent ${summary}.`;
     default:
@@ -315,6 +356,11 @@ function intro(locale: DictionaryLocale, parentContext: string, phrase?: string)
       return [
         `ما اللحظة التي بقيت في ذاكرتك بعد الاستيقاظ؟ حاول تذكّر ما سبقها مباشرة وما شعرت به حينها. ${parentContext}`,
         `قد تثير الصورة نفسها الفضول في حلم والخوف في حلم آخر. أحيانًا تفسّر ذكرى مرتبطة بشخص أو مكان هذا الاختلاف أكثر مما يفسّره المعنى الشائع للرمز.`,
+      ];
+    case "ja":
+      return [
+        `夢の中でいちばん鮮明に残っているのはどの瞬間でしょうか。その直前に何が起きていたか、目が覚めたときどんな感情が残っていたかを思い出してみてください。${parentContext}`,
+        `同じイメージでも、好奇心を覚える夜と不安になる夜があります。一般的なシンボルの意味よりも、特定の場所や人との記憶がその違いを説明してくれることも少なくありません。`,
       ];
     case "fr":
       return [
@@ -353,6 +399,11 @@ function generalBlock(locale: DictionaryLocale, title: string, theme: string, su
         `من الموضوعات التي قد يثيرها المشهد: ${theme}. فكّر فيما أردت فعله في تلك اللحظة وما الذي ساعدك أو منعك.`,
         `لنهاية المشهد أثر في فهمه. هل شعرت بالارتياح عندما وصل أحدهم أم عندما غادر؟ وإن استيقظت قبل النهاية، فما الذي بقي دون جواب؟`,
       ];
+    case "ja":
+      return [
+        `この場面は「${theme}」といったテーマと結びつきやすい夢です。その瞬間、自分は何をしたかったのか、誰かが助けてくれたのか、それとも妨げられたのかを振り返ってみてください。`,
+        `夢の結末も大切な手がかりになります。誰かが現れて安心したのか、去ってほっとしたのかで意味合いは変わります。途中で目が覚めたなら、気がかりのまま残ったことは何だったでしょうか。`,
+      ];
     case "fr":
       return [
         `La scène peut évoquer des thèmes comme : ${theme}. Demandez-vous ce que vous vouliez faire à cet instant, et ce qui vous a aidé ou freiné.`,
@@ -389,6 +440,11 @@ function psychBlock(locale: DictionaryLocale, lens: string): string[] {
       return [
         `يمكن أن تتناول القراءة النفسية هذه الموضوعات: ${lens}. ما الشعور الذي كان أقوى من غيره في الحلم، ومتى أحسست بشيء مماثل في حياتك مؤخرًا؟`,
         `إذا تكرر المشهد، فانتبه إلى طريقة تصرّفك. قد يبقى المكان والأشخاص كما هم، لكنك تجد نفسك هذه المرة قادرًا على فعل شيء مختلف.`,
+      ];
+    case "ja":
+      return [
+        `心理学的な視点では、${lens}といったテーマが手がかりになります。夢の中でいちばん強かった感情はどれでしょうか。ここ最近、似た気持ちになった出来事はありましたか。`,
+        `同じ場面を繰り返し見るときは、自分の反応の変化に注目してみてください。場所や登場人物は同じでも、前とは違う行動を選べるようになっていることがあります。`,
       ];
     case "fr":
       return [
@@ -427,6 +483,11 @@ function spiritBlock(locale: DictionaryLocale, lens: string): string[] {
         `يمكن أن يبدأ التأمل الروحي من موضوعات مثل ${lens}. هل يذكّرك أحدها بقيمة تؤمن بها أو بقرار تفكّر فيه؟`,
         `توقّف عند اللحظة التي بقيت معك بعد الاستيقاظ. لعلها تذكّرك بصفة تودّ أن تمارسها في يومك، مثل الصبر أو الشجاعة أو الكرم.`,
       ];
+    case "ja":
+      return [
+        `スピリチュアルな視点では、${lens}といったテーマから見つめ直すことができます。今の自分の価値観や、迷っている選択に重なるものはあるでしょうか。`,
+        `目覚めたあとも心に残った一瞬を思い出してみてください。忍耐や思いやり、勇気など、日々の暮らしで大切にしたい姿勢を思い出させてくれることがあります。`,
+      ];
     case "fr":
       return [
         `Une lecture spirituelle peut partir de ces thèmes : ${lens}. L’un d’eux fait-il écho à une conviction qui compte pour vous ou à une décision à laquelle vous réfléchissez ?`,
@@ -463,6 +524,11 @@ function islamBlock(locale: DictionaryLocale, theme: string): string[] {
       return [
         `يميّز التراث الإسلامي بين الرؤيا الطيبة والحلم المزعج وحديث النفس. ومن المعاني التي يمكن تأملها هنا: ${theme}. ويتصل فهمها بحال الرائي وظروفه.`,
         `يُستحب لمن رأى حلمًا يزعجه أن يستعيذ بالله. ويمكن أن يستقبل الرؤيا الطيبة بالشكر. ولا يصح اتهام شخص أو الجزم بوقوع مكروه بناءً على حلم.`,
+      ];
+    case "ja":
+      return [
+        `イスラムの伝統では、心を安らげる夢、不安を招く夢、日々の思いから生じる夢を区別して考えます。「${theme}」といったテーマを受け止めるときも、夢を見た本人の置かれた状況が重視されます。`,
+        `気がかりな夢を見たときは神に守りを求め、穏やかな夢は感謝して受け止めるのがよいとされています。夢だけを根拠に誰かを疑ったり、悪い出来事を決めつけたりするものではありません。`,
       ];
     case "fr":
       return [
@@ -501,6 +567,11 @@ function bibleBlock(locale: DictionaryLocale, lens: string): string[] {
         `من الموضوعات التي يمكن أن تبدأ بها قراءة الحلم في ضوء الكتاب المقدس: ${lens}. لا يحدّد الكتاب المقدس معنى ثابتًا لكل صورة قد يراها الإنسان في حلمه اليوم.`,
         `تأمّل كيف تصرّفت في المشهد. فقد يثير سؤالًا عن الثقة أو رعاية الآخرين أو قرار ينتظرك. ويمكنك أن تفكّر فيه في ضوء الصلاة وما تعرفه عن ظروفك.`,
       ];
+    case "ja":
+      return [
+        `聖書的な視点では、${lens}といったテーマを手がかりに考えることができます。聖書は現代の夢に現れる一つひとつのイメージに固定の意味を割り当てているわけではありません。`,
+        `夢の中で自分がどう振る舞ったかに目を向けてみてください。信頼や周囲への思いやり、これから下す判断について問いかけているのかもしれません。祈りや現実の状況と照らし合わせて落ち着いて整理してみてください。`,
+      ];
     case "fr":
       return [
         `Une lecture biblique peut prendre pour point de départ ces thèmes : ${lens}. La Bible n’attribue pas un sens fixe à chaque image qui apparaît dans les rêves d’aujourd’hui.`,
@@ -523,6 +594,8 @@ function variationLine(locale: DictionaryLocale, focus: string): string {
       return `В этой версии сна главное — ${focus}.`;
     case "ar":
       return `من المعاني المحتملة لهذا المشهد: ${focus}.`;
+    case "ja":
+      return `この場面で浮かび上がりやすいテーマは「${focus}」です。`;
     case "fr":
       return `Les thèmes qui ressortent de cette scène incluent ${focus}.`;
     default:
@@ -556,6 +629,11 @@ function defaultScenarios(locale: DictionaryLocale): DreamScenario[] {
       { title: "تشعر بالطمأنينة", meaning: "ما الذي جعلك تشعر بالأمان؟ ربما كان مكانًا مألوفًا أو وجود شخص تثق به أو قدرتك على المغادرة." },
       { title: "تشعر بالخوف", meaning: "تذكّر اللحظة التي بدأ فيها الخوف. هل تغيّر شيء في المشهد أم تغيّرت نظرتك إليه؟" },
       { title: "يتكرر الحلم", meaning: "قارن بين مرتين رأيت فيهما الحلم. ما التفصيل الذي تغيّر، وما الشعور الذي بقي كما هو؟" },
+    ],
+    ja: [
+      { title: "落ち着いた気持ちでいる", meaning: "安心できた理由は何だったでしょうか。見慣れた場所、信頼できる人の存在、いつでも離れられる感覚などがヒントになります。" },
+      { title: "不安や恐れを覚える", meaning: "不安が始まった瞬間を振り返ってみてください。場面の状況が変わったのか、それとも自分の受け止め方が変わったのかが手がかりになります。" },
+      { title: "同じ夢を繰り返し見る", meaning: "二回の夢を比べてみてください。変わった細部と、変わらずに残っている感情の両方に注目すると整理しやすくなります。" },
     ],
     fr: [
       { title: "Vous vous sentez apaisé", meaning: "Qu’est-ce qui vous a mis en sécurité ? Peut-être un lieu familier, une présence de confiance ou la liberté de partir." },
@@ -607,6 +685,14 @@ function faqBlock(locale: DictionaryLocale, title: string, subject: string, them
         { question: "كيف يمكن فهم الحلم من الناحية النفسية؟", answer: `يمكن النظر إلى الحلم من خلال هذه الموضوعات: ${lens.psychological}. أيّ منها يذكّرك بتجربة عشتها مؤخرًا؟` },
         { question: "ما دلالته الروحية المحتملة؟", answer: `قد يدعوك المشهد إلى التأمل في موضوعات مثل ${lens.spiritual}. لمعتقداتك وذكرياتك دور في المعنى الذي تراه فيه.` },
         { question: "لماذا يتكرر هذا الحلم؟", answer: "قد تعود ذكرى أو مسألة تشغلك أثناء النوم. دوّن ما يتغيّر من ليلة إلى أخرى. أحيانًا يتبدّل المكان ويبقى الشعور نفسه." },
+      ];
+    case "ja":
+      return [
+        { question: `${subject}の夢にはどんな意味がありますか？`, answer: `主なテーマとして「${theme}」が挙げられます。夢の中でいちばん印象に残った場面を思い出し、最近の出来事と重なる気持ちがないか振り返ってみてください。` },
+        { question: "悪い前兆なのでしょうか？", answer: "怖い夢は目覚めたあとも強い緊張を残すことがありますが、未来の出来事を予言するものではありません。何が不安だったのか、どう反応したのかを落ち着いて見直すことが大切です。" },
+        { question: "心理学的にはどう解釈できますか？", answer: `心理学的な視点では、${lens.psychological}といったテーマが手がかりになります。最近の自分の体験に近いものはあるでしょうか。` },
+        { question: "スピリチュアルな意味合いはありますか？", answer: `この場面は、${lens.spiritual}といった点を見つめ直すきっかけになることがあります。ご自身の価値観や記憶も意味づけに大きく関わります。` },
+        { question: "なぜ同じ夢を繰り返し見るのでしょうか？", answer: "気になっている課題や記憶が、眠っているあいだに繰り返し浮かび上がることがあります。夜ごとに変わった細部と、変わらない感情をメモしておくと整理しやすくなります。" },
       ];
     case "fr":
       return [

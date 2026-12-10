@@ -11,7 +11,7 @@ type Props = { params: Promise<{ locale: string; category: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return PREFIX_LOCALES.filter((locale) => locale !== "ja").flatMap((locale) =>
+  return PREFIX_LOCALES.flatMap((locale) =>
     (Object.keys(DREAM_CATEGORIES) as DreamCategory[]).map((category) => ({ locale, category })),
   );
 }

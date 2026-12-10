@@ -22,6 +22,8 @@ import { isoDurationSeconds, youtubeThumbnail, youtubeWatchPageUrl } from "@/lib
 import GuideLinkCards from "./GuideLinkCards";
 import RelatedSymbolGrid from "./RelatedSymbolGrid";
 import InlineDreamPrompt from "./InlineDreamPrompt";
+import JapaneseDreamForm from "@/app/ja/_components/JapaneseDreamForm";
+import { getJapaneseDreamArticle } from "@/lib/jaDreamArticles";
 import LinkedText from "./LinkedText";
 import ArticleAdBanner from "@/app/components/ArticleAdBanner";
 import {
@@ -143,6 +145,7 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
   if (!english || !entry) notFound();
 
   const t = getMessages(locale);
+  const japaneseFormSlug = locale === "ja" ? getJapaneseDreamArticle(entry.slug)?.slug : undefined;
   const category = getCategoryCopy(locale, entry.category);
   const parentEnglish = getParentEntry(english);
   const parent = getLocalizedEntry(parentEnglish.slug, locale) ?? parentEnglish;
@@ -254,7 +257,10 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
       {videoJsonLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }} /> : null}
 
       <article lang={locale} dir={localeDir(locale)} className="mx-auto max-w-5xl px-5 pb-12 pt-8 sm:px-8 sm:pt-12">
-        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-[var(--dd-subtle)] sm:text-sm">
+        <nav
+          aria-label={locale === "ja" ? "パンくずリスト" : locale === "fr" ? "Fil d’Ariane" : "Breadcrumb"}
+          className="flex flex-wrap items-center gap-1.5 text-xs text-[var(--dd-subtle)] sm:text-sm"
+        >
           <LocaleLink href="/dreams" className="inline-flex items-center gap-2 transition hover:text-[var(--dd-text)]">
             <ArrowLeft size={14} aria-hidden="true" /> {t.symbol.dictionary}
           </LocaleLink>
@@ -285,6 +291,11 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
               </div>
               <h1 className="mt-3 text-balance text-4xl font-semibold tracking-[-0.04em] sm:text-6xl">{entry.title}</h1>
               <p className="mt-5 max-w-2xl text-base leading-7 text-[var(--dd-muted)] sm:text-lg sm:leading-8">{entry.shortMeaning}</p>
+              {japaneseFormSlug ? (
+                <a href="#dream-form" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold underline">
+                  自分の夢をAIで読み解く <ArrowRight size={16} aria-hidden="true" />
+                </a>
+              ) : null}
             </div>
             <div className="hidden justify-center md:flex">
               <span className="text-8xl drop-shadow-2xl" aria-hidden="true">{entry.icon}</span>
@@ -332,12 +343,16 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
                 <DreamPageImageFrame />
                 <div className="space-y-5 text-[15px] leading-7 text-[var(--dd-text-soft)] sm:text-base sm:leading-8">
                   {openingParagraph ? (
-                    <InlineDreamPrompt
-                      accent={entry.accent}
-                      symbolSlug={entry.slug}
-                      lead={<LinkedText text={opening.lead} />}
-                      rest={opening.rest ? <LinkedText text={opening.rest} /> : null}
-                    />
+                    japaneseFormSlug ? (
+                      <p><LinkedText text={openingParagraph} /></p>
+                    ) : (
+                      <InlineDreamPrompt
+                        accent={entry.accent}
+                        symbolSlug={entry.slug}
+                        lead={<LinkedText text={opening.lead} />}
+                        rest={opening.rest ? <LinkedText text={opening.rest} /> : null}
+                      />
+                    )
                   ) : null}
                   {openingParagraph ? <ArticleAdBanner key={entry.slug} locale={locale} slot={process.env.ADSENSE_ARTICLE_SLOT?.trim() || undefined} /> : null}
                   {remainingParagraphs.map((paragraph) => (
@@ -425,6 +440,10 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
             </div>
           </div>
         </section>
+
+        {japaneseFormSlug ? (
+          <JapaneseDreamForm returnTo={`/ja/dreams/${japaneseFormSlug}`} symbol={japaneseFormSlug} />
+        ) : null}
 
         {relatedGuides.length > 0 ? (
           <aside className="border-t border-[var(--dd-border)] py-10 sm:py-14" aria-labelledby="symbol-guides-title">

@@ -10,9 +10,7 @@ export async function localeFromParams(params: Promise<{ locale?: string }>): Pr
 }
 
 export async function dictionaryLocaleFromParams(params: Promise<{ locale?: string }>) {
-  const locale = await localeFromParams(params);
-  if (locale === "ja") notFound();
-  return locale;
+  return localeFromParams(params);
 }
 
 export function localeMetadata(unprefixedPath: string, locale: Locale) {

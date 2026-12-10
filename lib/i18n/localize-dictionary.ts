@@ -61,7 +61,7 @@ function localizeOne(entry: DreamEntry, locale: DictionaryLocale): DreamEntry {
 }
 
 export function getLocalizedEntries(locale: Locale): DreamEntry[] {
-  if (locale === "en" || locale === "ja") return ALL_DREAM_ENTRIES;
+  if (locale === "en") return ALL_DREAM_ENTRIES;
   const hit = cache.get(locale);
   if (hit) return hit;
   const entries = ALL_DREAM_ENTRIES.map((entry) => localizeOne(entry, locale));
@@ -70,7 +70,7 @@ export function getLocalizedEntries(locale: Locale): DreamEntry[] {
 }
 
 export function getLocalizedDictionary(locale: Locale): Record<string, DreamEntry> {
-  if (locale === "en" || locale === "ja") return DREAM_DICTIONARY;
+  if (locale === "en") return DREAM_DICTIONARY;
   const hit = bySlugCache.get(locale);
   if (hit) return hit;
   const map = Object.fromEntries(getLocalizedEntries(locale).map((entry) => [entry.slug, entry]));
@@ -87,7 +87,7 @@ export function getLocalizedParents(locale: Locale): DreamEntry[] {
 }
 
 export function localizeEntryList(entries: DreamEntry[], locale: Locale): DreamEntry[] {
-  if (locale === "en" || locale === "ja") return entries;
+  if (locale === "en") return entries;
   const dict = getLocalizedDictionary(locale);
   return entries.map((entry) => dict[entry.slug]).filter((row): row is DreamEntry => Boolean(row));
 }

@@ -12,7 +12,6 @@ import {
   type DreamPageImageAssignment,
 } from "@/lib/dreamPageImage";
 import type { Locale } from "@/lib/i18n/config";
-import { getJapaneseDreamArticle } from "@/lib/jaDreamArticles";
 import { getLocalizedEntry } from "@/lib/i18n/localize-dictionary";
 import { formatMessage, getMessages } from "@/lib/i18n/messages";
 import { absoluteLocaleUrl } from "@/lib/i18n/path";
@@ -34,13 +33,11 @@ export default function GalleryView({
   const items = sortDreamPageImages(images).flatMap((image) => {
     const entry = getLocalizedEntry(image.slug, locale);
     if (!entry) return [];
-    const japaneseName = locale === "ja" ? getJapaneseDreamArticle(entry.canonicalSlug)?.name : undefined;
     return [
       {
         ...image,
-        title: japaneseName ?? entry.title,
-        titleLang: locale === "ja" && !japaneseName ? "en" : undefined,
-        alt: formatMessage(t.gallery.alt, { name: japaneseName ?? (entry.name || entry.title) }),
+        title: entry.title,
+        alt: formatMessage(t.gallery.alt, { name: entry.name || entry.title }),
       },
     ];
   });
@@ -111,7 +108,7 @@ export default function GalleryView({
                       className="aspect-[2/3] w-full object-cover transition duration-500 group-hover:scale-[1.03]"
                     />
                     <span className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent px-3 pb-3 pt-10">
-                      <span className="block truncate text-sm font-semibold text-white" lang={item.titleLang}>{item.title}</span>
+                      <span className="block truncate text-sm font-semibold text-white">{item.title}</span>
                     </span>
                   </span>
                 </LocaleLink>

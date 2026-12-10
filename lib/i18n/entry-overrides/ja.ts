@@ -1,0 +1,50 @@
+import { JA_WEB_DREAM_ARTICLES } from "../../jaDreamArticles";
+import { getJapaneseDreamUpdatedAt } from "../../jaPilotPaths";
+import { MUSIC_CONTENT } from "../../dreams/music-content";
+import { MUD_CONTENT } from "../../dreams/mud-content";
+import { HURRICANE_CONTENT } from "../../dreams/hurricane-content";
+import type { EntryL10nOverride } from "./types";
+
+function trimJaSeoDescription(text: string): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= 155) return clean;
+  const sentences = clean.split("。").filter(Boolean);
+  let out = "";
+  for (const s of sentences) {
+    const candidate = out ? `${out}${s}。` : `${s}。`;
+    if (candidate.length <= 155) out = candidate;
+    else break;
+  }
+  if (out) return out;
+  return clean.slice(0, 150).replace(/[、，,\s]+$/, "") + "。";
+}
+
+function buildJaOverrides(): Record<string, EntryL10nOverride> {
+  const overrides: Record<string, EntryL10nOverride> = {};
+  for (const [slug, article] of Object.entries(JA_WEB_DREAM_ARTICLES)) {
+    const titleCandidate = `【夢占い】${article.name}の意味｜Dreamly`;
+    const seoTitle = titleCandidate.length <= 70 ? titleCandidate : `${article.name}の意味｜Dreamly`.slice(0, 70);
+    const shortMeaning = (article.summary.split("。")[0] || article.summary) + "。";
+    overrides[slug] = {
+      shortMeaning,
+      seoTitle,
+      seoDescription: trimJaSeoDescription(article.summary),
+      updatedAt: getJapaneseDreamUpdatedAt(slug) ?? undefined,
+      sections: {
+        introduction: [article.summary, article.reflection],
+        commonScenarios: article.scenes.map((scene) => ({
+          title: scene.title,
+          meaning: scene.text,
+        })),
+      },
+    };
+  }
+  return overrides;
+}
+
+export const ENTRY_OVERRIDES_JA: Record<string, EntryL10nOverride> = {
+  ...buildJaOverrides(),
+  music: MUSIC_CONTENT.ja,
+  ...MUD_CONTENT.ja,
+  hurricane: HURRICANE_CONTENT.ja,
+};

@@ -289,7 +289,7 @@ export default function PrimaryNav({ tone = "app", hidden }: PrimaryNavProps) {
 
   return (
     <nav
-      aria-label={locale === "ja" ? "メインメニュー" : "Primary"}
+      aria-label={locale === "ja" ? "メインメニュー" : locale === "fr" ? "Navigation principale" : "Primary"}
       className="primary-nav grid min-w-0 w-full grid-cols-5 md:flex md:w-auto md:items-center md:justify-center md:gap-0.5"
     >
       {baseItems.map((it) => {

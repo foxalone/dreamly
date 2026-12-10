@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { onAuthStateChanged } from "firebase/auth";
 import { auth } from "@/lib/firebase";
+import { useLocale } from "@/lib/i18n/LocaleProvider";
 import type { AdminImageLibraryItem } from "@/lib/adminImageLibrary";
 import { DREAM_PAGE_IMAGE_HEIGHT, DREAM_PAGE_IMAGE_WIDTH, type DreamPageImageAssignment } from "@/lib/dreamPageImage";
 import { imageSocialPlatformLabel, type ImageSocialPlatform } from "@/lib/imageSocialPublish";
@@ -286,13 +287,15 @@ export function DreamPageImagePickerButton() {
 }
 
 export function DreamPageImageFrame() {
+  const locale = useLocale();
   const { image, isAdmin, openPicker } = usePageImage();
   if (!image?.imageUrl) return null;
+  const fallbackAlt = locale === "ja" ? "夢のシンボルのイラスト" : locale === "fr" ? "Illustration du symbole de rêve" : "Dream symbol illustration";
   return (
     <figure className="relative mb-8 max-w-lg overflow-hidden rounded-[1.6rem] border border-[var(--dd-border)] bg-[var(--dd-surface-soft)]">
       <img
         src={image.imageUrl}
-        alt={image.alt || "Dream symbol illustration"}
+        alt={image.alt || fallbackAlt}
         width={DREAM_PAGE_IMAGE_WIDTH}
         height={DREAM_PAGE_IMAGE_HEIGHT}
         className="aspect-[3/4] w-full object-cover"

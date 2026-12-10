@@ -20,8 +20,8 @@ test("the Japanese sitemap and alternates include only published translations", 
   for (const url of urls) assert.ok(listed.has(url));
   assert.ok(listed.has(`${SITE_ORIGIN}/ja/pricing`));
   assert.ok(listed.has(`${SITE_ORIGIN}/ja/tarot/cards/star`));
-  assert.ok(!listed.has(`${SITE_ORIGIN}/ja/dreams/big-spider`));
-  assert.equal(languageAlternates("/dreams/big-spider").ja, undefined);
+  assert.ok(listed.has(`${SITE_ORIGIN}/ja/dreams/big-spider`));
+  assert.equal(languageAlternates("/dreams/big-spider").ja, `${SITE_ORIGIN}/ja/dreams/big-spider`);
   assert.equal(jaPilotAlternate("/app/dreams"), undefined);
   assert.equal(new Set(JA_WEB_DREAM_SLUGS).size, JA_WEB_DREAM_SLUGS.length);
   assert.deepEqual(Object.keys(JA_WEB_DREAM_ARTICLES).sort(), [...JA_WEB_DREAM_SLUGS].sort());

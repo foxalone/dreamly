@@ -7,14 +7,15 @@ import { REVIEWED_AR } from "./dreams/reviewed-content/ar";
 import { REVIEWED_PT } from "./dreams/reviewed-content/pt";
 import { REVIEWED_DE } from "./dreams/reviewed-content/de";
 import { REVIEWED_RU } from "./dreams/reviewed-content/ru";
+import { REVIEWED_FR } from "./dreams/reviewed-content/fr";
 import { getLocalizedEntry } from "./i18n/localize-dictionary";
 
-const REVIEWED_LOCALES = ["en", "es", "ar", "pt", "de", "ru"] as const;
+const REVIEWED_LOCALES = ["en", "es", "ar", "pt", "de", "ru", "fr"] as const;
 type ReviewedLocale = (typeof REVIEWED_LOCALES)[number];
 
 const copy: Record<ReviewedLocale, ReviewedArticles> = {
   en: REVIEWED_EN, es: REVIEWED_ES, ar: REVIEWED_AR,
-  pt: REVIEWED_PT, de: REVIEWED_DE, ru: REVIEWED_RU,
+  pt: REVIEWED_PT, de: REVIEWED_DE, ru: REVIEWED_RU, fr: REVIEWED_FR,
 };
 
 test("reviewed articles replace the hero, every section, and revision date in all six locales", () => {

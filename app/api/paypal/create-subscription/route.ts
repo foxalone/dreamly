@@ -103,7 +103,7 @@ export async function POST(req: Request) {
         ...(startTime ? { start_time: startTime } : {}),
         application_context: {
           brand_name: "Dreamly",
-          locale: locale === "ja" ? "ja-JP" : "en-US",
+          locale: locale === "ja" ? "ja-JP" : locale === "fr" ? "fr-FR" : "en-US",
           shipping_preference: "NO_SHIPPING",
           user_action: "SUBSCRIBE_NOW",
           return_url: returnUrl,

@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { onAuthStateChanged } from "firebase/auth";
 import { auth } from "@/lib/firebase";
+import { useLocale } from "@/lib/i18n/LocaleProvider";
 import { videoMinutes, youtubeEmbedUrl, youtubeThumbnail, type DreamPageVideo } from "@/lib/dreamPageVideo";
 
 const ADMIN_UIDS = new Set<string>(["sGbA77TlcsatEMrgEvCv7Shjrj32"]);
@@ -177,9 +178,11 @@ export function DreamPageVideoWatchButton() {
  * (≈1 MB of script) only loads when the reader actually presses play.
  */
 export function DreamPageVideoPlayer() {
+  const locale = useLocale();
   const { video, playing, play } = usePageVideo();
   if (!video) return null;
-  const title = video.title || "Video";
+  const title = video.title || (locale === "ja" ? "動画" : locale === "fr" ? "Vidéo" : "Video");
+  const playLabel = locale === "ja" ? `再生: ${title}` : locale === "fr" ? `Lire : ${title}` : `Play: ${title}`;
   return (
     <div id={PLAYER_ID} className="mt-9 scroll-mt-28 overflow-hidden rounded-[1.4rem] border border-[var(--dd-border)] bg-black">
       <div className="relative aspect-video">
@@ -193,7 +196,7 @@ export function DreamPageVideoPlayer() {
             className="absolute inset-0 h-full w-full"
           />
         ) : (
-          <button type="button" onClick={play} aria-label={`Play: ${title}`} className="group absolute inset-0 block h-full w-full text-left">
+          <button type="button" onClick={play} aria-label={playLabel} className="group absolute inset-0 block h-full w-full text-left">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={video.thumbnailUrl || youtubeThumbnail(video.youtubeId)}

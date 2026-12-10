@@ -25,7 +25,7 @@ test("the public archive contains translated headlines and teasers for every exp
   const start = Date.parse("2026-11-05T00:00:00Z");
   for (const lang of PREFIX_LOCALES) {
     const { default: archive } = await import(`./featured-horoscope-${lang}-public.json`);
-    const editions = lang === "fr" ? 37 : 36;
+    const editions = lang === "fr" || lang === "ja" ? 37 : 36;
     assert.equal(Object.keys(archive).length, editions, lang);
     for (let offset = 0; offset < editions; offset++) {
       const day = new Date(start + offset * 86_400_000).toISOString().slice(0, 10);

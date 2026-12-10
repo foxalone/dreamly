@@ -1,4 +1,5 @@
 import { useLocale } from "@/lib/i18n/LocaleProvider";
+import type { Locale } from "@/lib/i18n/config";
 import React, { forwardRef, useEffect, useMemo, useRef, useState } from "react";
 import {
   DREAM_EMOJI_CATEGORIES,
@@ -218,12 +219,119 @@ function CloseIcon() {
 
 const POPUP_NUMBERS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"];
 
+const KEYBOARD_COPY: Record<
+  Locale,
+  {
+    recent: string;
+    noRecent: string;
+    space: string;
+    backspace: string;
+    clearAll: string;
+    close: string;
+    categories: Partial<Record<SectionKey, string>>;
+  }
+> = {
+  en: {
+    recent: "Recent",
+    noRecent: "No recent icons yet",
+    space: "Space",
+    backspace: "Backspace",
+    clearAll: "Clear all",
+    close: "Close",
+    categories: {},
+  },
+  fr: {
+    recent: "Récents",
+    noRecent: "Aucune icône récente pour le moment",
+    space: "Espace",
+    backspace: "Effacer",
+    clearAll: "Tout effacer",
+    close: "Fermer",
+    categories: {
+      smileys: "Émotions",
+      people: "Personnes",
+      animals: "Animaux & nature",
+      food: "Nourriture",
+      travel: "Voyages & lieux",
+      activities: "Activités",
+      objects: "Objets",
+      symbols: "Symboles",
+      misc: "Divers",
+    },
+  },
+  ja: {
+    recent: "最近使った絵文字",
+    noRecent: "最近使った絵文字はありません",
+    space: "スペース",
+    backspace: "1文字削除",
+    clearAll: "すべて削除",
+    close: "閉じる",
+    categories: {
+      smileys: "感情",
+      people: "人物",
+      animals: "動物・自然",
+      food: "食べ物",
+      travel: "旅行・場所",
+      activities: "アクティビティ",
+      objects: "もの",
+      symbols: "記号",
+      misc: "その他",
+    },
+  },
+  es: {
+    recent: "Recientes",
+    noRecent: "Aún no hay iconos recientes",
+    space: "Espacio",
+    backspace: "Borrar",
+    clearAll: "Borrar todo",
+    close: "Cerrar",
+    categories: {},
+  },
+  ar: {
+    recent: "الأخيرة",
+    noRecent: "لا توجد رموز حديثة بعد",
+    space: "مسافة",
+    backspace: "حذف",
+    clearAll: "مسح الكل",
+    close: "إغلاق",
+    categories: {},
+  },
+  pt: {
+    recent: "Recentes",
+    noRecent: "Nenhum ícone recente ainda",
+    space: "Espaço",
+    backspace: "Apagar",
+    clearAll: "Limpar tudo",
+    close: "Fechar",
+    categories: {},
+  },
+  de: {
+    recent: "Zuletzt",
+    noRecent: "Noch keine letzten Symbole",
+    space: "Leerzeichen",
+    backspace: "Löschen",
+    clearAll: "Alles löschen",
+    close: "Schließen",
+    categories: {},
+  },
+  ru: {
+    recent: "Недавние",
+    noRecent: "Недавних иконок пока нет",
+    space: "Пробел",
+    backspace: "Удалить",
+    clearAll: "Очистить всё",
+    close: "Закрыть",
+    categories: {},
+  },
+};
+
 export const IconKeyboard = forwardRef<HTMLDivElement, IconKeyboardProps>(
   function IconKeyboard(
     { open, onInsert, onBackspace, onClear, onClose, recentItems = [] },
     ref
   ) {
-    const japanese = useLocale() === "ja";
+    const locale = useLocale();
+    const copy = KEYBOARD_COPY[locale] ?? KEYBOARD_COPY.en;
     const [showNumberPopup, setShowNumberPopup] = useState(false);
     const [activeTab, setActiveTab] = useState<SectionKey>("recent");
 
@@ -242,17 +350,20 @@ export const IconKeyboard = forwardRef<HTMLDivElement, IconKeyboardProps>(
       }> = [
         {
           key: "recent",
-          label: japanese ? "最近使った絵文字" : "Recent",
+          label: copy.recent,
           icon: "🕘",
           items: recentItems,
         },
-        ...DREAM_EMOJI_CATEGORIES,
+        ...DREAM_EMOJI_CATEGORIES.map((category) => ({
+          ...category,
+          label: copy.categories[category.key] ?? category.label,
+        })),
       ];
 
       return result.filter(
         (section) => section.items.length > 0 || section.key === "recent"
       );
-    }, [japanese, recentItems]);
+    }, [copy, recentItems]);
 
     useEffect(() => {
       if (!open) {
@@ -435,7 +546,7 @@ export const IconKeyboard = forwardRef<HTMLDivElement, IconKeyboardProps>(
                           color: "var(--muted)",
                         }}
                       >
-                        {japanese ? "最近使った絵文字はありません" : "No recent icons yet"}
+                        {copy.noRecent}
                       </div>
                     )}
                   </div>
@@ -493,19 +604,19 @@ export const IconKeyboard = forwardRef<HTMLDivElement, IconKeyboardProps>(
               ) : null}
             </div>
 
-            <ActionButton title={japanese ? "スペース" : "Space"} onClick={() => onInsert(" ")}>
+            <ActionButton title={copy.space} onClick={() => onInsert(" ")}>
               <SpaceIcon />
             </ActionButton>
 
-            <ActionButton title={japanese ? "1文字削除" : "Backspace"} onClick={onBackspace}>
+            <ActionButton title={copy.backspace} onClick={onBackspace}>
               <BackspaceIcon />
             </ActionButton>
 
-            <ActionButton title={japanese ? "すべて削除" : "Clear all"} onClick={onClear} danger>
+            <ActionButton title={copy.clearAll} onClick={onClear} danger>
               <TrashIcon />
             </ActionButton>
 
-            <ActionButton title={japanese ? "閉じる" : "Close"} onClick={onClose}>
+            <ActionButton title={copy.close} onClick={onClose}>
               <CloseIcon />
             </ActionButton>
           </div>

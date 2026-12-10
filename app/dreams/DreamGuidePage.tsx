@@ -67,7 +67,10 @@ export default function DreamGuidePage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
       <article className="mx-auto max-w-5xl px-5 pb-12 pt-8 sm:px-8 sm:pt-12">
-        <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-[var(--dd-subtle)] sm:text-sm">
+        <nav
+          aria-label={locale === "ja" ? "パンくずリスト" : locale === "fr" ? "Fil d’Ariane" : "Breadcrumb"}
+          className="flex items-center gap-1.5 text-xs text-[var(--dd-subtle)] sm:text-sm"
+        >
           <LocaleLink href="/dreams" className="inline-flex items-center gap-2 transition hover:text-[var(--dd-text)]">
             <ArrowLeft size={14} aria-hidden="true" /> {t.guide.dictionary}
           </LocaleLink>

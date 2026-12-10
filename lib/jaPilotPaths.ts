@@ -691,13 +691,15 @@ const japanesePaths = new Map<string, string>([
 const pilotPaths = new Set(japanesePaths.values());
 
 export function jaPilotAlternate(path: string): string | undefined {
+  if (path === "/") return "/ja";
+  if (path === "/dreams" || path.startsWith("/dreams/")) return `/ja${path}`;
   return japanesePaths.get(path);
 }
 
 export function isJaPilotPath(path: string): boolean {
-  return pilotPaths.has(path);
+  return path === "/ja" || path === "/ja/dreams" || path.startsWith("/ja/dreams/") || pilotPaths.has(path);
 }
 
 export function isJaDreamFormPath(path: string): boolean {
-  return path.startsWith("/ja/dreams/") && isJaPilotPath(path);
+  return path.startsWith("/ja/dreams/") && pilotPaths.has(path);
 }

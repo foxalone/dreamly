@@ -7,7 +7,6 @@ import {
   type Locale,
   isPrefixLocale,
 } from "./config";
-import { jaPilotAlternate } from "../jaPilotPaths";
 
 const PREFIX_RE = new RegExp(`^/(${LOCALE_PREFIX_PATTERN})(?=/|$)`);
 
@@ -38,9 +37,8 @@ export function localeFromPathname(pathname: string): Locale {
  * English stays `/dreams/snake`. Spanish becomes `/es/dreams/snake`.
  */
 export function localeAvailableForPath(path: string, locale: Locale): boolean {
-  const pathname = stripLocalePrefix(path).path.split(/[?#]/, 1)[0];
   if (locale !== "ja") return true;
-  if (pathname === "/dreams" || pathname.startsWith("/dreams/")) return Boolean(jaPilotAlternate(pathname));
+  const pathname = stripLocalePrefix(path).path.split(/[?#]/, 1)[0];
   return !isLocaleExemptPath(pathname);
 }
 

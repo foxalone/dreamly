@@ -22,9 +22,57 @@ function getOrderIdFromUrl(url: URL) {
 
 export default function PaymentSuccessPage() {
   const locale = useLocale();
-  const japanese = locale === "ja";
+  const copy = useMemo(() => {
+    if (locale === "ja") {
+      return {
+        pageTitle: "お支払い",
+        pageAria: "支払い確認",
+        checking: "支払いを確認しています…",
+        crediting: "クレジットを追加しています…",
+        needLogin: "クレジットを追加するにはDreamlyにログインしてください。",
+        captureFailed: () => "クレジットを追加できませんでした。もう一度お試しください。",
+        success: (credits: unknown) => `✅ ${credits ?? "?"}クレジットを追加しました。`,
+        missingOrderId: "PayPalから注文番号を受け取れませんでした。",
+        afterLoginHint: "ログイン後にこのページを再読み込みすると、注文番号を使ってもう一度確認できます。",
+        signIn: "ログイン",
+        retry: "もう一度試す",
+        redirecting: "プロフィールを開いています…",
+      };
+    }
+    if (locale === "fr") {
+      return {
+        pageTitle: "Paiement",
+        pageAria: "Confirmation de paiement",
+        checking: "Vérification du paiement…",
+        crediting: "Attribution des crédits…",
+        needLogin: "Connectez-vous à Dreamly pour recevoir vos crédits.",
+        captureFailed: () => "Impossible d’attribuer les crédits. Veuillez réessayer.",
+        success: (credits: unknown) => `✅ Terminé ! ${credits ?? "?"} crédits ajoutés.`,
+        missingOrderId: "Identifiant de commande introuvable dans l’URL (PayPal n’a pas transmis la référence de commande).",
+        afterLoginHint: "Après la connexion, rechargez cette page — nous réessaierons l’attribution avec votre numéro de commande.",
+        signIn: "Se connecter",
+        retry: "Réessayer",
+        redirecting: "Redirection vers votre profil…",
+      };
+    }
+    return {
+      pageTitle: "Оплата",
+      pageAria: "Оплата",
+      checking: "Проверяем платёж…",
+      crediting: "Начисляем кредиты…",
+      needLogin: "Войди в аккаунт в Dreamly, чтобы начислить кредиты.",
+      captureFailed: (error?: unknown) => `Ошибка начисления: ${error ?? "capture failed"}`,
+      success: (credits: unknown) => `✅ Готово! Начислено: ${credits ?? "?"} кредитов.`,
+      missingOrderId: "Не найден token/orderId в URL (PayPal не передал идентификатор заказа).",
+      afterLoginHint: "После входа обнови эту страницу — мы повторим начисление по orderId.",
+      signIn: "Войти",
+      retry: "Повторить",
+      redirecting: "Перенаправляем в профиль…",
+    };
+  }, [locale]);
+
   const [status, setStatus] = useState<Status>("idle");
-  const [msg, setMsg] = useState((japanese ? "支払いを確認しています…" : "Проверяем платёж…"));
+  const [msg, setMsg] = useState(copy.checking);
   const [details, setDetails] = useState<string | null>(null);
   const [orderId, setOrderId] = useState<string>("");
 
@@ -32,13 +80,13 @@ export default function PaymentSuccessPage() {
 
   async function runCapture(oid: string) {
     setStatus("verifying");
-    setMsg((japanese ? "クレジットを追加しています…" : "Начисляем кредиты…"));
+    setMsg(copy.crediting);
     setDetails(null);
 
     const user = auth.currentUser;
     if (!user) {
       setStatus("need_login");
-      setMsg((japanese ? "クレジットを追加するにはDreamlyにログインしてください。" : "Войди в аккаунт в Dreamly, чтобы начислить кредиты."));
+      setMsg(copy.needLogin);
       return;
     }
 
@@ -54,14 +102,14 @@ export default function PaymentSuccessPage() {
 
     if (!r.ok) {
       setStatus("error");
-      setMsg(japanese ? "クレジットを追加できませんでした。もう一度お試しください。" : `Ошибка начисления: ${j?.error ?? "capture failed"}`);
+      setMsg(copy.captureFailed(j?.error));
       // полезно видеть что пришло
       if (j) setDetails(JSON.stringify(j, null, 2));
       return;
     }
 
     setStatus("success");
-    setMsg(japanese ? `✅ ${j.creditsAdded ?? "?"}クレジットを追加しました。` : `✅ Готово! Начислено: ${j.creditsAdded ?? "?"} кредитов.`);
+    setMsg(copy.success(j.creditsAdded));
     setDetails(
       JSON.stringify(
         {
@@ -89,7 +137,7 @@ export default function PaymentSuccessPage() {
 
     if (!oid) {
       setStatus("error");
-      setMsg((japanese ? "PayPalから注文番号を受け取れませんでした。" : "Не найден token/orderId в URL (PayPal не передал идентификатор заказа)."));
+      setMsg(copy.missingOrderId);
       return;
     }
 
@@ -98,29 +146,32 @@ export default function PaymentSuccessPage() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-[var(--bg)] text-[var(--text)] px-6 py-10">
+    <main aria-label={copy.pageAria} className="min-h-screen bg-[var(--bg)] text-[var(--text)] px-6 py-10">
       <div className="max-w-2xl mx-auto">
-        <h1 className="text-2xl font-semibold">{(japanese ? "お支払い" : "Оплата")}</h1>
-        <p className="mt-3 text-[var(--muted)]">{msg}</p>
+        <h1 className="text-2xl font-semibold">{copy.pageTitle}</h1>
+        <p role={status === "error" ? "alert" : "status"} className="mt-3 text-[var(--muted)]">{msg}</p>
 
         {status === "need_login" ? (
           <div className="mt-6 rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5">
             <div className="text-sm text-[var(--muted)]">
-              {(japanese ? "ログイン後にこのページを再読み込みすると、注文番号を使ってもう一度確認できます。" : "После входа обнови эту страницу — мы повторим начисление по orderId.")}</div>
+              {copy.afterLoginHint}</div>
 
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
                 href={`${localePath("/signin", locale)}?next=${encodeURIComponent(localePath(`/payment-success?orderId=${orderId}`, locale))}`}
+                aria-label={copy.signIn}
                 className="h-11 px-5 rounded-full font-semibold border border-[var(--border)] bg-[var(--card)] hover:opacity-90 transition no-underline inline-flex items-center"
               >
-                {(japanese ? "ログイン" : "Войти")}</Link>
+                {copy.signIn}</Link>
 
               {orderId ? (
                 <button
+                  type="button"
                   onClick={() => runCapture(orderId)}
+                  aria-label={copy.retry}
                   className="h-11 px-5 rounded-full font-semibold border border-[var(--border)] bg-[var(--card)] hover:opacity-90 transition"
                 >
-                  {(japanese ? "もう一度試す" : "Повторить")}</button>
+                  {copy.retry}</button>
               ) : null}
             </div>
           </div>
@@ -129,10 +180,12 @@ export default function PaymentSuccessPage() {
         {canRetry && orderId ? (
           <div className="mt-6">
             <button
+              type="button"
               onClick={() => runCapture(orderId)}
+              aria-label={copy.retry}
               className="h-11 px-5 rounded-full font-semibold border border-[var(--border)] bg-[var(--card)] hover:opacity-90 transition"
             >
-              {(japanese ? "もう一度試す" : "Повторить")}</button>
+              {copy.retry}</button>
           </div>
         ) : null}
 
@@ -143,8 +196,8 @@ export default function PaymentSuccessPage() {
         ) : null}
 
         {status === "success" ? (
-          <div className="mt-6 text-sm text-[var(--muted)]">
-            {(japanese ? "プロフィールを開いています…" : "Перенаправляем в профиль…")}</div>
+          <div role="status" className="mt-6 text-sm text-[var(--muted)]">
+            {copy.redirecting}</div>
         ) : null}
       </div>
     </main>

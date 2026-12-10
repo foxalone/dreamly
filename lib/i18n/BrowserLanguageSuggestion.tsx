@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Globe2, X } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
-import { isJaPilotPath } from "@/lib/jaPilotPaths";
 import { AD_UNLOCK_PATH } from "@/lib/adUnlock";
 import { LOCALE_META } from "./config";
 import { browserLocale, suggestedLanguagePath } from "./browser-language";
@@ -30,7 +29,7 @@ export default function BrowserLanguageSuggestion() {
   const suggestedPath = suggestedLanguagePath(pathname, preferred);
   const suggestionKey = `${pathname}:${preferred}`;
 
-  if ((pathname.startsWith("/ja/dreams") && isJaPilotPath(pathname)) || pathname === AD_UNLOCK_PATH || !preferred || !suggestedPath || dismissed === suggestionKey ||
+  if (pathname === AD_UNLOCK_PATH || !preferred || !suggestedPath || dismissed === suggestionKey ||
       (typeof document !== "undefined" && document.querySelector("[data-not-found]"))) return null;
 
   const m = browserLanguageMessages[preferred];

@@ -17,6 +17,7 @@ import { Check, Keyboard, LoaderCircle, MapPin, Mic, MoonStar, Share2, Trash2 } 
 import { useRouter } from "next/navigation";
 import { hasJapaneseKana } from "@/lib/i18n/jaLanguage";
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
+import type { Locale } from "@/lib/i18n/config";
 import { dreamAnalysisErrorMessage } from "@/lib/i18n/dreamAnalysisErrors";
 import { localePath } from "@/lib/i18n/path";
 
@@ -187,18 +188,318 @@ function guessLang(text: string): "ru" | "en" | "he" | "unknown" {
   if (hasLat && !hasHe && !hasCy) return "en";
   return "unknown";
 }
-function detectRecLangFromText(t: string): "ru-RU" | "en-US" | "he-IL" | "ja-JP" | null {
+type RecLang = "ru-RU" | "en-US" | "he-IL" | "ja-JP" | "fr-FR" | "es-ES" | "ar-SA" | "pt-BR" | "de-DE";
+
+const LOCALE_TO_REC_LANG: Record<Locale, RecLang> = {
+  en: "en-US",
+  fr: "fr-FR",
+  ja: "ja-JP",
+  es: "es-ES",
+  ar: "ar-SA",
+  pt: "pt-BR",
+  de: "de-DE",
+  ru: "ru-RU",
+};
+
+const VALID_REC_LANGS = new Set<string>(Object.values(LOCALE_TO_REC_LANG).concat("he-IL"));
+
+function detectRecLangFromText(t: string, latinFallback: RecLang = "en-US"): RecLang | null {
   if (hasJapaneseKana(t ?? "")) return "ja-JP";
   const s = t ?? "";
   const hasHe = /[\u0590-\u05FF]/.test(s);
+  const hasAr = /[\u0600-\u06FF]/.test(s);
   const hasCy = /[\u0400-\u04FF]/.test(s);
-  const hasLat = /[A-Za-z]/.test(s);
+  const hasLat = /[A-Za-zÀ-ÖØ-öø-ÿ]/.test(s);
 
   if (hasHe && !hasCy && !hasLat) return "he-IL";
+  if (hasAr && !hasCy && !hasLat) return "ar-SA";
   if (hasCy && !hasHe) return "ru-RU";
-  if (hasLat && !hasHe && !hasCy) return "en-US";
+  if (hasLat && !hasHe && !hasCy && !hasAr) return latinFallback;
   return null;
 }
+
+type DreamsUiCopy = {
+  recUnsupported: string;
+  recError: string;
+  recStartFailed: string;
+  iphoneDictationTip: string;
+  loadDreamsFailed: string;
+  loadStoriesFailed: string;
+  noRootsFound: string;
+  extractRootsFailed: string;
+  signInRequired: string;
+  analyzeApiFailed: string;
+  emptyAnalysis: string;
+  analyzeDreamFailed: string;
+  close: string;
+  cancel: string;
+  dreamPrefix: string;
+  storyPrefix: string;
+  newDream: string;
+  newStory: string;
+  quickSymbolTitle: string;
+  quickSymbol: string;
+  recorded: string;
+  storyPlaceholder: string;
+  dreamPlaceholder: string;
+  listening: string;
+  recNotSupportedBtn: string;
+  pause: string;
+  stop: string;
+  resume: string;
+  start: string;
+};
+
+const DREAMS_UI_COPY: Record<Locale, DreamsUiCopy> = {
+  en: {
+    recUnsupported: "Speech recognition is not supported on this device/browser.",
+    recError: "Speech recognition error",
+    recStartFailed: "Failed to start recording",
+    iphoneDictationTip: "Tip: on iPhone use the 🎤 button on the keyboard for dictation.",
+    loadDreamsFailed: "Failed to load dreams.",
+    loadStoriesFailed: "Failed to load stories.",
+    noRootsFound: "No roots found. Try writing a bit more details.",
+    extractRootsFailed: "Failed to extract roots.",
+    signInRequired: "Sign in required.",
+    analyzeApiFailed: "Analyze API failed",
+    emptyAnalysis: "Empty analysis from AI",
+    analyzeDreamFailed: "Failed to analyze dream.",
+    close: "Close",
+    cancel: "Cancel",
+    dreamPrefix: "Dream",
+    storyPrefix: "Story",
+    newDream: "New Dream",
+    newStory: "New Story",
+    quickSymbolTitle: "From Quick symbol",
+    quickSymbol: "Quick symbol",
+    recorded: "Recorded",
+    storyPlaceholder: "Record or type your story. Save it to generate roots and icons.",
+    dreamPlaceholder: "Record or type your dream. Save it, then analyze it with AI.",
+    listening: "Listening…",
+    recNotSupportedBtn: "🎙 Record (not supported)",
+    pause: "⏸ Pause",
+    stop: "⏹ Stop",
+    resume: "▶ Resume",
+    start: "🎙 Start",
+  },
+  fr: {
+    recUnsupported: "La reconnaissance vocale n’est pas prise en charge sur cet appareil ou ce navigateur.",
+    recError: "Erreur de reconnaissance vocale",
+    recStartFailed: "Impossible de démarrer l’enregistrement",
+    iphoneDictationTip: "Astuce : sur iPhone, utilisez le bouton 🎤 du clavier pour la dictée vocale.",
+    loadDreamsFailed: "Impossible de charger vos rêves.",
+    loadStoriesFailed: "Impossible de charger vos histoires.",
+    noRootsFound: "Aucun symbole trouvé. Essayez d’ajouter un peu plus de détails.",
+    extractRootsFailed: "Impossible d’extraire les symboles.",
+    signInRequired: "Connexion requise.",
+    analyzeApiFailed: "L’analyse a échoué.",
+    emptyAnalysis: "Aucune interprétation reçue. Veuillez réessayer.",
+    analyzeDreamFailed: "Impossible d’analyser le rêve.",
+    close: "Fermer",
+    cancel: "Annuler",
+    dreamPrefix: "Rêve",
+    storyPrefix: "Histoire",
+    newDream: "Nouveau rêve",
+    newStory: "Nouvelle histoire",
+    quickSymbolTitle: "Depuis la recherche rapide",
+    quickSymbol: "Symbole rapide",
+    recorded: "Dicté",
+    storyPlaceholder: "Dictez ou écrivez votre histoire. Enregistrez-la pour générer les symboles et icônes.",
+    dreamPlaceholder: "Dictez ou écrivez votre rêve. Enregistrez-le puis analysez-le avec l’IA.",
+    listening: "Écoute en cours…",
+    recNotSupportedBtn: "🎙 Dictée (non prise en charge)",
+    pause: "⏸ Pause",
+    stop: "⏹ Arrêter",
+    resume: "▶ Reprendre",
+    start: "🎙 Démarrer",
+  },
+  ja: {
+    recUnsupported: "この端末またはブラウザは音声入力に対応していません。",
+    recError: "音声を聞き取れませんでした。",
+    recStartFailed: "音声入力を開始できませんでした。",
+    iphoneDictationTip: "iPhoneで音声入力するには、キーボードのマイクボタンを押してください。",
+    loadDreamsFailed: "夢を読み込めませんでした。",
+    loadStoriesFailed: "ストーリーを読み込めませんでした。",
+    noRootsFound: "モチーフが見つかりませんでした。場面をもう少し詳しく書いてみてください。",
+    extractRootsFailed: "モチーフを見つけられませんでした。",
+    signInRequired: "ログインが必要です。",
+    analyzeApiFailed: "夢を読み解けませんでした。",
+    emptyAnalysis: "読み解きが届きませんでした。もう一度お試しください。",
+    analyzeDreamFailed: "夢を読み解けませんでした。",
+    close: "閉じる",
+    cancel: "キャンセル",
+    dreamPrefix: "夢",
+    storyPrefix: "ストーリー",
+    newDream: "夢を記録",
+    newStory: "新しいストーリー",
+    quickSymbolTitle: "モチーフ検索から",
+    quickSymbol: "モチーフ検索",
+    recorded: "音声入力",
+    storyPlaceholder: "音声か文字でストーリーを書きましょう。保存すると、その内容に合ったモチーフと絵文字が付きます。",
+    dreamPlaceholder: "音声か文字で夢を記録しましょう。保存した夢はAIで読み解けます。",
+    listening: "聞き取っています…",
+    recNotSupportedBtn: "🎙 音声入力に対応していません",
+    pause: "⏸ 一時停止",
+    stop: "⏹ 終了",
+    resume: "▶ 再開",
+    start: "🎙 音声入力を開始",
+  },
+  es: {
+    recUnsupported: "El reconocimiento de voz no es compatible con este dispositivo o navegador.",
+    recError: "Error de reconocimiento de voz",
+    recStartFailed: "No se pudo iniciar la grabación",
+    iphoneDictationTip: "Consejo: en iPhone usa el botón 🎤 del teclado para dictar.",
+    loadDreamsFailed: "No se pudieron cargar los sueños.",
+    loadStoriesFailed: "No se pudieron cargar las historias.",
+    noRootsFound: "No se encontraron símbolos. Intenta escribir un poco más de detalle.",
+    extractRootsFailed: "No se pudieron extraer los símbolos.",
+    signInRequired: "Es necesario iniciar sesión.",
+    analyzeApiFailed: "Error al analizar el sueño.",
+    emptyAnalysis: "No se recibió interpretación. Inténtalo de nuevo.",
+    analyzeDreamFailed: "No se pudo analizar el sueño.",
+    close: "Cerrar",
+    cancel: "Cancelar",
+    dreamPrefix: "Sueño",
+    storyPrefix: "Historia",
+    newDream: "Nuevo sueño",
+    newStory: "Nueva historia",
+    quickSymbolTitle: "Desde símbolo rápido",
+    quickSymbol: "Símbolo rápido",
+    recorded: "Grabado",
+    storyPlaceholder: "Graba o escribe tu historia. Guárdala para generar símbolos e iconos.",
+    dreamPlaceholder: "Graba o escribe tu sueño. Guárdalo y analízalo con IA.",
+    listening: "Escuchando…",
+    recNotSupportedBtn: "🎙 Grabar (no compatible)",
+    pause: "⏸ Pausa",
+    stop: "⏹ Detener",
+    resume: "▶ Reanudar",
+    start: "🎙 Iniciar",
+  },
+  ar: {
+    recUnsupported: "التعرف على الصوت غير مدعوم على هذا الجهاز أو المتصفح.",
+    recError: "خطأ في التعرف على الصوت",
+    recStartFailed: "تعذّر بدء التسجيل",
+    iphoneDictationTip: "نصيحة: على iPhone استخدم زر 🎤 في لوحة المفاتيح للإملاء الصوتي.",
+    loadDreamsFailed: "تعذّر تحميل الأحلام.",
+    loadStoriesFailed: "تعذّر تحميل القصص.",
+    noRootsFound: "لم يتم العثور على رموز. جرّب كتابة تفاصيل أكثر قليلًا.",
+    extractRootsFailed: "تعذّر استخراج الرموز.",
+    signInRequired: "يلزم تسجيل الدخول.",
+    analyzeApiFailed: "تعذّر تحليل الحلم.",
+    emptyAnalysis: "لم يصل تفسير. حاول مجددًا.",
+    analyzeDreamFailed: "تعذّر تحليل الحلم.",
+    close: "إغلاق",
+    cancel: "إلغاء",
+    dreamPrefix: "حلم",
+    storyPrefix: "قصة",
+    newDream: "حلم جديد",
+    newStory: "قصة جديدة",
+    quickSymbolTitle: "من الرمز السريع",
+    quickSymbol: "رمز سريع",
+    recorded: "مسجّل صوتيًا",
+    storyPlaceholder: "سجّل قصتك أو اكتبها. احفظها لإنشاء الرموز والأيقونات.",
+    dreamPlaceholder: "سجّل حلمك أو اكتبه. احفظه ثم حلّله بالذكاء الاصطناعي.",
+    listening: "جارٍ الاستماع…",
+    recNotSupportedBtn: "🎙 تسجيل (غير مدعوم)",
+    pause: "⏸ إيقاف مؤقت",
+    stop: "⏹ إيقاف",
+    resume: "▶ متابعة",
+    start: "🎙 بدء",
+  },
+  pt: {
+    recUnsupported: "O reconhecimento de voz não é compatível com este dispositivo ou navegador.",
+    recError: "Erro no reconhecimento de voz",
+    recStartFailed: "Não foi possível iniciar a gravação",
+    iphoneDictationTip: "Dica: no iPhone, use o botão 🎤 no teclado para ditar.",
+    loadDreamsFailed: "Não foi possível carregar os sonhos.",
+    loadStoriesFailed: "Não foi possível carregar as histórias.",
+    noRootsFound: "Nenhum símbolo encontrado. Tente escrever um pouco mais de detalhes.",
+    extractRootsFailed: "Não foi possível extrair os símbolos.",
+    signInRequired: "É necessário fazer login.",
+    analyzeApiFailed: "Falha ao analisar o sonho.",
+    emptyAnalysis: "Nenhuma interpretação recebida. Tente novamente.",
+    analyzeDreamFailed: "Não foi possível analisar o sonho.",
+    close: "Fechar",
+    cancel: "Cancelar",
+    dreamPrefix: "Sonho",
+    storyPrefix: "História",
+    newDream: "Novo sonho",
+    newStory: "Nova história",
+    quickSymbolTitle: "Do símbolo rápido",
+    quickSymbol: "Símbolo rápido",
+    recorded: "Gravado",
+    storyPlaceholder: "Grave ou escreva sua história. Salve para gerar símbolos e ícones.",
+    dreamPlaceholder: "Grave ou escreva seu sonho. Salve e analise com IA.",
+    listening: "Ouvindo…",
+    recNotSupportedBtn: "🎙 Gravar (não suportado)",
+    pause: "⏸ Pausar",
+    stop: "⏹ Parar",
+    resume: "▶ Retomar",
+    start: "🎙 Iniciar",
+  },
+  de: {
+    recUnsupported: "Spracherkennung wird auf diesem Gerät oder Browser nicht unterstützt.",
+    recError: "Fehler bei der Spracherkennung",
+    recStartFailed: "Aufnahme konnte nicht gestartet werden",
+    iphoneDictationTip: "Tipp: Nutze auf dem iPhone die 🎤-Taste auf der Tastatur zum Diktieren.",
+    loadDreamsFailed: "Träume konnten nicht geladen werden.",
+    loadStoriesFailed: "Geschichten konnten nicht geladen werden.",
+    noRootsFound: "Keine Symbole gefunden. Schreib gern etwas mehr Details.",
+    extractRootsFailed: "Symbole konnten nicht erkannt werden.",
+    signInRequired: "Anmeldung erforderlich.",
+    analyzeApiFailed: "Traumdeutung fehlgeschlagen.",
+    emptyAnalysis: "Keine Deutung erhalten. Bitte versuche es erneut.",
+    analyzeDreamFailed: "Traum konnte nicht gedeutet werden.",
+    close: "Schließen",
+    cancel: "Abbrechen",
+    dreamPrefix: "Traum",
+    storyPrefix: "Geschichte",
+    newDream: "Neuer Traum",
+    newStory: "Neue Geschichte",
+    quickSymbolTitle: "Aus der Schnellsuche",
+    quickSymbol: "Schnellsymbol",
+    recorded: "Gesprochen",
+    storyPlaceholder: "Sprich oder schreibe deine Geschichte. Speichere sie für Symbole und Icons.",
+    dreamPlaceholder: "Sprich oder schreibe deinen Traum. Speichere ihn und deute ihn mit KI.",
+    listening: "Hört zu…",
+    recNotSupportedBtn: "🎙 Aufnahme (nicht unterstützt)",
+    pause: "⏸ Pause",
+    stop: "⏹ Stopp",
+    resume: "▶ Weiter",
+    start: "🎙 Start",
+  },
+  ru: {
+    recUnsupported: "Голосовой ввод не поддерживается на этом устройстве или в этом браузере.",
+    recError: "Ошибка распознавания речи",
+    recStartFailed: "Не удалось начать запись",
+    iphoneDictationTip: "Совет: на iPhone используйте кнопку 🎤 на клавиатуре для диктовки.",
+    loadDreamsFailed: "Не удалось загрузить сны.",
+    loadStoriesFailed: "Не удалось загрузить истории.",
+    noRootsFound: "Символы не найдены. Попробуйте описать сон чуть подробнее.",
+    extractRootsFailed: "Не удалось выделить символы.",
+    signInRequired: "Требуется вход в аккаунт.",
+    analyzeApiFailed: "Ошибка анализа сна.",
+    emptyAnalysis: "Пустой ответ от ИИ. Попробуйте ещё раз.",
+    analyzeDreamFailed: "Не удалось проанализировать сон.",
+    close: "Закрыть",
+    cancel: "Отмена",
+    dreamPrefix: "Сон",
+    storyPrefix: "История",
+    newDream: "Новый сон",
+    newStory: "Новая история",
+    quickSymbolTitle: "Из быстрого поиска",
+    quickSymbol: "Быстрый символ",
+    recorded: "Голосовой",
+    storyPlaceholder: "Продиктуйте или напишите историю. Сохраните, чтобы подобрать символы и иконки.",
+    dreamPlaceholder: "Продиктуйте или напишите сон. Сохраните, а затем разберите с ИИ.",
+    listening: "Слушаю…",
+    recNotSupportedBtn: "🎙 Запись (не поддерживается)",
+    pause: "⏸ Пауза",
+    stop: "⏹ Стоп",
+    resume: "▶ Продолжить",
+    start: "🎙 Начать",
+  },
+};
 
 function textForIconPicker(text: string, lang?: string) {
   const t = (text ?? "").toLowerCase();
@@ -437,7 +738,8 @@ async function pickEmojiForOneRoot_AI(root: string, lang?: string): Promise<Drea
 export default function DreamsPage() {
   const router = useRouter();
   const locale = useLocale();
-  const japanese = locale === "ja";
+  const uiCopy = DREAMS_UI_COPY[locale] ?? DREAMS_UI_COPY.en;
+  const defaultRecLang = locale === "fr" || locale === "ja" ? LOCALE_TO_REC_LANG[locale] : "en-US";
   const t = useMessages();
   const [lens, setLens] = useDreamLens();
   const [open, setOpen] = useState(false);
@@ -500,7 +802,7 @@ export default function DreamsPage() {
   const finalRef = useRef<string>("");
   const shouldRestartRef = useRef<boolean>(false);
 
-  const [recLang, setRecLang] = useState<"ru-RU" | "en-US" | "he-IL" | "ja-JP">("en-US");
+  const [recLang, setRecLang] = useState<RecLang>(defaultRecLang);
   const isStartingFreshRef = useRef(true);
   const lastFinalChunkRef = useRef<string>("");
 
@@ -613,13 +915,13 @@ export default function DreamsPage() {
   useEffect(() => {
     if (typeof window === "undefined") return;
 
-    if (japanese) {
-      setRecLang("ja-JP");
+    if (locale === "fr" || locale === "ja") {
+      setRecLang(defaultRecLang);
       return;
     }
     const saved = localStorage.getItem("recLang");
-    if (saved === "ru-RU" || saved === "en-US" || saved === "he-IL") {
-      setRecLang(saved);
+    if (saved && VALID_REC_LANGS.has(saved)) {
+      setRecLang(saved as RecLang);
       return;
     }
 
@@ -627,8 +929,13 @@ export default function DreamsPage() {
     if (nav.startsWith("he")) setRecLang("he-IL");
     else if (nav.startsWith("ru")) setRecLang("ru-RU");
     else if (nav.startsWith("ja")) setRecLang("ja-JP");
+    else if (nav.startsWith("fr")) setRecLang("fr-FR");
+    else if (nav.startsWith("es")) setRecLang("es-ES");
+    else if (nav.startsWith("ar")) setRecLang("ar-SA");
+    else if (nav.startsWith("pt")) setRecLang("pt-BR");
+    else if (nav.startsWith("de")) setRecLang("de-DE");
     else setRecLang("en-US");
-  }, [japanese]);
+  }, [defaultRecLang, locale]);
 
   // persist recLang
   useEffect(() => {
@@ -669,7 +976,7 @@ export default function DreamsPage() {
 
     const Ctor = getSpeechRecognitionCtor();
     if (!Ctor) {
-      setRecErr((japanese ? "この端末またはブラウザは音声入力に対応していません。" : "Speech recognition is not supported on this device/browser."));
+      setRecErr(uiCopy.recUnsupported);
       setRecStatus("error");
       return;
     }
@@ -702,7 +1009,7 @@ export default function DreamsPage() {
     };
 
     rec.onerror = (e: any) => {
-      setRecErr(e?.error ? String(e.error) : (japanese ? "音声を聞き取れませんでした。" : "Speech recognition error"));
+      setRecErr(e?.error ? String(e.error) : uiCopy.recError);
       setRecStatus("error");
       setRecording(false);
       shouldRestartRef.current = false;
@@ -755,7 +1062,7 @@ export default function DreamsPage() {
     try {
       rec.start();
     } catch (e: any) {
-      setRecErr(e?.message ?? (japanese ? "音声入力を開始できませんでした。" : "Failed to start recording"));
+      setRecErr(e?.message ?? uiCopy.recStartFailed);
       setRecStatus("error");
       setRecording(false);
       shouldRestartRef.current = false;
@@ -835,12 +1142,12 @@ export default function DreamsPage() {
       },
       (err) => {
         console.error("dreams onSnapshot error:", err);
-        setError(err?.message ?? (japanese ? "夢を読み込めませんでした。" : "Failed to load dreams."));
+        setError(locale === "fr" || locale === "ja" ? uiCopy.loadDreamsFailed : err?.message ?? uiCopy.loadDreamsFailed);
       }
     );
 
     return () => unsub();
-  }, [uid]);
+  }, [uid, locale, uiCopy.loadDreamsFailed]);
 
   useEffect(() => {
     if (!uid) {
@@ -866,12 +1173,12 @@ export default function DreamsPage() {
       },
       (err) => {
         console.error("stories onSnapshot error:", err);
-        setError(err?.message ?? (japanese ? "ストーリーを読み込めませんでした。" : "Failed to load stories."));
+        setError(locale === "fr" || locale === "ja" ? uiCopy.loadStoriesFailed : err?.message ?? uiCopy.loadStoriesFailed);
       }
     );
 
     return () => unsub();
-  }, [uid]);
+  }, [uid, locale, uiCopy.loadStoriesFailed]);
 
   useEffect(() => {
     if (!uid) {
@@ -977,7 +1284,7 @@ export default function DreamsPage() {
       const rootsEnMajor = rootsEnArr.slice(0, counts.roots);
 
       if (!rootsMajor.length || !rootsEnMajor.length) {
-        throw new Error((japanese ? "モチーフが見つかりませんでした。場面をもう少し詳しく書いてみてください。" : "No roots found. Try writing a bit more details."));
+        throw new Error(uiCopy.noRootsFound);
       }
 
       const normalizedEn = normalizeForIconsEn(rootsEnMajor.join(" "));
@@ -1044,7 +1351,7 @@ export default function DreamsPage() {
         setError(e.message === "DAILY_LIMIT" ? dailyLimitCopy : subscriptionRequiredCopy);
         router.push(localePath("/app/upgrade", locale));
       } else {
-        setError(e?.message ?? (japanese ? "モチーフを見つけられませんでした。" : "Failed to extract roots."));
+        setError(e?.message ?? uiCopy.extractRootsFailed);
       }
     } finally {
       setRootsBusyId(null);
@@ -1378,13 +1685,13 @@ export default function DreamsPage() {
           return;
         }
         if (data2?.code === "AUTH_REQUIRED" || res.status === 401) {
-          throw new Error((japanese ? "ログインが必要です。" : "Sign in required."));
+          throw new Error(uiCopy.signInRequired);
         }
-        throw new Error(dreamAnalysisErrorMessage(data2?.code, locale) ?? data2?.error ?? (japanese ? "夢を読み解けませんでした。" : "Analyze API failed"));
+        throw new Error(dreamAnalysisErrorMessage(data2?.code, locale) ?? data2?.error ?? uiCopy.analyzeApiFailed);
       }
 
       const analysisText = String(data2?.analysis ?? "").trim();
-      if (!analysisText) throw new Error((japanese ? "読み解きが届きませんでした。もう一度お試しください。" : "Empty analysis from AI"));
+      if (!analysisText) throw new Error(uiCopy.emptyAnalysis);
 
       const nowMs = Date.now();
 
@@ -1464,7 +1771,7 @@ export default function DreamsPage() {
       if (e?.message === "DAILY_LIMIT") {
         setError(dailyLimitCopy);
       } else {
-        setError(e?.message ?? (japanese ? "夢を読み解けませんでした。" : "Failed to analyze dream."));
+        setError(e?.message ?? uiCopy.analyzeDreamFailed);
       }
     } finally {
       setAnalysisBusyId(null);
@@ -1757,7 +2064,7 @@ export default function DreamsPage() {
               type="button"
               onClick={() => setLevelUp(null)}
               className="text-[var(--muted)] hover:text-[var(--text)]"
-              aria-label={(japanese ? "閉じる" : "Close")}
+              aria-label={uiCopy.close}
             >
               ×
             </button>
@@ -1829,7 +2136,7 @@ export default function DreamsPage() {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="min-w-0">
                     <div className="flex items-center gap-3">
-                      <div className="text-base font-semibold">{(d.sourceType === "journal" ? t.app.tabJournal : japanese ? d.sourceType === "story" ? "ストーリー" : "夢" : getDisplayPrefix((d.sourceType ?? "dream") as ContentType))} #{itemNum}</div>
+                      <div className="text-base font-semibold">{(d.sourceType === "journal" ? t.app.tabJournal : d.sourceType === "story" ? uiCopy.storyPrefix : uiCopy.dreamPrefix)} #{itemNum}</div>
 
                       {isRootsBusy && !(hasRoots && hasVisuals) && (
                         <span className="text-xs text-[var(--muted)]">Generating…</span>
@@ -1938,7 +2245,7 @@ export default function DreamsPage() {
                       {d.source === "dreamer" ? (
                         <span
                           className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] px-2.5 py-1 text-xs text-[var(--muted)]"
-                          title={(japanese ? "モチーフ検索から" : "From Quick symbol")}
+                          title={uiCopy.quickSymbolTitle}
                         >
                           <MoonStar size={12} aria-hidden />
                           Quick
@@ -1962,16 +2269,16 @@ export default function DreamsPage() {
                         className="opacity-70 inline-flex items-center"
                         title={
                           d.source === "dreamer"
-                            ? (japanese ? "モチーフ検索" : "Quick symbol")
+                            ? uiCopy.quickSymbol
                             : d.source === "voice"
-                              ? (japanese ? "音声入力" : "Recorded")
+                              ? uiCopy.recorded
                               : "Typed"
                         }
                         aria-label={
                           d.source === "dreamer"
-                            ? (japanese ? "モチーフ検索" : "Quick symbol")
+                            ? uiCopy.quickSymbol
                             : d.source === "voice"
-                              ? (japanese ? "音声入力" : "Recorded")
+                              ? uiCopy.recorded
                               : "Typed"
                         }
                       >
@@ -2045,14 +2352,14 @@ export default function DreamsPage() {
 
             <div className="px-5 sm:px-6 pt-4 pb-5">
               <div className="flex items-center justify-between gap-3">
-                <h2 className="text-lg font-semibold">{japanese ? composerType === "story" ? "新しいストーリー" : "夢を記録" : `New ${getDisplayPrefix(composerType)}`}</h2>
+                <h2 className="text-lg font-semibold">{composerType === "story" ? uiCopy.newStory : uiCopy.newDream}</h2>
 
                 <button
                   onClick={close}
                   disabled={saving}
                   className={["dream-btn", "dream-btn--neutral", saving ? "opacity-60 cursor-not-allowed" : ""].join(" ")}
                 >
-                  {(japanese ? "閉じる" : "Close")}</button>
+                  {uiCopy.close}</button>
               </div>
 
               <div className="mt-4">
@@ -2065,14 +2372,14 @@ export default function DreamsPage() {
 
     setText(v);
 
-    const next = detectRecLangFromText(v);
+    const next = detectRecLangFromText(v, defaultRecLang);
     if (next) setRecLang(next);
   }}
   maxLength={MAX_DREAM_CHARS}
   placeholder={
     composerType === "story"
-      ? (japanese ? "音声か文字でストーリーを書きましょう。保存すると、その内容に合ったモチーフと絵文字が付きます。" : "Record or type your story. Save it to generate roots and icons.")
-      : (japanese ? "音声か文字で夢を記録しましょう。保存した夢はAIで読み解けます。" : "Record or type your dream. Save it, then analyze it with AI.")
+      ? uiCopy.storyPlaceholder
+      : uiCopy.dreamPlaceholder
   }
   rows={5}
   disabled={saving}
@@ -2091,7 +2398,7 @@ export default function DreamsPage() {
 
               {recInterim ? (
                 <div className="mt-2 text-xs text-[var(--muted)]">
-                  <span className="opacity-70">{(japanese ? "聞き取っています…" : "Listening…")}</span> <span className="italic">{recInterim}</span>
+                  <span className="opacity-70">{uiCopy.listening}</span> <span className="italic">{recInterim}</span>
                 </div>
               ) : null}
 
@@ -2104,24 +2411,24 @@ export default function DreamsPage() {
               <div className="mt-5 flex items-center justify-between gap-3 flex-wrap">
                 {!recSupported ? (
                   <button
-                    onClick={() => setRecErr((japanese ? "iPhoneで音声入力するには、キーボードのマイクボタンを押してください。" : "Tip: on iPhone use the 🎤 button on the keyboard for диктовка."))}
+                    onClick={() => setRecErr(uiCopy.iphoneDictationTip)}
                     className={["dream-btn", "dream-btn--neutral"].join(" ")}
                     type="button"
                   >
-                    {(japanese ? "🎙 音声入力に対応していません" : "🎙 Record (not supported)")}</button>
+                    {uiCopy.recNotSupportedBtn}</button>
                 ) : recStatus === "listening" ? (
                   <div className="flex gap-2 flex-wrap">
                     <button onClick={pauseRecording} className={["dream-btn", "dream-btn--neutral"].join(" ")} type="button">
-                      {(japanese ? "⏸ 一時停止" : "⏸ Pause")}</button>
+                      {uiCopy.pause}</button>
                     <button onClick={stopRecording} className={["dream-btn", "dream-btn--danger"].join(" ")} type="button">
-                      {(japanese ? "⏹ 終了" : "⏹ Stop")}</button>
+                      {uiCopy.stop}</button>
                   </div>
                 ) : recStatus === "paused" ? (
                   <div className="flex gap-2 flex-wrap">
                     <button onClick={resumeRecording} className={["dream-btn", "dream-btn--recording"].join(" ")} type="button">
-                      {(japanese ? "▶ 再開" : "▶ Resume")}</button>
+                      {uiCopy.resume}</button>
                     <button onClick={stopRecording} className={["dream-btn", "dream-btn--danger"].join(" ")} type="button">
-                      {(japanese ? "⏹ 終了" : "⏹ Stop")}</button>
+                      {uiCopy.stop}</button>
                   </div>
                 ) : (
                   <button
@@ -2133,7 +2440,7 @@ export default function DreamsPage() {
                     className={["dream-btn", "dream-btn--recording", saving ? "opacity-60 cursor-not-allowed" : ""].join(" ")}
                     type="button"
                   >
-                    {(japanese ? "🎙 音声入力を開始" : "🎙 Start")}</button>
+                    {uiCopy.start}</button>
                 )}
 
                 <div className="flex gap-2 flex-wrap justify-end">
@@ -2142,7 +2449,7 @@ export default function DreamsPage() {
                     disabled={saving}
                     className={["dream-btn", "dream-btn--neutral", saving ? "opacity-60 cursor-not-allowed" : ""].join(" ")}
                   >
-                    {(japanese ? "キャンセル" : "Cancel")}</button>
+                    {uiCopy.cancel}</button>
 
                   <button
                     onClick={() => void submitComposer()}

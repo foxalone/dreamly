@@ -147,7 +147,7 @@ export function listPublicPages(): PublicPage[] {
     localizedUrls(`/dreams/${entry.canonicalSlug}`).map((url) => ({
       url,
       lastModified: url.startsWith(`${SITE_ORIGIN}/ja/`)
-        ? getJapaneseDreamUpdatedAt(entry.canonicalSlug)
+        ? (getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? entry.updatedAt)
         : entry.updatedAt,
       changeFrequency: "monthly" as const,
       priority: entry.parentSlug ? 0.7 : 0.8,

@@ -1,5 +1,17 @@
 import { useLocale } from "@/lib/i18n/LocaleProvider";
+import type { Locale } from "@/lib/i18n/config";
 import { KeyboardEvent } from "react";
+
+const COMPOSER_COPY: Record<Locale, { toggleKeyboard: string; send: string }> = {
+  en: { toggleKeyboard: "Toggle icon keyboard", send: "Send" },
+  fr: { toggleKeyboard: "Afficher ou masquer le clavier d’icônes", send: "Envoyer" },
+  ja: { toggleKeyboard: "絵文字キーボードの表示を切り替える", send: "送信" },
+  es: { toggleKeyboard: "Mostrar u ocultar teclado de iconos", send: "Enviar" },
+  ar: { toggleKeyboard: "إظهار أو إخفاء لوحة الرموز", send: "إرسال" },
+  pt: { toggleKeyboard: "Alternar teclado de ícones", send: "Enviar" },
+  de: { toggleKeyboard: "Symbol-Tastatur umschalten", send: "Senden" },
+  ru: { toggleKeyboard: "Открыть или закрыть клавиатуру иконок", send: "Отправить" },
+};
 
 type IconComposerInputProps = {
   value: string;
@@ -14,7 +26,7 @@ export function IconComposerInput({
   onSend,
   sendDisabled,
 }: IconComposerInputProps) {
-  const japanese = useLocale() === "ja";
+  const copy = COMPOSER_COPY[useLocale()] ?? COMPOSER_COPY.en;
   function blockTyping(e: KeyboardEvent<HTMLTextAreaElement>) {
     const allowedNavigationKeys = [
       "ArrowLeft",
@@ -32,7 +44,7 @@ export function IconComposerInput({
       <button
         type="button"
         onClick={onToggleKeyboard}
-        aria-label={(japanese ? "絵文字キーボードの表示を切り替える" : "Toggle icon keyboard")}
+        aria-label={copy.toggleKeyboard}
         className="rounded-xl border px-3 py-2 text-sm transition active:scale-[0.98]"
         style={{
           borderColor: "var(--border)",
@@ -77,7 +89,7 @@ export function IconComposerInput({
               }
         }
       >
-        {(japanese ? "送信" : "Send")}</button>
+        {copy.send}</button>
     </div>
   );
 }

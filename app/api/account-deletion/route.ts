@@ -11,7 +11,13 @@ export function GET(req: Request) {
   const [title, instructions, retention, action] = accountDeletion[locale];
   const policy = localePath("/privacy", locale);
   const languages = LOCALES.map((lang) => `<a href="?lang=${lang}" lang="${lang}"${lang === locale ? ' aria-current="page"' : ""}>${languageNames[lang]}</a>`).join(" ");
-  const subject = encodeURIComponent("Dreamly account deletion request");
+  const subject = encodeURIComponent(
+    locale === "ja"
+      ? "Dreamlyアカウント削除の申請"
+      : locale === "fr"
+        ? "Demande de suppression de compte Dreamly"
+        : "Dreamly account deletion request",
+  );
   const html = `<!doctype html>
 <html lang="${locale}" dir="${locale === "ar" ? "rtl" : "ltr"}">
 <head>

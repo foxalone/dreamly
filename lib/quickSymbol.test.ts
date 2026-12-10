@@ -21,9 +21,18 @@ test("native symbols and English aliases use the free local dictionary and selec
 });
 
 test("Japanese quick answers use the published Japanese article for either spelling", () => {
-  for (const query of ["ねこ", "猫", "cat"]) {
+  const expectedFirstSentence = (getJapaneseDreamArticle("cat")?.summary.split("。")[0] ?? "") + "。";
+  for (const query of ["ねこ", "猫", "ネコ", "cat"]) {
     const match = findBestDreamMatch(query, "psychological", "ja");
     assert.equal(match?.slug, "cat");
-    assert.equal(match?.snippet, getJapaneseDreamArticle("cat")?.summary);
+    assert.equal(match?.shortMeaning, expectedFirstSentence);
+    assert.ok(match?.snippet && match.snippet.length > 20);
   }
+});
+
+test("Japanese quick answers prefer exact entries over related pilot articles", () => {
+  assert.equal(findBestDreamMatch("アリゲーター", undefined, "ja")?.slug, "alligator");
+  assert.equal(findBestDreamMatch("アリゲーターに襲われる", undefined, "ja")?.slug, "alligator-attack");
+  assert.equal(findBestDreamMatch("クモ", undefined, "ja")?.slug, "spider");
+  assert.notEqual(findBestDreamMatch("雲", undefined, "ja")?.slug, "spider");
 });

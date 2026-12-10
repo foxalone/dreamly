@@ -5,6 +5,7 @@ import { SEEDS_AR } from "./ar";
 import { SEEDS_PT } from "./pt";
 import { SEEDS_DE } from "./de";
 import { SEEDS_RU } from "./ru";
+import { SEEDS_JA } from "./ja";
 import { SEEDS_FR } from "./fr";
 
 const ALL: Record<Exclude<DictionaryLocale, "en">, Record<string, SeedL10n>> = {
@@ -13,10 +14,11 @@ const ALL: Record<Exclude<DictionaryLocale, "en">, Record<string, SeedL10n>> = {
   pt: SEEDS_PT,
   de: SEEDS_DE,
   ru: SEEDS_RU,
+  ja: SEEDS_JA,
   fr: SEEDS_FR,
 };
 
 export function getSeedL10n(locale: Locale, slug: string): SeedL10n | undefined {
-  if (locale === "en" || locale === "ja") return undefined;
+  if (locale === "en") return undefined;
   return ALL[locale][slug];
 }

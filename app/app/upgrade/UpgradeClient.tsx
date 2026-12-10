@@ -129,7 +129,7 @@ export default function UpgradeClient({ initialPkg }: { initialPkg: string | nul
         currency: "USD",
         intent: "subscription",
         vault: true,
-        ...(locale === "ja" ? { locale: "ja_JP" } : {}),
+        ...(locale === "ja" ? { locale: "ja_JP" } : locale === "fr" ? { locale: "fr_FR" } : {}),
       }) as const,
     [locale, paypalClientId]
   );
@@ -376,7 +376,15 @@ export default function UpgradeClient({ initialPkg }: { initialPkg: string | nul
                 subscriptionID,
                 orderID: data?.orderID ?? null,
               });
-              if (!subscriptionID) throw new Error("Missing subscriptionID from PayPal.");
+              if (!subscriptionID) {
+                throw new Error(
+                  locale === "ja"
+                    ? "PayPalからサブスクリプションIDを取得できませんでした。"
+                    : locale === "fr"
+                      ? "Identifiant d’abonnement PayPal manquant."
+                      : "Missing subscriptionID from PayPal."
+                );
+              }
               await activateSubscription(subscriptionID, planId);
             } catch (e: unknown) {
               setStatus("error");
@@ -392,7 +400,15 @@ export default function UpgradeClient({ initialPkg }: { initialPkg: string | nul
             console.error("[paypal] onError", { plan: planId, message, hasApproveUrl: !!approveUrl });
             setStatus("error");
             // Keep the more specific message set by createSubscription, if any.
-            setError((prev) => prev ?? "PayPal error. Please try again.");
+            setError(
+              (prev) =>
+                prev ??
+                (locale === "ja"
+                  ? "PayPalでエラーが発生しました。もう一度お試しください。"
+                  : locale === "fr"
+                    ? "Erreur PayPal. Veuillez réessayer."
+                    : "PayPal error. Please try again.")
+            );
           }}
         />
         {status === "error" && approveUrl && selected === planId ? (

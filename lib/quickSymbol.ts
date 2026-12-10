@@ -9,7 +9,6 @@ import {
 } from "@/lib/searchMatching";
 import type { DictionaryLocale, Locale } from "@/lib/i18n/config";
 import { getLocalizedEntries, getLocalizedEntry } from "@/lib/i18n/localize-dictionary";
-import { getJapaneseDreamArticle } from "@/lib/jaDreamArticles";
 import { searchJapaneseDreams } from "@/lib/jaDreamCatalog";
 
 export { countWords, QUICK_SYMBOL_MAX_WORDS };
@@ -55,28 +54,17 @@ function bestEntry(q: string, locale: DictionaryLocale) {
 export function findBestDreamMatch(query: string, lens?: DreamLens, locale: Locale = "en"): QuickSymbolMatch | null {
   const q = normalizeMatchText(query);
   if (!q) return null;
-  const dictLocale = locale === "ja" ? "en" : locale;
-  let best: { slug: string; score: number } | null = null;
-  if (locale === "ja" && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(query) && q !== "夢") {
+  let best = bestEntry(q, locale);
+  if (!best && locale === "ja" && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(query) && q !== "夢") {
     const slug = searchJapaneseDreams(query)[0];
-    if (slug) best = { slug, score: 4 };
+    if (slug) best = { slug, score: 2 };
   }
-  best ??= bestEntry(q, dictLocale);
-  if (dictLocale !== "en" && (!best || best.score < 4)) {
+  if (locale !== "en" && (!best || best.score < 4)) {
     const english = bestEntry(q, "en");
     if (english && (!best || english.score > best.score)) best = english;
   }
   if (!best) return null;
-  if (locale === "ja") {
-    const article = getJapaneseDreamArticle(best.slug);
-    if (article) {
-      return {
-        slug: article.slug, title: article.name, icon: article.icon,
-        shortMeaning: article.summary, snippet: article.summary, score: best.score,
-      };
-    }
-  }
-  const entry = getLocalizedEntry(best.slug, dictLocale);
+  const entry = getLocalizedEntry(best.slug, locale);
   if (!entry) return null;
 
   return {

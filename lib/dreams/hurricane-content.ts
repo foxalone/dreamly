@@ -141,4 +141,20 @@ export const HURRICANE_CONTENT: Record<DictionaryLocale, Article> = {
     [["Un ouragan approche", "L’attente et la préparation comptent parfois davantage que des dégâts qui n’arrivent jamais."], ["S’abriter avec sa famille", "Le rêve peut mettre au premier plan la sécurité partagée, la responsabilité ou une proximité tendue."], ["Une maison résiste à l’ouragan", "Observez la solidité et les appuis qui ont tenu, même si la scène était effrayante."], ["Sortir après la tempête", "L’après-coup peut tourner autour du deuil, du soulagement, de la reconstruction ou d’une vue plus claire de l’essentiel."]],
     [["Rêver d’un ouragan annonce-t-il une catastrophe ?", "Non. Un rêve ne prévoit ni la météo ni des événements personnels. Tenez compte du stress récent, des souvenirs et des détails de la scène."], ["Et si j’ai survécu à l’ouragan ?", "Survivre peut souligner la résilience, le soulagement ou le désir de savoir que vous pouvez traverser une période agitée."], ["Un ouragan et une tornade ont-ils le même sens en rêve ?", "Ils partagent le thème de la perte de maîtrise, mais un ouragan couvre souvent une vaste zone dans la durée tandis qu’une tornade est un entonnoir plus étroit et soudain. Gardez l’image que vous avez réellement vue."]],
   ),
+  ja: article(
+    "ハリケーンの夢の意味：避難・変化・嵐のあとに残るもの",
+    "ハリケーンの夢を見た意味とは？迫る強風、避難先、家の被害、嵐のあとの静けさを心理学・スピリチュアル・イスラム・聖書の視点で解説します。",
+    [
+      "ハリケーンは一角だけでなく風景全体を一変させます。夢の中でその広がりが印象に残るとき、家庭・仕事・人間関係・今後の予定など、暮らしのいくつもの面が同時にプレッシャーを受けている感覚を映していることがあります。大切なのは被害の大きさだけでなく、前触れがあったか、避難できたか、誰かを守ろうとしたか、嵐が来る前に目が覚めたかという流れです。",
+      "ハリケーンは広範囲に長く続く暴風雨です。細い渦が中心だったなら[竜巻](/dreams/tornado)、風よりも押し寄せる水が目立ったなら[津波](/dreams/tsunami)もあわせてご覧ください。雷や通り過ぎる悪天候全般は[嵐](/dreams/storm)で詳しく扱っています。実際に見た光景に最も近いシンボルを保つことで、無理な当てはめを避けられます。",
+      "近づいてくるハリケーンは、実際の被害よりも「待つ緊張」を表すことがあります。発表や引っ越し、話し合い、家族の決断を控えた落ち着かない時間と重なりやすい場面です。丈夫な家の中で守られているなら今ある支えに目を向けるきっかけになり、屋根が傷む場面は頼りにしている居場所や人への不安を映すことがあります。天気予報や損失の予言ではありません。",
+      "心理学的には、漠然としたストレスに始まりと終わりのある形を与える夢として捉えられます。避難の準備をしたり大切な人を守ろうとしたりする場面は、心の予行演習でもあります。実際に台風やハリケーンを経験した記憶や最近の災害ニュースがそのまま影響していることも多いため、パニック・責任感・悲しみ・安堵のうち最も強かった感情を確かめてみてください。",
+      "スピリチュアルな視点では、思い通りにならない状況の中で「何が心の避難所になっているか」を問いかけるイメージです。それは仲間、祈り、休息、具体的な備えかもしれません。嵐を生き延びる場面は再生の感覚をもたらしますが、現実の課題がすぐ終わると約束するものではありません。未来の断定ではなく、今日の落ち着きとケアに目を向けてみてください。",
+      "イスラム教の視点では、怖い夢を見たからといって将来の災難や家族への罰が確定するわけではありません。風や嵐は宗教的な言葉の中で力や試練を連想させることもありますが、個人の夢に固定の意味があるわけではありません。不安が残るときは神に守りを求め、現実の安全対策は夢ではなく確かな情報と助言に基づいて判断してください。",
+      "聖書的な視点では、イエスが嵐を静める場面（マルコ4:35–41）が恐れと信頼を、岩の上に建てた家のたとえ（マタイ7:24–27）が揺るがない土台を思い起こさせます。ただし、夢のハリケーンをそのまま神の警告とみなす規則ではありません。助けが必要な場所や、強めたい土台、同じ嵐の中にいる誰かへの思いやりに目を向けるきっかけとして受け止められます。",
+      "Dreamlyには、嵐までの距離、避難先の状態、守ろうとした相手、風が止んだあとの光景を記録してみてください。実際の気象警報のあとに見た夢なら、まず現実の安心感を優先してください。時間を置いて記録を見返すと、プレッシャーが強まっているのか、和らいできているのかが見えてきます。",
+    ],
+    [["ハリケーンが近づいてくる", "起きていない被害よりも、待つ緊張や備えへの意識が中心にある場面です。"], ["家族と一緒に避難する", "共有する安心感や責任感、あるいは近さゆえの緊張が浮かび上がりやすい夢です。"], ["家がハリケーンに耐える", "怖い場面であっても、持ちこたえた土台や支えてくれた存在の強さに注目できます。"], ["嵐のあとに外へ出る", "喪失感、安堵、立て直し、本当に大切なものが見えてくる感覚を映すことがあります。"]],
+    [["ハリケーンの夢は災害の予兆ですか？", "いいえ。夢が天気や個人的な出来事を予言することはありません。最近のストレスや記憶、夢の細部から整理してみてください。"], ["ハリケーンを生き延びた夢の意味は？", "回復力や安堵、大きな変化を乗り越えられるという手応えを求める気持ちを表すことがあります。"], ["ハリケーンと竜巻の夢は同じ意味ですか？", "コントロールを失う感覚は似ていますが、ハリケーンは広範囲に長く続くのに対し、竜巻は狭く急激な渦です。実際に見た場面を大切にしてください。"]],
+  ),
 };

@@ -2,6 +2,7 @@
 
 import { localePath } from "@/lib/i18n/path";
 import { useLocale } from "@/lib/i18n/LocaleProvider";
+import type { Locale } from "@/lib/i18n/config";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { onAuthStateChanged, type User } from "firebase/auth";
 import { auth } from "@/lib/firebase";
@@ -40,9 +41,122 @@ function cls(...classes: Array<string | false | undefined>) {
   return classes.filter(Boolean).join(" ");
 }
 
+const CHAT_COPY: Record<
+  Locale,
+  {
+    title: string;
+    searchPlaceholder: string;
+    addFriend: string;
+    noChats: string;
+    supportHint: string;
+    typing: string;
+    noMessages: string;
+    back: string;
+    noChatSelected: string;
+    pickChatHint: string;
+  }
+> = {
+  en: {
+    title: "Chat",
+    searchPlaceholder: "Search chats",
+    addFriend: "Add friend",
+    noChats: "No chats yet",
+    supportHint: "Message Dreamly for feedback, bugs, or questions.",
+    typing: "typing…",
+    noMessages: "No messages yet",
+    back: "← Back",
+    noChatSelected: "No chat selected",
+    pickChatHint: "Pick a chat from the left to start messaging.",
+  },
+  fr: {
+    title: "Chat",
+    searchPlaceholder: "Rechercher une discussion",
+    addFriend: "Ajouter un ami",
+    noChats: "Aucune discussion pour le moment",
+    supportHint: "Écrivez à Dreamly pour vos retours, bugs ou questions.",
+    typing: "écrit…",
+    noMessages: "Aucun message pour le moment",
+    back: "← Retour",
+    noChatSelected: "Aucune discussion sélectionnée",
+    pickChatHint: "Choisissez une discussion à gauche pour commencer.",
+  },
+  ja: {
+    title: "チャット",
+    searchPlaceholder: "チャットを検索",
+    addFriend: "友だちを招待",
+    noChats: "チャットはまだありません",
+    supportHint: "ご意見、不具合の報告、ご質問は、Dreamlyにメッセージを送ってください。",
+    typing: "入力中…",
+    noMessages: "メッセージはまだありません",
+    back: "← 戻る",
+    noChatSelected: "チャットが選択されていません",
+    pickChatHint: "左の一覧からチャットを選んでください。",
+  },
+  es: {
+    title: "Chat",
+    searchPlaceholder: "Buscar chats",
+    addFriend: "Añadir amigo",
+    noChats: "Aún no hay chats",
+    supportHint: "Escribe a Dreamly para comentarios, errores o preguntas.",
+    typing: "escribiendo…",
+    noMessages: "Aún no hay mensajes",
+    back: "← Atrás",
+    noChatSelected: "Ningún chat seleccionado",
+    pickChatHint: "Elige un chat de la izquierda para empezar.",
+  },
+  ar: {
+    title: "الدردشة",
+    searchPlaceholder: "ابحث في المحادثات",
+    addFriend: "إضافة صديق",
+    noChats: "لا توجد محادثات بعد",
+    supportHint: "راسل Dreamly للملاحظات أو الأخطاء أو الأسئلة.",
+    typing: "يكتب…",
+    noMessages: "لا توجد رسائل بعد",
+    back: "← رجوع",
+    noChatSelected: "لم يتم اختيار محادثة",
+    pickChatHint: "اختر محادثة من القائمة لبدء المراسلة.",
+  },
+  pt: {
+    title: "Chat",
+    searchPlaceholder: "Buscar conversas",
+    addFriend: "Adicionar amigo",
+    noChats: "Nenhuma conversa ainda",
+    supportHint: "Envie uma mensagem para Dreamly com sugestões, bugs ou dúvidas.",
+    typing: "digitando…",
+    noMessages: "Nenhuma mensagem ainda",
+    back: "← Voltar",
+    noChatSelected: "Nenhuma conversa selecionada",
+    pickChatHint: "Escolha uma conversa à esquerda para começar.",
+  },
+  de: {
+    title: "Chat",
+    searchPlaceholder: "Chats durchsuchen",
+    addFriend: "Freund hinzufügen",
+    noChats: "Noch keine Chats",
+    supportHint: "Schreib Dreamly bei Feedback, Fehlern oder Fragen.",
+    typing: "tippt…",
+    noMessages: "Noch keine Nachrichten",
+    back: "← Zurück",
+    noChatSelected: "Kein Chat ausgewählt",
+    pickChatHint: "Wähle links einen Chat aus, um zu schreiben.",
+  },
+  ru: {
+    title: "Чат",
+    searchPlaceholder: "Поиск чатов",
+    addFriend: "Добавить друга",
+    noChats: "Чатов пока нет",
+    supportHint: "Напишите Dreamly, если есть отзывы, ошибки или вопросы.",
+    typing: "печатает…",
+    noMessages: "Сообщений пока нет",
+    back: "← Назад",
+    noChatSelected: "Чат не выбран",
+    pickChatHint: "Выберите чат слева, чтобы начать общение.",
+  },
+};
+
 export default function ChatPage() {
   const locale = useLocale();
-  const japanese = locale === "ja";
+  const copy = CHAT_COPY[locale] ?? CHAT_COPY.en;
   const router = useRouter();
   const [user, setUser] = useState<User | null>(null);
   const [authReady, setAuthReady] = useState(false);
@@ -490,9 +604,9 @@ if (
       {!filteredChats.length && (
         <div className="mb-3 rounded-xl border p-3" style={{ borderColor: "var(--border)" }}>
           <p className="text-xs" style={{ color: "var(--muted)" }}>
-            {(japanese ? "チャットはまだありません" : "No chats yet")}</p>
+            {copy.noChats}</p>
           <p className="mt-1 text-xs" style={{ color: "var(--muted)" }}>
-            {(japanese ? "ご意見、不具合の報告、ご質問は、Dreamlyにメッセージを送ってください。" : "Message Dreamly for feedback, bugs, or questions.")}</p>
+            {copy.supportHint}</p>
 
           {showSupportStarter ? (
             <div className="mt-2 flex flex-wrap gap-2">
@@ -586,7 +700,7 @@ if (
                       className="truncate text-xs"
                       style={{ color: "var(--muted)" }}
                     >
-                      {chat.typing ? (japanese ? "入力中…" : "typing…") : chat.lastMessage || (japanese ? "メッセージはまだありません" : "No messages yet")}
+                      {chat.typing ? copy.typing : chat.lastMessage || copy.noMessages}
                     </p>
                     {chat.unreadCount ? (
                       <span
@@ -638,7 +752,7 @@ if (
                     color: "var(--text)",
                   }}
                 >
-                  {(japanese ? "← 戻る" : "← Back")}</button>
+                  {copy.back}</button>
               )}
 
               <div
@@ -756,9 +870,9 @@ if (
               className="text-base font-medium"
               style={{ color: "var(--text)" }}
             >
-              {(japanese ? "チャットが選択されていません" : "No chat selected")}</p>
+              {copy.noChatSelected}</p>
             <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-              {(japanese ? "左の一覧からチャットを選んでください。" : "Pick a chat from the left to start messaging.")}</p>
+              {copy.pickChatHint}</p>
           </div>
         </div>
       )}
@@ -796,13 +910,13 @@ if (
               className="text-2xl font-semibold tracking-tight"
               style={{ color: "var(--text)" }}
             >
-              {(japanese ? "チャット" : "Chat")}</h1>
+              {copy.title}</h1>
           </div>
 
           <div className="flex items-center gap-2">
             <input
               type="text"
-              placeholder={(japanese ? "チャットを検索" : "Search chats")}
+              placeholder={copy.searchPlaceholder}
               value={chatQuery}
               onChange={(e) => setChatQuery(e.target.value)}
               className="min-w-0 flex-1 rounded-xl border px-3 py-2 text-sm outline-none transition"
@@ -816,8 +930,8 @@ if (
             <button
               type="button"
               onClick={() => router.push(localePath("/app/chat/add-friend", locale))}
-              aria-label={(japanese ? "友だちを招待" : "Add friend")}
-              title={(japanese ? "友だちを招待" : "Add friend")}
+              aria-label={copy.addFriend}
+              title={copy.addFriend}
               className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-xl border transition"
               style={{
                 borderColor: "color-mix(in srgb, #22d3ee 40%, var(--border))",

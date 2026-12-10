@@ -15,7 +15,7 @@ export const revalidate = 604800;
 
 export function generateStaticParams() {
   const symbols = [...DREAM_SLUGS, ...DREAM_GUIDE_SLUGS];
-  return PREFIX_LOCALES.filter((locale) => locale !== "ja").flatMap((locale) => symbols.map((symbol) => ({ locale, symbol })));
+  return PREFIX_LOCALES.flatMap((locale) => symbols.map((symbol) => ({ locale, symbol })));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

@@ -1,17 +1,21 @@
-.site {
+.site,
+.formCard {
   --pilot-ink: #f5f1ff;
   --pilot-muted: #c4bfd7;
   --pilot-line: #39304e;
   --pilot-surface: #1a1628;
   --pilot-accent: #c6afff;
-  min-height: 100dvh;
-  background: radial-gradient(ellipse 50rem 29rem at 50% 3%, #2b2147, transparent), #100e1a;
   color: var(--pilot-ink);
   color-scheme: dark;
+}
+
+.site {
+  min-height: 100dvh;
+  background: radial-gradient(ellipse 50rem 29rem at 50% 3%, #2b2147, transparent), #100e1a;
   font-family: Geist, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
 }
 
-.site :is(a, button, textarea, input):focus-visible {
+:is(.site, .formCard) :is(a, button, textarea, input):focus-visible {
   outline: 2px solid var(--pilot-accent);
   outline-offset: 4px;
 }

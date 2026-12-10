@@ -245,7 +245,6 @@ function TranslateIcon({ className }: { className?: string }) {
 }
 
 export default function SharedPage() {
-  const japanese = useLocale() === "ja";
   const router = useRouter();
   const [uid, setUid] = useState<string | null>(null);
   const [authReady, setAuthReady] = useState(false);
@@ -656,7 +655,7 @@ export default function SharedPage() {
       void Promise.all(batches.map(async (batch) => {
         const params = new URLSearchParams(batch.map((item) => ["id", item.id]));
         const res = await fetch(`/api/dreams/reactions?${params}`, { credentials: "same-origin" });
-        if (!res.ok) throw new Error((japanese ? "リアクションを読み込めませんでした。" : "Failed to load reactions."));
+        if (!res.ok) throw new Error(locale === "ja" ? "リアクションを読み込めませんでした。" : locale === "fr" ? "Impossible de charger les réactions." : "Failed to load reactions.");
         return (await res.json()) as { reactions?: Record<string, ReactionState> };
       }))
         .then((results) => {
@@ -700,14 +699,14 @@ export default function SharedPage() {
         setMy(map);
       } catch (e: any) {
         console.error(e);
-        setError(e?.message ?? (japanese ? "リアクションを読み込めませんでした。" : "Failed to load reactions."));
+        setError(e?.message ?? (locale === "ja" ? "リアクションを読み込めませんでした。" : locale === "fr" ? "Impossible de charger les réactions." : "Failed to load reactions."));
       }
     })();
 
     return () => {
       cancelled = true;
     };
-  }, [uid, authReady, items]);
+  }, [uid, authReady, items, locale]);
 
   const list = useMemo(() => items, [items]);
   // The forecast shares the dreams' publication timeline. Wait for the next
@@ -741,7 +740,7 @@ export default function SharedPage() {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ dreamId, key }),
         });
-        if (!res.ok) throw new Error((japanese ? "リアクションを更新できませんでした。" : "Failed to react."));
+        if (!res.ok) throw new Error(locale === "ja" ? "リアクションを更新できませんでした。" : locale === "fr" ? "Impossible de mettre à jour la réaction." : "Failed to react.");
         const data = await res.json() as { active: boolean };
         setMy((prev) => ({
           ...prev,
@@ -793,7 +792,7 @@ export default function SharedPage() {
         const cur = prev[dreamId] ?? { heart: false, like: false, star: false };
         return { ...prev, [dreamId]: { ...cur, [key]: !cur[key] } };
       });
-      setError(e?.message ?? (japanese ? "リアクションを更新できませんでした。" : "Failed to react."));
+      setError(e?.message ?? (locale === "ja" ? "リアクションを更新できませんでした。" : locale === "fr" ? "Impossible de mettre à jour la réaction." : "Failed to react."));
     } finally {
       setBusyKey(null);
     }
@@ -920,7 +919,7 @@ export default function SharedPage() {
     <main className="relative min-h-screen px-6 pt-4 pb-10 max-w-3xl mx-auto">
       <DreamTranslationFeedback active={translateBusyId !== null} error={translationError} onClose={() => setTranslationError(null)} />
       <div>
-        <h1 className="sr-only">{(japanese ? "みんなの夢" : "Feed")}</h1>
+        <h1 className="sr-only">{locale === "ja" ? "みんなの夢" : locale === "fr" ? "Fil des rêves" : "Feed"}</h1>
 
         {error && (
           <div className="mt-5 text-sm text-red-200 bg-red-600/15 border border-red-500/30 rounded-xl px-4 py-3">
@@ -930,7 +929,7 @@ export default function SharedPage() {
 
         {list.length === 0 && featuredPosition === null && !feedLoading && !feedFailed ? (
           <div className="mt-2 p-5 rounded-2xl bg-[var(--card)] text-[var(--muted)] border border-white/10">
-            {(japanese ? "まだ投稿はありません。" : "No shared items yet.")}</div>
+            {locale === "ja" ? "まだ投稿はありません。" : locale === "fr" ? "Aucun rêve partagé pour le moment." : "No shared items yet."}</div>
         ) : (
           <div className="mt-2 space-y-3">
             {list.map((d, index) => {
@@ -1015,8 +1014,16 @@ export default function SharedPage() {
                       <div className="w-full text-xs text-[var(--muted)] whitespace-nowrap inline-flex items-center gap-2">
                         <span
                           className="opacity-70 inline-flex items-center"
-                          title={d.source === "voice" ? "Recorded" : "Typed"}
-                          aria-label={d.source === "voice" ? "Recorded" : "Typed"}
+                          title={
+                            d.source === "voice"
+                              ? (locale === "ja" ? "音声入力" : locale === "fr" ? "Enregistré" : "Recorded")
+                              : (locale === "ja" ? "テキスト入力" : locale === "fr" ? "Saisi" : "Typed")
+                          }
+                          aria-label={
+                            d.source === "voice"
+                              ? (locale === "ja" ? "音声入力" : locale === "fr" ? "Enregistré" : "Recorded")
+                              : (locale === "ja" ? "テキスト入力" : locale === "fr" ? "Saisi" : "Typed")
+                          }
                         >
                           {d.source === "voice" ? (
                             <Mic size={14} strokeWidth={1.8} aria-hidden />

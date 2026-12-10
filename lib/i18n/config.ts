@@ -5,7 +5,7 @@ export const DEFAULT_LOCALE: Locale = "en";
 
 /** Locales that appear as a URL prefix. English stays unprefixed for SEO. */
 export const PREFIX_LOCALES = ["es", "ar", "pt", "de", "ru", "ja", "fr"] as const;
-export const DICTIONARY_LOCALES = ["en", "es", "ar", "pt", "de", "ru", "fr"] as const;
+export const DICTIONARY_LOCALES = ["en", "es", "ar", "pt", "de", "ru", "ja", "fr"] as const;
 export type DictionaryLocale = (typeof DICTIONARY_LOCALES)[number];
 
 export const LOCALE_PREFIX_PATTERN = PREFIX_LOCALES.join("|");
