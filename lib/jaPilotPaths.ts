@@ -625,6 +625,31 @@ const JA_ADDITIONAL_DREAM_BATCHES = [
       "dead-bird",
     ],
   },
+  {
+    updatedAt: "2026-12-10",
+    slugs: [
+      "church-wedding",
+      "burning-church",
+      "church-service",
+      "abandoned-church",
+      "castle-on-a-hill",
+      "entering-a-castle",
+      "being-trapped-in-castle",
+      "royal-castle",
+      "empty-airport",
+      "graveyard",
+      "seeing-your-own-grave",
+      "breaking-out-of-prison",
+      "locked-in-prison",
+      "aggressive-dog",
+      "killing-spider",
+      "black-shark",
+      "shark-chasing-you",
+      "shark-bite",
+      "dead-lion",
+      "black-lion",
+    ],
+  },
 ] as const;
 
 export type JaAdditionalDreamSlug = (typeof JA_ADDITIONAL_DREAM_BATCHES)[number]["slugs"][number];
