@@ -11,7 +11,7 @@ export function browserLocale(languages: readonly string[]): Locale | null {
 }
 
 export function suggestedLanguagePath(pathname: string, preferred: Locale | null): string | null {
-  if (!preferred || preferred === localeFromPathname(pathname) || !localeAvailableForPath(pathname, preferred)) return null;
+  if (!preferred || preferred === "en" || preferred === localeFromPathname(pathname) || !localeAvailableForPath(pathname, preferred)) return null;
   // Check the unprefixed path too: administrative pages never show this prompt.
   if (isLocaleExemptPath(stripLocalePrefix(pathname).path)) return null;
   return switchLocalePath(pathname, preferred);

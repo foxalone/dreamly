@@ -13,17 +13,22 @@ test("browser preferences respect priority and supported regional variants", () 
   assert.equal(browserLocale([]), null);
 });
 
-test("suggestions preserve the page and English stays unprefixed", () => {
+test("suggestions for localized editions preserve the page", () => {
   assert.equal(suggestedLanguagePath("/dreams/snake", "ru"), "/ru/dreams/snake");
-  assert.equal(suggestedLanguagePath("/es/dreams/snake", "en"), "/dreams/snake");
   assert.equal(suggestedLanguagePath("/", "ar"), "/ar");
   assert.equal(suggestedLanguagePath("/pt/app/dreams", "de"), "/de/app/dreams");
   assert.equal(suggestedLanguagePath("/dreams/snake", "fr"), "/fr/dreams/snake");
-  assert.equal(suggestedLanguagePath("/fr/dreams/snake", "en"), "/dreams/snake");
   assert.equal(suggestedLanguagePath("/fr", "de"), "/de");
   assert.equal(suggestedLanguagePath("/fr/dreams", "fr"), null);
   assert.equal(suggestedLanguagePath("/ru/dreams", "ru"), null);
   assert.equal(suggestedLanguagePath("/dreams", null), null);
+});
+
+test("the browser banner never suggests switching to English", () => {
+  for (const locale of LOCALES) {
+    const path = locale === "en" ? "/dreams/snake" : `/${locale}/dreams/snake`;
+    assert.equal(suggestedLanguagePath(path, browserLocale(["en-US", "fr-FR"])), null, path);
+  }
 });
 
 test("administrative routes, APIs and assets never suggest a language", () => {
