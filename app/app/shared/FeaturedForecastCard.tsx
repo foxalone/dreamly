@@ -9,7 +9,7 @@ import { featuredCopy } from "@/lib/i18n/featured-horoscope";
 import { horoscopeCopy } from "@/lib/i18n/horoscope";
 import { SIGNS, SYMBOLS, type Sign } from "@/lib/horoscope/model";
 
-export type FeaturedForecastPreview = { day: string; sign: Sign; headline: string; teaser: string; publishedAtMs: number; language?: "en" | "ja" };
+export type FeaturedForecastPreview = { day: string; sign: Sign; headline: string; teaser: string; publishedAtMs: number; language?: Locale };
 
 export default function FeaturedForecastCard({ locale, item }: { locale: Locale; item: FeaturedForecastPreview }) {
   const t = featuredCopy[locale];

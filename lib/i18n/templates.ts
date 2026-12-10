@@ -86,9 +86,9 @@ export type SectionInput = {
 // Like /\b\w/ but aware of Latin accents, so "weiße" or "pequeña" never become "WeißE" or "PequeñA".
 // Russian titles carry the verb form: "К чему снится лошадь" / "К чему снятся зубы" / "К чему снится, что лошадь гонится за вами".
 // Reuse that clause inside sentences ("Когда снятся зубы, …") instead of gluing the bare name to "снится".
-function ruDreamPhrase(title: string, name: string): string {
+function ruDreamPhrase(title: string): string | undefined {
   const match = title.match(/^К чему (сн\S+.*)$/u);
-  return match ? match[1] : `снится ${name}`;
+  return match?.[1];
 }
 
 function ruIsClause(title: string): boolean {
@@ -203,43 +203,43 @@ export function makeLocalizedSections(locale: DictionaryLocale, input: SectionIn
   const subject = input.name;
   const theme = input.focus ?? input.summary;
   const parentContext = input.parentName
-    ? parentLine(locale, input.parentName, input.focus ?? theme)
+    ? parentLine(locale, input.parentName)
     : coreThemes(locale, input.summary);
 
-  const phrase = locale === "ru" ? ruDreamPhrase(input.title, subject) : subject;
-  const introduction = intro(locale, input.title, parentContext, subject, phrase);
+  const phrase = locale === "ru" ? ruDreamPhrase(input.title) : undefined;
+  const introduction = intro(locale, parentContext, phrase);
   const general = generalBlock(locale, input.title, theme, subject);
-  const psychological = psychBlock(locale, input.title, lens.psychological, subject);
-  const spiritual = spiritBlock(locale, input.title, lens.spiritual);
-  const islamic = islamBlock(locale, input.title, theme);
-  const biblical = bibleBlock(locale, input.title, lens.biblical);
+  const psychological = psychBlock(locale, lens.psychological);
+  const spiritual = spiritBlock(locale, lens.spiritual);
+  const islamic = islamBlock(locale, theme);
+  const biblical = bibleBlock(locale, lens.biblical);
 
   const commonScenarios: DreamScenario[] = input.variationSeeds?.length
     ? input.variationSeeds.slice(0, 6).map((variation) => ({
         title: capitalizeFirst(variation.name),
-        meaning: variationLine(locale, input.title, variation.focus),
+        meaning: variationLine(locale, variation.focus),
       }))
-    : defaultScenarios(locale, input.title, subject);
+    : defaultScenarios(locale);
 
-  const faq: DreamFaq[] = faqBlock(locale, input.title, subject, theme, lens, phrase);
+  const faq: DreamFaq[] = faqBlock(locale, input.title, subject, theme, lens);
 
   return { introduction, general, psychological, spiritual, islamic, biblical, commonScenarios, faq };
 }
 
-function parentLine(locale: DictionaryLocale, parent: string, focus: string): string {
+function parentLine(locale: DictionaryLocale, parent: string): string {
   switch (locale) {
     case "es":
-      return `Afina el símbolo más amplio de ${parent} en una imagen concreta: ${focus}.`;
+      return `Este sueño forma parte de un tema más amplio en el diccionario: «${parent}». Los detalles de la escena le dan un matiz propio.`;
     case "pt":
-      return `Aproxima o símbolo mais amplo de ${parent} a uma imagem concreta: ${focus}.`;
+      return `Este sonho faz parte de um tema mais amplo no dicionário: “${parent}”. Os detalhes da cena ajudam a entender o que ela tem de particular.`;
     case "de":
-      return `Es verdichtet das weitere Symbol ${parent} auf ein bestimmtes Bild: ${focus}.`;
+      return `Im Traumlexikon gehört diese Szene zum Thema „${parent}“. Die Einzelheiten zeigen, was sie von anderen Träumen zu diesem Thema unterscheidet.`;
     case "ru":
-      return `Это частный случай более широкого символа «${parent}», и здесь на первом плане — ${focus}.`;
+      return `В соннике эта сцена относится к теме «${parent}». Сравните её с другими снами об этом образе: чем отличались обстоятельства и ваши ощущения?`;
     case "ar":
-      return `يضيّق رمز ${parent} الأوسع إلى صورة واحدة: ${focus}.`;
+      return `يندرج هذا المشهد ضمن موضوع «${parent}» في قاموس الأحلام، وتُبرز تفاصيله ما يميّزه عن أحلام أخرى تتناول الموضوع نفسه.`;
     default:
-      return focus;
+      return parent;
   }
 }
 
@@ -260,32 +260,32 @@ function coreThemes(locale: DictionaryLocale, summary: string): string {
   }
 }
 
-function intro(locale: DictionaryLocale, title: string, parentContext: string, subject: string, phrase: string = subject): string[] {
+function intro(locale: DictionaryLocale, parentContext: string, phrase?: string): string[] {
   switch (locale) {
     case "es":
       return [
-        `${title} se entiende mejor partiendo de la escena, de la emoción que dejó y de lo que estaba cambiando a su alrededor. ${parentContext} La lectura útil une esos detalles con tu vida actual, no trata el sueño como un vaticinio fijo.`,
-        `Un sueño de ${subject} puede sentirse bueno, amenazante o extrañamente neutro. El tono cambia la lectura: la curiosidad puede señalar disposición a entender; el pánico, presión, evitación o necesidad de resguardo. La historia personal y las creencias siguen siendo contexto esencial para ${title}.`,
+        `¿Qué momento del sueño recuerdas con más claridad? Piensa en lo que acababa de pasar y en la emoción que te quedó al despertar. ${parentContext}`,
+        `La misma imagen puede dar curiosidad en un sueño y miedo en otro. A veces un recuerdo personal explica esa diferencia mejor que el significado habitual del símbolo.`,
       ];
     case "pt":
       return [
-        `${title} se entende melhor a partir da cena, da emoção que ficou e do que estava mudando ao redor. ${parentContext} A leitura útil liga esses detalhes à sua vida acordada, em vez de tratar o sonho como previsão fixa.`,
-        `Um sonho com ${subject} pode parecer bom, assustador ou estranhamente neutro. O tom muda a leitura: curiosidade pode indicar disposição para entender; pânico, pressão, evitação ou necessidade de abrigo. História pessoal e crenças continuam sendo contexto essencial para ${title}.`,
+        `Qual foi o momento mais marcante do sonho? Tente lembrar o que aconteceu logo antes e como você se sentiu ao acordar. ${parentContext}`,
+        `A mesma imagem pode despertar curiosidade em uma noite e medo em outra. Uma lembrança ligada a alguém ou a algum lugar pode explicar por que a cena mexeu com você.`,
       ];
     case "de":
       return [
-        `${title} versteht man am ehesten über die Szene, das Gefühl danach und das, was sich im Bild veränderte. ${parentContext} Eine brauchbare Deutung verbindet diese Details mit dem Wachleben und behandelt den Traum nicht als feste Vorhersage.`,
-        `Ein Traum von ${subject} kann gut, bedrohlich oder seltsam neutral wirken. Der Ton ändert die Lesart: Neugier kann Bereitschaft zum Verstehen zeigen; Panik Druck, Vermeidung oder das Bedürfnis nach Schutz. Persönliche Geschichte und Glauben bleiben wesentlicher Kontext für ${title}.`,
+        `An welchen Augenblick erinnerst du dich am deutlichsten? Überlege, was unmittelbar davor geschah und welches Gefühl nach dem Aufwachen blieb. ${parentContext}`,
+        `Dasselbe Bild kann einmal Neugier wecken und ein anderes Mal Angst machen. Eine persönliche Erinnerung an einen Ort oder Menschen kann erklären, warum die Szene gerade so auf dich gewirkt hat.`,
       ];
     case "ru":
       return [
-        `Когда ${phrase}, важен не столько сам образ, сколько сцена вокруг него: что происходило, какое чувство осталось после пробуждения и что менялось по ходу сна. ${parentContext} Хорошее толкование связывает эти детали с тем, что происходит наяву, и не превращает сон в предсказание.`,
-        `Такой сон может быть спокойным, тревожным или странно безразличным — и тон многое меняет. Любопытство обычно говорит о готовности разобраться, паника — о давлении, избегании или потребности в защите. Личная история, культура и вера остаются важным контекстом: один и тот же образ для разных людей значит разное.`,
+        `${phrase ? `Когда ${phrase}, вспомните` : "Вспомните"} момент, который запомнился особенно ясно. Что произошло перед ним и с каким чувством вы проснулись? ${parentContext}`,
+        `Один и тот же образ может вызвать любопытство или испуг. Иногда это объясняет личное воспоминание о человеке или месте. Подумайте, с чем у вас связан самый яркий эпизод сна.`,
       ];
     case "ar":
       return [
-        `يُفهم ${title} بدءًا من المشهد، ومن الشعور الذي خلّفه، وممّا كان يتغيّر حوله. ${parentContext} التفسير النافع يربط هذه التفاصيل بحياتك الآن، لا يعامل الحلم كنبوءة ثابتة.`,
-        `قد يبدو حلم ${subject} طيبًا أو مخيفًا أو محايدًا على نحو غريب. النبرة تغيّر القراءة: الفضول قد يشير إلى استعداد للفهم، والذعر إلى ضغط أو تجنّب أو حاجة إلى أمان. يبقى التاريخ الشخصي والمعتقد سياقًا أساسيًا لـ ${title}.`,
+        `ما اللحظة التي بقيت في ذاكرتك بعد الاستيقاظ؟ حاول تذكّر ما سبقها مباشرة وما شعرت به حينها. ${parentContext}`,
+        `قد تثير الصورة نفسها الفضول في حلم والخوف في حلم آخر. أحيانًا تفسّر ذكرى مرتبطة بشخص أو مكان هذا الاختلاف أكثر مما يفسّره المعنى الشائع للرمز.`,
       ];
     default:
       return [];
@@ -296,18 +296,18 @@ function generalBlock(locale: DictionaryLocale, title: string, theme: string, su
   switch (locale) {
     case "es":
       return [
-        `En general, ${title} apunta hacia ${theme}. El sueño puede estar señalando algo que ya se mueve en la vigilia, sobre todo donde aparece la misma incertidumbre, atracción, responsabilidad o urgencia.`,
-        `Los detalles afinan ${title}. Fíjate dónde apareció ${subject}, quién más estaba, qué cambió y si actuaste o solo miraste. Un final sereno suele hablar de integración; un final abierto, de una pregunta que aún pide atención.`,
+        `La escena puede evocar temas como estos: ${theme}. Piensa en qué querías hacer en ese momento y si alguien te ayudó o te lo impidió.`,
+        `El desenlace añade contexto. Sentir alivio cuando alguien llegó es distinto de sentirlo cuando se fue. Si despertaste antes del final, ¿qué quedó pendiente?`,
       ];
     case "pt":
       return [
-        `Em geral, ${title} aponta para ${theme}. O sonho pode estar chamando atenção para algo que já se move na vigília, sobretudo onde aparece a mesma incerteza, atração, responsabilidade ou urgência.`,
-        `Os detalhes afinam ${title}. Note onde ${subject} apareceu, quem mais estava, o que mudou e se você agiu ou só observou. Um final calmo costuma falar de integração; um final aberto, de uma pergunta que ainda pede atenção.`,
+        `A cena pode trazer à tona estes temas: ${theme}. Pense no que você queria fazer naquele momento e no que facilitou ou dificultou sua ação.`,
+        `O desfecho ajuda a entender a cena. É diferente sentir alívio quando alguém chega e quando essa pessoa vai embora. Se você acordou antes do fim, o que ficou em aberto?`,
       ];
     case "de":
       return [
-        `Im Allgemeinen weist ${title} auf ${theme}. Der Traum kann auf etwas hinweisen, das im Wachleben schon im Gang ist — besonders dort, wo dieselbe Unsicherheit, Anziehung, Verantwortung oder Dringlichkeit erscheint.`,
-        `Einzelheiten präzisieren ${title}. Beachte, wo ${subject} erschien, wer sonst da war, was sich änderte und ob du handelte oder nur zusahst. Ein ruhiges Ende deutet oft auf Integration; ein offenes Ende darauf, dass die Frage noch Aufmerksamkeit braucht.`,
+        `Als mögliche Themen kommen infrage: ${theme}. Überlege, was du in dem Augenblick erreichen wolltest und was dir dabei geholfen hat oder im Weg stand.`,
+        `Auch das Ende gibt einen Hinweis. Warst du erleichtert, als jemand kam, oder als die Person ging? Wenn du vorher aufgewacht bist, welche Frage blieb offen?`,
       ];
     case "ru":
       return [
@@ -316,30 +316,30 @@ function generalBlock(locale: DictionaryLocale, title: string, theme: string, su
       ];
     case "ar":
       return [
-        `عامةً يشير ${title} إلى ${theme}. قد ينبّه الحلم إلى أمر يتحرّك أصلًا في اليقظة، خصوصًا حيث تظهر نفس الحيرة أو الجذب أو المسؤولية أو الإلحاح.`,
-        `التفاصيل تضبط ${title}. لاحظ أين ظهر ${subject}، ومن كان معك، وما الذي تغيّر، وهل فعلت أم شاهدت فقط. خاتمة هادئة غالبًا اندماج؛ وخاتمة مفتوحة سؤال ما زال يطلب انتباهًا.`,
+        `من الموضوعات التي قد يثيرها المشهد: ${theme}. فكّر فيما أردت فعله في تلك اللحظة وما الذي ساعدك أو منعك.`,
+        `لنهاية المشهد أثر في فهمه. هل شعرت بالارتياح عندما وصل أحدهم أم عندما غادر؟ وإن استيقظت قبل النهاية، فما الذي بقي دون جواب؟`,
       ];
     default:
       return [];
   }
 }
 
-function psychBlock(locale: DictionaryLocale, title: string, lens: string, subject: string): string[] {
+function psychBlock(locale: DictionaryLocale, lens: string): string[] {
   switch (locale) {
     case "es":
       return [
-        `En clave psicológica, ${title} puede dar forma visible a ${lens}. El sueño suele convertir un estado interior complejo en una escena memorable, para ensayar una respuesta sin afirmar que la escena ocurrirá tal cual.`,
-        `Para una lectura personal de ${title}, compara la emoción más fuerte con lo reciente. Si ${subject} se repetía, la repetición puede reflejar una decisión, un patrón relacional, un estrés o una necesidad que aún no ha encontrado expresión directa.`,
+        `Desde la psicología se pueden explorar estos temas: ${lens}. Recuerda la emoción más intensa del sueño. ¿En qué momento de los últimos días sentiste algo parecido?`,
+        `Si la escena vuelve, observa tu reacción. Un cambio en lo que decides hacer puede ser importante aunque el lugar y las personas sigan siendo los mismos.`,
       ];
     case "pt":
       return [
-        `Em chave psicológica, ${title} pode dar forma visível a ${lens}. O sonho costuma transformar um estado interior complexo numa cena memorável, para ensaiar uma resposta sem afirmar que a cena acontecerá ao pé da letra.`,
-        `Para uma leitura pessoal de ${title}, compare a emoção mais forte com o que é recente. Se ${subject} se repetia, a repetição pode refletir uma decisão, um padrão relacional, um estresse ou uma necessidade que ainda não encontrou expressão direta.`,
+        `Uma leitura psicológica pode explorar estes temas: ${lens}. Qual emoção foi mais forte no sonho? Tente lembrar de um momento recente em que você se sentiu assim.`,
+        `Se a cena voltar, repare na sua reação. Talvez as pessoas e o lugar continuem iguais, mas você descubra que agora consegue fazer algo diferente.`,
       ];
     case "de":
       return [
-        `Psychologisch kann ${title} ${lens} eine sichtbare Gestalt geben. Träume machen oft einen komplexen inneren Zustand zu einer Szene, damit die Psyche eine Antwort üben kann, ohne zu behaupten, die Szene werde wörtlich eintreten.`,
-        `Für eine persönliche Lesart von ${title} vergleiche das stärkste Gefühl mit dem, was kürzlich geschah. Wiederholte Bilder von ${subject} können auf eine offene Entscheidung, ein Beziehungsmuster, Stress oder ein Bedürfnis deuten, das noch keinen direkten Ausdruck hat.`,
+        `Eine psychologische Deutung kann folgende Themen aufgreifen: ${lens}. Denk an das stärkste Gefühl im Traum. Wann ging es dir im Alltag zuletzt ähnlich?`,
+        `Falls die Szene wiederkehrt, achte auf deine Reaktion. Manchmal ändern sich weder Ort noch Personen, aber du entscheidest dich beim nächsten Mal anders.`,
       ];
     case "ru":
       return [
@@ -348,30 +348,30 @@ function psychBlock(locale: DictionaryLocale, title: string, lens: string, subje
       ];
     case "ar":
       return [
-        `نفسيًا قد يعطي ${title} شكلًا مرئيًا لـ ${lens}. كثيرًا ما يحوّل الحلم حالًا داخلية معقّدة إلى مشهد يُحفظ، ليتدرّب العقل على استجابة دون أن يزعم أن المشهد سيحدث حرفيًا.`,
-        `لقراءة شخصية قارن أقوى شعور في الحلم بما جرى مؤخرًا. إن تكرّر ${subject} فقد يعكس قرارًا معلّقًا أو نمط علاقة أو ضغطًا أو حاجة لم تجد بعد تعبيرًا مباشرًا.`,
+        `يمكن أن تتناول القراءة النفسية هذه الموضوعات: ${lens}. ما الشعور الذي كان أقوى من غيره في الحلم، ومتى أحسست بشيء مماثل في حياتك مؤخرًا؟`,
+        `إذا تكرر المشهد، فانتبه إلى طريقة تصرّفك. قد يبقى المكان والأشخاص كما هم، لكنك تجد نفسك هذه المرة قادرًا على فعل شيء مختلف.`,
       ];
     default:
       return [];
   }
 }
 
-function spiritBlock(locale: DictionaryLocale, title: string, lens: string): string[] {
+function spiritBlock(locale: DictionaryLocale, lens: string): string[] {
   switch (locale) {
     case "es":
       return [
-        `En clave espiritual, ${title} puede invitar a mirar ${lens}. La imagen puede marcar una estación de atención o tránsito; su valor está en la honestidad que pide, no en la certeza sobre el futuro.`,
-        `Una respuesta espiritual sobria a ${title} pregunta qué cualidad conviene practicar ahora: paciencia, valor, soltar, protección, gratitud o discernimiento. La interpretación útil profundiza la responsabilidad, no el miedo.`,
+        `Una lectura espiritual puede partir de estos temas: ${lens}. ¿Hay alguno que te recuerde una convicción propia o una decisión que estés considerando?`,
+        `Piensa en el instante que se te quedó grabado al despertar. Quizá te recuerde una cualidad que te gustaría practicar, como la paciencia, la generosidad o el valor.`,
       ];
     case "pt":
       return [
-        `Em chave espiritual, ${title} pode convidar a olhar ${lens}. A imagem pode marcar uma estação de atenção ou trânsito; o valor está na honestidade que pede, não na certeza sobre o futuro.`,
-        `Uma resposta espiritual sóbria a ${title} pergunta que qualidade convém praticar agora: paciência, coragem, soltar, proteção, gratidão ou discernimento. A interpretação útil aprofunda a responsabilidade, não o medo.`,
+        `Uma leitura espiritual pode partir destes temas: ${lens}. Algum deles se aproxima das suas crenças ou de uma decisão que você está considerando?`,
+        `Pense no instante que ficou na memória depois de acordar. Talvez ele traga à mente uma qualidade que você gostaria de cultivar, como paciência ou coragem.`,
       ];
     case "de":
       return [
-        `Spirituell kann ${title} dazu einladen, ${lens} ins Auge zu fassen. Das Bild kann eine Zeit der Aufmerksamkeit oder des Übergangs markieren; sein Wert liegt in der Ehrlichkeit, die es fordert, nicht in Gewissheit über die Zukunft.`,
-        `Eine nüchterne spirituelle Antwort auf ${title} fragt, welche Haltung jetzt geübt werden will: Geduld, Mut, Loslassen, Schutz, Dank oder Unterscheidung. Nützliche Deutung vertieft Verantwortung, nicht Angst.`,
+        `Für eine spirituelle Betrachtung bieten sich folgende Themen an: ${lens}. Welches davon berührt eine Überzeugung, die dir wichtig ist?`,
+        `Denk an den Moment, der dich nach dem Aufwachen beschäftigt hat. Vielleicht erinnert er dich an eine Haltung, die du im Alltag bewusster einnehmen möchtest, etwa Geduld oder Mut.`,
       ];
     case "ru":
       return [
@@ -380,30 +380,30 @@ function spiritBlock(locale: DictionaryLocale, title: string, lens: string): str
       ];
     case "ar":
       return [
-        `روحيًا قد يدعو ${title} إلى النظر في ${lens}. قد تعلّم الصورة موسم انتباه أو انتقال؛ قيمتها في الصدق الذي تطلبه لا في اليقين بالمستقبل.`,
-        `ردّ روحي رصين على ${title} يسأل أي خصلة تُمارَس الآن: صبر، شجاعة، إفلات، حماية، شكر أو تمييز. التفسير النافع يعمّق المسؤولية لا الخوف.`,
+        `يمكن أن يبدأ التأمل الروحي من موضوعات مثل ${lens}. هل يذكّرك أحدها بقيمة تؤمن بها أو بقرار تفكّر فيه؟`,
+        `توقّف عند اللحظة التي بقيت معك بعد الاستيقاظ. لعلها تذكّرك بصفة تودّ أن تمارسها في يومك، مثل الصبر أو الشجاعة أو الكرم.`,
       ];
     default:
       return [];
   }
 }
 
-function islamBlock(locale: DictionaryLocale, title: string, theme: string): string[] {
+function islamBlock(locale: DictionaryLocale, theme: string): string[] {
   switch (locale) {
     case "es":
       return [
-        `En un marco islámico, ${title} se aborda con humildad. Las tradiciones distinguen sueños reconfortantes o significativos de la actividad mental ordinaria y de los sueños penosos, de modo que la imagen puede considerarse en relación con ${theme} sin tomarse como saber cierto de lo oculto.`,
-        `Un ${title} inquietante no es prueba contra otra persona ni sirve para predecir daño. Busca refugio en Alá, haz du’a y comparte el sueño solo con alguien de confianza si hace falta guía. Un sueño tranquilizador se recibe con gratitud; las decisiones siguen ancladas en la fe, el carácter y las circunstancias reales.`,
+        `En la tradición islámica se distinguen los sueños que consuelan, los que inquietan y los que recogen pensamientos cotidianos. Para reflexionar sobre temas como ${theme}, también importa lo que vive la persona que sueña.`,
+        `Ante un sueño angustioso, la tradición aconseja buscar refugio en Alá y hacer una súplica. Un sueño reconfortante puede recibirse con gratitud. Un sueño por sí solo no es motivo para acusar a otra persona.`,
       ];
     case "pt":
       return [
-        `Num quadro islâmico, ${title} se aborda com humildade. As tradições distinguem sonhos reconfortantes ou significativos da atividade mental comum e dos sonhos aflitivos, de modo que a imagem pode ser considerada em relação a ${theme} sem ser tomada como saber certo do invisível.`,
-        `Um ${title} inquietante não é prova contra outra pessoa nem serve para prever dano. Busque refúgio em Allah, faça du’a e compartilhe o sonho só com alguém de confiança se precisar de orientação. Um sonho tranquilizador se recebe com gratidão; as decisões continuam ancoradas na fé, no caráter e nas circunstâncias reais.`,
+        `A tradição islâmica distingue sonhos que trazem conforto, sonhos que perturbam e sonhos ligados aos pensamentos do dia a dia. As circunstâncias de quem sonha também importam ao considerar temas como ${theme}.`,
+        `Diante de um sonho perturbador, a tradição orienta a buscar refúgio em Allah e fazer uma súplica. Um sonho reconfortante pode ser recebido com gratidão. Um sonho por si só não justifica uma acusação contra alguém.`,
       ];
     case "de":
       return [
-        `Im islamischen Rahmen begegnet man ${title} mit Demut. Die Überlieferung unterscheidet tröstliche oder bedeutsame Träume von gewöhnlicher seelischer Tätigkeit und von bedrückenden Träumen. Das Bild darf mit ${theme} in Verbindung gebracht werden, ohne als sicheres Wissen über das Verborgene zu gelten.`,
-        `Ein beunruhigendes ${title} ist kein Beweis gegen einen anderen Menschen und taugt nicht zur Vorhersage von Schaden. Suche Zuflucht bei Allah, sprich Du’a und teile den Traum nur mit jemandem Vertrauenswürdigen, wenn Führung nötig ist. Ein beruhigender Traum wird mit Dank aufgenommen; Entscheidungen bleiben in Glauben, Charakter und wirklichen Umständen gegründet.`,
+        `Die islamische Überlieferung unterscheidet tröstliche Träume, belastende Träume und Träume, die Gedanken des Alltags aufgreifen. Mögliche Themen sind hier: ${theme}. Was davon Bedeutung hat, hängt auch von der Lebenssituation ab.`,
+        `Nach einem bedrückenden Traum kann man bei Allah Zuflucht suchen und ein Bittgebet sprechen. Ein tröstlicher Traum lässt sich mit Dankbarkeit annehmen. Ein Traum allein rechtfertigt keine Anschuldigung gegen einen anderen Menschen.`,
       ];
     case "ru":
       return [
@@ -412,30 +412,30 @@ function islamBlock(locale: DictionaryLocale, title: string, theme: string): str
       ];
     case "ar":
       return [
-        `في الإطار الإسلامي يُقارَب ${title} بتواضع. تميّز التقاليد الرؤيا المبشّرة أو ذات المعنى عن حديث النفس وعن الحلم المكدّر، فيجوز النظر إلى الصورة وصلتها بـ ${theme} من دون اتخاذها علمًا يقينيًا بالغيب.`,
-        `حلم مزعج ليس بيّنة على أحد ولا وسيلة للتنبؤ بأذى. استعذ بالله، وادعُ، ولا تقصّه إلا على ثقة إن احتجت مشورة. الرؤيا المطمئنة تُتلقّى بالشكر، وتبقى القرارات مربوطة بالإيمان والخُلق والواقع.`,
+        `يميّز التراث الإسلامي بين الرؤيا الطيبة والحلم المزعج وحديث النفس. ومن المعاني التي يمكن تأملها هنا: ${theme}. ويتصل فهمها بحال الرائي وظروفه.`,
+        `يُستحب لمن رأى حلمًا يزعجه أن يستعيذ بالله. ويمكن أن يستقبل الرؤيا الطيبة بالشكر. ولا يصح اتهام شخص أو الجزم بوقوع مكروه بناءً على حلم.`,
       ];
     default:
       return [];
   }
 }
 
-function bibleBlock(locale: DictionaryLocale, title: string, lens: string): string[] {
+function bibleBlock(locale: DictionaryLocale, lens: string): string[] {
   switch (locale) {
     case "es":
       return [
-        `Una reflexión bíblica sobre ${title} puede partir de ${lens}. La Escritura no da un código fijo para cada imagen moderna, así que el símbolo se sopesa junto a su conducta en el sueño, las circunstancias, la oración y el consejo más amplio de las escrituras.`,
-        `Pregúntate si ${title} señala sabiduría, tentación, mayordomía, miedo, esperanza o un cambio de conducta. Un sueño vívido puede mover a una reflexión sincera, pero no debe llamarse automáticamente mensaje divino ni decidir un asunto grave sin discernimiento.`,
+        `En una lectura bíblica pueden servir de punto de partida estos temas: ${lens}. La Biblia no asigna un sentido fijo a cada imagen que aparece en los sueños de hoy.`,
+        `Fíjate en cómo actuaste en el sueño. Tal vez la escena plantee una pregunta sobre la confianza, el cuidado de otra persona o una decisión que tienes por delante. Puedes explorarla a la luz de tu experiencia y de la oración.`,
       ];
     case "pt":
       return [
-        `Uma reflexão bíblica sobre ${title} pode partir de ${lens}. A Escritura não dá um código fixo para cada imagem moderna, por isso o símbolo se sopesa junto à sua conduta no sonho, às circunstâncias, à oração e ao conselho mais amplo das escrituras.`,
-        `Pergunte se ${title} aponta sabedoria, tentação, mordomia, medo, esperança ou uma mudança de conduta. Um sonho vívido pode mover a uma reflexão sincera, mas não deve ser chamado automaticamente de mensagem divina nem decidir assunto grave sem discernimento.`,
+        `Uma leitura bíblica pode começar por estes temas: ${lens}. A Bíblia não atribui um significado fixo a cada imagem que aparece nos sonhos de hoje.`,
+        `Repare em como você agiu no sonho. A cena pode levantar uma questão sobre confiança, cuidado com alguém ou uma decisão que você precisa tomar. Sua experiência e a oração podem ajudar nessa reflexão.`,
       ];
     case "de":
       return [
-        `Eine biblische Besinnung auf ${title} kann bei ${lens} ansetzen. Die Schrift liefert keinen festen Code für jedes moderne Traumbild; das Symbol wird mit seinem Verhalten im Traum, den Umständen, dem Gebet und dem weiteren Zeugnis der Schrift gewogen.`,
-        `Frage, ob ${title} Weisheit, Versuchung, Haushalterschaft, Furcht, Hoffnung oder eine nötige Änderung des Wandels hervorhebt. Ein lebhafter Traum kann zur ehrlichen Prüfung bewegen, soll aber nicht automatisch als göttliche Botschaft gelten oder eine schwere Entscheidung ohne Unterscheidung treffen.`,
+        `Bei einer biblischen Betrachtung können diese Themen eine Rolle spielen: ${lens}. Die Bibel gibt nicht jedem Bild, das heute in einem Traum auftaucht, eine feste Bedeutung.`,
+        `Achte darauf, wie du dich in der Szene verhalten hast. Vielleicht wirft sie eine Frage zu Vertrauen, Fürsorge oder einer bevorstehenden Entscheidung auf. Nimm dir Zeit, sie im Gebet und mit Blick auf deine tatsächliche Situation zu bedenken.`,
       ];
     case "ru":
       return [
@@ -444,47 +444,47 @@ function bibleBlock(locale: DictionaryLocale, title: string, lens: string): stri
       ];
     case "ar":
       return [
-        `تأمّل كتابي في ${title} يمكن أن يبدأ من ${lens}. لا يقدّم الكتاب شفرة ثابتة لكل صورة حديثة، فيُوزَن الرمز مع سلوكه في الحلم والظروف والصلاة وشهادة الكتاب الأوسع.`,
-        `اسأل إن كان ${title} يبرز حكمة أو تجربة أو رعاية أو خوفًا أو رجاء أو تغييرًا مطلوبًا في السلوك. حلم حيّ قد يدعو إلى تفكّر صادق، لكن لا يُسمّى تلقائيًا رسالة إلهية ولا يُبتُّ به أمر جسيم بلا تمييز.`,
+        `من الموضوعات التي يمكن أن تبدأ بها قراءة الحلم في ضوء الكتاب المقدس: ${lens}. لا يحدّد الكتاب المقدس معنى ثابتًا لكل صورة قد يراها الإنسان في حلمه اليوم.`,
+        `تأمّل كيف تصرّفت في المشهد. فقد يثير سؤالًا عن الثقة أو رعاية الآخرين أو قرار ينتظرك. ويمكنك أن تفكّر فيه في ضوء الصلاة وما تعرفه عن ظروفك.`,
       ];
     default:
       return [];
   }
 }
 
-function variationLine(locale: DictionaryLocale, title: string, focus: string): string {
+function variationLine(locale: DictionaryLocale, focus: string): string {
   switch (locale) {
     case "es":
-      return `Dentro de ${title}, esta variación enfatiza ${focus}.`;
+      return `Entre los temas que aparecen en esta escena están ${focus}.`;
     case "pt":
-      return `Dentro de ${title}, esta variação enfatiza ${focus}.`;
+      return `Os temas que podem aparecer nesta cena incluem ${focus}.`;
     case "de":
-      return `Innerhalb von ${title} betont diese Variante ${focus}.`;
+      return `Mögliche Themen dieser Szene sind: ${focus}.`;
     case "ru":
       return `В этой версии сна главное — ${focus}.`;
     case "ar":
-      return `داخل ${title} تبرز هذه الصورة ${focus}.`;
+      return `من المعاني المحتملة لهذا المشهد: ${focus}.`;
     default:
       return focus;
   }
 }
 
-function defaultScenarios(locale: DictionaryLocale, title: string, subject: string): DreamScenario[] {
+function defaultScenarios(locale: DictionaryLocale): DreamScenario[] {
   const rows: Record<Exclude<DictionaryLocale, "en">, DreamScenario[]> = {
     es: [
-      { title: `Calma junto a ${subject}`, meaning: `La calma en ${title} puede mostrar aceptación creciente, perspectiva o confianza con el tema de fondo.` },
-      { title: `Miedo a ${subject}`, meaning: `El miedo en ${title} puede intensificar preocupaciones por peligro, cambio, juicio, vulnerabilidad o pérdida de control.` },
-      { title: `Sueño recurrente de ${subject}`, meaning: `La repetición sugiere que la pregunta de ${title} sigue activa o emocionalmente abierta.` },
+      { title: "La escena te da tranquilidad", meaning: "¿Qué te ayudó a sentirte a salvo? Pudo ser un lugar conocido, una presencia de confianza o saber que podías marcharte." },
+      { title: "Aparece el miedo", meaning: "Vuelve al momento en que empezó la inquietud. ¿Cambió algo en la escena o en tu manera de verla?" },
+      { title: "El sueño vuelve", meaning: "Compara dos versiones. Busca un detalle que haya cambiado y una emoción que siga siendo la misma." },
     ],
     pt: [
-      { title: `Calma perto de ${subject}`, meaning: `A calma em ${title} pode mostrar aceitação crescente, perspectiva ou confiança no tema de fundo.` },
-      { title: `Medo de ${subject}`, meaning: `O medo em ${title} pode intensificar preocupações com perigo, mudança, julgamento, vulnerabilidade ou perda de controle.` },
-      { title: `Sonho recorrente com ${subject}`, meaning: `A repetição sugere que a pergunta de ${title} segue ativa ou emocionalmente aberta.` },
+      { title: "Você sente tranquilidade", meaning: "O que fez você se sentir em segurança? Talvez tenha sido um lugar familiar, a presença de alguém de confiança ou a possibilidade de ir embora." },
+      { title: "O medo aparece", meaning: "Lembre o momento em que o medo começou. Alguma coisa mudou na cena ou na forma como você a percebeu?" },
+      { title: "O sonho volta", meaning: "Compare duas versões do sonho. Procure um detalhe que mudou e uma sensação que continuou igual." },
     ],
     de: [
-      { title: `Ruhe bei ${subject}`, meaning: `Ruhe in ${title} kann wachsende Annahme, Weitblick oder Vertrauen im zugrunde liegenden Thema zeigen.` },
-      { title: `Angst vor ${subject}`, meaning: `Angst in ${title} kann Sorgen um Gefahr, Wandel, Urteil, Verletzlichkeit oder Kontrollverlust verstärken.` },
-      { title: `Wiederkehrender Traum von ${subject}`, meaning: `Wiederholung deutet darauf, dass die Frage von ${title} noch aktiv oder emotional offen ist.` },
+      { title: "Du fühlst dich ruhig", meaning: "Was hat dir Sicherheit gegeben? Vielleicht war es ein vertrauter Ort, die Nähe einer Person oder das Wissen, dass du gehen konntest." },
+      { title: "Du bekommst Angst", meaning: "Erinnere dich an den Augenblick, in dem die Angst einsetzte. Was hatte sich gerade verändert?" },
+      { title: "Der Traum kehrt wieder", meaning: "Vergleiche zwei Versionen des Traums. Welches Detail hat sich verändert, und welches Gefühl ist gleich geblieben?" },
     ],
     ru: [
       { title: `Спокойная сцена`, meaning: `Если сцена спокойная, это может говорить о растущем принятии, о взгляде со стороны или об уверенности в том, что стоит за образом.` },
@@ -492,55 +492,55 @@ function defaultScenarios(locale: DictionaryLocale, title: string, subject: stri
       { title: `Сон повторяется`, meaning: `Повтор значит, что вопрос, который поднимает этот образ, ещё не закрыт — эмоционально или практически.` },
     ],
     ar: [
-      { title: `هدوء مع ${subject}`, meaning: `الهدوء في ${title} قد يظهر قبولًا متزايدًا أو منظورًا أو ثقة بالموضوع.` },
-      { title: `خوف من ${subject}`, meaning: `الخوف في ${title} قد يشدّ القلق من خطر أو تغيّر أو حكم أو هشاشة أو فقدان سيطرة.` },
-      { title: `حلم متكرر بـ ${subject}`, meaning: `التكرار يوحي أن سؤال ${title} ما زال حيًا أو مفتوحًا عاطفيًا.` },
+      { title: "تشعر بالطمأنينة", meaning: "ما الذي جعلك تشعر بالأمان؟ ربما كان مكانًا مألوفًا أو وجود شخص تثق به أو قدرتك على المغادرة." },
+      { title: "تشعر بالخوف", meaning: "تذكّر اللحظة التي بدأ فيها الخوف. هل تغيّر شيء في المشهد أم تغيّرت نظرتك إليه؟" },
+      { title: "يتكرر الحلم", meaning: "قارن بين مرتين رأيت فيهما الحلم. ما التفصيل الذي تغيّر، وما الشعور الذي بقي كما هو؟" },
     ],
   };
   return rows[locale as Exclude<DictionaryLocale, "en">] ?? [];
 }
 
-function faqBlock(locale: DictionaryLocale, title: string, subject: string, theme: string, lens: Lens, phrase: string = subject): DreamFaq[] {
+function faqBlock(locale: DictionaryLocale, title: string, subject: string, theme: string, lens: Lens): DreamFaq[] {
   switch (locale) {
     case "es":
       return [
-        { question: `¿Qué significa soñar con ${subject}?`, answer: `${title} suele relacionarse con ${theme}. La emoción, el escenario y lo que ocurrió justo antes y después dan las pistas más personales.` },
-        { question: `¿Soñar con ${subject} es una mala señal?`, answer: `No. ${title} no es automáticamente bueno ni malo y no predice un suceso con fiabilidad. Una versión aterradora puede reflejar estrés; una serena, comprensión o crecimiento.` },
-        { question: `¿Cuál es el significado psicológico de ${subject}?`, answer: `El sentido psicológico de ${title} suele concernir ${lens.psychological}. Compáralo con relaciones, decisiones, presiones y sensaciones actuales.` },
-        { question: `¿Cuál es el significado espiritual de ${subject}?`, answer: `El sentido espiritual de ${title} puede implicar ${lens.spiritual}. Tómalo como invitación a reflexionar y actuar con tino, no como prueba de un vaticinio.` },
-        { question: `¿Por qué sueño una y otra vez con ${subject}?`, answer: `Un ${title} recurrente puede seguir un sentimiento sin resolver, un estrés repetido, una identidad que cambia o una necesidad importante. Anota cada versión y busca emociones, personas, lugares y desenlaces que se repiten.` },
+        { question: `¿Qué significa soñar con ${subject}?`, answer: `Algunos temas posibles son ${theme}. Recuerda el momento que más te llamó la atención. ¿Has sentido algo parecido últimamente?` },
+        { question: "¿Es una mala señal?", answer: "Un sueño que asusta puede dejarte una sensación de alarma al despertar. Esa sensación no predice lo que va a pasar. Fíjate en qué te inquietó y en cómo reaccionaste." },
+        { question: "¿Cómo se interpreta desde la psicología?", answer: `Puedes explorar el sueño a partir de estos temas: ${lens.psychological}. ¿Alguno encaja con una experiencia reciente?` },
+        { question: "¿Qué lectura espiritual puede tener?", answer: `Esta imagen puede invitarte a reflexionar sobre ${lens.spiritual}. Tus creencias y recuerdos influyen en el sentido que le das.` },
+        { question: "¿Por qué se repite este sueño?", answer: "Una preocupación o un recuerdo puede volver mientras duermes. Anota qué cambia de una noche a otra. A veces cambia el escenario, pero se repite la misma emoción." },
       ];
     case "pt":
       return [
-        { question: `O que significa sonhar com ${subject}?`, answer: `${title} costuma relacionar-se com ${theme}. A emoção, o cenário e o que aconteceu logo antes e depois dão as pistas mais pessoais.` },
-        { question: `Sonhar com ${subject} é mau sinal?`, answer: `Não. ${title} não é automaticamente bom nem mau e não prevê um evento com confiabilidade. Uma versão assustadora pode refletir estresse; uma serena, compreensão ou crescimento.` },
-        { question: `Qual é o significado psicológico de ${subject}?`, answer: `O sentido psicológico de ${title} costuma concernir ${lens.psychological}. Compare com relações, decisões, pressões e sensações atuais.` },
-        { question: `Qual é o significado espiritual de ${subject}?`, answer: `O sentido espiritual de ${title} pode envolver ${lens.spiritual}. Trate como convite a refletir e agir com tino, não como prova de um vaticínio.` },
-        { question: `Por que sonho sempre com ${subject}?`, answer: `Um ${title} recorrente pode acompanhar um sentimento sem resolver, um estresse repetido, uma identidade em mudança ou uma necessidade importante. Anote cada versão e procure emoções, pessoas, lugares e desfechos que se repetem.` },
+        { question: `O que significa sonhar com ${subject}?`, answer: `Alguns temas possíveis são ${theme}. Pense no momento do sonho que mais chamou sua atenção. Você sentiu algo parecido nos últimos dias?` },
+        { question: "É um mau sinal?", answer: "Um sonho assustador pode deixar você em alerta depois de acordar. Essa sensação não prevê o futuro. Lembre o que provocou o medo e como você reagiu." },
+        { question: "Como interpretar esse sonho pela psicologia?", answer: `Vale explorar estes temas: ${lens.psychological}. Algum deles ajuda a entender o que você sentiu no sonho?` },
+        { question: "Qual pode ser o sentido espiritual desse sonho?", answer: `A cena pode levar você a refletir sobre ${lens.spiritual}. Suas crenças e lembranças ajudam a dar um sentido pessoal à experiência.` },
+        { question: "Por que esse sonho se repete?", answer: "Uma preocupação ou lembrança pode voltar durante o sono. Anote o que muda a cada vez. Às vezes o cenário é outro, mas a sensação continua a mesma." },
       ];
     case "de":
       return [
-        { question: `Was bedeutet ein Traum von ${subject}?`, answer: `${title} hängt häufig mit ${theme} zusammen. Gefühl, Schauplatz und das, was unmittelbar davor und danach geschah, geben die persönlichsten Hinweise.` },
-        { question: `Ist ein Traum von ${subject} ein schlechtes Zeichen?`, answer: `Nein. ${title} ist nicht automatisch gut oder schlecht und sagt kein Ereignis zuverlässig voraus. Eine ängstliche Fassung kann Stress spiegeln; eine ruhige Verständnis oder Wachstum.` },
-        { question: `Was ist die psychologische Bedeutung von ${subject}?`, answer: `Die psychologische Bedeutung von ${title} betrifft oft ${lens.psychological}. Vergleiche das mit heutigen Beziehungen, Entscheidungen, Druck und Körpergefühlen.` },
-        { question: `Was ist die spirituelle Bedeutung von ${subject}?`, answer: `Die spirituelle Bedeutung von ${title} kann ${lens.spiritual} berühren. Nimm das als Einladung zum Nachdenken und klugen Handeln, nicht als Beweis einer Vorhersage.` },
-        { question: `Warum träume ich immer wieder von ${subject}?`, answer: `Ein wiederkehrendes ${title} kann ein unerledigtes Gefühl, wiederholten Stress, eine sich wandelnde Identität oder ein wichtiges Bedürfnis begleiten. Schreibe jede Fassung auf und suche wiederkehrende Gefühle, Menschen, Orte und Ausgänge.` },
+        { question: `Was kann das Traummotiv „${subject}“ bedeuten?`, answer: `Mögliche Themen sind: ${theme}. Denk an den Moment, der dir besonders im Gedächtnis geblieben ist. Wann hast du dich zuletzt ähnlich gefühlt?` },
+        { question: "Ist dieser Traum ein schlechtes Zeichen?", answer: "Ein beängstigender Traum kann dich nach dem Aufwachen noch beschäftigen. Er sagt kein Unglück voraus. Was genau hat dir Angst gemacht, und wie hast du darauf reagiert?" },
+        { question: "Wie lässt sich der Traum psychologisch deuten?", answer: `Für eine psychologische Deutung kommen diese Themen infrage: ${lens.psychological}. Welches davon passt zu dem, was du gerade erlebst?` },
+        { question: "Wie könnte eine spirituelle Deutung aussehen?", answer: `Die Szene kann zum Nachdenken über folgende Themen anregen: ${lens.spiritual}. Deine eigenen Überzeugungen und Erinnerungen prägen diese Deutung.` },
+        { question: "Warum kehrt dieser Traum immer wieder?", answer: "Eine Sorge oder Erinnerung kann im Schlaf wieder auftauchen. Schreib nach dem Aufwachen auf, was sich verändert hat. Manchmal wechselt der Ort, während das Gefühl gleich bleibt." },
       ];
     case "ru":
       return [
-        { question: `${title}?`, answer: `Чаще всего это ${theme}. Самые точные подсказки дают чувство во сне, место действия и то, что происходило прямо до и после появления образа.` },
-        { question: `Если ${phrase} — это плохой знак?`, answer: `Нет. Сам по себе такой сон не хороший и не плохой и не предсказывает событий. Пугающая версия часто отражает стресс, спокойная — понимание или рост.` },
-        { question: `Что говорит об этом сне психология?`, answer: `За образом обычно стоит что-то из этого ряда: ${lens.psychological}. Сверьте это с тем, что сейчас происходит у вас в отношениях, решениях, нагрузке и самочувствии.` },
-        { question: `Есть ли у этого сна духовное значение?`, answer: `В духовном прочтении сон может касаться того, что за ним стоит: ${lens.spiritual}. Это приглашение подумать и поступить разумно, а не доказательство сверхъестественного предсказания.` },
-        { question: `Почему этот сон повторяется снова и снова?`, answer: `Повторяющийся сон обычно держится на незакрытом чувстве, хроническом стрессе, переменах в самоощущении или важной потребности. Записывайте каждую версию и ищите, что повторяется: чувства, люди, места, развязка.` },
+        { question: title.startsWith("К чему ") ? `${title}?` : "Как понять этот сон?", answer: `Возможные темы сна — ${theme}. Вспомните момент, который запомнился лучше всего. Когда наяву вы испытывали похожее чувство?` },
+        { question: "Предвещает ли этот сон что-то плохое?", answer: "Даже после пробуждения пугающая сцена может казаться реальной. Это ощущение не предсказывает беду. Вспомните, что именно вас встревожило и как вы отреагировали." },
+        { question: "Как понять этот сон с точки зрения психологии?", answer: `Психологическое толкование затрагивает такие темы, как ${lens.psychological}. Какая из них ближе к тому, что вы сейчас переживаете?` },
+        { question: "Какой духовный смысл может быть у этого сна?", answer: `Возможные темы для размышления — ${lens.spiritual}. Какие из них близки вам с учётом ваших убеждений и личного опыта?` },
+        { question: "Почему этот сон повторяется?", answer: "Во сне может возвращаться знакомое переживание или нерешённый вопрос. После пробуждения запишите, что изменилось с прошлой ночи. Иногда место и люди меняются, а ощущение остаётся прежним." },
       ];
     case "ar":
       return [
-        { question: `ماذا يعني حلم ${subject}؟`, answer: `${title} يرتبط غالبًا بـ ${theme}. الشعور والمكان وما جرى قبل الرمز وبعده مباشرة أعطي أدق الإشارات الشخصية.` },
-        { question: `هل حلم ${subject} فأل سيئ؟`, answer: `لا. ${title} ليس خيرًا ولا شرًا تلقائيًا ولا يتنبأ بحدث بيقين. النسخة المخيفة قد تعكس توترًا؛ والهادئة فهمًا أو نموًا.` },
-        { question: `ما المعنى النفسي لـ ${subject}؟`, answer: `المعنى النفسي لـ ${title} يخص غالبًا ${lens.psychological}. قارنه بعلاقاتك وقراراتك وضغوطك وأحاسيس جسدك الآن.` },
-        { question: `ما المعنى الروحي لـ ${subject}؟`, answer: `المعنى الروحي لـ ${title} قد يتصل بـ ${lens.spiritual}. خذه دعوة إلى التأمّل والفعل الرشيد، لا برهانًا على نبوءة.` },
-        { question: `لماذا أحلم بـ ${subject} مرارًا؟`, answer: `تكرار ${title} قد يتابع شعورًا معلّقًا أو ضغطًا متكررًا أو هوية تتغيّر أو حاجة مهمة. سجّل كل نسخة وابحث عن مشاعر وأشخاص وأماكن وخواتيم تتكرر.` },
+        { question: `ماذا يعني حلم ${subject}؟`, answer: `من المعاني المحتملة: ${theme}. تذكّر اللحظة التي بقيت في ذهنك بعد الاستيقاظ. متى شعرت بشيء مماثل في حياتك اليومية؟` },
+        { question: "هل هذا الحلم نذير سوء؟", answer: "قد يترك الحلم المزعج أثرًا بعد الاستيقاظ، لكن الخوف الذي شعرت به لا يتنبأ بما سيحدث. حاول تذكّر ما أخافك وكيف تصرّفت في تلك اللحظة." },
+        { question: "كيف يمكن فهم الحلم من الناحية النفسية؟", answer: `يمكن النظر إلى الحلم من خلال هذه الموضوعات: ${lens.psychological}. أيّ منها يذكّرك بتجربة عشتها مؤخرًا؟` },
+        { question: "ما دلالته الروحية المحتملة؟", answer: `قد يدعوك المشهد إلى التأمل في موضوعات مثل ${lens.spiritual}. لمعتقداتك وذكرياتك دور في المعنى الذي تراه فيه.` },
+        { question: "لماذا يتكرر هذا الحلم؟", answer: "قد تعود ذكرى أو مسألة تشغلك أثناء النوم. دوّن ما يتغيّر من ليلة إلى أخرى. أحيانًا يتبدّل المكان ويبقى الشعور نفسه." },
       ];
     default:
       return [];

@@ -24,7 +24,8 @@ import {
   setGuestCookie,
 } from "../_lib/guestQuota";
 import { dreamLensPrompt, parseDreamLens } from "@/lib/dream-lenses";
-import { isLocale } from "@/lib/i18n/config";
+import { localePath } from "@/lib/i18n/path";
+import { isLocale, LOCALE_META } from "@/lib/i18n/config";
 import { finishAnalysisAttempt, startAnalysisAttempt } from "../_lib/analysisAttempts";
 
 export const runtime = "nodejs";
@@ -106,6 +107,7 @@ export async function POST(req: Request) {
     const query = String(body?.query ?? "").trim();
     const idToken = String(body?.idToken ?? "").trim();
     const lens = parseDreamLens(body?.lens);
+    const lang = isLocale(body?.lang) ? body.lang : "en";
 
     if (!query) {
       return NextResponse.json({ error: "Missing query" }, { status: 400 });
@@ -141,7 +143,6 @@ export async function POST(req: Request) {
     async function adRequired(res: NextResponse) {
       if (res.status !== 401 && res.status !== 402) return finish(res);
       const startedAt = Date.now();
-      const lang = isLocale(body.lang) ? body.lang : "en";
       const attemptId = await startAnalysisAttempt({ text: query, lang, lens, uid, guestId, source: "quick_symbol" }, req);
       if (attemptId) {
         const data = await res.clone().json().catch(() => ({}));
@@ -151,7 +152,7 @@ export async function POST(req: Request) {
       return finish(res);
     }
 
-    const match = findBestDreamMatch(query, lens);
+    const match = findBestDreamMatch(query, lens, lang);
 
     // Strong dictionary match → free
     if (match) {
@@ -171,7 +172,7 @@ export async function POST(req: Request) {
           cost: 0,
           match,
           answer: match.snippet || match.shortMeaning,
-          href: `/dreams/${match.slug}`,
+          href: localePath(`/dreams/${match.slug}`, lang),
           guest: isGuest,
           lens,
         })
@@ -232,7 +233,7 @@ export async function POST(req: Request) {
       const resp = await openai.responses.create({
         model,
         instructions:
-          `You are a concise dream-dictionary assistant. Given a short dream symbol or phrase, write 2–4 short sentences of practical meaning. No medical claims, no predictions, no titles, no bullet lists. Interpretive lens: ${lens}. ${dreamLensPrompt(lens)}`,
+          `You are a concise dream-dictionary assistant. Given a short dream symbol or phrase, write 2–4 short sentences of practical meaning. Write the answer in ${lang === "pt" ? "Brazilian Portuguese" : LOCALE_META[lang].label}. No medical claims, no predictions, no titles, no bullet lists. Interpretive lens: ${lens}. ${dreamLensPrompt(lens)}`,
         input: `Dream symbol / phrase: """${query}"""`,
         reasoning: { effort: OPENAI_REASONING_EFFORT },
       });

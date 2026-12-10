@@ -1,7 +1,7 @@
+import { isLocale } from "@/lib/i18n/config";
 import { NextResponse } from "next/server";
-import { earliestWorldDay, featuredId, featuredSubject, readPublicFeatured, readFeatured } from "@/lib/featuredHoroscope";
-import { canReadFeatured, FeaturedAccessError, openFeatured } from "@/lib/featuredHoroscopeAccess";
-import { featuredAyetExpiry } from "@/lib/featuredHoroscopeAyet";
+import { earliestWorldDay, featuredId, readPublicFeatured } from "@/lib/featuredHoroscope";
+import { canReadFeatured, temporaryFeaturedRead, loadGrantedFeatured, FeaturedAccessError, openFeatured } from "@/lib/featuredHoroscopeAccess";
 import { horoscopeActor, finishAccess } from "@/lib/horoscope/access-http";
 import { HoroscopeAccessError } from "@/lib/horoscope/access";
 
@@ -17,7 +17,8 @@ export async function GET(request: Request) {
       try { featuredId(day); } catch { return NextResponse.json({ error: "INVALID_DAY" }, { status: 400, headers }); }
       if (day > earliestWorldDay()) return NextResponse.json({ forecast: null }, { headers });
     }
-    const forecast = await readPublicFeatured(day ?? earliestWorldDay(), params.get("locale") === "ja" ? "ja" : "en");
+    const locale = params.get("locale");
+    const forecast = await readPublicFeatured(day ?? earliestWorldDay(), isLocale(locale) ? locale : "en");
     return NextResponse.json({ forecast }, { headers });
   } catch (error) {
     console.error("featured horoscope latest", error);
@@ -34,19 +35,18 @@ export async function POST(request: Request) {
     try { featuredId(day); } catch { throw new FeaturedAccessError(400, "INVALID_REQUEST"); }
     if (day > earliestWorldDay()) throw new FeaturedAccessError(404, "NOT_FOUND");
     const accessOnly = body.accessOnly === true;
-    const item = accessOnly ? await readPublicFeatured(day) : await readFeatured(day);
-    if (!item) throw new FeaturedAccessError(404, "NOT_FOUND");
-    const result = accessOnly ? { readingAccess: true } : { forecast: item };
     const { actor, newGuestId } = await horoscopeActor(request);
-    if ("guestId" in actor && !newGuestId) {
-      const expiresAtMs = featuredAyetExpiry(request, day, featuredSubject(actor));
-      if (expiresAtMs) {
-        if (await canReadFeatured(actor, day)) return NextResponse.json(result, { headers });
+    const expiresAtMs = temporaryFeaturedRead(actor, day, request);
+    if (expiresAtMs) {
+      const permanent = await canReadFeatured(actor, day);
+      if (permanent || expiresAtMs > Date.now()) {
+        const result = await loadGrantedFeatured(day, accessOnly);
         const remaining = expiresAtMs - Date.now();
+        if (permanent) return NextResponse.json(result, { headers });
         if (remaining > 0) return NextResponse.json({ ...result, rewardRemainingMs: remaining }, { headers });
       }
     }
-    await openFeatured(actor, day);
+    const result = await openFeatured(actor, day, accessOnly);
     return finishAccess(NextResponse.json(result, { headers }), newGuestId);
   } catch (error) {
     const known = error instanceof FeaturedAccessError || error instanceof HoroscopeAccessError;

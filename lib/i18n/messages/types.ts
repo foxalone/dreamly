@@ -222,6 +222,7 @@ export type UiMessages = {
     pages: string;
     clearSearch: string;
     searchLabel: string;
+    searchResults: string;
     noMatch: string;
     dreamVariation: string;
     parentDream: string;

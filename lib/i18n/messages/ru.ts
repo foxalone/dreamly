@@ -269,6 +269,7 @@ export const RU_MESSAGES: UiMessages = {
     home: "Главная",
     pages: "страниц",
     clearSearch: "Очистить поиск",
+    searchResults: "Результаты поиска по соннику",
     searchLabel: "Поиск по соннику",
     noMatch: "Пока нет такого символа. Попробуйте более общее слово.",
     dreamVariation: "Вариация сна",

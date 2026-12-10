@@ -255,6 +255,7 @@ export const SEEDS_DE: Record<string, SeedL10n> = {
   },
   flying: {
     name: "Fliegen",
+    title: "Traumdeutung: Selbst durch die Luft fliegen",
     summary: "Freiheit, Ehrgeiz, Überblick, Flucht, Selbstvertrauen und der Wunsch, Grenzen zu überschreiten",
   },
   "flying-high": {
@@ -2767,7 +2768,7 @@ export const SEEDS_DE: Record<string, SeedL10n> = {
     focus: "kleine abgestimmte Arbeit, Einbruch ins Private oder viele winzige Aufgaben, die zur Last werden",
   },
   flies: {
-    name: "Fliegen",
+    name: "Fliegen als Insekten",
     focus: "Reizung, Verfall in der Nähe oder etwas Unreines, das den Raum nicht verlässt",
   },
   "insect-swarm": {

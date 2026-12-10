@@ -269,6 +269,7 @@ export const DE_MESSAGES: UiMessages = {
     home: "Start",
     pages: "Seiten",
     clearSearch: "Suche löschen",
+    searchResults: "Suchergebnisse im Traumlexikon",
     searchLabel: "Traumlexikon durchsuchen",
     noMatch: "Noch kein passendes Symbol. Versuche ein weiteres Wort.",
     dreamVariation: "Traumvariante",

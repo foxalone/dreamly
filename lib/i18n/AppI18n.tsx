@@ -6,8 +6,6 @@ import { LocaleProvider } from "./LocaleProvider";
 import { LOCALE_META } from "./config";
 import { getMessages } from "./messages";
 import { localeFromPathname } from "./path";
-import BrowserLanguageSuggestion from "./BrowserLanguageSuggestion";
-import { isJaPilotPath } from "@/lib/jaPilotPaths";
 
 export function LocalizedHtml({ children }: { children: ReactNode }) {
   const locale = localeFromPathname(usePathname() || "/");
@@ -29,7 +27,6 @@ export default function AppI18n({ children }: { children: ReactNode }) {
   return (
     <LocaleProvider locale={locale} messages={getMessages(locale)}>
       {children}
-      {!(pathname.startsWith("/ja/dreams") && isJaPilotPath(pathname)) ? <BrowserLanguageSuggestion /> : null}
     </LocaleProvider>
   );
 }

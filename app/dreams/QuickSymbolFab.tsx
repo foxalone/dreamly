@@ -1,6 +1,8 @@
 "use client";
 
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
+import { formatMessage } from "@/lib/i18n/messages";
+import { quickSymbolCopy } from "@/lib/i18n/quick-symbol";
 import { localePath } from "@/lib/i18n/path";
 import { peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending, type AdUnlockPending } from "@/lib/adUnlock";
 import { queueDreamAnalysis } from "@/lib/dreamAnalysisHandoff";
@@ -28,6 +30,8 @@ import { QUICK_SYMBOL_MODEL } from "@/lib/aiModels";
 const PENDING_KEY = "dreamly:quickSymbolPending";
 
 type QuickResult = {
+  query: string;
+  lens: DreamLens;
   matched: boolean;
   cost: number;
   answer: string;
@@ -96,6 +100,8 @@ export default function QuickSymbolFab() {
   const router = useRouter();
   const locale = useLocale();
   const t = useMessages();
+  const copy = quickSymbolCopy[locale];
+  const limitHint = formatMessage(copy.limit, { max: QUICK_SYMBOL_MAX_WORDS });
   const pathname = usePathname();
   const [user, setUser] = useState<User | null>(null);
   const [authReady, setAuthReady] = useState(false);
@@ -105,6 +111,7 @@ export default function QuickSymbolFab() {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<QuickResult | null>(null);
   const [resultIsGuest, setResultIsGuest] = useState(false);
+  const [savedToDiary, setSavedToDiary] = useState(false);
   const [portalReady, setPortalReady] = useState(false);
   const resumeStarted = useRef(false);
   const [lens, setLens] = useDreamLens();
@@ -148,7 +155,7 @@ export default function QuickSymbolFab() {
 
   async function saveToDiary(params: NonNullable<AdUnlockPending["quickSymbolSave"]>) {
     const u = auth.currentUser;
-    if (!u) return;
+    if (!u) return false;
 
     // Same save rule as the journal (5 free a day per network, then an ad).
     const slot = await fetch("/api/dreams/consume-slot", {
@@ -161,7 +168,7 @@ export default function QuickSymbolFab() {
       if (data?.code === "SAVE_IP_LIMIT") {
         setAdUnlockPending({ kind: "save", quickSymbolSave: params });
         openPaywall({ kind: "save", source: "quick_symbol_save" });
-        return;
+        return false;
       }
       throw new Error(String(data?.error ?? "save slot failed"));
     }
@@ -203,19 +210,21 @@ export default function QuickSymbolFab() {
       authorName: (u.displayName ?? "").trim() || null,
       authorEmail: (u.email ?? "").trim() || null,
     });
+    return true;
   }
 
   async function runLookup(rawQuery: string, currentUser: User | null, nextLens = lens) {
     const q = rawQuery.trim();
     setError(null);
     setResult(null);
+    setSavedToDiary(false);
 
     if (!q) {
-      setError("Type a short dream symbol.");
+      setError(copy.invalid);
       return;
     }
     if (countWords(q) > QUICK_SYMBOL_MAX_WORDS) {
-      setError(`Use up to ${QUICK_SYMBOL_MAX_WORDS} words.`);
+      setError(limitHint);
       return;
     }
 
@@ -241,10 +250,13 @@ export default function QuickSymbolFab() {
           router.push(queueDreamAnalysis(q, locale, nextLens, false));
           return;
         }
-        throw new Error(data?.error ?? "Quick symbol failed");
+        setError(copy.unavailable);
+        return;
       }
 
       const next: QuickResult = {
+        query: q,
+        lens: nextLens,
         matched: !!data.matched,
         cost: Number(data.cost ?? 0) || 0,
         answer: String(data.answer ?? "").trim(),
@@ -267,7 +279,7 @@ export default function QuickSymbolFab() {
       });
 
       try {
-        await saveToDiary({
+        const saved = await saveToDiary({
           query: q,
           answer: next.answer,
           matched: next.matched,
@@ -275,18 +287,20 @@ export default function QuickSymbolFab() {
           cost: next.cost,
           lens: nextLens,
         });
+        setSavedToDiary(saved);
       } catch (err) {
         console.warn("quick symbol diary save failed", err);
+        setError(copy.saveFailed);
       }
-    } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "Something went wrong");
+    } catch {
+      setError(copy.unavailable);
     } finally {
       setBusy(false);
     }
   }
 
-  function goToSignIn(pendingQuery: string) {
-    writePending(pendingQuery, lens);
+  function goToSignIn(resultToSave: QuickResult) {
+    writePending(resultToSave.query, resultToSave.lens);
     const returnTo = `${pathname || "/dreams"}${typeof window !== "undefined" ? window.location.search : ""}`;
     router.push(`${localePath("/signin", locale)}?next=${encodeURIComponent(returnTo)}`);
   }
@@ -295,17 +309,7 @@ export default function QuickSymbolFab() {
     e.preventDefault();
     if (busy) return;
 
-    const q = query.trim();
-    if (!q) {
-      setError("Type a short dream symbol.");
-      return;
-    }
-    if (countWords(q) > QUICK_SYMBOL_MAX_WORDS) {
-      setError(`Use up to ${QUICK_SYMBOL_MAX_WORDS} words.`);
-      return;
-    }
-
-    await runLookup(q, user);
+    await runLookup(query, user);
   }
 
   // After sign-in or ad return: restore the exact query and lens.
@@ -317,9 +321,9 @@ export default function QuickSymbolFab() {
       const saved = pendingSave.quickSymbolSave;
       setQuery(saved.query);
       setLens(saved.lens);
-      setResult({ matched: saved.matched, cost: saved.cost, answer: saved.answer, href: saved.slug ? localePath(`/dreams/${saved.slug}`, locale) : null });
+      setResult({ query: saved.query, lens: saved.lens, matched: saved.matched, cost: saved.cost, answer: saved.answer, href: saved.slug ? localePath(`/dreams/${saved.slug}`, locale) : null });
       setOpen(true);
-      void saveToDiary(saved).catch(() => setError(t.plansModal.adFailed));
+      void saveToDiary(saved).then(setSavedToDiary).catch(() => setError(copy.saveFailed));
       return;
     }
     const action = peekAdUnlockPending("analysis");
@@ -366,20 +370,17 @@ export default function QuickSymbolFab() {
                       id="quick-symbol-title"
                       className="text-lg font-semibold text-[var(--dd-text)]"
                     >
-                      Quick symbol
+                      {copy.title}
                     </h2>
-                    <p className="mt-1 text-xs text-[var(--dd-muted)]">
-                      Up to {QUICK_SYMBOL_MAX_WORDS} words. Dictionary matches are always free.
-                      {user
-                        ? " Unknown symbols cost 1 credit."
-                        : ` ${t.home.askHint}`}
+                    <p id="quick-symbol-hint" className="mt-1 text-xs text-[var(--dd-muted)]">
+                      {limitHint} {copy.dictionary} {user ? copy.member : null}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => !busy && setOpen(false)}
                     className="grid size-8 place-items-center rounded-full text-[var(--dd-subtle)] hover:bg-[var(--dd-surface-hover)]"
-                    aria-label="Close"
+                    aria-label={t.symbolPrompt.close}
                   >
                     <X size={16} />
                   </button>
@@ -391,7 +392,9 @@ export default function QuickSymbolFab() {
                     onChange={(e) => setQuery(e.target.value)}
                     rows={3}
                     maxLength={120}
-                    placeholder="e.g. snake, teeth falling out, tunnel…"
+                    placeholder={copy.placeholder}
+                    aria-label={copy.title}
+                    aria-describedby="quick-symbol-hint"
                     className="w-full resize-none rounded-xl border border-[var(--dd-border)] bg-[var(--dd-bg)] px-3 py-2.5 text-sm text-[var(--dd-text)] outline-none focus:border-violet-400/40"
                     disabled={busy}
                     autoFocus
@@ -399,17 +402,17 @@ export default function QuickSymbolFab() {
                   <DreamLensChips value={lens} onChange={setLens} disabled={busy} tone="onDictionary" />
                   <div className="flex items-center justify-between gap-2 text-xs text-[var(--dd-subtle)]">
                     <span>
-                      {countWords(query)} / {QUICK_SYMBOL_MAX_WORDS} words
+                      {formatMessage(copy.words, { count: countWords(query), max: QUICK_SYMBOL_MAX_WORDS })}
                     </span>
                     {user ? (
                       <span className="truncate max-w-[180px]">{user.email}</span>
                     ) : (
-                      <span>1 free lookup</span>
+                      <span>{copy.guest}</span>
                     )}
                   </div>
 
                   {error ? (
-                    <div className="rounded-xl border border-red-500/30 bg-red-600/10 px-3 py-2 text-xs text-red-200">
+                    <div role="alert" className="rounded-xl border border-red-500/30 bg-red-600/10 px-3 py-2 text-xs text-red-200">
                       {error}
                     </div>
                   ) : null}
@@ -422,21 +425,21 @@ export default function QuickSymbolFab() {
                     {busy ? (
                       <>
                         <Loader2 className="animate-spin" size={16} />
-                        Looking up…
+                        {copy.looking}
                       </>
                     ) : (
-                      "Get meaning"
+                      copy.lookup
                     )}
                   </button>
                 </form>
 
                 {result ? (
-                  <div className="mt-4 rounded-xl border border-[var(--dd-border)] bg-[var(--dd-bg)] p-4">
+                  <div aria-live="polite" className="mt-4 rounded-xl border border-[var(--dd-border)] bg-[var(--dd-bg)] p-4">
                     <div className="flex items-center justify-between gap-2 text-xs text-[var(--dd-subtle)]">
                       <span>
                         {result.matched
-                          ? `${result.match?.icon ?? "🌙"} ${result.match?.title ?? "Match"}`
-                          : "AI draft"}
+                          ? `${result.match?.icon ?? "🌙"} ${result.match?.title ?? copy.match}`
+                          : copy.ai}
                       </span>
                     </div>
                     <p className="mt-2 text-sm leading-relaxed text-[var(--dd-text)] whitespace-pre-wrap">
@@ -448,32 +451,32 @@ export default function QuickSymbolFab() {
                         onClick={() => setOpen(false)}
                         className="mt-3 inline-flex text-sm font-semibold text-[var(--dd-accent-text)] hover:underline"
                       >
-                        Open full page →
+                        {copy.open} <span aria-hidden="true" className="ms-1">{locale === "ar" ? "←" : "→"}</span>
                       </Link>
                     ) : null}
                     {resultIsGuest ? (
                       <div className="mt-3 border-t border-[var(--dd-border)] pt-3">
                         <p className="text-xs text-[var(--dd-muted)]">
                           {result.matched
-                            ? "Sign in to save this to your dream journal."
-                            : "That was your free AI answer. Sign in to save it and keep asking."}
+                            ? copy.saveMatch
+                            : copy.saveAI}
                         </p>
                         <button
                           type="button"
                           onClick={() => {
                             trackEvent("upgrade_prompt", { source: "quick_symbol_guest" });
-                            goToSignIn(query.trim() || "");
+                            goToSignIn(result);
                           }}
                           className="mt-2 inline-flex items-center rounded-full bg-violet-500 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-violet-400"
                         >
-                          Save it — sign in
+                          {copy.signIn}
                         </button>
                       </div>
-                    ) : (
-                      <p className="mt-2 text-xs text-[var(--dd-subtle)]">
-                        Saved to your journal (Quick / dreamer).
+                    ) : savedToDiary ? (
+                      <p role="status" className="mt-2 text-xs text-[var(--dd-subtle)]">
+                        {copy.saved}
                       </p>
-                    )}
+                    ) : null}
                   </div>
                 ) : null}
               </div>

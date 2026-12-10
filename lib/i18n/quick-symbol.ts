@@ -1,0 +1,173 @@
+import type { Locale } from "./config";
+
+type QuickSymbolCopy = {
+  title: string;
+  limit: string;
+  dictionary: string;
+  member: string;
+  placeholder: string;
+  words: string;
+  guest: string;
+  lookup: string;
+  looking: string;
+  invalid: string;
+  unavailable: string;
+  saveFailed: string;
+  match: string;
+  ai: string;
+  open: string;
+  saveMatch: string;
+  saveAI: string;
+  signIn: string;
+  saved: string;
+};
+
+export const quickSymbolCopy: Record<Locale, QuickSymbolCopy> = {
+  en: {
+    title: "Quick symbol",
+    limit: "Use up to {max} words.",
+    dictionary: "Dictionary matches are always free.",
+    member: "AI interpretations use your available analyses.",
+    placeholder: "For example, a snake, teeth falling out, or a tunnel",
+    words: "{count}/{max} words",
+    guest: "1 free AI lookup per day",
+    lookup: "Get meaning",
+    looking: "Looking up…",
+    invalid: "Enter a short dream symbol or phrase.",
+    unavailable: "Couldn’t look up this symbol. Please try again.",
+    saveFailed: "Couldn’t save this entry to your journal. Please try again.",
+    match: "Dictionary match",
+    ai: "AI interpretation",
+    open: "Read the full article",
+    saveMatch: "Sign in to save this meaning to your dream journal.",
+    saveAI: "Sign in to save this interpretation to your dream journal and ask about another symbol.",
+    signIn: "Sign in to save",
+    saved: "Saved to your dream journal.",
+  },
+  es: {
+    title: "Consulta rápida de símbolos",
+    limit: "Usa hasta {max} palabras.",
+    dictionary: "Las consultas al diccionario siempre son gratis.",
+    member: "Las interpretaciones con IA cuentan como uno de tus análisis disponibles.",
+    placeholder: "Por ejemplo, una serpiente, dientes que se caen o un túnel",
+    words: "{count}/{max} palabras",
+    guest: "1 consulta gratuita con IA al día",
+    lookup: "Consultar significado",
+    looking: "Buscando…",
+    invalid: "Escribe un símbolo de tu sueño o una frase breve.",
+    unavailable: "No se pudo consultar el significado. Inténtalo de nuevo.",
+    saveFailed: "No se pudo guardar la entrada en tu diario. Inténtalo de nuevo.",
+    match: "Coincidencia en el diccionario",
+    ai: "Interpretación con IA",
+    open: "Leer el artículo completo",
+    saveMatch: "Inicia sesión para guardar este significado en tu diario de sueños.",
+    saveAI: "Inicia sesión para guardar la interpretación en tu diario y consultar otro símbolo.",
+    signIn: "Iniciar sesión para guardar",
+    saved: "Se guardó en tu diario de sueños.",
+  },
+  ar: {
+    title: "تفسير سريع لرمز",
+    limit: "اكتب {max} كلمات على الأكثر.",
+    dictionary: "البحث عن الرموز الموجودة في القاموس مجاني دائمًا.",
+    member: "يُحتسب التفسير بالذكاء الاصطناعي ضمن التفسيرات المتاحة لك.",
+    placeholder: "مثلًا: ثعبان، سقوط الأسنان، نفق",
+    words: "عدد الكلمات: {count} من {max}",
+    guest: "تفسير مجاني واحد بالذكاء الاصطناعي يوميًا",
+    lookup: "عرض المعنى",
+    looking: "جارٍ البحث…",
+    invalid: "اكتب رمزًا من حلمك أو عبارة قصيرة.",
+    unavailable: "تعذّر البحث عن معنى الرمز. حاول مرة أخرى.",
+    saveFailed: "تعذّر حفظ التفسير في يومياتك. حاول مرة أخرى.",
+    match: "نتيجة من القاموس",
+    ai: "تفسير بالذكاء الاصطناعي",
+    open: "قراءة المقال كاملًا",
+    saveMatch: "سجّل الدخول لحفظ هذا المعنى في يوميات أحلامك.",
+    saveAI: "سجّل الدخول لحفظ التفسير في يوميات أحلامك والاستفسار عن رمز آخر.",
+    signIn: "تسجيل الدخول للحفظ",
+    saved: "حُفظ التفسير في يوميات أحلامك.",
+  },
+  pt: {
+    title: "Consulta rápida de símbolos",
+    limit: "Use até {max} palavras.",
+    dictionary: "Consultar símbolos do dicionário é sempre grátis.",
+    member: "Interpretações com IA usam uma das suas análises disponíveis.",
+    placeholder: "Por exemplo, uma cobra, dentes caindo ou um túnel",
+    words: "{count}/{max} palavras",
+    guest: "1 consulta grátis com IA por dia",
+    lookup: "Ver significado",
+    looking: "Buscando…",
+    invalid: "Digite um símbolo do sonho ou uma frase curta.",
+    unavailable: "Não foi possível consultar o significado. Tente novamente.",
+    saveFailed: "Não foi possível salvar a entrada no diário. Tente novamente.",
+    match: "Resultado do dicionário",
+    ai: "Interpretação com IA",
+    open: "Ler o artigo completo",
+    saveMatch: "Entre para salvar este significado no seu diário de sonhos.",
+    saveAI: "Entre para salvar a interpretação no seu diário e consultar outro símbolo.",
+    signIn: "Entrar para salvar",
+    saved: "Interpretação salva no seu diário de sonhos.",
+  },
+  de: {
+    title: "Traumsymbol nachschlagen",
+    limit: "Gib höchstens {max} Wörter ein.",
+    dictionary: "Treffer im Traumlexikon sind immer kostenlos.",
+    member: "Eine KI-Deutung zählt als eine deiner verfügbaren Analysen.",
+    placeholder: "Zum Beispiel eine Schlange, ausfallende Zähne oder ein Tunnel",
+    words: "{count}/{max} Wörter",
+    guest: "1 kostenlose KI-Deutung pro Tag",
+    lookup: "Bedeutung anzeigen",
+    looking: "Suche läuft…",
+    invalid: "Gib ein Traumsymbol oder einen kurzen Ausdruck ein.",
+    unavailable: "Die Bedeutung konnte nicht abgerufen werden. Versuche es bitte erneut.",
+    saveFailed: "Der Eintrag konnte nicht im Tagebuch gespeichert werden. Versuche es bitte erneut.",
+    match: "Treffer im Traumlexikon",
+    ai: "KI-Deutung",
+    open: "Zum vollständigen Artikel",
+    saveMatch: "Melde dich an, um diese Bedeutung in deinem Traumtagebuch zu speichern.",
+    saveAI: "Melde dich an, um die Deutung in deinem Traumtagebuch zu speichern und nach einem weiteren Symbol zu fragen.",
+    signIn: "Anmelden und speichern",
+    saved: "In deinem Traumtagebuch gespeichert.",
+  },
+  ru: {
+    title: "Значение символа",
+    limit: "Введите до {max} слов.",
+    dictionary: "Толкования из сонника всегда бесплатны.",
+    member: "Толкование с ИИ использует один из доступных вам разборов.",
+    placeholder: "Например, змея, выпадающие зубы или тоннель",
+    words: "Слов: {count} из {max}",
+    guest: "1 бесплатное толкование с ИИ в день",
+    lookup: "Узнать значение",
+    looking: "Ищем значение…",
+    invalid: "Введите символ из сна или короткую фразу.",
+    unavailable: "Не удалось найти толкование. Попробуйте ещё раз.",
+    saveFailed: "Не удалось сохранить запись в дневнике. Попробуйте ещё раз.",
+    match: "Статья из сонника",
+    ai: "Толкование с ИИ",
+    open: "Читать статью целиком",
+    saveMatch: "Войдите, чтобы сохранить это значение в дневнике снов.",
+    saveAI: "Войдите, чтобы сохранить толкование в дневнике снов и задать вопрос о другом символе.",
+    signIn: "Войти и сохранить",
+    saved: "Толкование сохранено в дневнике снов.",
+  },
+  ja: {
+    title: "夢のモチーフを調べる",
+    limit: "{max}語以内で入力してください。",
+    dictionary: "夢占い辞典に載っているモチーフは無料で調べられます。",
+    member: "AIによる読み解きには、利用可能な分析回数を1回分使います。",
+    placeholder: "例：蛇、歯が抜ける、トンネル",
+    words: "語数：{count} / {max}",
+    guest: "AIによる読み解きは1日1回無料",
+    lookup: "意味を調べる",
+    looking: "検索中…",
+    invalid: "夢に出てきたものを単語か短いフレーズで入力してください。",
+    unavailable: "意味を調べられませんでした。もう一度お試しください。",
+    saveFailed: "夢日記に保存できませんでした。もう一度お試しください。",
+    match: "夢占い辞典の検索結果",
+    ai: "AIによる読み解き",
+    open: "記事を読む",
+    saveMatch: "ログインすると、この意味を夢日記に保存できます。",
+    saveAI: "ログインすると、この読み解きを夢日記に保存し、ほかのモチーフについても質問できます。",
+    signIn: "ログインして保存",
+    saved: "夢日記に保存しました。",
+  },
+};

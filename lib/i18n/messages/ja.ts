@@ -137,7 +137,7 @@ export const JA_MESSAGES: UiMessages = {
     remainingToday: "本日はあと{n}回", signOut: "ログアウト", notSignedIn: "ログインしていません", signInHint: "画面上部からログインしてください", commentXpTotal: "コメントで獲得したXP：{n}",
   },
   chrome: {
-    home: "ホーム", pages: "ページ", clearSearch: "検索をクリア", searchLabel: "夢占い辞典を検索", noMatch: "一致するモチーフがありません。別の言葉で探してみましょう。",
+    home: "ホーム", pages: "ページ", clearSearch: "検索をクリア", searchResults: "夢占い辞典の検索結果", searchLabel: "夢占い辞典を検索", noMatch: "一致するモチーフがありません。別の言葉で探してみましょう。",
     dreamVariation: "場面別の夢", parentDream: "元のモチーフ", coreSymbol: "主なモチーフ", generalMeaning: "基本の読み解き", commonScenarios: "よくある場面",
     watchVideo: "動画を見る", watchVideoMinutes: "{minutes}分の動画を見る", siblingPages: "よく似た夢", longTail: "場面別の読み解き",
     relatedVariations: "{name}にまつわる夢", commonVariations: "この夢でよくある場面", popularQuestions: "よくある質問", peopleAlsoAsk: "あわせて読まれている質問",

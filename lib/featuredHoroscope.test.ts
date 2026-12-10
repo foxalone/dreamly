@@ -19,38 +19,51 @@ test("the model-generated sample has every section", () => {
   assert.notEqual(item.model, "sample");
 });
 
-test("the Japanese public edition covers every archived day without including gated prose", async () => {
-  const { default: archive } = await import("./featured-horoscope-ja-public.json");
-  const { isJapanesePreview, publicFeatured } = await import("./featuredHoroscope");
+test("every archived edition has public headlines and teasers in all six translated languages", async () => {
+  const { PREFIX_LOCALES } = await import("./i18n/config");
+  const { isLocalizedPreview, publicFeatured } = await import("./featuredHoroscope");
   const start = Date.parse("2026-11-05T00:00:00Z");
-  assert.equal(Object.keys(archive).length, 36);
-  for (let offset = 0; offset < 36; offset++) {
-    const day = new Date(start + offset * 86_400_000).toISOString().slice(0, 10);
-    const archived = archive[day as keyof typeof archive];
-    assert.deepEqual(Object.keys(archived).sort(), ["headline", "teaser"]);
-    assert.ok(isJapanesePreview(archived));
-    const english = { ...validateFeatured(sample), day };
-    const japanese = publicFeatured(english, "ja");
-    assert.deepEqual(japanese, { ...archived, day, sign: english.sign, publishedAtMs: english.publishedAtMs, language: "ja" });
-    assert.equal(publicFeatured(english).teaser, english.teaser);
+  for (const lang of PREFIX_LOCALES) {
+    const { default: archive } = await import(`./featured-horoscope-${lang}-public.json`);
+    assert.equal(Object.keys(archive).length, 36, lang);
+    for (let offset = 0; offset < 36; offset++) {
+      const day = new Date(start + offset * 86_400_000).toISOString().slice(0, 10);
+      const copy = archive[day];
+      assert.deepEqual(Object.keys(copy).sort(), ["headline", "teaser"]);
+      assert.ok(isLocalizedPreview(copy, lang), `${day} ${lang}`);
+      const original = { ...validateFeatured(sample), day };
+      assert.deepEqual(publicFeatured(original, lang), { ...copy, day, sign: original.sign, publishedAtMs: original.publishedAtMs, language: lang });
+      assert.equal(publicFeatured(original).teaser, original.teaser);
+    }
   }
 });
 
-test("new forecasts generate Japanese public previews in the original request", async () => {
+test("new forecasts generate all previews in the original request and preserve legacy Japanese documents", async () => {
   const { generateFeatured } = await import("./featuredHoroscopeGenerate");
   const { publicFeatured } = await import("./featuredHoroscope");
-  const japanesePreview = { headline: "問いを見直す日", teaser: "予定を決める前に、相手の話に耳を傾けてみましょう。" };
+  const { PREFIX_LOCALES } = await import("./i18n/config");
+  const localizedPreviews = {
+    ar: { headline: "خطوة صغيرة", teaser: "فكّر في خطة اليوم قبل أن تعطي جوابك." },
+    de: { headline: "Erst einmal zuhören", teaser: "Nimm dir Zeit für eine offene Frage." },
+    es: { headline: "Escucha antes de decidir", teaser: "Haz una pregunta antes de decidir qué hacer." },
+    ja: { headline: "問いを見直す日", teaser: "予定を決める前に、相手の話に耳を傾けてみましょう。" },
+    pt: { headline: "Uma pausa para ouvir", teaser: "Faça uma pergunta antes de decidir o próximo passo." },
+    ru: { headline: "Время задать вопрос", teaser: "Перед разговором уточните, что вы хотите спросить." },
+  };
   let calls = 0;
   const fakeClient = {
-    responses: { create: async (params: { text: { format: { schema: {required: string[]} } } }) => {
-      assert.ok(params.text.format.schema.required.includes("japanesePreview"));
+    responses: { create: async (params: { text: { format: { schema: { properties: { localizedPreviews: { required: string[] } } } } } }) => {
+      assert.deepEqual(params.text.format.schema.properties.localizedPreviews.required, [...PREFIX_LOCALES]);
       calls++;
-      return { status: "completed", output_text: JSON.stringify({ ...sample, japanesePreview }) };
+      return { status: "completed", output_text: JSON.stringify({ ...sample, localizedPreviews }) };
     } },
   };
   const day = "2026-12-11";
   const forecast = await generateFeatured(day, "aries", fakeClient as unknown as import("openai").default);
   assert.equal(calls, 1);
-  assert.equal(publicFeatured(forecast, "ja").teaser, japanesePreview.teaser);
-  assert.equal(publicFeatured(forecast, "en").teaser, sample.teaser);
+  for (const lang of PREFIX_LOCALES) assert.equal(publicFeatured(forecast, lang).teaser, localizedPreviews[lang].teaser);
+  assert.equal(publicFeatured(forecast).teaser, sample.teaser);
+  const legacy = { ...validateFeatured(sample), day, japanesePreview: localizedPreviews.ja };
+  assert.equal(publicFeatured(legacy, "ja").teaser, localizedPreviews.ja.teaser);
+  assert.equal(publicFeatured(legacy, "es").language, "en");
 });

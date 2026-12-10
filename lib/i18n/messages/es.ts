@@ -269,6 +269,7 @@ export const ES_MESSAGES: UiMessages = {
     home: "Inicio",
     pages: "páginas",
     clearSearch: "Borrar búsqueda",
+    searchResults: "Resultados de la búsqueda de sueños",
     searchLabel: "Buscar en el diccionario de sueños",
     noMatch: "Aún no hay un símbolo que coincida. Prueba una palabra más amplia.",
     dreamVariation: "Variación del sueño",

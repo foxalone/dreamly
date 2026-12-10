@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Globe2, X } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
+import { isJaPilotPath } from "@/lib/jaPilotPaths";
 import { AD_UNLOCK_PATH } from "@/lib/adUnlock";
 import { LOCALE_META } from "./config";
 import { browserLocale, suggestedLanguagePath } from "./browser-language";
@@ -29,7 +30,7 @@ export default function BrowserLanguageSuggestion() {
   const suggestedPath = suggestedLanguagePath(pathname, preferred);
   const suggestionKey = `${pathname}:${preferred}`;
 
-  if (pathname === AD_UNLOCK_PATH || !preferred || !suggestedPath || dismissed === suggestionKey ||
+  if ((pathname.startsWith("/ja/dreams") && isJaPilotPath(pathname)) || pathname === AD_UNLOCK_PATH || !preferred || !suggestedPath || dismissed === suggestionKey ||
       (typeof document !== "undefined" && document.querySelector("[data-not-found]"))) return null;
 
   const m = browserLanguageMessages[preferred];
@@ -44,7 +45,7 @@ export default function BrowserLanguageSuggestion() {
       lang={meta.htmlLang}
       dir={meta.dir}
       aria-label={m.title}
-      className="fixed inset-x-3 bottom-[calc(var(--app-nav-height,4rem)+env(safe-area-inset-bottom)+1rem)] z-40 mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 text-[var(--text)] shadow-xl"
+      className="flex items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 text-[var(--text)] shadow-xl"
       style={preferred === "ar" ? { fontFamily: '"Noto Sans Arabic", sans-serif' } : undefined}
     >
       <Globe2 size={22} className="shrink-0 text-violet-500" aria-hidden="true" />

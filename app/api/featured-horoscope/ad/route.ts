@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { earliestWorldDay, readFeatured } from "@/lib/featuredHoroscope";
+import { earliestWorldDay, readPublicFeatured } from "@/lib/featuredHoroscope";
 import { completeFeaturedAd, FeaturedAccessError, startFeaturedAd, validateAdInput } from "@/lib/featuredHoroscopeAccess";
 import { featuredAyetSettings } from "@/lib/featuredHoroscopeAyet";
 import { horoscopeActor, finishAccess } from "@/lib/horoscope/access-http";
@@ -18,8 +18,8 @@ export async function POST(request: Request) {
     const { actor, newGuestId } = await horoscopeActor(request);
     if (body.action === "start") {
       const input = validateAdInput(body);
-      if (input.day > earliestWorldDay() || !await readFeatured(input.day)) throw new FeaturedAccessError(404, "NOT_FOUND");
-      const challenge = await startFeaturedAd(actor, input);
+      if (input.day > earliestWorldDay() || !await readPublicFeatured(input.day)) throw new FeaturedAccessError(404, "NOT_FOUND");
+      const challenge = await startFeaturedAd(actor, input, Date.now(), request);
       const ayetFallback = "guestId" in actor && input.purpose === "read" && !!featuredAyetSettings();
       return finishAccess(NextResponse.json({ challenge, ayetFallback }, { headers }), newGuestId);
     }

@@ -3416,7 +3416,7 @@ export const SEEDS_PT: Record<string, SeedL10n> = {
     focus: "um vínculo real reaparecido à noite, proteção ou uma qualidade dele que a vida acordada estava ocupada demais para notar",
   },
   "lost-child": {
-    name: "uma criança perdida",
+    name: "uma criança que você perde de vista",
     focus: "medo de falhar numa responsabilidade, um eu mais jovem que você não acha ou um laço que saiu do campo de visão",
   },
   "unknown-child": {

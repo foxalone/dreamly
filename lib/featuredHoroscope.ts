@@ -1,6 +1,14 @@
+import type { Transaction } from "firebase-admin/firestore";
 import { createHash } from "node:crypto";
+import { translationMatchesTarget } from "@/lib/translationScript";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { SIGNS, isSign, type Sign } from "@/lib/horoscope/model";
+import { isPrefixLocale, type Locale, type PrefixLocale } from "@/lib/i18n/config";
+import germanArchive from "@/lib/featured-horoscope-de-public.json";
+import spanishArchive from "@/lib/featured-horoscope-es-public.json";
+import arabicArchive from "@/lib/featured-horoscope-ar-public.json";
+import portugueseArchive from "@/lib/featured-horoscope-pt-public.json";
+import russianArchive from "@/lib/featured-horoscope-ru-public.json";
 import japaneseArchive from "@/lib/featured-horoscope-ja-public.json";
 import sample from "@/lib/featured-horoscope-sample.json";
 
@@ -8,6 +16,7 @@ type PreviewCopy = { headline: string; teaser: string };
 
 export type FeaturedForecast = {
   japanesePreview?: PreviewCopy;
+  localizedPreviews?: Partial<Record<PrefixLocale, PreviewCopy>>;
   day: string;
   sign: Sign;
   headline: string;
@@ -53,42 +62,50 @@ export function validateFeatured(value: unknown): FeaturedForecast {
   return data as FeaturedForecast;
 }
 
-const archive: Readonly<Record<string, PreviewCopy>> = japaneseArchive;
-type PreviewFields = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs" | "japanesePreview">;
+const archive: Record<PrefixLocale, Readonly<Record<string, PreviewCopy>>> = {
+  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive,
+};
+type PreviewFields = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs" | "japanesePreview" | "localizedPreviews">;
 
-export function isJapanesePreview(value: unknown): value is PreviewCopy {
+export function isLocalizedPreview(value: unknown, locale: PrefixLocale): value is PreviewCopy {
   if (!value || typeof value !== "object") return false;
   return (["headline", "teaser"] as const).every(key => {
     const text = (value as Record<string, unknown>)[key];
-    return typeof text === "string" && /[ぁ-んァ-ヶ一-龯]/u.test(text) && text.length <= (key === "headline" ? 120 : 360);
+    return typeof text === "string" && translationMatchesTarget(text, locale) && text.length <= (key === "headline" ? 120 : 360);
   });
 }
 
-export function publicFeatured(item: PreviewFields, locale = "en") {
+export function publicFeatured(item: PreviewFields, locale: Locale = "en") {
   const { day, sign, headline, teaser, publishedAtMs } = item;
-  const japanese = locale === "ja" && (isJapanesePreview(item.japanesePreview) ? item.japanesePreview : archive[day]);
+  let translated: PreviewCopy | undefined;
+  if (isPrefixLocale(locale)) {
+    const saved = item.localizedPreviews?.[locale];
+    if (isLocalizedPreview(saved, locale)) translated = saved;
+    else if (locale === "ja" && isLocalizedPreview(item.japanesePreview, locale)) translated = item.japanesePreview;
+    else translated = archive[locale][day];
+  }
   return {
     day, sign, publishedAtMs,
-    headline: japanese ? japanese.headline : headline,
-    teaser: japanese ? japanese.teaser : teaser,
-    language: japanese ? "ja" as const : "en" as const,
+    headline: translated?.headline ?? headline,
+    teaser: translated?.teaser ?? teaser,
+    language: translated ? locale : "en" as const,
   };
 }
 
 /** Only public fields cross the database boundary when rendering a preview. */
-export async function readPublicFeatured(day: string, locale = "en") {
+export async function readPublicFeatured(day: string, locale: Locale = "en", tx?: Transaction) {
   featuredId(day);
   try {
     const db = adminFirestore();
-    const [snapshot] = await db.getAll(db.collection("featured_horoscopes").doc(day), {
-      fieldMask: ["day", "sign", "headline", "teaser", "publishedAtMs", ...(locale === "ja" ? ["japanesePreview"] : [])],
+    const [snapshot] = await (tx ?? db).getAll(db.collection("featured_horoscopes").doc(day), {
+      fieldMask: ["day", "sign", "headline", "teaser", "publishedAtMs", ...(locale !== "en" ? [`localizedPreviews.${locale}`] : []), ...(locale === "ja" ? ["japanesePreview"] : [])],
     });
     if (snapshot.exists) {
       const data = snapshot.data();
       if (!data || data.day !== day || !isSign(data.sign) || typeof data.headline !== "string" ||
         typeof data.teaser !== "string" || !Number.isFinite(data.publishedAtMs)) throw new Error("Invalid forecast preview");
       return publicFeatured({ day, sign: data.sign, headline: data.headline, teaser: data.teaser,
-        publishedAtMs: data.publishedAtMs, japanesePreview: data.japanesePreview }, locale);
+        publishedAtMs: data.publishedAtMs, japanesePreview: data.japanesePreview, localizedPreviews: data.localizedPreviews }, locale);
     }
   } catch (error) {
     if (day !== sample.day) throw error;
@@ -102,10 +119,13 @@ export function featuredSubject(actor: { uid: string } | { guestId: string }) {
   return createHash("sha256").update(value).digest("hex");
 }
 
-export async function readFeatured(day: string): Promise<FeaturedForecast | null> {
+export async function readFeatured(day: string, tx?: Transaction): Promise<FeaturedForecast | null> {
   featuredId(day);
   try {
-    const snap = await adminFirestore().collection("featured_horoscopes").doc(day).get();
+    const db = adminFirestore();
+    const [snap] = await (tx ?? db).getAll(db.collection("featured_horoscopes").doc(day), {
+      fieldMask: ["day", "sign", "publishedAtMs", "model", "headline", "teaser", "opening", "relationships", "work", "wellbeing", "takeaway"],
+    });
     if (snap.exists) return validateFeatured(snap.data());
   } catch (error) {
     if (day !== sample.day) throw error;

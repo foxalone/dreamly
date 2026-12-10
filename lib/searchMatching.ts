@@ -2,6 +2,9 @@ export function normalizeMatchText(value: string) {
   return value
     .normalize("NFKC")
     .toLowerCase()
+    // Harakat and kashida are optional in Arabic search. Preserve word boundaries.
+    .replace(/[\u0640\u064B-\u0652\u0670]/g, "")
+    .replace(/[أإآٱ]/g, "ا")
     .replace(/[-_]+/g, " ")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim()
@@ -36,20 +39,29 @@ export function prepareSearchCandidate(candidate: { title: string; slug: string;
   };
 }
 
+/** Typeahead accepts prefixes and phrases inside a candidate, with exact aliases first. */
+export function scoreDictionaryLookup(query: string, candidate: ReturnType<typeof prepareSearchCandidate>) {
+  if (!query) return 0;
+  const { title, slug, aliases } = candidate;
+  if (title === query || slug === query || aliases.includes(query)) return 4;
+  if (title.startsWith(query) || slug.startsWith(query)) return 3;
+  const phrase = ` ${query} `;
+  if (aliases.some((alias) => ` ${alias} `.includes(phrase))) return 2;
+  return ` ${title} `.includes(phrase) || ` ${slug} `.includes(phrase) ? 1 : 0;
+}
+
 /** Both query and candidate are normalized; bulk lookups can reuse the prepared index. */
 export function scorePreparedSearchCandidate(
   normalizedQuery: string,
   candidate: ReturnType<typeof prepareSearchCandidate>,
 ) {
-  if (!normalizedQuery) return 0;
-  const { title, slug, aliases } = candidate;
-  if (title === normalizedQuery || slug === normalizedQuery || aliases.includes(normalizedQuery)) return 4;
-  if (title.startsWith(normalizedQuery) || slug.startsWith(normalizedQuery)) return 3;
-  const contains = (value: string, phrase: string) => Boolean(value && phrase && ` ${value} `.includes(` ${phrase} `));
-  if ((slug.replaceAll(" ", "").length >= 4 && contains(normalizedQuery, slug))
-    || aliases.some((alias) => contains(alias, normalizedQuery) || contains(normalizedQuery, alias))) return 2;
-  if (contains(title, normalizedQuery) || contains(slug, normalizedQuery)) return 1;
-  return 0;
+  const forwardScore = scoreDictionaryLookup(normalizedQuery, candidate);
+  if (!normalizedQuery || forwardScore >= 2) return forwardScore;
+  const { slug, aliases } = candidate;
+  const query = ` ${normalizedQuery} `;
+  const contains = (phrase: string) => Boolean(phrase && query.includes(` ${phrase} `));
+  if ((slug.replaceAll(" ", "").length >= 4 && contains(slug)) || aliases.some(contains)) return 2;
+  return forwardScore;
 }
 
 export function scoreSearchCandidate(

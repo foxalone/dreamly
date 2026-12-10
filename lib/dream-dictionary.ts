@@ -3046,7 +3046,7 @@ const CLUSTERS: ClusterSeed[] = [
     updatedAt: "2026-09-09",
     variations: [
       { slug: "my-child", name: "your own child", focus: "a real bond replayed at night, protectiveness, or seeing a quality of theirs that waking life has been too busy to notice" },
-      { slug: "lost-child", name: "a lost child", focus: "fear of failing a responsibility, a younger self you cannot find, or a bond that slipped out of sight" },
+      { slug: "lost-child", name: "losing sight of a child", aliases: ["a lost child"], focus: "fear of failing a responsibility, a younger self you cannot find, or a bond that slipped out of sight" },
       { slug: "unknown-child", name: "an unknown child", focus: "a part of you still growing, a potential without a name, or care asked for someone you do not yet recognize" },
       { slug: "child-in-danger", name: "a child in danger", focus: "urgent protectiveness, a vulnerable beginning under threat, or panic that innocence cannot survive the room" },
       { slug: "talking-to-a-child", name: "talking to a child", focus: "guidance, a conversation with your younger self, or hearing a simpler truth you had stopped using" },
@@ -3792,91 +3792,83 @@ function makeAliases(name: string, aliases: string[] = []) {
 }
 
 function makeSections({
-  title,
   name,
   category,
   summary,
   focus,
-  parentName,
   variationSeeds,
 }: {
-  title: string;
   name: string;
   category: DreamCategory;
   summary: string;
   focus?: string;
-  parentName?: string;
   variationSeeds?: VariationSeed[];
 }): DreamSections {
   const lens = CATEGORY_LENSES[category];
-  const subject = name.toLowerCase();
-  const parentContext = parentName
-    ? `It narrows the broader ${parentName} symbol to one particular image: ${focus}.`
-    : `Its core themes include ${summary}.`;
-
+  const theme = focus ?? summary;
   const introduction = [
-    `${title} can be understood by starting with the scene, the emotion it created, and what was changing around it. ${parentContext} The most useful interpretation connects those details with your current life rather than treating the dream as a fixed prediction.`,
-    `A dream about ${subject} may feel positive, frightening, or strangely neutral. That emotional tone changes the reading: curiosity can suggest readiness to understand the symbol, while panic can reveal pressure, avoidance, or a need for safety. Personal history and cultural or religious beliefs remain essential context for ${title}.`,
+    `One way to describe the scene is “${name}.” Possible themes include ${theme}. Which feels closest to the moment that stood out to you, and did your feelings change before you woke up?`,
+    "Think about the associations you brought to the scene. A detail tied to a particular person or place may matter more to you than its usual symbolism. Ask what someone unfamiliar with that memory might have missed.",
   ];
 
   const general = [
-    `In general, ${title} points toward ${focus ?? summary}. The dream may be drawing attention to something already developing in waking life, especially where the same feeling of uncertainty, attraction, responsibility, or urgency appears.`,
-    `Details refine the general meaning of ${title}. Notice where the ${subject} appeared, who else was present, what changed, and whether you acted or only watched. A calm ending often suggests integration; an unresolved ending may show that the underlying question still needs attention.`,
+    `Consider what you were trying to do in the dream. Did you want to get closer, keep someone safe, find a way out, or simply understand what was happening? Looking at what helped or stopped you can explain why one reading feels more personal than another.`,
+    "Trace the scene through to its ending. Relief when someone arrived and relief when they left point to different experiences. If you woke before anything was settled, try naming the question you were left with.",
   ];
 
   const psychological = [
-    `Psychologically, ${title} can give visible form to ${lens.psychological}. Dreams often turn a complex inner state into one memorable scene, allowing the mind to rehearse a response without claiming that the scene will literally happen.`,
-    `For a personal psychological reading of ${title}, compare the strongest dream emotion with recent experiences. If the ${subject} was recurring, the repetition may reflect an unresolved decision, relationship pattern, stressor, or need that has not yet found a direct expression.`,
+    `A psychological reading might explore ${lens.psychological}. Start with the strongest emotion you remember. When did you last feel something similar while awake, even in a very different setting?`,
+    "Repeated scenes can bring a familiar decision or relationship to mind. Notice whether you respond in the same way each time. A small change in your response can be worth recording even when the rest of the dream seems identical.",
   ];
 
   const spiritual = [
-    `Spiritually, ${title} may invite reflection on ${lens.spiritual}. The image can mark a season of attention or transition, but its value lies in the honesty and awareness it encourages rather than in certainty about future events.`,
-    `A grounded spiritual response to ${title} is to ask what quality needs to be practiced now—patience, courage, release, protection, gratitude, or discernment. Useful interpretation should deepen responsibility and presence, not create fear or replace practical judgment.`,
+    `From a spiritual perspective, possible themes include ${lens.spiritual}. Consider whether one of them has a place in your own beliefs or in a decision you are weighing.`,
+    "Recall the moment that stayed with you after waking. It might bring to mind a quality you want to practice, such as patience or courage. You can act on that reflection while leaving the dream’s meaning open.",
   ];
 
   const islamic = [
-    `In an Islamic context, ${title} should be approached with humility. Dream traditions distinguish comforting or meaningful dreams from ordinary mental activity and distressing dreams, so the image may be considered in relation to ${focus ?? summary} without being treated as certain knowledge of the unseen.`,
-    `A disturbing ${title} is not evidence against another person and should not be used to predict harm. Seek refuge in Allah, make du’a, and share the dream only with someone trustworthy if guidance is needed. A reassuring dream can be received with gratitude while decisions remain grounded in faith, character, and real circumstances.`,
+    `Islamic tradition distinguishes comforting dreams, troubling dreams, and dreams shaped by everyday thoughts. When considering themes such as ${theme}, the circumstances of the dreamer matter. A dream does not establish knowledge of the unseen.`,
+    "If the dream disturbed you, Islamic practice includes seeking refuge in Allah and making du’a. A comforting dream may be received with gratitude. A dream on its own is no basis for an accusation against another person.",
   ];
 
   const biblical = [
-    `A biblical reflection on ${title} can begin with themes of ${lens.biblical}. Scripture does not provide a fixed code for every modern dream image, so the symbol is best weighed alongside its behavior in the dream, the dreamer’s circumstances, prayer, and the wider counsel of scripture.`,
-    `Consider whether ${title} highlights wisdom, temptation, stewardship, fear, hope, or a needed change in conduct. A vivid dream may prompt sincere reflection, but it should not automatically be labeled a divine message or used to make a serious decision without discernment.`,
+    `A biblical reading can begin with themes such as ${lens.biblical}. Think about what the image does within this particular story. Scripture does not assign a fixed meaning to every image a modern dreamer might encounter.`,
+    "Consider whether the scene raises a question about trust, fear, care for others, or a decision about your own conduct. Prayer and reflection can help you explore that question alongside what you already know of the situation.",
   ];
 
   const commonScenarios: DreamScenario[] = variationSeeds?.length
     ? variationSeeds.slice(0, 6).map((variation) => ({
         title: titleCase(variation.name),
-        meaning: `Within ${title}, this variation emphasizes ${variation.focus}.`,
+        meaning: `Possible themes in this version include ${variation.focus}.`,
       }))
     : [
-        { title: `Feeling calm around ${subject}`, meaning: `Calmness in ${title} may show growing acceptance, perspective, or confidence with the underlying theme.` },
-        { title: `Feeling afraid of ${subject}`, meaning: `Fear in ${title} can intensify concerns about danger, change, judgment, vulnerability, or lost control.` },
-        { title: `A recurring ${subject} dream`, meaning: `Repetition suggests that the question represented by ${title} remains active or emotionally unfinished.` },
-        { title: `${titleCase(subject)} after a major change`, meaning: `When ${title} follows a transition, it may help the mind organize unfamiliar emotions and responsibilities.` },
-        { title: `Watching ${subject} from a distance`, meaning: `Distance in ${title} can suggest observation, emotional caution, or a problem not yet approached directly.` },
+        { title: "You feel calm", meaning: "What allowed you to feel at ease? A familiar place, a person you trusted, or the fact that you could leave might explain the calm." },
+        { title: "You feel afraid", meaning: "Try to recall the first moment you felt unsafe. The fear may have begun with a change in the scene that seemed unimportant at the time." },
+        { title: "The dream keeps returning", meaning: "Compare two versions. Look for one detail that changed and one feeling that stayed the same." },
+        { title: "The dream follows a change in your life", meaning: "A new role or routine can make familiar surroundings feel different. Notice whether the dream captures a similar shift." },
+        { title: "You watch from a distance", meaning: "Did you choose to stay back, or did something keep you away? That difference can help distinguish caution from feeling unable to intervene." },
       ];
 
   const faq: DreamFaq[] = [
     {
-      question: `What does ${subject} mean in a dream?`,
-      answer: `${title} commonly relates to ${focus ?? summary}. Your emotion, the setting, and what happened immediately before and after the symbol provide the most personal clues.`,
+      question: "How can I interpret this dream?",
+      answer: `Possible themes include ${focus ?? summary}. Start with the moment you remember best. How did you feel then, and when have you felt that way while awake?`,
     },
     {
-      question: `Is dreaming about ${subject} a bad sign?`,
-      answer: `No. ${title} is not automatically positive or negative and does not reliably predict an event. A frightening version may reflect stress, while a calm version may suggest understanding, readiness, or growth.`,
+      question: "Is this dream a bad sign?",
+      answer: "A frightening dream can leave you unsettled without predicting what will happen. Think about what felt threatening in the scene and whether anything in your life has brought up a similar feeling.",
     },
     {
-      question: `What is the psychological meaning of ${subject}?`,
-      answer: `The psychological meaning of ${title} often concerns ${lens.psychological}. Compare that theme with current relationships, decisions, pressures, and bodily feelings.`,
+      question: "What might the dream mean psychologically?",
+      answer: `One way to read the scene is to consider ${lens.psychological}. Which of those themes, if any, fits a recent experience?`,
     },
     {
-      question: `What is the spiritual meaning of ${subject}?`,
-      answer: `The spiritual meaning of ${title} may involve ${lens.spiritual}. Treat that as an invitation to reflect and act wisely, not as proof of a supernatural prediction.`,
+      question: "How might I read it from a spiritual perspective?",
+      answer: `You might reflect on ${lens.spiritual}. Your own beliefs and associations can help you decide whether that reading feels meaningful.`,
     },
     {
-      question: `Why do I keep dreaming about ${subject}?`,
-      answer: `A recurring ${title} may track an unresolved feeling, repeated stressor, changing identity, or important need. Record each version and look for repeated emotions, people, places, and outcomes.`,
+      question: "Why do I keep having this dream?",
+      answer: "A feeling or concern may return while you sleep. After each dream, note what stayed the same and what changed. Sometimes the setting shifts while the feeling remains familiar.",
     },
   ];
 
@@ -7725,7 +7717,6 @@ function buildDictionary() {
       seoDescription: makeSeoDescription(cluster.name, cluster.summary),
       updatedAt,
       sections: makeSections({
-        title,
         name: cluster.name,
         category: cluster.category,
         summary: cluster.summary,
@@ -7755,12 +7746,10 @@ function buildDictionary() {
         seoDescription: makeSeoDescription(variation.name, variation.focus),
         updatedAt,
         sections: makeSections({
-          title: variationTitle,
           name: variation.name,
           category: cluster.category,
           summary: cluster.summary,
           focus: variation.focus,
-          parentName: cluster.name,
         }),
       });
     }
@@ -7797,12 +7786,10 @@ function buildDictionary() {
       seoDescription: makeSeoDescription(name, combo.focus),
       updatedAt: DICTIONARY_UPDATED_AT,
       sections: makeSections({
-        title,
         name,
         category: a.category,
         summary: combo.focus,
         focus: combo.focus,
-        parentName: a.name,
       }),
     });
   }

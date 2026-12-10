@@ -269,6 +269,7 @@ export const EN_MESSAGES: UiMessages = {
     home: "Home",
     pages: "pages",
     clearSearch: "Clear search",
+    searchResults: "Dream search results",
     searchLabel: "Search the dream dictionary",
     noMatch: "No matching symbol yet. Try a broader word.",
     dreamVariation: "Dream variation",

@@ -311,7 +311,7 @@ export default function SharedPage() {
         setFeaturedPublishAtMs(null);
       }
       if (slot.day) {
-        void fetch(`/api/featured-horoscope?day=${slot.day}${locale === "ja" ? "&locale=ja" : ""}`, { cache: "no-store" })
+        void fetch(`/api/featured-horoscope?day=${slot.day}${locale === "en" ? "" : `&locale=${locale}`}`, { cache: "no-store" })
           .then((response) => response.ok ? response.json() : null)
           .then((data) => {
             const forecast = data?.forecast;

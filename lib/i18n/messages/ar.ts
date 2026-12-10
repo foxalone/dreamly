@@ -269,6 +269,7 @@ export const AR_MESSAGES: UiMessages = {
     home: "الرئيسية",
     pages: "صفحات",
     clearSearch: "مسح البحث",
+    searchResults: "نتائج البحث في قاموس الأحلام",
     searchLabel: "البحث في قاموس الأحلام",
     noMatch: "لا رمز مطابق بعد. جرّب كلمة أوسع.",
     dreamVariation: "تنويعة الحلم",

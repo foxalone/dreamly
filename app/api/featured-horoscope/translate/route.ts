@@ -2,11 +2,12 @@ import { NextResponse } from "next/server";
 import OpenAI from "openai";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { earliestWorldDay, readFeatured, featuredId } from "@/lib/featuredHoroscope";
-import { canReadFeatured, canTranslateFeatured, FeaturedAccessError } from "@/lib/featuredHoroscopeAccess";
+import { canReadFeatured, authorizeFeaturedTranslation, FeaturedAccessError } from "@/lib/featuredHoroscopeAccess";
 import { cachedFeaturedTranslation, featuredTextFields as fields, type FeaturedText } from "@/lib/featuredTranslationCache";
 import { FEATURED_MODEL } from "@/lib/featuredHoroscopeGenerate";
 import { horoscopeActor, finishAccess } from "@/lib/horoscope/access-http";
 import { getOneiroOpenAiApiKey } from "@/lib/openaiEnv";
+import { translationMatchesTarget } from "@/lib/translationScript";
 import { normalizeTranslationLanguage, TRANSLATION_LANGUAGE_LABELS } from "@/lib/translationLanguage";
 import { HoroscopeAccessError } from "@/lib/horoscope/access";
 
@@ -27,8 +28,7 @@ export async function POST(request: Request) {
     if (!lang || lang === "en") throw new FeaturedAccessError(400, "INVALID_LANGUAGE");
     if (day > earliestWorldDay()) throw new FeaturedAccessError(404, "NOT_FOUND");
     const { actor, newGuestId } = await horoscopeActor(request);
-    if (!await canReadFeatured(actor, day)) throw new FeaturedAccessError(403, "READING_LOCKED");
-    if (!await canTranslateFeatured(actor, day, lang)) throw new FeaturedAccessError(402, "AD_REQUIRED");
+    const temporaryExpiry = await authorizeFeaturedTranslation(actor, day, lang, request);
     const cacheRef = adminFirestore().collection("featured_horoscopes").doc(day).collection("translations").doc(lang);
     const translation = await cachedFeaturedTranslation(cacheRef, lang, FEATURED_MODEL, async () => {
       const forecast = await readFeatured(day);
@@ -43,8 +43,16 @@ export async function POST(request: Request) {
         input: JSON.stringify(Object.fromEntries(fields.map(field => [field, forecast[field]]))),
       });
       if (response.status !== "completed" || !response.output_text) throw new Error("Incomplete translation");
-      return JSON.parse(response.output_text) as FeaturedText;
+      const translated = JSON.parse(response.output_text) as FeaturedText;
+      if (fields.some(field => field !== "headline" && (typeof translated[field] !== "string" ||
+        !translationMatchesTarget(translated[field], lang, forecast[field], "en")))) {
+        throw new Error("Translation did not render the original in the requested language");
+      }
+      return translated;
     });
+    if (temporaryExpiry && Date.now() >= temporaryExpiry && !await canReadFeatured(actor, day)) {
+      throw new FeaturedAccessError(403, "READING_LOCKED");
+    }
     return finishAccess(NextResponse.json({ translation }, { headers }), newGuestId);
   } catch (error) {
     const known = error instanceof FeaturedAccessError || error instanceof HoroscopeAccessError;

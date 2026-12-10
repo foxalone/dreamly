@@ -14,9 +14,9 @@ import { formatMessage } from "@/lib/i18n/messages";
 import { countWords } from "@/lib/quickSymbolLimits";
 import { useDreamAsk } from "@/app/components/useDreamAsk";
 import {
-  containsWholePhrase,
+  prepareSearchCandidate,
+  scoreDictionaryLookup,
   normalizeMatchText,
-  startsWithSearchText,
 } from "@/lib/searchMatching";
 
 export type DreamSearchItem = {
@@ -93,30 +93,19 @@ export default function DreamSearch({ items }: { items: DreamSearchItem[] }) {
     window.history.replaceState(null, "", url);
   }, [query]);
 
+  const searchIndex = useMemo(
+    () => items.map((item) => ({ item, searchable: prepareSearchCandidate(item) })),
+    [items],
+  );
   const results = useMemo(() => {
     if (!normalizedQuery) return [];
-
-    return items
-      .map((item) => {
-        const title = normalizeMatchText(item.title);
-        const slug = normalizeMatchText(item.slug);
-        const aliases = item.aliases.map(normalizeMatchText);
-        const exact =
-          startsWithSearchText(title, normalizedQuery) ||
-          startsWithSearchText(slug, normalizedQuery);
-        const aliasMatch = aliases.some((alias) =>
-          containsWholePhrase(alias, normalizedQuery)
-        );
-        const broadMatch =
-          containsWholePhrase(title, normalizedQuery) ||
-          containsWholePhrase(slug, normalizedQuery);
-        return { item, score: exact ? 3 : aliasMatch ? 2 : broadMatch ? 1 : 0 };
-      })
+    return searchIndex
+      .map(({ item, searchable }) => ({ item, score: scoreDictionaryLookup(normalizedQuery, searchable) }))
       .filter(({ score }) => score > 0)
-      .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title))
+      .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, locale))
       .slice(0, 8)
       .map(({ item }) => item);
-  }, [items, normalizedQuery]);
+  }, [searchIndex, normalizedQuery, locale]);
 
   const logDictionarySearch = useCallback(
     (rawQuery: string, matches: DreamSearchItem[]) => {
@@ -170,7 +159,7 @@ export default function DreamSearch({ items }: { items: DreamSearchItem[] }) {
   }
 
   return (
-    <div className="mx-auto mt-8 max-w-3xl text-left">
+    <div className="mx-auto mt-8 max-w-3xl text-start">
       <div className="grid grid-cols-1 gap-2">
       <div className="relative min-w-0">
         <label htmlFor="dream-search" className="sr-only">{t.chrome.searchLabel}</label>
@@ -223,7 +212,7 @@ export default function DreamSearch({ items }: { items: DreamSearchItem[] }) {
               </div>
             ) : null}
             {results.length ? (
-              <ul aria-label="Dream search results">
+              <ul aria-label={t.chrome.searchResults}>
                 {results.map((item) => (
                   <li key={item.slug}>
                     <LocaleLink

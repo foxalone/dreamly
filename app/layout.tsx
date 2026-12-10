@@ -3,6 +3,7 @@ import AdSenseLoader from "./components/AdSenseLoader";
 import type { Metadata, Viewport } from "next";
 import "./fonts.css";
 import "./globals.css";
+import BrowserLanguageSuggestion from "@/lib/i18n/BrowserLanguageSuggestion";
 import InstallPwaBanner from "./components/InstallPwaBanner";
 import AndroidInstallBanner from "./components/AndroidInstallBanner";
 import DreamMapGlobe from "./components/DreamMapGlobe";
@@ -86,9 +87,12 @@ export default function RootLayout({
             <PilotAwareSiteExtras>
               <DreamCatcherFab />
               <DreamMapGlobe />
-              <InstallPwaBanner />
               <AndroidInstallBanner />
             </PilotAwareSiteExtras>
+            <div className="fixed inset-x-3 bottom-[calc(var(--app-nav-height,4rem)+env(safe-area-inset-bottom)+1rem)] z-50 mx-auto grid max-h-[calc(100dvh-var(--app-nav-height,4rem)-env(safe-area-inset-bottom)-2rem)] max-w-md gap-2 overflow-y-auto overscroll-contain empty:hidden">
+              <BrowserLanguageSuggestion />
+              <PilotAwareSiteExtras><InstallPwaBanner /></PilotAwareSiteExtras>
+            </div>
             <PaywallHost />
           </PwaLaunch>
         </AppI18n>

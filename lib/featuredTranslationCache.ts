@@ -1,3 +1,4 @@
+import { translationMatchesTarget } from "./translationScript";
 import { randomUUID } from "node:crypto";
 import type { DocumentReference } from "firebase-admin/firestore";
 import type { FeaturedForecast } from "./featuredHoroscope";
@@ -10,7 +11,7 @@ export function isFeaturedTranslation(value: unknown, language: TranslationLangu
   if (!value || typeof value !== "object") return false;
   return featuredTextFields.every(field => {
     const text = (value as Record<string, unknown>)[field];
-    return typeof text === "string" && !!text.trim() && (language !== "ja" || /[ぁ-んァ-ヶ一-龯]/u.test(text));
+    return typeof text === "string" && translationMatchesTarget(text, language);
   });
 }
 

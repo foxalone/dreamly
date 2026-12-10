@@ -1,5 +1,6 @@
 "use client";
 
+import { installPwaCopy } from "@/lib/i18n/install-pwa";
 import { useLocale } from "@/lib/i18n/LocaleProvider";
 import React, { useEffect, useMemo, useState } from "react";
 import { isDreamlyAndroidApp } from "@/lib/auth/isDreamlyAndroidApp";
@@ -35,7 +36,7 @@ function isMobile() {
 }
 
 export default function InstallPwaBanner() {
-  const japanese = useLocale() === "ja";
+  const copy = installPwaCopy[useLocale()];
   const [bip, setBip] = useState<BIPEvent | null>(null);
   const [open, setOpen] = useState(false);
 
@@ -103,23 +104,8 @@ export default function InstallPwaBanner() {
   if (!isMobile()) return null;
   if (document.querySelector("[data-not-found]")) return null;
 
-  const title = (japanese ? "アプリとして使う" : "Install App");
-  const subtitleAndroid =
-    (japanese ? "ホーム画面に追加すると、Dreamlyをすぐに開けます。" : "Add to home screen for faster access and full app experience.");
-  const subtitleIOS =
-    (japanese ? "共有ボタンを押し、「ホーム画面に追加」を選んでください。" : "Tap Share → Add to Home Screen.");
-
   return (
-    <div
-      data-floating-obstacle
-      style={{
-        position: "fixed",
-        left: 12,
-        right: 12,
-        bottom: 84,
-        zIndex: 50,
-      }}
-    >
+    <aside data-floating-obstacle aria-label={copy.title}>
       <div
         style={{
           background: "var(--card)",
@@ -137,7 +123,7 @@ export default function InstallPwaBanner() {
             marginBottom: 6,
           }}
         >
-          {title}
+          {copy.title}
         </div>
 
         <div
@@ -147,7 +133,7 @@ export default function InstallPwaBanner() {
             lineHeight: 1.4,
           }}
         >
-          {bip ? subtitleAndroid : ios ? subtitleIOS : subtitleAndroid}
+          {ios && !bip ? copy.ios : copy.android}
         </div>
 
         <div
@@ -171,7 +157,8 @@ export default function InstallPwaBanner() {
                 cursor: "pointer",
               }}
             >
-              {(japanese ? "インストール" : "Install")}</button>
+              {copy.install}
+            </button>
           )}
 
           <button
@@ -188,9 +175,10 @@ export default function InstallPwaBanner() {
               opacity: 0.7,
             }}
           >
-            {(japanese ? "あとで" : "Later")}</button>
+            {copy.later}
+          </button>
         </div>
       </div>
-    </div>
+    </aside>
   );
 }

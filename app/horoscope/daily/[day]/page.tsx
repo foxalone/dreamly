@@ -4,8 +4,8 @@ import { notFound } from "next/navigation";
 import { earliestWorldDay, readPublicFeatured } from "@/lib/featuredHoroscope";
 import { featuredCopy } from "@/lib/i18n/featured-horoscope";
 import { horoscopeCopy } from "@/lib/i18n/horoscope";
-import { localeMetadata } from "@/lib/i18n/page-locale";
-import type { Locale } from "@/lib/i18n/config";
+import { localeMetadata, localeOpenGraph } from "@/lib/i18n/page-locale";
+import { LOCALE_META, type Locale } from "@/lib/i18n/config";
 import { randomPublicDreams } from "@/lib/featuredDreamRecommendations";
 import FeaturedArticleClient from "../FeaturedArticleClient";
 
@@ -18,9 +18,12 @@ export async function featuredMetadata(locale: Locale, day: string): Promise<Met
   const item = day <= earliestWorldDay() ? await previewForPage(day, locale).catch(() => null) : null;
   if (!item) return { title: featuredCopy[locale].title };
   const path = `/horoscope/daily/${day}`;
+  const sign = horoscopeCopy[locale].signs[item.sign];
+  const title = locale === "ja" ? `${item.headline}｜${sign}・${day}｜Dreamly` : `${item.headline} · ${sign} · ${day} | Dreamly`;
   return {
-    title: locale === "ja" && item.language === "ja" ? `${item.headline}｜${horoscopeCopy.ja.signs[item.sign]}・${day}｜Dreamly` : `${horoscopeCopy[locale].signs[item.sign]} · ${featuredCopy[locale].title} · ${day} | Dreamly`,
+    title,
     description: item.teaser,
+    openGraph: { ...localeOpenGraph(path, locale, title, item.teaser, "article"), locale: LOCALE_META[locale].ogLocale },
     ...localeMetadata(path, locale),
   };
 }
