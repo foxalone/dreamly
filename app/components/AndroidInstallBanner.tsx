@@ -63,7 +63,7 @@ function AndroidInstallNotice({ copy }: { copy: AndroidInstallCopy }) {
           <X aria-hidden="true" size={19} />
         </button>
         <a className={styles.store} href={GOOGLE_PLAY_URL} onClick={dismiss}>
-          <Image src={`/google-play/${copy.badge}.png`} alt={copy.get} width={646} height={250} unoptimized />
+          <Image src={copy.badge} alt={copy.get} unoptimized />
         </a>
       </aside>
     </div>
@@ -74,6 +74,6 @@ export default function AndroidInstallBanner() {
   const pathname = usePathname() || "/";
   const { path } = stripLocalePrefix(pathname);
   const copy = androidInstallCopy[useLocale()];
-  if (!copy || isLocaleExemptPath(path) || EXCLUDED_PATHS.some(prefix => path === prefix || path.startsWith(prefix + "/"))) return null;
+  if (isLocaleExemptPath(path) || EXCLUDED_PATHS.some(prefix => path === prefix || path.startsWith(prefix + "/"))) return null;
   return <AndroidInstallNotice key={pathname} copy={copy} />;
 }
