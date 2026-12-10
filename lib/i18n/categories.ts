@@ -1,5 +1,5 @@
 import type { DreamCategory } from "@/lib/dream-categories";
-import type { DictionaryLocale, Locale } from "./config";
+import type { Locale } from "./config";
 
 export type CategoryCopy = { label: string; description: string };
 
@@ -87,7 +87,22 @@ const AR: Record<DreamCategory, CategoryCopy> = {
   spiritual: { label: "أحلام روحية وغيبية", description: "إيمان، الغيب، حماية، خوف مما وراء، ورسائل من الداخل." },
 };
 
-const ALL: Record<DictionaryLocale, Record<DreamCategory, CategoryCopy>> = {
+const JA: Record<DreamCategory, CategoryCopy> = {
+  animals: { label: "動物の夢", description: "動物のしぐさや、近づいたときに感じたことから振り返ります。" },
+  body: { label: "体の夢", description: "歯や髪、目など、気になった体の変化から探せます。" },
+  water: { label: "水の夢", description: "海や川、水の流れや深さが印象に残る夢を集めました。" },
+  "life-events": { label: "暮らしと人生の節目の夢", description: "学校や仕事、結婚など、日々の出来事や人生の節目を扱います。" },
+  "fear-nightmares": { label: "怖い夢・悪夢", description: "追われる、閉じ込められるなど、怖さの残る場面から探せます。" },
+  places: { label: "場所や建物の夢", description: "家や街、見知らぬ建物など、夢の舞台に注目します。" },
+  movement: { label: "移動や乗り物の夢", description: "飛ぶ、落ちる、乗り物に乗るなど、動きのある場面を集めました。" },
+  objects: { label: "物やお金の夢", description: "持ち物やお金を手にしたり、なくしたりする夢を扱います。" },
+  people: { label: "人や人間関係の夢", description: "家族や友人、知らない人など、夢に現れた相手から探せます。" },
+  nature: { label: "自然や災害の夢", description: "天気や地形、自然の変化が心に残る夢を集めました。" },
+  spiritual: { label: "神話や不思議な存在の夢", description: "神話の生き物や、ふだんは出会えない存在が現れる夢を扱います。" },
+};
+
+const ALL: Record<Locale, Record<DreamCategory, CategoryCopy>> = {
+  ja: JA,
   en: EN,
   es: ES,
   ar: AR,
@@ -97,9 +112,9 @@ const ALL: Record<DictionaryLocale, Record<DreamCategory, CategoryCopy>> = {
 };
 
 export function getCategoryCopy(locale: Locale, category: DreamCategory): CategoryCopy {
-  return ALL[locale === "ja" ? "en" : locale][category];
+  return ALL[locale][category];
 }
 
 export function getAllCategoryCopy(locale: Locale): Record<DreamCategory, CategoryCopy> {
-  return ALL[locale === "ja" ? "en" : locale];
+  return ALL[locale];
 }

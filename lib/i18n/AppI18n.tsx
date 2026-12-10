@@ -9,6 +9,12 @@ import { localeFromPathname } from "./path";
 import BrowserLanguageSuggestion from "./BrowserLanguageSuggestion";
 import { isJaPilotPath } from "@/lib/jaPilotPaths";
 
+export function LocalizedHtml({ children }: { children: ReactNode }) {
+  const locale = localeFromPathname(usePathname() || "/");
+  const { htmlLang, dir } = LOCALE_META[locale];
+  return <html lang={htmlLang} dir={dir} suppressHydrationWarning>{children}</html>;
+}
+
 export default function AppI18n({ children }: { children: ReactNode }) {
   const pathname = usePathname() || "/";
   const locale = localeFromPathname(pathname);

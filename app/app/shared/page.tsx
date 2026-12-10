@@ -311,7 +311,7 @@ export default function SharedPage() {
         setFeaturedPublishAtMs(null);
       }
       if (slot.day) {
-        void fetch(`/api/featured-horoscope?day=${slot.day}`, { cache: "no-store" })
+        void fetch(`/api/featured-horoscope?day=${slot.day}${locale === "ja" ? "&locale=ja" : ""}`, { cache: "no-store" })
           .then((response) => response.ok ? response.json() : null)
           .then((data) => {
             const forecast = data?.forecast;
@@ -330,7 +330,7 @@ export default function SharedPage() {
     const onVisibilityChange = () => { if (!document.hidden) refresh(); };
     document.addEventListener("visibilitychange", onVisibilityChange);
     return () => { active = false; ++requestId; clearTimeout(timer); document.removeEventListener("visibilitychange", onVisibilityChange); };
-  }, []);
+  }, [locale]);
 
   // The Offerwall does a full navigation. Reload enough of the feed to render
   // the card that opened it before consuming the pending translation.

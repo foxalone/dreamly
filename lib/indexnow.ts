@@ -57,7 +57,7 @@ export function indexNowKeyLocation(key: string = indexNowKey()): string {
 /* ---------------------------------------------------------------- URL rules */
 
 /** Unprefixed path prefixes that are noindex. robots.txt does not block them. */
-const EXCLUDED_PATH_PREFIXES = ["/signin", "/app", "/payment-success", "/ad", "/auth", "/moon", "/purchase"];
+const EXCLUDED_PATH_PREFIXES = ["/invite", "/signin", "/app", "/payment-success", "/ad", "/auth", "/moon", "/purchase"];
 /** Exceptions inside an excluded prefix: public, indexable pages (see app/app/map/mapSeo.tsx). */
 const INDEXABLE_EXCEPTIONS = ["/app/map"];
 

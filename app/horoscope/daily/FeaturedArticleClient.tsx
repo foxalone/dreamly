@@ -21,16 +21,16 @@ import PlansModal from "@/app/components/PlansModal";
 import { actionPurchaseCopy } from "@/lib/i18n/action-purchase";
 import { trackEvent } from "@/lib/analytics";
 
-type PublicForecast = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs">;
+type PublicForecast = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs"> & { language: "en" | "ja" };
 type Content = Pick<FeaturedForecast, "headline" | "teaser" | "opening" | "relationships" | "work" | "wellbeing" | "takeaway">;
 type Locked = "read" | "translate" | null;
 
 export default function FeaturedArticleClient({ forecast, locale, dreams = [] }: { forecast: PublicForecast; locale: Locale; dreams?: FeaturedDreamRecommendation[] }) {
   const t = featuredCopy[locale];
   const [user, setUser] = useState<User | null | undefined>(undefined);
-  const [full, setFull] = useState<FeaturedForecast | null>(null);
+  const [reading, setReading] = useState<{ original?: Content } | null>(null);
   const [translated, setTranslated] = useState<Content | null>(null);
-  const [targetLang, setTargetLang] = useState<keyof typeof TRANSLATION_LANGUAGES>("en");
+  const [targetLang, setTargetLang] = useState<keyof typeof TRANSLATION_LANGUAGES>(locale === "ja" ? "ja" : "en");
   const [locked, setLocked] = useState<Locked>(null);
   const [busy, setBusy] = useState(false);
   const [translationBusy, setTranslationBusy] = useState(false);
@@ -41,57 +41,61 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
   const [rewardDeadline, setRewardDeadline] = useState<number | null>(null);
   useEffect(() => onAuthStateChanged(auth, setUser), []);
   useEffect(() => {
+    if (locale === "ja") return;
     const update = () => setTargetLang(resolveTranslationLanguage(null, navigator.languages?.length ? navigator.languages : [navigator.language]));
     update(); window.addEventListener("languagechange", update);
     return () => window.removeEventListener("languagechange", update);
-  }, []);
+  }, [locale]);
 
   const headersFor = useCallback(async (account: User | null) => ({
     "Content-Type": "application/json",
     ...(account ? { Authorization: `Bearer ${await account.getIdToken()}` } : {}),
   }), []);
 
-  const translate = useCallback(async (account: User | null, lang: typeof targetLang) => {
+  const translate = useCallback(async (account: User | null, lang: typeof targetLang, signal?: AbortSignal) => {
     if (lang === "en") return;
     setTranslationBusy(true);
     setTranslationError(null);
     try {
-      const response = await fetch("/api/featured-horoscope/translate", { method: "POST", headers: await headersFor(account), body: JSON.stringify({ day: forecast.day, lang }) });
+      const response = await fetch("/api/featured-horoscope/translate", { method: "POST", headers: await headersFor(account), signal, body: JSON.stringify({ day: forecast.day, lang }) });
+      if (signal?.aborted) return;
       if (response.status === 402) { setLocked("translate"); return "ad-required"; }
       if (!response.ok) throw new Error("Translation failed");
       const data = await response.json() as { translation?: Content };
       if (!data.translation?.opening?.trim()) throw new Error("Empty translation");
-      setTranslated(data.translation); setLocked(null);
+      if (!signal?.aborted) { setTranslated(data.translation); setLocked(null); }
     } catch {
-      setTranslationError(dreamTranslationFeedbackCopy[locale].tryAgain);
+      if (!signal?.aborted) setTranslationError(dreamTranslationFeedbackCopy[locale].tryAgain);
     } finally {
-      setTranslationBusy(false);
+      if (!signal?.aborted) setTranslationBusy(false);
     }
   }, [forecast.day, headersFor, locale]);
 
   const readForecast = useCallback(async (account: User | null, signal: AbortSignal) => {
-    setBusy(true); setError(false);
+    setBusy(true); setError(false); setReading(null); setTranslated(null); setTranslationBusy(false); setLocked(null);
     try {
       const response = await fetch("/api/featured-horoscope", {
-        method: "POST", headers: await headersFor(account), body: JSON.stringify({ day: forecast.day }), signal,
+        method: "POST", headers: await headersFor(account), body: JSON.stringify({ day: forecast.day, accessOnly: locale === "ja" }), signal,
       });
       if (!response.ok && response.status !== 402) throw new Error("Forecast failed");
-      const data = await response.json() as { forecast?: FeaturedForecast; rewardRemainingMs?: number };
+      const data = await response.json() as { readingAccess?: boolean; forecast?: FeaturedForecast; rewardRemainingMs?: number };
       if (signal.aborted) return false;
-      setFull(data.forecast ?? null);
-      setTranslated(null);
+      const granted = data.readingAccess === true || Boolean(data.forecast);
+      setReading(granted ? { original: data.forecast } : null);
       setRewardDeadline(data.rewardRemainingMs ? Date.now() + data.rewardRemainingMs : null);
       setLocked(response.status === 402 ? "read" : null);
       const requested = new URLSearchParams(window.location.search).get("translate");
-      if (data.forecast && !data.rewardRemainingMs && requested === targetLang && requested !== "en") void translate(account, targetLang);
-      return !!data.forecast;
+      if (granted && !data.rewardRemainingMs && (locale === "ja" || (requested === targetLang && targetLang !== "en"))) {
+        void translate(account, targetLang, signal);
+      }
+      return granted;
     } catch {
       if (!signal.aborted) setError(true);
       return false;
     } finally {
       if (!signal.aborted) setBusy(false);
     }
-  }, [forecast.day, headersFor, targetLang, translate]);
+  }, [forecast.day, headersFor, locale, targetLang, translate]);
 
   useEffect(() => {
     if (user === undefined) return;
@@ -114,7 +118,7 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
         return;
       }
       expired = true;
-      setFull(null);
+      setReading(null); setTranslated(null);
       void readForecast(null, controller.signal);
     }
     checkExpiry();
@@ -158,7 +162,9 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
   const name = horoscopeCopy[locale].signs[forecast.sign];
   const symbol = SYMBOLS[SIGNS.indexOf(forecast.sign)];
   const date = new Intl.DateTimeFormat(locale === "pt" ? "pt-BR" : locale, { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${forecast.day}T12:00:00Z`));
-  const content: Content | null = translated ?? full;
+  const content = translated ?? reading?.original;
+  const visiblePreview = locale === "ja" ? forecast : content ?? forecast;
+  const previewLang = locale === "ja" || !translated ? forecast.language : targetLang;
   return (
     <main className="min-h-screen bg-[#090714] text-white">
       <DreamTranslationFeedback active={translationBusy} error={translationError} onClose={() => setTranslationError(null)} />
@@ -169,13 +175,13 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
           <p className="relative text-xs font-semibold uppercase tracking-[.24em] text-violet-200">✦ Dreamly · {t.title}</p>
           <p className="relative mt-5 text-sm text-violet-100/75"><time dateTime={forecast.day}>{date}</time></p>
           <h1 className="relative mt-4 max-w-2xl text-4xl font-semibold leading-tight tracking-tight sm:text-6xl">{name}<span className="ms-3 text-violet-300" aria-hidden>{symbol}</span></h1>
-          <h2 className="relative mt-5 max-w-2xl text-2xl font-medium leading-snug text-white/90 sm:text-3xl" lang={translated ? targetLang : "en"}>{content?.headline ?? forecast.headline}</h2>
-          <p className="relative mt-6 max-w-2xl border-s-2 border-violet-300/70 ps-5 text-lg leading-8 text-violet-50/85" lang={translated ? targetLang : "en"}>{content?.teaser ?? forecast.teaser}</p>
+          <h2 className="relative mt-5 max-w-2xl text-2xl font-medium leading-snug text-white/90 sm:text-3xl" lang={previewLang}>{visiblePreview.headline}</h2>
+          <p className="relative mt-6 max-w-2xl border-s-2 border-violet-300/70 ps-5 text-lg leading-8 text-violet-50/85" lang={previewLang}>{visiblePreview.teaser}</p>
         </div>
 
         {error ? <p role="alert" className="mt-5 rounded-2xl border border-rose-300/30 bg-rose-900/20 p-4 text-rose-100">{t.error}</p> : null}
         {preparingAd && <AdWaitBar label={t.loading} />}
-        {busy && !full ? <p role="status" className="mt-8 text-center text-violet-200">{t.loading}</p> : null}
+        {busy && !reading ? <p role="status" className="mt-8 text-center text-violet-200">{t.loading}</p> : null}
         {locked === "read" ? (
           <div className="mt-8 rounded-3xl border border-violet-300/25 bg-[#18122d] p-6 text-center sm:p-9">
             <Sparkles className="mx-auto text-violet-300" size={28} aria-hidden />
@@ -187,16 +193,20 @@ export default function FeaturedArticleClient({ forecast, locale, dreams = [] }:
           </div>
         ) : null}
 
-        {full ? <>
-          {targetLang !== "en" && rewardDeadline === null ? <div className="mt-8 flex justify-end"><button type="button" disabled={actionBusy} aria-busy={translationBusy} onClick={() => void requestTranslation()} className="inline-flex items-center gap-2 rounded-full border border-violet-300/35 bg-violet-300/10 px-4 py-2 text-sm font-semibold text-violet-100 disabled:opacity-60"><Languages size={16} aria-hidden />{translated ? t.showEnglish : t.translate.replace("{language}", TRANSLATION_LANGUAGES[targetLang])}</button></div> : null}
+        {reading ? <>
+          {locale !== "ja" && targetLang !== "en" && rewardDeadline === null ? <div className="mt-8 flex justify-end"><button type="button" disabled={actionBusy} aria-busy={translationBusy} onClick={() => void requestTranslation()} className="inline-flex items-center gap-2 rounded-full border border-violet-300/35 bg-violet-300/10 px-4 py-2 text-sm font-semibold text-violet-100 disabled:opacity-60"><Languages size={16} aria-hidden />{translated ? t.showEnglish : t.translate.replace("{language}", TRANSLATION_LANGUAGES[targetLang])}</button></div> : null}
           {locked === "translate" ? <div className="mt-4 rounded-2xl border border-violet-300/25 bg-[#18122d] p-5"><p>{t.translateLocked}</p><div className="mt-4 flex flex-wrap gap-3"><button type="button" disabled={actionBusy} onClick={() => void watchAd("translate")} className="rounded-full bg-violet-400 px-4 py-2 font-semibold text-[#120c24]">{t.watchAd}</button><Link href={localePath("/app/upgrade", locale)} className="rounded-full border border-white/25 px-4 py-2 font-semibold">{t.subscribe}</Link></div></div> : null}
-          <article className="mt-5 space-y-5" lang={translated ? targetLang : "en"} dir={translated && (targetLang === "ar" || targetLang === "he") ? "rtl" : "ltr"}>
+          {locale === "ja" && <>
+            <Link href={`/horoscope/daily/${forecast.day}`} hrefLang="en" className="mt-5 inline-block text-sm text-violet-200 underline">{t.showEnglish}</Link>
+            {!content && !locked && !translationBusy && rewardDeadline === null && <button type="button" disabled={actionBusy} onClick={() => void requestTranslation()} className="ms-4 text-sm text-violet-200 underline">{t.translate.replace("{language}", TRANSLATION_LANGUAGES.ja)}</button>}
+          </>}
+          {content && <article className="mt-5 space-y-5" lang={translated ? targetLang : "en"} dir={translated && (targetLang === "ar" || targetLang === "he") ? "rtl" : "ltr"}>
             <section className="rounded-3xl border border-white/10 bg-white/[.045] p-6 text-lg leading-8 text-white/85 sm:p-9"><p>{content?.opening}</p></section>
             <div className="grid gap-5 md:grid-cols-3">
               {([{ key: "relationships", label: t.relationships, Icon: Heart }, { key: "work", label: t.work, Icon: BriefcaseBusiness }, { key: "wellbeing", label: t.wellbeing, Icon: Leaf }] as const).map(({ key, label, Icon }) => <section key={key} className="rounded-3xl border border-white/10 bg-white/[.045] p-6"><div className="flex items-center gap-3"><Icon className="shrink-0 text-violet-300" size={22} aria-hidden /><h3 className="whitespace-nowrap text-lg font-semibold">{label}</h3></div><p className="mt-4 leading-7 text-white/75">{content?.[key]}</p></section>)}
             </div>
             <section className="rounded-3xl border border-violet-300/25 bg-violet-300/10 p-6 sm:p-8"><p className="text-sm font-semibold uppercase tracking-[.18em] text-violet-200">{t.takeaway}</p><p className="mt-3 text-xl leading-8">{content?.takeaway}</p></section>
-          </article>
+          </article>}
         </> : null}
         <section className="mt-12 overflow-hidden rounded-3xl border border-violet-300/25 bg-[radial-gradient(circle_at_100%_0%,rgba(145,94,245,.28),transparent_45%),linear-gradient(135deg,#211638,#141122)] p-6 shadow-[0_18px_55px_rgba(38,21,75,.2)] sm:p-8">
           <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[.18em] text-violet-200"><Sparkles size={16} aria-hidden />{t.personalEyebrow}</p>

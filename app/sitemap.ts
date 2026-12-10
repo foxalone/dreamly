@@ -53,7 +53,10 @@ async function featuredHoroscopePages(): Promise<MetadataRoute.Sitemap> {
   const today = earliestWorldDay();
   if (featuredSample.day <= today) days.add(featuredSample.day);
   try {
-    const snap = await adminFirestore().collection("featured_horoscopes").orderBy("day", "desc").limit(60).get();
+    const snap = await adminFirestore().collection("featured_horoscopes")
+      .orderBy("day", "desc").limit(60)
+      .select("day", "sign", "headline", "teaser", "opening", "relationships", "work", "wellbeing", "takeaway", "model", "publishedAtMs")
+      .get();
     for (const doc of snap.docs) {
       try { const item = validateFeatured(doc.data()); if (item.day <= today) days.add(item.day); } catch { /* Skip invalid drafts. */ }
     }

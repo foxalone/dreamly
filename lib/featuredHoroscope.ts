@@ -1,9 +1,13 @@
 import { createHash } from "node:crypto";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { SIGNS, isSign, type Sign } from "@/lib/horoscope/model";
+import japaneseArchive from "@/lib/featured-horoscope-ja-public.json";
 import sample from "@/lib/featured-horoscope-sample.json";
 
+type PreviewCopy = { headline: string; teaser: string };
+
 export type FeaturedForecast = {
+  japanesePreview?: PreviewCopy;
   day: string;
   sign: Sign;
   headline: string;
@@ -49,9 +53,48 @@ export function validateFeatured(value: unknown): FeaturedForecast {
   return data as FeaturedForecast;
 }
 
-export function publicFeatured(item: FeaturedForecast) {
+const archive: Readonly<Record<string, PreviewCopy>> = japaneseArchive;
+type PreviewFields = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs" | "japanesePreview">;
+
+export function isJapanesePreview(value: unknown): value is PreviewCopy {
+  if (!value || typeof value !== "object") return false;
+  return (["headline", "teaser"] as const).every(key => {
+    const text = (value as Record<string, unknown>)[key];
+    return typeof text === "string" && /[ぁ-んァ-ヶ一-龯]/u.test(text) && text.length <= (key === "headline" ? 120 : 360);
+  });
+}
+
+export function publicFeatured(item: PreviewFields, locale = "en") {
   const { day, sign, headline, teaser, publishedAtMs } = item;
-  return { day, sign, headline, teaser, publishedAtMs };
+  const japanese = locale === "ja" && (isJapanesePreview(item.japanesePreview) ? item.japanesePreview : archive[day]);
+  return {
+    day, sign, publishedAtMs,
+    headline: japanese ? japanese.headline : headline,
+    teaser: japanese ? japanese.teaser : teaser,
+    language: japanese ? "ja" as const : "en" as const,
+  };
+}
+
+/** Only public fields cross the database boundary when rendering a preview. */
+export async function readPublicFeatured(day: string, locale = "en") {
+  featuredId(day);
+  try {
+    const db = adminFirestore();
+    const [snapshot] = await db.getAll(db.collection("featured_horoscopes").doc(day), {
+      fieldMask: ["day", "sign", "headline", "teaser", "publishedAtMs", ...(locale === "ja" ? ["japanesePreview"] : [])],
+    });
+    if (snapshot.exists) {
+      const data = snapshot.data();
+      if (!data || data.day !== day || !isSign(data.sign) || typeof data.headline !== "string" ||
+        typeof data.teaser !== "string" || !Number.isFinite(data.publishedAtMs)) throw new Error("Invalid forecast preview");
+      return publicFeatured({ day, sign: data.sign, headline: data.headline, teaser: data.teaser,
+        publishedAtMs: data.publishedAtMs, japanesePreview: data.japanesePreview }, locale);
+    }
+  } catch (error) {
+    if (day !== sample.day) throw error;
+    console.error("featured horoscope preview fallback", error);
+  }
+  return day === sample.day ? publicFeatured(validateFeatured(sample), locale) : null;
 }
 
 export function featuredSubject(actor: { uid: string } | { guestId: string }) {
@@ -69,15 +112,6 @@ export async function readFeatured(day: string): Promise<FeaturedForecast | null
     console.error("featured horoscope sample fallback", error);
   }
   return day === sample.day ? validateFeatured(sample) : null;
-}
-
-export async function latestFeatured(): Promise<FeaturedForecast | null> {
-  const today = earliestWorldDay();
-  try {
-    const snap = await adminFirestore().collection("featured_horoscopes").doc(today).get();
-    if (snap.exists) return validateFeatured(snap.data());
-  } catch (error) { console.error("featured horoscope latest read", error); }
-  return sample.day === today ? validateFeatured(sample) : null;
 }
 
 export function randomFeaturedSign(random = Math.random): Sign {

@@ -84,7 +84,7 @@ test("relative paths become canonical absolute URLs; other hosts are refused", (
 
 test("private, API and noindex paths are never submitted", () => {
   for (const path of ["/api/dreams/snake", "/_next/static/x.js", "/sitemap.xml", "/robots.txt", `/${KEY}.txt`,
-    "/signin", "/es/signin", "/app", "/app/dreams", "/ru/app/profile", "/app/profile/admin-dashboard",
+    "/invite", "/ja/invite", "/signin", "/es/signin", "/app", "/app/dreams", "/ru/app/profile", "/app/profile/admin-dashboard",
     "/payment-success", "/auth/action", "/moon", "/es/moon", "/purchase/return"]) {
     assert.equal(isIndexNowEligiblePath(path), false, path);
   }

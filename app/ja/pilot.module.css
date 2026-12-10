@@ -302,3 +302,29 @@
 @media (max-width: 34rem) {
   .topics { grid-template-columns: minmax(0, 1fr); }
 }
+
+.search label { display: block; font-weight: 650; margin-bottom: .5rem; }
+.search div { display: flex; gap: .5rem; }
+.search input, .search button {
+  min-height: 44px;
+  border-radius: .65rem;
+  padding: .65rem .9rem;
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--pilot-line);
+  background: var(--pilot-surface);
+  color: var(--pilot-ink);
+}
+.search button {
+  background: var(--pilot-accent);
+  color: #211335;
+  font-weight: 700;
+  cursor: pointer;
+}
+.topicSection h2 { overflow-wrap: anywhere; }
+.category { border-bottom: 1px solid var(--pilot-line); }
+.category summary { padding: .85rem .35rem; font-weight: 600; cursor: pointer; }
+.category summary:focus-visible { outline: 2px solid var(--pilot-accent); outline-offset: 2px; }
+.category ul { margin-bottom: 1rem; }

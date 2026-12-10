@@ -1,3 +1,4 @@
+import EnglishDictionaryLink from "../_components/EnglishDictionaryLink";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -13,7 +14,7 @@ export default function JapanesePilotLayout({ children }: { children: ReactNode 
         </Link>
         <nav aria-label="メインメニュー">
           <Link href="/ja/dreams">夢占い辞典</Link>
-          <Link href="/" hrefLang="en" lang="en">English</Link>
+          <EnglishDictionaryLink />
         </nav>
       </header>
       {children}

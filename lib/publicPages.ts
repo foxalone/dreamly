@@ -132,11 +132,6 @@ export function listPublicPages(): PublicPage[] {
       changeFrequency: "monthly" as const,
       priority: 0.4,
     })),
-    ...localizedUrls("/invite").map((url) => ({
-      url,
-      changeFrequency: "monthly" as const,
-      priority: 0.3,
-    })),
   ];
 
   const hubs: PublicPage[] = [...HUB_PATHS, ...categoryPaths].flatMap((path) =>

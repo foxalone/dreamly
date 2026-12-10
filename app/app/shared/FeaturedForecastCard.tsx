@@ -9,7 +9,7 @@ import { featuredCopy } from "@/lib/i18n/featured-horoscope";
 import { horoscopeCopy } from "@/lib/i18n/horoscope";
 import { SIGNS, SYMBOLS, type Sign } from "@/lib/horoscope/model";
 
-export type FeaturedForecastPreview = { day: string; sign: Sign; headline: string; teaser: string; publishedAtMs: number };
+export type FeaturedForecastPreview = { day: string; sign: Sign; headline: string; teaser: string; publishedAtMs: number; language?: "en" | "ja" };
 
 export default function FeaturedForecastCard({ locale, item }: { locale: Locale; item: FeaturedForecastPreview }) {
   const t = featuredCopy[locale];
@@ -21,8 +21,8 @@ export default function FeaturedForecastCard({ locale, item }: { locale: Locale;
         <span className="inline-flex items-center gap-2"><Sparkles size={15} aria-hidden />{t.feedTag}</span>
         <time dateTime={item.day} className="shrink-0 whitespace-nowrap text-[10px] tracking-normal tabular-nums">{item.day}</time>
       </div>
-      <div className="mt-5 flex items-center gap-3"><span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-violet-300/40 bg-violet-300/10 text-3xl" aria-hidden>{SYMBOLS[SIGNS.indexOf(item.sign)]}</span><div><p className="text-sm text-violet-200">{horoscopeCopy[locale].signs[item.sign]}</p><h2 className="text-xl font-semibold leading-snug" lang="en">{item.headline}</h2></div></div>
-      <p className="mt-4 line-clamp-2 text-sm leading-6 text-white/75" lang="en">{item.teaser}</p>
+      <div className="mt-5 flex items-center gap-3"><span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-violet-300/40 bg-violet-300/10 text-3xl" aria-hidden>{SYMBOLS[SIGNS.indexOf(item.sign)]}</span><div><p className="text-sm text-violet-200">{horoscopeCopy[locale].signs[item.sign]}</p><h2 className="text-xl font-semibold leading-snug" lang={item.language ?? "en"}>{item.headline}</h2></div></div>
+      <p className="mt-4 line-clamp-2 text-sm leading-6 text-white/75" lang={item.language ?? "en"}>{item.teaser}</p>
       <span className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-violet-200 group-hover:text-white">{t.feedMore}<ArrowUpRight size={15} aria-hidden /></span>
       </Link>
     </article>

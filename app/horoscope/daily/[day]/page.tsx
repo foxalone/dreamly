@@ -1,6 +1,7 @@
+import { cache } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { earliestWorldDay, readFeatured, publicFeatured } from "@/lib/featuredHoroscope";
+import { earliestWorldDay, readPublicFeatured } from "@/lib/featuredHoroscope";
 import { featuredCopy } from "@/lib/i18n/featured-horoscope";
 import { horoscopeCopy } from "@/lib/i18n/horoscope";
 import { localeMetadata } from "@/lib/i18n/page-locale";
@@ -9,24 +10,26 @@ import { randomPublicDreams } from "@/lib/featuredDreamRecommendations";
 import FeaturedArticleClient from "../FeaturedArticleClient";
 
 export const dynamic = "force-dynamic";
+const previewForPage = cache(readPublicFeatured);
+
 type Props = { params: Promise<{ day: string }> };
 
 export async function featuredMetadata(locale: Locale, day: string): Promise<Metadata> {
-  const item = day <= earliestWorldDay() ? await readFeatured(day).catch(() => null) : null;
+  const item = day <= earliestWorldDay() ? await previewForPage(day, locale).catch(() => null) : null;
   if (!item) return { title: featuredCopy[locale].title };
   const path = `/horoscope/daily/${day}`;
   return {
-    title: `${horoscopeCopy[locale].signs[item.sign]} · ${featuredCopy[locale].title} · ${day} | Dreamly`,
+    title: locale === "ja" && item.language === "ja" ? `${item.headline}｜${horoscopeCopy.ja.signs[item.sign]}・${day}｜Dreamly` : `${horoscopeCopy[locale].signs[item.sign]} · ${featuredCopy[locale].title} · ${day} | Dreamly`,
     description: item.teaser,
     ...localeMetadata(path, locale),
   };
 }
 
 export async function FeaturedPage({ locale, day }: { locale: Locale; day: string }) {
-  const item = day <= earliestWorldDay() ? await readFeatured(day).catch(() => null) : null;
+  const item = day <= earliestWorldDay() ? await previewForPage(day, locale).catch(() => null) : null;
   if (!item) notFound();
   const dreams = await randomPublicDreams();
-  return <FeaturedArticleClient locale={locale} forecast={publicFeatured(item)} dreams={dreams} />;
+  return <FeaturedArticleClient key={`${locale}:${day}`} locale={locale} forecast={item} dreams={dreams} />;
 }
 
 export async function generateMetadata({ params }: Props) { return featuredMetadata("en", (await params).day); }

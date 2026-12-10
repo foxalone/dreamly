@@ -46,7 +46,7 @@ export default function HomeDreamAsk({
   });
 
   return (
-    <div className="mx-auto mt-10 flex w-full max-w-xl flex-col text-start">
+    <div id="dream-form" className="mx-auto mt-10 flex w-full max-w-xl scroll-mt-6 flex-col text-start">
       <DreamComposerForm
         text={text} onTextChange={setText} onSubmit={submit}
         lens={lens} onLensChange={chooseLens}

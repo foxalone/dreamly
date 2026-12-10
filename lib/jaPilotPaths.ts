@@ -666,8 +666,15 @@ const datesBySlug = new Map<string, string>([
   ),
 ]);
 
-export const JAPANESE_DICTIONARY_UPDATED_AT = JA_ADDITIONAL_DREAM_BATCHES.reduce<string>(
-  (latest, { updatedAt }) => updatedAt > latest ? updatedAt : latest,
+// Editorial revisions keep the original catalog order and publication dates.
+const revisedOnDecember10 = [
+  "hotel", "parrot", "lottery", "snake-and-water", "dead-cat", "dead-wolf",
+  "losing-a-ring", "rotten-teeth", "horse-race", "walking-through-cemetery",
+] as const satisfies readonly JaWebDreamSlug[];
+for (const slug of revisedOnDecember10) datesBySlug.set(slug, "2026-12-10");
+
+export const JAPANESE_DICTIONARY_UPDATED_AT = [...datesBySlug.values()].reduce<string>(
+  (latest, updatedAt) => updatedAt > latest ? updatedAt : latest,
   JA_PILOT_UPDATED_AT,
 );
 

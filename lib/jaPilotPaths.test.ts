@@ -56,12 +56,25 @@ test("Japanese articles link directly to recent translated variations of the sam
   assert.equal(getRelatedJapaneseDreamSlugs("flying-over-water", 6)[0], "flying");
 
   const published = new Set(JA_WEB_DREAM_SLUGS);
+  const linkedFromAnArticle = new Set<string>();
   for (const slug of published) {
     const related = getRelatedJapaneseDreamSlugs(slug, 6);
-    assert.ok(related.length > 0 && related.length <= 6, slug);
+    assert.ok(related.length >= 2 && related.length <= 6, slug);
     assert.equal(new Set(related).size, related.length, slug);
     assert.ok(related.every((target) => target !== slug && published.has(target)), slug);
+    for (const target of related) linkedFromAnArticle.add(target);
   }
+  assert.deepEqual([...published].filter(slug => !linkedFromAnArticle.has(slug)), []);
+});
+
+test("Japanese recommendations connect related scenes across dictionary topics", () => {
+  const funeral = getRelatedJapaneseDreamSlugs("funeral", 6);
+  assert.ok(funeral.includes("cemetery") && funeral.includes("visiting-a-grave"));
+  assert.ok(!funeral.includes("snake"));
+  assert.ok(getRelatedJapaneseDreamSlugs("dead-relative", 6).includes("deceased-mother"));
+  assert.ok(!getRelatedJapaneseDreamSlugs("child-in-danger", 6).includes("music"));
+  assert.ok(getRelatedJapaneseDreamSlugs("snake-and-water", 6).includes("snakes-in-water"));
+  assert.ok(getRelatedJapaneseDreamSlugs("snakes-in-water", 6).includes("snake-and-water"));
 });
 
 test("ad analysis can return to a published Japanese form only", () => {

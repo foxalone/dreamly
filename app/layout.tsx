@@ -11,7 +11,7 @@ import FirebaseAnalytics from "./components/FirebaseAnalytics";
 import SymbolClickTracker from "./components/SymbolClickTracker";
 import GoogleRedirectHandler from "@/lib/auth/GoogleRedirectHandler";
 import UnverifiedEmailGate from "@/lib/auth/UnverifiedEmailGate";
-import AppI18n from "@/lib/i18n/AppI18n";
+import AppI18n, { LocalizedHtml } from "@/lib/i18n/AppI18n";
 import PwaLaunch from "./components/PwaLaunch";
 import { PWA_LAUNCH_SCRIPT } from "@/lib/pwaLaunch";
 import PaywallHost from "./components/PaywallHost";
@@ -55,10 +55,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-    >
+    <LocalizedHtml>
       <head>
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: PWA_LAUNCH_SCRIPT }} />
@@ -98,6 +95,6 @@ export default function RootLayout({
         {/* Insert Google's unmodified head tag after React hydrates the document. */}
         <AdSenseLoader />
       </body>
-    </html>
+    </LocalizedHtml>
   );
 }

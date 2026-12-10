@@ -1,11 +1,12 @@
+import { chatInviteUid } from "@/lib/chatInviteUid";
 import { NextResponse } from "next/server";
 import { adminDb } from "../../admin/_lib/firebaseAdmin";
 
 export const runtime = "nodejs";
 
 export async function GET(request: Request) {
-  const uid = new URL(request.url).searchParams.get("from") ?? "";
-  if (!/^[A-Za-z0-9_-]{1,128}$/.test(uid)) {
+  const uid = chatInviteUid(new URL(request.url).searchParams.get("from"));
+  if (!uid) {
     return NextResponse.json({ code: "INVITER_NOT_FOUND" }, { status: 404 });
   }
 
