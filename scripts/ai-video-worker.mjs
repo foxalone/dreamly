@@ -3,12 +3,13 @@
 import { randomUUID } from "node:crypto";
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { mkdir, readFile, rm, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import { hostname, homedir } from "node:os";
 import path from "node:path";
 import { cert, getApps, initializeApp } from "firebase-admin/app";
 import { FieldValue, Timestamp, getFirestore } from "firebase-admin/firestore";
 import { getStorage } from "firebase-admin/storage";
+import { NARRATION_SAMPLE_RATE, synthesizeNarrationPcm } from "./ai-video-narration.mjs";
 
 // Model for all OpenAI text calls in this worker - change it here (keep in sync with lib/aiModels.ts).
 const OPENAI_MODEL = "gpt-5.6-terra";
@@ -160,13 +161,18 @@ function runProcess(command, args, options = {}) {
     const child = spawn(command, args, {
       cwd: options.cwd,
       env: options.env ?? process.env,
-      stdio: ["ignore", "pipe", "pipe"],
+      signal: options.signal,
+      stdio: [options.input === undefined ? "ignore" : "pipe", "pipe", "pipe"],
     });
     let stdout = "";
     let stderr = "";
     child.stdout.on("data", (chunk) => { stdout = (stdout + chunk.toString()).slice(-200_000); });
     child.stderr.on("data", (chunk) => { stderr = (stderr + chunk.toString()).slice(-20_000); });
     child.on("error", reject);
+    if (child.stdin) {
+      child.stdin.on("error", reject);
+      child.stdin.end(options.input);
+    }
     child.on("close", (code) => {
       if (code === 0) resolve({ stdout, stderr });
       else reject(new Error(`${path.basename(command)} exited with ${code}: ${stderr.slice(-4_000)}`));
@@ -174,7 +180,7 @@ function runProcess(command, args, options = {}) {
   });
 }
 
-async function requestWithRetries(url, options = {}, responseType = "json") {
+async function requestWithRetries(url, options = {}) {
   let lastError;
   for (let attempt = 0; attempt < 8; attempt += 1) {
     try {
@@ -187,8 +193,6 @@ async function requestWithRetries(url, options = {}, responseType = "json") {
         error.status = response.status;
         if (!RETRYABLE_STATUS.has(response.status)) throw error;
         lastError = error;
-      } else if (responseType === "buffer") {
-        return Buffer.from(await response.arrayBuffer());
       } else {
         return await response.json();
       }
@@ -450,24 +454,30 @@ async function mediaDuration(filePath) {
   return Number(info?.format?.duration ?? 0);
 }
 
-async function ensureNarration(job, reference, directory, script) {
+async function ensureNarration(reference, directory, script) {
   const narrationPath = path.join(directory, "narration.mp3");
   if (await fileIsUsable(narrationPath, 4_096)) return narrationPath;
   await updateJob(reference, { stage: "generating-narration", progress: 12 });
-  const baseUrl = (env("VIDEO_OPENAI_BASE_URL") || "https://api.openai.com/v1").replace(/\/$/, "");
-  const audio = await requestWithRetries(`${baseUrl}/audio/speech`, {
-    method: "POST",
-    headers: authHeaders({ "Content-Type": "application/json" }),
-    body: JSON.stringify({
-      model: env("AI_VIDEO_TTS_MODEL") || "tts-1-hd",
-      voice: env("AI_VIDEO_TTS_VOICE") || "nova",
-      input: script,
-      response_format: "mp3",
-    }),
-    timeoutMs: 180_000,
-  }, "buffer");
-  await writeFile(narrationPath, audio, { mode: 0o600 });
-  if (!(await fileIsUsable(narrationPath, 4_096))) throw new Error("Narration download was empty");
+
+  const pcm = await synthesizeNarrationPcm({
+    apiKey: openAiKey(),
+    baseUrl: env("VIDEO_OPENAI_BASE_URL") || "https://api.openai.com/v1",
+    model: env("AI_VIDEO_TTS_MODEL"),
+    voice: env("AI_VIDEO_TTS_VOICE"),
+    script,
+  });
+  const temporaryPath = `${narrationPath}.${randomUUID()}.tmp`;
+  try {
+    await writeFile(temporaryPath, "", { mode: 0o600, flag: "wx" });
+    await runProcess(ffmpegBin(), [
+      "-nostdin", "-y", "-f", "s16le", "-ar", String(NARRATION_SAMPLE_RATE), "-ac", "1", "-i", "pipe:0",
+      "-c:a", "libmp3lame", "-b:a", "64k", "-f", "mp3", temporaryPath,
+    ], { input: pcm, signal: AbortSignal.timeout(30_000) });
+    if (!(await fileIsUsable(temporaryPath, 4_096))) throw new Error("Encoded narration was too short");
+    await rename(temporaryPath, narrationPath);
+  } finally {
+    await rm(temporaryPath, { force: true });
+  }
   return narrationPath;
 }
 
@@ -936,7 +946,7 @@ async function processJob(job) {
     await updateJob(reference, { stage: "writing-script", progress: Math.max(2, Number(job.progress ?? 0)) });
     const generated = await generatePackage(job, reference);
     Object.assign(job, generated);
-    const narrationPath = await ensureNarration(job, reference, directory, generated.script);
+    const narrationPath = await ensureNarration(reference, directory, generated.script);
     await updateJob(reference, { stage: "generating-scenes", progress: 18 });
     const clips = await ensureVeoScenes(job, reference, directory, generated.scenePrompts);
     await updateJob(reference, { stage: "editing-video", progress: 78 });
