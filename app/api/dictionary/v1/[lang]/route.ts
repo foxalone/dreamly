@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
-import { buildAndroidDictionary } from "@/lib/androidDictionary";
+import { getMobileDictionary } from "@/lib/mobileDictionary";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 
 export const runtime = "nodejs";
@@ -14,7 +14,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ lang
 
   let catalog = catalogs.get(lang);
   if (!catalog) {
-    const bytes = Uint8Array.from(gzipSync(JSON.stringify(buildAndroidDictionary(lang)), { level: 9 }));
+    const bytes = Uint8Array.from(gzipSync(JSON.stringify(getMobileDictionary(lang).catalog), { level: 9 }));
     const etag = `"${createHash("sha256").update(bytes).digest("hex")}"`;
     catalog = { bytes, etag };
     catalogs.set(lang, catalog);
