@@ -39,3 +39,11 @@ test("the per-article route exposes the sections of exactly one public entry", a
     assert.equal(await response.text(), "");
   }
 });
+
+test("the legacy dictionary endpoint cannot return a complete catalog", async () => {
+  const { GET } = await import("../app/api/dictionary/v1/[lang]/route");
+  const response = GET();
+  assert.equal(response.status, 410);
+  assert.equal(response.headers.get("cache-control"), "no-store");
+  assert.equal(await response.text(), "");
+});
