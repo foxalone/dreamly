@@ -11,6 +11,7 @@ import { isLocaleExemptPath, stripLocalePrefix } from "@/lib/i18n/path";
 import styles from "./AndroidInstallBanner.module.css";
 
 const GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=art.dreamly.app";
+const APP_STORE_URL = "https://apps.apple.com/app/id6839565591";
 const SESSION_KEY = "dreamly:android-install-dismissed";
 const SHOW_DELAY_MS = 3000;
 const EXCLUDED_PATHS = ["/signin", "/payment-success", "/ad/unlock", "/app/game"];
@@ -62,9 +63,14 @@ function AndroidInstallNotice({ copy }: { copy: AndroidInstallCopy }) {
         <button className={styles.dismiss} type="button" onClick={dismiss} aria-label={copy.close}>
           <X aria-hidden="true" size={19} />
         </button>
-        <a className={styles.store} href={GOOGLE_PLAY_URL} onClick={dismiss}>
-          <Image src={copy.badge} alt={copy.get} unoptimized />
-        </a>
+        <div className={styles.stores}>
+          <a className={styles.store} href={GOOGLE_PLAY_URL} onClick={dismiss}>
+            <Image src={copy.badge} alt={copy.get} unoptimized />
+          </a>
+          <a className={styles.store} href={APP_STORE_URL} onClick={dismiss}>
+            <Image src="/store-badges/app-store.svg" alt={copy.getOnAppStore} width={120} height={40} unoptimized />
+          </a>
+        </div>
       </aside>
     </div>
   );

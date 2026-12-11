@@ -81,17 +81,27 @@
   color: var(--text);
 }
 
+.stores {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
 .store {
-  justify-self: start;
   display: block;
   border-radius: 8px;
 }
 
 .store img {
   display: block;
-  inline-size: 144px;
+  inline-size: 132px;
   max-inline-size: 100%;
   block-size: auto;
+}
+
+.store img[src$=".svg"] {
+  inline-size: 116px;
 }
 
 .store:focus-visible,
