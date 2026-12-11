@@ -86,6 +86,8 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
+  gap: 8px 10px;
+  padding-block: 6px 8px;
 }
 
 .store {
@@ -95,13 +97,8 @@
 
 .store img {
   display: block;
-  inline-size: 132px;
-  max-inline-size: 100%;
-  block-size: auto;
-}
-
-.store img[src$=".svg"] {
-  inline-size: 116px;
+  inline-size: auto;
+  block-size: 36px;
 }
 
 .store:focus-visible,

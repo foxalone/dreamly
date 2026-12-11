@@ -1,0 +1,48 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { ENTRY_OVERRIDES_FR_BATCH_02 } from "./i18n/entry-overrides/fr-batch-02";
+import { ENTRY_OVERRIDES_FR_BATCH_01 } from "./i18n/entry-overrides/fr-batch-01";
+import { ENTRY_OVERRIDES_JA_BATCH_02 } from "./i18n/entry-overrides/ja-batch-02";
+import { ENTRY_OVERRIDES_JA_BATCH_01 } from "./i18n/entry-overrides/ja-batch-01";
+import { buildAndroidDictionary } from "./androidDictionary";
+import { getLocalizedEntries } from "./i18n/localize-dictionary";
+import { JA_WEB_DREAM_ARTICLES } from "./jaDreamArticles";
+
+test("the Japanese Android catalog includes every web article and preserves the hand-written readings", () => {
+  const catalog = buildAndroidDictionary("ja");
+  const webEntries = getLocalizedEntries("ja");
+  assert.deepEqual(catalog.entries.map(({ slug }) => slug), webEntries.map(({ slug }) => slug));
+
+  const elephant = catalog.entries.find(({ slug }) => slug === "friendly-elephant");
+  const webElephant = webEntries.find(({ slug }) => slug === "friendly-elephant");
+  assert.ok(elephant && webElephant);
+  assert.equal(elephant.title, webElephant.title);
+  assert.deepEqual(elephant.sections, webElephant.sections);
+
+  assert.equal(catalog.entries.find(({ slug }) => slug === "earthquake")?.icon, JA_WEB_DREAM_ARTICLES.earthquake.icon);
+
+  const snake = catalog.entries.find(({ slug }) => slug === "snake");
+  const manual = JA_WEB_DREAM_ARTICLES.snake;
+  assert.ok(snake);
+  assert.equal(snake.shortMeaning, manual.summary);
+  assert.ok(snake.aliases.includes("へび"));
+  assert.deepEqual(snake.sections.commonScenarios, manual.scenes.map(({ title, text }) => ({ title, meaning: text })));
+  assert.equal(snake.sections.faq[0]?.answer, manual.reflection);
+});
+
+test("the shared mobile catalogs include the full text of all 40 new translations", () => {
+  const batches = [
+    ["ja", ENTRY_OVERRIDES_JA_BATCH_01, ENTRY_OVERRIDES_JA_BATCH_02],
+    ["fr", ENTRY_OVERRIDES_FR_BATCH_01, ENTRY_OVERRIDES_FR_BATCH_02],
+  ] as const;
+  for (const [locale, first, second] of batches) {
+    const newSlugs = Object.keys({ ...first, ...second });
+    assert.equal(newSlugs.length, 20);
+    const mobile = new Map(buildAndroidDictionary(locale).entries.map(entry => [entry.slug, entry]));
+    const web = new Map(getLocalizedEntries(locale).map(entry => [entry.slug, entry]));
+    for (const slug of newSlugs) {
+      assert.ok(mobile.has(slug), `${locale}/${slug} missing from mobile catalog`);
+      assert.deepEqual(mobile.get(slug)?.sections, web.get(slug)?.sections, `${locale}/${slug}`);
+    }
+  }
+});

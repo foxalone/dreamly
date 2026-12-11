@@ -1,11 +1,11 @@
-import { DREAM_CATEGORIES, POPULAR_DREAM_SLUGS, getDreamEntry } from "./dream-dictionary";
+import { DREAM_CATEGORIES, POPULAR_DREAM_SLUGS } from "./dream-dictionary";
 import { getAllCategoryCopy, type CategoryCopy } from "./i18n/categories";
 import type { DreamCategory } from "./dream-categories";
 import type { Locale } from "./i18n/config";
 import { getLocalizedEntries } from "./i18n/localize-dictionary";
 import { getMessages } from "./i18n/messages";
-import { JA_WEB_DREAM_ARTICLES } from "./jaDreamArticles";
-import { JA_PILOT_SLUGS, JA_WEB_DREAM_SLUGS } from "./jaPilotPaths";
+import { getJapaneseDreamArticle } from "./jaDreamArticles";
+import { JA_PILOT_SLUGS } from "./jaPilotPaths";
 
 const japaneseCategories: Record<DreamCategory, CategoryCopy> = {
   animals: { label: "動物", description: "動物との出会いや、身を守るときの気持ち" },
@@ -21,7 +21,7 @@ const japaneseCategories: Record<DreamCategory, CategoryCopy> = {
   spiritual: { label: "不思議なもの", description: "幽霊や伝承の生き物など、日常にはないものが現れる夢" },
 };
 
-const japaneseAliases: Record<(typeof JA_PILOT_SLUGS)[number], string[]> = {
+const japaneseAliases: Partial<Record<string, string[]>> = {
   "teeth-falling-out": ["歯", "はがぬける", "歯が抜けた"],
   fire: ["火", "かじ", "炎"],
   earthquake: ["じしん", "揺れる"],
@@ -60,42 +60,27 @@ export function buildAndroidDictionary(locale: Locale) {
     id, icon: DREAM_CATEGORIES[id as DreamCategory].icon, ...copy,
   }));
 
-  if (locale !== "ja") {
-    const entries = getLocalizedEntries(locale).map(({
-      slug, name, title, category, icon, shortMeaning, aliases, parentSlug, variationSlugs, relatedSymbols, sections,
-    }) => ({
-      slug, name, title, category, icon, shortMeaning, aliases, parentSlug, variationSlugs, relatedSymbols, sections,
-    }));
-    return { locale, labels, categories, popular: POPULAR_DREAM_SLUGS, entries };
-  }
+  const entries = getLocalizedEntries(locale).map(({
+    slug, name, title, category, icon, shortMeaning, aliases, parentSlug, variationSlugs, relatedSymbols, sections,
+  }) => {
+    const entry = { slug, name, title, category, icon, shortMeaning, aliases, parentSlug, variationSlugs, relatedSymbols, sections };
+    const article = locale === "ja" ? getJapaneseDreamArticle(slug) : undefined;
+    if (!article) return entry;
 
-  const translated = new Set<string>(JA_WEB_DREAM_SLUGS);
-  const entries = JA_WEB_DREAM_SLUGS.map((slug) => {
-    const article = JA_WEB_DREAM_ARTICLES[slug];
-    const source = getDreamEntry(slug);
-    if (!source) throw new Error(`Japanese dictionary source missing for ${slug}`);
+    // Keep the hand-written mobile presentation for articles already available in Japanese.
     return {
-      slug,
+      ...entry,
       name: article.name,
       title: article.name,
-      category: source.category,
       icon: article.icon,
       shortMeaning: article.summary,
-      aliases: (japaneseAliases as Partial<Record<string, string[]>>)[slug] ?? [],
-      parentSlug: source.parentSlug && translated.has(source.parentSlug) ? source.parentSlug : undefined,
-      variationSlugs: source.variationSlugs.filter((related) => translated.has(related)),
-      relatedSymbols: source.relatedSymbols.filter((related) => translated.has(related)),
+      aliases: [...new Set([...(japaneseAliases[slug] ?? []), ...aliases])],
       sections: {
+        ...sections,
         commonScenarios: article.scenes.map(({ title, text }) => ({ title, meaning: text })),
         faq: [{ question: "夢の場面を振り返る", answer: article.reflection }],
       },
     };
   });
-  return {
-    locale,
-    labels,
-    categories: categories.filter(({ id }) => entries.some((entry) => entry.category === id)),
-    popular: JA_PILOT_SLUGS,
-    entries,
-  };
+  return { locale, labels, categories, popular: locale === "ja" ? JA_PILOT_SLUGS : POPULAR_DREAM_SLUGS, entries };
 }
