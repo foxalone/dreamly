@@ -3,6 +3,8 @@ import { getJapaneseDreamUpdatedAt } from "../../jaPilotPaths";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
 import { HURRICANE_CONTENT } from "../../dreams/hurricane-content";
+import { ENTRY_OVERRIDES_JA_BATCH_01 } from "./ja-batch-01";
+import { ENTRY_OVERRIDES_JA_BATCH_02 } from "./ja-batch-02";
 import type { EntryL10nOverride } from "./types";
 
 function trimJaSeoDescription(text: string): string {
@@ -47,4 +49,6 @@ export const ENTRY_OVERRIDES_JA: Record<string, EntryL10nOverride> = {
   music: MUSIC_CONTENT.ja,
   ...MUD_CONTENT.ja,
   hurricane: HURRICANE_CONTENT.ja,
+  ...ENTRY_OVERRIDES_JA_BATCH_01,
+  ...ENTRY_OVERRIDES_JA_BATCH_02,
 };

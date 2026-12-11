@@ -2994,7 +2994,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
   },
   "crocodile": {
     "name": "un crocodile",
-    "summary": "patience ancienne, menace à l'affût, fausses larmes et instinct plus vieux que les conversations de surface"
+    "summary": "vigilance silencieuse, menace tapie, fausses larmes et instinct de survie enfoui"
   },
   "crocodile-attack": {
     "name": "un crocodile qui attaque",
