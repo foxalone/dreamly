@@ -1,6 +1,7 @@
 import { ALL_DREAM_ENTRIES, DREAM_CATEGORIES, type DreamCategory } from "@/lib/dream-dictionary";
 import { SIGNS } from "@/lib/horoscope/model";
 import { LOCALES } from "@/lib/i18n/config";
+import { getEntryOverride } from "@/lib/i18n/entry-overrides";
 import { localeAvailableForPath, localePath } from "@/lib/i18n/path";
 import { getJapaneseDreamUpdatedAt, JAPANESE_DICTIONARY_UPDATED_AT } from "@/lib/jaPilotPaths";
 import { MAJOR_ARCANA } from "@/lib/tarot/deck";
@@ -147,7 +148,7 @@ export function listPublicPages(): PublicPage[] {
     localizedUrls(`/dreams/${entry.canonicalSlug}`).map((url) => ({
       url,
       lastModified: url.startsWith(`${SITE_ORIGIN}/ja/`)
-        ? (getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? entry.updatedAt)
+        ? (getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? getEntryOverride("ja", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
         : entry.updatedAt,
       changeFrequency: "monthly" as const,
       priority: entry.parentSlug ? 0.7 : 0.8,
