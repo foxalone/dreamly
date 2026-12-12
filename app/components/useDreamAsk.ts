@@ -25,7 +25,7 @@ import { normalizeEscapeNoteCopy, type EscapeNoteCopy } from "@/lib/escapeNote";
 import { normalizeGuestShareCopy, type GuestShareCopy } from "@/lib/guestShareCopy";
 import { reportAnalysisAttempt, pendingAnalysisAttemptId } from "@/lib/reportAnalysisAttempt";
 import { queueDreamAnalysis, takeDreamAnalysisResume } from "@/lib/dreamAnalysisHandoff";
-import { analysisRequiresAd, hasUnconfirmedOfferwallReturn, openAnalysisAd } from "@/lib/offerwallSession";
+import { analysisRequiresAd, openAnalysisAd, takeUnconfirmedOfferwallNotice } from "@/lib/offerwallSession";
 
 /**
  * Anonymous share right after a reading.
@@ -72,6 +72,7 @@ export function useDreamAsk({
     mounted.current = true;
     return () => { mounted.current = false; };
   }, []);
+  const [adIncomplete, setAdIncomplete] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [analysisAttemptId, setAnalysisAttemptId] = useState<string | undefined>();
   const [yourfitPromo, setYourfitPromo] = useState(false);
@@ -123,8 +124,8 @@ export function useDreamAsk({
         if (!pending.analysis && takeDreamAnalysisResume(pending.text)) {
           // Claim only when still on the journal, including Safari restores.
           void submitRef.current();
-        } else if (!pending.analysis && hasUnconfirmedOfferwallReturn(pending.text, document.cookie)) {
-          setError((previous) => previous ?? t.adUnlock.incomplete);
+        } else if (!pending.analysis && takeUnconfirmedOfferwallNotice(pending.text, document.cookie)) {
+          setAdIncomplete(true);
         }
       }, 300);
     };
@@ -240,6 +241,7 @@ export function useDreamAsk({
     }
 
     submitting.current = true;
+    setAdIncomplete(false);
     setBusy(true);
     setError(null);
     setAnalysis(null);
@@ -545,6 +547,8 @@ export function useDreamAsk({
     setText,
     busy,
     error,
+    adIncomplete,
+    dismissAdIncomplete: () => setAdIncomplete(false),
     analysis,
     analysisLang,
     analysisAttemptId,

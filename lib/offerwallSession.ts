@@ -1,6 +1,7 @@
 import { adUnlockUrl, analysisAdReturnPath, keepPendingAnalysisForGoogle, markAdUnlockReady, navigateToAd, peekAdUnlockPending, setAdUnlockPending, type AdUnlockPending } from "./adUnlock";
 
 const KEY = "dreamly.offerwallSession";
+let lastNoticeAttempt: string | undefined;
 type OfferwallSession = {
   pendingAtMs: number;
   dreamText: string;
@@ -81,10 +82,29 @@ export function recoverOfferwallSession(cookie: string) {
 }
 
 /** A journal return without completion must be visible, never a silent stall. */
-export function hasUnconfirmedOfferwallReturn(text: string, cookie: string): boolean {
+type OfferwallDream = string | { dreamId: string };
+
+export function hasUnconfirmedOfferwallReturn(dream: OfferwallDream, cookie: string): boolean {
   const session = recoverOfferwallSession(cookie);
-  return session?.dreamText === text &&
-    (session.status === "yourfit" || (session.shown && session.status === "watching"));
+  if (!session || !(session.status === "yourfit" || (session.shown && session.status === "watching"))) return false;
+  return typeof dream === "string" ? session.dreamText === dream : session.dreamId === dream.dreamId;
+}
+
+/** Claim the notice once per ad attempt, including journal remounts. */
+export function takeUnconfirmedOfferwallNotice(dream: OfferwallDream, cookie: string): boolean {
+  if (!hasUnconfirmedOfferwallReturn(dream, cookie)) return false;
+  const session = readOfferwallSession();
+  if (!session) return false;
+  const key = "dreamly.offerwallNotice";
+  const attempt = `${session.pendingAtMs}:${session.rewardId}`;
+  if (lastNoticeAttempt === attempt || sessionStorage.getItem(key) === attempt) return false;
+  lastNoticeAttempt = attempt;
+  try {
+    sessionStorage.setItem(key, attempt);
+  } catch {
+    // Still suppress repeated notices in this document if storage is full.
+  }
+  return true;
 }
 
 /** Keep the selected dream and its analysis settings through the ad or checkout. */

@@ -2,6 +2,7 @@
 import AnalysisDisplay from "./AnalysisDisplay";
 import { markFreshMoonAnalysis } from "@/lib/moon/freshAnalysis";
 import DreamAnalysisProgress from "./DreamAnalysisProgress";
+import AdIncompleteModal from "./AdIncompleteModal";
 
 import { useEffect, useState, type FormEvent } from "react";
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
@@ -56,6 +57,9 @@ function GuestDreamCard({ dream, number, refresh, onCompose }: { dream: HomeDrea
       </div>
       <p dir="auto" className="mt-2 whitespace-pre-wrap break-words">{dream.text}</p>
       {!ask.analysis && <div className="mt-3"><DreamLensSelect value={ask.lens} onChange={ask.chooseLens} disabled={ask.busy} /></div>}
+      {ask.adIncomplete && !ask.analysis && (
+        <AdIncompleteModal onClose={ask.dismissAdIncomplete} onRetry={() => void ask.submit()} />
+      )}
       {ask.error && <p role="alert" className="mt-3 text-sm text-red-500">{ask.error}</p>}
       {expanded && ask.analysis && (
         <section className="mt-4 rounded-xl border border-[var(--border)] p-4">

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { clearAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "./adUnlock";
-import { analysisRequiresAd, hasUnconfirmedOfferwallReturn, openAnalysisAd, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession } from "./offerwallSession";
+import { analysisRequiresAd, hasUnconfirmedOfferwallReturn, openAnalysisAd, recoverOfferwallSession, startOfferwallSession, updateOfferwallSession, takeUnconfirmedOfferwallNotice } from "./offerwallSession";
 import { localePath } from "./i18n/path";
 
 test("analysis entry points distinguish advertising access from sign-in, quota, and server failures", () => {
@@ -114,6 +114,18 @@ test("a completed guest ad survives Safari back/restore and explicit retries try
       assert.equal(retry?.rewardId, "google-retry");
       assert.equal(retry?.status, "watching");
       assert.equal(retry?.initialEntitlement, "late-entitlement");
+
+      // Signed-in attempts match the saved dream ID, even without dream text.
+      setAdUnlockPending({ kind: "analysis", dreamId: "saved-dream-id", returnTo });
+      startOfferwallSession(next, "signed-in-receipt", "FCOEC=old-entitlement");
+      const savedDream = { dreamId: "saved-dream-id" };
+      assert.equal(takeUnconfirmedOfferwallNotice(savedDream, "FCOEC=old-entitlement"), false);
+      updateOfferwallSession({ shown: true });
+      assert.equal(takeUnconfirmedOfferwallNotice({ dreamId: "another-dream-id" }, "FCOEC=old-entitlement"), false);
+      assert.equal(takeUnconfirmedOfferwallNotice("saved-dream-id", "FCOEC=old-entitlement"), false);
+      assert.equal(takeUnconfirmedOfferwallNotice(savedDream, "FCOEC=old-entitlement"), true);
+      assert.equal(takeUnconfirmedOfferwallNotice(savedDream, "FCOEC=old-entitlement"), false);
+      assert.equal(hasUnconfirmedOfferwallReturn(savedDream, "FCOEC=new-entitlement"), false);
 
       // Unavailable/cancelled flows clear the pending action and cannot revive.
       setAdUnlockPending({ kind: "analysis", dreamText: "Another dream" });

@@ -11,6 +11,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { analyzeDreamMessages, firstDreamMessages } from "@/lib/i18n/first-dream";
 import DreamComposerForm from "@/app/components/DreamComposerForm";
 import GuestDreamJournal from "@/app/components/GuestDreamJournal";
+import AdIncompleteModal from "@/app/components/AdIncompleteModal";
 import DiaryTabs from "@/app/components/DiaryTabs";
 import DiaryCalendar, { localDateKey } from "@/app/components/DiaryCalendar";
 import { Check, Keyboard, LoaderCircle, MapPin, Mic, MoonStar, Share2, Trash2 } from "lucide-react";
@@ -51,7 +52,7 @@ import { formatMessage } from "@/lib/i18n/messages";
 import { useDreamLens } from "@/app/components/DreamLensChips";
 import { openPaywall } from "@/lib/paywall";
 import { peekAdUnlockPending, setAdUnlockPending, takeAdUnlockPending } from "@/lib/adUnlock";
-import { analysisRequiresAd, openAnalysisAd } from "@/lib/offerwallSession";
+import { analysisRequiresAd, openAnalysisAd, takeUnconfirmedOfferwallNotice } from "@/lib/offerwallSession";
 import { type DreamLens } from "@/lib/dream-lenses";
 import { requestSharedDreamLang } from "@/lib/requestSharedDreamLang";
 import {
@@ -808,6 +809,7 @@ export default function DreamsPage() {
   const lastFinalChunkRef = useRef<string>("");
 
   const [analysisBusyId, setAnalysisBusyId] = useState<string | null>(null);
+  const [incompleteAd, setIncompleteAd] = useState<{ uid: string; dreamId: string } | null>(null);
   const [expandedAnalysis, setExpandedAnalysis] = useState<Set<string>>(() => new Set());
   /** Dream whose fresh reading made creatures escape into the catcher. */
   const [escapedFor, setEscapedFor] = useState<{ id: string; emojis: string[]; copy: EscapeNoteCopy | null } | null>(null);
@@ -1815,8 +1817,18 @@ export default function DreamsPage() {
     if (!uid || billingLoading) return;
     const resumeAd = () => {
       const pending = peekAdUnlockPending("analysis");
-      if (!pending?.ready || !pending.dreamId || !dreams.some(dream => dream.id === pending.dreamId)) return;
+      if (!pending?.dreamId || auth.currentUser?.uid !== uid) return;
+      const dream = dreams.find((item) => item.id === pending.dreamId);
+      if (!dream) return;
+      if (!pending.ready) {
+        if (!dream.deleted && !dream.analysisText?.trim() && !analysisBusyId &&
+            !resumeAnalysis && takeUnconfirmedOfferwallNotice({ dreamId: dream.id }, document.cookie)) {
+          setIncompleteAd({ uid, dreamId: dream.id });
+        }
+        return;
+      }
       if (!takeAdUnlockPending("analysis")) return;
+      setIncompleteAd(null);
       // A previous queued run may have opened the paywall for this same dream.
       resumedAnalyses.current.delete(`${uid}:${pending.dreamId}`);
       setResumeAnalysis({ id: pending.dreamId, lens: pending.analysisLens, attemptId: pending.attemptId });
@@ -1825,7 +1837,7 @@ export default function DreamsPage() {
     window.addEventListener("pageshow", resumeAd);
     const poll = window.setInterval(resumeAd, 1000);
     return () => { window.removeEventListener("pageshow", resumeAd); window.clearInterval(poll); };
-  }, [uid, billingLoading, dreams]);
+  }, [uid, billingLoading, dreams, analysisBusyId, resumeAnalysis]);
 
   useEffect(() => {
     if (!resumeAnalysis || billingLoading || analysisBusyId || deletingId || sharingId || rootsBusyId) return;
@@ -2010,6 +2022,15 @@ export default function DreamsPage() {
   return (
     <main className="relative min-h-screen px-5 sm:px-6 pt-4 pb-8 sm:pt-5 sm:pb-10 max-w-3xl mx-auto">
       <DreamAnalysisProgress active={analysisBusyId !== null} />
+      {incompleteAd?.uid === uid && !analysisBusyId &&
+        dreams.some((dream) => dream.id === incompleteAd.dreamId && !dream.deleted && !dream.analysisText?.trim()) && (
+          <AdIncompleteModal
+            onClose={() => setIncompleteAd(null)}
+            onRetry={() => {
+              if (auth.currentUser?.uid === incompleteAd.uid) void analyzeRef.current(incompleteAd.dreamId);
+            }}
+          />
+        )}
       <div>
       {/* Header */}
       <div>

@@ -368,7 +368,7 @@ export const EN_MESSAGES: UiMessages = {
     jewish: "Jewish",
   },
   adUnlock: {
-    incomplete: "We did not receive confirmation that the ad finished, so analysis has not started. Your dream is saved. Press Analyze to try again, then start the ad using Google’s button and keep the tab open until it finishes.",
+    incomplete: { title: "Ad not finished.", body: "We did not receive confirmation that the ad finished, so the analysis has not started. Your dream is saved. You can try again. Start the ad with Google’s button and keep this tab open until it finishes.", retry: "Try again" },
     stalled: "The ad has not finished after three minutes. Analysis has not started. You can return or sign in; if the ad finishes, we will continue automatically.",
     dailyLimit: "Today’s ad limit for this visitor or IP address has been reached. Sign in or try again tomorrow.",
     title: "Watch a short ad",

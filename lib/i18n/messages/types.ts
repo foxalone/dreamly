@@ -327,7 +327,7 @@ export type UiMessages = {
     signIn: string;
     interpret: string;
   };
-  adUnlock: { incomplete: string; stalled: string; dailyLimit: string; title: string; waiting: string; watching: string; done: string; none: string; back: string };
+  adUnlock: { incomplete: { title: string; body: string; retry: string }; stalled: string; dailyLimit: string; title: string; waiting: string; watching: string; done: string; none: string; back: string };
   plansModal: {
     guestTitle: string;
     guestBody: string;

@@ -368,7 +368,7 @@ export const DE_MESSAGES: UiMessages = {
     jewish: "Jüdisch",
   },
   adUnlock: {
-    incomplete: "Wir haben keine Bestätigung erhalten, dass die Werbung beendet wurde. Deshalb hat die Analyse noch nicht begonnen. Dein Traum ist gespeichert. Klicke erneut auf Analysieren, starte die Werbung über die Google-Schaltfläche und lass den Tab bis zum Ende geöffnet.",
+    incomplete: { title: "Die Werbung wurde nicht beendet.", body: "Wir haben keine Bestätigung erhalten, dass die Werbung beendet wurde. Deshalb hat die Analyse noch nicht begonnen. Dein Traum ist gespeichert. Du kannst es erneut versuchen. Starte die Werbung über die Google-Schaltfläche und lass diesen Tab bis zum Ende geöffnet.", retry: "Erneut versuchen" },
     stalled: "Die Werbung ist nach drei Minuten noch nicht beendet. Die Analyse hat noch nicht begonnen. Du kannst zurückgehen oder dich anmelden; wenn die Werbung endet, geht es automatisch weiter.",
     dailyLimit: "Das heutige Werbelimit für diesen Gast oder diese IP-Adresse ist erreicht. Melde dich an oder versuche es morgen erneut.",
     title: "Sieh dir eine kurze Werbung an",

@@ -368,7 +368,7 @@ export const ES_MESSAGES: UiMessages = {
     jewish: "Judío",
   },
   adUnlock: {
-    incomplete: "No recibimos la confirmación de que el anuncio terminó, así que el análisis no ha comenzado. Tu sueño está guardado. Pulsa Analizar para intentarlo de nuevo, inicia el anuncio con el botón de Google y mantén la pestaña abierta hasta que termine.",
+    incomplete: { title: "El anuncio no terminó.", body: "No recibimos la confirmación de que el anuncio terminó, así que el análisis no ha comenzado. Tu sueño está guardado. Puedes intentarlo de nuevo. Inicia el anuncio con el botón de Google y mantén esta pestaña abierta hasta que termine.", retry: "Intentar de nuevo" },
     stalled: "El anuncio lleva tres minutos sin finalizar. El análisis no ha comenzado. Puedes volver o iniciar sesión; si el anuncio termina, continuaremos automáticamente.",
     dailyLimit: "Se alcanzó el límite de anuncios de hoy para este visitante o dirección IP. Inicia sesión o vuelve mañana.",
     title: "Mira un anuncio corto",
