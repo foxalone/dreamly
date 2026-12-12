@@ -30,6 +30,7 @@ import { onAuthStateChanged } from "firebase/auth";
 import { ensureUserProfileOnSignIn } from "@/lib/auth/ensureUserProfile";
 import { passwordNeedsEmailVerification } from "@/lib/auth/emailVerification";
 import { auth, firestore } from "@/lib/firebase";
+import { countMySharedDreams } from "@/lib/mySharedDreamsCount";
 import { trackEvent } from "@/lib/analytics";
 import { DreamSymbolIcons } from "@/app/components/DreamSymbolIcons";
 import { needsImportedVisualRepair } from "@/lib/importedDreamRoots";
@@ -1489,13 +1490,15 @@ export default function DreamsPage() {
       return;
     }
 
-    // Level before this share (alive shared dreams + stories), for the badge.
-    const sharedBefore = sharedItems.length;
     const optimistic = (d: Dream) => (d.id === itemId ? { ...d, shared: true, sharedAtMs: Date.now() } : d);
     if (type === "dream") setDreams((prev) => prev.map(optimistic));
     else setStories((prev) => prev.map(optimistic));
 
     try {
+      const sharedBefore = await countMySharedDreams(uid2);
+      if (sharedBefore === null || auth.currentUser?.uid !== uid2) {
+        throw new Error(t.shareBadges.failed);
+      }
       const nowMs = Date.now();
 
       await updateDoc(doc(firestore, "users", uid2, getCollectionNameByType(type), itemId), {
