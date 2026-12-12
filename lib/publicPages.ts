@@ -149,7 +149,9 @@ export function listPublicPages(): PublicPage[] {
       url,
       lastModified: url.startsWith(`${SITE_ORIGIN}/ja/`)
         ? (getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? getEntryOverride("ja", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
-        : entry.updatedAt,
+        : url.startsWith(`${SITE_ORIGIN}/fr/`)
+          ? (getEntryOverride("fr", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
+          : entry.updatedAt,
       changeFrequency: "monthly" as const,
       priority: entry.parentSlug ? 0.7 : 0.8,
       slug: entry.slug,
