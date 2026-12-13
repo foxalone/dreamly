@@ -59,6 +59,7 @@ export default function RootLayout({
   return (
     <LocalizedHtml>
       <head>
+        <meta name="naver-site-verification" content="f4412e1a0db7871d51ef2daee75c672c2c2e2411" />
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: PWA_LAUNCH_SCRIPT }} />
         <link
