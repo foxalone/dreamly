@@ -1225,7 +1225,7 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
             {authReady && !signedIn ? (
               <span>
                 {collection.length ? "" : " · "}
-                {formatMessage(t.guestLine, { g: PER_TAP_GUEST })} ·{" "}
+                {formatMessage(t.guestLine, { g: PER_TAP_GUEST, u: PER_TAP_SIGNED_IN })} ·{" "}
                 <LocaleLink href="/signin?next=/app/game" onClick={(event) => nativeNavigation(event, "signIn")} className="font-semibold text-purple-400 underline underline-offset-2">
                   {t.signIn}
                 </LocaleLink>

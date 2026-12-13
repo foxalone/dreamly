@@ -542,7 +542,7 @@ export const AR_MESSAGES: UiMessages = {
     dreamSymbol: "رمز في المنام",
     fullMeaning: "التفسير الكامل ←",
     close: "إغلاق",
-    guestLine: "الزائر يحصل على {g} في كل ضغطة",
+    guestLine: "سجّل الدخول لحفظ تقدّمك والحصول على {u} مخلوقات مع كل ضغطة بدلًا من {g}.",
     signIn: "تسجيل الدخول",
     keepProgress: "سجّل الدخول لتحتفظ بكائناتك ({n}) وتحصل على {u} في كل ضغطة بدلاً من {g}",
     collect: "اجمع {n}",

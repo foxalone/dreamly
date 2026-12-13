@@ -542,7 +542,7 @@ export const EN_MESSAGES: UiMessages = {
     dreamSymbol: "Dream symbol",
     fullMeaning: "Full meaning →",
     close: "Close",
-    guestLine: "Guests get {g} per tap",
+    guestLine: "Sign in to save your progress and get {u} creatures per tap instead of {g}.",
     signIn: "Sign in",
     keepProgress: "Sign in to keep your {n} creatures and get {u} per tap instead of {g}",
     collect: "Collect {n}",

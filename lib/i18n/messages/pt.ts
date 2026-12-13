@@ -542,7 +542,7 @@ export const PT_MESSAGES: UiMessages = {
     dreamSymbol: "Símbolo do sonho",
     fullMeaning: "Significado completo →",
     close: "Fechar",
-    guestLine: "Visitantes ganham {g} por toque",
+    guestLine: "Entre para salvar seu progresso e ganhar {u} criaturas por toque em vez de {g}.",
     signIn: "Entrar",
     keepProgress: "Entre para não perder suas {n} criaturas e ganhar {u} por toque em vez de {g}",
     collect: "Coletar {n}",

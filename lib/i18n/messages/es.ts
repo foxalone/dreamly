@@ -542,7 +542,7 @@ export const ES_MESSAGES: UiMessages = {
     dreamSymbol: "Símbolo onírico",
     fullMeaning: "Significado completo →",
     close: "Cerrar",
-    guestLine: "Como invitado ganas {g} por toque",
+    guestLine: "Inicia sesión para guardar tu progreso y conseguir {u} criaturas por toque en vez de {g}.",
     signIn: "Iniciar sesión",
     keepProgress: "Inicia sesión para no perder tus {n} criaturas y ganar {u} por toque en lugar de {g}",
     collect: "Recoger {n}",

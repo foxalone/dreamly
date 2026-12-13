@@ -542,7 +542,7 @@ export const DE_MESSAGES: UiMessages = {
     dreamSymbol: "Traumsymbol",
     fullMeaning: "Ganze Deutung →",
     close: "Schließen",
-    guestLine: "Als Gast bekommst du {g} pro Tipp",
+    guestLine: "Melde dich an, um deinen Fortschritt zu speichern und pro Tipp {u} Wesen statt {g} zu bekommen.",
     signIn: "Anmelden",
     keepProgress: "Melde dich an, damit deine {n} Wesen nicht verloren gehen – und du bekommst {u} statt {g} pro Tipp",
     collect: "{n} einsammeln",
