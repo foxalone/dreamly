@@ -9,7 +9,8 @@ const headers = { "Cache-Control": "private, no-store" };
 
 export async function POST(request: Request) {
   const body = await request.json().catch(() => null);
-  if (!/^[a-f0-9]{64}$/.test(String(body?.attemptId ?? "")) ||
+  const unlockNotice = body?.kind === "android_unlock";
+  if ((!unlockNotice && !/^[a-f0-9]{64}$/.test(String(body?.attemptId ?? ""))) ||
       !/^[a-f0-9-]{36}$/.test(String(body?.deliveryId ?? ""))) {
     return NextResponse.json({ code: "INVALID_REQUEST" }, { status: 400, headers });
   }
@@ -21,9 +22,7 @@ export async function POST(request: Request) {
     if (!visitor) return NextResponse.json({ status: "ineligible" }, { headers });
 
     const db = adminFirestore();
-    // This receipt is independent of Moon membership and the earlier welcome notice.
-    const receipt = db.collection("moon_analysis_invitations").doc(visitor.id);
-    const attempt = db.collection("analysis_attempts").doc(body.attemptId);
+    const receipt = db.collection(unlockNotice ? "moon_android_unlock_notices" : "moon_analysis_invitations").doc(visitor.id);
     const result = await db.runTransaction(async tx => {
       const previous = (await tx.get(receipt)).data();
       if (previous) {
@@ -31,11 +30,13 @@ export async function POST(request: Request) {
           ? { status: "show", count: previous.count, character: previous.character }
           : { status: "already_shown" };
       }
-      const completed = (await tx.get(attempt)).data();
-      const ownsAttempt = visitor.guestId
-        ? !completed?.uid && completed?.guestId === visitor.guestId
-        : completed?.uid === visitor.id;
-      if (!ownsAttempt || completed?.status !== "succeeded") return { status: "ineligible" };
+      if (!unlockNotice) {
+        const completed = (await tx.get(db.collection("analysis_attempts").doc(body.attemptId))).data();
+        const ownsAttempt = visitor.guestId
+          ? !completed?.uid && completed?.guestId === visitor.guestId
+          : completed?.uid === visitor.id;
+        if (!ownsAttempt || completed?.status !== "succeeded") return { status: "ineligible" };
+      }
 
       const shares = await tx.get(moonPublications(db, visitor));
       const count = publishedDreamCount(moonPublicationRows(shares.docs, visitor));
