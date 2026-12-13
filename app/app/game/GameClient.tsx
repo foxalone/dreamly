@@ -1589,6 +1589,11 @@ dialog.dk-build {
 .dk-earth-surface { position: absolute; inset: 0; background: url('/game/earth-surface.svg') repeat-x 0 center / 200% 100%; animation: dk-earth-spin 24s linear infinite; }
 .dk-earth-sphere::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(circle at 28% 25%, #c8f6ff55, transparent 40%, #010b3280 75%, #01051be6); box-shadow: inset 2px 1px 5px #bcf0ff66; }
 @keyframes dk-earth-spin { to { background-position: -200% center; } }
+/* Keep the German compound together inside the mobile back/help controls. */
+html:lang(de) h1.dk-title.native-game-title {
+  font-size:clamp(13px, 4.1vw, 21px) !important;
+  hyphens:auto;
+}
 .dk-title { background: linear-gradient(90deg, #7c3aed, #c026d3 45%, #f59e0b); -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(0 1px 6px rgba(168,85,247,.25)); letter-spacing: .02em; }
 .dk-ring { animation: dk-ring 2.4s ease-in-out infinite; transform-origin: 50% 20%; }
