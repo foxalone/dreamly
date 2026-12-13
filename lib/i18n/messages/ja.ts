@@ -239,7 +239,7 @@ export const JA_MESSAGES: UiMessages = {
     guestOnlyHut: "ゲストが建てられるのは小屋までです。ログインするとほかの建物を建てられます。",
     notEnough: "仲間がまだ足りません", noCity: "街を特定できませんでした。時間をおいてお試しください。", error: "エラーが発生しました。もう一度お試しください。",
     offline: "接続できません。通信環境を確認して、もう一度お試しください。", newCreatures: "✨ ドリームキャッチャーに新しい仲間が現れるようになりました！",
-    dreamSymbol: "夢のモチーフ", fullMeaning: "詳しい意味を見る →", close: "閉じる", guestLine: "ゲストは1回のタップで{g}体獲得", signIn: "ログイン",
+    dreamSymbol: "夢のモチーフ", fullMeaning: "詳しい意味を見る →", close: "閉じる", guestLine: "ログインして進み具合を保存しましょう。1回のタップで集まる仲間が{g}体から{u}体に増えます。", signIn: "ログイン",
     keepProgress: "ログインすると、集めた{n}体を引き継げます。1回のタップで集まる仲間も{g}体から{u}体に増えます。",
     collect: "{n}体を受け取る", collected: "仲間を{n}体受け取りました", awayTitle: "おかえりなさい", awayBody: "留守の間に建物が仲間を{n}体集めました。",
     storageFull: "保管場所がいっぱいです。建物をタップして仲間を受け取りましょう。", later: "あとで", merged: "ゲストでの進み具合をアカウントに引き継ぎました ✨",
