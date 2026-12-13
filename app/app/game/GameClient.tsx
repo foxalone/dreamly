@@ -262,6 +262,7 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
   const [landTick, setLandTick] = useState<Record<string, number>>({});
   const [plus, setPlus] = useState<Array<{ id: number; n: number; x: number }>>([]);
   const [card, setCard] = useState<Creature | null>(null);
+  const buildOffer = useRef<HTMLDialogElement>(null);
   const [showCollection, setShowCollection] = useState(false);
   const [showRules, setShowRules] = useState(false);
   /** Tier just unlocked — shows the "new creatures" banner for a few seconds. */
@@ -671,6 +672,10 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
   async function placeBuilding(b: (typeof BUILDINGS)[number]) {
     const owned = ownedOf(b.id);
     if (placing || creaturesShown < nextCost(b.cost, owned)) return;
+    if (!signedIn && (b.id !== "hut" || owned > 0)) {
+      buildOffer.current?.showModal();
+      return;
+    }
     setPlacing(b.id);
     try {
       await flush();
@@ -694,7 +699,7 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
           3500
         );
       } else if (data.code === "AUTH_REQUIRED") {
-        showToast(t.guestOnlyHut, 3500);
+        buildOffer.current?.showModal();
       } else if (data.code === "NO_CITY") {
         showToast(t.noCity, 3500);
       } else if (data.code === "NOT_ENOUGH") {
@@ -1126,9 +1131,11 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
                     <button
                       type="button"
                       onClick={() => {
-                        if (can && !busy) void placeBuilding(b);
+                        if (!signedIn) buildOffer.current?.showModal();
+                        else if (can && !busy) void placeBuilding(b);
                       }}
-                      aria-disabled={!can || busy}
+                      aria-disabled={signedIn && (!can || busy)}
+                      aria-label={!signedIn ? t.signInToBuildMore : undefined}
                       title={signedIn ? `${t.buyMore} · ${price.toLocaleString()}` : t.signInToBuildMore}
                       className={`mt-1 flex w-full items-center gap-2 rounded-lg border px-2 py-0.5 text-[11px] font-semibold transition ${
                         can
@@ -1461,11 +1468,91 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
           </div>
         </div>
       ) : null}
+      <dialog
+        ref={buildOffer}
+        className="dk-build"
+        aria-labelledby="dk-build-title"
+        aria-describedby="dk-build-detail"
+        onClick={(event) => { if (event.target === event.currentTarget) event.currentTarget.close(); }}
+      >
+        <div>
+          <button className="dk-build-close" type="button" aria-label={t.close} onClick={() => buildOffer.current?.close()}>
+            <svg width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
+          </button>
+          <svg aria-hidden="true" viewBox="0 0 320 144" width="100%" fill="none">
+            <defs>
+              <linearGradient id="dk-stone" x2="0" y2="1">
+                <stop stopColor="#fff6e2"/><stop offset="1" stopColor="#b599fc"/>
+              </linearGradient>
+              <linearGradient id="dk-roof" x2="1" y2=".6">
+                <stop stopColor="#fe9bdc"/><stop offset=".55" stopColor="#ad56ed"/><stop offset="1" stopColor="#6623b6"/>
+              </linearGradient>
+              <g id="dk-tower">
+                <path d="M-14 0h28v48h-28z" fill="url(#dk-stone)"/>
+                <path d="M6 0h8v48H6z" fill="#5940aa" opacity=".28"/>
+                <path d="M-4 24V13q4-8 8 0v11z" fill="#ffdf81" stroke="#9260bf" strokeWidth="2"/>
+                <path d="M-19 0Q-5-18 0-39Q6-16 19 0Z" fill="url(#dk-roof)" stroke="#ffcb91" strokeLinejoin="round"/>
+                <circle cy="-39" r="2.5" fill="#ffe898"/>
+              </g>
+              <path id="dk-glint" d="M0-7 1.7-1.7 7 0 1.7 1.7 0 7-1.7 1.7-7 0-1.7-1.7Z"/>
+            </defs>
+            <path d="M104 29a19 19 0 1 0 21 26 20 20 0 0 1-21-26" fill="#ffe69c"/>
+            <g fill="#ffecad">
+              <use href="#dk-glint" x="68" y="68"/><use href="#dk-glint" x="220" y="39"/>
+              <use href="#dk-glint" x="250" y="83"/><use href="#dk-glint" x="136" y="22"/>
+              <circle cx="44" cy="46" r="1.3"/><circle cx="86" cy="88" r="1.6"/><circle cx="187" cy="42" r="1.6"/>
+              <circle cx="201" cy="16" r="1"/><circle cx="77" cy="20" r="1"/><circle cx="235" cy="57" r="1"/>
+            </g>
+            <path d="M160 29V9l22 5-22 6" stroke="#ffda7d" fill="#ff9573"/>
+            <use href="#dk-tower" transform="translate(160 69) scale(1.14)"/>
+            <path d="M124 121V86h72v35" fill="url(#dk-stone)"/>
+            <use href="#dk-tower" transform="translate(130 87) scale(.78)"/>
+            <use href="#dk-tower" transform="translate(190 87) scale(.78)"/>
+            <path d="M150 122v-15q10-18 20 0v15" fill="#ffe79e" stroke="#8f55ca" strokeWidth="3"/>
+            <path d="M54 130q18-16 35-10 10-23 39-5 30 13 58 0 26-15 45 5 22-4 35 10Q160 150 54 130" fill="#9774fa" opacity=".64"/>
+            <path d="M73 134q22-19 47-8 14-11 41 0 30-13 47 1 15-7 39 7-87 14-174 0" fill="#dbbfff" opacity=".8"/>
+          </svg>
+          <h2 id="dk-build-title">{t.title}</h2>
+          <p id="dk-build-detail">{t.guestOnlyHut}</p>
+          <LocaleLink href="/signin?next=/app/game" prefetch={false} onClick={(event) => {
+            buildOffer.current?.close();
+            nativeNavigation(event, "signIn");
+          }}>{t.signIn}</LocaleLink>
+        </div>
+      </dialog>
     </main>
   );
 }
 
 const CSS = `
+dialog.dk-build {
+  position:fixed; inset:0; margin:auto; padding:0; width:min(340px,calc(100vw - 32px));
+  max-width:none; max-height:88dvh; overflow:auto; overscroll-behavior:contain;
+  border:1px solid #efc284; border-radius:28px; color:#fff; text-align:center;
+  background:radial-gradient(ellipse at 50% 28%,#8955d9 0%,#452483 38%,#211344 78%);
+  box-shadow:0 24px 64px #14042e66,inset 0 0 0 4px #ffffff0c;
+}
+.dk-build::backdrop { background:#12082d99; backdrop-filter:blur(4px); }
+.dk-build > div { position:relative; padding:0 0 24px; }
+.dk-build-close {
+  position:absolute; top:7px; inset-inline-end:7px; width:44px; height:44px;
+  display:grid; place-items:center; color:white; border:0; border-radius:50%; cursor:pointer;
+  background:radial-gradient(circle,#ffffff1f 52%,transparent 54%);
+}
+.dk-build h2 { font:bold 1.5rem/1.2 Georgia,serif; color:#ffe3a6; margin:6px 20px 10px; }
+.dk-build p { margin:0 22px 21px; font:500 1rem/1.45 system-ui,sans-serif; text-wrap:balance; }
+.dk-build a {
+  display:block; margin:0 22px; padding:13px; border-radius:18px; color:#44205e;
+  font:bold 1.05rem/1.3 system-ui,sans-serif; text-decoration:none;
+  background:linear-gradient(#ffefb1,#ffbf60); box-shadow:0 3px #c77a3f,0 6px 22px #ffb34033;
+}
+.dk-build a:active { transform:translateY(2px); }
+.dk-build :focus-visible { outline:2px solid white; outline-offset:2px; }
+@media (prefers-reduced-motion:no-preference) {
+  .dk-build[open] { animation:dk-rise .24s ease-out; }
+  @keyframes dk-rise { from { opacity:0; transform:translateY(12px) scale(.94); } }
+}
+@media (max-height:480px) { .dk-build > div > svg { height:72px; } }
 .dk-earth { box-shadow: 0 0 18px #38bdf84d; transition: box-shadow .2s; }
 .dk-earth:hover { box-shadow: 0 0 26px #38bdf88c; }
 .dk-earth:focus-visible { outline: 2px solid #fbbf24; outline-offset: 5px; }
