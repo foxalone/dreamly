@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { X } from "lucide-react";
 import { onAuthStateChanged, type User } from "firebase/auth";
 import { auth } from "@/lib/firebase";
 import { trackEvent } from "@/lib/analytics";
@@ -265,6 +266,7 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
   const buildOffer = useRef<HTMLDialogElement>(null);
   const [showCollection, setShowCollection] = useState(false);
   const [showRules, setShowRules] = useState(false);
+  const [signInOfferDismissed, setSignInOfferDismissed] = useState(false);
   /** Tier just unlocked — shows the "new creatures" banner for a few seconds. */
   const [unlocked, setUnlocked] = useState<number | null>(null);
   const [toast, setToast] = useState<string | null>(null);
@@ -714,6 +716,7 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
     }
   }
 
+  const showProgressOffer = authReady && !signedIn && !signInOfferDismissed && loaded && (creaturesShown >= 200 || placed.hut !== undefined);
   const chapter1Done = chapterOneDone(caught);
   const tierNow = openTier(lifetime, chapter1Done);
   const upcoming = nextTier(lifetime, chapter1Done);
@@ -1218,18 +1221,28 @@ export default function GameClient({ pool, android = false }: { pool: Creature[]
       ) : null}
 
       {/* Bottom line: first hint, and for guests the sign-in offer (stronger once there is something to lose). */}
-      <div className="absolute bottom-24 left-0 z-10 pl-20 pr-3 pb-3 text-center text-xs text-[var(--muted)] sm:bottom-0 sm:pl-56 sm:pr-20" style={{ right: colW }}>
-        {authReady && !signedIn && loaded && (creaturesShown >= 200 || placed.hut !== undefined) ? (
-          <div className="dk-card mx-auto inline-flex max-w-md flex-wrap items-center justify-center gap-2 rounded-2xl border border-purple-400/50 bg-[color-mix(in_srgb,#a855f7_10%,var(--card))] px-3 py-2 text-sm text-[var(--text)]">
-            <span>{formatMessage(t.keepProgress, { n: creatures.toLocaleString(), u: PER_TAP_SIGNED_IN, g: PER_TAP_GUEST })}</span>
-            <LocaleLink href="/signin?next=/app/game" onClick={(event) => nativeNavigation(event, "signIn")} className="rounded-full bg-purple-500 px-3 py-1 font-semibold text-white">
+      <div className={showProgressOffer ? "dk-progress-position" : "absolute bottom-24 left-0 z-10 pl-20 pr-3 pb-3 text-center text-xs text-[var(--muted)] sm:bottom-0 sm:pl-56 sm:pr-20"} style={{ right: colW }}>
+        {showProgressOffer ? (
+          <div className="dk-card dk-progress">
+            <button type="button" aria-label={t.close} onClick={() => setSignInOfferDismissed(true)} className="dk-build-close">
+              <X size={18} aria-hidden="true" />
+            </button>
+            <svg aria-hidden="true" width="126" height="30" viewBox="0 0 126 30" fill="#ffe59a">
+              <path d="M1 16h34m56 0h34" stroke="#ffd488" opacity=".5"/>
+              <path d="M38 16l4-1 1-5 1 5 4 1-4 1-1 5-1-5zm40 0 4-1 1-5 1 5 4 1-4 1-1 5-1-5z"/>
+              <path d="M51 10l7 5 5-10 5 10 7-5-3 11H54zM54 23h18v2H54z"/>
+              <circle cx="51" cy="9" r="1.6"/><circle cx="75" cy="9" r="1.6"/><circle cx="63" cy="4" r="2"/>
+              <path fill="#933de0" d="M63 13l2 3-2 3-2-3z"/>
+            </svg>
+            <p>{formatMessage(t.keepProgress, { n: creatures.toLocaleString(), u: PER_TAP_SIGNED_IN, g: PER_TAP_GUEST })}</p>
+            <LocaleLink href="/signin?next=/app/game" prefetch={false} onClick={(event) => nativeNavigation(event, "signIn")}>
               {t.signIn}
             </LocaleLink>
           </div>
         ) : (
           <>
             {collection.length ? null : <span>{t.tapHint}</span>}
-            {authReady && !signedIn ? (
+            {authReady && !signedIn && !signInOfferDismissed ? (
               <span>
                 {collection.length ? "" : " · "}
                 {formatMessage(t.guestLine, { g: PER_TAP_GUEST, u: PER_TAP_SIGNED_IN })} ·{" "}
@@ -1541,12 +1554,28 @@ dialog.dk-build {
 }
 .dk-build h2 { font:bold 1.5rem/1.2 Georgia,serif; color:#ffe3a6; margin:6px 20px 10px; }
 .dk-build p { margin:0 22px 21px; font:500 1rem/1.45 system-ui,sans-serif; text-wrap:balance; }
-.dk-build a {
+.dk-progress-position {
+  position:absolute; left:0; bottom:96px; z-index:25; padding:0 10px; pointer-events:none;
+}
+.dk-progress {
+  pointer-events:auto; position:relative; margin:auto; width:min(100%,340px);
+  max-height:55dvh; overflow:auto; overscroll-behavior:contain; text-align:center;
+  padding:7px 14px 15px; border:1px solid #ffcf84; border-radius:24px; color:white;
+  background:radial-gradient(ellipse at 50% 0%,#7543c4,#412179 54%,#211344);
+  box-shadow:0 8px 24px #26094c45,inset 0 0 0 3px #ffffff0d;
+}
+.dk-progress > svg { display:block; margin:0 auto 4px; }
+.dk-progress p { font:500 .925rem/1.35 system-ui,sans-serif; text-wrap:balance; margin:8px 0 12px; }
+.dk-progress .dk-build-close { top:2px; inset-inline-end:3px; }
+.dk-progress :focus-visible { outline:2px solid white; outline-offset:1px; }
+@media (max-height:500px) { .dk-progress-position { bottom:58px; } }
+.dk-build a, .dk-progress a {
   display:block; margin:0 22px; padding:13px; border-radius:18px; color:#44205e;
   font:bold 1.05rem/1.3 system-ui,sans-serif; text-decoration:none;
   background:linear-gradient(#ffefb1,#ffbf60); box-shadow:0 3px #c77a3f,0 6px 22px #ffb34033;
 }
-.dk-build a:active { transform:translateY(2px); }
+.dk-progress a { margin:0 auto; width:85%; padding:11px; min-height:44px; }
+.dk-build a:active, .dk-progress a:active { transform:translateY(2px); }
 .dk-build :focus-visible { outline:2px solid white; outline-offset:2px; }
 @media (prefers-reduced-motion:no-preference) {
   .dk-build[open] { animation:dk-rise .24s ease-out; }
