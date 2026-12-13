@@ -3451,26 +3451,32 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "une colère qui a fait son travail, une limite désormais visible, ou la quiétude qui suit un feu nécessaire"
   },
   "snake-and-water": {
+    "title": "Rêver d’un serpent et d’eau : signification",
     "name": "serpent et eau",
     "focus": "une situation émotionnelle qui recèle une menace cachée, ou une transformation qui traverse un sentiment profond"
   },
   "snake-and-baby": {
+    "title": "Rêver d’un serpent et d’un bébé : signification",
     "name": "serpent et bébé",
     "focus": "un nouveau départ vulnérable assombri par la peur, ou une vigilance protectrice autour de quelque chose de fragile"
   },
   "snake-and-fire": {
+    "title": "Rêver d’un serpent et de feu : signification",
     "name": "serpent et feu",
     "focus": "une menace mêlée à un changement rapide : colère, tentation ou transformation qui semble dangereuse"
   },
   "snake-and-house": {
+    "title": "Rêver d’un serpent et d’une maison : signification",
     "name": "serpent et maison",
     "focus": "une menace ou une transformation au cœur de votre vie privée, de votre famille ou de vos fondations personnelles"
   },
   "snake-and-pregnancy": {
+    "title": "Rêver d’un serpent pendant une grossesse : signification",
     "name": "serpent et grossesse",
     "focus": "anxiété, protection et instinct aiguisé autour de quelque chose d'important qui est encore en train de se former"
   },
   "baby-and-death": {
+    "title": "Rêver d’un bébé et de la mort : signification",
     "name": "bébé et mort",
     "focus": "une fin et un commencement entrelacés : un chapitre qui se referme tandis qu'un autre, fragile, s'ouvre"
   },
@@ -3479,18 +3485,22 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "une vie nouvelle entourée d'une émotion profonde, ou la vulnérabilité d'un début au cœur d'un courant émotionnel changeant"
   },
   "death-and-water": {
+    "title": "Rêver de la mort et de l’eau : signification",
     "name": "mort et eau",
     "focus": "le deuil et le lâcher-prise qui avancent ensemble, ou une fin traversée par une émotion profonde"
   },
   "death-and-fire": {
+    "title": "Rêver de la mort et du feu : signification",
     "name": "mort et feu",
     "focus": "une fin par destruction et purification : quelque chose de consumé pour qu'autre chose puisse commencer"
   },
   "spider-and-snake": {
+    "title": "Rêver d’une araignée et d’un serpent : signification",
     "name": "araignée et serpent",
     "focus": "deux formes de menace à la fois : piège patient et attaque soudaine, ou méfiance à plusieurs niveaux"
   },
   "cat-and-dog": {
+    "title": "Rêver d’un chat et d’un chien : signification",
     "name": "chat et chien",
     "focus": "la tension entre indépendance et loyauté, ou deux façons d'être en relation qui s'opposent"
   },
@@ -3499,22 +3509,27 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "confiance et menace côte à côte : loyauté mise à l'épreuve, ou avertissement au sein d'une relation de confiance"
   },
   "wedding-and-death": {
+    "title": "Rêver d’un mariage et de la mort : signification",
     "name": "mariage et mort",
     "focus": "engagement et fin entrelacés : une ancienne identité qui s'efface tandis qu'un nouveau chapitre engageant commence"
   },
   "wedding-and-blood": {
+    "title": "Rêver d’un mariage et de sang : signification",
     "name": "mariage et sang",
     "focus": "un engagement marqué par un coût, un sacrifice ou une tension familiale, ou une union qui semble tachée de conflit ou de perte"
   },
   "teeth-and-blood": {
+    "title": "Rêver de dents et de sang : signification",
     "name": "dents et sang",
     "focus": "une perte qui coûte quelque chose de vital : confiance, santé ou paroles qui blessent en sortant"
   },
   "fire-and-water": {
+    "title": "Rêver de feu et d’eau : signification",
     "name": "feu et eau",
     "focus": "des forces opposées dans une même scène : passion contre émotion, destruction contre renouveau, ou un conflit qui cherche son équilibre"
   },
   "house-and-water": {
+    "title": "Rêver d’une maison et d’eau : signification",
     "name": "maison et eau",
     "focus": "l'émotion qui inonde la vie privée : des sentiments qui montent au sein de la famille, de la mémoire ou des fondations personnelles"
   },
@@ -3644,6 +3659,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "un moi plus jeune, une responsabilité qui marche déjà, l'innocence sous pression et une vie qui a besoin d'être guidée plutôt que portée"
   },
   "my-child": {
+    "title": "Rêver de son propre enfant : signification",
     "name": "votre propre enfant",
     "focus": "un lien réel qui réapparaît la nuit, protection ou une qualité chez lui que la vie éveillée était trop occupée pour voir"
   },
@@ -3672,10 +3688,12 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "une fin que vous vivez ou redoutez, une forme légale donnée à une rupture privée ou le travail de redevenir une seule personne"
   },
   "parents-divorcing": {
+    "title": "Rêver que ses parents divorcent : signification",
     "name": "des parents qui divorcent",
     "focus": "une rupture d'enfance qui se répète, une loyauté partagée entre deux origines ou la peur que le premier foyer puisse se défaire"
   },
   "divorce-papers": {
+    "title": "Rêver de papiers de divorce : signification",
     "name": "des papiers de divorce",
     "focus": "une fin devenue officielle, une signature impossible à retirer ou le dernier acte formel d'un lien"
   },
@@ -3770,26 +3788,32 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "innocence perdue, exil d'une paix que vous aviez ou le choc de revenir au climat ordinaire"
   },
   "sun-and-moon": {
+    "title": "Rêver du soleil et de la lune : signification",
     "name": "le soleil et la lune",
     "focus": "l'esprit du jour et celui de la nuit dans un même ciel : la clarté qui rencontre l'intuition, ou un cycle qui a besoin d'ombre et de lumière"
   },
   "door-and-keys": {
+    "title": "Rêver d’une porte et de clés : signification",
     "name": "porte et clés",
     "focus": "un seuil et la permission de le franchir : accès, le bon outil ou une pièce qui ne s'ouvre pas sans le petit objet"
   },
   "heaven-and-death": {
+    "title": "Rêver du paradis et de la mort : signification",
     "name": "paradis et mort",
     "focus": "une fin qui s'ouvre sur le repos ou les retrouvailles, ou un deuil qui demande si l'amour continue au-delà de la dernière pièce"
   },
   "divorce-and-wedding": {
+    "title": "Rêver d’un divorce et d’un mariage : signification",
     "name": "divorce et mariage",
     "focus": "un pacte défait côte à côte avec l'image de son commencement : fin et vœu dans la même nuit"
   },
   "fighting-and-blood": {
+    "title": "Rêver d’une bagarre et de sang : signification",
     "name": "bagarre et sang",
     "focus": "un conflit qui a déjà coûté de la vitalité : une lutte qui n'est plus seulement verbale ou une colère qui a laissé sa marque"
   },
   "tree-and-house": {
+    "title": "Rêver d’un arbre et d’une maison : signification",
     "name": "arbre et maison",
     "focus": "une croissance vivante au cœur des fondations privées, une lignée qui investit les pièces ou une nature qui ne reste pas hors de soi"
   },
@@ -4025,6 +4049,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "une responsabilité plus grande que celle que vous avez demandée, visibilité soudaine ou peur qu'on attende de vous toutes les réponses"
   },
   "pope-visiting-your-home": {
+    "title": "Rêver que le pape vient chez vous : signification",
     "name": "le pape qui visite votre maison",
     "focus": "votre vie privée jugée ou honorée, désir de réconcilier la famille ou valeurs qui reviennent habiter la maison"
   },
@@ -4157,6 +4182,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "abondance, appétit, confort et excès, prospérité au foyer et la question de ce que vous vous autorisez à prendre"
   },
   "piglets": {
+    "title": "Rêver de porcelets : signification",
     "name": "des porcelets",
     "focus": "petits gains qui se multiplient, nouveau départ joueur ou abondance qui demande encore du soin"
   },
@@ -4193,14 +4219,17 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "force brute, autorité protectrice ou puissance qui reste calme tant qu'on ne la provoque pas"
   },
   "worm": {
+    "title": "Rêver de vers : signification",
     "name": "des vers",
     "summary": "décomposition et renouveau, quelque chose qui œuvre sans être vu, faible estime de soi et changement lent qui opère sous la surface"
   },
   "worms-in-food": {
+    "title": "Rêver de vers dans la nourriture : signification",
     "name": "des vers dans la nourriture",
     "focus": "quelque chose de gâté dans ce qui vous nourrit, méfiance devant un cadeau ou dégoût que vous avez ravalé"
   },
   "worms-coming-out-of-body": {
+    "title": "Rêver de vers qui sortent du corps : signification",
     "name": "des vers qui sortent du corps",
     "focus": "expulser quelque chose de toxique, anxiété liée à la santé ou problème caché qui s'en va enfin"
   },
@@ -4209,6 +4238,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "travail humble et patient, terre fertile qui se prépare ou croissance qui commence dans l'obscurité"
   },
   "white-worms": {
+    "title": "Rêver de vers blancs : signification",
     "name": "des vers blancs",
     "focus": "petites inquiétudes persistantes, choses qui vous rongent en silence ou nettoyage qui ne peut plus attendre"
   },
@@ -4241,6 +4271,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "quelque chose qui vous tient entièrement prisonnier, une situation aux trop nombreux bras ou une peur profonde qui remonte du fond"
   },
   "octopus-tentacles": {
+    "title": "Rêver de tentacules de pieuvre : signification",
     "name": "des tentacules de pieuvre",
     "focus": "vous sentir saisi de toutes parts, relations envahissantes ou obligations qui s'enroulent autour de vous"
   },
@@ -4347,6 +4378,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "foyer et subsistance, soin maternel, commérages et nervosité, et les petits gains quotidiens d'une vie ordinaire"
   },
   "chicken-eggs": {
+    "title": "Rêver de œufs de poule : signification",
     "name": "des œufs de poule",
     "focus": "un potentiel qui attend d'éclore, de petites économies qui grandissent ou des projets qui ont besoin de chaleur et de temps"
   },
@@ -4355,6 +4387,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "un rappel à l'ordre, fierté et assurance, ou quelqu'un qui réclame sa place à grands cris"
   },
   "chicks": {
+    "title": "Rêver de poussins : signification",
     "name": "des poussins",
     "focus": "nouveaux départs, enfants ou projets sous votre garde, ou innocence qui a besoin de protection"
   },
@@ -4527,10 +4560,12 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "petite magie, émerveillement de l'enfance, vœux, forces invisibles qui aident et espièglerie cachée dans la beauté"
   },
   "fairy-godmother": {
-    "name": "une marraine la fée",
+    "title": "Rêver d’une marraine-fée : signification",
+    "name": "une marraine-fée",
     "focus": "une aide qui arrive au moment où vous en avez le plus besoin, une protectrice ou l'espoir que quelqu'un change votre histoire"
   },
   "fairy-dust": {
+    "title": "Rêver de poussière de fée : signification",
     "name": "de la poussière de fée",
     "focus": "un brin de chance, une foi qui rend les choses possibles ou un enchantement qui peut se dissiper"
   },
