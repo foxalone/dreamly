@@ -1001,6 +1001,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "paix, clarté, réconfort spirituel ou signe porteur d'espoir dans un moment incertain"
   },
   "bird-attack": {
+    "title": "Rêver d’une attaque d’oiseau : signification",
     "name": "attaque d'oiseau",
     "focus": "critique soudaine, anxiété d'être jugé ou message ressenti comme agressif ou indésirable"
   },
@@ -1069,6 +1070,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "guidance, protection ou instinct fiable qui vous oriente dans l'incertitude"
   },
   "wolf-attack": {
+    "title": "Rêver d’une attaque de loup : signification",
     "name": "attaque de loup",
     "focus": "trahison, conflit social ou menace soudaine liée à la loyauté ou à la confiance"
   },
@@ -1105,6 +1107,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "force enracinée, instinct protecteur ou puissance fiable sur laquelle vous pouvez compter au besoin"
   },
   "bear-attack": {
+    "title": "Rêver d’une attaque d’ours : signification",
     "name": "attaque d'ours",
     "focus": "menace écrasante, limite protectrice franchie ou peur d'une force puissante hors de contrôle"
   },
@@ -1133,6 +1136,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "courage, autorité, fierté, leadership et tension entre confiance et agressivité"
   },
   "lion-attack": {
+    "title": "Rêver d’une attaque de lion : signification",
     "name": "attaque de lion",
     "focus": "peur de l'autorité, confrontation soudaine ou force agressive qui met votre courage à l'épreuve"
   },
@@ -1169,6 +1173,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "passion, agressivité, indépendance et une puissance farouche qui appelle le respect et des limites claires"
   },
   "tiger-attack": {
+    "title": "Rêver d’une attaque de tigre : signification",
     "name": "attaque de tigre",
     "focus": "agression soudaine, peur d'un affrontement féroce ou menace puissante qui met vos limites à l'épreuve"
   },
@@ -1205,6 +1210,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "danger, dureté, peur profonde et menaces puissantes qui se déplacent sans être vues sous la surface"
   },
   "shark-attack": {
+    "title": "Rêver d’une attaque de requin : signification",
     "name": "attaque de requin",
     "focus": "danger soudain, peur de la trahison ou menace implacable qui frappe sans prévenir"
   },
@@ -1364,6 +1370,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "crise imminente, crainte d'un changement que vous voyez venir sans pouvoir l'arrêter"
   },
   "hiding-from-tornado": {
+    "title": "Rêver de se mettre à l’abri d’une tornade : signification",
     "name": "se cacher d'une tornade",
     "focus": "autoprotection, recherche d'abri ou préparation face à un bouleversement hors de votre contrôle"
   },
@@ -1420,6 +1427,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "prise de conscience soudaine, frayeur, colère qui se décharge ou libération émotionnelle intense"
   },
   "caught-in-a-storm": {
+    "title": "Rêver d’être pris dans une tempête : signification",
     "name": "pris dans une tempête",
     "focus": "sentiment d'être exposé au cœur d'un conflit ou d'un tumulte, sans véritable abri"
   },
@@ -1428,6 +1436,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "tension qui monte, conflit que vous sentez venir ou appréhension avant une conversation difficile"
   },
   "sheltering-from-storm": {
+    "title": "Rêver de s’abriter de la tempête : signification",
     "name": "s'abriter d'une tempête",
     "focus": "autoprotection, patience et attente durant une période qu'on ne peut pas affronter de front"
   },
@@ -1502,6 +1511,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "éclaircir son esprit, renouveau ou libération de vieilles pensées et préoccupations"
   },
   "ex": {
+    "title": "Rêver de son ex : signification",
     "name": "ex",
     "summary": "sentiments inachevés, clôture, nostalgie, schémas qui se répètent et leçons d'une relation passée",
     "aliases": [
@@ -1509,10 +1519,12 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     ]
   },
   "ex-boyfriend": {
+    "title": "Rêver de son ex-petit ami : signification",
     "name": "ex-petit ami",
     "focus": "émotion inachevée ou schéma de cette relation qui résonne encore dans votre vie actuelle"
   },
   "ex-girlfriend": {
+    "title": "Rêver de son ex-petite amie : signification",
     "name": "ex-petite amie",
     "focus": "nostalgie, comparaison avec le présent ou question non résolue d'un lien passé"
   },
@@ -1553,6 +1565,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "culpabilité, désir inassouvi, engagement partagé ou attention qui s'éloigne de la relation"
   },
   "being-caught-cheating": {
+    "title": "Rêver qu’on vous surprend en pleine infidélité : signification",
     "name": "être surpris en train de tromper",
     "focus": "peur d'être démasqué, honte d'un choix caché ou anxiété de décevoir la personne que vous aimez"
   },
@@ -1576,6 +1589,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     ]
   },
   "your-own-wedding": {
+    "title": "Rêver de son propre mariage : signification",
     "name": "votre propre mariage",
     "focus": "engagement majeur qui approche, désir d'union ou anxiété face à une décision qui lie"
   },
@@ -1655,6 +1669,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "pouvoir, approbation et ambition : vouloir l'attention de l'autorité plutôt que la personne elle-même"
   },
   "sex-with-someone-you-dislike": {
+    "title": "Rêver de faire l’amour avec quelqu’un qu’on n’aime pas : signification",
     "name": "faire l'amour avec quelqu'un que vous n'aimez pas",
     "focus": "trait rejeté qui demande à être intégré ou conflit qui pèse plus lourd que vous ne l'admettez"
   },
@@ -1663,6 +1678,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "réassurance, réparation ou désir d'une proximité que le quotidien a peu à peu reléguée au second plan"
   },
   "mother": {
+    "title": "Rêver de sa mère : signification",
     "name": "mère",
     "summary": "soin, origine, protection, schémas familiaux et premier modèle d'amour et de soutien",
     "aliases": [
@@ -1678,6 +1694,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "peur de perdre un soutien, lien qui évolue ou tournant dans votre propre rôle de soin"
   },
   "deceased-mother": {
+    "title": "Rêver de sa mère décédée : signification",
     "name": "mère décédée",
     "focus": "deuil, réconfort, lien qui perdure ou guidance associée à son souvenir"
   },
@@ -1694,10 +1711,12 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "nouveau rôle de soin, responsabilité créative ou identification à votre part nourricière"
   },
   "angry-mother": {
+    "title": "Rêver de sa mère en colère : signification",
     "name": "mère en colère",
     "focus": "culpabilité, peur de la désapprobation ou voix critique intérieure liée à l'autorité précoce"
   },
   "father": {
+    "title": "Rêver de son père : signification",
     "name": "père",
     "summary": "autorité, guidance, protection, attente et premier modèle de structure et d'approbation",
     "aliases": [
@@ -1709,6 +1728,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "peur de perdre un repère, rapport à l'autorité qui évolue ou tournant dans votre propre rôle protecteur"
   },
   "deceased-father": {
+    "title": "Rêver de son père décédé : signification",
     "name": "père décédé",
     "focus": "deuil, lien qui perdure, conversations inachevées ou guidance associée à son souvenir"
   },
@@ -1721,14 +1741,17 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "besoin d'approbation, réconciliation ou réassurance venue d'une source de structure et de protection"
   },
   "absent-father": {
+    "title": "Rêver de son père absent : signification",
     "name": "père absent",
     "focus": "guidance manquante, besoins de soutien non comblés ou autonomie bâtie là où l'on attendait protection"
   },
   "angry-father": {
+    "title": "Rêver de son père en colère : signification",
     "name": "père en colère",
     "focus": "peur du jugement, critique intériorisée ou pression liée à l'autorité précoce"
   },
   "brother": {
+    "title": "Rêver de son frère : signification",
     "name": "frère",
     "summary": "loyauté, rivalité, histoire partagée, protection et miroir de vos propres traits sous une forme familière"
   },
@@ -1753,10 +1776,12 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "responsabilité, nostalgie ou part plus jeune de vous-même qui demande attention"
   },
   "estranged-brother": {
+    "title": "Rêver de son frère éloigné : signification",
     "name": "frère éloigné",
     "focus": "histoire familiale non résolue, désir de réparation ou deuil d'un lien qui s'est refroidi"
   },
   "sister": {
+    "title": "Rêver de sa sœur : signification",
     "name": "sœur",
     "summary": "proximité, comparaison, empathie, histoire partagée et reflet familier de votre vie intérieure"
   },
@@ -1785,27 +1810,33 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "loyauté sous la menace, devoir familial ou défense d'une part vulnérable de votre propre vie"
   },
   "god": {
-    "name": "dieu",
+    "title": "Rêver de Dieu : signification",
+    "name": "Dieu",
     "summary": "sens, conscience, lâcher-prise, responsabilité et aspiration à une guidance plus grande que l'ego"
   },
   "talking-to-god": {
-    "name": "parler à dieu",
+    "title": "Rêver de parler à Dieu : signification",
+    "name": "parler à Dieu",
     "focus": "quête de direction, dialogue intérieur avec la conscience ou question trop vaste pour être portée seul"
   },
   "seeing-god": {
-    "name": "voir dieu",
+    "title": "Rêver de voir Dieu : signification",
+    "name": "voir Dieu",
     "focus": "émerveillement, besoin de réassurance ou contact avec la source de sens la plus profonde de votre vie"
   },
   "praying-to-god": {
-    "name": "prier dieu",
+    "title": "Rêver de prier Dieu : signification",
+    "name": "prier Dieu",
     "focus": "déposer un fardeau, réflexion sincère ou demande d'aide que vous n'avez pas formulée à voix haute"
   },
   "gods-voice": {
-    "name": "la voix de dieu",
+    "title": "Rêver de la voix de Dieu : signification",
+    "name": "la voix de Dieu",
     "focus": "prise de conscience qui exige votre attention, conscience qui parle clairement ou guidance déjà ressentie"
   },
   "being-judged-by-god": {
-    "name": "être jugé par dieu",
+    "title": "Rêver d’être jugé par Dieu : signification",
+    "name": "être jugé par Dieu",
     "focus": "culpabilité, examen moral intérieur ou peur de ne pas être à la hauteur de vos propres exigences"
   },
   "receiving-a-blessing": {
@@ -1876,6 +1907,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "conflit intérieur, tentation, peur, honte et forces destructrices auxquelles le rêve donne un visage"
   },
   "being-attacked-by-demon": {
+    "title": "Rêver d’une attaque d’un démon : signification",
     "name": "attaque d'un démon",
     "focus": "lutte intérieure contre la peur, une addiction, la colère ou la honte qui semble plus forte que vous"
   },
@@ -1960,6 +1992,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "danger caché, instinct primitif, tromperie et menaces à l'affût sous une surface calme"
   },
   "alligator-attack": {
+    "title": "Rêver d’une attaque d’alligator : signification",
     "name": "attaque d'alligator",
     "focus": "menace cachée qui frappe brusquement ou trahison venue de ce qui semblait endormi"
   },
@@ -2019,14 +2052,17 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     ]
   },
   "naked-at-school": {
+    "title": "Rêver d’être nu à l’école : signification",
     "name": "nu à l'école",
     "focus": "anxiété de performance, peur du jugement ou vieilles insécurités sociales qui refont surface"
   },
   "naked-at-work": {
+    "title": "Rêver d’être nu au travail : signification",
     "name": "nu au travail",
     "focus": "vulnérabilité professionnelle, syndrome de l'imposteur ou peur d'être surpris sans préparation"
   },
   "nobody-noticing-you-naked": {
+    "title": "Rêver que personne ne remarque votre nudité : signification",
     "name": "personne ne remarque que vous êtes nu",
     "focus": "peurs d'être exposé qui sont plus grandes dans votre esprit que dans la réalité"
   },
@@ -2039,6 +2075,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "zone précise de vulnérabilité ou sentiment d'impréparation dans un seul aspect de la vie"
   },
   "comfortable-being-naked": {
+    "title": "Rêver d’être à l’aise dans sa nudité : signification",
     "name": "se sentir à l'aise nu",
     "focus": "acceptation de soi, authenticité et aisance à être vu tel que vous êtes"
   },
@@ -2067,6 +2104,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "nouvelle identité ou responsabilité, ambition ou incertitude face à un rôle inconnu"
   },
   "overwhelmed-at-work": {
+    "title": "Rêver d’être débordé au travail : signification",
     "name": "débordé au travail",
     "focus": "stress réel de la charge qui transparaît dans le rêve ou devoir qui empiète sur le reste de la vie"
   },
@@ -2122,6 +2160,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "progression claustrophobe, passage par une impasse ou avancée possible seulement en se faisant petit"
   },
   "unable-to-stand-crawling": {
+    "title": "Rêver de ramper faute de pouvoir se relever : signification",
     "name": "ne pas pouvoir se lever et ramper",
     "focus": "force épuisée, statut perdu ou période où le seul mouvement possible est lent et au ras du sol"
   },
@@ -2418,14 +2457,17 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "sans issue, sans marge de manœuvre, pression sans échappatoire et situation qui semble verrouillée de tous côtés"
   },
   "trapped-in-a-room": {
+    "title": "Rêver d’être enfermé dans une pièce : signification",
     "name": "enfermé dans une pièce",
     "focus": "chapitre de vie refermé, enfermement privé ou choix réduits à quatre murs"
   },
   "trapped-underwater": {
+    "title": "Rêver d’être piégé sous l’eau : signification",
     "name": "piégé sous l'eau",
     "focus": "saturation émotionnelle sans surface en vue ou sentiment d'être enfermé dans une émotion qu'on ne parvient pas à nommer"
   },
   "trapped-in-a-crowd": {
+    "title": "Rêver d’être coincé dans une foule : signification",
     "name": "coincé dans une foule",
     "focus": "pression sociale, individualité perdue ou impression d'être emporté par les attentes des autres"
   },
@@ -2434,6 +2476,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "sortie bloquée, décision qui ne cède pas ou aide restée juste hors de portée"
   },
   "trapped-in-elevator": {
+    "title": "Rêver d’être coincé dans un ascenseur : signification",
     "name": "coincé dans un ascenseur",
     "focus": "suspendu entre deux niveaux de vie, progression bloquée ou impuissance sous le regard des autres"
   },
@@ -2450,10 +2493,12 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "sentiment de dépassement face à des systèmes complexes, règles inconnues ou ambition sans itinéraire clair"
   },
   "lost-and-cant-find-home": {
+    "title": "Rêver de ne plus retrouver le chemin de sa maison : signification",
     "name": "perdu sans retrouver le chemin de la maison",
     "focus": "dérive identitaire, manque d'appartenance ou peur que sa vie privée ne serve plus de repère"
   },
   "lost-with-no-phone": {
+    "title": "Rêver d’être perdu sans téléphone : signification",
     "name": "perdu sans téléphone",
     "focus": "coupure d'avec l'aide, dépendance aux outils ou solitude au moment où l'on a besoin de repères"
   },
@@ -2686,6 +2731,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "intimité avec une image publique, envie de la vie qu'elle représente ou relation qui est aussi un spectacle"
   },
   "celebrity-ex": {
+    "title": "Rêver que son ex est une célébrité : signification",
     "name": "une célébrité comme ex",
     "focus": "version passée de soi plus visible ou nostalgie d'un éclat qui n'a jamais tout à fait été le sien"
   },
@@ -2851,6 +2897,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "pouvoir qui a de l'envergure, force capable de quitter le sol ou ambition à dimension mythique"
   },
   "dragon-attack": {
+    "title": "Rêver d’une attaque de dragon : signification",
     "name": "attaque de dragon",
     "focus": "puissance écrasante qui fonce sur soi : colère, autorité ou problème qui a grandi jusqu'à devenir légendaire"
   },

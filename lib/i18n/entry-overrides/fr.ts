@@ -13,6 +13,7 @@ import { ENTRY_OVERRIDES_FR_BATCH_07 } from "./fr-batch-07";
 import { ENTRY_OVERRIDES_FR_BATCH_08 } from "./fr-batch-08";
 import { ENTRY_OVERRIDES_FR_BATCH_09 } from "./fr-batch-09";
 import { ENTRY_OVERRIDES_FR_BATCH_10 } from "./fr-batch-10";
+import { ENTRY_OVERRIDES_FR_DECEMBER } from "./fr-december";
 import type { EntryL10nOverride } from "./types";
 
 export const ENTRY_OVERRIDES_FR: Record<string, EntryL10nOverride> = {
@@ -31,4 +32,5 @@ export const ENTRY_OVERRIDES_FR: Record<string, EntryL10nOverride> = {
   ...ENTRY_OVERRIDES_FR_BATCH_08,
   ...ENTRY_OVERRIDES_FR_BATCH_09,
   ...ENTRY_OVERRIDES_FR_BATCH_10,
+  ...ENTRY_OVERRIDES_FR_DECEMBER,
 };
