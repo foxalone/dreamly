@@ -3212,6 +3212,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "summary": "vision nocturne, l'invisible, renversement et créature qui lit l'obscurité comme d'autres lisent le jour"
   },
   "bats-in-the-house": {
+    "title": "Rêver de chauves-souris dans la maison : signification",
     "name": "des chauves-souris dans la maison",
     "focus": "matière nocturne dans la vie privée, pièce sombre de soi qui devient audible, ou peur de ce qui vole pendant qu'on dort"
   },
@@ -3320,6 +3321,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "ancienne identité qui va encore ou non, rôle devenu trop petit, ou corps qui se souvient d'un moi plus jeune"
   },
   "wrong-clothes": {
+    "title": "Rêver de porter une tenue inadaptée : signification",
     "name": "porter les mauvais vêtements",
     "focus": "décalage entre le rôle et soi-même, gêne sociale, ou impression d'être habillé pour une autre vie que celle-ci"
   },
@@ -3440,6 +3442,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "une colère ravalée, une limite que vous n'arrivez pas à formuler, ou une politesse qui vous a coûté le sentiment dont vous aviez besoin"
   },
   "breaking-things-in-anger": {
+    "title": "Rêver de casser des objets sous le coup de la colère : signification",
     "name": "casser des objets sous la colère",
     "focus": "une émotion qui a besoin d'un objet, la destruction comme langage, ou une chaleur qui ne sait pas où aller"
   },
@@ -3528,6 +3531,7 @@ export const SEEDS_FR: Record<string, SeedL10n> = {
     "focus": "manquer un vœu, arriver quand le lien est déjà scellé ou l'angoisse de ne pas répondre présent à un engagement"
   },
   "running-late": {
+    "title": "Rêver de courir parce qu’on est en retard : signification",
     "name": "courir en retard",
     "focus": "urgence sans assez de temps, un corps qui n'arrive pas à suivre l'horaire ou une vie plus rapide que ce que vous pouvez enfiler"
   },
