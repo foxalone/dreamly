@@ -5,7 +5,7 @@ import { useLocale } from "@/lib/i18n/LocaleProvider";
 import { ANALYSIS_ATTEMPT_COPY } from "@/lib/i18n/analysisAttempts";
 import { ANALYSIS_DIAGNOSIS_COPY } from "@/lib/i18n/analysisDiagnosis";
 import { analysisDiagnosis } from "@/lib/analysisDiagnosis";
-import { dreamPlatform, platformFromAgent, type DreamPlatform } from "@/lib/dreamPlatform";
+import { recordedDreamPlatform, type DreamPlatform } from "@/lib/dreamPlatform";
 import DreamPlatformBadge from "./DreamPlatformBadge";
 
 type Row = {
@@ -95,7 +95,7 @@ export default function AnalysisAttempts() {
           const showYourFitOutcome = diagnosis.code.startsWith("yourfit_");
           const statusText = showYourFitOutcome ? diagnosisCopy[diagnosis.code]
             : row.displayedAtMs ? t.reasons.analysis_displayed : reason(row);
-          const platform = dreamPlatform(row.platform) ?? (row.source === "android" ? "android" : row.userAgent ? platformFromAgent(row.userAgent) : undefined);
+          const platform = recordedDreamPlatform(row);
           const authEvent = [...(row.events ?? [])].reverse().find((item) => item.event.startsWith("auth_"))?.event
             ?? (row.lastEvent?.startsWith("auth_") ? row.lastEvent : undefined);
           return (
