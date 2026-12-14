@@ -78,16 +78,29 @@ start_worker() {
   nohup npm run "$name" >>"$LOG" 2>&1 &
 }
 
-start_worker video-worker scripts/video-worker.mjs
-start_worker ai-image-worker scripts/ai-image-worker.mjs
+ensure_workers() {
+  start_worker video-worker scripts/video-worker.mjs
+  start_worker ai-image-worker scripts/ai-image-worker.mjs
+}
+
+ensure_workers
 sleep 4
 
 echo "running auto-dictionary-content with ${CONTENT_TIMEOUT_SEC}s watchdog"
 set +e
-/usr/bin/caffeinate -dims npm run auto-dictionary-content -- --wait --schedule &
+/usr/bin/caffeinate -dims npm run auto-dictionary-content -- --wait --schedule "$@" &
 CONTENT_PID=$!
 (
-  sleep "$CONTENT_TIMEOUT_SEC"
+  deadline=$(( $(date +%s) + CONTENT_TIMEOUT_SEC ))
+  while kill -0 "$CONTENT_PID" 2>/dev/null; do
+    remaining=$(( deadline - $(date +%s) ))
+    if [ "$remaining" -le 0 ]; then break; fi
+    if [ "$remaining" -gt 60 ]; then remaining=60; fi
+    sleep "$remaining" || exit 0
+    if kill -0 "$CONTENT_PID" 2>/dev/null && [ "$(date +%s)" -lt "$deadline" ]; then
+      ensure_workers
+    fi
+  done
   if kill -0 "$CONTENT_PID" 2>/dev/null; then
     echo "content timed out after ${CONTENT_TIMEOUT_SEC}s, killing pid $CONTENT_PID"
     kill_hung_job "$CONTENT_PID"
