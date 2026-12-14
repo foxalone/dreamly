@@ -35,6 +35,7 @@ const nextConfig: NextConfig = {
     const beforeFiles = /^[a-zA-Z0-9-]{8,128}$/.test(indexNowKey)
       ? [{ source: `/${indexNowKey}.txt`, destination: "/api/indexnow/key" }]
       : [];
+    beforeFiles.push({ source: "/sitemap-bing-:file([a-z-]+).xml", destination: "/api/bing-maps/:file" });
     return { beforeFiles, afterFiles: [], fallback: [] };
   },
 
