@@ -1143,7 +1143,7 @@ export default function SharedPage() {
                       </div>
                     </div>
                   </div>
-                  <ArticleAdBanner locale={locale} variant="feed" />
+                  <ArticleAdBanner locale={locale} variant="feed" feedIndex={index} />
                 </Fragment>
               );
             })}

@@ -30,8 +30,85 @@
   height: 50px;
 }
 
+.feedSlot {
+  display: grid;
+  min-height: 50px;
+}
+
+.feedSlot > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
 .feedAd {
   height: 50px;
+  visibility: hidden;
+}
+
+.feedAd[data-ad-status="filled"] {
+  visibility: visible;
+}
+
+.feedSlot:has(.feedAd[data-ad-status="filled"]) .feedHouseAd {
+  display: none;
+}
+
+.feedHouseAd {
+  --ad-start: #450c30;
+  --ad-end: #861b4a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 5px 10px;
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 12px;
+  background: linear-gradient(105deg, var(--ad-start), var(--ad-end));
+  color: #fff;
+  text-decoration: none;
+}
+
+.feedHouseAd[data-campaign="currencyHub"] {
+  --ad-start: #102e28;
+  --ad-end: #18563e;
+}
+
+.feedHouseAd[data-campaign="lottoData"] {
+  --ad-start: #202558;
+  --ad-end: #46338b;
+}
+
+.feedHouseAd:hover,
+.feedHouseAd:focus-visible {
+  border-color: #fff;
+  color: #fff;
+}
+
+.feedHouseIcon {
+  flex: none;
+  border-radius: 8px;
+}
+
+.feedHouseCopy {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.feedHouseCopy strong {
+  font-size: 14px;
+}
+
+.feedHouseArrow {
+  flex: none;
+  padding-inline: 4px;
+  font-size: 17px;
+}
+
+.feedHouseArrow:dir(rtl) {
+  transform: scaleX(-1);
 }
 
 @media (min-width: 768px) {
