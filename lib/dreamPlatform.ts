@@ -1,7 +1,7 @@
-export type DreamPlatform = "web" | "android" | "ios";
+export type DreamPlatform = "web" | "android" | "ios" | "dreamguide";
 
 export function dreamPlatform(value: unknown): DreamPlatform | undefined {
-  return value === "web" || value === "android" || value === "ios" ? value : undefined;
+  return value === "web" || value === "android" || value === "ios" || value === "dreamguide" ? value : undefined;
 }
 
 export function platformFromAgent(userAgent: string): DreamPlatform {
@@ -17,7 +17,7 @@ type PlatformRecord = { platform?: unknown; source?: unknown; userAgent?: unknow
 
 export function recordedDreamPlatform(data: PlatformRecord): DreamPlatform | undefined {
   const platform = dreamPlatform(data.platform);
-  if (platform === "android" || platform === "ios") return platform;
+  if (platform === "android" || platform === "ios" || platform === "dreamguide") return platform;
   const agent = typeof data.userAgent === "string" ? platformFromAgent(data.userAgent) : undefined;
   // Older iOS requests were logged as web.
   if (agent === "ios" || data.source === "ios") return "ios";

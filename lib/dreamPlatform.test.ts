@@ -20,3 +20,9 @@ test("recognize older iOS logs only with evidence", () => {
   assert.equal(savedDreamPlatform({}, "android_guest_123"), "android");
   assert.equal(savedDreamPlatform({}, "123"), undefined);
 });
+
+test("keep Dream Guide distinct from historical web records", () => {
+  assert.equal(recordedDreamPlatform({ platform: "dreamguide", userAgent: "Mozilla/5.0" }), "dreamguide");
+  assert.equal(savedDreamPlatform({ platform: "dreamguide" }, "123"), "dreamguide");
+  assert.equal(recordedDreamPlatform({ userAgent: "Mozilla/5.0" }), "web");
+});
