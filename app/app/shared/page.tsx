@@ -244,7 +244,17 @@ function TranslateIcon({ className }: { className?: string }) {
   );
 }
 
+function shuffleFeedAds() {
+  const order = [0, 1, 2];
+  for (let index = order.length - 1; index > 0; index--) {
+    const picked = Math.floor(Math.random() * (index + 1));
+    [order[index], order[picked]] = [order[picked], order[index]];
+  }
+  return order;
+}
+
 export default function SharedPage() {
+  const [feedAdOrder] = useState(shuffleFeedAds);
   const router = useRouter();
   const [uid, setUid] = useState<string | null>(null);
   const [authReady, setAuthReady] = useState(false);
@@ -1143,7 +1153,7 @@ export default function SharedPage() {
                       </div>
                     </div>
                   </div>
-                  <ArticleAdBanner locale={locale} variant="feed" feedIndex={index} />
+                  <ArticleAdBanner locale={locale} variant="feed" feedIndex={feedAdOrder[index % feedAdOrder.length]} />
                 </Fragment>
               );
             })}
