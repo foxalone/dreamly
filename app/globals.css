@@ -32,6 +32,7 @@
   .dcf, .dcf[data-map-fab] { width: 36px; height: 46px; transform: none; right: max(12px, env(safe-area-inset-right)); bottom: calc(4px + env(safe-area-inset-bottom)); }
   [data-map-layout] { height: calc(100dvh - var(--app-nav-height, 4rem) - 54px - env(safe-area-inset-bottom)); gap: 0; }
   [data-map-ad] { display: none; }
+  body:has([data-dream-nav]:not([data-map-rail])) { padding-bottom: calc(54px + env(safe-area-inset-bottom)); }
 }
 
 /* Автоматическая светлая тема если система light */

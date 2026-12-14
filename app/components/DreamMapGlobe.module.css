@@ -83,7 +83,6 @@
 }
 @media(max-height:480px) { .iconRail { display:none } }
 @media(max-width:767px) {
- :global(body:has([data-dream-nav]:not([data-map-rail]))) { padding-bottom:calc(54px + env(safe-area-inset-bottom)) }
  .iconRail,.iconRail[data-map-rail] { left:0; right:0; bottom:0; box-sizing:border-box; height:calc(54px + env(safe-area-inset-bottom)); padding:0 calc(52px + env(safe-area-inset-right)) env(safe-area-inset-bottom) max(8px,env(safe-area-inset-left)); gap:0; justify-content:space-evenly; background:color-mix(in srgb,var(--bg) 86%,transparent); border-top:1px solid var(--border); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px) }
  /* The map has no Earth in the row. This spacer keeps the same four slots, and the Moon portal sits on top of it. */
  .iconRail[data-map-rail="above"]::before { content:""; flex:0 0 34px; width:34px; height:34px }
