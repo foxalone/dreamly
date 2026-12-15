@@ -13,7 +13,7 @@ test("the new article is the dictionary target for the musical-notes map icon", 
   const entry = getDreamEntry("music");
   assert.ok(entry);
   assert.equal(entry.icon, "🎶");
-  assert.equal(entry.updatedAt, "2026-10-23");
+  assert.equal(entry.updatedAt, "2026-12-15");
   for (const slug of entry.relatedSymbols) assert.ok(getDreamEntry(slug), slug);
 });
 
