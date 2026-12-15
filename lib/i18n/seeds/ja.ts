@@ -2769,6 +2769,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "refusing-a-kiss": {
+    "title": "キスを断る夢の意味",
     "name": "キスを拒む",
     "focus": "境界線の維持、自己尊重、またはしっくりこない親密さを断る姿勢",
     "aliases": [
@@ -2779,6 +2780,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "kissing-a-celebrity": {
+    "title": "有名人とキスする夢の意味",
     "name": "有名人とのキス",
     "focus": "憧れ、認められたい欲求、またはその人物が象徴する資質への惹かれ",
     "aliases": [
@@ -2809,6 +2811,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sex-with-an-ex": {
+    "title": "元恋人とセックスする夢の意味",
     "name": "元恋人との性行為",
     "focus": "残る愛着、一緒にいた頃の自分への懐かしさ、またはかつて満たされていた欲求",
     "aliases": [
@@ -2819,6 +2822,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sex-with-a-stranger": {
+    "title": "知らない人とセックスする夢の意味",
     "name": "見知らぬ人との性行為",
     "focus": "自分の未知の一面への好奇心、新鮮さ、またはまだ言葉にならない欲求",
     "aliases": [
@@ -2829,6 +2833,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sex-with-a-friend": {
+    "title": "友達とセックスする夢の意味",
     "name": "友達との性行為",
     "focus": "深まる親密さ、曖昧な境界線、または相手が持つ資質を自分の生活に近づけたい思い",
     "aliases": [
@@ -2839,6 +2844,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sex-with-your-boss": {
+    "title": "上司とセックスする夢の意味",
     "name": "上司との性行為",
     "focus": "相手個人への欲求より、権力や承認、野心、評価されたい気持ちの象徴",
     "aliases": [
@@ -2849,6 +2855,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sex-with-someone-you-dislike": {
+    "title": "嫌いな人とセックスする夢の意味",
     "name": "嫌いな人との性行為",
     "focus": "拒絶してきた性質の統合を求める動き、または認める以上に強い感情的引っかかり",
     "aliases": [
@@ -2859,6 +2866,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sex-with-your-partner": {
+    "title": "恋人や配偶者とセックスする夢の意味",
     "name": "パートナーとの性行為",
     "focus": "安心感や関係修復、または日常に押されがちな親密さへの願い",
     "aliases": [
@@ -3029,6 +3037,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "神様が現れる夢では、神々しい姿より、自分が何を尋ねたかったかが心に残ることがあります"
   },
   "talking-to-god": {
+    "title": "神様と話す夢の意味",
     "name": "神と話す",
     "focus": "進む方向を探す姿勢、良心との内なる対話、または一人では抱えきれない問い",
     "aliases": [
@@ -3039,6 +3048,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "seeing-god": {
+    "title": "神様を見る夢の意味",
     "name": "神を見る",
     "focus": "畏敬の念、安心を求める心、または人生の最も深い意味の源泉との接触",
     "aliases": [
@@ -3049,6 +3059,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "praying-to-god": {
+    "title": "神様に祈る夢の意味",
     "name": "神に祈る",
     "focus": "重荷を委ねる気持ち、誠実な内省、または口に出せずにいる助けの希求",
     "aliases": [
@@ -3059,6 +3070,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "gods-voice": {
+    "title": "神様の声を聞く夢の意味",
     "name": "神の声を聞く",
     "focus": "注意を向けるべき洞察、はっきりと語る良心、またはすでに感じ取っている導き",
     "aliases": [
@@ -3069,6 +3081,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "being-judged-by-god": {
+    "title": "神様に裁かれる夢の意味",
     "name": "神に裁かれる",
     "focus": "罪悪感、道徳的な自己点検、または自分の最も深い基準に届かない恐れ",
     "aliases": [
@@ -3079,6 +3092,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "receiving-a-blessing": {
+    "title": "祝福を受ける夢の意味",
     "name": "祝福を受ける",
     "focus": "安心感、感謝、前へ進んでよいという許可、または不確かな時期の希望",
     "aliases": [
@@ -3094,6 +3108,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "病気になる夢では、痛みより、予定を続けられないことや、いつもは頼らない人に世話を頼むことが心に残る場合があります"
   },
   "being-sick": {
+    "title": "体調を崩す夢の意味",
     "name": "病気になる",
     "focus": "消耗したエネルギー、後回しにされた欲求、または体調や余力への不安",
     "aliases": [
@@ -3104,6 +3119,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "terminal-illness": {
+    "title": "余命を告げられる夢の意味",
     "name": "不治の病",
     "focus": "終わりへの恐れ、時間への切迫感、または修復できないと感じる問題の劇的な表現",
     "aliases": [
@@ -3119,6 +3135,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "focus": "元気な家族が病気になる夢では、目が覚めてすぐ、本人が無事か確かめたくなることがあります"
   },
   "recovering-from-illness": {
+    "title": "病気から回復する夢の意味",
     "name": "病気から回復する",
     "focus": "癒やし、戻ってくる体力と気力、または消耗する時期からの脱出",
     "aliases": [
@@ -3129,6 +3146,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "undiagnosed-illness": {
+    "title": "病名が分からない夢の意味",
     "name": "原因不明の病気",
     "focus": "名前のつかない不安、感じ取っているが未解明の問題、または答えを求める健康不安",
     "aliases": [
@@ -3139,6 +3157,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "vomiting-in-a-dream": {
+    "title": "吐く夢の意味",
     "name": "嘔吐する",
     "focus": "有害なものの拒絶、飲み込みきれないものの排出、または切迫した感情の浄化",
     "aliases": [
@@ -3224,6 +3243,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "悪魔が出てくる夢では、怖い姿だけでなく、嫌だと思っているのに相手の言葉に耳を傾けてしまうことが印象に残る場合があります"
   },
   "being-attacked-by-demon": {
+    "title": "悪魔に襲われる夢の意味",
     "name": "悪魔に襲われる",
     "focus": "自分より強く感じられる恐怖や依存、怒り、恥との内なる激しい闘い",
     "aliases": [
@@ -3234,6 +3254,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "demon-possession": {
+    "title": "悪魔に取りつかれる夢の意味",
     "name": "悪魔に取り憑かれる",
     "focus": "自分の意志を上書きする感情や習慣、影響に支配されている感覚",
     "aliases": [
@@ -3244,6 +3265,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "fighting-a-demon": {
+    "title": "悪魔と戦う夢の意味",
     "name": "悪魔と戦う",
     "focus": "破壊的なパターンへの積極的な抵抗と、主導権を取り戻そうとする努力",
     "aliases": [
@@ -3254,6 +3276,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "demon-in-your-house": {
+    "title": "家に悪魔がいる夢の意味",
     "name": "家の中の悪魔",
     "focus": "私生活や家族、内面世界の奥に入り込んでいる破壊的な影響",
     "aliases": [
@@ -3264,6 +3287,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "demon-watching-you": {
+    "title": "悪魔に見られる夢の意味",
     "name": "こちらを見つめる悪魔",
     "focus": "強い不安や罪悪感、または感じているのにまだ向き合えていない脅威",
     "aliases": [
@@ -3274,6 +3298,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "casting-out-a-demon": {
+    "title": "悪魔を追い払う夢の意味",
     "name": "悪魔を追い払う",
     "focus": "解放、はっきりした境界線づくり、または有害な影響を生活から追い出す動き",
     "aliases": [
@@ -3289,6 +3314,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "天使が現れる夢では、翼の美しさより、一人で悩んでいたところに誰かが来たことが心に残る場合があります"
   },
   "angel-visiting-you": {
+    "title": "天使が訪ねてくる夢の意味",
     "name": "天使が訪れる",
     "focus": "安心への願い、導かれている感覚、または不確かな時期に差す希望",
     "aliases": [
@@ -3299,6 +3325,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "guardian-angel": {
+    "title": "守護天使の夢の意味",
     "name": "守護天使",
     "focus": "守られている感覚、過小評価している支え、または見守ってほしい願い",
     "aliases": [
@@ -3309,6 +3336,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "angel-delivering-message": {
+    "title": "天使が伝言を届ける夢の意味",
     "name": "メッセージを届ける天使",
     "focus": "心の奥が意識的に受け止めてほしいと伝えている大切な洞察",
     "aliases": [
@@ -3319,6 +3347,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "angel-wings": {
+    "title": "天使の翼が生える夢の意味",
     "name": "天使の翼",
     "focus": "高い理想、精神的な自由、または重苦しい状況から軽やかに抜け出したい願い",
     "aliases": [
@@ -3329,6 +3358,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crying-angel": {
+    "title": "天使が泣く夢の意味",
     "name": "泣いている天使",
     "focus": "深い慈しみ、見届けられた悲しみ、または良心が無視できない状況への嘆き",
     "aliases": [
@@ -3339,6 +3369,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "angel-and-demon-together": {
+    "title": "天使と悪魔が一緒に出る夢の意味",
     "name": "天使と悪魔が一緒にいる",
     "focus": "善悪や価値観の葛藤、建設的な道と破壊的な道のあいだでの選択",
     "aliases": [
@@ -3358,6 +3389,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "rats-in-the-house": {
+    "title": "家にネズミが出る夢の意味",
     "name": "家の中のネズミ",
     "focus": "私生活を静かに蝕む隠れた問題、または安心できるはずの場での落ち着かなさ",
     "aliases": [
@@ -3368,6 +3400,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "rat-biting-you": {
+    "title": "ネズミに噛まれる夢の意味",
     "name": "ネズミに噛まれる",
     "focus": "小さな裏切り、じわじわ続く罪悪感、または実害が出始めた些細な問題",
     "aliases": [
@@ -3378,6 +3411,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "many-rats": {
+    "title": "大量のネズミが出る夢の意味",
     "name": "たくさんのネズミ",
     "focus": "積み重なる心配事、小さな問題がはびこる状況、または周囲への不信感",
     "aliases": [
@@ -3388,6 +3422,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-rat": {
+    "title": "白いネズミの夢の意味",
     "name": "白いネズミ",
     "focus": "思いがけない味方、穏やかな形の警告、または見当違いかもしれない不信感",
     "aliases": [
@@ -3398,6 +3433,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-rat": {
+    "title": "死んだネズミの夢の意味",
     "name": "死んだネズミ",
     "focus": "くすぶり続けた不安の終わり、または明るみに出て片づいた隠れた問題",
     "aliases": [
@@ -3408,6 +3444,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "rat-running-away": {
+    "title": "ネズミが逃げる夢の意味",
     "name": "逃げていくネズミ",
     "focus": "発覚を免れようとする問題、または対立を避けて身を引く誰かの姿",
     "aliases": [
@@ -3429,6 +3466,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "alligator-attack": {
+    "title": "アリゲーターに襲われる夢の意味",
     "name": "アリゲーターに襲われる",
     "focus": "潜んでいた脅威の急襲、または大人しいと思っていた対象からの裏切り",
     "aliases": [
@@ -3439,6 +3477,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "alligator-in-water": {
+    "title": "水の中にアリゲーターがいる夢の意味",
     "name": "水中のアリゲーター",
     "focus": "感情的な状況に潜む危険、または警戒を緩めないよう促す本能的な合図",
     "aliases": [
@@ -3449,6 +3488,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "alligator-in-house": {
+    "title": "家の中にアリゲーターがいる夢の意味",
     "name": "家の中のワニ",
     "focus": "私生活のすぐそばに入り込んだ深刻な脅威や危険な力関係",
     "aliases": [
@@ -3459,6 +3499,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "running-from-alligator": {
+    "title": "ワニから逃げる夢の意味",
     "name": "ワニから逃げる",
     "focus": "根源的な恐怖や、執拗に機をうかがう脅威から距離を取ろうとする回避",
     "aliases": [
@@ -3469,6 +3510,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-alligator": {
+    "title": "アリゲーターの赤ちゃんの夢の意味",
     "name": "アリゲーターの赤ちゃん",
     "focus": "放置すれば大きくなる小さな危険、または真剣に受け止めるべき早期の警告",
     "aliases": [
@@ -3479,6 +3521,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-alligator": {
+    "title": "死んだアリゲーターの夢の意味",
     "name": "死んだアリゲーター",
     "focus": "乗り越えた脅威、終わった欺き、または力を失った根源的な恐怖",
     "aliases": [
@@ -3507,6 +3550,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "elephant-chasing-you": {
+    "title": "象に追いかけられる夢の意味",
     "name": "象に追いかけられる",
     "focus": "ずっと避けてきた大きな課題がいよいよ向き合いを迫っている状態",
     "aliases": [
@@ -3517,6 +3561,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-elephant": {
+    "title": "子象の夢の意味",
     "name": "子象",
     "focus": "長期的な重みを持つ新しい責任、またはやがて大きく育つ穏やかな可能性",
     "aliases": [
@@ -3527,6 +3572,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-elephant": {
+    "title": "白い象の夢の意味",
     "name": "白い象",
     "focus": "稀有な恵み、あるいは維持に大きなコストがかかる贈り物のような重荷",
     "aliases": [
@@ -3537,6 +3583,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "elephant-in-water": {
+    "title": "水に入る象の夢の意味",
     "name": "水の中の象",
     "focus": "深い記憶や感情を忍耐強く扱う姿勢、または重い課題を感情の中で受け止める過程",
     "aliases": [
@@ -3547,6 +3594,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-elephant": {
+    "title": "死んだ象の夢の意味",
     "name": "死んだ象",
     "focus": "長い時代の終わり、失われた知恵、または大きな重みを持つものへの喪失感",
     "aliases": [
@@ -3562,6 +3610,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "教室や職場で、服を着ていないのが自分だけだと気づく夢です"
   },
   "naked-at-school": {
+    "title": "学校で裸になる夢の意味",
     "name": "学校で裸になる",
     "focus": "評価への緊張、周囲の目への恐れ、または昔からの対人不安の再燃",
     "aliases": [
@@ -3572,6 +3621,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "naked-at-work": {
+    "title": "職場で裸になる夢の意味",
     "name": "職場で裸になる",
     "focus": "仕事上の無防備さ、実力不足への不安、または準備不足が露呈する恐れ",
     "aliases": [
@@ -3582,6 +3632,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "nobody-noticing-you-naked": {
+    "title": "裸なのに誰も気づかない夢の意味",
     "name": "裸なのに誰も気づかない",
     "focus": "現実よりも自分の頭の中で大きく膨らんでいる露出や評価への恐れ",
     "aliases": [
@@ -3592,6 +3643,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "trying-to-cover-up": {
+    "title": "裸を隠そうとする夢の意味",
     "name": "裸を隠そうとする",
     "focus": "取り繕いの動き、欠点と思う部分を隠したい気持ち、またはプレッシャー下での体面維持",
     "aliases": [
@@ -3602,6 +3654,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "partially-naked": {
+    "title": "服を一部だけ着忘れる夢の意味",
     "name": "半裸の状態",
     "focus": "特定の領域だけに残る無防備さ、または生活の一部分での準備不足の感覚",
     "aliases": [
@@ -3612,6 +3665,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "comfortable-being-naked": {
+    "title": "裸でいても平気な夢の意味",
     "name": "裸で心地よくいる",
     "focus": "ありのままの自己受容、自然体、そしてすべてを見られても平気な安心感",
     "aliases": [
@@ -3706,6 +3760,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "手と膝をついて進む夢は、目的地までの距離がいつもより長く感じられます"
   },
   "crawling-on-the-floor": {
+    "title": "床を這う夢の意味",
     "name": "床を這う",
     "focus": "謙虚さ、ゼロからのやり直し、または格好悪く見えても必要な前進",
     "aliases": [
@@ -3716,6 +3771,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crawling-like-a-baby": {
+    "title": "赤ちゃんのようにハイハイする夢の意味",
     "name": "赤ちゃんのようにハイハイする",
     "focus": "幼い段階への退行、依存心、または再び立つ前に土台へ戻る過程",
     "aliases": [
@@ -3726,6 +3782,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crawling-through-a-tunnel": {
+    "title": "トンネルを這って進む夢の意味",
     "name": "トンネルを這って進む",
     "focus": "困難を抜ける狭い通り道、または姿勢を低くし忍耐強く進む必要がある局面",
     "aliases": [
@@ -3746,6 +3803,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "unable-to-stand-crawling": {
+    "title": "立てずに這う夢の意味",
     "name": "立てずに這って進む",
     "focus": "消耗した気力、失われた立場、または低くゆっくりとしか動けない時期",
     "aliases": [
@@ -3756,6 +3814,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crawling-away-from-danger": {
+    "title": "危険から這って逃げる夢の意味",
     "name": "危険から這って逃げる",
     "focus": "制約の中での脱出、万全でない状態での生存、または残る力を振り絞る回避",
     "aliases": [
@@ -3766,6 +3825,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "someone-crawling-toward-you": {
+    "title": "誰かが這って近づいてくる夢の意味",
     "name": "誰かが這って近づいてくる",
     "focus": "弱さや不安を帯びた要求・恐怖・人物が自分のほうへ迫ってくる感覚",
     "aliases": [
@@ -3819,6 +3879,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "高い所の夢では、実際に足を踏み外さなくても、縁に立っているだけで強く緊張することがあります"
   },
   "standing-at-great-height": {
+    "title": "とても高い場所に立つ夢の意味",
     "name": "高い場所に立つ",
     "focus": "前進の末に得た見晴らし、または新しい役割やリスクに伴う緊張感",
     "aliases": [
@@ -3829,6 +3890,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "looking-down-from-heights": {
+    "title": "高いところから下を見る夢の意味",
     "name": "高い場所から見下ろす",
     "focus": "落ちたときの落差の見積もり、他者との比較、または選択に対するめまいのような不安",
     "aliases": [
@@ -3839,6 +3901,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "climbing-to-heights": {
+    "title": "高いところへ登る夢の意味",
     "name": "高い場所へ登る",
     "focus": "野心、地位や目標へ向かう努力、または足場が不安定なまま登り続ける負担",
     "aliases": [
@@ -3849,6 +3912,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "high-ledge-no-railing": {
+    "title": "手すりのない高い場所に立つ夢の意味",
     "name": "手すりのない高い縁",
     "focus": "危うい成功、支えの欠如、または無防備で安全でないと感じる状況",
     "aliases": [
@@ -3859,6 +3923,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "afraid-on-a-bridge": {
+    "title": "橋の上で怖くなる夢の意味",
     "name": "高い橋の上で怖がる",
     "focus": "移行期の不安、人生の章を渡る緊張、または途中で失敗する恐れ",
     "aliases": [
@@ -3869,6 +3934,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "heights-without-falling": {
+    "title": "高いところにいても落ちない夢の意味",
     "name": "落ちないままの高所",
     "focus": "落下そのものではなく、崖っぷちに立つ緊張や露出への恐れが主題の象徴",
     "aliases": [
@@ -3884,6 +3950,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "悪夢で目が覚めた直後は、夢だと分かっていても怖さが体に残ることがあります"
   },
   "recurring-nightmare": {
+    "title": "同じ悪夢を繰り返す意味",
     "name": "繰り返す悪夢",
     "focus": "起きている間に向き合うまで何度も注意を求め続ける未解決のストレスや恐れ",
     "aliases": [
@@ -3894,6 +3961,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "horrible-dream": {
+    "title": "ひどく恐ろしい夢の意味",
     "name": "ひどく恐ろしい夢",
     "focus": "日中の強い感情の残り、または目覚めても生々しく感じられる脅威のシミュレーション",
     "aliases": [
@@ -3904,6 +3972,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "waking-from-nightmare": {
+    "title": "悪夢から目覚める夢の意味",
     "name": "悪夢から目覚める",
     "focus": "過剰な負荷を体が遮断する働き、または強い緊張の予行演習を終えたあとの安堵",
     "aliases": [
@@ -3914,6 +3983,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "childhood-nightmare": {
+    "title": "子どもの頃の悪夢をまた見る意味",
     "name": "子どもの頃の悪夢",
     "focus": "古い恐れの再燃、成長過程の不安、または幼少期から残る未完の課題",
     "aliases": [
@@ -3924,6 +3994,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "nightmare-about-death": {
+    "title": "死にまつわる悪夢の意味",
     "name": "死にまつわる悪夢",
     "focus": "予言ではなく、終わりや変化、喪失への恐れが象徴的に表れた状態",
     "aliases": [
@@ -3934,6 +4005,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sharing-a-nightmare": {
+    "title": "悪夢を誰かに話す夢の意味",
     "name": "悪夢を誰かに話す",
     "focus": "安心を求める気持ち、恐怖の力を弱める行為、または不安を共有したい願い",
     "aliases": [
@@ -3955,6 +4027,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "tsunami-coming": {
+    "title": "津波が迫る夢の意味",
     "name": "迫りくる津波",
     "focus": "近づいているのが見えるのに自分では止められないと感じる大きな危機",
     "aliases": [
@@ -3965,6 +4038,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "running-from-tsunami": {
+    "title": "津波から逃げる夢の意味",
     "name": "津波から逃げる",
     "focus": "圧倒的な感情からの逃避、または膨らむ要求から急いで離れようとする動き",
     "aliases": [
@@ -3975,6 +4049,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "surviving-a-tsunami": {
+    "title": "津波を生き延びる夢の意味",
     "name": "津波を生き延びる",
     "focus": "感情の氾濫を耐え抜く力と、大きな衝撃のあとに始まる立て直し",
     "aliases": [
@@ -3985,6 +4060,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "tsunami-and-family": {
+    "title": "家族と一緒に津波に遭う夢の意味",
     "name": "家族といるときの津波",
     "focus": "圧倒的な状況下での守りたい本能、または身近な人間関係で共有する危機",
     "aliases": [
@@ -3995,6 +4071,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "watching-tsunami-from-afar": {
+    "title": "遠くから津波を見る夢の意味",
     "name": "遠くから津波を見る",
     "focus": "距離を置いて激変を見守る視点、またはまだ自分には及んでいない不安",
     "aliases": [
@@ -4005,6 +4082,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "underwater-after-tsunami": {
+    "title": "津波のあと水中にいる夢の意味",
     "name": "津波のあとに水中にいる",
     "focus": "大きな出来事の余韻の感情に浸る状態、または波が過ぎたあとの静けさ",
     "aliases": [
@@ -4497,6 +4575,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "双子の夢では、似た二人を見分けようとすることや、同時に二人の世話をすることに気持ちが向きます"
   },
   "having-twins": {
+    "title": "双子が生まれる夢の意味",
     "name": "双子を持つ",
     "focus": "二重の責任、同時進行の二つの計画、または豊かさと同時に分散するエネルギー",
     "aliases": [
@@ -4507,6 +4586,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "identical-twins": {
+    "title": "一卵性の双子の夢の意味",
     "name": "一卵性の双子",
     "focus": "鏡合わせの関係、自己像の混同、または似て見えて実は異なる二つの道",
     "aliases": [
@@ -4517,6 +4597,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "twin-babies": {
+    "title": "双子の赤ちゃんの夢の意味",
     "name": "双子の赤ちゃん",
     "focus": "繊細な二つの始まり、または手のかかる二つの展開に注意が分かれる状態",
     "aliases": [
@@ -4527,6 +4608,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "meeting-your-twin": {
+    "title": "自分の双子に会う夢の意味",
     "name": "自分の双子に会う",
     "focus": "見過ごしてきた自分の一面との対面、または自分を映しすぎる人間関係",
     "aliases": [
@@ -4537,6 +4619,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "twins-fighting": {
+    "title": "双子がけんかする夢の意味",
     "name": "喧嘩する双子",
     "focus": "同じ重みを持つ要求同士の内なる葛藤、優先順位の対立、または引き裂かれる忠誠心",
     "aliases": [
@@ -4547,6 +4630,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "losing-one-twin": {
+    "title": "双子の一人を失う夢の意味",
     "name": "双子の片方を失う",
     "focus": "二重の希望の半分を失う悲しみ、または一方を選ぶともう一方を失う恐れ",
     "aliases": [
@@ -4565,6 +4649,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "winning-the-lottery": {
+    "title": "宝くじに当たる夢の意味",
     "name": "宝くじに当たる",
     "focus": "一気に楽になりたい願い、地道な過程を飛ばしたい気持ち、または運による逆転への期待",
     "aliases": [
@@ -4575,6 +4660,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "losing-lottery-ticket": {
+    "title": "宝くじをなくす夢の意味",
     "name": "宝くじをなくす",
     "focus": "逃したチャンス、機会を自ら手放す傾向、または幸運がすり抜ける恐れ",
     "aliases": [
@@ -4585,6 +4671,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "sharing-lottery-win": {
+    "title": "宝くじの当せん金を分ける夢の意味",
     "name": "宝くじの賞金を分ける",
     "focus": "公平さへの問い、豊かさの中での寛大さ、または幸運の隣に誰を思い描くか",
     "aliases": [
@@ -4595,6 +4682,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "fake-lottery-win": {
+    "title": "宝くじの当せんがうそだった夢の意味",
     "name": "偽の宝くじ当選",
     "focus": "期待が膨らんだあとの落胆、またはうまい話への疑念",
     "aliases": [
@@ -4605,6 +4693,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "buying-lottery-ticket": {
+    "title": "宝くじを買う夢の意味",
     "name": "宝くじを買う",
     "focus": "偶然に希望を託す気持ち、小さな可能性への期待、または変化を運に委ねる姿勢",
     "aliases": [
@@ -4615,6 +4704,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "lottery-numbers": {
+    "title": "宝くじの番号が出てくる夢の意味",
     "name": "宝くじの番号",
     "focus": "運命を変える手がかりを探す心、または偶然に秩序を見いだそうとする働き",
     "aliases": [
@@ -4630,6 +4720,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "借金の夢で重く感じるのは、金額だけではありません"
   },
   "unable-to-pay-debt": {
+    "title": "借金を返せない夢の意味",
     "name": "借金を返せない",
     "focus": "義務への圧倒、後ろめたさ、または自分の余力を超えた金銭的・感情的な負担",
     "aliases": [
@@ -4640,6 +4731,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "someone-owes-you": {
+    "title": "貸したお金を返してもらえない夢の意味",
     "name": "誰かに貸しがある",
     "focus": "報われない評価、釣り合いの取れないやり取り、または相手の清算を待つ気持ち",
     "aliases": [
@@ -4650,6 +4742,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "debt-collectors": {
+    "title": "借金の取り立てに来られる夢の意味",
     "name": "借金の取り立て",
     "focus": "外から迫る圧力、先延ばしにできない責任、またはお金の問題が明るみに出る恐れ",
     "aliases": [
@@ -4660,6 +4753,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "paying-off-debt": {
+    "title": "借金を完済する夢の意味",
     "name": "借金を完済する",
     "focus": "深い安堵、取り戻したバランス、または背負っていた義務を地道に片づける努力",
     "aliases": [
@@ -4670,6 +4764,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "hidden-debt": {
+    "title": "隠していた借金が見つかる夢の意味",
     "name": "隠した借金",
     "focus": "秘密の義務、一人で抱える罪悪感、またはまだ認めきれていない代償",
     "aliases": [
@@ -4680,6 +4775,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "inheriting-debt": {
+    "title": "借金を相続する夢の意味",
     "name": "借金を相続する",
     "focus": "家族から受け継いだ重荷、自分で選んでいない義務、または過去の負の遺産",
     "aliases": [
@@ -5291,6 +5387,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "flying-dragon": {
+    "title": "空を飛ぶ龍の夢の意味",
     "name": "空を飛ぶ龍",
     "focus": "広い視野と射程を持つ力、地上を離れる勢い、または神話的な規模の野心",
     "aliases": [
@@ -5301,6 +5398,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dragon-attack": {
+    "title": "龍に襲われる夢の意味",
     "name": "龍に襲われる",
     "focus": "怒りや権威、あるいは途方もなく膨らんだ問題など、圧倒的な力が迫る感覚",
     "aliases": [
@@ -5311,6 +5409,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dragon-fire": {
+    "title": "火を吹く龍の夢の意味",
     "name": "火を吹く龍",
     "focus": "破壊と浄化の力、焼き尽くす怒り、または穏やかには済まない激しい変容",
     "aliases": [
@@ -5321,6 +5420,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "friendly-dragon": {
+    "title": "優しい龍の夢の意味",
     "name": "優しいドラゴン",
     "focus": "味方になってくれる力や守護の存在、ようやく受け入れられる自分の強さ",
     "aliases": [
@@ -5331,6 +5431,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "chinese-dragon": {
+    "title": "中国の龍の夢の意味",
     "name": "中国の龍",
     "focus": "幸運や威厳、動き続ける知恵、破壊ではなく創造をもたらす大きな力",
     "aliases": [
@@ -5508,6 +5609,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "自分の家なのに物音を立てないように過ごす夢では、知らない人の顔より、安心できるはずの場所で気を抜けなくなったことが強く残ります"
   },
   "intruder-in-house": {
+    "title": "家に侵入者がいる夢の意味",
     "name": "家への侵入者",
     "focus": "同意なく踏み込まれる私生活、本来なら内側に入れるべきでない人や要求",
     "aliases": [
@@ -5518,6 +5620,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "hiding-from-intruder": {
+    "title": "侵入者から隠れる夢の意味",
     "name": "侵入者から隠れる",
     "focus": "自己防衛や見つかりたくない気持ち、まだ正面から向き合えない脅威",
     "aliases": [
@@ -5528,6 +5631,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "fighting-an-intruder": {
+    "title": "侵入者と争う夢の意味",
     "name": "侵入者と戦う",
     "focus": "境界線を守る意志や侵害への拒絶、ついに玄関先まで迫った対立",
     "aliases": [
@@ -5538,6 +5642,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "intruder-at-window": {
+    "title": "窓の外に侵入者がいる夢の意味",
     "name": "窓辺の侵入者",
     "focus": "まだ外にいながらこちらを窺う脅威、警告や誘惑、隙を探す問題",
     "aliases": [
@@ -5548,6 +5653,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "unknown-intruder": {
+    "title": "正体不明の侵入者の夢の意味",
     "name": "正体不明の侵入者",
     "focus": "顔のない不安、名付けられないのにすでに内側に感じる変化や影響",
     "aliases": [
@@ -5628,6 +5734,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crocodile-attack": {
+    "title": "ワニに襲われる夢の意味",
     "name": "ワニに襲われる",
     "focus": "じっと待っていた脅威の急襲、静かに見えた相手からの思いがけない裏切り",
     "aliases": [
@@ -5638,6 +5745,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crocodile-in-water": {
+    "title": "水の中にワニがいる夢の意味",
     "name": "水中のワニ",
     "focus": "感情の奥に潜む危険、穏やかな水面下の牙、無防備に踏み込むことへの警告",
     "aliases": [
@@ -5648,6 +5756,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crocodile-tears": {
+    "title": "ワニの涙の夢の意味",
     "name": "ワニの涙",
     "focus": "演じられた悲しみや誠意のない謝罪、変わらぬまま被害者を装う態度",
     "aliases": [
@@ -5658,6 +5767,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-crocodile": {
+    "title": "ワニの赤ちゃんの夢の意味",
     "name": "ワニの赤ちゃん",
     "focus": "放置すれば大きくなる小さな危険、まだ見くびりやすい初期の警告サイン",
     "aliases": [
@@ -5668,6 +5778,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-crocodile": {
+    "title": "死んだワニの夢の意味",
     "name": "死んだワニ",
     "focus": "乗り越えた古い恐怖や終わった欺瞞、牙と力を失ったかつての脅威",
     "aliases": [
@@ -5874,6 +5985,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "ヤギの夢では、険しい岩場を平気で登る姿に感心したか、こちらの行く手を譲らない態度に困ったかで印象が変わります"
   },
   "climbing-goat": {
+    "title": "崖を登るヤギの夢の意味",
     "name": "登るヤギ",
     "focus": "意外な前進や険しい道での確かな足取り、他人が引き返す場所での粘り強さ",
     "aliases": [
@@ -5884,6 +5996,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "goat-attack": {
+    "title": "ヤギに突かれる夢の意味",
     "name": "ヤギに襲われる",
     "focus": "頑固な対立や意志の正面衝突、軽く見ていた要求からの手痛い反撃",
     "aliases": [
@@ -5894,6 +6007,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-goat": {
+    "title": "白いヤギの夢の意味",
     "name": "白いヤギ",
     "focus": "澄んだ粘り強さや明確な動機のある挑戦、スケープゴートを拒む姿勢",
     "aliases": [
@@ -5904,6 +6018,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "herd-of-goats": {
+    "title": "ヤギの群れの夢の意味",
     "name": "ヤギの群れ",
     "focus": "集団の欲望やひしめく小さな意志、荒れた環境でも生き抜く共同体",
     "aliases": [
@@ -5914,6 +6029,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-goat": {
+    "title": "死んだヤギの夢の意味",
     "name": "死んだヤギ",
     "focus": "終わった頑固さや諦めた挑戦、犠牲役を押し付けられたことの代償",
     "aliases": [
@@ -5929,6 +6045,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "高いところを見渡すキリンの夢では、遠くまで見えることへの憧れと、周りから頭一つ抜けて目立つ居心地の悪さが隣り合います"
   },
   "tall-giraffe": {
+    "title": "とても背の高いキリンの夢の意味",
     "name": "とても背の高いキリン",
     "focus": "孤独をもたらす広い視野、他人と共有しにくい見晴らし、一歩上に立つ代償",
     "aliases": [
@@ -5939,6 +6056,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "giraffe-eating": {
+    "title": "葉を食べるキリンの夢の意味",
     "name": "葉を食べるキリン",
     "focus": "手を伸ばして得る糧や忍耐、目の前の安易な答えより高い場所を目指す姿勢",
     "aliases": [
@@ -5949,6 +6067,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-giraffe": {
+    "title": "キリンの赤ちゃんの夢の意味",
     "name": "キリンの赤ちゃん",
     "focus": "まだおぼつかない新しい長期視点、自分の高さに慣れていない洞察の芽",
     "aliases": [
@@ -5959,6 +6078,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "running-giraffe": {
+    "title": "走るキリンの夢の意味",
     "name": "走るキリン",
     "focus": "ぎこちなくも速い前進、広い視野のまま逃げる動き、不格好でも進む切迫感",
     "aliases": [
@@ -5969,6 +6089,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-giraffe": {
+    "title": "死んだキリンの夢の意味",
     "name": "死んだキリン",
     "focus": "失われた俯瞰の視点、もう首を伸ばせない状態、崩れた見晴らしへの嘆き",
     "aliases": [
@@ -5984,6 +6105,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "ラクダの夢には、すぐには着けない場所へ、荷物を抱えて進む時間が流れています"
   },
   "riding-a-camel": {
+    "title": "ラクダに乗る夢の意味",
     "name": "ラクダに乗る",
     "focus": "ペース配分された忍耐、厳しい時期をゆっくり渡る信頼、蓄えた力に任せる歩み",
     "aliases": [
@@ -5994,6 +6116,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "thirsty-camel": {
+    "title": "喉が渇いたラクダの夢の意味",
     "name": "喉が渇いたラクダ",
     "focus": "底をつきかけた蓄え、予定より長引く試練、節約しながら耐えてきた渇望",
     "aliases": [
@@ -6004,6 +6127,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "camel-caravan": {
+    "title": "ラクダの隊商の夢の意味",
     "name": "ラクダのキャラバン",
     "focus": "分かち合う忍耐や集団での横断、長い連なりの中でこそ意味を持つ仕事",
     "aliases": [
@@ -6014,6 +6138,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "loaded-camel": {
+    "title": "荷物を背負うラクダの夢の意味",
     "name": "重い荷を背負うラクダ",
     "focus": "背中に積み上がった責任、重圧の下での忍耐、あとどれだけ背負えるかの問い",
     "aliases": [
@@ -6024,6 +6149,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-camel": {
+    "title": "死んだラクダの夢の意味",
     "name": "死んだラクダ",
     "focus": "尽きてしまった忍耐や途中で終わった旅、渇きを耐え抜いてきた力の喪失",
     "aliases": [
@@ -6042,6 +6168,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "bats-in-the-house": {
+    "title": "家の中にコウモリがいる夢の意味",
     "name": "家の中のコウモリ",
     "focus": "私生活に入り込んだ夜の記憶、心の暗い部屋が鳴り出す気配、眠りの中の不安",
     "aliases": [
@@ -6052,6 +6179,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "bat-flying-at-you": {
+    "title": "コウモリがこちらへ飛んでくる夢の意味",
     "name": "向かって飛んでくるコウモリ",
     "focus": "間近に迫る見えないもの、暗がりからの驚き、受け止める前に飛び込む直感",
     "aliases": [
@@ -6062,6 +6190,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "many-bats": {
+    "title": "コウモリの群れの夢の意味",
     "name": "コウモリの群れ",
     "focus": "夜の思考に圧倒される感覚、飛び立つ無数の小さな不安、外に留まらない夕闇",
     "aliases": [
@@ -6072,6 +6201,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-bat": {
+    "title": "白いコウモリの夢の意味",
     "name": "白いコウモリ",
     "focus": "まれな夜の導きや予兆めいた感覚、意外な姿で現れる暗闇を見通す力",
     "aliases": [
@@ -6082,6 +6212,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-bat": {
+    "title": "死んだコウモリの夢の意味",
     "name": "死んだコウモリ",
     "focus": "終わった夜の恐怖や失われた暗視力、光のない場所を進んでいた感覚の喪失",
     "aliases": [
@@ -6100,6 +6231,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-deer": {
+    "title": "白い鹿の夢の意味",
     "name": "白い鹿",
     "focus": "まれな優しさや森を抜ける導き手、自分の繊細さと向き合う神聖な出会い",
     "aliases": [
@@ -6110,6 +6242,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "deer-running-away": {
+    "title": "鹿が逃げる夢の意味",
     "name": "逃げ去る鹿",
     "focus": "触れる前の逃避や逃した優しい機会、開けた場所から退く臆病な自分",
     "aliases": [
@@ -6120,6 +6253,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "injured-deer": {
+    "title": "けがをした鹿の夢の意味",
     "name": "傷ついた鹿",
     "focus": "傷ついた無垢さや逃げられない脆弱さ、傷を負ってしまった優しさ",
     "aliases": [
@@ -6130,6 +6264,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "stag-with-antlers": {
+    "title": "立派な角を持つ雄鹿の夢の意味",
     "name": "立派な角の牡鹿",
     "focus": "目に見える形になった穏やかな強さ、品格、季節ごとに育ち抜け替わる力",
     "aliases": [
@@ -6140,6 +6275,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-deer": {
+    "title": "鹿が死んでいる夢の意味",
     "name": "死んだ鹿",
     "focus": "失われた優しさや終わった無垢さ、騒音の中で生き残れなかった繊細さへの嘆き",
     "aliases": [
@@ -6155,6 +6291,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "今の町を大きな恐竜が歩くと、怖さの中に、図鑑や博物館で初めて見たときのわくわくが混ざることがあります"
   },
   "t-rex": {
+    "title": "ティラノサウルスの夢の意味",
     "name": "ティラノサウルス",
     "focus": "時代遅れでも圧倒的な力、過去の章から現れた捕食者、巨大化した幼少期の恐怖",
     "aliases": [
@@ -6165,6 +6302,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dinosaur-chasing-you": {
+    "title": "恐竜に追いかけられる夢の意味",
     "name": "恐竜に追いかけられる",
     "focus": "今も追ってくる古い力、滅びずに残る過去、畏敬が逃走へと変わる瞬間",
     "aliases": [
@@ -6175,6 +6313,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "friendly-dinosaur": {
+    "title": "恐竜と仲良くなる夢の意味",
     "name": "優しい恐竜",
     "focus": "時代遅れな自分の一部との和解、古い大きな力と並んで歩けると知る感覚",
     "aliases": [
@@ -6185,6 +6324,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-dinosaur": {
+    "title": "恐竜の赤ちゃんの夢の意味",
     "name": "恐竜の赤ちゃん",
     "focus": "再び始まった古いパターン、まだ手に収まるほど小さい巨大な本性",
     "aliases": [
@@ -6195,6 +6335,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-dinosaur": {
+    "title": "死んだ恐竜の夢の意味",
     "name": "死んだ恐竜",
     "focus": "本当に終わった時代やかつての自分の化石、巨大な脅威が止まった安堵",
     "aliases": [
@@ -6210,6 +6351,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "ビーバーの夢で目を引くのは、一度では大きく変わらない仕事を、枝を一本ずつ運んで続けている姿です"
   },
   "beaver-dam": {
+    "title": "ビーバーのダムの夢の意味",
     "name": "ビーバーのダム",
     "focus": "意図的に流れを止める工夫、手元の資材で築く安全、感情を堰き止めて作る居場所",
     "aliases": [
@@ -6220,6 +6362,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "beaver-building": {
+    "title": "ビーバーが巣を作る夢の意味",
     "name": "巣を作るビーバー",
     "focus": "着実な建設、ひと噛みずつ積み重なって大きな拠点になる地道な作業",
     "aliases": [
@@ -6230,6 +6373,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "beaver-in-the-house": {
+    "title": "家の中にビーバーがいる夢の意味",
     "name": "家の中のビーバー",
     "focus": "私生活に入り込んだ勤勉な本能、完成したはずの部屋を作り替える衝動",
     "aliases": [
@@ -6240,6 +6384,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "injured-beaver": {
+    "title": "けがをしたビーバーの夢の意味",
     "name": "傷ついたビーバー",
     "focus": "中断された作業や働けない作り手、代償が大きすぎた家族のための労力",
     "aliases": [
@@ -6250,6 +6395,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-beaver": {
+    "title": "死んだビーバーの夢の意味",
     "name": "死んだビーバー",
     "focus": "終わった勤勉さや保てなくなった堰、流れの中に安全を築いてきた力の喪失",
     "aliases": [
@@ -6265,6 +6411,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "服の夢では、着心地と、その場に合っているかどうかが同じくらい気になります"
   },
   "shopping-for-clothes": {
+    "title": "服を買いに行く夢の意味",
     "name": "服を買う",
     "focus": "未来の自分を試着する感覚、社会的な顔を選ぶ迷い、今の自分に合う装い探し",
     "aliases": [
@@ -6275,6 +6422,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "torn-clothes": {
+    "title": "服が破れる夢の意味",
     "name": "破れた服",
     "focus": "ほころび始めた役割、裂け目からの露出、もう保てなくなった外向きの装い",
     "aliases": [
@@ -6285,6 +6433,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "childhood-clothes": {
+    "title": "子どもの頃の服を着る夢の意味",
     "name": "子供の頃の服",
     "focus": "まだ合うか合わない古いアイデンティティ、卒業した役割、体が覚える小さな自分",
     "aliases": [
@@ -6295,6 +6444,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "wrong-clothes": {
+    "title": "場違いな服装で出かける夢の意味",
     "name": "場違いな服を着る",
     "focus": "役割と本来の自分のずれ、人前での気恥ずかしさ、別の人生用の装いで立つ違和感",
     "aliases": [
@@ -6321,6 +6471,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "夢の数字は、時計、値札、部屋番号のような身近な形で現れます"
   },
   "repeating-numbers": {
+    "title": "同じ数字が繰り返し出る夢の意味",
     "name": "ゾロ目や繰り返す数字",
     "focus": "無視できないパターンや合図のような感覚、同じ尺度を何度も刻む心の働き",
     "aliases": [
@@ -6331,6 +6482,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "unlucky-number": {
+    "title": "縁起の悪い数字が出る夢の意味",
     "name": "不吉な数字",
     "focus": "数字の形をとった不安、目を覚ます迷信、判決のように受け止めてしまう指標",
     "aliases": [
@@ -6341,6 +6493,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "counting-in-a-dream": {
+    "title": "数を数える夢の意味",
     "name": "数を数える",
     "focus": "計測によって秩序を保とうとする試み、人生の棚卸し、数えることしかできない不安",
     "aliases": [
@@ -6351,6 +6504,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "wrong-number": {
+    "title": "電話番号を間違える夢の意味",
     "name": "間違った番号",
     "focus": "すれ違う連絡や開かない暗号、状況の測り方を誤っているという感覚",
     "aliases": [
@@ -6361,6 +6515,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "golden-number": {
+    "title": "金色の数字が輝く夢の意味",
     "name": "当選番号・黄金の数字",
     "focus": "すべてを変える正解のコードへの憧れ、数学の姿を借りた幸運への期待",
     "aliases": [
@@ -6376,6 +6531,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "目の夢には、自分が何かを見つける場面も、誰かの視線から逃れられない場面もあります"
   },
   "losing-an-eye": {
+    "title": "片目を失う夢の意味",
     "name": "目を失う",
     "focus": "見ることの拒絶や傷ついた洞察力、奪われたあるいは手放した一つの視点",
     "aliases": [
@@ -6386,6 +6542,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "someone-watching-you": {
+    "title": "誰かにじっと見られる夢の意味",
     "name": "誰かに見られている",
     "focus": "見届けられている感覚や厳しい視線、目を逸らさずに見つめ続ける自分の一部",
     "aliases": [
@@ -6396,6 +6553,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "blindness": {
+    "title": "目が見えない夢の意味",
     "name": "目が見えなくなる",
     "focus": "見たくない気持ちや洞察を失った時期、まだ直視できない真実への恐れ",
     "aliases": [
@@ -6406,6 +6564,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "third-eye": {
+    "title": "第三の目が開く夢の意味",
     "name": "第三の目",
     "focus": "内なる視力やスピリチュアルな意識、日常の光では見えないものを見抜く感覚",
     "aliases": [
@@ -6416,6 +6575,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "injured-eyes": {
+    "title": "目をけがする夢の意味",
     "name": "傷ついた目・血の出る目",
     "focus": "痛みを伴う視覚、代償の大きい見方、傷として訪れた鋭い気づき",
     "aliases": [
@@ -6431,6 +6591,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "夢の手は、握る、支える、作る、手放すといった動きで気持ちを表すことがあります"
   },
   "dirty-hands": {
+    "title": "手が汚れる夢の意味",
     "name": "汚れた手",
     "focus": "肌で感じる罪悪感、染みがつくような仕事、触れたものが清らかでないという感覚",
     "aliases": [
@@ -6441,6 +6602,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "injured-hands": {
+    "title": "手をけがする夢の意味",
     "name": "傷ついた手",
     "focus": "阻まれた行動力、作れなくなった作り手、動くはずの場所に走る痛み",
     "aliases": [
@@ -6451,6 +6613,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "holding-hands": {
+    "title": "手をつなぐ夢の意味",
     "name": "手をつなぐ",
     "focus": "自ら選んだつながりや同盟、ささやかな触れ合いを通して形になる絆",
     "aliases": [
@@ -6461,6 +6624,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "cut-off-hands": {
+    "title": "手を失う夢の意味",
     "name": "切り落とされた手",
     "focus": "行動力の根本的な喪失、行いへの罰、もう何もできなくなることへの恐れ",
     "aliases": [
@@ -6471,6 +6635,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "washing-hands": {
+    "title": "手を洗う夢の意味",
     "name": "手を洗う",
     "focus": "行いを洗い流したい願い、儀式的な仕切り直し、触れた責任から離れたい気持ち",
     "aliases": [
@@ -6486,6 +6651,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "夢で泣いたあと、悲しかった理由より、肩の力が抜けた感じのほうをよく覚えていることがあります"
   },
   "crying-in-public": {
+    "title": "人前で泣く夢の意味",
     "name": "人前で泣く",
     "focus": "隠す場所のない悲しみ、感情への恥ずかしさ、場を待っていられない切実な思い",
     "aliases": [
@@ -6496,6 +6662,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "unable-to-cry": {
+    "title": "泣きたいのに泣けない夢の意味",
     "name": "泣きたくても泣けない",
     "focus": "せき止められた解放、目の奥でつっかえる感情、泣き出したら止まらない恐れ",
     "aliases": [
@@ -6506,6 +6673,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "someone-else-crying": {
+    "title": "誰かが泣いている夢の意味",
     "name": "他人が泣いている",
     "focus": "目撃する悲しみ、他人の顔を借りて語る自分の心、どう慰めてよいか迷う優しさ",
     "aliases": [
@@ -6516,6 +6684,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "crying-with-relief": {
+    "title": "安心して泣く夢の意味",
     "name": "安堵して泣く",
     "focus": "ほどける緊張と訪れる安心、長く張り詰めていた息をようやく吐き出す解放",
     "aliases": [
@@ -6526,6 +6695,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "inconsolable-crying": {
+    "title": "慰められても泣きやまない夢の意味",
     "name": "止めどなく泣く",
     "focus": "慰めきれない深い悲しみ、理屈を受け付けない喪失、助言より時間を要する痛み",
     "aliases": [
@@ -6541,6 +6711,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "怒る夢で気になるのは、声の大きさだけではありません"
   },
   "screaming-in-anger": {
+    "title": "怒って大声で叫ぶ夢の意味",
     "name": "怒って叫ぶ",
     "focus": "ようやく声量を得た本音、遅れて大きく発された境界線、礼儀に収まらない熱",
     "aliases": [
@@ -6551,6 +6722,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "someone-angry-at-you": {
+    "title": "誰かに怒られる夢の意味",
     "name": "誰かに怒られる",
     "focus": "投影された怒りや顔を持った良心、これまで一人で受け止めてきた対立",
     "aliases": [
@@ -6561,6 +6733,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "unable-to-get-angry": {
+    "title": "怒りたいのに怒れない夢の意味",
     "name": "怒りたくても怒れない",
     "focus": "飲み込んだ熱や引けない境界線、必要な感情まで奪ってしまった過度な礼儀正しさ",
     "aliases": [
@@ -6571,6 +6744,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "breaking-things-in-anger": {
+    "title": "怒って物を壊す夢の意味",
     "name": "怒って物を壊す",
     "focus": "ぶつける対象を求める感情、言葉代わりの破壊、他に行き場のない激しい熱",
     "aliases": [
@@ -6581,6 +6755,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "calm-after-anger": {
+    "title": "怒りがすっと収まる夢の意味",
     "name": "怒りのあとの静けさ",
     "focus": "役割を果たした怒り、はっきり見えた境界線、必要な嵐のあとに訪れる静寂",
     "aliases": [
@@ -6600,6 +6775,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "late-for-a-flight": {
+    "title": "飛行機に遅れそうになる夢の意味",
     "name": "飛行機に遅刻する",
     "focus": "引き留められない出発、離れていく好機、大きな転機に乗り遅れる焦り",
     "aliases": [
@@ -6610,6 +6786,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "late-for-a-wedding": {
+    "title": "結婚式に遅刻する夢の意味",
     "name": "結婚式に遅刻する",
     "focus": "誓いの場に間に合わない焦り、約束やコミットメントに向き合うことへの不安",
     "aliases": [
@@ -6620,6 +6797,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "running-late": {
+    "title": "急いでいるのに遅れる夢の意味",
     "name": "遅刻しそうになる",
     "focus": "時間の足りない切迫感、予定に追いつかない体、準備より速く進む現実への焦り",
     "aliases": [
@@ -6630,6 +6808,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "late-to-an-appointment": {
+    "title": "予約の時間に遅れる夢の意味",
     "name": "約束や面談に遅刻する",
     "focus": "準備不足のまま迎える場、すでに待つ評価の目、名前を呼ばれた後に向かう気まずさ",
     "aliases": [
@@ -6640,6 +6819,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "missed-the-event": {
+    "title": "大切な行事に間に合わない夢の意味",
     "name": "イベントを完全に逃す",
     "focus": "空の部屋に着く喪失感、すでに閉じた章、支度している間に終わった好機への嘆き",
     "aliases": [
@@ -6872,6 +7052,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "けんかをする夢では、勝ったか負けたかより、どうして言葉だけでは収まらなかったのかが気になることがあります"
   },
   "street-fight": {
+    "title": "路上でけんかが起きる夢の意味",
     "name": "路上の喧嘩",
     "focus": "人目にさらされる対立、私的な逃げ場のない争い、外へ溢れ出した激しい怒り",
     "aliases": [
@@ -6882,6 +7063,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "fighting-a-friend": {
+    "title": "友達とけんかする夢の意味",
     "name": "友達と喧嘩する",
     "focus": "衝突へ変わる信頼、礼儀だけでは保てない親密さ、力で試される友情の絆",
     "aliases": [
@@ -6892,6 +7074,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "fighting-family": {
+    "title": "家族とけんかする夢の意味",
     "name": "家族と喧嘩する",
     "focus": "古くから続く家庭内の対立、受け継がれた葛藤、ぶつかることでしか表せない愛",
     "aliases": [
@@ -6902,6 +7085,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "winning-a-fight": {
+    "title": "けんかに勝つ夢の意味",
     "name": "喧嘩に勝つ",
     "focus": "取り戻した主導権や守り抜いた境界線、言葉で済まぬ問題を力で決着させたい願望",
     "aliases": [
@@ -6912,6 +7096,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "unable-to-fight": {
+    "title": "立ち向かいたいのに力が出ない夢の意味",
     "name": "戦いたくても戦えない",
     "focus": "凍りついた行動力、返せない一撃、自分の手が思うように動かない無力感",
     "aliases": [
@@ -6927,6 +7112,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "牛の夢では、草を食む速さや、そばにいるだけで落ち着く大きさが印象に残ることがあります"
   },
   "white-cow": {
+    "title": "白い牛の夢の意味",
     "name": "白い牛",
     "focus": "神聖な恵みや澄んだ忍耐、単なる資源としてではなく敬うべき豊かな糧",
     "aliases": [
@@ -6937,6 +7123,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "milking-a-cow": {
+    "title": "牛の乳を搾る夢の意味",
     "name": "牛の乳搾りをする",
     "focus": "忍耐から恵みを引き出す営み、日々の糧、腰を据えて受け取る丁寧な仕事",
     "aliases": [
@@ -6947,6 +7134,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "herd-of-cows": {
+    "title": "牛の群れの夢の意味",
     "name": "牛の群れ",
     "focus": "分かち合う恵みや数によって育つ確かな富、同じ草原を生きる穏やかな共同体",
     "aliases": [
@@ -6957,6 +7145,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "bull": {
+    "title": "雄牛の夢の意味",
     "name": "雄牛",
     "focus": "むき出しの力や頑固な生命力、理屈の通じない突進、静かに収まらない強い勢い",
     "aliases": [
@@ -6967,6 +7156,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "dead-cow": {
+    "title": "牛が死ぬ夢の意味",
     "name": "死んだ牛",
     "focus": "途絶えた恵みや尽きた神聖な命、家を支えてきた忍耐の喪失への悲しみ",
     "aliases": [
@@ -6992,6 +7182,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "天国の夢で印象に残るのは、空の明るさより、もう急がなくていいと思えたことや、会えない人と自然に話せたことかもしれません"
   },
   "gates-of-heaven": {
+    "title": "天国の門の夢の意味",
     "name": "天国の門",
     "focus": "一区切りの先にある境界、扉の前での審判、安らぎへ入る前の最後の許可",
     "aliases": [
@@ -7002,6 +7193,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "being-in-heaven": {
+    "title": "天国にいる夢の意味",
     "name": "天国にいる",
     "focus": "苦闘のあとの安堵、ようやくしっくりくる居場所、これまでの忍耐を問い直す平穏",
     "aliases": [
@@ -7012,6 +7204,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "loved-one-in-heaven": {
+    "title": "天国にいる大切な人の夢の意味",
     "name": "天国にいる大切な人",
     "focus": "喪失の先の再会、悲しみで終わらないという慰め、死をも超えて続く絆の訪れ",
     "aliases": [
@@ -7022,6 +7215,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "denied-entry-to-heaven": {
+    "title": "天国に入るのを断られる夢の意味",
     "name": "天国への入場を拒まれる",
     "focus": "ふさわしくないという感覚、満たせなかった基準への恐れ、修復を待つ安らぎ",
     "aliases": [
@@ -7032,6 +7226,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "falling-from-heaven": {
+    "title": "天国から落ちる夢の意味",
     "name": "天国から落ちる",
     "focus": "失われた無垢さや平穏からの追放、ありふれた現実へ戻されるときの衝撃",
     "aliases": [
@@ -7047,6 +7242,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "ローマ教皇の夢には、信仰の記憶、権威のある人に認めてほしい気持ち、ニュースで見た姿など、さまざまなものが重なります"
   },
   "meeting-the-pope": {
+    "title": "ローマ教皇に会う夢の意味",
     "name": "ローマ教皇に会う",
     "focus": "敬う権威に認められる感覚、承認への願い、より賢い存在に委ねたい問い",
     "aliases": [
@@ -7057,6 +7253,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "talking-to-the-pope": {
+    "title": "ローマ教皇と話す夢の意味",
     "name": "ローマ教皇と話す",
     "focus": "自分の良心との対話、聞く準備ができた助言、まだ声にしていない告白",
     "aliases": [
@@ -7067,6 +7264,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "pope-blessing": {
+    "title": "ローマ教皇の祝福を受ける夢の意味",
     "name": "ローマ教皇の祝福",
     "focus": "確かな安心感、前へ進む許可、重んじてきた基準から赦される深い安堵",
     "aliases": [
@@ -7077,6 +7275,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "pope-dying": {
+    "title": "ローマ教皇が亡くなる夢の意味",
     "name": "ローマ教皇が亡くなる",
     "focus": "権威の時代の終わり、揺らぐ土台、誰に従えばよいか迷う指導者の交代",
     "aliases": [
@@ -7087,6 +7286,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "becoming-the-pope": {
+    "title": "ローマ教皇になる夢の意味",
     "name": "ローマ教皇になる",
     "focus": "望んだ以上の重い責任、突然の注目、すべての答えを求められることへの恐れ",
     "aliases": [
