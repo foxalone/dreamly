@@ -1,3 +1,4 @@
+import { FR_READINGS_01 } from "./fr-readings-01";
 import { REVIEWED_FR } from "../../dreams/reviewed-content/fr";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
@@ -33,4 +34,5 @@ export const ENTRY_OVERRIDES_FR: Record<string, EntryL10nOverride> = {
   ...ENTRY_OVERRIDES_FR_BATCH_09,
   ...ENTRY_OVERRIDES_FR_BATCH_10,
   ...ENTRY_OVERRIDES_FR_DECEMBER,
+  ...FR_READINGS_01,
 };
