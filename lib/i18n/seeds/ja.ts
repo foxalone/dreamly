@@ -7297,6 +7297,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "pope-visiting-your-home": {
+    "title": "ローマ教皇が家に来る夢の意味",
     "name": "ローマ教皇が家に来る",
     "focus": "私生活が試されるまたは讃えられる感覚、家族の和解への願い、家に迎える価値観",
     "aliases": [
@@ -7307,6 +7308,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "angry-pope": {
+    "title": "ローマ教皇が怒る夢の意味",
     "name": "怒るローマ教皇",
     "focus": "罪悪感や非難への恐れ、破った掟、もはや承認を信じられなくなった権威",
     "aliases": [
@@ -7371,6 +7373,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "小さなサソリがいるだけで、夢の中では足を置く場所や物に触れる順番まで気になることがあります"
   },
   "scorpion-sting": {
+    "title": "サソリに刺される夢の意味",
     "name": "サソリに刺される",
     "focus": "身近な人からの突然の傷、毒を含んだ言葉、傷ついた後に気づく警告",
     "aliases": [
@@ -7381,6 +7384,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "black-scorpion": {
+    "title": "黒いサソリの夢の意味",
     "name": "黒いサソリ",
     "focus": "読み切れない脅威や心の奥に沈んだ恨み、目の前に潜んでいる危険",
     "aliases": [
@@ -7391,6 +7395,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "killing-a-scorpion": {
+    "title": "サソリを殺す夢の意味",
     "name": "サソリを殺す",
     "focus": "隠れた脅威を断つ決意、裏切りへの毅然とした対処、恐怖の毒を終わらせる力",
     "aliases": [
@@ -7401,6 +7406,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "scorpion-in-bed": {
+    "title": "ベッドにサソリがいる夢の意味",
     "name": "ベッドの中のサソリ",
     "focus": "親密な場に潜む危険、近い関係への不信感、安らぎを奪って眠らせない心配",
     "aliases": [
@@ -7425,6 +7431,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "focus": "すぐそばをクジラが泳ぐと、夢の中でも体の大きさや水の動きが印象に残ります"
   },
   "whale-jumping": {
+    "title": "クジラが水面から飛び出す夢の意味",
     "name": "海から跳ねるクジラ",
     "focus": "水面を破って現れる深い真実、感情の劇的な解放、隠し切れない大きな喜び",
     "aliases": [
@@ -7435,6 +7442,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "beached-whale": {
+    "title": "クジラが浜に打ち上げられる夢の意味",
     "name": "砂浜に打ち上げられたクジラ",
     "focus": "行き場を失った大きな力、出口のない感情、本来の場所から切り離された大切なもの",
     "aliases": [
@@ -7445,6 +7453,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "killer-whale": {
+    "title": "シャチの夢の意味",
     "name": "シャチ",
     "focus": "知的な力と家族への強い忠誠、美しさと危険を同じ体に宿す圧倒的な存在",
     "aliases": [
@@ -7463,6 +7472,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "flying-eagle": {
+    "title": "ワシが空を飛ぶ夢の意味",
     "name": "空を飛ぶワシ",
     "focus": "状況の上に舞い上がる視点、人生を見渡す広い視野、ようやく風を得た大志",
     "aliases": [
@@ -7473,6 +7483,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "eagle-attack": {
+    "title": "ワシに襲われる夢の意味",
     "name": "ワシに襲われる",
     "focus": "強い立場の人から標的にされる恐れ、上からの厳しい審判、自分を傷つける誇り",
     "aliases": [
@@ -7483,6 +7494,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "bald-eagle": {
+    "title": "ハクトウワシの夢の意味",
     "name": "ハクトウワシ",
     "focus": "威厳と自立、誇りや帰属意識、上から見守るように働く強い責任感",
     "aliases": [
@@ -7493,6 +7505,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "eagle-catching-prey": {
+    "title": "ワシが獲物を捕まえる夢の意味",
     "name": "獲物を捕らえるワシ",
     "focus": "好機を逃さず掴む力、迷いのない決断、集中が確かな成果に変わる瞬間",
     "aliases": [
@@ -7512,6 +7525,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "big-turtle": {
+    "title": "大きなカメの夢の意味",
     "name": "大きなカメ",
     "focus": "年輪を重ねた知恵と揺るがない土台、見た目以上にスケールの大きい緩やかな歩み",
     "aliases": [
@@ -7522,6 +7536,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-turtle": {
+    "title": "子ガメの夢の意味",
     "name": "カメの赤ちゃん",
     "focus": "壊れやすい新しい始まり、大きな目標への小さな一歩、道中で守りを求める心",
     "aliases": [
@@ -7532,6 +7547,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "turtle-in-water": {
+    "title": "水の中を泳ぐカメの夢の意味",
     "name": "水中のカメ",
     "focus": "感情の中を穏やかに進む力、気持ちに馴染む心地よさ、適した場での順調な前進",
     "aliases": [
@@ -7542,6 +7558,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "turtle-on-its-back": {
+    "title": "カメがひっくり返る夢の意味",
     "name": "ひっくり返ったカメ",
     "focus": "身動きが取れず無防備な状態、効かなくなった守り、立ち直るために助けを求める心",
     "aliases": [
@@ -7557,6 +7574,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "ブタの夢では、たっぷり食べて満足する姿を見てうらやましくなったり、食べすぎではないかと落ち着かなくなったりします"
   },
   "piglets": {
+    "title": "子豚の夢の意味",
     "name": "子ブタ",
     "focus": "少しずつ増えていく実り、愛嬌のある新しい始まり、まだ世話が必要な豊かさ",
     "aliases": [
@@ -7567,6 +7585,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "pig-in-mud": {
+    "title": "泥まみれの豚の夢の意味",
     "name": "泥の中のブタ",
     "focus": "散らかった状況を楽しむ感覚、甘えへの罪悪感、他人が敬遠する場で見つける安らぎ",
     "aliases": [
@@ -7577,6 +7596,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "fat-pig": {
+    "title": "太った豚の夢の意味",
     "name": "太ったブタ",
     "focus": "豊かさと富、尽きない欲、自分の取り分以上に得てしまったのではないかという恐れ",
     "aliases": [
@@ -7587,6 +7607,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "pig-chasing-you": {
+    "title": "豚に追いかけられる夢の意味",
     "name": "ブタに追いかけられる",
     "focus": "振り切れない欲求、他人の強欲に迫られる感覚、いつまでもついて回る習慣",
     "aliases": [
@@ -7605,6 +7626,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "monkey-attack": {
+    "title": "猿に襲われる夢の意味",
     "name": "サルに襲われる",
     "focus": "からかいや騙しへの苛立ち、攻撃に変わる混乱、度が過ぎた他人の悪ふざけ",
     "aliases": [
@@ -7615,6 +7637,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "baby-monkey": {
+    "title": "子猿の夢の意味",
     "name": "サルの赤ちゃん",
     "focus": "無邪気な好奇心と親密さへの願い、注目されたがっている遊び心のある自分",
     "aliases": [
@@ -7625,6 +7648,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "monkey-stealing": {
+    "title": "猿に物を盗まれる夢の意味",
     "name": "物を盗むサル",
     "focus": "賢い相手に出し抜かれる警戒、油断による小さな損失、軽々しく与えた信頼",
     "aliases": [
@@ -7635,6 +7659,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "gorilla": {
+    "title": "ゴリラの夢の意味",
     "name": "ゴリラ",
     "focus": "むき出しの強さと守る権威、挑発されなければ穏やかに保たれる圧倒的な力",
     "aliases": [
@@ -7650,6 +7675,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "土にいるミミズと、食べ物の上にいるうじ虫とでは、同じように見える虫でも気持ちが違います"
   },
   "worms-in-food": {
+    "title": "食べ物に虫がわく夢の意味",
     "name": "食べ物の中の虫",
     "focus": "自分を養うはずのものに混じる傷み、贈り物への疑念、飲み込んできた嫌悪感",
     "aliases": [
@@ -7660,6 +7686,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "worms-coming-out-of-body": {
+    "title": "体から虫が出てくる夢の意味",
     "name": "体から虫が出てくる",
     "focus": "毒素の排出や健康への不安、隠れていた問題がようやく外へ出ていく浄化の過程",
     "aliases": [
@@ -7670,6 +7697,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "earthworm": {
+    "title": "ミミズの夢の意味",
     "name": "ミミズ",
     "focus": "目立たず粘り強い働き、肥沃な土台づくり、暗がりの中で静かに始まる成長",
     "aliases": [
@@ -7680,6 +7708,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-worms": {
+    "title": "白い虫の夢の意味",
     "name": "白い虫・ウジ虫",
     "focus": "静かに心を蝕む小さな気がかり、気づかぬうちに溜まった問題、先延ばしの片付け",
     "aliases": [
@@ -7695,6 +7724,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "トカゲの夢では、動かず様子を見ていたかと思うと、次の瞬間には姿が消えていることがあります"
   },
   "lizard-in-house": {
+    "title": "家の中にトカゲがいる夢の意味",
     "name": "家の中のトカゲ",
     "focus": "私生活に現れる意外な客、何度も戻る小さな不安、そっと忍び込む幸運の兆し",
     "aliases": [
@@ -7705,6 +7735,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "lizard-losing-tail": {
+    "title": "トカゲの尻尾が切れる夢の意味",
     "name": "尻尾を切るトカゲ",
     "focus": "生き延びるために何かを手放す判断、やがて再生する犠牲、代償を払う脱出",
     "aliases": [
@@ -7715,6 +7746,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "big-lizard": {
+    "title": "大きなトカゲの夢の意味",
     "name": "大きなトカゲ",
     "focus": "膨らみすぎた原始的な反応、古い恐怖、選択を左右するほど強まった本能",
     "aliases": [
@@ -7725,6 +7757,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "lizard-bite": {
+    "title": "トカゲに噛まれる夢の意味",
     "name": "トカゲに噛まれる",
     "focus": "冷たく不意な攻撃や些細な裏切り、考える前に相手を傷つけてしまう反射",
     "aliases": [
@@ -7740,6 +7773,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "タコの夢では、何本もの腕を器用に動かす姿に見とれる場合も、あちこちからつかまれて身動きが取れなくなる場合もあります"
   },
   "giant-octopus": {
+    "title": "巨大なタコの夢の意味",
     "name": "巨大なタコ",
     "focus": "人生を強く縛る存在、手が回りきらない複雑な状況、深層から浮かぶ大きな恐怖",
     "aliases": [
@@ -7750,6 +7784,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "octopus-tentacles": {
+    "title": "タコの足が絡みつく夢の意味",
     "name": "タコの足・触手",
     "focus": "四方から掴まれる圧迫感、執着の強い人間関係、体に絡みつく数々の義務",
     "aliases": [
@@ -7760,6 +7795,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "octopus-ink": {
+    "title": "タコが墨を吐く夢の意味",
     "name": "墨を吐くタコ",
     "focus": "混乱に紛れた逃避、真実を隠す振る舞い、視界を濁らせて身を守る防衛反応",
     "aliases": [
@@ -7770,6 +7806,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "eating-octopus": {
+    "title": "タコを食べる夢の意味",
     "name": "タコを食べる",
     "focus": "見慣れないものを受け入れる力、複雑さを使いこなす姿勢、絡んだ状況の消化",
     "aliases": [
@@ -7785,6 +7822,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "クジャクが羽を開く夢には、よく見てほしい気持ちと、見られると逃げ出したくなる気持ちが一緒に現れることがあります"
   },
   "peacock-spreading-feathers": {
+    "title": "クジャクが羽を広げる夢の意味",
     "name": "羽を広げるクジャク",
     "focus": "ありのままの自分を大きく見せる瞬間、誇りと承認、不安を隠す華やかな演出",
     "aliases": [
@@ -7795,6 +7833,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "white-peacock": {
+    "title": "白いクジャクの夢の意味",
     "name": "白いクジャク",
     "focus": "澄み切った美しさや霊的な兆し、穏やかで静かな自信へと成熟した誇り",
     "aliases": [
@@ -7805,6 +7844,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "peacock-feather": {
+    "title": "クジャクの羽根を拾う夢の意味",
     "name": "クジャクの羽",
     "focus": "自分の価値を思い出す印、厄除けのような守り、手元に残しておきたい小さな美",
     "aliases": [
@@ -7815,6 +7855,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "peacock-flying": {
+    "title": "クジャクが空を飛ぶ夢の意味",
     "name": "空を飛ぶクジャク",
     "focus": "舞い上がる美しさ、虚栄心を超えた成長、自信が新しい役割へと押し上げる力",
     "aliases": [
@@ -7830,6 +7871,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "白鳥の夢では、水面の静けさに目が向く一方、見えないところで足を動かしていることも考えさせられます"
   },
   "white-swan": {
+    "title": "白いハクチョウの夢の意味",
     "name": "白い白鳥",
     "focus": "清らかさや穏やかな新しい愛、困難な時期にそっと訪れる優雅な安らぎ",
     "aliases": [
@@ -7840,6 +7882,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "black-swan": {
+    "title": "黒いハクチョウの夢の意味",
     "name": "黒い白鳥・ブラックスワン",
     "focus": "予想外の出来事、すべてを変えるまれな転機、暗い季節に潜む独特の美しさ",
     "aliases": [
@@ -7850,6 +7893,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "pair-of-swans": {
+    "title": "つがいのハクチョウの夢の意味",
     "name": "つがいの白鳥",
     "focus": "揺るがない献身、生涯を共にする絆、離れずに寄り添い続ける愛への憧れ",
     "aliases": [
@@ -7860,6 +7904,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "swan-attacking": {
+    "title": "ハクチョウに襲われる夢の意味",
     "name": "襲ってくる白鳥",
     "focus": "穏やかな人の激しい一面、大切なものを守る怒り、領域を侵させない気高い強さ",
     "aliases": [
@@ -7885,6 +7930,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "大きな体のパンダがのんびり笹を食べていると、夢の中でもつい足を止めたくなります"
   },
   "baby-panda": {
+    "title": "パンダの赤ちゃんの夢の意味",
     "name": "パンダの赤ちゃん",
     "focus": "やわらかな優しさ、壊れやすい新しい喜び、丁寧にいたわりたい自分の一部",
     "aliases": [
@@ -7895,6 +7941,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "giant-panda": {
+    "title": "巨大なパンダの夢の意味",
     "name": "ジャイアントパンダ",
     "focus": "穏やかな存在感、誇示する必要のない強さ、大きく見えて実は無害な問題",
     "aliases": [
@@ -7905,6 +7952,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "red-panda": {
+    "title": "レッサーパンダの夢の意味",
     "name": "レッサーパンダ",
     "focus": "控えめな魅力と好奇心あふれる気質、身近な場所で大切にされる遊び心",
     "aliases": [
@@ -7915,6 +7963,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     ]
   },
   "panda-eating-bamboo": {
+    "title": "パンダが竹を食べる夢の意味",
     "name": "笹を食べるパンダ",
     "focus": "飾らない着実な栄養、満ち足りた心、静かに自分を支えてくれる日々の習慣",
     "aliases": [
@@ -7930,6 +7979,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
     "summary": "陸ではよちよち歩くペンギンも、水に入ると軽やかに進みます"
   },
   "baby-penguin": {
+    "title": "ペンギンのひなの夢の意味",
     "name": "ペンギンの赤ちゃん",
     "focus": "頼ることと守られる温もり、子を守る家族の絆、無防備で愛おしい新しい出発",
     "aliases": [
