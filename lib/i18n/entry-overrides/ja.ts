@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_05 } from "./ja-batch-05";
 import { JA_WEB_DREAM_ARTICLES } from "../../jaDreamArticles";
 import { getJapaneseDreamUpdatedAt } from "../../jaPilotPaths";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
@@ -55,4 +56,5 @@ export const ENTRY_OVERRIDES_JA: Record<string, EntryL10nOverride> = {
   ...ENTRY_OVERRIDES_JA_BATCH_02,
   ...ENTRY_OVERRIDES_JA_BATCH_03,
   ...ENTRY_OVERRIDES_JA_BATCH_04,
+  ...ENTRY_OVERRIDES_JA_BATCH_05,
 };
