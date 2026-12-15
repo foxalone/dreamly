@@ -1,3 +1,5 @@
+import { NEW_READINGS_EN } from "./new-readings-en";
+import { LONG_READINGS_EN } from "./long-readings-en";
 import { READINGS_EN } from "./readings-en";
 import { ANIMALS_EN } from "./animals-en";
 import { EVERYDAY_EN } from "./everyday-en";
@@ -9,6 +11,8 @@ export const REVIEWED_EN: ReviewedArticles = {
   ...EVERYDAY_EN,
   ...ANIMALS_EN,
   ...READINGS_EN,
+  ...LONG_READINGS_EN,
+  ...NEW_READINGS_EN,
   "cat-and-snake": article(
     "Cat and Snake Dream Meaning: Protection, Conflict, or Calm",
     "A cat protects you from a snake, gets bitten, or lives peacefully beside it. Explore the actions and your feelings without assuming hidden enemies.",
