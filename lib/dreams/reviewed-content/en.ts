@@ -1,3 +1,6 @@
+import { FINAL_READINGS_EN, FINAL_META_EN } from "./final-readings-en";
+import { FIFTH_READINGS_EN } from "./fifth-readings-en";
+import { FURTHER_READINGS_EN } from "./further-readings-en";
 import { NEW_READINGS_EN } from "./new-readings-en";
 import { LONG_READINGS_EN } from "./long-readings-en";
 import { READINGS_EN } from "./readings-en";
@@ -13,6 +16,8 @@ export const REVIEWED_EN: ReviewedArticles = {
   ...READINGS_EN,
   ...LONG_READINGS_EN,
   ...NEW_READINGS_EN,
+  ...FURTHER_READINGS_EN,
+  ...FIFTH_READINGS_EN,
   "cat-and-snake": article(
     "Cat and Snake Dream Meaning: Protection, Conflict, or Calm",
     "A cat protects you from a snake, gets bitten, or lives peacefully beside it. Explore the actions and your feelings without assuming hidden enemies.",
@@ -183,4 +188,6 @@ export const REVIEWED_EN: ReviewedArticles = {
     [["Your own pet appears dead", "Attachment and fear of loss may be present; health is not revealed."], ["An unfamiliar rabbit", "The scene's fragility may matter more than a particular relationship."], ["Trying to save it", "A wish to help can coexist with helplessness without proving failure."], ["Burying it", "A farewell may offer a personal way to acknowledge sadness."], ["It starts moving again", "Relief or disbelief does not guarantee a real recovery."]],
     [["Does it predict someone's death?", "No. This image cannot forecast a person's or animal's death."], ["Why do I feel guilty?", "The feeling may accompany a wish to protect or memories of loss. It does not establish that you caused harm."], ["What if my rabbit died years ago?", "Attachment can remain meaningful. You do not need to impose a deadline on grief or find a new loss to explain the dream."], ["Should I take my pet to a vet?", "A dream alone does not indicate illness. Seek advice for actual symptoms or a practical care concern."]],
   ),
+  ...FINAL_READINGS_EN,
+  ...FINAL_META_EN,
 };
