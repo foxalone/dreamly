@@ -1,3 +1,4 @@
+import { FR_READINGS_04 } from "./fr-readings-04";
 import { FR_READINGS_03 } from "./fr-readings-03";
 import { FR_READINGS_02 } from "./fr-readings-02";
 import { FR_READINGS_01 } from "./fr-readings-01";
@@ -39,4 +40,5 @@ export const ENTRY_OVERRIDES_FR: Record<string, EntryL10nOverride> = {
   ...FR_READINGS_01,
   ...FR_READINGS_02,
   ...FR_READINGS_03,
+  ...FR_READINGS_04,
 };
