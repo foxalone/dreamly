@@ -1,3 +1,4 @@
+import { ANIMALS_EN } from "./animals-en";
 import { EVERYDAY_EN } from "./everyday-en";
 import { AIRPORT_EN } from "./airport-en";
 import { article, type ReviewedArticles } from "./article";
@@ -5,6 +6,7 @@ import { article, type ReviewedArticles } from "./article";
 export const REVIEWED_EN: ReviewedArticles = {
   ...AIRPORT_EN,
   ...EVERYDAY_EN,
+  ...ANIMALS_EN,
   "cat-and-snake": article(
     "Cat and Snake Dream Meaning: Protection, Conflict, or Calm",
     "A cat protects you from a snake, gets bitten, or lives peacefully beside it. Explore the actions and your feelings without assuming hidden enemies.",
