@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./ja-batch-09";
 import { ENTRY_OVERRIDES_JA_BATCH_08 } from "./ja-batch-08";
 import { ENTRY_OVERRIDES_JA_BATCH_07 } from "./ja-batch-07";
 import { ENTRY_OVERRIDES_JA_BATCH_06 } from "./ja-batch-06";
@@ -63,4 +64,5 @@ export const ENTRY_OVERRIDES_JA: Record<string, EntryL10nOverride> = {
   ...ENTRY_OVERRIDES_JA_BATCH_06,
   ...ENTRY_OVERRIDES_JA_BATCH_07,
   ...ENTRY_OVERRIDES_JA_BATCH_08,
+  ...ENTRY_OVERRIDES_JA_BATCH_09,
 };

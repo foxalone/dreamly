@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
 import { DREAM_CATEGORIES, POPULAR_DREAM_SLUGS } from "./dream-dictionary";
 import { getAllCategoryCopy, type CategoryCopy } from "./i18n/categories";
 import type { DreamCategory } from "./dream-categories";
@@ -67,14 +68,18 @@ export function buildAndroidDictionary(locale: Locale) {
     const article = locale === "ja" ? getJapaneseDreamArticle(slug) : undefined;
     if (!article) return entry;
 
-    // Keep the hand-written mobile presentation for articles already available in Japanese.
+    const aliasesJa = [...new Set([...(japaneseAliases[slug] ?? []), ...aliases])];
+    // Full revisions supersede the older three scenes and single reflection.
+    if (Object.hasOwn(ENTRY_OVERRIDES_JA_BATCH_09, slug)) {
+      return { ...entry, name: article.name, icon: article.icon, aliases: aliasesJa };
+    }
     return {
       ...entry,
       name: article.name,
       title: article.name,
       icon: article.icon,
       shortMeaning: article.summary,
-      aliases: [...new Set([...(japaneseAliases[slug] ?? []), ...aliases])],
+      aliases: aliasesJa,
       sections: {
         ...sections,
         commonScenarios: article.scenes.map(({ title, text }) => ({ title, meaning: text })),

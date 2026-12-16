@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { ENTRY_OVERRIDES_FR_BATCH_02 } from "./i18n/entry-overrides/fr-batch-02";
@@ -44,5 +45,20 @@ test("the shared mobile catalogs include the full text of all 40 new translation
       assert.ok(mobile.has(slug), `${locale}/${slug} missing from mobile catalog`);
       assert.deepEqual(mobile.get(slug)?.sections, web.get(slug)?.sections, `${locale}/${slug}`);
     }
+  }
+});
+
+test("expanded Japanese articles retain the full web readings on mobile", () => {
+  const mobile = new Map(buildAndroidDictionary("ja").entries.map(e => [e.slug, e]));
+  const web = new Map(getLocalizedEntries("ja").map(e => [e.slug, e]));
+  for (const slug of Object.keys(ENTRY_OVERRIDES_JA_BATCH_09)) {
+    const e = mobile.get(slug);
+    const source = web.get(slug);
+    assert.ok(e && source, slug);
+    assert.equal(e.title, source.title, slug);
+    assert.equal(e.shortMeaning, source.shortMeaning, slug);
+    assert.deepEqual(e.sections, source.sections, slug);
+    assert.equal(e.sections.commonScenarios.length, 4, slug);
+    assert.equal(e.sections.faq.length, 3, slug);
   }
 });
