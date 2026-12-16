@@ -1,3 +1,4 @@
+import { RU_READINGS_04 } from "./ru-readings-04";
 import { RU_READINGS_03 } from "./ru-readings-03";
 import { RU_READINGS_02 } from "./ru-readings-02";
 import { RU_READINGS_01 } from "./ru-readings-01";
@@ -885,4 +886,5 @@ export const ENTRY_OVERRIDES_RU: Record<string, EntryL10nOverride> = {
   ...RU_READINGS_01,
   ...RU_READINGS_02,
   ...RU_READINGS_03,
+  ...RU_READINGS_04,
 };
