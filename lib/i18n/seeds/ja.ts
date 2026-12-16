@@ -51,7 +51,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "white-snake": {
     "name": "白い蛇",
-    "title": "白い蛇の夢",
+    "title": "白蛇の夢の意味",
     "focus": "白蛇を縁起のよい存在とみる日本の言い伝えがあります",
     "aliases": [
       "白い蛇の夢"
@@ -72,7 +72,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-snake": {
     "name": "死んだ蛇",
-    "title": "死んだ蛇の夢",
+    "title": "死んだヘビの夢の意味",
     "focus": "蛇が死んでいると分かった瞬間、安心することもあれば、ひどく寂しくなることもあります",
     "aliases": [
       "死んだ蛇の夢"
@@ -98,7 +98,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "teeth": {
     "name": "歯",
-    "title": "歯の夢",
+    "title": "歯の夢の意味",
     "summary": "歯の夢では、見た目が変わること、うまく話せないこと、食べにくいことなど、気になる点が人によって違います",
     "aliases": [
       "歯の夢"
@@ -131,12 +131,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "rotten-teeth": {
     "name": "歯が傷んでいる夢",
-    "title": "歯が傷んでいる夢",
+    "title": "歯が虫歯でぼろぼろになる夢の意味",
     "focus": "鏡を見て歯の変色に気づいたり、舌で歯に触れて欠けたところを見つけたりする夢です"
   },
   "losing-teeth": {
     "name": "歯を失う夢",
-    "title": "歯を失う夢",
+    "title": "歯が抜ける夢の意味",
     "focus": "いつもは意識しない歯が、話したり食べたりしているときに抜け落ちる夢です"
   },
   "water": {
@@ -151,7 +151,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "flood": {
     "name": "洪水",
-    "title": "洪水の夢",
+    "title": "洪水の夢の意味",
     "focus": "細い道に水が広がり、気づくと帰り道まで見えなくなる",
     "aliases": [
       "洪水の夢",
@@ -161,7 +161,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "ocean": {
     "name": "海",
-    "title": "海の夢",
+    "title": "海の夢の意味",
     "focus": "海の夢では、目の前の波と、その先に広がる大きさが同時に印象に残ります",
     "aliases": [
       "海の夢",
@@ -205,7 +205,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "rain": {
     "name": "雨",
-    "title": "雨の夢",
+    "title": "雨の夢の意味",
     "focus": "雨音を聞いてほっとする夢も、傘がなくて途方に暮れる夢もあります",
     "aliases": [
       "雨の夢",
@@ -215,7 +215,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "waterfall": {
     "name": "滝が出てくる夢",
-    "title": "滝が出てくる夢",
+    "title": "滝の夢の意味",
     "focus": "滝の夢では、水の量や高さだけでなく、近づく前から音が聞こえていたかが印象に残ります"
   },
   "death": {
@@ -279,7 +279,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-relative": {
     "name": "亡くなった親族",
-    "title": "亡くなった親族の夢",
+    "title": "亡くなった親戚の夢の意味",
     "focus": "亡くなった家族や親族が夢に現れると、特別な言葉がなくても声やしぐさが懐かしく感じられることがあります",
     "aliases": [
       "亡くなった親族の夢"
@@ -319,7 +319,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "newborn-baby": {
     "name": "生まれたばかりの赤ちゃん",
-    "title": "生まれたばかりの赤ちゃんの夢",
+    "title": "新生児の夢の意味",
     "focus": "生まれたばかりの赤ちゃんを前にすると、喜びと一緒に、何をすればよいのか分からない戸惑いが生まれることがあります",
     "aliases": [
       "生まれたばかりの赤ちゃんの夢"
@@ -359,7 +359,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "lost-baby": {
     "name": "赤ちゃんを見失う夢",
-    "title": "赤ちゃんを見失う夢",
+    "title": "赤ちゃんを見失う夢の意味",
     "focus": "抱いていたはずの赤ちゃんが見当たらないと、夢だと分かってからも焦りが残ることがあります"
   },
   "pregnancy": {
@@ -450,7 +450,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "black-dog": {
     "name": "黒い犬",
-    "title": "黒い犬の夢",
+    "title": "黒い犬の夢の意味",
     "focus": "暗がりの黒い犬は、表情がよく見えず身構える相手にも、黙って付き添ってくれる相手にもなります",
     "aliases": [
       "黒い犬の夢"
@@ -458,7 +458,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "white-dog": {
     "name": "白い犬",
-    "title": "白い犬の夢",
+    "title": "白い犬の夢の意味",
     "focus": "白い犬を見て清潔さや穏やかさを思い浮かべても、夢の犬の性格は色だけでは分かりません",
     "aliases": [
       "白い犬の夢"
@@ -518,12 +518,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "cat-attack": {
     "name": "猫に襲われる夢",
-    "title": "猫に襲われる夢",
+    "title": "猫に襲われる夢の意味",
     "focus": "さっきまで静かだった猫が急に飛びかかると、理由が分からないことも怖さになります"
   },
   "kittens": {
     "name": "子猫",
-    "title": "子猫の夢",
+    "title": "子猫の夢の意味",
     "focus": "小さな子猫は、守ってあげたくなる一方で、思いがけないところへ入り込むこともあります",
     "aliases": [
       "子猫の夢"
@@ -531,7 +531,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-cat": {
     "name": "猫が死ぬ夢",
-    "title": "猫が死ぬ夢",
+    "title": "亡くなった猫の夢の意味",
     "focus": "猫を亡くす夢では、別れの場面より、いつもの窓辺に猫がいないことのほうが胸に残ることがあります"
   },
   "flying": {
@@ -585,7 +585,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "falling-into-water": {
     "name": "水に落ちる夢",
-    "title": "水に落ちる夢",
+    "title": "水に落ちる夢の意味",
     "focus": "足場を失って水に落ちる夢では、落ちている間より、急に冷たさや浮力に包まれた瞬間を覚えている場合があります"
   },
   "falling-and-waking-up": {
@@ -595,7 +595,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "fear-of-heights": {
     "name": "高いところが怖い夢",
-    "title": "高いところが怖い夢",
+    "title": "高い所が怖い夢の意味",
     "focus": "落ちていないのに、高い場所に立っているだけで足がすくむ夢です"
   },
   "being-chased": {
@@ -609,7 +609,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "chased-by-man": {
     "name": "男性に追いかけられる夢",
-    "title": "男性に追いかけられる夢",
+    "title": "男性に追いかけられる夢の意味",
     "focus": "男性に追われる夢では、顔や姿より、強い口調や足音で追いつめられた感じが残ることがあります"
   },
   "chased-by-animal": {
@@ -640,7 +640,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "old-house": {
     "name": "古い家が出てくる夢",
-    "title": "古い家が出てくる夢",
+    "title": "古い家の夢の意味",
     "focus": "古い家を訪ねる夢では、戸の音や歩くときの床のきしみで、入る前に気持ちが動くことがあります"
   },
   "new-house": {
@@ -650,7 +650,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "burning-house": {
     "name": "家が火事になる夢",
-    "title": "家が火事になる夢",
+    "title": "家が燃える夢の意味",
     "focus": "住み慣れた家から火が出ると、夢でも、安心して帰れる場所がなくなるような心細さが残ります"
   },
   "empty-house": {
@@ -665,7 +665,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "haunted-house": {
     "name": "幽霊が出る家",
-    "title": "幽霊が出る家の夢",
+    "title": "幽霊屋敷の夢の意味",
     "focus": "誰もいない部屋から足音がしたり、家の中に自分以外の気配を感じたりする夢です",
     "aliases": [
       "幽霊が出る家の夢"
@@ -673,7 +673,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "attic": {
     "name": "屋根裏部屋に上がる夢",
-    "title": "屋根裏部屋に上がる夢",
+    "title": "屋根裏部屋の夢の意味",
     "focus": "屋根裏部屋には、捨てなかったけれど毎日は使わない物が置かれます"
   },
   "basement": {
@@ -701,7 +701,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "unused-room": {
     "name": "家の中に知らない部屋を見つける夢",
-    "title": "家の中に知らない部屋を見つける夢",
+    "title": "使っていない部屋の夢の意味",
     "focus": "間取りをよく知っているはずの家に、使ったことのない部屋がある"
   },
   "bedroom": {
@@ -721,12 +721,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "finding-money": {
     "name": "お金を拾う夢",
-    "title": "お金を拾う夢",
+    "title": "お金を見つける夢の意味",
     "focus": "道で硬貨を拾う夢も、忘れていた上着のポケットからお札が見つかる夢もあります"
   },
   "losing-money": {
     "name": "お金をなくす夢",
-    "title": "お金をなくす夢",
+    "title": "お金をなくす夢の意味",
     "focus": "財布やポケットからお金がなくなっていると、夢の中でも、まず何ができなくなるかが気になります"
   },
   "coins": {
@@ -749,7 +749,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "stealing-money": {
     "name": "お金を盗む夢",
-    "title": "お金を盗む夢",
+    "title": "お金を盗む夢の意味",
     "focus": "夢でお金を盗んだとしても、実際にそうしたいという意味にはなりません"
   },
   "spider": {
@@ -788,12 +788,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "killing-spider": {
     "name": "クモを殺す夢",
-    "title": "クモを殺す夢",
+    "title": "クモを殺す夢の意味",
     "focus": "目に入ったクモをとっさに殺し、安心したり、あとでやりすぎたと思ったりする夢です"
   },
   "spider-web": {
     "name": "クモの巣",
-    "title": "クモの巣の夢",
+    "title": "クモの巣の夢の意味",
     "focus": "光が当たって初めてクモの巣が見えると、そこにあったことに気づかなかったのが不思議に感じられます",
     "aliases": [
       "クモの巣の夢"
@@ -826,7 +826,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "losing-car": {
     "name": "停めた車が見つからない夢",
-    "title": "停めた車が見つからない夢",
+    "title": "駐車した車が見つからない夢の意味",
     "focus": "買い物を終えて駐車場に戻ったのに、車を停めた場所が分からない"
   },
   "stolen-car": {
@@ -910,12 +910,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "getting-lost-in-school": {
     "name": "学校の中で迷う夢",
-    "title": "学校の中で迷う夢",
+    "title": "学校で迷う夢の意味",
     "focus": "階段を上がっても知っている教室に着かず、同じような廊下が続く夢です"
   },
   "childhood-school": {
     "name": "子どもの頃に通った学校",
-    "title": "子どもの頃に通った学校の夢",
+    "title": "小学校の夢の意味",
     "focus": "昇降口のにおいや廊下の足音だけで、昔の学校だと分かることがあります",
     "aliases": [
       "子どもの頃に通った学校の夢"
@@ -948,7 +948,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hospital-bed": {
     "name": "病院のベッドに横になる夢",
-    "title": "病院のベッドに横になる夢",
+    "title": "病院のベッドにいる夢の意味",
     "focus": "横になったまま窓や天井を見ていると、一日がふだんより長く感じられることがあります"
   },
   "visiting-someone-in-hospital": {
@@ -966,7 +966,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hospital-emergency": {
     "name": "救急外来",
-    "title": "救急外来の夢",
+    "title": "救急外来の夢の意味",
     "focus": "救急外来の夢では、事情を落ち着いて話す前に、今すぐ誰かに来てほしいと感じることがあります",
     "aliases": [
       "救急外来の夢"
@@ -984,12 +984,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hospital-room": {
     "name": "病室が出てくる夢",
-    "title": "病室が出てくる夢",
+    "title": "病室の夢の意味",
     "focus": "病室の夢では、何をするかよりも、待っているあいだの小さな音や、カーテンの内側で交わす言葉が心に残ることがあります"
   },
   "church": {
     "name": "教会",
-    "title": "教会の夢",
+    "title": "教会の夢の意味",
     "summary": "教会の夢には、祈る静けさや、人と集まる安心がある一方で、居方が分からず緊張する場面もあります",
     "aliases": [
       "教会の夢"
@@ -1020,7 +1020,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "church-bells": {
     "name": "教会の鐘が聞こえる夢",
-    "title": "教会の鐘が聞こえる夢",
+    "title": "教会の鐘が鳴る夢の意味",
     "focus": "遠くから鐘が鳴ると、手を止めて耳を澄ませたり、何かの時刻が来たと思ったりします"
   },
   "burning-church": {
@@ -1035,7 +1035,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "abandoned-church": {
     "name": "使われなくなった教会",
-    "title": "使われなくなった教会の夢",
+    "title": "使われなくなった教会の夢の意味",
     "focus": "椅子が残っていても人が来ず、誰の声も聞こえない教会に入る夢です",
     "aliases": [
       "使われなくなった教会の夢"
@@ -1048,7 +1048,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "walking-through-cemetery": {
     "name": "墓地を歩く夢",
-    "title": "墓地を歩く夢",
+    "title": "墓地を歩く夢の意味",
     "focus": "墓地の小道を歩きながら、知らない名前に目を留めたり、昔のことをふと思い出したりする夢です"
   },
   "graveyard": {
@@ -1066,12 +1066,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "open-grave": {
     "name": "墓穴が開いている夢",
-    "title": "墓穴が開いている夢",
+    "title": "墓穴が開いている夢の意味",
     "focus": "地面に掘られた墓穴や、開いたままの墓が目に入り、何かが決まってしまいそうに感じる夢です"
   },
   "old-cemetery": {
     "name": "古い墓地",
-    "title": "古い墓地の夢",
+    "title": "古い墓地を歩く夢の意味",
     "focus": "苔のついた石や、長い間立っていたと思われる木が出てくる夢です",
     "aliases": [
       "古い墓地の夢"
@@ -1079,7 +1079,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "cemetery-at-night": {
     "name": "夜の墓地",
-    "title": "夜の墓地の夢",
+    "title": "夜の墓地の夢の意味",
     "focus": "昼なら分かりそうな道や墓石が見えにくくなり、小さな音にも耳を澄ませる夢です",
     "aliases": [
       "夜の墓地の夢"
@@ -1097,7 +1097,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hotel": {
     "name": "ホテル",
-    "title": "ホテルの夢",
+    "title": "ホテルの夢の意味",
     "summary": "夢に出てきたホテルで、最初に目に入ったのはどこでしたか",
     "aliases": [
       "ホテルの夢"
@@ -1105,12 +1105,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "staying-in-hotel": {
     "name": "ホテルに泊まる夢",
-    "title": "ホテルに泊まる夢",
+    "title": "ホテルで暮らす夢の意味",
     "focus": "荷物を置いて一息つけても、翌日には部屋を出ることが決まっている"
   },
   "luxury-hotel": {
     "name": "高級ホテルに泊まる夢",
-    "title": "高級ホテルに泊まる夢",
+    "title": "高級ホテルの夢の意味",
     "focus": "上等な寝具や丁寧な応対がうれしい夢もあれば、場違いな気がして落ち着かない夢もあります"
   },
   "dirty-hotel-room": {
@@ -1120,7 +1120,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "getting-lost-in-hotel": {
     "name": "ホテルの中で迷う夢",
-    "title": "ホテルの中で迷う夢",
+    "title": "ホテルで迷う夢の意味",
     "focus": "部屋番号は覚えているのに、似た廊下ばかりで自分の部屋に戻れない"
   },
   "hotel-elevator": {
@@ -1138,12 +1138,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hotel-check-in": {
     "name": "ホテルにチェックインする夢",
-    "title": "ホテルにチェックインする夢",
+    "title": "ホテルでチェックインする夢の意味",
     "focus": "フロントで名前を告げ、鍵を受け取るまでの場面が印象に残る夢です"
   },
   "strange-hotel-room": {
     "name": "見慣れないホテルの部屋",
-    "title": "見慣れないホテルの部屋の夢",
+    "title": "見知らぬホテルの部屋の夢の意味",
     "focus": "ホテルの部屋に入った瞬間、物の置き方や窓の位置がどこかおかしいと感じる夢です",
     "aliases": [
       "見慣れないホテルの部屋の夢"
@@ -1202,7 +1202,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "prison": {
     "name": "刑務所",
-    "title": "刑務所の夢",
+    "title": "刑務所の夢の意味",
     "summary": "刑務所の夢では、扉が閉まっていることと、自分で行き先を決められないことが強く印象に残ります",
     "aliases": [
       "刑務所の夢"
@@ -1220,37 +1220,37 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "visiting-someone-in-prison": {
     "name": "刑務所にいる人に面会する夢",
-    "title": "刑務所にいる人に面会する夢",
+    "title": "刑務所に面会に行く夢の意味",
     "focus": "面会の時間だけ相手と話せても、その人がいる場所を自分では変えられない夢です"
   },
   "prison-cell": {
     "name": "牢の中にいる夢",
-    "title": "牢の中にいる夢",
+    "title": "刑務所の独房や雑居房の夢の意味",
     "focus": "狭い部屋に入れられ、壁や扉ばかりを意識していた夢です"
   },
   "being-wrongly-imprisoned": {
     "name": "無実なのに刑務所に入れられる夢",
-    "title": "無実なのに刑務所に入れられる夢",
+    "title": "無実の罪で刑務所に入る夢の意味",
     "focus": "身に覚えがないと伝えても、話を聞いてもらえないまま閉じ込められる夢です"
   },
   "prison-guards": {
     "name": "刑務官が出てくる夢",
-    "title": "刑務官が出てくる夢",
+    "title": "刑務官の夢の意味",
     "focus": "刑務官の視線や、何をしてよいか指示される声が印象に残る夢です"
   },
   "breaking-out-of-prison": {
     "name": "脱獄を決行する夢",
-    "title": "脱獄を決行する夢",
+    "title": "仲間と脱獄する夢の意味",
     "focus": "閉じ込められた場所で待つのをやめ、自分から出ていこうと決める夢です"
   },
   "locked-in-prison": {
     "name": "刑務所から出られない夢",
-    "title": "刑務所から出られない夢",
+    "title": "刑務所に閉じ込められる夢の意味",
     "focus": "刑務所の扉が閉まり、時間がたっても出られる見通しがない夢です"
   },
   "castle": {
     "name": "お城が出てくる夢",
-    "title": "お城が出てくる夢",
+    "title": "城の夢の意味",
     "summary": "立派なお城を見上げて胸が躍る夢と、厚い壁に囲まれて息苦しい夢では、同じ城の印象がまるで違います"
   },
   "old-castle": {
@@ -1263,7 +1263,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "haunted-castle": {
     "name": "幽霊が出る城",
-    "title": "幽霊が出る城の夢",
+    "title": "幽霊が出る城の夢の意味",
     "focus": "立派な城なのに、誰もいない廊下で足音がしたり、灯りの消えた部屋に人の気配が残ったりする夢です",
     "aliases": [
       "幽霊が出る城の夢"
@@ -1276,7 +1276,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "castle-ruins": {
     "name": "城跡",
-    "title": "城跡の夢",
+    "title": "城跡の夢の意味",
     "focus": "かつては建物があったところに、石垣や崩れた門だけが残っている夢です",
     "aliases": [
       "城跡の夢"
@@ -1284,7 +1284,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "castle-on-a-hill": {
     "name": "丘の上に城がある夢",
-    "title": "丘の上に城がある夢",
+    "title": "丘の上に城が見える夢の意味",
     "focus": "丘の上の城がよく見えるのに、そこまでの距離がなかなか縮まらない夢です"
   },
   "entering-a-castle": {
@@ -1294,12 +1294,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "being-trapped-in-castle": {
     "name": "城に閉じ込められる夢",
-    "title": "城に閉じ込められる夢",
+    "title": "城に閉じ込められる夢の意味",
     "focus": "立派で守りの固い城なのに、自分が外へ出たいときには門が開かない夢です"
   },
   "royal-castle": {
     "name": "王や王妃が暮らす城",
-    "title": "王や王妃が暮らす城の夢",
+    "title": "王族の城の夢の意味",
     "focus": "王や王妃の暮らす城で、人が決まった順に挨拶をしたり、席に案内されたりする夢です",
     "aliases": [
       "王や王妃が暮らす城の夢"
@@ -1320,7 +1320,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "empty-beach": {
     "name": "誰もいない浜辺",
-    "title": "誰もいない浜辺の夢",
+    "title": "誰もいない浜辺の夢の意味",
     "focus": "広い浜辺に人影がなく、聞こえるのは波の音だけ",
     "aliases": [
       "誰もいない浜辺の夢"
@@ -1328,7 +1328,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "beach-waves": {
     "name": "浜辺に打ち寄せる波",
-    "title": "浜辺に打ち寄せる波の夢",
+    "title": "浜辺に波が寄せる夢の意味",
     "focus": "一つの波が引いても、間を置いてまた次の波が来る",
     "aliases": [
       "浜辺に打ち寄せる波の夢"
@@ -1336,17 +1336,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "stormy-beach": {
     "name": "嵐の浜辺にいる夢",
-    "title": "嵐の浜辺にいる夢",
+    "title": "嵐の浜辺の夢の意味",
     "focus": "のんびりするつもりの浜辺で、風が強まり、海の色まで変わっていく夢です"
   },
   "sunny-beach": {
     "name": "晴れた浜辺で過ごす夢",
-    "title": "晴れた浜辺で過ごす夢",
+    "title": "晴れた海辺の夢の意味",
     "focus": "晴れた浜辺で、何も急がずに過ごす夢です"
   },
   "beach-at-night": {
     "name": "夜の浜辺",
-    "title": "夜の浜辺の夢",
+    "title": "夜の浜辺の夢の意味",
     "focus": "夜の浜辺では海の遠くまでは見えなくても、波が来るたびに音が近づきます",
     "aliases": [
       "夜の浜辺の夢"
@@ -1359,12 +1359,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "lost-on-beach": {
     "name": "浜辺で道に迷う夢",
-    "title": "浜辺で道に迷う夢",
+    "title": "海水浴場で迷う夢の意味",
     "focus": "見晴らしのよい浜辺なのに、歩いても戻り道が分からない"
   },
   "forest": {
     "name": "森",
-    "title": "森の夢",
+    "title": "森の夢の意味",
     "summary": "森に入ると、道を一つ曲がるだけで、それまで見えていた目印が消えます",
     "aliases": [
       "森の夢"
@@ -1377,12 +1377,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "walking-in-forest": {
     "name": "森を歩く夢",
-    "title": "森を歩く夢",
+    "title": "森を歩く夢の意味",
     "focus": "森の小道を歩く夢では、たどり着いた場所より、歩くうちに景色や気分がどう変わったかが心に残ることがあります"
   },
   "getting-lost-in-forest": {
     "name": "森で道に迷う夢",
-    "title": "森で道に迷う夢",
+    "title": "森で道に迷う夢の意味",
     "focus": "見覚えのある木を目印にしたつもりなのに、どの道を来たのか分からない"
   },
   "burning-forest": {
@@ -1433,7 +1433,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-fish": {
     "name": "死んだ魚",
-    "title": "死んだ魚の夢",
+    "title": "死んだ魚の夢の意味",
     "focus": "さっきまで動いていると思っていた魚が、もう泳がないと気づく夢です",
     "aliases": [
       "死んだ魚の夢"
@@ -1446,7 +1446,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "swimming-fish": {
     "name": "魚が泳ぐ夢",
-    "title": "魚が泳ぐ夢",
+    "title": "魚が泳ぐ夢の意味",
     "focus": "魚が水の中を滑らかに泳ぎ、ときどき向きを変える夢です"
   },
   "fish-jumping": {
@@ -1469,7 +1469,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "fish-tank": {
     "name": "水槽",
-    "title": "水槽の夢",
+    "title": "水槽の夢の意味",
     "focus": "水槽には、魚を安全に眺められる心地よさと、ガラスの向こうへは行けない隔たりがあります",
     "aliases": [
       "水槽の夢"
@@ -1477,7 +1477,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "bird": {
     "name": "鳥",
-    "title": "鳥の夢",
+    "title": "鳥の夢の意味",
     "summary": "鳥の姿よりも、鳴き声や飛び去った方向が心に残る夢があります",
     "aliases": [
       "鳥の夢",
@@ -1487,7 +1487,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "flying-bird": {
     "name": "空を飛ぶ鳥",
-    "title": "空を飛ぶ鳥の夢",
+    "title": "鳥が飛んでいく夢の意味",
     "focus": "飛び立った鳥を目で追うと、地上にいたときには見えなかった行き先が開けたように感じられます",
     "aliases": [
       "空を飛ぶ鳥の夢"
@@ -1495,7 +1495,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "black-bird": {
     "name": "黒い鳥",
-    "title": "黒い鳥の夢",
+    "title": "黒い鳥の夢の意味",
     "focus": "黒い鳥が窓の外に止まったり、暗くなる空を横切ったりする夢です",
     "aliases": [
       "黒い鳥の夢"
@@ -1511,7 +1511,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "bird-attack": {
     "name": "鳥に襲われる夢",
-    "title": "鳥に襲われる夢",
+    "title": "鳥に襲われる夢の意味",
     "focus": "鳥が頭の近くまで急に飛んできて、顔をかばいたくなる夢です"
   },
   "dead-bird": {
@@ -1545,7 +1545,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "horse": {
     "name": "馬",
-    "title": "馬の夢",
+    "title": "馬の夢の意味",
     "summary": "馬に乗る夢では、自分の足だけでは出せない速さで進めます",
     "aliases": [
       "馬の夢",
@@ -1563,7 +1563,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "black-horse": {
     "name": "黒い馬",
-    "title": "黒い馬の夢",
+    "title": "黒い馬の夢の意味",
     "focus": "暗がりの中では輪郭しか見えなかった馬が、近づいて初めて黒い毛並みを見せる",
     "aliases": [
       "黒い馬の夢"
@@ -1584,7 +1584,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "injured-horse": {
     "name": "けがをした馬",
-    "title": "けがをした馬の夢",
+    "title": "けがをした馬の夢の意味",
     "focus": "いつもなら力強く走る馬が足をかばい、前へ出られずにいる夢です",
     "aliases": [
       "けがをした馬の夢"
@@ -1603,7 +1603,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "horse-race": {
     "name": "競馬",
-    "title": "競馬の夢",
+    "title": "競馬の夢の意味",
     "focus": "出走を待つ時間、並んで走る馬、ゴール前で変わる順位",
     "aliases": [
       "競馬の夢"
@@ -1611,7 +1611,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "horse-chasing-you": {
     "name": "馬に追いかけられる夢",
-    "title": "馬に追いかけられる夢",
+    "title": "馬に追いかけられる夢の意味",
     "focus": "後ろから大きなひづめの音が迫り、自分の足では振り切れそうにない夢です"
   },
   "wolf": {
@@ -1646,7 +1646,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "pack-of-wolves": {
     "name": "オオカミの群れ",
-    "title": "オオカミの群れの夢",
+    "title": "オオカミの群れの夢の意味",
     "focus": "一頭が止まると別の一頭も足を止める",
     "aliases": [
       "オオカミの群れの夢"
@@ -1662,7 +1662,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-wolf": {
     "name": "死んだオオカミ",
-    "title": "死んだオオカミの夢",
+    "title": "死んだオオカミの夢の意味",
     "focus": "倒れたオオカミのそばに何頭もの足跡が続いている",
     "aliases": [
       "死んだオオカミの夢"
@@ -1670,17 +1670,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "howling-wolf": {
     "name": "オオカミの遠ぼえを聞く夢",
-    "title": "オオカミの遠ぼえを聞く夢",
+    "title": "オオカミの遠吠えを聞く夢の意味",
     "focus": "姿が見えないのに、遠くからオオカミの声だけが届く夢です"
   },
   "wolf-chasing-you": {
     "name": "オオカミに追われる夢",
-    "title": "オオカミに追われる夢",
+    "title": "オオカミに追われる夢の意味",
     "focus": "角を曲がって見えなくなっても、また後ろにオオカミの足音がする夢です"
   },
   "bear": {
     "name": "クマ",
-    "title": "クマの夢",
+    "title": "熊の夢の意味",
     "summary": "クマに出会う夢では、大きな相手がその場にいるだけで、自分の動きを変えることがあります",
     "aliases": [
       "クマの夢",
@@ -1697,7 +1697,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "brown-bear": {
     "name": "茶色いクマ",
-    "title": "茶色いクマの夢",
+    "title": "ヒグマの夢の意味",
     "focus": "土や木の色に溶け込むような茶色いクマが、落ち着いて歩く夢です",
     "aliases": [
       "茶色いクマの夢"
@@ -1710,7 +1710,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "friendly-bear": {
     "name": "人懐こいクマ",
-    "title": "人懐こいクマの夢",
+    "title": "人なつこいクマの夢の意味",
     "focus": "大きくて身構えそうなクマが、そっと座ったり、こちらの近くで眠ったりする夢です",
     "aliases": [
       "人懐こいクマの夢"
@@ -1726,7 +1726,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-bear": {
     "name": "死んだクマ",
-    "title": "死んだクマの夢",
+    "title": "死んだ熊の夢の意味",
     "focus": "大きなクマが動かなくなっている夢では、その場の静けさがかえって心に残ることがあります",
     "aliases": [
       "死んだクマの夢"
@@ -1734,7 +1734,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "giant-bear": {
     "name": "巨大なクマ",
-    "title": "巨大なクマの夢",
+    "title": "巨大なクマの夢の意味",
     "focus": "家の屋根を越えるほどのクマが現れて、いつもの場所が急に小さく見える夢です",
     "aliases": [
       "巨大なクマの夢"
@@ -1742,7 +1742,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "running-from-bear": {
     "name": "クマから逃げる夢",
-    "title": "クマから逃げる夢",
+    "title": "クマから逃げる夢の意味",
     "focus": "クマから逃げる夢では、走る速さより、次に曲がる場所や身を隠せる先が気になることがあります"
   },
   "lion": {
@@ -1773,12 +1773,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "lion-chasing-you": {
     "name": "ライオンに追われる夢",
-    "title": "ライオンに追われる夢",
+    "title": "ライオンに追いかけられる夢の意味",
     "focus": "背後にライオンの気配がして、いつ振り返れるかも分からず走る夢です"
   },
   "dead-lion": {
     "name": "死んだライオン",
-    "title": "死んだライオンの夢",
+    "title": "死んだライオンの夢の意味",
     "focus": "いつもなら強さを感じるライオンが動かなくなり、周りが急に静かになる夢です",
     "aliases": [
       "死んだライオンの夢"
@@ -1791,7 +1791,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "lion-cub": {
     "name": "ライオンの子",
-    "title": "ライオンの子の夢",
+    "title": "ライオンの赤ちゃんの夢の意味",
     "focus": "まだ小さなライオンが、慣れない足取りで前へ出たり、精いっぱいほえたりする夢です",
     "aliases": [
       "ライオンの子の夢"
@@ -1799,7 +1799,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "black-lion": {
     "name": "黒いライオン",
-    "title": "黒いライオンの夢",
+    "title": "黒いライオンの夢の意味",
     "focus": "黒い毛並みのライオンが暗い場所に立ち、何も言わなくても場の空気が変わる夢です",
     "aliases": [
       "黒いライオンの夢"
@@ -1818,7 +1818,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "tiger": {
     "name": "トラ",
-    "title": "トラの夢",
+    "title": "トラが出てくる夢の意味",
     "summary": "トラは、大声を出さなくても一歩近づくだけで強い存在感があります",
     "aliases": [
       "トラの夢",
@@ -1827,7 +1827,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "tiger-attack": {
     "name": "トラに襲われる夢",
-    "title": "トラに襲われる夢",
+    "title": "トラに襲われる夢の意味",
     "focus": "じっとしていたトラが一気に飛びかかり、考える前に体がこわばる夢です"
   },
   "white-tiger": {
@@ -1878,7 +1878,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "baby-tiger": {
     "name": "トラの子",
-    "title": "トラの子の夢",
+    "title": "トラの赤ちゃんの夢の意味",
     "focus": "遊びたがるトラの子を見て、まだ小さいのに動きが力強いと驚く夢です",
     "aliases": [
       "トラの子の夢"
@@ -1906,7 +1906,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "shark-attack": {
     "name": "サメに襲われる夢",
-    "title": "サメに襲われる夢",
+    "title": "サメに襲われる夢の意味",
     "focus": "静かだった水が急に騒がしくなり、近くにいたサメに初めて気づく夢です"
   },
   "dead-shark": {
@@ -1930,12 +1930,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "swimming-with-sharks": {
     "name": "サメと一緒に泳ぐ夢",
-    "title": "サメと一緒に泳ぐ夢",
+    "title": "サメと泳ぐ夢の意味",
     "focus": "サメが近くにいると知りながら、同じ水の中で泳ぐ夢です"
   },
   "black-shark": {
     "name": "黒いサメ",
-    "title": "黒いサメの夢",
+    "title": "黒いサメの夢の意味",
     "focus": "暗い水の中を黒いサメが通り、輪郭や進む向きをはっきりつかめない夢です",
     "aliases": [
       "黒いサメの夢"
@@ -1943,7 +1943,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "shark-chasing-you": {
     "name": "サメに追いかけられる夢",
-    "title": "サメに追いかけられる夢",
+    "title": "サメに追われる夢の意味",
     "focus": "水の中で向きを変えても、サメが同じようについてくる夢です"
   },
   "shark-in-clear-water": {
@@ -1953,7 +1953,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "shark-bite": {
     "name": "サメにかまれる夢",
-    "title": "サメにかまれる夢",
+    "title": "サメに噛まれる夢の意味",
     "focus": "サメにかまれた瞬間の痛みや、あとになって跡を見たときの驚きが残る夢です"
   },
   "owl": {
@@ -2004,7 +2004,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "flying-owl": {
     "name": "空を飛ぶフクロウ",
-    "title": "空を飛ぶフクロウの夢",
+    "title": "フクロウが飛ぶ夢の意味",
     "focus": "静かに止まっていたフクロウが羽を広げ、ほとんど音を立てずに飛ぶ夢です",
     "aliases": [
       "空を飛ぶフクロウの夢"
@@ -2039,7 +2039,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "butterfly": {
     "name": "チョウ",
-    "title": "チョウの夢",
+    "title": "蝶の夢の意味",
     "summary": "チョウの夢では、羽の色よりも、風に揺れながらひらりと向きを変える動きが心に残ることがあります",
     "aliases": [
       "チョウの夢",
@@ -2385,7 +2385,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "storm": {
     "name": "嵐",
-    "title": "嵐の夢",
+    "title": "嵐の夢の意味",
     "summary": "窓が鳴るほど風が強い夜、外へ出るか、通り過ぎるのを待つか",
     "aliases": [
       "嵐の夢",
@@ -2396,7 +2396,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "thunder-and-lightning": {
     "name": "雷鳴と稲妻",
-    "title": "雷鳴と稲妻の夢",
+    "title": "雷鳴と稲妻の夢の意味",
     "focus": "一瞬の光で景色がよく見えたあと、遅れて大きな音が響く",
     "aliases": [
       "雷鳴と稲妻の夢"
@@ -2414,17 +2414,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "sheltering-from-storm": {
     "name": "嵐を避けて建物に入る夢",
-    "title": "嵐を避けて建物に入る夢",
+    "title": "嵐を避けて雨宿りする夢の意味",
     "focus": "外の雨風は続いているけれど、建物の中ならひとまず休める"
   },
   "storm-passing": {
     "name": "嵐が通り過ぎる夢",
-    "title": "嵐が通り過ぎる夢",
+    "title": "嵐が過ぎ去る夢の意味",
     "focus": "雨音が弱まり、さっきまでと違う静けさに気づく夢です"
   },
   "storm-at-sea": {
     "name": "荒れる海と嵐",
-    "title": "荒れる海と嵐の夢",
+    "title": "海で嵐に遭う夢の意味",
     "focus": "水平線が雨でかすみ、波がどこまで続くか分からない",
     "aliases": [
       "荒れる海と嵐の夢"
@@ -2508,7 +2508,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hair": {
     "name": "髪の毛が印象に残る夢",
-    "title": "髪の毛が印象に残る夢",
+    "title": "髪の毛が印象に残る夢の意味",
     "summary": "髪の夢では、鏡で見た姿と、その姿を自分で選べたかが大切です",
     "aliases": [
       "かみ",
@@ -2977,7 +2977,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "mother-dying": {
     "name": "母親が亡くなる夢",
-    "title": "母親が亡くなる夢",
+    "title": "母が亡くなりそうな夢の意味",
     "focus": "母親が亡くなる夢を見ても、実際の死を知らせているわけではありません"
   },
   "deceased-mother": {
@@ -3002,7 +3002,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "angry-mother": {
     "name": "母親が怒っている夢",
-    "title": "母親が怒っている夢",
+    "title": "母親が怒る夢の意味",
     "focus": "夢の中で母親が怒っていると、何をしたか分からないうちから謝りたくなることがあります"
   },
   "father": {
@@ -3017,7 +3017,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "father-dying": {
     "name": "父親が亡くなる夢",
-    "title": "父親が亡くなる夢",
+    "title": "父親が亡くなる夢の意味",
     "focus": "父親が亡くなる夢は、現実に何か起きるという予告ではありません"
   },
   "deceased-father": {
@@ -3037,12 +3037,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "absent-father": {
     "name": "父親がいない夢",
-    "title": "父親がいない夢",
+    "title": "父が来ない夢の意味",
     "focus": "頼りたいときに父親がいない夢"
   },
   "angry-father": {
     "name": "父親が怒っている夢",
-    "title": "父親が怒っている夢",
+    "title": "父親が怒る夢の意味",
     "focus": "父親が怒っている夢では、話の中身よりも、声を聞いてとっさに背筋を伸ばしたことが心に残る場合があります"
   },
   "brother": {
@@ -3057,7 +3057,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "arguing-with-brother": {
     "name": "兄や弟と口論する夢",
-    "title": "兄や弟と口論する夢",
+    "title": "兄弟げんかをする夢の意味",
     "focus": "兄や弟と口論する夢では、話題は今のことでも、反射的に昔と同じ口調になることがあります"
   },
   "brother-in-danger": {
@@ -3072,7 +3072,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "younger-brother": {
     "name": "弟が出てくる夢",
-    "title": "弟が出てくる夢",
+    "title": "弟が出てくる夢の意味",
     "focus": "弟が出てくる夢には、面倒を見ていたころの手のかかる姿も、対等に話せる今の姿も出てきます"
   },
   "estranged-brother": {
@@ -3546,7 +3546,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "alligator": {
     "name": "ワニ",
-    "title": "ワニの夢",
+    "title": "アリゲーターの夢の意味",
     "summary": "水面に目だけが見えているワニは、動き出す前から気になります",
     "aliases": [
       "ワニの夢",
@@ -3775,17 +3775,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "being-fired": {
     "name": "仕事をクビになる夢",
-    "title": "仕事をクビになる夢",
+    "title": "仕事をクビになる夢の意味",
     "focus": "解雇を告げられる夢には、生活への心配だけでなく、必要とされなくなる怖さが出ることがあります"
   },
   "being-late-for-work": {
     "name": "仕事に遅刻する夢",
-    "title": "仕事に遅刻する夢",
+    "title": "仕事に遅刻する夢の意味",
     "focus": "目覚ましに気づかなかったり、駅に着いたとたんに電車が出たりして、仕事に間に合わなくなる夢です"
   },
   "old-job": {
     "name": "以前の職場",
-    "title": "以前の職場の夢",
+    "title": "昔の職場の夢の意味",
     "focus": "辞めた職場でまた仕事をしている夢は、そこへ戻りたいという気持ちだけで説明できません",
     "aliases": [
       "以前の職場の夢"
@@ -3798,7 +3798,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "new-job": {
     "name": "新しい仕事に就く夢",
-    "title": "新しい仕事に就く夢",
+    "title": "新しい仕事を始める夢の意味",
     "focus": "初出勤の夢では、何をするか楽しみな一方で、どこに座ればいいかさえ分からず落ち着かないことがあります"
   },
   "overwhelmed-at-work": {
@@ -3808,7 +3808,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "phone": {
     "name": "スマホ",
-    "title": "スマホの夢",
+    "title": "電話の夢の意味",
     "summary": "スマホが使えない夢では、端末を失うことより、必要なときに声を届けられないことが心に残ることがあります",
     "aliases": [
       "スマホの夢"
@@ -3821,7 +3821,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "broken-phone": {
     "name": "スマホが壊れる夢",
-    "title": "スマホが壊れる夢",
+    "title": "スマホが壊れる夢の意味",
     "focus": "スマホが壊れた夢では、画面のひびより、伝えたいときに伝えられないことが気になる場合があります"
   },
   "phone-not-working": {
@@ -3841,7 +3841,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "phone-ringing": {
     "name": "電話が鳴る夢",
-    "title": "電話が鳴る夢",
+    "title": "電話が鳴る夢の意味",
     "focus": "静かな場所で着信音が鳴ると、何をしていてもそちらに意識が向きます"
   },
   "crawling": {
@@ -3936,22 +3936,22 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "light-at-end-of-tunnel": {
     "name": "トンネルの先に光が見える夢",
-    "title": "トンネルの先に光が見える夢",
+    "title": "トンネルの先に光が見える夢の意味",
     "focus": "まだ暗いところにいるのに、遠くに小さな光が見える夢です"
   },
   "dark-tunnel": {
     "name": "暗いトンネルを進む夢",
-    "title": "暗いトンネルを進む夢",
+    "title": "暗いトンネルの夢の意味",
     "focus": "トンネルに入り、しばらく進んでもこの先がどうなっているか見えない夢です"
   },
   "endless-tunnel": {
     "name": "トンネルがいつまでも続く夢",
-    "title": "トンネルがいつまでも続く夢",
+    "title": "終わりのないトンネルの夢の意味",
     "focus": "ずいぶん進んだはずなのに、同じ壁や照明が続き、出口が現れない夢です"
   },
   "blocked-tunnel": {
     "name": "トンネルの通り道がふさがる夢",
-    "title": "トンネルの通り道がふさがる夢",
+    "title": "トンネルが塞がっている夢の意味",
     "focus": "通れると思っていたトンネルへ入ると、前に壁や閉じた扉がある夢です"
   },
   "train-in-a-tunnel": {
@@ -3961,7 +3961,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "exiting-a-tunnel": {
     "name": "トンネルを抜ける夢",
-    "title": "トンネルを抜ける夢",
+    "title": "トンネルを抜ける夢の意味",
     "focus": "トンネルを抜け、光の下でさっきまでと違う風や音に気づく夢です"
   },
   "heights": {
@@ -4336,7 +4336,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "missing-a-train": {
     "name": "電車に乗り遅れる夢",
-    "title": "電車に乗り遅れる夢",
+    "title": "電車に乗り遅れる夢の意味",
     "focus": "改札や階段を抜けたところで電車が発車すると、あと少しだったという悔しさが残ります"
   },
   "train-crash": {
@@ -4346,7 +4346,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "wrong-train": {
     "name": "違う電車に乗ってしまう夢",
-    "title": "違う電車に乗ってしまう夢",
+    "title": "電車を乗り間違える夢の意味",
     "focus": "乗り慣れた駅から出たのに、車内放送で目的地と違う方へ向かっていると気づく夢です"
   },
   "empty-train": {
@@ -4367,7 +4367,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "stopping-a-train": {
     "name": "走っている電車を止める夢",
-    "title": "走っている電車を止める夢",
+    "title": "電車を止める夢の意味",
     "focus": "決まった時刻と行き先に沿って動いていた電車が、自分の働きかけで止まる夢です"
   },
   "plane": {
@@ -4446,7 +4446,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "grandparents": {
     "name": "祖父母が出てくる夢",
-    "title": "祖父母が出てくる夢",
+    "title": "祖父母が出てくる夢の意味",
     "summary": "祖父母の夢では、言葉より、家のにおいや食卓の音がはっきり残ることがあります"
   },
   "deceased-grandparent": {
@@ -4466,7 +4466,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "visiting-grandparents": {
     "name": "祖父母を訪ねる夢",
-    "title": "祖父母を訪ねる夢",
+    "title": "祖父母に会いに行く夢の意味",
     "focus": "祖父母を訪ねに行く夢には、帰省の電車や玄関先の声など、迎えられるまでの時間も含まれます"
   },
   "grandparents-house": {
@@ -4490,7 +4490,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "climbing-stairs": {
     "name": "階段を上る夢",
-    "title": "階段を上る夢",
+    "title": "階段を上る夢の意味",
     "focus": "一段上るごとに足元が変わる階段の夢では、上に着くことと、そこまで自分の足で上ることの両方が心に残ります"
   },
   "falling-down-stairs": {
@@ -4500,12 +4500,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "endless-stairs": {
     "name": "階段がどこまでも続く夢",
-    "title": "階段がどこまでも続く夢",
+    "title": "終わらない階段の夢の意味",
     "focus": "何階も上ったのに、次の踊り場にもまた階段がある"
   },
   "broken-stairs": {
     "name": "階段の段が壊れている夢",
-    "title": "階段の段が壊れている夢",
+    "title": "壊れた階段の夢の意味",
     "focus": "上の階は見えているのに、途中の段が欠けていたり、足を置くとぐらついたりする夢です"
   },
   "descending-stairs": {
@@ -4591,7 +4591,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "being-lost": {
     "name": "道に迷う夢",
-    "title": "道に迷う夢",
+    "title": "道に迷う夢の意味",
     "summary": "道に迷う夢では、危ない目に遭うことより、次にどこへ曲がればいいか分からないこと自体が心細く感じられます"
   },
   "lost-in-a-city": {
@@ -4662,7 +4662,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "twins": {
     "name": "双子が出てくる夢",
-    "title": "双子が出てくる夢",
+    "title": "双子の夢の意味",
     "summary": "双子の夢では、似た二人を見分けようとすることや、同時に二人の世話をすることに気持ちが向きます"
   },
   "having-twins": {
@@ -5069,17 +5069,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "rowing-a-boat": {
     "name": "小舟をこぐ夢",
-    "title": "小舟をこぐ夢",
+    "title": "ボートをこぐ夢の意味",
     "focus": "ひとかきずつオールを動かして、少しずつ進む夢です"
   },
   "boat-in-storm": {
     "name": "船に乗っていて嵐に遭う夢",
-    "title": "船に乗っていて嵐に遭う夢",
+    "title": "嵐の中で船に乗る夢の意味",
     "focus": "波のたびに船が傾き、進もうとしていた方角を確かめ直す夢です"
   },
   "empty-boat": {
     "name": "誰も乗っていない船",
-    "title": "誰も乗っていない船の夢",
+    "title": "誰も乗っていない舟の夢の意味",
     "focus": "船は水に浮かんでいるのに、乗っている人も行き先も分からない夢です",
     "aliases": [
       "誰も乗っていない船の夢"
@@ -5217,7 +5217,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "test": {
     "name": "試験を受ける夢",
-    "title": "試験を受ける夢",
+    "title": "テストを受ける夢の意味",
     "summary": "とっくに学校を卒業していても、試験会場で問題用紙を前にする夢を見ることがあります"
   },
   "unprepared-for-test": {
@@ -5285,17 +5285,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "wedding-ring": {
     "name": "結婚指輪が出てくる夢",
-    "title": "結婚指輪が出てくる夢",
+    "title": "結婚指輪の夢の意味",
     "focus": "結婚指輪が出てくる夢では、日々の暮らしの中にある約束が、目に見える形になります"
   },
   "losing-a-ring": {
     "name": "指輪をなくす夢",
-    "title": "指輪をなくす夢",
+    "title": "指輪をなくす夢の意味",
     "focus": "指輪をなくす夢では、目を離した覚えがないのに、気づけば大事なものが手元にないことがあります"
   },
   "broken-ring": {
     "name": "壊れた指輪",
-    "title": "壊れた指輪の夢",
+    "title": "指輪が壊れる夢の意味",
     "focus": "指輪が曲がったり、留め具や飾りが壊れたりする夢です",
     "aliases": [
       "壊れた指輪の夢"
@@ -5319,7 +5319,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "flowers": {
     "name": "花が出てくる夢",
-    "title": "花が出てくる夢",
+    "title": "花の夢の意味",
     "summary": "花の夢には、お祝いの花束も、手を合わせる場所の花も出てきます"
   },
   "receiving-flowers": {
@@ -5379,12 +5379,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "keys": {
     "name": "鍵が出てくる夢",
-    "title": "鍵が出てくる夢",
+    "title": "鍵を渡される夢の意味",
     "summary": "鍵は小さな物ですが、手にあるかどうかで、入れる場所や始められることが変わります"
   },
   "lost-keys": {
     "name": "鍵をなくす夢",
-    "title": "鍵をなくす夢",
+    "title": "鍵をなくす夢の意味",
     "focus": "目の前に自分の家や使いたい場所があるのに、肝心の鍵が見当たらない夢です"
   },
   "finding-keys": {
@@ -5399,12 +5399,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "broken-key": {
     "name": "鍵が折れる夢",
-    "title": "鍵が折れる夢",
+    "title": "鍵が折れる夢の意味",
     "focus": "鍵が折れる夢では、入る準備はできていたつもりなのに、最後の手段が急に使えなくなります"
   },
   "bunch-of-keys": {
     "name": "鍵束を持つ夢",
-    "title": "鍵束を持つ夢",
+    "title": "鍵束を持つ夢の意味",
     "focus": "鍵束を持つ夢では、いくつもの場所に入れて心強い一方、どの鍵を使うか分からず手間取ることもあります"
   },
   "shoes": {
@@ -5545,17 +5545,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "full-moon": {
     "name": "満月を見上げる夢",
-    "title": "満月を見上げる夢",
+    "title": "満月の夢の意味",
     "focus": "満月が明るくて、夜なのに遠くの景色まで見える夢です"
   },
   "crescent-moon": {
     "name": "三日月が出てくる夢",
-    "title": "三日月が出てくる夢",
+    "title": "三日月の夢の意味",
     "focus": "夜空に細い月を見つける夢では、広い暗がりの中で小さな光に気づいたことが心に残ります"
   },
   "red-moon": {
     "name": "赤い月を見上げる夢",
-    "title": "赤い月を見上げる夢",
+    "title": "赤い月の夢の意味",
     "focus": "いつも見慣れた月が赤く見えると、それだけで夜の雰囲気が変わります"
   },
   "moonlight": {
@@ -5576,7 +5576,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "colors": {
     "name": "色が印象に残る夢",
-    "title": "色が印象に残る夢",
+    "title": "色が印象に残る夢の意味",
     "summary": "筋書きは忘れても、夕方の青や、誰かの服の赤だけが残る朝があります"
   },
   "seeing-red": {
@@ -5636,7 +5636,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "insects": {
     "name": "虫が出てくる夢",
-    "title": "虫が出てくる夢",
+    "title": "虫の夢の意味",
     "summary": "虫の夢では、小さな音や動きが気になって眠れないような落ち着かなさが残ることがあります"
   },
   "bees": {
@@ -5756,7 +5756,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "being-ignored": {
     "name": "無視される夢",
-    "title": "無視される夢",
+    "title": "無視される夢の意味",
     "summary": "話しかけたのに会話がそのまま進み、自分だけそこにいないように感じる夢です"
   },
   "ignored-by-friend": {
@@ -5816,7 +5816,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "crocodile": {
     "name": "クロコダイル",
-    "title": "クロコダイルの夢",
+    "title": "ワニが出てくる夢の意味",
     "summary": "水面に目だけを出してじっと待つクロコダイルは、すぐに動く相手とは違う怖さがあります",
     "aliases": [
       "クロコダイルの夢",
@@ -5945,7 +5945,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "frog": {
     "name": "カエル",
-    "title": "カエルの夢",
+    "title": "カエルの夢の意味",
     "summary": "じっとしていたカエルが急に跳ぶと、動くと分かっていても驚くものです",
     "aliases": [
       "カエルの夢",
@@ -6009,7 +6009,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "fox": {
     "name": "キツネ",
-    "title": "キツネの夢",
+    "title": "キツネが現れる夢の意味",
     "summary": "キツネには、昔話で人を化かす姿も、稲荷の使いとして親しまれる姿もあります",
     "aliases": [
       "キツネの夢"
@@ -6192,7 +6192,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "camel": {
     "name": "ラクダが出てくる夢",
-    "title": "ラクダが出てくる夢",
+    "title": "ラクダの夢の意味",
     "summary": "ラクダの夢には、すぐには着けない場所へ、荷物を抱えて進む時間が流れています"
   },
   "riding-a-camel": {
@@ -6498,7 +6498,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "clothes": {
     "name": "服が印象に残る夢",
-    "title": "服が印象に残る夢",
+    "title": "服の夢の意味",
     "summary": "服の夢では、着心地と、その場に合っているかどうかが同じくらい気になります"
   },
   "shopping-for-clothes": {
@@ -6558,7 +6558,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "numbers": {
     "name": "数字が印象に残る夢",
-    "title": "数字が印象に残る夢",
+    "title": "数字の夢の意味",
     "summary": "夢の数字は、時計、値札、部屋番号のような身近な形で現れます"
   },
   "repeating-numbers": {
@@ -6678,7 +6678,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "hands": {
     "name": "手が印象に残る夢",
-    "title": "手が印象に残る夢",
+    "title": "手が印象に残る夢の意味",
     "summary": "夢の手は、握る、支える、作る、手放すといった動きで気持ちを表すことがあります"
   },
   "dirty-hands": {
@@ -6738,7 +6738,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "crying": {
     "name": "泣く夢",
-    "title": "泣く夢",
+    "title": "泣く夢の意味",
     "summary": "夢で泣いたあと、悲しかった理由より、肩の力が抜けた感じのほうをよく覚えていることがあります"
   },
   "crying-in-public": {
@@ -6858,7 +6858,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "being-late": {
     "name": "遅刻する夢",
-    "title": "遅刻する夢",
+    "title": "遅刻する夢の意味",
     "summary": "遅刻する夢で覚えておきたいのは、何時に着くはずだったかより、誰に会う予定だったか、間に合わないと知ったときに何を心配したかです",
     "aliases": [
       "ちこく",
@@ -6938,7 +6938,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "open-door": {
     "name": "開いた扉",
-    "title": "開いた扉の夢",
+    "title": "ドアが開いている夢の意味",
     "focus": "扉が開いていると、今まで見えなかった部屋や道が視界に入ります",
     "aliases": [
       "開いた扉の夢"
@@ -6954,17 +6954,17 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "door-that-wont-open": {
     "name": "扉がどうしても開かない夢",
-    "title": "扉がどうしても開かない夢",
+    "title": "押しても開かないガラスの扉の夢の意味",
     "focus": "鍵を回した手応えはあるのに、扉を押してもびくともしない"
   },
   "many-doors": {
     "name": "たくさんの扉が並ぶ夢",
-    "title": "たくさんの扉が並ぶ夢",
+    "title": "たくさんの扉の夢の意味",
     "focus": "廊下に同じような扉が並んでいたり、一つ選んだ先にまたいくつも扉があったりする夢です"
   },
   "elevator": {
     "name": "エレベーター",
-    "title": "エレベーターの夢",
+    "title": "エレベーターに乗る夢の意味",
     "summary": "行き先のボタンは押せても、エレベーターの速さや途中の動きは自分で決められません",
     "aliases": [
       "エレベーターの夢",
@@ -6974,7 +6974,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "falling-elevator": {
     "name": "エレベーターが落ちる夢",
-    "title": "エレベーターが落ちる夢",
+    "title": "エレベーターが落ちる夢の意味",
     "focus": "上の階へ向かっていたはずのエレベーターが、不意に落ち始める"
   },
   "stuck-elevator": {
@@ -7012,12 +7012,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "falling-tree": {
     "name": "木が倒れる夢",
-    "title": "木が倒れる夢",
+    "title": "木が倒れる夢の意味",
     "focus": "いつもそこにあった木が倒れると、通い慣れた場所の眺めまで変わります"
   },
   "fruit-tree": {
     "name": "実のなる木",
-    "title": "実のなる木の夢",
+    "title": "果物のなる木の夢の意味",
     "focus": "枝に実がついた木を見る夢は、長く世話をしてきたことがようやく形になるときの喜びに似ています",
     "aliases": [
       "実のなる木の夢"
@@ -7025,7 +7025,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "dead-tree": {
     "name": "枯れた木",
-    "title": "枯れた木の夢",
+    "title": "枯れ木の夢の意味",
     "focus": "葉の落ちた木を見て、ただ冬を迎えたのか、もう芽を出さないのかと考える夢です",
     "aliases": [
       "枯れた木の夢"
@@ -7038,7 +7038,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "sun": {
     "name": "太陽",
-    "title": "太陽の夢",
+    "title": "太陽の夢の意味",
     "summary": "朝日を浴びて目の前が開ける夢も、日差しが強くて逃げ場がない夢もあります",
     "aliases": [
       "太陽の夢",
@@ -7048,7 +7048,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "rising-sun": {
     "name": "朝日が昇る夢",
-    "title": "朝日が昇る夢",
+    "title": "朝日が昇る夢の意味",
     "focus": "空が少しずつ明るくなる夢では、目の前が一度に変わらなくても、夜が明けたことが分かります"
   },
   "setting-sun": {
@@ -7058,7 +7058,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "solar-eclipse": {
     "name": "日食を見る夢",
-    "title": "日食を見る夢",
+    "title": "日食の夢の意味",
     "focus": "昼の太陽が隠れ、日なたの色や外の気配が変わる夢です"
   },
   "burning-sun": {
@@ -7071,7 +7071,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "sun-behind-clouds": {
     "name": "雲に隠れた太陽",
-    "title": "雲に隠れた太陽の夢",
+    "title": "太陽が雲に隠れる夢の意味",
     "focus": "雲の隙間がほのかに明るくても、太陽はまだはっきり見えない",
     "aliases": [
       "雲に隠れた太陽の夢"
@@ -7094,12 +7094,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "unknown-child": {
     "name": "知らない子どもが出てくる夢",
-    "title": "知らない子どもが出てくる夢",
+    "title": "知らない子どもが出てくる夢の意味",
     "focus": "見覚えのない子なのに、通り過ぎる気になれない"
   },
   "child-in-danger": {
     "name": "子どもが危ない目に遭う夢",
-    "title": "子どもが危ない目に遭う夢",
+    "title": "子どもが危ない目に遭う夢の意味",
     "focus": "夢で子どもが危ない目に遭うと、目が覚めてもしばらく体がこわばることがあります"
   },
   "talking-to-a-child": {
@@ -7114,7 +7114,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "getting-divorced": {
     "name": "自分が離婚する夢",
-    "title": "自分が離婚する夢",
+    "title": "自分が離婚する夢の意味",
     "focus": "自分が離婚する夢を見ても、実際に別れることが決まったわけではありません"
   },
   "parents-divorcing": {
@@ -7134,12 +7134,12 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "fighting-over-divorce": {
     "name": "離婚をめぐって言い争う夢",
-    "title": "離婚をめぐって言い争う夢",
+    "title": "離婚をめぐって争う夢の意味",
     "focus": "別れが話題になっていても、夢の中で言い争っていたのは別れるかどうかとは限りません"
   },
   "fighting": {
     "name": "けんかをする夢",
-    "title": "けんかをする夢",
+    "title": "けんかをする夢の意味",
     "summary": "けんかをする夢では、勝ったか負けたかより、どうして言葉だけでは収まらなかったのかが気になることがあります"
   },
   "street-fight": {
@@ -7425,7 +7425,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "vegetable-garden": {
     "name": "野菜を育てる畑",
-    "title": "野菜を育てる畑の夢",
+    "title": "家庭菜園の夢の意味",
     "focus": "畑に実った野菜を手に取ると、世話をしてきた時間が、今日の食事に使える形で見えてきます",
     "aliases": [
       "野菜を育てる畑の夢"
@@ -7433,7 +7433,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "overgrown-garden": {
     "name": "草が伸び放題の庭",
-    "title": "草が伸び放題の庭の夢",
+    "title": "草が生い茂った庭の夢の意味",
     "focus": "前は歩けた庭の道が草に隠れ、少しかがんでようやく花が見える",
     "aliases": [
       "草が伸び放題の庭の夢"
@@ -7441,7 +7441,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "planting-a-garden": {
     "name": "庭に種や苗を植える夢",
-    "title": "庭に種や苗を植える夢",
+    "title": "庭に球根を植える夢の意味",
     "focus": "土に種や苗を入れても、その場で見えるのは植えた場所だけです"
   },
   "watering-a-garden": {
@@ -7451,7 +7451,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "secret-garden": {
     "name": "秘密の庭を見つける夢",
-    "title": "秘密の庭を見つける夢",
+    "title": "秘密の庭を見つける夢の意味",
     "focus": "塀の脇の小さな扉を開けると、外からは見えなかった庭に出る夢です"
   },
   "garden-of-eden": {
@@ -7557,7 +7557,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "eagle": {
     "name": "ワシ",
-    "title": "ワシの夢",
+    "title": "ワシの夢の意味",
     "summary": "高いところを大きく旋回するワシは、地上の細かな動きとは違う時間で進んで見えます",
     "aliases": [
       "ワシの夢"
@@ -8019,7 +8019,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "panda": {
     "name": "パンダが出てくる夢",
-    "title": "パンダが出てくる夢",
+    "title": "パンダの夢の意味",
     "summary": "大きな体のパンダがのんびり笹を食べていると、夢の中でもつい足を止めたくなります"
   },
   "baby-panda": {
@@ -8068,7 +8068,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "penguin": {
     "name": "ペンギンが出てくる夢",
-    "title": "ペンギンが出てくる夢",
+    "title": "ペンギンの夢の意味",
     "summary": "陸ではよちよち歩くペンギンも、水に入ると軽やかに進みます"
   },
   "baby-penguin": {
@@ -8313,7 +8313,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "parrot": {
     "name": "オウム",
-    "title": "オウムの夢",
+    "title": "オウムの夢の意味",
     "summary": "夢のオウムでよく覚えているのは、声でしょうか、羽の色でしょうか",
     "aliases": [
       "オウムの夢"
@@ -8414,7 +8414,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "unicorn": {
     "name": "ユニコーンが出てくる夢",
-    "title": "ユニコーンが出てくる夢",
+    "title": "ユニコーンの夢の意味",
     "summary": "ユニコーンの夢には、現実では口にしにくい願いを、ひとまず大事にできる時間があります"
   },
   "white-unicorn": {
@@ -8708,7 +8708,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "snake-and-water": {
     "name": "ヘビと水が出てくる夢",
-    "title": "ヘビと水が出てくる夢",
+    "title": "蛇と水の夢の意味",
     "focus": "夢にヘビと水が一緒に出てきたら、水辺で何をするつもりだったかを思い出してみましょう"
   },
   "snake-and-baby": {
@@ -8816,7 +8816,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "wedding-and-death": {
     "name": "結婚式と死が出てくる夢",
-    "title": "結婚式と死が出てくる夢",
+    "title": "結婚式と死が重なる夢の意味",
     "focus": "結婚式の祝いと誰かを見送る場面が同じ夢に出ると、目が覚めても気持ちが追いつかないことがあります"
   },
   "wedding-and-blood": {
@@ -8859,7 +8859,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "sun-and-moon": {
     "name": "太陽と月が同じ空に出る夢",
-    "title": "太陽と月が同じ空に出る夢",
+    "title": "太陽と月が同時に出る夢の意味",
     "focus": "一つの空に太陽と月が見えると、明るいうちには忘れがちな夜の気配を感じます"
   },
   "door-and-keys": {
@@ -8896,7 +8896,7 @@ export const SEEDS_JA: Record<string, SeedL10n> = {
   },
   "tree-and-house": {
     "name": "木と家が一緒に出てくる夢",
-    "title": "木と家が一緒に出てくる夢",
+    "title": "木と家の夢の意味",
     "focus": "家の隣の木は、窓からの眺めだけでなく、季節の気配や帰ってきた実感を変えます"
   },
   "lion-and-tiger": {

@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_10 } from "./i18n/entry-overrides/ja-batch-10";
 import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
 import { DREAM_CATEGORIES, POPULAR_DREAM_SLUGS } from "./dream-dictionary";
 import { getAllCategoryCopy, type CategoryCopy } from "./i18n/categories";
@@ -70,7 +71,7 @@ export function buildAndroidDictionary(locale: Locale) {
 
     const aliasesJa = [...new Set([...(japaneseAliases[slug] ?? []), ...aliases])];
     // Full revisions supersede the older three scenes and single reflection.
-    if (Object.hasOwn(ENTRY_OVERRIDES_JA_BATCH_09, slug)) {
+    if (Object.hasOwn(ENTRY_OVERRIDES_JA_BATCH_09, slug) || Object.hasOwn(ENTRY_OVERRIDES_JA_BATCH_10, slug)) {
       return { ...entry, name: article.name, icon: article.icon, aliases: aliasesJa };
     }
     return {

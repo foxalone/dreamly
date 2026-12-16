@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_10 } from "./i18n/entry-overrides/ja-batch-10";
 import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
 import assert from "node:assert/strict";
 import test from "node:test";
@@ -51,7 +52,7 @@ test("the shared mobile catalogs include the full text of all 40 new translation
 test("expanded Japanese articles retain the full web readings on mobile", () => {
   const mobile = new Map(buildAndroidDictionary("ja").entries.map(e => [e.slug, e]));
   const web = new Map(getLocalizedEntries("ja").map(e => [e.slug, e]));
-  for (const slug of Object.keys(ENTRY_OVERRIDES_JA_BATCH_09)) {
+  for (const slug of Object.keys({ ...ENTRY_OVERRIDES_JA_BATCH_09, ...ENTRY_OVERRIDES_JA_BATCH_10 })) {
     const e = mobile.get(slug);
     const source = web.get(slug);
     assert.ok(e && source, slug);
