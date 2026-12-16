@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_11 } from "./i18n/entry-overrides/ja-batch-11";
 import { ENTRY_OVERRIDES_JA_BATCH_10 } from "./i18n/entry-overrides/ja-batch-10";
 import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
 import { DREAM_CATEGORIES, POPULAR_DREAM_SLUGS } from "./dream-dictionary";
@@ -8,6 +9,12 @@ import { getLocalizedEntries } from "./i18n/localize-dictionary";
 import { getMessages } from "./i18n/messages";
 import { getJapaneseDreamArticle } from "./jaDreamArticles";
 import { JA_PILOT_SLUGS } from "./jaPilotPaths";
+
+const expandedJapaneseSlugs = new Set([
+  ...Object.keys(ENTRY_OVERRIDES_JA_BATCH_09),
+  ...Object.keys(ENTRY_OVERRIDES_JA_BATCH_10),
+  ...Object.keys(ENTRY_OVERRIDES_JA_BATCH_11),
+]);
 
 const japaneseCategories: Record<DreamCategory, CategoryCopy> = {
   animals: { label: "動物", description: "動物との出会いや、身を守るときの気持ち" },
@@ -71,7 +78,7 @@ export function buildAndroidDictionary(locale: Locale) {
 
     const aliasesJa = [...new Set([...(japaneseAliases[slug] ?? []), ...aliases])];
     // Full revisions supersede the older three scenes and single reflection.
-    if (Object.hasOwn(ENTRY_OVERRIDES_JA_BATCH_09, slug) || Object.hasOwn(ENTRY_OVERRIDES_JA_BATCH_10, slug)) {
+    if (expandedJapaneseSlugs.has(slug)) {
       return { ...entry, name: article.name, icon: article.icon, aliases: aliasesJa };
     }
     return {

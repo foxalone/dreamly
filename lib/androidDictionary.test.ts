@@ -1,3 +1,4 @@
+import { ENTRY_OVERRIDES_JA_BATCH_11 } from "./i18n/entry-overrides/ja-batch-11";
 import { ENTRY_OVERRIDES_JA_BATCH_10 } from "./i18n/entry-overrides/ja-batch-10";
 import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
 import assert from "node:assert/strict";
@@ -24,12 +25,16 @@ test("the Japanese Android catalog includes every web article and preserves the 
   assert.equal(catalog.entries.find(({ slug }) => slug === "earthquake")?.icon, JA_WEB_DREAM_ARTICLES.earthquake.icon);
 
   const snake = catalog.entries.find(({ slug }) => slug === "snake");
-  const manual = JA_WEB_DREAM_ARTICLES.snake;
   assert.ok(snake);
-  assert.equal(snake.shortMeaning, manual.summary);
   assert.ok(snake.aliases.includes("へび"));
-  assert.deepEqual(snake.sections.commonScenarios, manual.scenes.map(({ title, text }) => ({ title, meaning: text })));
-  assert.equal(snake.sections.faq[0]?.answer, manual.reflection);
+  assert.deepEqual(snake.sections, webEntries.find(e => e.slug === "snake")?.sections);
+
+  const music = catalog.entries.find(e => e.slug === "music");
+  const manual = JA_WEB_DREAM_ARTICLES.music;
+  assert.ok(music);
+  assert.equal(music.shortMeaning, manual.summary);
+  assert.deepEqual(music.sections.commonScenarios, manual.scenes.map(({ title, text }) => ({ title, meaning: text })));
+  assert.equal(music.sections.faq[0]?.answer, manual.reflection);
 });
 
 test("the shared mobile catalogs include the full text of all 40 new translations", () => {
@@ -52,7 +57,7 @@ test("the shared mobile catalogs include the full text of all 40 new translation
 test("expanded Japanese articles retain the full web readings on mobile", () => {
   const mobile = new Map(buildAndroidDictionary("ja").entries.map(e => [e.slug, e]));
   const web = new Map(getLocalizedEntries("ja").map(e => [e.slug, e]));
-  for (const slug of Object.keys({ ...ENTRY_OVERRIDES_JA_BATCH_09, ...ENTRY_OVERRIDES_JA_BATCH_10 })) {
+  for (const slug of Object.keys({ ...ENTRY_OVERRIDES_JA_BATCH_09, ...ENTRY_OVERRIDES_JA_BATCH_10, ...ENTRY_OVERRIDES_JA_BATCH_11 })) {
     const e = mobile.get(slug);
     const source = web.get(slug);
     assert.ok(e && source, slug);

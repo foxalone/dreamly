@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { findBestDreamMatch } from "./quickSymbol";
 import { getLocalizedEntry } from "./i18n/localize-dictionary";
-import { getJapaneseDreamArticle } from "./jaDreamArticles";
 
 test("native symbols and English aliases use the free local dictionary and selected lens", () => {
   for (const [locale, nativeQuery] of [
@@ -21,11 +20,12 @@ test("native symbols and English aliases use the free local dictionary and selec
 });
 
 test("Japanese quick answers use the published Japanese article for either spelling", () => {
-  const expectedFirstSentence = (getJapaneseDreamArticle("cat")?.summary.split("。")[0] ?? "") + "。";
+  const article = getLocalizedEntry("cat", "ja");
+  assert.ok(article);
   for (const query of ["ねこ", "猫", "ネコ", "cat"]) {
     const match = findBestDreamMatch(query, "psychological", "ja");
     assert.equal(match?.slug, "cat");
-    assert.equal(match?.shortMeaning, expectedFirstSentence);
+    assert.equal(match?.shortMeaning, article.shortMeaning);
     assert.ok(match?.snippet && match.snippet.length > 20);
   }
 });
