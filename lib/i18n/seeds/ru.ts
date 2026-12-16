@@ -3872,6 +3872,7 @@ export const SEEDS_RU: Record<string, SeedL10n> = {
   },
   "gates-of-heaven": {
     name: "врата рая",
+    title: "К чему снятся врата рая",
     focus: "порог после пережитой смерти, суд у дверей или последнее разрешение перед покоем",
   },
   "being-in-heaven": {

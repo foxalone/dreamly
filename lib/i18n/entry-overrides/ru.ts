@@ -1,3 +1,4 @@
+import { RU_READINGS_05 } from "./ru-readings-05";
 import { RU_READINGS_04 } from "./ru-readings-04";
 import { RU_READINGS_03 } from "./ru-readings-03";
 import { RU_READINGS_02 } from "./ru-readings-02";
@@ -109,10 +110,6 @@ export const ENTRY_OVERRIDES_RU: Record<string, EntryL10nOverride> = {
         { question: "Я смеялся во сне — это важно?", answer: "Да, и это добрая весть. Смех во сне обычно отмечает разрядку: груз на миг увиден лёгким, правило — необязательным. Он часто приходит, когда напряжённая полоса начинает отпускать." },
       ],
     },
-  },
-  snake: {
-    seoDescription:
-      "К чему снится змея? Узнайте, что могут означать укус, погоня и цвет змеи, и сравните психологическое и духовное толкования в соннике Dreamly.",
   },
   "lion-and-tiger": {
     seoTitle: "К чему снятся лев и тигр: власть, соперничество, смелость",
@@ -887,4 +884,5 @@ export const ENTRY_OVERRIDES_RU: Record<string, EntryL10nOverride> = {
   ...RU_READINGS_02,
   ...RU_READINGS_03,
   ...RU_READINGS_04,
+  ...RU_READINGS_05,
 };
