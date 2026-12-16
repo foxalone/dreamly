@@ -37,8 +37,8 @@ test("the sitemap uses Japanese release dates for translations and the Japanese 
   const pages = new Map(listPublicPages().map((page) => [page.url, page]));
   const date = (path: string) => pages.get(SITE_ORIGIN + path)?.lastModified;
 
-  assert.equal(date("/ja/dreams/flying-over-water"), "2026-11-27");
-  assert.equal(date("/ja/dreams/cat"), "2026-11-17");
+  assert.equal(date("/ja/dreams/flying-over-water"), "2026-12-16");
+  assert.equal(date("/ja/dreams/cat"), "2026-12-16");
   assert.ok(date("/ja/dreams")! >= date("/ja/dreams/flying-over-water")!);
   assert.equal(date("/dreams/flying-over-water"), getDreamEntry("flying-over-water")?.updatedAt);
   assert.equal(date("/dreams"), dictionaryUpdatedAt());

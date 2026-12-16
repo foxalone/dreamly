@@ -74,6 +74,10 @@ export function dictionaryUpdatedAt(): string {
 /** Public, indexable pages — same inventory as sitemap.xml (without images). */
 export function listPublicPages(): PublicPage[] {
   const dictionaryDate = dictionaryUpdatedAt();
+  const japaneseDictionaryDate = ALL_DREAM_ENTRIES.reduce((latest, entry) => {
+    const revision = getEntryOverride("ja", entry.canonicalSlug)?.updatedAt;
+    return revision && revision > latest ? revision : latest;
+  }, JAPANESE_DICTIONARY_UPDATED_AT);
   const categoryPaths = (Object.keys(DREAM_CATEGORIES) as DreamCategory[]).map(
     (category) => `/dreams/categories/${category}`,
   );
@@ -87,7 +91,7 @@ export function listPublicPages(): PublicPage[] {
     })),
     ...localizedUrls("/dreams").map((url) => ({
       url,
-      lastModified: url === `${SITE_ORIGIN}/ja/dreams` ? JAPANESE_DICTIONARY_UPDATED_AT : dictionaryDate,
+      lastModified: url === `${SITE_ORIGIN}/ja/dreams` ? japaneseDictionaryDate : dictionaryDate,
       changeFrequency: "weekly" as const,
       priority: 0.9,
     })),
@@ -148,7 +152,7 @@ export function listPublicPages(): PublicPage[] {
     localizedUrls(`/dreams/${entry.canonicalSlug}`).map((url) => ({
       url,
       lastModified: url.startsWith(`${SITE_ORIGIN}/ja/`)
-        ? (getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? getEntryOverride("ja", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
+        ? (getEntryOverride("ja", entry.canonicalSlug)?.updatedAt ?? getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? entry.updatedAt)
         : url.startsWith(`${SITE_ORIGIN}/fr/`)
           ? (getEntryOverride("fr", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
           : entry.updatedAt,
