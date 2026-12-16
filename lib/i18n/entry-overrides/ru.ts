@@ -1,3 +1,4 @@
+import { RU_READINGS_01 } from "./ru-readings-01";
 import { REVIEWED_RU } from "../../dreams/reviewed-content/ru";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
@@ -879,4 +880,5 @@ export const ENTRY_OVERRIDES_RU: Record<string, EntryL10nOverride> = {
       ],
     },
   },
+  ...RU_READINGS_01,
 };
