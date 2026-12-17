@@ -1648,6 +1648,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "miedo a perder la cercanía, un vínculo que cambia o preocupación por su bienestar",
   },
   "arguing-with-sister": {
+    title: "Qué significa soñar que discutes con tu hermana",
     name: "discutir con tu hermana",
     focus: "competencia, rencores viejos o un desacuerdo con una parte de ti que ella representa",
   },
@@ -1688,6 +1689,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "una percepción que exige atención, la conciencia hablando claro o una guía que ya sientes",
   },
   "being-judged-by-god": {
+    title: "Qué significa soñar que Dios te juzga",
     name: "ser juzgado por Dios",
     focus: "culpa, examen moral de ti mismo o miedo a no alcanzar tus propios estándares más hondos",
   },
@@ -1700,6 +1702,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "vulnerabilidad, necesidades descuidadas, ansiedad por la salud y una parte de la vida que pide cuidado y descanso",
   },
   "being-sick": {
+    title: "Qué significa soñar que estás enfermo",
     name: "estar enfermo",
     focus: "energía agotada, una necesidad descuidada o ansiedad por tu cuerpo y tu capacidad",
   },
@@ -1733,6 +1736,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "vínculos que siguen, duelo inconcluso o consuelo y mensajes asociados a alguien que ya no está",
   },
   "haunted-by-a-ghost": {
+    title: "Qué significa soñar que te persigue un fantasma",
     name: "ser perseguido por un fantasma",
     focus: "un hecho, un error o un recuerdo del pasado que sigue irrumpiendo en la vida presente",
   },
@@ -1893,31 +1897,38 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "el fin de una era larga, sabiduría perdida o duelo por algo de gran peso",
   },
   "being-naked": {
+    title: "Qué significa soñar que estás sin ropa",
     name: "estar desnudo",
     summary: "exposición, vulnerabilidad, vergüenza, autenticidad y el miedo a ser visto sin defensas",
     aliases: ["desnudo en público"],
   },
   "naked-at-school": {
+    title: "Qué significa soñar que estás sin ropa en la escuela",
     name: "desnudo en la escuela",
     focus: "ansiedad por rendir, miedo al juicio o inseguridades sociales viejas que vuelven a aparecer",
   },
   "naked-at-work": {
+    title: "Qué significa soñar que estás sin ropa en el trabajo",
     name: "desnudo en el trabajo",
     focus: "vulnerabilidad profesional, síndrome del impostor o miedo a que te descubran sin preparación",
   },
   "nobody-noticing-you-naked": {
+    title: "Qué significa soñar que nadie nota tu desnudez",
     name: "que nadie note que estás desnudo",
     focus: "miedos a la exposición que son más grandes en tu mente que en la realidad",
   },
   "trying-to-cover-up": {
+    title: "Qué significa soñar que intentas cubrirte",
     name: "tratar de taparte",
     focus: "control de daños, esconder un defecto percibido o proteger una imagen bajo presión",
   },
   "partially-naked": {
+    title: "Qué significa soñar que te falta parte de la ropa",
     name: "estar medio desnudo",
     focus: "un área específica de vulnerabilidad o sentirte sin preparar en un solo aspecto de la vida",
   },
   "comfortable-being-naked": {
+    title: "Qué significa soñar que te sientes a gusto sin ropa",
     name: "sentirte cómodo desnudo",
     focus: "aceptación de ti mismo, autenticidad y soltura al ser visto por completo",
   },
@@ -1926,10 +1937,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "deber, identidad, rendimiento, seguridad y el equilibrio entre el esfuerzo y el resto de la vida",
   },
   "being-fired": {
+    title: "Qué significa soñar que te despiden del trabajo",
     name: "que te despidan",
     focus: "inseguridad sobre tu puesto, miedo al rechazo o disposición a dejar un rol que ya no encaja",
   },
   "being-late-for-work": {
+    title: "Qué significa soñar que llegas tarde al trabajo",
     name: "llegar tarde al trabajo",
     focus: "miedo a no dar la talla, sobrecarga o ansiedad por cumplir expectativas que no aflojan",
   },
@@ -1950,6 +1963,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "estrés real de carga que asoma en el sueño o un deber que desplaza otras partes de la vida",
   },
   phone: {
+    title: "Qué significa soñar con un celular",
     name: "celular",
     summary: "conexión, comunicación, urgencia, dependencia y los canales que te unen a los demás",
     aliases: ["teléfono"],
@@ -1959,10 +1973,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "miedo a la desconexión, perder el acceso a los demás o dependencia del contacto constante",
   },
   "broken-phone": {
+    title: "Qué significa soñar con un celular roto",
     name: "celular roto",
     focus: "comunicación fallida, un canal de relación dañado o mensajes que no llegan",
   },
   "phone-not-working": {
+    title: "Qué significa soñar que tu celular no funciona",
     name: "celular que no funciona",
     focus: "urgencia sin medio, no poder pedir ayuda o no poder decir lo que hay que decir",
   },
@@ -1975,6 +1991,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "vínculos descuidados, señales pasadas por alto o culpa por no haber estado disponible",
   },
   "phone-ringing": {
+    title: "Qué significa soñar que suena tu celular",
     name: "celular sonando",
     focus: "algo que exige tu atención ahora o una oportunidad que pide una respuesta",
   },
@@ -1999,6 +2016,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "avance claustrofóbico, pasar a través de un aprieto o avanzar solo achicándote",
   },
   "unable-to-stand-crawling": {
+    title: "Qué significa soñar que te arrastras porque no puedes levantarte",
     name: "no poder pararte y arrastrarte",
     focus: "fuerza agotada, estatus perdido o una temporada en la que el único movimiento posible es lento y pegado al piso",
   },
@@ -2043,6 +2061,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "exposición, ambición, vértigo en un borde de la vida y el miedo o el vértigo de estar por encima de lo familiar",
   },
   "standing-at-great-height": {
+    title: "Qué significa soñar que estás a gran altura",
     name: "estar en una gran altura",
     focus: "un mirador después de avanzar o la exposición que llega con un rol o riesgo nuevo",
   },
@@ -2119,6 +2138,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "presenciar un trastorno a distancia o un temor que todavía no se volvió personal",
   },
   "underwater-after-tsunami": {
+    title: "Qué significa soñar que estás bajo el agua después de un tsunami",
     name: "estar bajo el agua después de un tsunami",
     focus: "inmersión en la emoción de las secuelas o quietud después de que pasó la ola",
   },
@@ -2147,6 +2167,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "buscar seguridad, aterrizar después de la profundidad o el esfuerzo por llegar a tierra emocional firme",
   },
   "unable-to-swim": {
+    title: "Qué significa soñar que no sabes nadar",
     name: "no saber nadar",
     focus: "sentirte sin preparar para la profundidad emocional o miedo a una situación que pide alfabetización del sentir",
   },
@@ -2159,6 +2180,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "imagen de ti hecha pedazos, una verdad dolorosa o una identidad que se siente fragmentada",
   },
   "not-recognizing-yourself": {
+    title: "Qué significa soñar que no te reconoces en el espejo",
     name: "no reconocerte en el espejo",
     focus: "un cambio de identidad, distanciarte de quien te volviste o un rol que ya no encaja",
   },
@@ -2259,6 +2281,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "cimiento ancestral, memoria de infancia o una identidad arraigada en la historia familiar",
   },
   "arguing-with-grandparent": {
+    title: "Qué significa soñar que discutes con tu abuelo",
     name: "discutir con un abuelo",
     focus: "choque con valores heredados o renegociar la lealtad a la tradición familiar",
   },
@@ -2291,34 +2314,42 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un avance que da vueltas por temas conocidos o subir revisando el mismo terreno emocional",
   },
   trapped: {
+    title: "Qué significa soñar que estás atrapado",
     name: "estar atrapado",
     summary: "sin salida, sin margen de acción, presión sin escape y una situación que se siente sellada por todos lados",
   },
   "trapped-in-a-room": {
+    title: "Qué significa soñar que no puedes salir de una habitación",
     name: "atrapado en un cuarto",
     focus: "un capítulo cerrado de la vida, un encierro privado u opciones reducidas a cuatro paredes",
   },
   "trapped-underwater": {
+    title: "Qué significa soñar que quedas atrapado bajo el agua",
     name: "atrapado bajo el agua",
     focus: "saturación emocional sin superficie a la vista o sentirte sellado dentro de un sentimiento que no puedes nombrar",
   },
   "trapped-in-a-crowd": {
+    title: "Qué significa soñar que quedas atrapado entre la multitud",
     name: "atrapado en una multitud",
     focus: "presión social, individualidad perdida o ser arrastrado por las expectativas de los demás",
   },
   "cant-open-door": {
+    title: "Qué significa soñar que no puedes abrir una puerta",
     name: "no poder abrir una puerta",
     focus: "una salida bloqueada, una decisión que no cede o una ayuda que queda justo fuera de alcance",
   },
   "trapped-in-elevator": {
+    title: "Qué significa soñar que te quedas atrapado en un ascensor",
     name: "atrapado en el elevador",
     focus: "suspendido entre niveles de la vida, avance estancado o impotencia a la vista de otros",
   },
   "escaping-being-trapped": {
+    title: "Qué significa soñar que consigues escapar después de quedar atrapado",
     name: "escapar después de estar atrapado",
     focus: "alivio después de la constricción, recuperar el mando o el primer respiro tras una temporada sellada",
   },
   "being-lost": {
+    title: "Qué significa soñar que te pierdes",
     name: "estar perdido",
     summary: "desorientación, rumbo que falta, buscar sin mapa y la ansiedad de no saber el siguiente giro",
   },
@@ -2327,10 +2358,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "saturación ante sistemas complejos, reglas desconocidas o ambición sin una ruta clara",
   },
   "lost-and-cant-find-home": {
+    title: "Qué significa soñar que no encuentras el camino a casa",
     name: "perdido y no hallar el camino a casa",
     focus: "deriva de identidad, pertenencia que falta o miedo a que tu vida privada ya no te oriente",
   },
   "lost-with-no-phone": {
+    title: "Qué significa soñar que te pierdes y no tienes celular",
     name: "perdido sin celular",
     focus: "desconexión de la ayuda, dependencia de las herramientas o soledad cuando se necesita guía",
   },
@@ -2408,10 +2441,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "obligación, el peso de lo que se debe, ansiedad por pagar e intercambios que se desbalancearon",
   },
   "unable-to-pay-debt": {
+    title: "Qué significa soñar que no puedes pagar una deuda",
     name: "no poder pagar una deuda",
     focus: "saturación ante una obligación, vergüenza o una cuenta — literal o emocional — que rebasa tu capacidad",
   },
   "someone-owes-you": {
+    title: "Qué significa soñar que alguien te debe dinero",
     name: "que alguien te deba",
     focus: "reconocimiento sin pagar, reciprocidad inconclusa o esperar a que otra persona nivele las cosas",
   },
