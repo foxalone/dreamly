@@ -1,3 +1,4 @@
+import { ES_READINGS_02 } from "./es-readings-02";
 import { ES_READINGS_01 } from "./es-readings-01";
 import { REVIEWED_ES } from "../../dreams/reviewed-content/es";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
@@ -877,4 +878,5 @@ export const ENTRY_OVERRIDES_ES: Record<string, EntryL10nOverride> = {
     },
   },
   ...ES_READINGS_01,
+  ...ES_READINGS_02,
 };

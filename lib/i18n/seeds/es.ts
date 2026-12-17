@@ -1315,6 +1315,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "una percepción súbito, un susto, ira que se descarga o una liberación emocional dramática",
   },
   "caught-in-a-storm": {
+    title: "Qué significa soñar que te sorprende una tormenta",
     name: "atrapado en una tormenta",
     focus: "sentirte expuesto en medio de un conflicto o tumulto, sin un resguardo adecuado",
   },
@@ -1368,6 +1369,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     aliases: ["cabello"],
   },
   "hair-falling-out": {
+    title: "Qué significa soñar que se te cae el pelo",
     name: "caerse el pelo",
     focus: "pérdida de confianza, ansiedad por la salud, el paso de los años o miedo a perder fuerza y atractivo",
   },
@@ -1393,15 +1395,18 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "despejar la mente, renovación o soltar pensamientos y preocupaciones viejas",
   },
   ex: {
+    title: "Qué significa soñar con tu ex",
     name: "ex",
     summary: "sentimientos sin cerrar, cierre, nostalgia, patrones que se repiten y lecciones de una relación pasada",
     aliases: ["ex pareja"],
   },
   "ex-boyfriend": {
+    title: "Qué significa soñar con tu exnovio",
     name: "ex novio",
     focus: "emoción inconclusa o un patrón de esa relación que todavía resuena en tu vida actual",
   },
   "ex-girlfriend": {
+    title: "Qué significa soñar con tu exnovia",
     name: "ex novia",
     focus: "nostalgia, comparación con el presente o una pregunta sin resolver de un vínculo pasado",
   },
