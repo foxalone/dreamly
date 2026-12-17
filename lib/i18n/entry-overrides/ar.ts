@@ -1,3 +1,7 @@
+import { AR_READINGS_04 } from "./ar-readings-04";
+import { AR_READINGS_03 } from "./ar-readings-03";
+import { AR_READINGS_02 } from "./ar-readings-02";
+import { AR_READINGS_01 } from "./ar-readings-01";
 import { REVIEWED_AR } from "../../dreams/reviewed-content/ar";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
@@ -105,10 +109,6 @@ export const ENTRY_OVERRIDES_AR: Record<string, EntryL10nOverride> = {
         { question: "ضحكت في الحلم — أله معنى؟", answer: "نعم، وهو خبر طيب. الضحك داخل الحلم يعلن انفراجًا: حملٌ بدا لحظةً خفيفًا، وقاعدةٌ بدت قابلة للنقاش. وكثيرًا ما يجيء حين يبدأ زمن مشدود في الانفراج." },
       ],
     },
-  },
-  snake: {
-    seoDescription:
-      "ما معنى رؤية الثعبان في المنام؟ اكتشف دلالات اللدغة والمطاردة والألوان، وتفسيرات نفسية وروحية وإسلامية وكتابية تساعدك على تأمل حلمك مع Dreamly.",
   },
   "lion-and-tiger": {
     seoTitle: "تفسير حلم الأسد والنمر: القوة والتنافس والشجاعة",
@@ -879,4 +879,8 @@ export const ENTRY_OVERRIDES_AR: Record<string, EntryL10nOverride> = {
       ],
     },
   },
+  ...AR_READINGS_01,
+  ...AR_READINGS_02,
+  ...AR_READINGS_03,
+  ...AR_READINGS_04,
 };
