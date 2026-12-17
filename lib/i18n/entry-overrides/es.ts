@@ -1,3 +1,4 @@
+import { ES_READINGS_01 } from "./es-readings-01";
 import { REVIEWED_ES } from "../../dreams/reviewed-content/es";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
@@ -105,10 +106,6 @@ export const ENTRY_OVERRIDES_ES: Record<string, EntryL10nOverride> = {
         { question: "Me reí en el sueño, ¿importa?", answer: "Sí, y es buena señal. La risa dentro del sueño suele marcar un alivio: la carga vista un momento como ligera, la regla como opcional. Aparece cuando una temporada tensa empieza a ceder." },
       ],
     },
-  },
-  snake: {
-    seoDescription:
-      "¿Qué significa soñar con serpientes? Explora mordeduras, colores y persecuciones, con interpretaciones psicológicas y espirituales en el diccionario Dreamly.",
   },
   "lion-and-tiger": {
     seoTitle: "Soñar con león y tigre: poder, rivalidad y valentía",
@@ -879,4 +876,5 @@ export const ENTRY_OVERRIDES_ES: Record<string, EntryL10nOverride> = {
       ],
     },
   },
+  ...ES_READINGS_01,
 };

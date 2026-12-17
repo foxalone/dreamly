@@ -23,3 +23,13 @@ test("Russian dictionary sitemap dates honor explicit Russian revisions", () => 
     if (revision) assert.equal(pages.get(url), revision, url);
   }
 });
+
+test("Spanish dictionary sitemap dates honor explicit Spanish revisions", () => {
+  const pages = new Map(listPublicPages().map(page => [page.url, page.lastModified]));
+  for (const entry of getLocalizedEntries("es")) {
+    const url = `${SITE_ORIGIN}/es/dreams/${entry.canonicalSlug}`;
+    assert.ok(pages.has(url), url);
+    const revision = getEntryOverride("es", entry.slug)?.updatedAt;
+    if (revision) assert.equal(pages.get(url), revision, url);
+  }
+});

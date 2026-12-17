@@ -157,7 +157,9 @@ export function listPublicPages(): PublicPage[] {
           ? (getEntryOverride("fr", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
           : url.startsWith(`${SITE_ORIGIN}/ru/`)
             ? (getEntryOverride("ru", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
-            : entry.updatedAt,
+            : url.startsWith(`${SITE_ORIGIN}/es/`)
+              ? (getEntryOverride("es", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
+              : entry.updatedAt,
       changeFrequency: "monthly" as const,
       priority: entry.parentSlug ? 0.7 : 0.8,
       slug: entry.slug,
