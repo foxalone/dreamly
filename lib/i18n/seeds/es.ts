@@ -2515,10 +2515,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "satisfacción, recompensa, gratitud, placer sensual o disposición a disfrutar lo que la vida ofrece",
   },
   "eating-spoiled-food": {
+    title: "Qué significa soñar que comes alimentos en mal estado",
     name: "comer comida echada a perder",
     focus: "aceptar algo dañino, decepción, desconfianza o reconocer que una oferta ya no te hace bien",
   },
   "unable-to-eat": {
+    title: "Qué significa soñar que no puedes comer",
     name: "no poder comer",
     focus: "recibir bloqueado, ansiedad, rechazo, duelo o dificultad para aceptar cuidado y oportunidad",
   },
@@ -2531,6 +2533,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "generosidad, reciprocidad, intimidad y el reparto justo de atención o recursos",
   },
   cake: {
+    title: "Qué significa soñar con un pastel",
     name: "pastel",
     focus: "celebración, recompensa, una dulzura que quizá no sientes merecer o un rito de ser marcado como especial",
     aliases: ["torta"],
@@ -2540,11 +2543,13 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "preparar alimento, transformar materia cruda o el trabajo de dejar algo listo para recibirlo",
   },
   boat: {
+    title: "Qué significa soñar con un barco",
     name: "barco",
     summary: "navegar la emoción con una embarcación, cruzar aguas inciertas y qué tan a flote se siente tu vida actual",
     aliases: ["lancha"],
   },
   "sinking-boat": {
+    title: "Qué significa soñar con un barco que se hunde",
     name: "barco que se hunde",
     focus: "un plan o una relación que hace agua o miedo a que tu embarcación no sostenga la carga emocional",
   },
@@ -2553,14 +2558,17 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "esfuerzo personal a través de la emoción, un avance lento por tu propia fuerza",
   },
   "boat-in-storm": {
+    title: "Qué significa soñar con un barco en plena tormenta",
     name: "barco en una tormenta",
     focus: "navegar el tumulto, sostener el rumbo bajo presión o liderar cuando las aguas se vuelven hostiles",
   },
   "empty-boat": {
+    title: "Qué significa soñar con un barco vacío",
     name: "barco vacío",
     focus: "una embarcación sin propósito, planes abandonados o soledad sobre el agua",
   },
   "luxury-yacht": {
+    title: "Qué significa soñar con un yate de lujo",
     name: "yate de lujo",
     focus: "estatus en mares emocionales, comodidad que te aísla de la profundidad o aspiración vestida de viaje",
   },
@@ -2578,6 +2586,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "contacto con una cualidad pública que quieres — reconocimiento, soltura, talento — o ensayar ser visto",
   },
   "becoming-famous": {
+    title: "Qué significa soñar que te vuelves famoso",
     name: "volverte famoso",
     focus: "deseo de ser visto, presión de la visibilidad o una identidad que crece más rápido de lo que la privacidad aguanta",
   },
@@ -2603,6 +2612,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "una identidad anterior, comparación inconclusa o una lección de esa época que todavía pide atención",
   },
   "talking-to-old-friend": {
+    title: "Qué significa soñar que hablas con un viejo amigo",
     name: "hablar con un amigo de antes",
     focus: "ponerte al día con un yo anterior, palabras no dichas o consuelo de un vínculo que el tiempo interrumpió",
   },
@@ -2611,6 +2621,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "duelo, memoria o una cualidad que esa persona cargaba y que todavía necesitas",
   },
   "arguing-with-old-friend": {
+    title: "Qué significa soñar que discutes con un viejo amigo",
     name: "discutir con un amigo de antes",
     focus: "una rivalidad vieja que vuelve, un rencor que nunca se despejó o tensión entre quien eras y quien eres",
   },
@@ -2619,35 +2630,43 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "distancia, el golpe del tiempo o darte cuenta de que un vínculo ya no encaja en el presente",
   },
   test: {
+    title: "Qué significa soñar con un examen",
     name: "examen",
     summary: "evaluación, preparación, ansiedad por rendir y el miedo a ser medido y hallado inconcluso",
     aliases: ["prueba"],
   },
   "unprepared-for-test": {
+    title: "Qué significa soñar que no estás preparado para un examen",
     name: "no estar preparado para un examen",
     focus: "una evaluación real en la que te sientes atrasado o el miedo más hondo a que te pidan algo que no estudiaste",
   },
   "failing-a-test": {
+    title: "Qué significa soñar que repruebas un examen",
     name: "reprobar un examen",
     focus: "vergüenza después del juicio, un estándar que no alcanzaste o el ensayo de una consecuencia que ya temes",
   },
   "late-to-a-test": {
+    title: "Qué significa soñar que llegas tarde a un examen",
     name: "llegar tarde a un examen",
     focus: "el tiempo que se acaba, preparación que faltó o llegar cuando el momento de prueba ya empezó",
   },
   "cannot-find-exam-room": {
+    title: "Qué significa soñar que no encuentras el aula del examen",
     name: "no encontrar el salón del examen",
     focus: "no saber dónde está la prueba de verdad: reglas poco claras, un estándar oculto o un examen de vida sin mapa",
   },
   "blank-test-paper": {
+    title: "Qué significa soñar que entregas un examen en blanco",
     name: "examen en blanco",
     focus: "la mente que se vacía bajo presión o una pregunta que todavía no puedes responder sobre tu propia vida",
   },
   ring: {
+    title: "Qué significa soñar con un anillo",
     name: "anillo",
     summary: "compromiso, pertenencia, un vínculo hecho visible y el círculo de una promesa que haces o rompes",
   },
   "wedding-ring": {
+    title: "Qué significa soñar con un anillo de bodas",
     name: "anillo de bodas",
     focus: "matrimonio, un voto que ata o la forma pública de un compromiso privado",
     aliases: ["alianza"],
@@ -2657,10 +2676,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "miedo a perder un vínculo, un compromiso que se afloja o una promesa que ya no se sienta segura",
   },
   "broken-ring": {
+    title: "Qué significa soñar con un anillo roto",
     name: "anillo roto",
     focus: "un voto dañado, un círculo que no cierra o una relación cuya forma se agrietó",
   },
   "engagement-ring": {
+    title: "Qué significa soñar con un anillo de compromiso",
     name: "anillo de compromiso",
     focus: "un umbral de compromiso, esperanza mezclada con presión o la pregunta de si vas a decir que sí",
   },
@@ -2709,6 +2730,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "acceso a la vida privada, pertenencia o quién tiene permiso de entrar a tus cuartos interiores",
   },
   "broken-key": {
+    title: "Qué significa soñar con una llave rota",
     name: "llave rota",
     focus: "un arranque que se quebró, la herramienta equivocada para la cerradura o un permiso que falló bajo presión",
   },
@@ -2729,6 +2751,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un camino fresco, una presentación actualizada o un rol que todavía estás quebrando",
   },
   barefoot: {
+    title: "Qué significa soñar que caminas sin zapatos",
     name: "estar descalzo",
     focus: "exposición, humildad, contacto directo con el piso o un camino que recorres sin protección",
   },
@@ -2741,14 +2764,17 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "presentación elevada, estatus, dificultad para caminar o un rol que se ve poderoso y es difícil de sostener",
   },
   dragon: {
+    title: "Qué significa soñar con un dragón",
     name: "dragón",
     summary: "poder inmenso, un guardián o un devorador, transformación por fuego y una fuerza demasiado grande para tratarla como miedo ordinario",
   },
   "flying-dragon": {
+    title: "Qué significa soñar con un dragón que vuela",
     name: "dragón volando",
     focus: "poder con alcance, una fuerza que puede dejar el piso o ambición con cuerpo mítico",
   },
   "dragon-attack": {
+    title: "Qué significa soñar que te ataca un dragón",
     name: "ataque de dragón",
     focus: "un poder avasallador que viene hacia ti: ira, autoridad o un problema que creció hasta volverse leyenda",
   },
@@ -2757,27 +2783,33 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "fuerza destructiva o purificadora, ira que quema o una transformación que no puede ser suave",
   },
   "friendly-dragon": {
+    title: "Qué significa soñar con un dragón amistoso",
     name: "dragón amistoso",
     focus: "un poder de tu lado, un guardián o una fuerza con la que por fin te permites hacer las paces",
   },
   "chinese-dragon": {
+    title: "Qué significa soñar con un dragón chino",
     name: "dragón chino",
     focus: "suerte, poder imperial, sabiduría en movimiento o una imagen cultural de una fuerza que crea y no solo destruye",
   },
   moon: {
+    title: "Qué significa soñar con la luna",
     name: "luna",
     summary: "ciclos, intuición, la mente nocturna, asociación femenina y una luz que no viene del sol despierto",
   },
   "full-moon": {
+    title: "Qué significa soñar con la luna llena",
     name: "luna llena",
     focus: "culminación, visibilidad de lo que estaba oculto o un ciclo en su punto más brillante y cargado",
   },
   "crescent-moon": {
+    title: "Qué significa soñar con la luna creciente",
     name: "luna creciente",
     focus: "un comienzo en la oscuridad, potencial que crece o mengua o una luz delgada que alcanza para orientarte",
     aliases: ["media luna"],
   },
   "red-moon": {
+    title: "Qué significa soñar con la luna roja",
     name: "luna roja",
     focus: "sensación de presagio, crisis en un ciclo, pasión o un aviso que tiñe la noche",
   },
@@ -2794,6 +2826,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "el ánimo hecho visible, un sentimiento que llega como tono y el clima emocional de una escena antes de que la trama lo explique",
   },
   "seeing-red": {
+    title: "Qué significa soñar con el color rojo",
     name: "ver rojo",
     focus: "ira, urgencia, vitalidad o un aviso que el cuerpo ya conoce",
   },
@@ -2823,6 +2856,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "enjambre productivo, trabajo dulce, comunidad o un aguijón que sigue a una labor útil",
   },
   cockroach: {
+    title: "Qué significa soñar con una cucaracha",
     name: "cucaracha",
     focus: "lo que sobrevive en la oscuridad, vergüenza o la persistencia de un problema que intentas matar una y otra vez",
   },
@@ -2835,10 +2869,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "irritación, podredumbre cerca o algo sucio que no se va de la habitación",
   },
   "insect-swarm": {
+    title: "Qué significa soñar con un enjambre de insectos",
     name: "enjambre de insectos",
     focus: "saturación por muchas presiones chicas, ansiedad sin un solo rostro o un problema que se multiplica",
   },
   intruder: {
+    title: "Qué significa soñar con un intruso",
     name: "intruso",
     summary: "un límite cruzado, espacio privado invadido y el miedo a que algo no deseado ya haya entrado",
   },
@@ -2863,26 +2899,32 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "ansiedad sin rostro: un cambio, una enfermedad o una influencia que no puedes nombrar pero ya sientes adentro",
   },
   "being-ignored": {
+    title: "Qué significa soñar que te ignoran",
     name: "que te ignoren",
     summary: "invisibilidad, una voz que no llega, atención retenida y la herida de importar menos de lo que necesitas",
   },
   "ignored-by-friend": {
+    title: "Qué significa soñar que un amigo te ignora",
     name: "que te ignore un amigo",
     focus: "un vínculo que se enfría, exclusión social o una amistad que ya no devuelve tu esfuerzo",
   },
   "ignored-by-family": {
+    title: "Qué significa soñar que tu familia te ignora",
     name: "que te ignore la familia",
     focus: "un silencio familiar viejo, un rol en el que no te oyeron o una necesidad que en casa sigue sin público",
   },
   "ignored-in-a-crowd": {
+    title: "Qué significa soñar que te ignoran en una multitud",
     name: "que te ignoren en una multitud",
     focus: "un anonimato que duele, un yo público que no registra o gritar en un cuarto que no se vuelve",
   },
   "partner-ignoring-you": {
+    title: "Qué significa soñar que tu pareja te ignora",
     name: "que te ignore tu pareja",
     focus: "retiro emocional, una conversación que no arranca o una intimidad que se volvió de un solo lado",
   },
   "calling-and-being-ignored": {
+    title: "Qué significa soñar que llamas y nadie responde",
     name: "llamar y que no te contesten",
     focus: "un pedido de contacto sin respuesta: un mensaje, una necesidad o una parte de ti que sigue marcando",
   },
@@ -2971,6 +3013,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "astucia dentro de la vida privada, un problema listo en casa, o una parte de ti que no se domestica",
   },
   "being-chased-by-a-fox": {
+    title: "Qué significa soñar que te persigue un zorro",
     name: "que te persiga un zorro",
     focus: "que te ganen con maña, una cacería más lista que la fuerza, o tu propia astucia volviéndose en tu contra",
   },
@@ -3167,6 +3210,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "una identidad más vieja que todavía cabe o no, un rol que te quedó chico, o el cuerpo recordando un yo más pequeño",
   },
   "wrong-clothes": {
+    title: "Qué significa soñar que llevas ropa inadecuada",
     name: "llevar la ropa equivocada",
     focus: "desajuste de rol y yo, vergüenza social, o llegar vestido para una vida que no es esta",
   },
@@ -3211,6 +3255,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "la sensación de ser testigo, escrutinio, o una parte de ti que no aparta la mirada",
   },
   blindness: {
+    title: "Qué significa soñar que pierdes la vista",
     name: "quedarse ciego",
     focus: "no querer ver, una temporada sin perspicacia, o una verdad que aún no puedes mirar",
   },
@@ -3219,6 +3264,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "vista interior, atención espiritual, o la pretensión de ver más de lo que permite el día común",
   },
   "injured-eyes": {
+    title: "Qué significa soñar con ojos heridos o que sangran",
     name: "ojos heridos o sangrando",
     focus: "ver con dolor, una vista que te cuesta, o una perspicacia que llegó como herida",
   },
@@ -3255,10 +3301,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "duelo sin un cuarto privado, vergüenza de sentir, o una necesidad que no espera un escenario mejor",
   },
   "unable-to-cry": {
+    title: "Qué significa soñar que no puedes llorar",
     name: "no poder llorar",
     focus: "desahogo bloqueado, un sentimiento trabado detrás de los ojos, o miedo de lo que pasaría si lo dejas empezar",
   },
   "someone-else-crying": {
+    title: "Qué significa soñar que otra persona llora",
     name: "otra persona llorando",
     focus: "duelo presenciado, una parte de ti hablando por otra cara, o un cuidado que no sabes cómo dar",
   },
@@ -3279,14 +3327,17 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "una voz que por fin tiene volumen, un límite dicho tarde y demasiado alto, o un calor que no se queda educado",
   },
   "someone-angry-at-you": {
+    title: "Qué significa soñar que alguien está enojado contigo",
     name: "alguien enojado contigo",
     focus: "calor proyectado, una conciencia con cara, o un conflicto que venías absorbiendo",
   },
   "unable-to-get-angry": {
+    title: "Qué significa soñar que no consigues enojarte",
     name: "no poder enojarse",
     focus: "calor tragado, un límite que no puedes formar, o una educación que te costó el sentimiento que necesitabas",
   },
   "breaking-things-in-anger": {
+    title: "Qué significa soñar que rompes cosas por enojo",
     name: "romper cosas de enojo",
     focus: "un sentimiento que necesita un objeto, daño como habla, o un calor que no tiene a dónde ir",
   },
@@ -3363,10 +3414,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "emoción inundando la vida privada: sentimientos subiendo dentro de la familia, la memoria o los cimientos personales",
   },
   "being-late": {
+    title: "Qué significa soñar que llegas tarde",
     name: "llegar tarde",
     summary: "el tiempo perdido, la ansiedad de rendimiento, un reloj que no se puede atrasar y el miedo de llegar después del momento que importaba",
   },
   "late-for-a-flight": {
+    title: "Qué significa soñar que llegas tarde a un vuelo",
     name: "llegar tarde a un vuelo",
     focus: "una salida que no puedes retener, una oportunidad que deja la puerta o el pánico de que un cambio mayor se vaya sin ti",
   },
