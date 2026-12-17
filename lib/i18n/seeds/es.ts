@@ -3346,26 +3346,32 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "calor que hizo su trabajo, un límite ahora visible, o la quietud que sigue a un fuego necesario",
   },
   "snake-and-water": {
+    title: "Qué significa soñar con una serpiente y agua",
     name: "serpiente y agua",
     focus: "una situación emocional que carga una amenaza escondida, o una transformación moviéndose por un sentimiento hondo",
   },
   "snake-and-baby": {
+    title: "Qué significa soñar con una serpiente y un bebé",
     name: "serpiente y bebé",
     focus: "un comienzo nuevo y vulnerable sombreado de miedo, o una alerta protectora alrededor de algo frágil",
   },
   "snake-and-fire": {
+    title: "Qué significa soñar con una serpiente y fuego",
     name: "serpiente y fuego",
     focus: "una amenaza combinada con cambio rápido: enojo, tentación o una transformación que se siente peligrosa",
   },
   "snake-and-house": {
+    title: "Qué significa soñar con una serpiente en una casa",
     name: "serpiente y casa",
     focus: "una amenaza o transformación dentro de tu vida privada, tu familia o tus cimientos personales",
   },
   "snake-and-pregnancy": {
+    title: "Qué significa soñar con una serpiente y un embarazo",
     name: "serpiente y embarazo",
     focus: "ansiedad, protección e instinto aguzado alrededor de algo importante que todavía se está formando",
   },
   "baby-and-death": {
+    title: "Qué significa soñar con un bebé y la muerte",
     name: "bebé y muerte",
     focus: "un final y un comienzo entrelazados: un capítulo que se cierra mientras otro, frágil, empieza",
   },
@@ -3374,18 +3380,22 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "vida nueva rodeada de emoción honda, o la vulnerabilidad de un comienzo dentro de una corriente emocional que cambia",
   },
   "death-and-water": {
+    title: "Qué significa soñar con la muerte y el agua",
     name: "muerte y agua",
     focus: "duelo y soltura moviéndose juntos, o un final procesado a través de una emoción honda",
   },
   "death-and-fire": {
+    title: "Qué significa soñar con la muerte y el fuego",
     name: "muerte y fuego",
     focus: "un final por destrucción y purificación: algo consumido para que otra cosa pueda empezar",
   },
   "spider-and-snake": {
+    title: "Qué significa soñar con una araña y una serpiente",
     name: "araña y serpiente",
     focus: "dos formas de amenaza a la vez: enredo paciente y golpe súbito, o desconfianza en capas",
   },
   "cat-and-dog": {
+    title: "Qué significa soñar con un gato y un perro",
     name: "gato y perro",
     focus: "la tensión entre independencia y lealtad, o dos estilos de relación en conflicto",
   },
@@ -3394,22 +3404,27 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "confianza y amenaza lado a lado: lealtad puesta a prueba, o una alerta dentro de una relación de confianza",
   },
   "wedding-and-death": {
+    title: "Qué significa soñar con una boda y la muerte",
     name: "boda y muerte",
     focus: "compromiso y final entrelazados: una identidad vieja que se cierra mientras empieza un capítulo nuevo y vinculante",
   },
   "wedding-and-blood": {
+    title: "Qué significa soñar con una boda y sangre",
     name: "boda y sangre",
     focus: "un compromiso marcado por costo, sacrificio o tensión familiar, o una unión que se siente manchada de conflicto o pérdida",
   },
   "teeth-and-blood": {
+    title: "Qué significa soñar con dientes y sangre",
     name: "dientes y sangre",
     focus: "una pérdida que cuesta algo vital: confianza, salud o palabras que hieren al salir",
   },
   "fire-and-water": {
+    title: "Qué significa soñar con fuego y agua",
     name: "fuego y agua",
     focus: "fuerzas opuestas en una sola escena: pasión contra emoción, destrucción contra renovación, o un conflicto que busca equilibrio",
   },
   "house-and-water": {
+    title: "Qué significa soñar con una casa y agua",
     name: "casa y agua",
     focus: "emoción inundando la vida privada: sentimientos subiendo dentro de la familia, la memoria o los cimientos personales",
   },
@@ -3424,18 +3439,22 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "una salida que no puedes retener, una oportunidad que deja la puerta o el pánico de que un cambio mayor se vaya sin ti",
   },
   "late-for-a-wedding": {
+    title: "Qué significa soñar que llegas tarde a una boda",
     name: "llegar tarde a una boda",
     focus: "perder un voto, llegar cuando el lazo ya está sellado o la ansiedad de no presentarte a un compromiso",
   },
   "running-late": {
+    title: "Qué significa soñar que corres porque llegas tarde",
     name: "ir corriendo, tarde",
     focus: "urgencia sin tiempo suficiente, un cuerpo que no alcanza el horario o una vida más rápida de lo que puedes vestir",
   },
   "late-to-an-appointment": {
+    title: "Qué significa soñar que llegas tarde a una cita",
     name: "llegar tarde a una cita",
     focus: "una reunión para la que no estás listo, un juicio ya sentado o el temor de entrar después de que te llamaron",
   },
   "missed-the-event": {
+    title: "Qué significa soñar que te pierdes un evento",
     name: "perderse el evento por completo",
     focus: "llegar a una sala vacía, un capítulo ya cerrado o el duelo de que el momento se acabó mientras aún te preparabas",
   },
@@ -3456,6 +3475,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un final hecho visible, privacidad sostenida o un capítulo frente al cual estás afuera",
   },
   "door-that-wont-open": {
+    title: "Qué significa soñar con una puerta que no se abre",
     name: "una puerta que no abre",
     focus: "esfuerzo contra un umbral trabado, la llave equivocada o un cambio que no acepta tu tiempo",
   },
@@ -3492,6 +3512,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "vida enraizada, crecimiento a lo largo de años, un linaje familiar y una estructura viva que ofrece abrigo y un modo de subir",
   },
   "climbing-a-tree": {
+    title: "Qué significa soñar que subes a un árbol",
     name: "subir a un árbol",
     focus: "elevarte con tus propios miembros, buscar una vista más amplia o dejar el suelo sin abandonar las raíces",
   },
@@ -3544,6 +3565,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un vínculo real reaparecido de noche, protección o una cualidad suya que la vida despierta estaba demasiado ocupada para ver",
   },
   "lost-child": {
+    title: "Qué significa soñar que pierdes de vista a un niño",
     name: "un niño al que pierdes de vista",
     focus: "miedo a fallar una responsabilidad, un yo más joven que no encuentras o un lazo que se te fue de vista",
   },
@@ -3556,6 +3578,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "protección urgente, un comienzo vulnerable bajo amenaza o el pánico de que la inocencia no sobreviva la habitación",
   },
   "talking-to-a-child": {
+    title: "Qué significa soñar que hablas con un niño",
     name: "hablar con un niño",
     focus: "guía, una conversación con tu yo más joven o una verdad más simple que habías dejado de usar",
   },
@@ -3564,10 +3587,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "un vínculo deshecho en lo legal y en lo emocional, lealtad dividida y la identidad que queda cuando un pacto termina",
   },
   "getting-divorced": {
+    title: "Qué significa soñar que te divorcias",
     name: "divorciarse",
     focus: "un final que vives o temes, una forma legal dada a una ruptura privada o el trabajo de volver a ser una sola persona",
   },
   "parents-divorcing": {
+    title: "Qué significa soñar que tus padres se divorcian",
     name: "los padres se divorcian",
     focus: "una ruptura de infancia que se repite, lealtad partida entre dos orígenes o el miedo de que el primer hogar pueda deshacerse",
   },
@@ -3580,10 +3605,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "alivio tras una constricción larga, un yo que regresa o permiso de querer una vida que el matrimonio no podía sostener",
   },
   "fighting-over-divorce": {
+    title: "Qué significa soñar que discutes por el divorcio",
     name: "pelear por el divorcio",
     focus: "lo que sigue en disputa cuando el amor termina: hijos, casa, historia o la última pelea sobre quién tuvo la culpa",
   },
   fighting: {
+    title: "Qué significa soñar que te peleas con alguien",
     name: "pelear",
     summary: "conflicto vuelto físico, un límite que llegó como un golpe y el deseo de ganar una lucha que no se puede resolver con palabras",
   },
@@ -3592,18 +3619,22 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "conflicto público, una lucha sin cuarto privado o una ira que se derramó a la calle",
   },
   "fighting-a-friend": {
+    title: "Qué significa soñar que te peleas con un amigo",
     name: "pelear con un amigo",
     focus: "lealtad que se vuelve choque, una cercanía que ya no puede ser cortés o un vínculo puesto a prueba por la fuerza",
   },
   "fighting-family": {
+    title: "Qué significa soñar que te peleas con tu familia",
     name: "pelear con la familia",
     focus: "una guerra vieja de casa, conflicto heredado o un amor que solo sabe golpear",
   },
   "winning-a-fight": {
+    title: "Qué significa soñar que ganas una pelea",
     name: "ganar una pelea",
     focus: "agencia recuperada, un límite sostenido o la fantasía de que la fuerza termine lo que las palabras no pudieron",
   },
   "unable-to-fight": {
+    title: "Qué significa soñar que no puedes pelear",
     name: "no poder pelear",
     focus: "agencia congelada, un golpe que no puedes devolver o la impotencia de ver fallar tus propias manos",
   },
@@ -3645,6 +3676,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un umbral después de un sentirse morir, juicio en la puerta o el último permiso antes del descanso",
   },
   "being-in-heaven": {
+    title: "Qué significa soñar que estás en el cielo",
     name: "estar en el cielo",
     focus: "alivio después del esfuerzo, un hogar que por fin encaja o una paz tan completa que pregunta qué estabas soportando",
   },
@@ -3653,10 +3685,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "reencuentro después de una pérdida, consuelo de que el duelo no es la última palabra o la visita de un lazo que la muerte no canceló",
   },
   "denied-entry-to-heaven": {
+    title: "Qué significa soñar que no te dejan entrar al cielo",
     name: "no dejar entrar al cielo",
     focus: "indignidad, una medida que temes no haber cumplido o un descanso que no se abre hasta que algo se repare",
   },
   "falling-from-heaven": {
+    title: "Qué significa soñar que caes del cielo",
     name: "caer del cielo",
     focus: "inocencia perdida, exilio de una paz que tenías o el golpe de volver al clima ordinario",
   },
@@ -3665,22 +3699,27 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "la mente del día y la de la noche en un mismo cielo: claridad que se encuentra con la intuición, o un ciclo que necesita luz y oscuridad",
   },
   "door-and-keys": {
+    title: "Qué significa soñar con una puerta y varias llaves",
     name: "puerta y llaves",
     focus: "un umbral y el permiso para cruzarlo: acceso, la herramienta correcta o una habitación que no abre sin el objeto pequeño",
   },
   "heaven-and-death": {
+    title: "Qué significa soñar con el cielo y la muerte",
     name: "cielo y muerte",
     focus: "un final que se abre al descanso o al reencuentro, o un duelo que pregunta si el amor sigue más allá de la última habitación",
   },
   "divorce-and-wedding": {
+    title: "Qué significa soñar con un divorcio y una boda",
     name: "divorcio y boda",
     focus: "un pacto deshecho junto a la imagen de cómo empezó: final y voto en la misma noche",
   },
   "fighting-and-blood": {
+    title: "Qué significa soñar con una pelea y sangre",
     name: "pelea y sangre",
     focus: "un conflicto que ya costó vitalidad: una lucha que ya no es solo verbal o una ira que dejó marca",
   },
   "tree-and-house": {
+    title: "Qué significa soñar con un árbol y una casa",
     name: "árbol y casa",
     focus: "crecimiento vivo dentro de los cimientos privados, un linaje que toma las habitaciones o una naturaleza que no se queda fuera del yo",
   },
@@ -3790,10 +3829,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     aliases: ["papa", "el sumo pontífice", "el santo padre", "el vaticano", "soñar con el papa", "ver al papa en sueños"],
   },
   "meeting-the-pope": {
+    title: "Qué significa soñar que conoces al papa",
     name: "conocer al papa",
     focus: "ser visto por una autoridad que respetas, un deseo de aprobación o una pregunta que quieres que alguien más sabio resuelva",
   },
   "talking-to-the-pope": {
+    title: "Qué significa soñar que hablas con el papa",
     name: "hablar con el papa",
     focus: "una conversación con tu propia conciencia, un consejo que ya estás listo para oír o una confesión que no has hecho en voz alta",
   },
@@ -3806,10 +3847,12 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "el fin de una era de autoridad, un cimiento que tiembla o un cambio de liderazgo que te deja sin saber a quién seguir",
   },
   "becoming-the-pope": {
+    title: "Qué significa soñar que eres el papa",
     name: "ser el papa",
     focus: "una responsabilidad más grande de la que pediste, visibilidad repentina o el miedo a que esperen que tengas todas las respuestas",
   },
   "pope-visiting-your-home": {
+    title: "Qué significa soñar que el papa visita tu casa",
     name: "el papa visitando tu casa",
     focus: "tu vida privada juzgada u honrada, el deseo de reconciliar a la familia o valores que vuelven a entrar en la casa",
   },
@@ -3980,6 +4023,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "algo echado a perder en lo que te nutre, desconfianza ante un regalo o un asco que te has ido tragando",
   },
   "worms-coming-out-of-body": {
+    title: "Qué significa soñar con gusanos que salen del cuerpo",
     name: "gusanos saliendo del cuerpo",
     focus: "soltar algo tóxico, ansiedad por la salud o un problema oculto que por fin se va",
   },
@@ -4281,6 +4325,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "anhelo, seducción, lo femenino profundo, una vida entre dos mundos y emociones que te arrastran bajo la superficie",
   },
   "being-a-mermaid": {
+    title: "Qué significa soñar que eres una sirena",
     name: "ser una sirena",
     focus: "vivir entre dos mundos, libertad en tus emociones o una identidad que no encaja en tierra firme",
   },
@@ -4309,6 +4354,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un toque de suerte, una fe que hace posibles las cosas o un encantamiento que puede desvanecerse",
   },
   "being-a-fairy": {
+    title: "Qué significa soñar que eres un hada",
     name: "ser un hada",
     focus: "ligereza, un espíritu creativo y libre o escapar de responsabilidades pesadas",
   },
@@ -4333,6 +4379,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "un poder que liberaste y no puedes controlar, un deseo que salió al revés o una consecuencia que no planeaste",
   },
   "becoming-a-genie": {
+    title: "Qué significa soñar que te conviertes en un genio",
     name: "convertirte en genio",
     focus: "cumplir los deseos de todos menos los tuyos, mucha capacidad con poca libertad o el anhelo de ser liberado",
   },
@@ -4341,6 +4388,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     summary: "sabiduría, conocimiento oculto, un mentor, el poder de transformar y la parte de ti que sabe más de lo que dice",
   },
   "being-a-wizard": {
+    title: "Qué significa soñar que eres un mago",
     name: "ser un mago",
     focus: "descubrir tu propio poder, dominar una situación o hacerte responsable de los cambios que puedes provocar",
   },
@@ -4353,6 +4401,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "el consejo de un mentor o de alguien mayor, sabiduría interior o respuestas que llegan con paciencia",
   },
   "wizard-casting-a-spell": {
+    title: "Qué significa soñar con un mago que lanza un hechizo",
     name: "un mago lanzando un hechizo",
     focus: "un punto de inflexión, una influencia que no puedes ver o palabras que cambian la realidad",
   },

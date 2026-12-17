@@ -1,3 +1,4 @@
+import { ES_READINGS_05 } from "./es-readings-05";
 import { ES_READINGS_04 } from "./es-readings-04";
 import { ES_READINGS_03 } from "./es-readings-03";
 import { ES_READINGS_02 } from "./es-readings-02";
@@ -883,4 +884,5 @@ export const ENTRY_OVERRIDES_ES: Record<string, EntryL10nOverride> = {
   ...ES_READINGS_02,
   ...ES_READINGS_03,
   ...ES_READINGS_04,
+  ...ES_READINGS_05,
 };
