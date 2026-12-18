@@ -1,3 +1,4 @@
+import { EDITED_EN } from "./i18n/entry-overrides/legacy-en";
 import { MUSIC_CONTENT } from "./dreams/music-content";
 import { MUD_CONTENT } from "./dreams/mud-content";
 import { HURRICANE_CONTENT } from "./dreams/hurricane-content";
@@ -7825,6 +7826,10 @@ function buildDictionary() {
     }
   }
 
+  for (const entry of entries) {
+    const edit = EDITED_EN[entry.slug];
+    if (edit) Object.assign(entry, edit);
+  }
   return entries;
 }
 
