@@ -3,7 +3,8 @@ import test from "node:test";
 import { getDreamEntry, PARENT_DREAMS } from "./dream-dictionary";
 import { DICTIONARY_LOCALES } from "./i18n/config";
 import { getLocalizedEntry } from "./i18n/localize-dictionary";
-import { MUSIC_CONTENT } from "./dreams/music-content";
+import { EDITED_EN } from "./i18n/entry-overrides/legacy-en";
+import { ENTRY_OVERRIDES } from "./i18n/entry-overrides";
 import { guideTextLinks, isKnownGuideHref } from "./guideLinks";
 
 const proseKeys = ["introduction", "general", "psychological", "spiritual", "islamic", "biblical"] as const;
@@ -13,7 +14,7 @@ test("the new article is the dictionary target for the musical-notes map icon", 
   const entry = getDreamEntry("music");
   assert.ok(entry);
   assert.equal(entry.icon, "🎶");
-  assert.equal(entry.updatedAt, "2026-12-15");
+  assert.equal(entry.updatedAt, "2026-12-18");
   for (const slug of entry.relatedSymbols) assert.ok(getDreamEntry(slug), slug);
 });
 
@@ -21,7 +22,7 @@ test("every language has a complete native article, related links, eight scenari
   for (const locale of DICTIONARY_LOCALES) {
     const entry = getLocalizedEntry("music", locale);
     assert.ok(entry, locale);
-    assert.deepEqual(entry.sections, MUSIC_CONTENT[locale].sections);
+    assert.deepEqual(entry.sections, (locale === "en" ? EDITED_EN : ENTRY_OVERRIDES[locale]).music.sections);
     let links = 0;
     for (const key of proseKeys) {
       assert.ok(entry.sections[key].length >= 2, `${locale}/${key}`);

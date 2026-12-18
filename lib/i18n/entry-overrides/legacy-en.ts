@@ -110,7 +110,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You wave your family ahead",
-          "meaning": "Watching them disappear into the [airport](/dreams/airport) might bring relief at sparing them a delay, followed by a sharp wish that one person had stayed."
+          "meaning": "Watching them disappear into the airport might bring relief at sparing them a delay, followed by a sharp wish that one person had stayed."
         }
       ],
       "faq": [
@@ -136,13 +136,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "angel": {
     "sections": {
       "introduction": [
-        "Somebody is sitting on the stairs outside the intensive care unit. You know this is an angel, although all you can see is a pair of wet shoes and a dark coat. You sit down too. For the first time since the phone rang, you can hear the [rain](/dreams/rain) against the glass. By morning you have forgotten the face and every word you exchanged. Yet you remember exactly how much room the stranger made for you on that narrow step. You can still feel the cold stone under your palms."
+        "Somebody is sitting on the stairs outside the intensive care unit. You know this is an angel, although all you can see is a pair of wet shoes and a dark coat. You sit down too. For the first time since the phone rang, you can hear the rain against the glass. By morning you have forgotten the face and every word you exchanged. Yet you remember exactly how much room the stranger made for you on that narrow step. You can still feel the cold stone under your palms."
       ],
       "general": [
-        "An angel in a dream can give a very particular kind of help a recognizable shape. Think about what changed in the room. If the visitor sat beside you while the [door](/dreams/door) stayed firmly shut, perhaps the gift was having company during a wait nobody could shorten. An angel who held the door open might speak to a different need, the courage to go in and see for yourself. There is a third possibility if you were content to sit on the stairs until the angel arrived. Was someone asking you to take a step before you felt ready to move?"
+        "An angel in a dream can give a very particular kind of help a recognizable shape. Think about what changed in the room. If the visitor sat beside you while the door stayed firmly shut, perhaps the gift was having company during a wait nobody could shorten. An angel who held the door open might speak to a different need, the courage to go in and see for yourself. There is a third possibility if you were content to sit on the stairs until the angel arrived. Was someone asking you to take a step before you felt ready to move?"
       ],
       "psychological": [
-        "Sometimes a familiar gesture survives the transformation of an ordinary person into an extraordinary visitor. Perhaps your [mother](/dreams/mother) always moved her bag to make a place for you before asking how you were. Such small acts can be easier to remember through a movement than through a face. Try describing the angel to someone without mentioning wings, clothes or light. As you explain what the visitor actually did, you may recognize an expression of care you have missed receiving, or one you recently learned to offer."
+        "Sometimes a familiar gesture survives the transformation of an ordinary person into an extraordinary visitor. Perhaps your mother always moved her bag to make a place for you before asking how you were. Such small acts can be easier to remember through a movement than through a face. Try describing the angel to someone without mentioning wings, clothes or light. As you explain what the visitor actually did, you may recognize an expression of care you have missed receiving, or one you recently learned to offer."
       ],
       "spiritual": [
         "A quiet encounter can leave you wanting to pass something on. Think of a person whose circumstances you have been trying hard to improve. Would they enjoy an hour together without having to report on their progress? The space beside the angel might suggest a way to be present when you are fresh out of useful advice and still have time to give."
@@ -200,16 +200,16 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A baby dream can bring the pleasure of being needed into contact with the cost of being constantly available. If you care for an infant, a familiar morning may have given you the entire scene. There is room to notice what changed in the retelling. Perhaps this time somebody saw that you had missed breakfast. If babies rarely feature in your day, consider where you have become the first person everyone calls. A new colleague may rely on you to explain the unwritten rules of a workplace. Which parts of that relationship would you miss if they could manage without you tomorrow?"
       ],
       "psychological": [
-        "An infant gives you very little verbal feedback. A few minutes of [crying](/dreams/crying) can send you back through every small decision you made since the last feed. If you kept checking the baby's face for approval, you might recognize that habit from a relationship with someone who rarely tells you what they need. Notice whether the dream allowed you to make a second attempt. Finding a comfortable position after several awkward tries can be an unexpectedly kind picture of how people learn to care for each other."
+        "An infant gives you very little verbal feedback. A few minutes of crying can send you back through every small decision you made since the last feed. If you kept checking the baby's face for approval, you might recognize that habit from a relationship with someone who rarely tells you what they need. Notice whether the dream allowed you to make a second attempt. Finding a comfortable position after several awkward tries can be an unexpectedly kind picture of how people learn to care for each other."
       ],
       "spiritual": [
-        "There is a particular discipline in keeping still while a [child](/dreams/child) sleeps on you. The phone may be within reach, the dishes piled high, and for a little while your attention stays with the rise and fall of a small back. Where else would you welcome a stretch of time in which giving your full attention to one person felt like enough?"
+        "There is a particular discipline in keeping still while a child sleeps on you. The phone may be within reach, the dishes piled high, and for a little while your attention stays with the rise and fall of a small back. Where else would you welcome a stretch of time in which giving your full attention to one person felt like enough?"
       ],
       "islamic": [
         "For a Muslim reader, the moment somebody places a baby in your arms might bring up the question of trust. Who gave you that responsibility, and did they also show you how to hold the little one comfortably? If you have been trying to meet a family obligation alone, the offer of help in the dream may be worth discussing with a relative who knows the household well."
       ],
       "biblical": [
-        "In Exodus 2 the infant Moses survives through the efforts of several people. His sister watches from a distance and speaks up at a crucial moment. A reader drawn to that scene might notice the people at the edges of the dream. Who brought the blanket, opened the [door](/dreams/door) or made breakfast while you were occupied? Their contributions may come into focus only in the retelling."
+        "In Exodus 2 the infant Moses survives through the efforts of several people. His sister watches from a distance and speaks up at a crucial moment. A reader drawn to that scene might notice the people at the edges of the dream. Who brought the blanket, opened the door or made breakfast while you were occupied? Their contributions may come into focus only in the retelling."
       ],
       "commonScenarios": [
         {
@@ -252,13 +252,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "baby-and-water": {
     "sections": {
       "introduction": [
-        "The bath is yellow plastic, just like the one in an old family photograph. A [baby](/dreams/baby) kicks a fan of warm [water](/dreams/water) across your glasses and laughs when you blink. You take them off to wipe the lenses on your sleeve. By the time you put them back on, the sides of the bath have stretched to the far walls of a swimming pool. The child is still laughing. You are suddenly very conscious of how far away the other adults are."
+        "The bath is yellow plastic, just like the one in an old family photograph. A baby kicks a fan of warm water across your glasses and laughs when you blink. You take them off to wipe the lenses on your sleeve. By the time you put them back on, the sides of the bath have stretched to the far walls of a swimming pool. The child is still laughing. You are suddenly very conscious of how far away the other adults are."
       ],
       "general": [
         "Where did the pleasure end for you? Sometimes it is the first splash, especially when everyone else seems to find the mess delightful and you know who will be cleaning up. Sometimes the joy lasts until you realize you can no longer touch the bottom. A dream about a baby in water can turn on a change in scale. A responsibility you accepted quite happily under one set of conditions may have grown beyond anything you agreed to. Remember who was there when the bath became a pool. Did anybody else notice that the job now called for another pair of hands?"
       ],
       "psychological": [
-        "Watching a small child enjoy an experience you find frightening can leave you with two competing impulses. You want to join in the laughter and you want to call a halt immediately. That conflict can show up when somebody you love is ready for more independence than you feel comfortable granting. If the dream involved [drowning](/dreams/drowning), the immediate terror may eclipse every other feeling. Give yourself time before trying to find a lesson in it. A vivid nightmare can also follow a disturbing story you heard recently."
+        "Watching a small child enjoy an experience you find frightening can leave you with two competing impulses. You want to join in the laughter and you want to call a halt immediately. That conflict can show up when somebody you love is ready for more independence than you feel comfortable granting. If the dream involved drowning, the immediate terror may eclipse every other feeling. Give yourself time before trying to find a lesson in it. A vivid nightmare can also follow a disturbing story you heard recently."
       ],
       "spiritual": [
         "The sound of a delighted squeal might be the part of the dream you most want to recover. What did you enjoy together before the room changed shape? In a season of heavy responsibility, taking pleasure in another person's delight can feel almost extravagant. You might want to tell someone about the funny part of the dream as well as the fright."
@@ -310,10 +310,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "being-chased": {
     "sections": {
       "introduction": [
-        "The footsteps stop when you stop. You tell yourself it could be an echo and take three quick steps up the [stairs](/dreams/stairs). This time there is a fourth sound. You run. On every landing you pass a familiar doormat, a bicycle and a pair of muddy boots. You could knock at any of these apartments, yet you keep climbing toward the roof. In the morning you can still hear that extra footfall. You have absolutely no idea whose shoe made it."
+        "The footsteps stop when you stop. You tell yourself it could be an echo and take three quick steps up the stairs. This time there is a fourth sound. You run. On every landing you pass a familiar doormat, a bicycle and a pair of muddy boots. You could knock at any of these apartments, yet you keep climbing toward the roof. In the morning you can still hear that extra footfall. You have absolutely no idea whose shoe made it."
       ],
       "general": [
-        "Being chased in a dream can make the route you chose as revealing as the identity of whoever followed you. Suppose you ran past a dozen people on your way to a particular friend's [house](/dreams/house). You already knew whose help you wanted. If you took a long detour to avoid being seen by anyone, perhaps the prospect of explaining your fear seemed almost as daunting as the pursuit. Try drawing a rough map of the chase. Mark the point at which you first felt safe, if there was one. What could you do there that you couldn't do a few streets back?"
+        "Being chased in a dream can make the route you chose as revealing as the identity of whoever followed you. Suppose you ran past a dozen people on your way to a particular friend's house. You already knew whose help you wanted. If you took a long detour to avoid being seen by anyone, perhaps the prospect of explaining your fear seemed almost as daunting as the pursuit. Try drawing a rough map of the chase. Mark the point at which you first felt safe, if there was one. What could you do there that you couldn't do a few streets back?"
       ],
       "psychological": [
         "One way to understand a chase is to notice where your attention went. Perhaps you spent so much time listening behind you that you missed the exit. A similar narrowing of attention can happen during a difficult week when the possibility of another urgent request makes it hard to finish the task in front of you. Sometimes the connection is much more direct. A frightening journey home or an especially vivid scene in a film can supply the sound of approaching feet all by itself."
@@ -330,7 +330,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "commonScenarios": [
         {
           "title": "A dog gains on you",
-          "meaning": "A barking [dog](/dreams/dog) you once knew as a friendly companion may capture the shock of an abrupt change in someone's behavior."
+          "meaning": "A barking dog you once knew as a friendly companion may capture the shock of an abrupt change in someone's behavior."
         },
         {
           "title": "You run in slow motion",
@@ -408,7 +408,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "The aisle seems endless",
-          "meaning": "The exhausting search for your row might be an echo of [running through the terminal](/dreams/running-through-airport) before boarding. When did you expect to be able to rest?"
+          "meaning": "The exhausting search for your row might be an echo of running through the terminal before boarding. When did you expect to be able to rest?"
         }
       ],
       "faq": [
@@ -474,7 +474,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You watch your plane leave empty",
-          "meaning": "Seeing the aircraft take off without a single passenger can capture the frustration of having a solution in plain sight that nobody at the [airport](/dreams/airport) will let you use."
+          "meaning": "Seeing the aircraft take off without a single passenger can capture the frustration of having a solution in plain sight that nobody at the airport will let you use."
         }
       ],
       "faq": [
@@ -500,7 +500,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "being-naked": {
     "sections": {
       "introduction": [
-        "You are halfway through giving directions to a visitor at your old [school](/dreams/school) when you glance down and realize you are wearing only your [shoes](/dreams/shoes). The visitor thanks you politely and heads off toward the gym. A group of teachers walks past without a second look. You can feel the heat climbing into your cheeks as you try to remember where you left your coat. Then the visitor comes back. Could you show them the way? The hallways have changed since they were here last."
+        "You are halfway through giving directions to a visitor at your old school when you glance down and realize you are wearing only your shoes. The visitor thanks you politely and heads off toward the gym. A group of teachers walks past without a second look. You can feel the heat climbing into your cheeks as you try to remember where you left your coat. Then the visitor comes back. Could you show them the way? The hallways have changed since they were here last."
       ],
       "general": [
         "The peculiar thing about being naked in public in a dream is how often you have another job to do at the same time. You may be giving a speech, buying bread or helping somebody find a classroom. One way into the dream is to finish that errand in your imagination. Would you still feel uncomfortable once the visitor reached the gym? If the embarrassment fades as soon as you have done what was expected of you, there may be a connection with a role you feel poorly equipped to fill. A lingering wish to cover up deserves its own hearing too."
@@ -509,7 +509,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Picture the room from the visitor's point of view. They might be so preoccupied with getting lost that they barely register the person helping them. The gap between how visible you feel and how much attention others actually pay can be enormous. If someone in the dream did point or laugh, remember who came to your defense. A colleague who handed you their jacket may matter more to you today than the whole row of faces you feared would turn your way."
       ],
       "spiritual": [
-        "Choosing what to share about yourself is part of being honest with other people. You can tell a friend that a difficult year has changed you and still keep the details private. Try imagining a rack of [clothes](/dreams/clothes) in the hallway. What would you put on if you knew everyone would respect your choice, including the choice to go home?"
+        "Choosing what to share about yourself is part of being honest with other people. You can tell a friend that a difficult year has changed you and still keep the details private. Try imagining a rack of clothes in the hallway. What would you put on if you knew everyone would respect your choice, including the choice to go home?"
       ],
       "islamic": [
         "A Muslim reader who values modesty may wake particularly upset by an involuntary moment of exposure. A scene that unfolded in sleep says little about the choices you make in public. If someone quietly stood between you and the crowd, you might remember their discretion the next time a person near you makes a mistake and looks around to see who noticed."
@@ -558,13 +558,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "car": {
     "sections": {
       "introduction": [
-        "The seat is too far forward and the rearview [mirror](/dreams/mirror) points at the ceiling. Somebody has been driving your car. When you turn the key, the radio plays a station you loved at seventeen. There is even a cassette wedged into the gap beside the handbrake. You reach for it and recognize your own handwriting on the label. Now you know who had the car before you. The person who left everything at the wrong height was you, years before you learned this route by heart."
+        "The seat is too far forward and the rearview mirror points at the ceiling. Somebody has been driving your car. When you turn the key, the radio plays a station you loved at seventeen. There is even a cassette wedged into the gap beside the handbrake. You reach for it and recognize your own handwriting on the label. Now you know who had the car before you. The person who left everything at the wrong height was you, years before you learned this route by heart."
       ],
       "general": [
-        "A car in a dream can hold several versions of your life at once. You may be driving the family station wagon to a job you started last week, or trying to fit three children into the little car you bought with your first paycheck. Pay attention to what still fits. An old route might feel wonderfully easy until you reach the turn for a [house](/dreams/house) where nobody you know lives anymore. A cramped seat might say more about how your circumstances have changed than about how well you are handling the wheel. What adjustment made the rest of the drive possible?"
+        "A car in a dream can hold several versions of your life at once. You may be driving the family station wagon to a job you started last week, or trying to fit three children into the little car you bought with your first paycheck. Pay attention to what still fits. An old route might feel wonderfully easy until you reach the turn for a house where nobody you know lives anymore. A cramped seat might say more about how your circumstances have changed than about how well you are handling the wheel. What adjustment made the rest of the drive possible?"
       ],
       "psychological": [
-        "Passengers can change the experience of driving without saying a word. Put your [father](/dreams/father) in the seat beside you and you might find yourself checking every sign twice, especially if he taught you to drive. With a sleeping friend in the back, you might go miles out of your way to avoid a bumpy stretch. Think about a recent decision you describe as entirely your own. Whose comfort or approval did you take into account before choosing the road you wanted to follow?"
+        "Passengers can change the experience of driving without saying a word. Put your father in the seat beside you and you might find yourself checking every sign twice, especially if he taught you to drive. With a sleeping friend in the back, you might go miles out of your way to avoid a bumpy stretch. Think about a recent decision you describe as entirely your own. Whose comfort or approval did you take into account before choosing the road you wanted to follow?"
       ],
       "spiritual": [
         "A familiar car can be one of the few places where you have the quiet to hear yourself think. If the dream lingered in the driveway with the engine off, perhaps those few minutes mattered more than the destination. What would you like to carry from that silence into the busy room waiting on the other side of the front door?"
@@ -619,16 +619,16 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A cat you have never seen before walks into the kitchen and heads straight for the drawer where you keep the tea towels. It sits down and waits. You open the drawer, and the cat hooks out a faded blue cloth with one claw. You remember spreading that towel on a chair for a pet you lost years ago. The visitor turns around twice on the cloth and goes to sleep. For the rest of the dream you make breakfast as quietly as possible."
       ],
       "general": [
-        "A cat can turn a place into a home simply by settling somewhere it feels safe. Perhaps the pleasure of this visit was seeing a new arrival make use of something you had kept for sentimental reasons. For someone who dislikes cats, the very same scene might feel like an astonishing intrusion. Start with your first impulse when the animal walked through the [door](/dreams/door). Did you want to find its owner, put out a dish of water or make sure it stayed away from the counters? Each choice gives you a different way to think about an unexpected claim on your hospitality."
+        "A cat can turn a place into a home simply by settling somewhere it feels safe. Perhaps the pleasure of this visit was seeing a new arrival make use of something you had kept for sentimental reasons. For someone who dislikes cats, the very same scene might feel like an astonishing intrusion. Start with your first impulse when the animal walked through the door. Did you want to find its owner, put out a dish of water or make sure it stayed away from the counters? Each choice gives you a different way to think about an unexpected claim on your hospitality."
       ],
       "psychological": [
         "Living with a cat teaches you to read signals small enough to miss. An ear turns, a tail begins to twitch, and the animal that was purring a second ago wants to get down. A sudden scratch in a dream can capture the sting of finding out too late that somebody wanted space. It can also bring back a real encounter with a frightened animal. Remember the few seconds before the scratch. Did you see the warning or were you as surprised as the cat?"
       ],
       "spiritual": [
-        "There is a form of affection that consists entirely of leaving the warmest chair free. A sleeping cat can bring that quiet pleasure to mind. Consider a friendship in which you can spend an afternoon together reading separate books. What lets you feel welcome in that person's [house](/dreams/house) even when neither of you has anything particularly interesting to say? Perhaps it starts with knowing exactly where you can sit."
+        "There is a form of affection that consists entirely of leaving the warmest chair free. A sleeping cat can bring that quiet pleasure to mind. Consider a friendship in which you can spend an afternoon together reading separate books. What lets you feel welcome in that person's house even when neither of you has anything particularly interesting to say? Perhaps it starts with knowing exactly where you can sit."
       ],
       "islamic": [
-        "For a Muslim reader, an animal waiting at the kitchen doorstep might prompt a reflection on mercy in ordinary domestic life. Perhaps you remember a relative who kept a bowl of clean [water](/dreams/water) outside through the hottest months. What did you learn from watching somebody take the trouble to care for a creature that might never come close enough to touch?"
+        "For a Muslim reader, an animal waiting at the kitchen doorstep might prompt a reflection on mercy in ordinary domestic life. Perhaps you remember a relative who kept a bowl of clean water outside through the hottest months. What did you learn from watching somebody take the trouble to care for a creature that might never come close enough to touch?"
       ],
       "biblical": [
         "Psalm 104 pictures a world in which many creatures have their own places to rest and find food. A Christian who enjoyed watching a cat pick out a sleeping spot might take pleasure in that broad view of belonging. The animal has its own errands and preferences. How did it feel to be allowed a glimpse of a life that goes on while you are away?"
@@ -674,7 +674,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cat-and-bird": {
     "sections": {
       "introduction": [
-        "Your [cat](/dreams/cat) has gone perfectly still on the kitchen windowsill. Outside, a little [bird](/dreams/bird) is tugging at a length of red wool caught in the hedge. You enjoy watching them both until you notice the window is open a few inches. Now even getting up from your chair feels risky. The scrape of a wooden leg on the tiles could startle the bird into flight or send the cat straight through the gap. You hold your breath as the wool comes loose."
+        "Your cat has gone perfectly still on the kitchen windowsill. Outside, a little bird is tugging at a length of red wool caught in the hedge. You enjoy watching them both until you notice the window is open a few inches. Now even getting up from your chair feels risky. The scrape of a wooden leg on the tiles could startle the bird into flight or send the cat straight through the gap. You hold your breath as the wool comes loose."
       ],
       "general": [
         "A dream about a cat and a bird can place you in the awkward position of wanting two creatures you love to get what they want. You know how much the cat enjoys a chase. You can also picture the red wool woven into a nest. That split loyalty may feel familiar if two friends have applied for the same job or a family celebration falls on a day somebody needs you elsewhere. Which animal did you follow with your eyes when they moved apart? The answer may reveal a preference you have been reluctant to admit even in the privacy of your own kitchen."
@@ -686,7 +686,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A few strands of wool can be rubbish to one household and building material to another. If you woke thinking about what the bird carried away, consider the small things you have been able to spare lately. Somebody else may have made unexpectedly good use of an introduction, a free afternoon or a few words you barely remember offering them."
       ],
       "islamic": [
-        "A Muslim reader might think about the care owed to both creatures within reach. Imagine gently moving the cat into another room and closing the [door](/dreams/door) until the bird has finished its work. An act of mercy can be as unremarkable as changing the arrangement of a room. Who has quietly made an adjustment like that for your benefit recently?"
+        "A Muslim reader might think about the care owed to both creatures within reach. Imagine gently moving the cat into another room and closing the door until the bird has finished its work. An act of mercy can be as unremarkable as changing the arrangement of a room. Who has quietly made an adjustment like that for your benefit recently?"
       ],
       "biblical": [
         "In Matthew 6 Jesus invites listeners to look at the birds as he speaks about worry. A Christian reader might return to the sight of the bird busily freeing a thread. What did you enjoy about watching it work before you saw the opening in the window? There may be room in your attention for that pleasure alongside your concern about the cat."
@@ -735,16 +735,16 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "You and your sister are clearing out the kitchen cupboards when a chipped yellow cup turns up behind the good china. You both reach for it. She remembers drinking hot chocolate from it every Sunday. You remember painting it at school and carrying it home on the bus in a box stuffed with newspaper. Before either of you can make a case for keeping it, your sister fills it with water and puts a cutting from the windowsill in it. You wake up wondering whose windowsill it was."
       ],
       "general": [
-        "A sister in a dream can be the only other person who knows exactly why a chipped cup matters. She can also remember the same years quite differently. If you found yourself [arguing with your sister](/dreams/arguing-with-sister), try recalling which detail you most wanted her to get right. Perhaps you needed a witness to how hard things were for you at a particular age. If you both laughed when the cup appeared, the pleasure may have come from skipping the explanation entirely. Who else in your life would understand the joke before you got halfway through telling it? Perhaps the ease of being understood is what you miss most."
+        "A sister in a dream can be the only other person who knows exactly why a chipped cup matters. She can also remember the same years quite differently. If you found yourself arguing with your sister, try recalling which detail you most wanted her to get right. Perhaps you needed a witness to how hard things were for you at a particular age. If you both laughed when the cup appeared, the pleasure may have come from skipping the explanation entirely. Who else in your life would understand the joke before you got halfway through telling it? Perhaps the ease of being understood is what you miss most."
       ],
       "psychological": [
-        "Families can keep calling one person the sensible one long after somebody else has taken over the paperwork. An [older sister](/dreams/older-sister) asking you how to pay a bill might bring a quiet satisfaction that surprises you. You finally get to be the one who knows how something works. There can be a pang of loss in the same exchange if she used to be your first call whenever you needed advice. Which role did you expect to play when she approached you?"
+        "Families can keep calling one person the sensible one long after somebody else has taken over the paperwork. An older sister asking you how to pay a bill might bring a quiet satisfaction that surprises you. You finally get to be the one who knows how something works. There can be a pang of loss in the same exchange if she used to be your first call whenever you needed advice. Which role did you expect to play when she approached you?"
       ],
       "spiritual": [
         "Passing a cutting from one household to another is a simple way to keep something growing in two places. A shared ritual can work much the same way. Perhaps you cook the same meal on a holiday even when you spend it apart. What have you kept from your early years together that still feels worth making room for today?"
       ],
       "islamic": [
-        "A Muslim reader thinking about kinship might consider how much of a sister's work goes unseen. When a relative needs care, who arranges the visits and keeps track of the shopping? If you woke up picturing your [younger sister](/dreams/younger-sister) carrying a heavy box, an offer to take a particular errand off her hands might mean more than a general invitation to call."
+        "A Muslim reader thinking about kinship might consider how much of a sister's work goes unseen. When a relative needs care, who arranges the visits and keeps track of the shopping? If you woke up picturing your younger sister carrying a heavy box, an offer to take a particular errand off her hands might mean more than a general invitation to call."
       ],
       "biblical": [
         "Luke 10 gives us a glimpse of Martha busy with the work of hosting while her sister Mary sits listening to Jesus. Martha speaks up about being left to serve alone. If you recognized that frustration in your dream, what did you want your sister to notice before you had to ask? When have you wanted a chance to sit and listen yourself?"
@@ -793,10 +793,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Your friend has just carried the last box up three flights of stairs. There is a streak of dust across one cheek. You lean in to brush it away, and the two of you kiss. Then the kettle whistles. You spend the next few minutes looking for mugs in a kitchen full of cardboard boxes while your friend stands in the doorway. Only when you find two matching cups do you realize how desperately you want somebody to say something about what just happened."
       ],
       "general": [
-        "A dream about kissing can leave you with a question about what happens to a relationship once a feeling becomes visible. Perhaps the kiss itself lasted a second and the silence afterward seemed to fill an entire afternoon. In a dream of [kissing a friend](/dreams/kissing-a-friend), it can help to remember whether you were hoping for a second kiss or some sign that the friendship still felt easy. If you wanted to pull away, give that reaction its full weight. Being fond of somebody and wanting a particular kind of physical closeness are two decisions you get to make separately. What would you have liked your friend to ask you first?"
+        "A dream about kissing can leave you with a question about what happens to a relationship once a feeling becomes visible. Perhaps the kiss itself lasted a second and the silence afterward seemed to fill an entire afternoon. In a dream of kissing a friend, it can help to remember whether you were hoping for a second kiss or some sign that the friendship still felt easy. If you wanted to pull away, give that reaction its full weight. Being fond of somebody and wanting a particular kind of physical closeness are two decisions you get to make separately. What would you have liked your friend to ask you first?"
       ],
       "psychological": [
-        "The timing of a kiss can be as revealing as the face you recognize. A friend who spent Saturday carrying your furniture has just shown you what it feels like to have a reliable partner for a difficult task. You might be drawn to that experience of sharing the load. If you dreamed of [kissing an ex](/dreams/kissing-an-ex), try remembering what the two of you had been doing immediately beforehand. There may be one small part of your former routine you would happily bring into your present life."
+        "The timing of a kiss can be as revealing as the face you recognize. A friend who spent Saturday carrying your furniture has just shown you what it feels like to have a reliable partner for a difficult task. You might be drawn to that experience of sharing the load. If you dreamed of kissing an ex, try remembering what the two of you had been doing immediately beforehand. There may be one small part of your former routine you would happily bring into your present life."
       ],
       "spiritual": [
         "A kiss can end an argument long before either person has had a chance to explain what hurt. In the quiet after waking, try giving the conversation another minute. What would you have said if you knew you could be honest and still receive a warm response? The answer may help you distinguish a wish for peace from a need to be heard."
@@ -810,7 +810,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "commonScenarios": [
         {
           "title": "You turn your cheek",
-          "meaning": "The small adjustment involved in [refusing a kiss](/dreams/refusing-a-kiss) may capture your wish to stay friendly while making a limit clear."
+          "meaning": "The small adjustment involved in refusing a kiss may capture your wish to stay friendly while making a limit clear."
         },
         {
           "title": "You kiss someone on the forehead",
@@ -924,7 +924,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "dog-and-snake": {
     "sections": {
       "introduction": [
-        "Halfway around the field the leash goes tight. Your [dog](/dreams/dog) has stopped so suddenly that the buckle of its collar rattles. It stands across the path with its nose pointed toward a [snake](/dreams/snake) curled on a warm rock. You call the dog's name once, then again in the cheerful voice you reserve for treats. One ear flicks back toward you. The rest of that usually obedient body stays perfectly still. It occurs to you that the dog may be waiting for you to follow its lead."
+        "Halfway around the field the leash goes tight. Your dog has stopped so suddenly that the buckle of its collar rattles. It stands across the path with its nose pointed toward a snake curled on a warm rock. You call the dog's name once, then again in the cheerful voice you reserve for treats. One ear flicks back toward you. The rest of that usually obedient body stays perfectly still. It occurs to you that the dog may be waiting for you to follow its lead."
       ],
       "general": [
         "Ask who approached first and whether either animal could leave. A fight does not demonstrate betrayal. Avoid assigning a hero and villain before recalling the action; it may be a remembered wildlife scene rather than a portrait of your relationships.",
@@ -993,7 +993,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
-        "The flour sack has a hole in one corner. You follow a trail of tiny white footprints along the pantry shelf and discover a [rat](/dreams/rat) sitting absolutely still. For days you have been hoping to catch it. Now you see the [snake](/dreams/snake) sliding out from behind the tins and find yourself silently urging the rat to run. Your sympathies have changed so quickly that you are already reaching for a wooden spoon to break up a hunt you thought you wanted to see."
+        "The flour sack has a hole in one corner. You follow a trail of tiny white footprints along the pantry shelf and discover a rat sitting absolutely still. For days you have been hoping to catch it. Now you see the snake sliding out from behind the tins and find yourself silently urging the rat to run. Your sympathies have changed so quickly that you are already reaching for a wooden spoon to break up a hunt you thought you wanted to see."
       ],
       "general": [
         "Pursuit leaves an escape possible; swallowing may make the scene feel final. Trying to rescue the rodent introduces a different role from watching. An indoor setting does not identify the participants as members of your family.",
@@ -1063,7 +1063,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-fish": {
     "sections": {
       "introduction": [
-        "A silver shape turns beneath the pier. You point it out to the person beside you, who insists there were two creatures moving together. The surface wrinkles again and a long dark ribbon slides between the smaller shapes. Was that a [snake](/dreams/snake) following a school of [fish](/dreams/fish), or one of the eels you used to watch in the shallows? You lean out over the [water](/dreams/water) to settle the question and see only two faces looking back at you from the surface."
+        "A silver shape turns beneath the pier. You point it out to the person beside you, who insists there were two creatures moving together. The surface wrinkles again and a long dark ribbon slides between the smaller shapes. Was that a snake following a school of fish, or one of the eels you used to watch in the shallows? You lean out over the water to settle the question and see only two faces looking back at you from the surface."
       ],
       "general": [
         "A snake swimming among fish differs from catching one. A tank limits escape differently from a river. A captured fish does not demonstrate financial loss, and an escaping fish does not promise a gain.",
@@ -1132,7 +1132,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-tree": {
     "sections": {
       "introduction": [
-        "You reach for the lowest branch of the apple tree and feel the bark move. A brown [snake](/dreams/snake) has been stretched along the underside so neatly that you mistook its pattern for the cracks in the wood. It slides away from your fingers and disappears among the leaves. You have climbed this [tree](/dreams/tree) every summer since you were tall enough to reach the first fork. For the first time you stand back and look at the whole thing from the other side of the fence."
+        "You reach for the lowest branch of the apple tree and feel the bark move. A brown snake has been stretched along the underside so neatly that you mistook its pattern for the cracks in the wood. It slides away from your fingers and disappears among the leaves. You have climbed this tree every summer since you were tall enough to reach the first fork. For the first time you stand back and look at the whole thing from the other side of the fence."
       ],
       "general": [
         "Describe height, distance, and available space. Descending may bring the snake closer without being an attack. Coiling may be a resting position; do not assume it damages the tree unless damage actually appeared.",
@@ -1243,7 +1243,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "A train pulls up outside",
-          "meaning": "The sudden arrival of a [train](/dreams/train) might be an invitation to leave by another route. Notice whether you checked for passengers before getting in."
+          "meaning": "The sudden arrival of a train might be an invitation to leave by another route. Notice whether you checked for passengers before getting in."
         }
       ],
       "faq": [
@@ -1309,7 +1309,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You hear your name and stay seated",
-          "meaning": "An unexpected reluctance to begin [boarding the plane](/dreams/boarding-a-plane) can appear when the decision you have been waiting for finally becomes yours."
+          "meaning": "An unexpected reluctance to begin boarding the plane can appear when the decision you have been waiting for finally becomes yours."
         }
       ],
       "faq": [
@@ -1375,7 +1375,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You find your bag on another belt",
-          "meaning": "The relief of discovering a simple mistake at the [airport](/dreams/airport) can mirror the pleasure of finally locating something you thought would take weeks to replace."
+          "meaning": "The relief of discovering a simple mistake at the airport can mirror the pleasure of finally locating something you thought would take weeks to replace."
         }
       ],
       "faq": [
@@ -1507,7 +1507,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You abandon your suitcase",
-          "meaning": "Leaving it in the middle of the [airport](/dreams/airport) could express sheer frustration at having to carry something you never expected to need at your destination."
+          "meaning": "Leaving it in the middle of the airport could express sheer frustration at having to carry something you never expected to need at your destination."
         }
       ],
       "faq": [
@@ -1598,7 +1598,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "hurricane": {
     "sections": {
       "introduction": [
-        "The weather map is blue except for a white spiral big enough to cover the names of three towns where your family lives. You call your aunt to ask about the [storm](/dreams/storm). She tells you the mangoes have all fallen at once, even the green ones. In the background you can hear somebody sweeping broken glass. You move a finger around the map, trying to figure out which of your cousins you should call next. The spiral keeps widening until it covers your town too."
+        "The weather map is blue except for a white spiral big enough to cover the names of three towns where your family lives. You call your aunt to ask about the storm. She tells you the mangoes have all fallen at once, even the green ones. In the background you can hear somebody sweeping broken glass. You move a finger around the map, trying to figure out which of your cousins you should call next. The spiral keeps widening until it covers your town too."
       ],
       "general": [
         "An approaching hurricane may express anticipation more than disaster: the exhausting wait before an announcement, move, conflict, or family decision. Being inside a sturdy house can bring attention to the support you already have. A damaged roof may point toward fear for the place or people you depend on. The dream is not a weather forecast or a prediction of loss.",
@@ -1609,7 +1609,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Sometimes the longest wait is for an ordinary message confirming that the phone at the other end still works."
       ],
       "spiritual": [
-        "In a neighborhood where every [house](/dreams/house) has lost something, the first person to offer help may need a hand themselves. Think of the work you saw people doing after the wind died down. Who knew how to mend a gate, cook for a crowd or keep the children occupied? An unexpected talent might change how you picture your place in that community."
+        "In a neighborhood where every house has lost something, the first person to offer help may need a hand themselves. Think of the work you saw people doing after the wind died down. Who knew how to mend a gate, cook for a crowd or keep the children occupied? An unexpected talent might change how you picture your place in that community."
       ],
       "islamic": [
         "In an Islamic reflection, a frightening dream is not certain knowledge of coming harm or a judgment on your household. Wind and storms can evoke power and trial in religious language, but their meaning in one person's dream is not fixed. If the dream upset you, seek refuge in Allah and return to ordinary care and sound advice. Decisions about safety should follow real conditions, not the dream."
@@ -1662,7 +1662,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "There is a dark thread hanging from a cloud beyond the football field. Someone in the stands points at it. The players keep running, the referee raises a flag, and a father beside you asks which team scored. You try to remember your daughter's shirt number. By the time you spot her, the thread has thickened into a funnel and everyone is calling a name. You wake up with the odd sensation of having shouted at the top of your lungs without making a sound."
       ],
       "general": [
-        "A tornado in a dream can give a precise shape to the experience of seeing trouble coming while having very little idea where it will land. The distance between the funnel and a familiar [house](/dreams/house) may be the detail you keep measuring. Yet the most urgent question on the football field is how to get one person's attention in a crowd. Consider where you looked when somebody first pointed toward the sky. Were you trying to work out the path of the [storm](/dreams/storm), or were you already counting heads? The difference can help you identify which responsibility you took on in those first few moments."
+        "A tornado in a dream can give a precise shape to the experience of seeing trouble coming while having very little idea where it will land. The distance between the funnel and a familiar house may be the detail you keep measuring. Yet the most urgent question on the football field is how to get one person's attention in a crowd. Consider where you looked when somebody first pointed toward the sky. Were you trying to work out the path of the storm, or were you already counting heads? The difference can help you identify which responsibility you took on in those first few moments."
       ],
       "psychological": [
         "When everyone around you carries on as usual, you face an extra decision. How certain do you have to be before you interrupt a game? If a recent concern at work or home has met with polite disbelief, you might recognize the strange relief of finally seeing other people run. Perhaps you wanted company in making a difficult call. For anyone who has lived through a tornado, the image may also be a close recollection of an afternoon that really did change course in seconds."
@@ -1691,7 +1691,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You find a shoe in the debris",
-          "meaning": "A familiar pair of [shoes](/dreams/shoes) reduced to one can bring the personal cost of disruption home more clearly than a wide view of the damage."
+          "meaning": "A familiar pair of shoes reduced to one can bring the personal cost of disruption home more clearly than a wide view of the damage."
         }
       ],
       "faq": [
@@ -1717,7 +1717,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "heights": {
     "sections": {
       "introduction": [
-        "You ride an elevator to a restaurant on the top floor. The host shows you to a table beside a wall of glass and mentions that on a clear day you can see all the way to the [river](/dreams/river). You would gladly swap seats with the person facing the kitchen. When you pull out your chair, the floor turns transparent too. Far below, a taxi the size of a yellow button is pulling away from the curb where you stood a minute ago."
+        "You ride an elevator to a restaurant on the top floor. The host shows you to a table beside a wall of glass and mentions that on a clear day you can see all the way to the river. You would gladly swap seats with the person facing the kitchen. When you pull out your chair, the floor turns transparent too. Far below, a taxi the size of a yellow button is pulling away from the curb where you stood a minute ago."
       ],
       "general": [
         "A dream about heights can stretch the instant before a possible fall into an entire evening. You might eat dinner, make conversation and even admire the view while keeping one hand firmly on the table. That sustained effort to look comfortable can matter more than the altitude itself. Who booked the table? If you chose it to celebrate a promotion, there might be a real pleasure in seeing how far you have come alongside a private concern about how to stay there. If someone brought you as a surprise, consider how often you go along with plans that suit another person's appetite for excitement."
@@ -1745,7 +1745,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You take the stairs down",
-          "meaning": "Choosing the [stairs](/dreams/stairs) can offer the satisfaction of setting your own pace after a dizzyingly fast ascent."
+          "meaning": "Choosing the stairs can offer the satisfaction of setting your own pace after a dizzyingly fast ascent."
         },
         {
           "title": "You enjoy the edge",
@@ -1755,7 +1755,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Is this the same as dreaming of falling?",
-          "answer": "A dream of [falling](/dreams/falling) centers on losing your footing or feeling the drop. In a heights dream you may have plenty of time to decide where to stand."
+          "answer": "A dream of falling centers on losing your footing or feeling the drop. In a heights dream you may have plenty of time to decide where to stand."
         },
         {
           "question": "Why did I feel safer once I sat down?",
@@ -1775,13 +1775,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "nightmare": {
     "sections": {
       "introduction": [
-        "It takes a few seconds to recognize the striped dressing gown on the back of the [door](/dreams/door). A moment ago somebody was standing there. You switch on the bedside lamp and see an empty sleeve stirring in the draft. The fear hangs around long enough for you to get up and check the hallway. By the time you slip back under the covers, you can remember very little of the nightmare except how badly you wanted the person in the doorway to go away."
+        "It takes a few seconds to recognize the striped dressing gown on the back of the door. A moment ago somebody was standing there. You switch on the bedside lamp and see an empty sleeve stirring in the draft. The fear hangs around long enough for you to get up and check the hallway. By the time you slip back under the covers, you can remember very little of the nightmare except how badly you wanted the person in the doorway to go away."
       ],
       "general": [
         "A nightmare can leave you trying to answer two questions at once. How did such a familiar room become frightening, and why did the feeling survive the end of the story? It may help to describe the smallest change that would have made the scene bearable. A working lamp would let you see who was there. A lock would give you a say in who could come inside. Hearing a friend call your name would tell you that you had company. Each of those endings offers a slightly different kind of reassurance. Which one did you find yourself looking for when you woke?"
       ],
       "psychological": [
-        "Some nightmares borrow the layout of a place you know well and alter a single detail. A [house](/dreams/house) with an extra room can be fascinating until you hear someone moving about in it. The uncertainty gives you plenty of room to imagine an explanation. If you remember filling in the gaps with a story from yesterday's news or a scene from a film, keep that connection in mind. You may already have a good account of where the frightening figure came from."
+        "Some nightmares borrow the layout of a place you know well and alter a single detail. A house with an extra room can be fascinating until you hear someone moving about in it. The uncertainty gives you plenty of room to imagine an explanation. If you remember filling in the gaps with a story from yesterday's news or a scene from a film, keep that connection in mind. You may already have a good account of where the frightening figure came from."
       ],
       "spiritual": [
         "The ordinary objects you recognize when the light comes on can feel surprisingly precious. A blanket somebody made, a stack of books or a photograph beside the bed may remind you of the people and places that make this room yours. If you have a familiar prayer or song for difficult nights, there may be comfort in hearing it in your own voice."
@@ -1803,7 +1803,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You hear footsteps behind you",
-          "meaning": "If the fear built as you ran, the experience of [being chased](/dreams/being-chased) may help you describe what you were trying to escape."
+          "meaning": "If the fear built as you ran, the experience of being chased may help you describe what you were trying to escape."
         },
         {
           "title": "You wake with no clear picture",
@@ -1836,7 +1836,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Your keys have slid underneath a wooden platform at the back of the theater. From the aisle you can see the red tassel a few feet away. You get down on your knees, put one cheek against the dusty boards and reach in. Still a few inches short. By the time you manage to hook one finger through the ring, both your shoulders are inside the gap. Above your head the audience breaks into applause. You have no idea how to turn around."
       ],
       "general": [
-        "The small space in this dream asks you to consider the price of reaching something that looked so close. A task that was supposed to take a minute may now involve a good deal of uncomfortable work nobody else can see. Think about the point at which you could still have stood up and asked an usher for help. Was it embarrassment that kept you [crawling](/dreams/crawling), or did the sight of the keys just beyond your fingertips make it impossible to give up? You might recognize a similar calculation in a promise that has grown more demanding each time you have tried to fulfill it."
+        "The small space in this dream asks you to consider the price of reaching something that looked so close. A task that was supposed to take a minute may now involve a good deal of uncomfortable work nobody else can see. Think about the point at which you could still have stood up and asked an usher for help. Was it embarrassment that kept you crawling, or did the sight of the keys just beyond your fingertips make it impossible to give up? You might recognize a similar calculation in a promise that has grown more demanding each time you have tried to fulfill it."
       ],
       "psychological": [
         "A narrow gap limits the movements available to you. It can also narrow your thinking until the only question left is how to get one inch farther. A person standing in the aisle might immediately think of a broom or a walking stick. If a solution like that occurred to you the moment you woke, consider who could give you an outside view of a problem you have been working on alone. Physical memories of squeezing past furniture or crawling under a stage can also supply the scene."
@@ -1857,7 +1857,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You crawl toward daylight",
-          "meaning": "When the exit is visible, [crawling through a tunnel](/dreams/crawling-through-a-tunnel) can give you a way to measure each small gain."
+          "meaning": "When the exit is visible, crawling through a tunnel can give you a way to measure each small gain."
         },
         {
           "title": "Somebody follows you inside",
@@ -1875,7 +1875,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "What if I could stand up at the end?",
-          "answer": "The first stretch after [crawling on the floor](/dreams/crawling-on-the-floor) can be the most vivid part of the dream. Think of a recent change that gave you room to move again."
+          "answer": "The first stretch after crawling on the floor can be the most vivid part of the dream. Think of a recent change that gave you room to move again."
         },
         {
           "question": "Could the dream come from a fear of tight spaces?",
@@ -1891,7 +1891,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "dead-rabbit": {
     "sections": {
       "introduction": [
-        "You are rinsing lettuce when you notice how quiet the kitchen is. Usually the sound of the tap brings a small [rabbit](/dreams/rabbit) skidding around the corner. Today you find it lying still in a patch of sunlight. You know it has died, although there is nothing in the dream to tell you how. For a long time you stand at the sink holding the wet leaves. They are the tender ones you always saved from the middle of the lettuce."
+        "You are rinsing lettuce when you notice how quiet the kitchen is. Usually the sound of the tap brings a small rabbit skidding around the corner. Today you find it lying still in a patch of sunlight. You know it has died, although there is nothing in the dream to tell you how. For a long time you stand at the sink holding the wet leaves. They are the tender ones you always saved from the middle of the lettuce."
       ],
       "general": [
         "Finding it dead, witnessing its death, and trying to revive it are different moments. Surprise or lack of time to help may matter. If the cause was not shown, do not invent one or assign a person blame.",
@@ -1960,7 +1960,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sick-family-member": {
     "sections": {
       "introduction": [
-        "You bring your [father](/dreams/father) a bag of oranges and find him fully dressed on top of the bed. He wants you to take him home. Your [mother](/dreams/mother) says somebody at the [hospital](/dreams/hospital) asked them to wait. Nobody remembers who it was or when they might be back. You sit down to peel an orange, and your father holds out his hand for half, just as he did on long drives when you were a child. The smell stays with you all morning."
+        "You bring your father a bag of oranges and find him fully dressed on top of the bed. He wants you to take him home. Your mother says somebody at the hospital asked them to wait. Nobody remembers who it was or when they might be back. You sit down to peel an orange, and your father holds out his hand for half, just as he did on long drives when you were a child. The smell stays with you all morning."
       ],
       "general": [
         "Giving medicine, sitting nearby, and being unable to reach someone are different forms of involvement. Ask what you could control. Recovery may express hope; deterioration may express fear. The dream's ending is not a prognosis.",
@@ -2034,7 +2034,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "pope": {
     "sections": {
       "introduction": [
-        "The pope is standing on a folding chair in the parish hall, helping somebody hang a string of paper stars. You came prepared with a question you have carried for years. Instead you pass him the tape. By the time he climbs down, a crowd has gathered around the table and your chance to speak has slipped away. You leave the [church](/dreams/church) smiling despite yourself. Nobody at home will believe how long it took the two of you to get the last star straight."
+        "The pope is standing on a folding chair in the parish hall, helping somebody hang a string of paper stars. You came prepared with a question you have carried for years. Instead you pass him the tape. By the time he climbs down, a crowd has gathered around the table and your chance to speak has slipped away. You leave the church smiling despite yourself. Nobody at home will believe how long it took the two of you to get the last star straight."
       ],
       "general": [
         "Keep the words you remember without filling gaps. Silence does not establish rejection or prove that you already know the answer. A home visit may bring public authority into private life; a distant appearance may emphasize belonging or exclusion.",
@@ -2108,7 +2108,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "swimming-with-whales": {
     "sections": {
       "introduction": [
-        "You are a few strokes from the boat when a pale shape appears beneath your feet. The white patches move together and you realize you are looking at one enormous [whale](/dreams/whale). It rises beside you, breathes and settles back into the [ocean](/dreams/ocean). You have been holding your own breath the whole time. Then the person on the boat calls out to ask whether you want the ladder. You look at the empty stretch of blue and ask for one more minute."
+        "You are a few strokes from the boat when a pale shape appears beneath your feet. The white patches move together and you realize you are looking at one enormous whale. It rises beside you, breathes and settles back into the ocean. You have been holding your own breath the whole time. Then the person on the boat calls out to ask whether you want the ladder. You look at the empty stretch of blue and ask for one more minute."
       ],
       "general": [
         "Recall the distance: beside the whale, well away, or directly above it. Separate fear of waves from fear of the animal. If it left, distinguish sadness from relief before describing the departure as abandonment.",
@@ -2178,7 +2178,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "mud": {
     "sections": {
       "introduction": [
-        "The kitchen floor was spotless when you left to cut a few herbs for dinner. Now a trail of brown half moons runs from the back door to the sink. You are [walking in mud](/dreams/walking-in-mud) even here on the tiles. Outside, the rain has filled your footprints with [dirty water](/dreams/dirty-water), and a pair of boots is slowly [sinking in mud](/dreams/sinking-in-mud) beside the parsley. You look down to check what you have on your feet. They are perfectly clean. Behind you somebody quietly closes the back door."
+        "The kitchen floor was spotless when you left to cut a few herbs for dinner. Now a trail of brown half moons runs from the back door to the sink. You are walking in mud even here on the tiles. Outside, the rain has filled your footprints with dirty water, and a pair of boots is slowly sinking in mud beside the parsley. You look down to check what you have on your feet. They are perfectly clean. Behind you somebody quietly closes the back door."
       ],
       "general": [
         "Notice where the mess travels. Mud on shoes may suggest carrying a difficult day home; mud on your face may bring embarrassment into focus. Washing it away can represent a wish for a clean start, while making mud pies may reconnect you with permission to play. None of these scenes establishes guilt or predicts bad luck.",
@@ -2241,7 +2241,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "walking-in-mud": {
     "sections": {
       "introduction": [
-        "You lift a foot, pull it free and discover that your left boot has stayed behind. Your friends are already at the picnic table unfolding a yellow cloth. They wave at you to hurry up. You wave back with one of your [shoes](/dreams/shoes) in your hand and start laughing. By the time you have worked the other one out of the [mud](/dreams/mud), the cloth is covered with plates. You can still walk, but each pause leaves you [sinking in mud](/dreams/sinking-in-mud) a little farther."
+        "You lift a foot, pull it free and discover that your left boot has stayed behind. Your friends are already at the picnic table unfolding a yellow cloth. They wave at you to hurry up. You wave back with one of your shoes in your hand and start laughing. By the time you have worked the other one out of the mud, the cloth is covered with plates. You can still walk, but each pause leaves you sinking in mud a little farther."
       ],
       "general": [
         "Reaching the far side may convey persistence with a visible limit. A road that keeps stretching may fit obligations without a clear finish. Bare feet, lost boots, a companion, and a nearby dry path each change what kind of help or adjustment the scene invites.",
@@ -2304,7 +2304,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sinking-in-mud": {
     "sections": {
       "introduction": [
-        "The football has landed just beyond the edge of the playing field. You walk out to collect it and feel a cold trickle run over the tops of your boots. A moment ago you were [walking in mud](/dreams/walking-in-mud). Now the [mud](/dreams/mud) is up to your knees. Your teammates are still calling for the ball. You try to shout back, startled by the fear of [drowning](/dreams/drowning) in a place where you have never seen more than a few inches of standing water."
+        "The football has landed just beyond the edge of the playing field. You walk out to collect it and feel a cold trickle run over the tops of your boots. A moment ago you were walking in mud. Now the mud is up to your knees. Your teammates are still calling for the ball. You try to shout back, startled by the fear of drowning in a place where you have never seen more than a few inches of standing water."
       ],
       "general": [
         "Depth and ending matter. Being stuck at the ankles differs from disappearing completely. A branch, a rope, or a person reaching you introduces available support; pulling yourself out may highlight resourcefulness. Waking before escape leaves the dream unfinished, not your future decided.",
@@ -2367,7 +2367,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cat-and-rat": {
     "sections": {
       "introduction": [
-        "A [cat](/dreams/cat) is sitting beside the refrigerator with one paw lifted. You pull up a kitchen chair to watch. After a few minutes a gray [rat](/dreams/rat) slips out from behind the cooker, crosses the room in full view of the cat and disappears through a hole beside the sink. The paw stays exactly where it was. You have spent half the night listening to scratching in the walls. How can the one animal in the [house](/dreams/house) equipped to do something about it seem so completely uninterested?"
+        "A cat is sitting beside the refrigerator with one paw lifted. You pull up a kitchen chair to watch. After a few minutes a gray rat slips out from behind the cooker, crosses the room in full view of the cat and disappears through a hole beside the sink. The paw stays exactly where it was. You have spent half the night listening to scratching in the walls. How can the one animal in the house equipped to do something about it seem so completely uninterested?"
       ],
       "general": [
         "The familiar game of cat and mouse depends on both animals agreeing to play. A dream in which one of them simply stops can bring out how much you have come to rely on a particular arrangement. Maybe you expect a colleague to catch the mistakes somebody else keeps making. Maybe you usually do the catching and wonder what would happen if you let one error pass. Before deciding who resembles the cat, look at the person sitting on the kitchen chair. What would you have done about the scratching if you knew from the start that nobody was coming to investigate?"
@@ -2425,13 +2425,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "earthquake-and-tsunami": {
     "sections": {
       "introduction": [
-        "The cups stop rattling. You get up from under the table and begin picking pieces of a blue saucer out of the rug. The [earthquake](/dreams/earthquake) seems to be over. Then somebody on the balcony calls you outside. From the seventh floor you can see the sea moving across the road where buses normally turn around. You are still holding the pieces of china when you realize a [tsunami](/dreams/tsunami) is coming. There was barely enough time between the two events to take a breath."
+        "The cups stop rattling. You get up from under the table and begin picking pieces of a blue saucer out of the rug. The earthquake seems to be over. Then somebody on the balcony calls you outside. From the seventh floor you can see the sea moving across the road where buses normally turn around. You are still holding the pieces of china when you realize a tsunami is coming. There was barely enough time between the two events to take a breath."
       ],
       "general": [
         "The interval between the earthquake and the wave can be the most revealing part of a dream like this. Perhaps you had already phoned everybody to say that you were safe. Having to pick up the phone again can capture a very particular exhaustion. Think of a time when you had just begun to explain a major change to people close to you and the circumstances changed again. What did you wish you had done with those few minutes? The answer might be something as modest as sitting down together long enough to acknowledge how frightened you had all been."
       ],
       "psychological": [
-        "A sudden piece of news can set off a long series of practical tasks. You make calls, change bookings and work out where everyone will sleep. The feelings that come later may seem to belong to another event entirely. An earthquake followed by rising [water](/dreams/water) can give those two experiences separate scenes. If you have seen real footage of a disaster, consider that connection first. The precise shape of a coastline or the color of a particular building might come straight from those images."
+        "A sudden piece of news can set off a long series of practical tasks. You make calls, change bookings and work out where everyone will sleep. The feelings that come later may seem to belong to another event entirely. An earthquake followed by rising water can give those two experiences separate scenes. If you have seen real footage of a disaster, consider that connection first. The precise shape of a coastline or the color of a particular building might come straight from those images."
       ],
       "spiritual": [
         "There is something deeply ordinary about trying to save a saucer in the middle of a disaster. Perhaps you knew who painted it or whose kitchen it came from. Caring about one small thing can give you a way to describe a loss too large to take in at once. What would you tell a stranger about the pieces in your hand?"
@@ -2483,10 +2483,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "fish-and-water": {
     "sections": {
       "introduction": [
-        "The pond behind the [garden](/dreams/garden) looks empty until somebody holds a jacket over your head to block the glare. Suddenly there are dozens of [fish](/dreams/fish) resting just below the surface. One has a white patch shaped like a thumbprint. You move a little closer to get a better look and the whole school turns at once. When your companion lowers the jacket, all you can see is the sky. You know exactly where the fish are now. You still cannot see a single one."
+        "The pond behind the garden looks empty until somebody holds a jacket over your head to block the glare. Suddenly there are dozens of fish resting just below the surface. One has a white patch shaped like a thumbprint. You move a little closer to get a better look and the whole school turns at once. When your companion lowers the jacket, all you can see is the sky. You know exactly where the fish are now. You still cannot see a single one."
       ],
       "general": [
-        "Fish in water give you two things to watch, the life moving beneath the surface and the conditions that let you see it. Even perfectly [clear water](/dreams/clear-water) can act like a mirror from the wrong angle. That may feel familiar if a friend recently pointed out an opportunity you had walked past many times. What did their presence allow you to notice? If the fish were crowded into a shrinking pool, the question changes. You might be less concerned with discovering something new than with making sure there is enough room for what is already growing in your care. What could you change about the size of the pool?"
+        "Fish in water give you two things to watch, the life moving beneath the surface and the conditions that let you see it. Even perfectly clear water can act like a mirror from the wrong angle. That may feel familiar if a friend recently pointed out an opportunity you had walked past many times. What did their presence allow you to notice? If the fish were crowded into a shrinking pool, the question changes. You might be less concerned with discovering something new than with making sure there is enough room for what is already growing in your care. What could you change about the size of the pool?"
       ],
       "psychological": [
         "Following one marked fish through a moving school takes concentration. For a few seconds every other flash of silver gets in the way. When you lose sight of it, the movement of the whole group becomes visible again. Try recalling which view you preferred. A person responsible for a large group may know the difficulty of giving one member the attention they need while keeping an eye on everybody else. Who was watching the rest of the pond while you bent down for a closer look?"
@@ -2550,10 +2550,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A small piece of evidence in a dream can feel conclusive because you supply its entire history as soon as you see it. In daylight the same receipt might tell you very little. Before starting a conversation, separate what you learned in sleep from what you have actually observed. Perhaps the real concern is that the last three evenings you planned together fell through. You can talk about missing that time without asking the other person to defend themselves against an event in a dream."
       ],
       "spiritual": [
-        "There can be a gap between the promises exchanged at a [wedding](/dreams/wedding) and the small promises that make a Tuesday feel dependable. Coming home when you said you would, calling when plans change and giving a difficult conversation your full attention all have their own weight. Which agreement would you like to make clearer between you now, and what would keeping it look like?"
+        "There can be a gap between the promises exchanged at a wedding and the small promises that make a Tuesday feel dependable. Coming home when you said you would, calling when plans change and giving a difficult conversation your full attention all have their own weight. Which agreement would you like to make clearer between you now, and what would keeping it look like?"
       ],
       "islamic": [
-        "A Muslim reader may recall the caution against suspicion and spying in Surah Al-Hujurat, verse 12. The urge to pick up a partner's [phone](/dreams/phone) after a vivid dream can be strong. Giving yourself time to recognize the source of that urgency may help you protect another person's privacy while finding honest words for your own need for reassurance. What would you want to ask in a calmer moment?"
+        "A Muslim reader may recall the caution against suspicion and spying in Surah Al-Hujurat, verse 12. The urge to pick up a partner's phone after a vivid dream can be strong. Giving yourself time to recognize the source of that urgency may help you protect another person's privacy while finding honest words for your own need for reassurance. What would you want to ask in a calmer moment?"
       ],
       "biblical": [
         "A Christian might think about the care with which the commandment against bearing false witness asks people to speak about a neighbor. Applied to a dream of infidelity, that care could begin with the first sentence you say at breakfast. How would it feel to tell your partner that you woke up feeling hurt and could use some company before describing the story?"
@@ -2561,7 +2561,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "commonScenarios": [
         {
           "title": "You kiss an old partner",
-          "meaning": "Recognizing an [ex](/dreams/ex) may bring back the thrill of an earlier period or the particular secrecy that made that relationship difficult."
+          "meaning": "Recognizing an ex may bring back the thrill of an earlier period or the particular secrecy that made that relationship difficult."
         },
         {
           "title": "Everybody knew before you",
@@ -2599,13 +2599,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "death": {
     "sections": {
       "introduction": [
-        "You are trying to tell the woman at the bakery that your [father](/dreams/father) has died. She keeps asking whether you still want his usual loaf sliced. You say yes because you cannot remember a Saturday when you gave a different answer. On the way home you can feel the warmth of the bread through the paper. When you wake up, the thought that finally brings tears is how long a loaf like that would last if you had to eat it by yourself."
+        "You are trying to tell the woman at the bakery that your father has died. She keeps asking whether you still want his usual loaf sliced. You say yes because you cannot remember a Saturday when you gave a different answer. On the way home you can feel the warmth of the bread through the paper. When you wake up, the thought that finally brings tears is how long a loaf like that would last if you had to eat it by yourself."
       ],
       "general": [
-        "A dream about death may follow an ordinary routine right up to the point where somebody is missing from it. This is one reason a small errand can carry as much feeling as a [funeral](/dreams/funeral). Try remembering which part of the day became difficult after you heard the news. Was there a decision you always made together or a piece of gossip you automatically saved for that person? The dream may have given you a surprisingly detailed picture of how you depend on one another. If you have already lost someone, the errand may belong to a morning you remember very well."
+        "A dream about death may follow an ordinary routine right up to the point where somebody is missing from it. This is one reason a small errand can carry as much feeling as a funeral. Try remembering which part of the day became difficult after you heard the news. Was there a decision you always made together or a piece of gossip you automatically saved for that person? The dream may have given you a surprisingly detailed picture of how you depend on one another. If you have already lost someone, the errand may belong to a morning you remember very well."
       ],
       "psychological": [
-        "Sometimes a change in availability can feel enormous before you have found words for it. A parent moves away, a friend begins working nights or a long period of caring for a relative comes to an end. The calendar changes first. Only later do you notice how often you still reach for the [phone](/dreams/phone) at the old hour. A dream of death can draw attention to the finality you felt in one of those moments. It cannot tell you what will happen to the person involved."
+        "Sometimes a change in availability can feel enormous before you have found words for it. A parent moves away, a friend begins working nights or a long period of caring for a relative comes to an end. The calendar changes first. Only later do you notice how often you still reach for the phone at the old hour. A dream of death can draw attention to the finality you felt in one of those moments. It cannot tell you what will happen to the person involved."
       ],
       "spiritual": [
         "If the dream left you thinking about your own death, notice what you wanted to leave in good order. Perhaps you hoped somebody would remember how to make a particular meal or keep telling a story the children love. There may be pleasure in sharing that knowledge now, while you are around to laugh at the first attempt and answer questions."
@@ -2663,10 +2663,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A dog in a dream can give you the pleasure of being recognized before you say a word. That may be especially moving after a long stretch of introducing yourself to new people. But recognition has two sides in the scene outside the store. You know how to call the dog and somebody else knows where it sleeps tonight. Consider whether you wanted to take it home or simply needed a few minutes to say hello. A friendship that has changed over the years can bring up the same mixture of delight in an old connection and curiosity about the life that continued elsewhere."
       ],
       "psychological": [
-        "Your history with dogs matters from the first sound of claws on pavement. Somebody who grew up racing a dog to the [garden](/dreams/garden) gate may hear an invitation to play. Somebody who remembers a [dog bite](/dreams/dog-bite) may look for a way to put a fence between them. Reconstruct the instant before you knew whether this particular dog was friendly. Who had hold of the lead? The question of whether another person was paying attention might explain your reaction better than the size of the animal."
+        "Your history with dogs matters from the first sound of claws on pavement. Somebody who grew up racing a dog to the garden gate may hear an invitation to play. Somebody who remembers a dog bite may look for a way to put a fence between them. Reconstruct the instant before you knew whether this particular dog was friendly. Who had hold of the lead? The question of whether another person was paying attention might explain your reaction better than the size of the animal."
       ],
       "spiritual": [
-        "A dog can make a ritual out of meeting somebody at the [door](/dreams/door) every evening. There is a kind of generosity in offering the same enthusiastic welcome after an ordinary day as after a long absence. Whose arrival do you still look forward to in that way? What small sign tells them you are glad to hear their key in the lock?"
+        "A dog can make a ritual out of meeting somebody at the door every evening. There is a kind of generosity in offering the same enthusiastic welcome after an ordinary day as after a long absence. Whose arrival do you still look forward to in that way? What small sign tells them you are glad to hear their key in the lock?"
       ],
       "islamic": [
         "The dog at the entrance to the cave in Surah Al-Kahf may be familiar to a Muslim reader who remembers an animal lying quietly among companions. Consider where your dog chose to rest in relation to the people around it. The image of keeping company through a long wait may resonate more personally than any attempt to identify the animal with somebody you know."
@@ -2715,10 +2715,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "drowning": {
     "sections": {
       "introduction": [
-        "You are close enough to the [beach](/dreams/beach) to recognize the pattern on your friend's towel. She raises a hand and you raise yours. She thinks you are waving hello. You are trying to tell her that your feet can no longer find the bottom and you cannot get your mouth high enough above the [water](/dreams/water) to call her name. In the moment before you wake up you see her reach into a bag for a book and settle back into her chair."
+        "You are close enough to the beach to recognize the pattern on your friend's towel. She raises a hand and you raise yours. She thinks you are waving hello. You are trying to tell her that your feet can no longer find the bottom and you cannot get your mouth high enough above the water to call her name. In the moment before you wake up you see her reach into a bag for a book and settle back into her chair."
       ],
       "general": [
-        "A dream of drowning can make the difference between being visible and being understood painfully clear. In the scene by the beach, somebody has seen your signal and given it a perfectly ordinary meaning. Perhaps you recently mentioned how much you had to do and got a cheerful reply about how well you always manage. What did you wish you had been able to say more plainly? If nobody was in sight and the effort of [swimming](/dreams/swimming) occupied the entire dream, the question might be simpler. How long had you expected to keep going before you could take a break?"
+        "A dream of drowning can make the difference between being visible and being understood painfully clear. In the scene by the beach, somebody has seen your signal and given it a perfectly ordinary meaning. Perhaps you recently mentioned how much you had to do and got a cheerful reply about how well you always manage. What did you wish you had been able to say more plainly? If nobody was in sight and the effort of swimming occupied the entire dream, the question might be simpler. How long had you expected to keep going before you could take a break?"
       ],
       "psychological": [
         "There is a particular loneliness in watching other people enjoy the very place where you are struggling. It can feel familiar to somebody who has just joined a team that seems to work effortlessly at a pace they find exhausting. That comparison is only useful if the setting rings true for you. A memory of a frightening swim, a story about a rescue or concern about somebody you love may be a much closer match for the images you saw in sleep."
@@ -2773,19 +2773,19 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "eating": {
     "sections": {
       "introduction": [
-        "You order the soup you used to eat after [school](/dreams/school). The bowl arrives with a chipped blue rim and a spoon so hot you have to hold it in a napkin. Everything is exactly right until the first mouthful. There is no taste at all. Across the table your brother is already asking for seconds. You reach for the salt and he laughs because that is what you always did before tasting anything. This time you have a reason, but you cannot make him believe you."
+        "You order the soup you used to eat after school. The bowl arrives with a chipped blue rim and a spoon so hot you have to hold it in a napkin. Everything is exactly right until the first mouthful. There is no taste at all. Across the table your brother is already asking for seconds. You reach for the salt and he laughs because that is what you always did before tasting anything. This time you have a reason, but you cannot make him believe you."
       ],
       "general": [
         "Eating in a dream can give you an unusually precise way to notice the distance between remembering a pleasure and experiencing it again. A favorite meal may bring back a whole period of your life before you lift the spoon. If the taste is missing, ask what else has changed since you last sat at that table. Perhaps the person who made the soup is gone or the afternoon you once had to spend together has been reduced to a brief lunch break. If the first bite was even better than you remembered, what did you wish you could share with somebody else?"
       ],
       "psychological": [
-        "How you eat around other people can tell a story of its own. You might wait for the host to begin, quietly take the smallest portion or finish long before anyone else has picked up a fork. Think back to the rules in the [kitchen](/dreams/kitchen) where you grew up. Who could ask for more and who was expected to clear the plates? A dream about eating alone may offer a rare chance to find out what you enjoy when nobody is watching."
+        "How you eat around other people can tell a story of its own. You might wait for the host to begin, quietly take the smallest portion or finish long before anyone else has picked up a fork. Think back to the rules in the kitchen where you grew up. Who could ask for more and who was expected to clear the plates? A dream about eating alone may offer a rare chance to find out what you enjoy when nobody is watching."
       ],
       "spiritual": [
         "Consider the work behind the mouthful you remember. Somebody may have stood at a stove for hours to make a dish you finished in minutes. If a familiar recipe appeared in the dream, whose hands do you picture preparing it? Learning one step from that person could be a way to spend time together that neither of you would have to organize around a special occasion."
       ],
       "islamic": [
-        "For a Muslim reader, a meal shared after a day of fasting might bring back the pleasure of the first sip of [water](/dreams/water) and the sound of conversation starting up around the table. If the strongest impression was of somebody making room for a late arrival, you might reflect on how hospitality is expressed in the arrangement of an ordinary meal."
+        "For a Muslim reader, a meal shared after a day of fasting might bring back the pleasure of the first sip of water and the sound of conversation starting up around the table. If the strongest impression was of somebody making room for a late arrival, you might reflect on how hospitality is expressed in the arrangement of an ordinary meal."
       ],
       "biblical": [
         "In Luke 24 the travelers on the road to Emmaus recognize their companion as he breaks bread. A Christian reader who knew exactly who had made a meal before seeing the cook might appreciate that moment of recognition. Was there a familiar gesture in your dream, perhaps the careful division of a last piece so that everybody received a share? Whose example do you follow when you serve the meal?"
@@ -2834,10 +2834,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "The two of you are in a supermarket trying to remember which brand of coffee you used to buy. Your ex insists it came in a green packet. You are certain it was red. You have almost reached the checkout when you remember that you live in different cities now and neither of you drinks coffee anymore. Your ex puts both packets back on the shelf. You wake up missing the argument more than you expected to miss anything about that relationship."
       ],
       "general": [
-        "A dream about an ex can recover the private language of a couple long after the larger questions about the breakup have settled. There may be dozens of people you would rather spend an evening with today and nobody else who knows why the color of that packet was funny. If the dream left you tempted to pick up the [phone](/dreams/phone), think about which version of the person you hoped would answer. Was it the one who went shopping with you on Sundays, the one who left or somebody you have been imagining in the years since you last spoke?"
+        "A dream about an ex can recover the private language of a couple long after the larger questions about the breakup have settled. There may be dozens of people you would rather spend an evening with today and nobody else who knows why the color of that packet was funny. If the dream left you tempted to pick up the phone, think about which version of the person you hoped would answer. Was it the one who went shopping with you on Sundays, the one who left or somebody you have been imagining in the years since you last spoke?"
       ],
       "psychological": [
-        "A present situation can put you back in a familiar role before you notice the resemblance. Perhaps you just moved into a new apartment and found yourself organizing the [kitchen](/dreams/kitchen) around somebody else's preferences again. A dream might bring back the person with whom you first developed that habit. Compare the choices available to you then and now. If you could cheerfully put both packets back this time, there may be a small change in your own behavior worth remembering."
+        "A present situation can put you back in a familiar role before you notice the resemblance. Perhaps you just moved into a new apartment and found yourself organizing the kitchen around somebody else's preferences again. A dream might bring back the person with whom you first developed that habit. Compare the choices available to you then and now. If you could cheerfully put both packets back this time, there may be a small change in your own behavior worth remembering."
       ],
       "spiritual": [
         "Some memories become easier to enjoy once you stop asking them to settle the future of a relationship. You can be grateful that somebody once knew exactly how to make you laugh and still feel at home in the life you built afterward. What did you learn to enjoy during those years that has since become entirely your own pleasure?"
@@ -2846,7 +2846,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "For a Muslim reader, remembering a former relationship may raise a question about the privacy of experiences two people once shared. If you want advice about the feelings that returned overnight, consider how much of the other person's story you need to tell. You may be able to speak quite openly about your own longing while keeping an old confidence intact."
       ],
       "biblical": [
-        "The poem in Ecclesiastes 3 considers both the moment for an embrace and the occasion for holding back. A Christian who dreamed of [kissing an ex](/dreams/kissing-an-ex) might find that distinction helpful. What made closeness possible in the season you remember? Which circumstances have changed enough that the same gesture would mean something quite different if you met today? Remember what each of you has promised since then."
+        "The poem in Ecclesiastes 3 considers both the moment for an embrace and the occasion for holding back. A Christian who dreamed of kissing an ex might find that distinction helpful. What made closeness possible in the season you remember? Which circumstances have changed enough that the same gesture would mean something quite different if you met today? Remember what each of you has promised since then."
       ],
       "commonScenarios": [
         {
@@ -2889,10 +2889,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "falling": {
     "sections": {
       "introduction": [
-        "You have carried laundry down these [stairs](/dreams/stairs) so many times that you can do it without seeing your feet. Today the basket is full of white sheets. You take what ought to be the last step and your foot keeps going. For an instant the sheets hang in the air in front of you like washing on a line. Then you wake up gripping the blanket. You can still picture the landing exactly where it should have been, a few inches above your toes."
+        "You have carried laundry down these stairs so many times that you can do it without seeing your feet. Today the basket is full of white sheets. You take what ought to be the last step and your foot keeps going. For an instant the sheets hang in the air in front of you like washing on a line. Then you wake up gripping the blanket. You can still picture the landing exactly where it should have been, a few inches above your toes."
       ],
       "general": [
-        "A fall in a dream often begins with an assumption so ordinary you would never have thought to check it. There will be a floor at the bottom of the staircase. The chair will be where you left it. Somebody will hold the other end of a heavy box. Try finishing the sentence that belonged to the instant before you fell. What were you taking for granted? If you had been looking down from a great [height](/dreams/heights) for some time, the drop might even have brought a strange end to the exhausting effort of trying to keep your balance. Which feeling was stronger once you were in motion?"
+        "A fall in a dream often begins with an assumption so ordinary you would never have thought to check it. There will be a floor at the bottom of the staircase. The chair will be where you left it. Somebody will hold the other end of a heavy box. Try finishing the sentence that belonged to the instant before you fell. What were you taking for granted? If you had been looking down from a great height for some time, the drop might even have brought a strange end to the exhausting effort of trying to keep your balance. Which feeling was stronger once you were in motion?"
       ],
       "psychological": [
         "Think about what you tried to save on the way down. Holding on to the laundry when you could have grabbed a railing can look absurd by daylight. Yet it might feel familiar if you have ever been so intent on delivering something on time that you barely noticed how much help you needed. A sudden sensation of dropping as you drift into sleep may also leave very little story to interpret. You can record the jolt on its own without supplying a reason for the missing step."
@@ -2909,7 +2909,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "commonScenarios": [
         {
           "title": "An elevator drops",
-          "meaning": "The enclosed space of an [elevator](/dreams/elevator) may bring out how little say you have in the pace of a change somebody else set in motion."
+          "meaning": "The enclosed space of an elevator may bring out how little say you have in the pace of a change somebody else set in motion."
         },
         {
           "title": "You fall slowly",
@@ -2953,16 +2953,16 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Fire can change its meaning in the time it takes a spark to cross a hearth. A warm room full of guests becomes a place where you have to account for every person who came in. Try locating the boundary the flames crossed in your own dream. Perhaps a lively discussion turned into a quarrel when somebody mentioned a name you had agreed to leave out. Perhaps the extra work you welcomed at first began taking up your weekends too. If the fire stayed exactly where you wanted it, give equal attention to the pleasure of having created a place where people wanted to gather."
       ],
       "psychological": [
-        "Starting a fire yourself can make it difficult to admit that you would like help putting it out. Think about how long you waited before raising your voice. Did you worry that somebody would blame you for choosing the wrong wood? The wish to fix a mistake before anybody sees it can be surprisingly strong. If you remember a [burning house](/dreams/burning-house) you once saw in real life, the scene may also have returned with the smell of smoke on a cold evening."
+        "Starting a fire yourself can make it difficult to admit that you would like help putting it out. Think about how long you waited before raising your voice. Did you worry that somebody would blame you for choosing the wrong wood? The wish to fix a mistake before anybody sees it can be surprisingly strong. If you remember a burning house you once saw in real life, the scene may also have returned with the smell of smoke on a cold evening."
       ],
       "spiritual": [
         "A fire that needs tending can offer a very specific picture of devotion. Somebody has to notice when the room grows cool, go outside for another log and stay a little longer after the others leave. Which part of that work did you enjoy? It may be worth remembering who quietly took the next turn while you went to sit beside a friend."
       ],
       "islamic": [
-        "For a Muslim reader the sight of flames may bring a powerful fear of punishment. An image in sleep cannot pronounce judgment on your life. Consider the actual use of fire in the dream. If you were cooking in a crowded [kitchen](/dreams/kitchen), the memory of feeding guests and the responsibility of making enough for everyone may deserve a place in your reflection."
+        "For a Muslim reader the sight of flames may bring a powerful fear of punishment. An image in sleep cannot pronounce judgment on your life. Consider the actual use of fire in the dream. If you were cooking in a crowded kitchen, the memory of feeding guests and the responsibility of making enough for everyone may deserve a place in your reflection."
       ],
       "biblical": [
-        "In Exodus 3 Moses stops to look at a bush that burns without being consumed. A Christian who remembers standing still to watch a flame might appreciate the curiosity that precedes the conversation in that account. What made you pause? Perhaps the astonishing part was seeing something fragile survive the heat, like a single leaf still green on a blackened [tree](/dreams/tree)."
+        "In Exodus 3 Moses stops to look at a bush that burns without being consumed. A Christian who remembers standing still to watch a flame might appreciate the curiosity that precedes the conversation in that account. What made you pause? Perhaps the astonishing part was seeing something fragile survive the heat, like a single leaf still green on a blackened tree."
       ],
       "commonScenarios": [
         {
@@ -3008,16 +3008,16 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "It happens at the pedestrian crossing. You push off the curb to avoid a puddle and float straight over a row of parked cars. A woman waiting for the bus looks up briefly, then goes back to reading. You have to concentrate to keep your shopping bag level because there are eggs inside. By the time you reach the end of the block you are laughing. After years of wondering what it would feel like to fly, you are using the gift to bring home groceries."
       ],
       "general": [
-        "A flying dream can make an ordinary journey feel newly available to you. You might follow the same route you take on foot simply because you want to see what lies behind the high wall beside the station. Notice the first rule of the journey you were happy to abandon. Perhaps it was waiting for a bus, asking for a lift or taking a long detour around a [river](/dreams/river). The pleasure of choosing your own route can be quite different from a wish to disappear. You may have been looking forward to landing right back on your own doorstep. Who did you expect to meet when you arrived?"
+        "A flying dream can make an ordinary journey feel newly available to you. You might follow the same route you take on foot simply because you want to see what lies behind the high wall beside the station. Notice the first rule of the journey you were happy to abandon. Perhaps it was waiting for a bus, asking for a lift or taking a long detour around a river. The pleasure of choosing your own route can be quite different from a wish to disappear. You may have been looking forward to landing right back on your own doorstep. Who did you expect to meet when you arrived?"
       ],
       "psychological": [
-        "Dreams of flight sometimes come with an elaborate set of instructions. You have to keep your elbows close, sing a particular note or avoid thinking about [falling](/dreams/falling). Remember the first time you managed to stay up. Did the movement become easy once you stopped checking every detail? That shift can feel familiar when a skill you have practiced for months suddenly begins to feel like something your body knows how to do. Perhaps the most satisfying part was having enough attention left to enjoy the view."
+        "Dreams of flight sometimes come with an elaborate set of instructions. You have to keep your elbows close, sing a particular note or avoid thinking about falling. Remember the first time you managed to stay up. Did the movement become easy once you stopped checking every detail? That shift can feel familiar when a skill you have practiced for months suddenly begins to feel like something your body knows how to do. Perhaps the most satisfying part was having enough attention left to enjoy the view."
       ],
       "spiritual": [
         "There can be great delight in doing something wonderful for an entirely ordinary purpose. If you flew home with the groceries, imagine the conversation over breakfast. Would you tell everybody how you got there or keep the pleasure to yourself? Some experiences feel complete without an audience. Others seem to grow in the telling, especially when someone asks about the eggs."
       ],
       "islamic": [
-        "For a Muslim reader the sight of a [bird](/dreams/bird) holding its course beside you might recall the invitation to observe birds in flight in Surah Al-Mulk, verse 19. Think about the details of movement you noticed from so close. The wonder of watching a wing open may be enough to take into a moment of gratitude without drawing conclusions about your own spiritual rank."
+        "For a Muslim reader the sight of a bird holding its course beside you might recall the invitation to observe birds in flight in Surah Al-Mulk, verse 19. Think about the details of movement you noticed from so close. The wonder of watching a wing open may be enough to take into a moment of gratitude without drawing conclusions about your own spiritual rank."
       ],
       "biblical": [
         "Isaiah 40 places the image of rising on wings like eagles alongside running and walking without growing weary. A Christian reader who remembers a long journey becoming easy might pay particular attention to those more familiar movements. What did you hope would feel less tiring when you reached the ground? Perhaps there is an ordinary stretch of the day for which you especially want renewed strength."
@@ -3063,13 +3063,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
-        "The first thing you notice is the bell. It ought to be coming from the field beside the bus stop, yet the sound is directly overhead. A brown [cow](/dreams/cow) is drifting above the road, working its jaw with the same patient rhythm you remember from yesterday. Below it a farmer on a bicycle is trying to keep up. Everyone else at the stop watches the farmer. You seem to be the only person surprised that the cow has left the ground."
+        "The first thing you notice is the bell. It ought to be coming from the field beside the bus stop, yet the sound is directly overhead. A brown cow is drifting above the road, working its jaw with the same patient rhythm you remember from yesterday. Below it a farmer on a bicycle is trying to keep up. Everyone else at the stop watches the farmer. You seem to be the only person surprised that the cow has left the ground."
       ],
       "general": [
-        "A flying cow brings a familiar weight into a place where you would expect something as light as a [bird](/dreams/bird). The contrast can be funny enough to explain why you remembered the scene. It may also capture the surprise of seeing a person you count on for stability do something wildly independent. Think of the reliable friend who suddenly takes a year away or the relative who announces a plan to start over somewhere new. Were you cheering for the animal or working out who would bring it home for milking? Each response suggests a different interest in seeing things return to normal."
+        "A flying cow brings a familiar weight into a place where you would expect something as light as a bird. The contrast can be funny enough to explain why you remembered the scene. It may also capture the surprise of seeing a person you count on for stability do something wildly independent. Think of the reliable friend who suddenly takes a year away or the relative who announces a plan to start over somewhere new. Were you cheering for the animal or working out who would bring it home for milking? Each response suggests a different interest in seeing things return to normal."
       ],
       "psychological": [
-        "The farmer on the bicycle has a problem the rest of the crowd can afford to find entertaining. A change that looks like freedom to one person can mean a long afternoon of extra work for another. If you found yourself worrying about the farmer, perhaps you have been the one keeping track of practical details during somebody else's adventure. Notice whether the dream gave you a chance to leave the bus queue and try [flying](/dreams/flying) too. What would you have done with the offer?"
+        "The farmer on the bicycle has a problem the rest of the crowd can afford to find entertaining. A change that looks like freedom to one person can mean a long afternoon of extra work for another. If you found yourself worrying about the farmer, perhaps you have been the one keeping track of practical details during somebody else's adventure. Notice whether the dream gave you a chance to leave the bus queue and try flying too. What would you have done with the offer?"
       ],
       "spiritual": [
         "A creature you have passed a hundred times on the way to work suddenly deserves your full attention. Consider what else on that route you have stopped seeing because you know exactly where it will be. You might take a little of the dream's curiosity into tomorrow morning by noticing what the animal actually does for the few minutes you spend waiting."
@@ -3124,7 +3124,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "You let yourself into the garden through the side gate and find a row of handwritten labels sticking out of bare earth. Most carry the names of vegetables. The last one has your name on it in your grandmother's handwriting. You kneel down to see whether anything has come up. There is a tiny pair of leaves under a clump of soil. Behind you somebody turns on a hose and asks whether you would like to do the watering this summer."
       ],
       "general": [
-        "A garden can give you a way to think about work that continues across several people's lifetimes. The person who planted a [tree](/dreams/tree) may never have sat in its shade. The person who enjoys the fruit may have no idea how long it took to get the first crop. Where do you come into the story of the plot you saw? Inheriting a carefully tended bed can be a pleasure and a considerable obligation. Perhaps you wanted to keep every plant exactly where it was. Perhaps you were already picturing a patch of grass where somebody else had grown prize roses."
+        "A garden can give you a way to think about work that continues across several people's lifetimes. The person who planted a tree may never have sat in its shade. The person who enjoys the fruit may have no idea how long it took to get the first crop. Where do you come into the story of the plot you saw? Inheriting a carefully tended bed can be a pleasure and a considerable obligation. Perhaps you wanted to keep every plant exactly where it was. Perhaps you were already picturing a patch of grass where somebody else had grown prize roses."
       ],
       "psychological": [
         "A row of labels gives you a list of expectations before a single leaf appears. That can feel reassuring when you want to know what to look for. It can also make an unexpected shoot look like a weed. Think about how you responded to anything growing outside the arrangement you remembered. Did you pull it out or give it another week to show what it was? The answer may remind you of a decision about an interest that nobody in your family expected you to pursue."
@@ -3133,7 +3133,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "There is a kind of attention that comes from returning to the same small patch of earth each morning. An occasional visitor sees very little change. You know which bud opened overnight and where the snails have been. What part of your daily life receives that patient attention from you? When did you last invite somebody to come and see what you noticed?"
       ],
       "islamic": [
-        "For a Muslim who remembers sharing fruit with neighbors, the sight of a full garden might bring to mind the pleasure of giving away the first ripe figs. A bare patch may bring a different memory of waiting for [rain](/dreams/rain). Both experiences can prompt gratitude for the work and generosity of people whose names may never have appeared on the gate."
+        "For a Muslim who remembers sharing fruit with neighbors, the sight of a full garden might bring to mind the pleasure of giving away the first ripe figs. A bare patch may bring a different memory of waiting for rain. Both experiences can prompt gratitude for the work and generosity of people whose names may never have appeared on the gate."
       ],
       "biblical": [
         "In First Corinthians 3 Paul describes planting and Apollos watering, with growth belonging to God. A Christian reader who has just taken over a garden might recognize the relief of being responsible for one part of a longer process. Which task did the person with the hose offer you? Think about how much you expected yourself to accomplish by the end of a single season."
@@ -3141,7 +3141,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "commonScenarios": [
         {
           "title": "Flowers grow through the fence",
-          "meaning": "Enjoying [flowers](/dreams/flowers) rooted next door may remind you how readily the benefits of one person's work can cross a boundary."
+          "meaning": "Enjoying flowers rooted next door may remind you how readily the benefits of one person's work can cross a boundary."
         },
         {
           "title": "You find a locked gate",
@@ -3179,10 +3179,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "ghost-and-demon": {
     "sections": {
       "introduction": [
-        "You recognize your grandfather's cough before you see him. He is sitting in his usual chair beside the radio, turning the dial with two fingers. In the dream you know he is a [ghost](/dreams/ghost), and for a few minutes you are delighted to have him back. Then a voice from the hall says there is a [demon](/dreams/demon) in the room. You look at the chair again. Nothing about your grandfather has changed, but now you are afraid to go near him."
+        "You recognize your grandfather's cough before you see him. He is sitting in his usual chair beside the radio, turning the dial with two fingers. In the dream you know he is a ghost, and for a few minutes you are delighted to have him back. Then a voice from the hall says there is a demon in the room. You look at the chair again. Nothing about your grandfather has changed, but now you are afraid to go near him."
       ],
       "general": [
-        "A ghost and a demon in the same dream can raise a question about who gets to name what frightens you. Were there two separate figures, or did a warning change the way you saw somebody familiar? Try remembering the last thing you noticed before you heard the warning. A small gesture like turning a radio dial might have given you a welcome sense of recognition after a [death](/dreams/death). If a second figure interrupted the visit, your strongest feeling may have been anger at losing a few precious moments of company. There is room to remember the pleasure of the visit alongside the fear."
+        "A ghost and a demon in the same dream can raise a question about who gets to name what frightens you. Were there two separate figures, or did a warning change the way you saw somebody familiar? Try remembering the last thing you noticed before you heard the warning. A small gesture like turning a radio dial might have given you a welcome sense of recognition after a death. If a second figure interrupted the visit, your strongest feeling may have been anger at losing a few precious moments of company. There is room to remember the pleasure of the visit alongside the fear."
       ],
       "psychological": [
         "A confident voice can alter the atmosphere of a room even when the person speaking stays out of sight. You may remember being told as a child that a place you enjoyed was dangerous or that a story you loved had a frightening ending. Think about whether the voice in the hallway sounded like somebody whose opinion you once accepted without question. A recent horror film can also provide a ready sequence of sounds and images for a dream about a familiar room."
@@ -3237,7 +3237,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
-        "The first photograph comes out white. You wipe the lens on your sleeve and try again. Out on the [river](/dreams/river) a golden [swan](/dreams/swan) turns its head to settle a feather against its back. You can see every fine line in the shining plumage, yet the little screen shows an ordinary white bird. Someone behind you asks what you are trying to photograph. You hand them the camera and point across the water, hoping the swan will stay in the sunlight long enough for another person to see it."
+        "The first photograph comes out white. You wipe the lens on your sleeve and try again. Out on the river a golden swan turns its head to settle a feather against its back. You can see every fine line in the shining plumage, yet the little screen shows an ordinary white bird. Someone behind you asks what you are trying to photograph. You hand them the camera and point across the water, hoping the swan will stay in the sunlight long enough for another person to see it."
       ],
       "general": [
         "A golden swan can bring together two quite different pleasures, seeing something rare and being able to show somebody else that you saw it. Which mattered more once the camera failed? Perhaps you were perfectly happy to put the phone away and watch the bird drift under a bridge. Perhaps the disappointment stayed with you because a particular friend would have loved the picture. Think about the last time somebody asked what was so special about an experience you treasured. How much of its value could you put into words, and how much depended on being there at exactly the right hour?"
@@ -3246,7 +3246,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A photograph gives you a chance to check your memory against a second version of the scene. In the dream the two versions disagree. When that happens in a conversation with a friend, you might begin to wonder how much you added to the occasion in the retelling. Remember whether the failure of the camera changed what you saw with your own eyes. The answer may tell you something about how readily you allow another account to displace your first impression."
       ],
       "spiritual": [
-        "Consider the difference between a swan made of [gold](/dreams/gold) and a living bird caught in a few minutes of evening light. One could sit on a shelf for generations. The other might disappear while you were still pointing it out. What kind of beauty do you find easiest to appreciate without trying to keep a piece of it for yourself?"
+        "Consider the difference between a swan made of gold and a living bird caught in a few minutes of evening light. One could sit on a shelf for generations. The other might disappear while you were still pointing it out. What kind of beauty do you find easiest to appreciate without trying to keep a piece of it for yourself?"
       ],
       "islamic": [
         "A Muslim standing beside the river in this dream might feel moved to give thanks for a moment of unexpected beauty. The appearance of gold need carry no promise of money or good fortune. If sharing the sight was especially important, remember who taught you to notice the birds in your neighborhood. A walk together might offer another opportunity to look closely."
@@ -3295,7 +3295,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "house": {
     "sections": {
       "introduction": [
-        "The key still sticks halfway around, so you lift the handle the way your [mother](/dreams/mother) taught you. The door opens into the hallway of the house where you grew up. There is the dent in the plaster from moving the piano. There is your coat on the second hook. Beyond the [kitchen](/dreams/kitchen), where the back steps ought to be, a long corridor leads to a room with tall windows and a desk already set up for the work you do today."
+        "The key still sticks halfway around, so you lift the handle the way your mother taught you. The door opens into the hallway of the house where you grew up. There is the dent in the plaster from moving the piano. There is your coat on the second hook. Beyond the kitchen, where the back steps ought to be, a long corridor leads to a room with tall windows and a desk already set up for the work you do today."
       ],
       "general": [
         "A house in a dream can put different periods of your life within walking distance of one another. You may have an adult office next to a childhood bedroom or find the first apartment you rented tucked into the attic of a much larger building. Take a slow walk through the rooms in the order you discovered them. Where did you expect to find somebody waiting? Which spaces could you enter without asking permission? The arrangement may show you how much of an old household routine you still follow even though the people who made the rules moved out years ago."
@@ -3307,7 +3307,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "The idea of making room for someone becomes wonderfully concrete when you have to move a desk or find a second pillow. If a visitor arrived in your dream, notice which space you were happy to offer and which you wanted to keep private. Generosity may feel easier when you know there is still a quiet corner you can return to afterward."
       ],
       "islamic": [
-        "A Muslim reader might remember the guidance about asking permission and greeting the people of a home in Surah An-Nur, verse 27. Returning to a house that once belonged to your family can make the question of permission especially interesting. Did you use your old key or knock at the [door](/dreams/door)? What would a welcome from the present occupants have meant to you?"
+        "A Muslim reader might remember the guidance about asking permission and greeting the people of a home in Surah An-Nur, verse 27. Returning to a house that once belonged to your family can make the question of permission especially interesting. Did you use your old key or knock at the door? What would a welcome from the present occupants have meant to you?"
       ],
       "biblical": [
         "In John 14 Jesus speaks of the many dwelling places in his Father's house. For a Christian who dreamed of finding a room prepared for them, the thought that someone expected their arrival may be particularly comforting. What made the room feel ready for you personally? A familiar book on a desk could convey as much warmth as an elaborate reception."
@@ -3353,7 +3353,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "lion-and-snake": {
     "sections": {
       "introduction": [
-        "A [lion](/dreams/lion) has stretched out in the strip of shade beside a dry stream. You have been watching its enormous paws long enough to notice a thorn caught in the fur. Then the lion raises its head and looks directly at your feet. A [snake](/dreams/snake) is crossing the dust between your sandals. You hold perfectly still. For the first time it occurs to you that the animal you have spent the entire morning watching might have a better view of your surroundings than you do."
+        "A lion has stretched out in the strip of shade beside a dry stream. You have been watching its enormous paws long enough to notice a thorn caught in the fur. Then the lion raises its head and looks directly at your feet. A snake is crossing the dust between your sandals. You hold perfectly still. For the first time it occurs to you that the animal you have spent the entire morning watching might have a better view of your surroundings than you do."
       ],
       "general": [
         "Two animals can divide your attention in very different ways. A lion is hard to overlook even when it sleeps. A snake might be close enough to touch before a movement gives it away. Think of a situation where one very public concern has occupied most of the conversation while a quieter matter has come increasingly close to home. Which one would you like somebody else to keep an eye on for a while? If the animals seemed comfortable together, the tension may have belonged entirely to you as you tried to decide where it was safe to put your feet."
@@ -3362,7 +3362,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Following the lion's gaze gives you a brief experience of seeing yourself from outside. A person you had been watching nervously may have been concerned about something quite unrelated to your performance. Perhaps a supervisor glanced up during a difficult presentation and you immediately assumed you had made a mistake. When did you learn what they were actually looking at? The dream can be an invitation to revisit the gap between a look you noticed and the meaning you supplied for it."
       ],
       "spiritual": [
-        "Strength can be very quiet under a [tree](/dreams/tree) at midday. If the lion merely lifted its head and let the snake pass, consider what you expected a powerful animal to do. Did you feel safer because it refrained from charging? There may be an occasion when somebody's decision to wait gave you the time you needed to find your own footing."
+        "Strength can be very quiet under a tree at midday. If the lion merely lifted its head and let the snake pass, consider what you expected a powerful animal to do. Did you feel safer because it refrained from charging? There may be an occasion when somebody's decision to wait gave you the time you needed to find your own footing."
       ],
       "islamic": [
         "A Muslim reader might reflect on the care needed before drawing conclusions about another person's character. An animal that frightened you may have alerted you to something useful, and the snake may have crossed your path without causing harm. Neither image identifies a hidden enemy. What could you ask directly about a concern that has so far rested on a glance or a rumor?"
@@ -3411,13 +3411,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "lion-and-tiger": {
     "sections": {
       "introduction": [
-        "The keeper gives you two bowls and points to a pair of gates. One has a painted mane and the other has black stripes. It seems easy enough until both gates swing open and the [lion](/dreams/lion) walks straight past its bowl to lie down beside the [tiger](/dreams/tiger). The crowd behind you starts chanting as if a match were about to begin. The animals look up together, apparently more interested in the noise of the people than in anything the other cat might do."
+        "The keeper gives you two bowls and points to a pair of gates. One has a painted mane and the other has black stripes. It seems easy enough until both gates swing open and the lion walks straight past its bowl to lie down beside the tiger. The crowd behind you starts chanting as if a match were about to begin. The animals look up together, apparently more interested in the noise of the people than in anything the other cat might do."
       ],
       "general": [
         "The question of which animal would win can be so absorbing that it takes a moment to notice who actually wants a contest. Perhaps the dream put you among spectators who had already picked a favorite. Perhaps you were responsible for feeding two animals that seemed quite content to share a patch of ground. Remember the last time you found yourself compared with a colleague whose work you admired. Who drew up the comparison, and what did it do to your ability to work together? The loudest disagreement in the dream might be between the crowd and the person holding the bowls."
       ],
       "psychological": [
-        "It can feel reassuring to sort two powerful figures into neat categories. You might give the lion the role of a public leader and imagine the tiger as a solitary hunter. Then the tiger approaches the audience and the lion disappears behind a [tree](/dreams/tree). Think of the details that upset your first impression. A relative who usually fills a room with conversation may have fallen quiet recently. Somebody you relied on to stay in the background may have asked to take charge."
+        "It can feel reassuring to sort two powerful figures into neat categories. You might give the lion the role of a public leader and imagine the tiger as a solitary hunter. Then the tiger approaches the audience and the lion disappears behind a tree. Think of the details that upset your first impression. A relative who usually fills a room with conversation may have fallen quiet recently. Somebody you relied on to stay in the background may have asked to take charge."
       ],
       "spiritual": [
         "There is a modest kind of authority in knowing what time two hungry animals need to eat. It offers very little excitement to a crowd hoping for a spectacle. Consider the people who keep a group going while others debate who deserves the credit. Which part of their work have you had occasion to appreciate from close range lately? Who makes sure the work continues when they rest?"
@@ -3469,7 +3469,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "money": {
     "sections": {
       "introduction": [
-        "There is a folded banknote inside the cover of a library book. You smooth it against the table and recognize the amount immediately. It is exactly what you need to get home after leaving your wallet on the [train](/dreams/train). On the back somebody has written a shopping list in pencil. Milk, onions, two birthday candles. You look up at the desk where the librarian is stacking returns. A minute ago you were already counting the stops to your station. Now you are wondering whose birthday it is."
+        "There is a folded banknote inside the cover of a library book. You smooth it against the table and recognize the amount immediately. It is exactly what you need to get home after leaving your wallet on the train. On the back somebody has written a shopping list in pencil. Milk, onions, two birthday candles. You look up at the desk where the librarian is stacking returns. A minute ago you were already counting the stops to your station. Now you are wondering whose birthday it is."
       ],
       "general": [
         "Money in a dream can move very quickly between being a number and being a story about what somebody needs. Perhaps you remember the amount down to the last coin because it settled a particular bill. Perhaps you had a whole drawer full of notes in a currency nobody would accept. Try naming the first thing you wanted the money to make possible. Getting home, leaving a job and treating a friend to lunch are different kinds of freedom. If the money belonged to somebody else, what changed when you began to imagine what they might have set it aside for?"
@@ -3484,7 +3484,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A Muslim reader who dreams of finding money may think about the trust involved in looking after property that belongs to someone else. The handwritten list gives the unknown owner a place in the scene. How did knowing a little about their household affect your choice? If you have a real question about returning lost property, seek guidance appropriate to the actual circumstances."
       ],
       "biblical": [
-        "In Luke 15 a woman searches her [house](/dreams/house) for one missing coin and invites her friends and neighbors to celebrate when she finds it. A Christian reader might be interested in the distance between the face value of a coin and the relief it can bring. Who would understand why such a small amount mattered so much to you that day?"
+        "In Luke 15 a woman searches her house for one missing coin and invites her friends and neighbors to celebrate when she finds it. A Christian reader might be interested in the distance between the face value of a coin and the relief it can bring. Who would understand why such a small amount mattered so much to you that day?"
       ],
       "commonScenarios": [
         {
@@ -3501,7 +3501,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Paper notes turn into gold",
-          "meaning": "The weight of [gold](/dreams/gold) may surprise you if you expected greater wealth to make the journey easier."
+          "meaning": "The weight of gold may surprise you if you expected greater wealth to make the journey easier."
         }
       ],
       "faq": [
@@ -3527,22 +3527,28 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "music": {
     "sections": {
       "introduction": [
-        "The radio has been unplugged for years. Still, as you pass the spare room, you hear the opening bars of a song your [mother](/dreams/mother) used to play on Sunday mornings. You know exactly when the drums will come in. You even lift a wooden spoon to mark the beat against the doorframe. The drums never arrive. Instead a voice you have never heard before begins to sing your name to the tune, and you find yourself answering in the same key."
+        "The radio has been unplugged for years. Still, as you pass the spare room, you hear the opening bars of a song your mother used to play on Sunday mornings. You know exactly when the drums will come in. You even lift a wooden spoon to mark the beat against the doorframe. The drums never arrive. Instead a voice you have never heard before begins to sing your name to the tune, and you find yourself answering in the same key.",
+        "Begin with the scene rather than a universal song dictionary. Music at a [wedding](/dreams/wedding), inside a [church](/dreams/church), through a [phone](/dreams/phone), or from a [singing bird](/dreams/singing-bird) changes what the sound belongs to. If a lyric matters, write the exact words you remember without trying to complete them after waking."
       ],
       "general": [
-        "Music in a dream can return you to a particular place before you have recognized a single word. A scratch in a recording may put you back in the [kitchen](/dreams/kitchen) where you heard it a hundred times. A new voice singing the old melody may make you curious about who else knows the song. Begin with the first change you heard. Was somebody playing too fast for you to join in, or did a familiar tune suddenly slow enough for you to understand the words? Think of a recent conversation where timing made a similar difference to what you could hear."
+        "Music in a dream can return you to a particular place before you have recognized a single word. A scratch in a recording may put you back in the kitchen where you heard it a hundred times. A new voice singing the old melody may make you curious about who else knows the song. Begin with the first change you heard. Was somebody playing too fast for you to join in, or did a familiar tune suddenly slow enough for you to understand the words? Think of a recent conversation where timing made a similar difference to what you could hear.",
+        "Pay attention to your role. Choosing a track is different from being unable to stop it; singing alone differs from performing before a crowd. A stage can place recognition and exposure at the center, especially when a [celebrity](/dreams/celebrity) is present. Rehearsing in a [school](/dreams/school) may bring learning or evaluation into the scene rather than fame."
       ],
       "psychological": [
-        "Listening to a song you know well involves a constant little pleasure of anticipation. A missed beat stands out because you were already moving toward it. If you woke frustrated by a piece that stopped before the final note, consider what you had been waiting to hear during the day. Perhaps you expected a familiar response from somebody who surprised you with a different answer. The dream may also have picked up a simple sound like [rain](/dreams/rain) ticking steadily against the windowsill."
+        "Listening to a song you know well involves a constant little pleasure of anticipation. A missed beat stands out because you were already moving toward it. If you woke frustrated by a piece that stopped before the final note, consider what you had been waiting to hear during the day. Perhaps you expected a familiar response from somebody who surprised you with a different answer. The dream may also have picked up a simple sound like rain ticking steadily against the windowsill.",
+        "Notice the emotional mismatch. A cheerful chorus over a frightening scene may resemble the pressure to look fine when you are struggling. A lullaby associated with your [mother](/dreams/mother) or a [child](/dreams/child) may concern comfort and responsibility. If the music accompanied [crying](/dreams/crying), ask what it allowed you to feel rather than assuming sadness predicts a future event."
       ],
       "spiritual": [
-        "There is a particular intimacy in keeping time with other people. You can share the length of a breath with somebody whose name you never learn. If you dreamed of singing in a crowd, remember the moment your voice became part of the larger sound. Did you enjoy losing track of which notes were yours or did you want a chance to be heard alone?"
+        "There is a particular intimacy in keeping time with other people. You can share the length of a breath with somebody whose name you never learn. If you dreamed of singing in a crowd, remember the moment your voice became part of the larger sound. Did you enjoy losing track of which notes were yours or did you want a chance to be heard alone?",
+        "Ask what the silence after the song was like. Restful silence may feel different from sudden abandonment. Record the melody's mood, the people present, and what changed when the sound ended in Dreamly. Compare those details over time; your own recurring associations are more useful than assigning a permanent meaning to 🎶."
       ],
       "islamic": [
-        "Muslim readers bring different family experiences and convictions to music. It may be useful to recall exactly what you heard, especially if a familiar melody reminded you of a voice reciting words you hold sacred. A dream creates no ruling about what you should listen to. Consider what the memory of that voice brought back about the person who first taught you to listen."
+        "Muslim readers bring different family experiences and convictions to music. It may be useful to recall exactly what you heard, especially if a familiar melody reminded you of a voice reciting words you hold sacred. A dream creates no ruling about what you should listen to. Consider what the memory of that voice brought back about the person who first taught you to listen.",
+        "Distinguish a song from speech, recitation, and other sounds you may have heard: they should not be treated as interchangeable. If a scene takes place in a religious setting, consider the place as well as the sound. A dream alone cannot settle a religious ruling or justify an accusation; questions about practice belong with a trusted, qualified adviser."
       ],
       "biblical": [
-        "Psalm 137 remembers people asked to sing the songs of home in a foreign land. A Christian reader who dreamed of being unable to perform a familiar piece may recognize the difference between choosing to sing and being asked to entertain somebody else. Who wanted to hear the music in your dream, and what did the song mean to them? Would you have chosen a different audience for that particular piece?"
+        "Psalm 137 remembers people asked to sing the songs of home in a foreign land. A Christian reader who dreamed of being unable to perform a familiar piece may recognize the difference between choosing to sing and being asked to entertain somebody else. Who wanted to hear the music in your dream, and what did the song mean to them? Would you have chosen a different audience for that particular piece?",
+        "If the dream happens in a [church](/dreams/church), notice whether singing brings welcome, obligation, or exclusion. A missed note need not mean spiritual failure, and a beautiful chorus does not establish divine approval of a decision. Let reflection lead toward honest prayer, conversation, and actions that can be assessed in waking life."
       ],
       "commonScenarios": [
         {
@@ -3560,6 +3566,22 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         {
           "title": "You turn down the volume",
           "meaning": "A favorite song can become an interruption when you are trying to hear what a quiet companion has to say."
+        },
+        {
+          "title": "Hearing a favorite song",
+          "meaning": "A personal memory, relationship, or mood may be returning. Identify the period of life you associate with it."
+        },
+        {
+          "title": "Singing alone",
+          "meaning": "A wish to express something privately, or the pleasure of having a voice without needing an audience."
+        },
+        {
+          "title": "Singing onstage and forgetting the words",
+          "meaning": "Exposure, evaluation, or pressure to perform may matter more than the song itself."
+        },
+        {
+          "title": "Loud music you cannot stop",
+          "meaning": "An unwanted demand or another person's mood may feel difficult to keep outside your space."
         }
       ],
       "faq": [
@@ -3574,6 +3596,14 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         {
           "question": "What if the words made no sense?",
           "answer": "Try describing the sound of the voice without the lyrics. A whisper and a shout can give the same melody very different emotional weight."
+        },
+        {
+          "question": "What does 🎶 mean on the Dreamly map?",
+          "answer": "It marks the music or musical-notes theme assigned to a dream. The icon links to this general article; it does not reveal the full dream or describe every detail of it."
+        },
+        {
+          "question": "Is hearing music in a dream a good sign?",
+          "answer": "It has no fixed positive or negative meaning. Whether the music felt welcome, intrusive, joyful, or sad gives a more useful starting point."
         }
       ]
     },
@@ -3585,13 +3615,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "plane-crash": {
     "sections": {
       "introduction": [
-        "A [plane](/dreams/plane) passes so low over the supermarket that you can read the letters on its side. You turn to point it out to the person beside you. By the time you look back, the aircraft has dipped behind a row of apartment buildings. There is a dull sound, and everybody in the parking lot stops moving. You reach for your [phone](/dreams/phone) to call a friend who left for the airport this morning. Suddenly you cannot remember which direction she was going."
+        "A plane passes so low over the supermarket that you can read the letters on its side. You turn to point it out to the person beside you. By the time you look back, the aircraft has dipped behind a row of apartment buildings. There is a dull sound, and everybody in the parking lot stops moving. You reach for your phone to call a friend who left for the airport this morning. Suddenly you cannot remember which direction she was going."
       ],
       "general": [
         "A plane crash in a dream can be an event you witness from a distance or a terrifying interruption of a journey you are making yourself. The difference matters. From the ground you may spend the rest of the dream trying to establish who was on board and whether anybody has reliable news. Inside the cabin you may remember the person who reached across the aisle for your hand. Try to distinguish what you saw from what you feared when the aircraft disappeared. The period of not knowing can account for a great deal of the distress you felt on waking."
       ],
       "psychological": [
-        "Once somebody you love leaves for the [airport](/dreams/airport), you may have hours to wait before the next ordinary message. A vivid dream can fill that interval with the most frightening explanation for a silence that was entirely expected. Consider what you knew about the journey before going to sleep. If you recently watched news coverage of an accident, you may also recognize specific images from the report. There is no reason to treat their appearance in a dream as information about a particular flight."
+        "Once somebody you love leaves for the airport, you may have hours to wait before the next ordinary message. A vivid dream can fill that interval with the most frightening explanation for a silence that was entirely expected. Consider what you knew about the journey before going to sleep. If you recently watched news coverage of an accident, you may also recognize specific images from the report. There is no reason to treat their appearance in a dream as information about a particular flight."
       ],
       "spiritual": [
         "After a shock, people who have never met may turn toward each other almost immediately. One person asks what happened and another offers a place to sit. If a stranger stayed beside you in the dream, remember the words or gestures that helped while nobody had answers. You may recognize a kind of presence you would like to offer on another difficult day."
@@ -3643,10 +3673,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "pregnancy": {
     "sections": {
       "introduction": [
-        "You are sitting on the bathroom floor with a calendar spread across your knees. In the dream you have just learned that you are pregnant, and the first thing you do is count forward to your [sister](/dreams/sister)'s [wedding](/dreams/wedding). You picture the dress already hanging in the wardrobe. Then you imagine telling her why it might need altering. You start to laugh and find yourself crying before you have even reached for the phone. Both reactions feel completely sincere to you."
+        "You are sitting on the bathroom floor with a calendar spread across your knees. In the dream you have just learned that you are pregnant, and the first thing you do is count forward to your sister's wedding. You picture the dress already hanging in the wardrobe. Then you imagine telling her why it might need altering. You start to laugh and find yourself crying before you have even reached for the phone. Both reactions feel completely sincere to you."
       ],
       "general": [
-        "A pregnancy dream can change the way every future date looks in a matter of seconds. There may be delight in imagining a [baby](/dreams/baby) at a family gathering and real sadness about a trip you expected to make alone. Let each response have its own place in your account. If pregnancy is a possibility you have been thinking about, the ordinary business of waiting for information may be central. If it feels remote from your life, consider what else you have been carrying privately that could change the plans of people close to you once you decide to announce it."
+        "A pregnancy dream can change the way every future date looks in a matter of seconds. There may be delight in imagining a baby at a family gathering and real sadness about a trip you expected to make alone. Let each response have its own place in your account. If pregnancy is a possibility you have been thinking about, the ordinary business of waiting for information may be central. If it feels remote from your life, consider what else you have been carrying privately that could change the plans of people close to you once you decide to announce it."
       ],
       "psychological": [
         "Notice who found out first. The wish to tell somebody immediately can coexist with a strong desire to keep the news entirely your own for another hour. You may know exactly which questions a relative will ask and feel tired before the conversation even begins. Think of an occasion when somebody allowed you to share news at your own pace. What did they do that made it easier to hear your own reaction among all the opinions you expected to receive?"
@@ -3701,10 +3731,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sex": {
     "sections": {
       "introduction": [
-        "The detail you remember is the lamp. Someone asked whether you wanted it left on, and you were surprised to hear yourself say yes. The rest of the dream comes back in fragments, a familiar laugh, a hand reaching past you for a glass of [water](/dreams/water), a long conversation after sex that seemed perfectly clear until you woke. You spend breakfast trying to remember the person's face. What you know for certain is how easy it felt to answer that first question honestly."
+        "The detail you remember is the lamp. Someone asked whether you wanted it left on, and you were surprised to hear yourself say yes. The rest of the dream comes back in fragments, a familiar laugh, a hand reaching past you for a glass of water, a long conversation after sex that seemed perfectly clear until you woke. You spend breakfast trying to remember the person's face. What you know for certain is how easy it felt to answer that first question honestly."
       ],
       "general": [
-        "A dream about sex can leave you curious about a particular person or about a quality of the encounter that you have been missing. Perhaps you liked being asked what you wanted. Perhaps you were relieved to have time together without watching the clock. Attraction can be part of the experience too. Try describing the scene without naming the other person, then put their name back in. What changes? An encounter with an [ex](/dreams/ex) might recall a period of easy conversation even if you have no desire to renew the relationship. An unfamiliar partner may have made it easier to speak freely."
+        "A dream about sex can leave you curious about a particular person or about a quality of the encounter that you have been missing. Perhaps you liked being asked what you wanted. Perhaps you were relieved to have time together without watching the clock. Attraction can be part of the experience too. Try describing the scene without naming the other person, then put their name back in. What changes? An encounter with an ex might recall a period of easy conversation even if you have no desire to renew the relationship. An unfamiliar partner may have made it easier to speak freely."
       ],
       "psychological": [
         "There can be a considerable distance between an experience in sleep and a choice you would make while awake. This matters especially if the encounter was unwelcome or left you feeling uneasy. You do not have to discover a hidden wish in something you found upsetting. Consider how much choice you felt you had in the scene. Could you change your mind, ask for a pause or leave the room? The answer may help you name what felt comfortable or uncomfortable without making a judgment about your character."
@@ -3733,7 +3763,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You worry about being discovered",
-          "meaning": "The fear of [cheating](/dreams/cheating) in a dream may bring up questions about loyalty even when you have made no such choice while awake."
+          "meaning": "The fear of cheating in a dream may bring up questions about loyalty even when you have made no such choice while awake."
         }
       ],
       "faq": [
@@ -3759,7 +3789,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sex-with-a-coworker": {
     "sections": {
       "introduction": [
-        "The person who usually sends you the weekly figures is making toast in your [kitchen](/dreams/kitchen). In the dream you have just spent the night together. They know which cupboard holds the plates and exactly how dark you like the bread. Then your work [phone](/dreams/phone) rings on the counter. You both reach to silence it with the same impatient gesture. By the time you sit down at your real desk in the morning, you are dreading the perfectly ordinary email you know is about to arrive."
+        "The person who usually sends you the weekly figures is making toast in your kitchen. In the dream you have just spent the night together. They know which cupboard holds the plates and exactly how dark you like the bread. Then your work phone rings on the counter. You both reach to silence it with the same impatient gesture. By the time you sit down at your real desk in the morning, you are dreading the perfectly ordinary email you know is about to arrive."
       ],
       "general": [
         "A dream about sex with a coworker can make the first meeting of the day feel awkward because you have experienced a private version of somebody who knows nothing about it. Consider which part of the scene felt most surprising. Perhaps you were attracted to them. Perhaps you were startled to see a person you associate with deadlines moving unhurriedly around your home. Try remembering the last ordinary exchange you had at work. Did they notice an effort nobody else saw or trust you with a difficult task? The pleasure of being understood can make its way into a much more intimate setting in sleep."
@@ -3787,7 +3817,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You hide from colleagues",
-          "meaning": "The fear of [cheating](/dreams/cheating) or gossip may center on how quickly a private story could travel through a small team."
+          "meaning": "The fear of cheating or gossip may center on how quickly a private story could travel through a small team."
         },
         {
           "title": "You return to work together",
@@ -3817,7 +3847,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "shark-and-crocodile": {
     "sections": {
       "introduction": [
-        "A fin circles the boat just as the bow nudges the bank. You have been waiting to step onto dry ground for what feels like hours. Then the log beside the landing opens one yellow eye. There is a [crocodile](/dreams/crocodile) lying across the only set of steps. Somebody behind you asks why you have stopped. You try to point out the animal without losing sight of the [shark](/dreams/shark), and for a ridiculous second you wish you had brought a longer boat."
+        "A fin circles the boat just as the bow nudges the bank. You have been waiting to step onto dry ground for what feels like hours. Then the log beside the landing opens one yellow eye. There is a crocodile lying across the only set of steps. Somebody behind you asks why you have stopped. You try to point out the animal without losing sight of the shark, and for a ridiculous second you wish you had brought a longer boat."
       ],
       "general": [
         "A shark and a crocodile can turn the boundary between water and land into the most difficult part of a journey. You may have spent the whole crossing thinking that reaching the bank would solve everything. Discovering another concern there can resemble the experience of leaving a demanding job only to find a new set of responsibilities waiting at home. Notice which animal you expected to encounter and which came as a surprise. The unexpected one might command your attention even if the other was closer. What did you still have available once the obvious way out became difficult to use?"
@@ -3829,7 +3859,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "The pause before you step ashore can feel like failure when people behind you are ready to move. Yet the person at the front has a view the others lack. Consider the last time somebody slowed you down for a reason you could see only later. How did they keep you company while you waited for a better place to land?"
       ],
       "islamic": [
-        "A Muslim reflecting on this crossing might remember the value of consultation when a decision affects everybody on board. A passenger who knows the [river](/dreams/river) may be able to suggest another landing. Asking what others can see from their seats leaves room for practical judgment alongside prayer. A frightening encounter in sleep gives no grounds for calling two people in your life enemies."
+        "A Muslim reflecting on this crossing might remember the value of consultation when a decision affects everybody on board. A passenger who knows the river may be able to suggest another landing. Asking what others can see from their seats leaves room for practical judgment alongside prayer. A frightening encounter in sleep gives no grounds for calling two people in your life enemies."
       ],
       "biblical": [
         "The disciples in Mark 4 bring their fear to Jesus during a storm on the water. The particular danger in your dream is different, yet you may recognize the urgency of wanting somebody else to notice what is happening to the boat. A Christian reader could begin with the question of whom they turn to when the shore offers little reassurance."
@@ -3875,10 +3905,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "shark-and-dolphin": {
     "sections": {
       "introduction": [
-        "Two fins appear just beyond the end of the pier. Your cousin shouts that a [dolphin](/dreams/dolphin) has come to play and starts kicking off her sandals. You are sure you saw a [shark](/dreams/shark). Before either of you can get a better look, the animals pass beneath the boards and come up on opposite sides. One breaks the surface with a tremendous splash. The other is already heading out to sea. You and your cousin have switched places without realizing it, each looking for the animal the other one saw."
+        "Two fins appear just beyond the end of the pier. Your cousin shouts that a dolphin has come to play and starts kicking off her sandals. You are sure you saw a shark. Before either of you can get a better look, the animals pass beneath the boards and come up on opposite sides. One breaks the surface with a tremendous splash. The other is already heading out to sea. You and your cousin have switched places without realizing it, each looking for the animal the other one saw."
       ],
       "general": [
-        "A shark and a dolphin can give two people very different reasons to hurry toward the same stretch of [ocean](/dreams/ocean). One wants a closer look and the other wants to call everybody back. If you have recently shared a decision with somebody whose appetite for uncertainty differs from yours, the conversation on the pier might sound familiar. What would have allowed you to enjoy the sight together? Perhaps you wanted one more minute to look before deciding what to do. Perhaps you wanted your cousin to acknowledge that you had seen something real even if she had been watching the other side."
+        "A shark and a dolphin can give two people very different reasons to hurry toward the same stretch of ocean. One wants a closer look and the other wants to call everybody back. If you have recently shared a decision with somebody whose appetite for uncertainty differs from yours, the conversation on the pier might sound familiar. What would have allowed you to enjoy the sight together? Perhaps you wanted one more minute to look before deciding what to do. Perhaps you wanted your cousin to acknowledge that you had seen something real even if she had been watching the other side."
       ],
       "psychological": [
         "Once you decide that one animal is a rescuer and the other a threat, every movement can seem to confirm the arrangement. A dolphin swimming toward you becomes a reassuring escort. A shark following the same current appears to be giving chase. Try describing the movement without assigning either creature a motive. You may find that much of the story came from an earlier encounter, a favorite film or the tone of the voice that first called your attention to the fins."
@@ -3933,7 +3963,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake": {
     "sections": {
       "introduction": [
-        "You pull a warm towel from the washing line and discover that a small [green snake](/dreams/green-snake) has been resting along the top fold. It slips into the grass before you have time to drop the towel. A moment later your neighbor opens the gate barefoot. You start to call out and realize you have no idea which way the animal went. While you could see it, you knew exactly where to stand. Now you are looking at every blade of grass in the [garden](/dreams/garden)."
+        "You pull a warm towel from the washing line and discover that a small green snake has been resting along the top fold. It slips into the grass before you have time to drop the towel. A moment later your neighbor opens the gate barefoot. You start to call out and realize you have no idea which way the animal went. While you could see it, you knew exactly where to stand. Now you are looking at every blade of grass in the garden."
       ],
       "general": [
         "A snake in a dream can move from being a fascinating sight to an urgent problem without ever approaching you. Look at the moment your concern changed. Perhaps you were content to watch the animal until somebody else entered the scene. Perhaps you were frightened at first and then spent the rest of the dream trying to keep it from being harmed. The difference between seeing a snake and losing track of one can be especially revealing. Have you recently had to decide how much to tell another person about a situation you glimpsed briefly and could no longer check for yourself?"
@@ -3961,7 +3991,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "A snake bites your hand",
-          "meaning": "After a [snake bite](/dreams/snake-bite), notice whom you wanted to tell and whether they took your concern seriously."
+          "meaning": "After a snake bite, notice whom you wanted to tell and whether they took your concern seriously."
         },
         {
           "title": "You watch a snake climb",
@@ -3991,7 +4021,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-crocodile": {
     "sections": {
       "introduction": [
-        "The guide has asked you to count the eyes shining back from the bank. You get to six before a [snake](/dreams/snake) drops from the branch above the canoe and lands across the folded map. Everybody leans away at once. The boat rocks and a [crocodile](/dreams/crocodile) slides off the bank so quietly that you are the only person who notices. You keep trying to give the guide the number you counted, although by now you have no idea how many eyes are still there."
+        "The guide has asked you to count the eyes shining back from the bank. You get to six before a snake drops from the branch above the canoe and lands across the folded map. Everybody leans away at once. The boat rocks and a crocodile slides off the bank so quietly that you are the only person who notices. You keep trying to give the guide the number you counted, although by now you have no idea how many eyes are still there."
       ],
       "general": [
         "A dream of a snake and a crocodile can turn a simple assignment into a question of priorities. The guide asked you to pay attention to the bank. The animal on the map is suddenly close enough to change the balance of the boat. Consider what you felt responsible for when the two demands came together. Perhaps somebody has asked you to keep track of a long term concern while interruptions at close range repeatedly take up your day. How much of the tension came from wanting to deliver an accurate count even after the circumstances that made the count useful had changed?"
@@ -4000,7 +4030,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A small movement overhead can be startling when you have been concentrating on a distant point. The group reaction may then hold your attention as firmly as the animal itself. If you remember being the only person watching the crocodile, consider whether you often take on the task of noticing what everybody else misses. There can be satisfaction in having a useful observation to share and real frustration when nobody is quiet enough to hear it. What would you have liked the guide to ask you?"
       ],
       "spiritual": [
-        "A folded map is a promise of sorts. Somebody has traveled this [river](/dreams/river) before and taken the trouble to show others where it leads. When an unexpected visitor covers the route, the people in the canoe have to look at the banks again. Which part of your own surroundings have you come to know well enough to describe without a guide?"
+        "A folded map is a promise of sorts. Somebody has traveled this river before and taken the trouble to show others where it leads. When an unexpected visitor covers the route, the people in the canoe have to look at the banks again. Which part of your own surroundings have you come to know well enough to describe without a guide?"
       ],
       "islamic": [
         "For a Muslim reader, the effort to report only what you actually saw might be worth remembering. Perhaps you counted six eyes before the boat moved and could no longer see the bank afterward. Saying exactly that can be more helpful than offering a confident guess. The animals give you no basis for naming people you suspect of planning harm against you."
@@ -4049,7 +4079,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-frog": {
     "sections": {
       "introduction": [
-        "You are trying to record the chorus of frogs behind the cottage. Every time you lift your [phone](/dreams/phone), one voice stops and then another until the whole pond falls silent. A [snake](/dreams/snake) draws a narrow line across the reflection of the moon. On the flat stone beside you a single [frog](/dreams/frog) is sitting with its throat puffed out, apparently halfway through a note. You wait for the sound to start again. Even the smallest splash now seems loud enough to wake the house."
+        "You are trying to record the chorus of frogs behind the cottage. Every time you lift your phone, one voice stops and then another until the whole pond falls silent. A snake draws a narrow line across the reflection of the moon. On the flat stone beside you a single frog is sitting with its throat puffed out, apparently halfway through a note. You wait for the sound to start again. Even the smallest splash now seems loud enough to wake the house."
       ],
       "general": [
         "A snake and a frog can make you conscious of how much you learn about a place by listening to it. You may have known something had changed before you caught sight of either animal. Think of a room where a lively conversation stopped as soon as somebody walked in. Was there a particular voice you wanted to hear again? If the frog jumped away and the chorus resumed, remember how quickly you relaxed. If the silence continued, the uncertainty about what happened beyond the stone may have mattered more to you than any part of the hunt you actually witnessed."
@@ -4107,7 +4137,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-tiger": {
     "sections": {
       "introduction": [
-        "There is a [tiger](/dreams/tiger) walking along the other side of the fence. Each time it reaches the end it turns around and walks back. You begin counting the seconds between turns so you can get a photograph as it passes. On the third circuit it stops. A [snake](/dreams/snake) has wound itself around the lowest rail and the tiger is waiting with one paw in the air. You lower the camera. You have never seen such a large animal take so much care over a single step."
+        "There is a tiger walking along the other side of the fence. Each time it reaches the end it turns around and walks back. You begin counting the seconds between turns so you can get a photograph as it passes. On the third circuit it stops. A snake has wound itself around the lowest rail and the tiger is waiting with one paw in the air. You lower the camera. You have never seen such a large animal take so much care over a single step."
       ],
       "general": [
         "The surprise of a snake and a tiger meeting may lie in which animal sets the pace. A creature that could cross the enclosure in a few strides suddenly has all the time in the world. Think about somebody whose confidence usually makes you hurry to keep up. Have you seen them slow down recently for a reason you barely noticed at first? If you were willing the tiger to charge ahead, consider what you hoped a show of force would settle. If you wanted it to wait, perhaps you were glad to see your own caution reflected in such an imposing companion."
@@ -4116,7 +4146,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Counting the seconds gave you a way to predict what the tiger would do. One small interruption made the calculation useless. That can feel familiar if you have become very good at anticipating another person's routine and suddenly find yourself having to ask what they want. There might even be relief in putting the camera down. Once you stop planning the exact moment to press the button, what can you see about either animal that you missed while you were counting?"
       ],
       "spiritual": [
-        "Patience looks different when the creature waiting has the strength to push ahead. Imagine the fence opening onto a [forest](/dreams/forest) where there are dozens of other ways to go. Would you still wait for this particular stretch of ground to clear? Perhaps the freedom you want most is the ability to choose your route without having to prove that nothing frightens you."
+        "Patience looks different when the creature waiting has the strength to push ahead. Imagine the fence opening onto a forest where there are dozens of other ways to go. Would you still wait for this particular stretch of ground to clear? Perhaps the freedom you want most is the ability to choose your route without having to prove that nothing frightens you."
       ],
       "islamic": [
         "A Muslim reader might reflect on the restraint involved in letting another creature pass. If two people have asked you to settle a disagreement, remember how little you knew about the snake until the tiger paused. Making time to hear a quieter account may change your understanding of what happened. Neither animal in the dream identifies the person who deserves your trust."
@@ -4168,7 +4198,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A spider has stretched a thread from the handle of your mug to the sugar bowl. You notice it only because the morning sun hits the silk just as you reach for your coffee. You pull your hand back. Yesterday you would have wiped the table without a second thought. Today you sit down to watch the spider make the crossing with a second thread. The coffee goes cold while you try to work out how it ever got the first one across."
       ],
       "general": [
-        "A spider in a dream can bring you up against two equally strong wishes. You want to leave a remarkable piece of work intact and you would also like to use your own [kitchen](/dreams/kitchen). How much room did you offer the visitor before you decided it had taken enough? If the web stretched across a doorway, you might remember the trouble you took to avoid breaking it. Think about a project somebody close to you has put a great deal of care into. What has become difficult to reach while you are trying to keep their work safe from disturbance?"
+        "A spider in a dream can bring you up against two equally strong wishes. You want to leave a remarkable piece of work intact and you would also like to use your own kitchen. How much room did you offer the visitor before you decided it had taken enough? If the web stretched across a doorway, you might remember the trouble you took to avoid breaking it. Think about a project somebody close to you has put a great deal of care into. What has become difficult to reach while you are trying to keep their work safe from disturbance?"
       ],
       "psychological": [
         "The distance between you and the spider can change the quality of your attention in an instant. From across a table you might be curious about the movements of its legs. On your wrist the very same movements could be unbearable. That shift may be worth remembering if you have been judging yourself for reacting strongly to something you once found easy to tolerate. How much closer has it come to your daily life? Have you had a say in the change of distance?"
@@ -4189,11 +4219,11 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "You carry the spider into the garden",
-          "meaning": "The [garden](/dreams/garden) can offer a compromise when you want a creature out of your space and also want it to survive."
+          "meaning": "The garden can offer a compromise when you want a creature out of your space and also want it to survive."
         },
         {
           "title": "A spider lowers itself onto your hair",
-          "meaning": "The difficulty of seeing something caught in your [hair](/dreams/hair) may explain why you immediately wanted another person's help."
+          "meaning": "The difficulty of seeing something caught in your hair may explain why you immediately wanted another person's help."
         },
         {
           "title": "You watch a damaged web take shape again",
@@ -4223,16 +4253,16 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "teeth-falling-out": {
     "sections": {
       "introduction": [
-        "You are halfway through a toast when something hard taps against the rim of your glass. A front tooth is floating among the ice cubes. You put the glass down carefully and feel another tooth slide onto your tongue. Around the table everyone is still smiling, waiting for the end of the story. You remember the punch line perfectly. What you cannot work out is how to say it without letting the rest of your [teeth](/dreams/teeth) fall into your open hand in front of the guests."
+        "You are halfway through a toast when something hard taps against the rim of your glass. A front tooth is floating among the ice cubes. You put the glass down carefully and feel another tooth slide onto your tongue. Around the table everyone is still smiling, waiting for the end of the story. You remember the punch line perfectly. What you cannot work out is how to say it without letting the rest of your teeth fall into your open hand in front of the guests."
       ],
       "general": [
-        "A dream of teeth falling out can make an ordinary act like speaking feel suddenly complicated. Perhaps you were about to make an announcement and the first loose tooth gave you a reason to wait. Perhaps you wanted desperately to keep talking before anybody noticed the gap. Try remembering what you intended to say next. The subject of the conversation might be quite personal even if the audience was large. If you were alone in front of a [mirror](/dreams/mirror), what did you check first? The way your smile looked and the question of whether you could still eat are different concerns."
+        "A dream of teeth falling out can make an ordinary act like speaking feel suddenly complicated. Perhaps you were about to make an announcement and the first loose tooth gave you a reason to wait. Perhaps you wanted desperately to keep talking before anybody noticed the gap. Try remembering what you intended to say next. The subject of the conversation might be quite personal even if the audience was large. If you were alone in front of a mirror, what did you check first? The way your smile looked and the question of whether you could still eat are different concerns."
       ],
       "psychological": [
         "A loose tooth invites repeated checking. You touch it with your tongue, feel it move and immediately want to know whether the next one is secure. That little sequence can feel familiar when a single piece of unexpected news sends you back through a series of decisions you had considered settled. What finally made you stop checking in the dream? Perhaps somebody offered you a napkin and carried on listening to your story as though there was still plenty of time to finish it."
       ],
       "spiritual": [
-        "Think of the first tooth you remember losing as a [child](/dreams/child). There may have been considerable excitement about an empty space that promised something new. An adult dreaming of the same gap may feel a very different uncertainty about whether anything will take its place. What would you need to know before you could welcome a change that begins with a loss?"
+        "Think of the first tooth you remember losing as a child. There may have been considerable excitement about an empty space that promised something new. An adult dreaming of the same gap may feel a very different uncertainty about whether anything will take its place. What would you need to know before you could welcome a change that begins with a loss?"
       ],
       "islamic": [
         "Some Muslim readers have heard family interpretations linking particular teeth with particular relatives. A dream cannot tell you that someone is going to die or establish which member of a household needs help. If the image brought a loved one to mind, you can pray for them or ask how they are doing without passing along a frightening prediction you cannot verify."
@@ -4284,7 +4314,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "A cyclist enters the tunnel ahead of you with a little red light under the seat. For several minutes you can judge the curve of the path by watching that light. Then it goes out. You stop walking and hear the wheels turning somewhere around the bend. A moment later a voice asks whether you have a spare battery. You had been counting on the rider to show you the way through. Now the two of you are standing together comparing what you have in your pockets."
       ],
       "general": [
-        "A tunnel puts a limit on how far ahead you can see while giving you a fairly clear idea of which direction to travel. That combination may feel familiar when you know the next step in a lengthy process but nobody can tell you how long it will take. Notice what you used to measure the distance. A row of lights, the fading noise of a [train](/dreams/train) or the footsteps of somebody behind you can each give a different sense of progress. What happened to your confidence when the signal you had been following disappeared for a moment? Which other signs did you begin to notice in its absence?"
+        "A tunnel puts a limit on how far ahead you can see while giving you a fairly clear idea of which direction to travel. That combination may feel familiar when you know the next step in a lengthy process but nobody can tell you how long it will take. Notice what you used to measure the distance. A row of lights, the fading noise of a train or the footsteps of somebody behind you can each give a different sense of progress. What happened to your confidence when the signal you had been following disappeared for a moment? Which other signs did you begin to notice in its absence?"
       ],
       "psychological": [
         "Following a red light can make you feel as though you have a guide even when the person ahead has no idea you are there. The request for a battery changes the arrangement. Suddenly the person you thought knew the route has a problem you may be able to solve. Consider a relationship in which you have been quietly relying on somebody else's example. What might you discover if you asked them how much of the way they can actually see?"
@@ -4305,11 +4335,11 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "The ceiling gets lower",
-          "meaning": "When you find yourself [crawling through a tunnel](/dreams/crawling-through-a-tunnel), the effort required for each yard may matter more than the total distance."
+          "meaning": "When you find yourself crawling through a tunnel, the effort required for each yard may matter more than the total distance."
         },
         {
           "title": "You hear water running",
-          "meaning": "The sound of [water](/dreams/water) beyond the wall can be reassuring if it tells you that a familiar stream is close."
+          "meaning": "The sound of water beyond the wall can be reassuring if it tells you that a familiar stream is close."
         },
         {
           "title": "The exit opens onto an unfamiliar street",
@@ -4339,10 +4369,10 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "walking-with-my-mother": {
     "sections": {
       "introduction": [
-        "Your [mother](/dreams/mother) stops outside a shop that closed twenty years ago and asks whether you remember the shoes she bought you there. You remember them perfectly. They were red and they rubbed the backs of your heels all the way home. She laughs and takes your arm as you cross the street. Only halfway to the next corner do you realize that she is leaning on you. You slow down a little without mentioning it, and she starts telling you about her first pair of [shoes](/dreams/shoes)."
+        "Your mother stops outside a shop that closed twenty years ago and asks whether you remember the shoes she bought you there. You remember them perfectly. They were red and they rubbed the backs of your heels all the way home. She laughs and takes your arm as you cross the street. Only halfway to the next corner do you realize that she is leaning on you. You slow down a little without mentioning it, and she starts telling you about her first pair of shoes."
       ],
       "general": [
-        "Walking with your mother in a dream gives you time to notice how the distance between you changes. Perhaps you begin by trying to keep up with her and end the walk waiting while she looks at a shop window. A small adjustment of pace can hold years of change in the way you care for one another. Which of you knew the route? You may have been guiding her around a neighborhood you chose as an adult or following her toward a [house](/dreams/house) you left as a child. What did you most want her to recognize when you turned the corner?"
+        "Walking with your mother in a dream gives you time to notice how the distance between you changes. Perhaps you begin by trying to keep up with her and end the walk waiting while she looks at a shop window. A small adjustment of pace can hold years of change in the way you care for one another. Which of you knew the route? You may have been guiding her around a neighborhood you chose as an adult or following her toward a house you left as a child. What did you most want her to recognize when you turned the corner?"
       ],
       "psychological": [
         "Some conversations come more easily when two people are looking in the same direction. You can pause to cross a road, take a breath and come back to a question without making a formal announcement that you have something important to say. If you remember speaking unusually freely on the walk, consider what the movement gave you that a conversation across a table might lack. Perhaps you were able to hear a story about your mother's childhood before thinking about her role in yours."
@@ -4397,13 +4427,13 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "water": {
     "sections": {
       "introduction": [
-        "A thin sheet of water is moving across the [kitchen](/dreams/kitchen) tiles. At first you think the refrigerator has leaked. Then a tiny silver [fish](/dreams/fish) swims under the table and disappears beneath your chair. You open the back door and find the entire street covered to the same depth. Your neighbor is sweeping the pavement as usual, sending little waves toward your steps. You stand there with a towel in your hand, wondering where you could possibly begin to dry a whole neighborhood."
+        "A thin sheet of water is moving across the kitchen tiles. At first you think the refrigerator has leaked. Then a tiny silver fish swims under the table and disappears beneath your chair. You open the back door and find the entire street covered to the same depth. Your neighbor is sweeping the pavement as usual, sending little waves toward your steps. You stand there with a towel in your hand, wondering where you could possibly begin to dry a whole neighborhood."
       ],
       "general": [
         "Water in a dream can make the limits of a task visible. A puddle under the fridge is something you might expect to deal with before breakfast. A street full of water asks a different question about who else is involved. Try tracing the water back to where you first noticed it and then forward to where it went. Did a stream that seemed harmless outdoors become alarming when it crossed the threshold? Did the sight of a fish make you curious enough to put down the towel? Your response to the changing scene may matter more than the depth you measured."
       ],
       "psychological": [
-        "Clarity can change what you are willing to do. You might step into [clear water](/dreams/clear-water) without hesitation because you can see the bottom and stop at the edge of a much shallower muddy pool. Consider how much information you usually want before joining an unfamiliar activity. Perhaps a friend walked ahead and showed you where to put your feet. If that made the crossing enjoyable, you may have discovered something about the kind of introduction you appreciate when you are new to a place."
+        "Clarity can change what you are willing to do. You might step into clear water without hesitation because you can see the bottom and stop at the edge of a much shallower muddy pool. Consider how much information you usually want before joining an unfamiliar activity. Perhaps a friend walked ahead and showed you where to put your feet. If that made the crossing enjoyable, you may have discovered something about the kind of introduction you appreciate when you are new to a place."
       ],
       "spiritual": [
         "Water takes the shape of the container you give it and follows the smallest slope when it spills. Imagine what would happen if you watched for a minute before trying to gather it up. Where does it naturally collect? There may be a part of your day that could benefit from noticing where your attention goes when nobody has planned the next task."
@@ -4455,7 +4485,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "wedding": {
     "sections": {
       "introduction": [
-        "You arrive early enough to help put the place cards on the tables. There is your [sister](/dreams/sister) beside the window, your oldest friend beside the band and your uncle as far from the speakers as possible. You go around the room twice before somebody explains why you cannot find your own name. You are getting married today. There is a suit bag hanging behind the [door](/dreams/door) with a note pinned to it asking you to be ready in ten minutes."
+        "You arrive early enough to help put the place cards on the tables. There is your sister beside the window, your oldest friend beside the band and your uncle as far from the speakers as possible. You go around the room twice before somebody explains why you cannot find your own name. You are getting married today. There is a suit bag hanging behind the door with a note pinned to it asking you to be ready in ten minutes."
       ],
       "general": [
         "A wedding dream can take you from being the person who makes everything comfortable for the guests to being the person everybody has come to see. The change of role may be more startling than the prospect of marriage. Think about what you wanted to know first. Did you ask who was waiting for you, who had chosen the date or whether your family had arrived? Each question points toward a different part of making a commitment in public. If you knew exactly whom you were marrying, try remembering what the two of you had agreed to before anybody else became involved."
@@ -4475,7 +4505,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
       "commonScenarios": [
         {
           "title": "You cannot find the ring",
-          "meaning": "A missing [ring](/dreams/ring) can draw attention to the pressure of producing a visible sign of a commitment you already feel."
+          "meaning": "A missing ring can draw attention to the pressure of producing a visible sign of a commitment you already feel."
         },
         {
           "title": "You attend a stranger's wedding",

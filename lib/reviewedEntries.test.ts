@@ -1,3 +1,10 @@
+import { EDITED_EN } from "./i18n/entry-overrides/legacy-en";
+import { EDITED_ES } from "./i18n/entry-overrides/legacy-es";
+import { EDITED_AR } from "./i18n/entry-overrides/legacy-ar";
+import { EDITED_PT } from "./i18n/entry-overrides/legacy-pt";
+import { EDITED_DE } from "./i18n/entry-overrides/legacy-de";
+import { EDITED_RU } from "./i18n/entry-overrides/legacy-ru";
+import { EDITED_FR } from "./i18n/entry-overrides/legacy-fr";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { REVIEWED_SLUGS, type ReviewedArticles } from "./dreams/reviewed-content/article";
@@ -18,11 +25,13 @@ const copy: Record<ReviewedLocale, ReviewedArticles> = {
   pt: REVIEWED_PT, de: REVIEWED_DE, ru: REVIEWED_RU, fr: REVIEWED_FR,
 };
 
-test("reviewed articles replace the hero, every section, and revision date in all six locales", () => {
+const revisions = { en: EDITED_EN, es: EDITED_ES, ar: EDITED_AR, pt: EDITED_PT, de: EDITED_DE, ru: EDITED_RU, fr: EDITED_FR };
+
+test("reviewed articles replace the hero, every section, and revision date in all reviewed locales", () => {
   for (const locale of REVIEWED_LOCALES) {
     for (const slug of REVIEWED_SLUGS) {
       const entry = getLocalizedEntry(slug, locale)!;
-      const authored = copy[locale][slug];
+      const authored = { ...copy[locale][slug], ...revisions[locale][slug] };
       assert.equal(entry.shortMeaning, authored.shortMeaning, `${locale}/${slug}: stale seed in hero`);
       assert.deepEqual(entry.sections, authored.sections, `${locale}/${slug}: template fallback`);
       assert.equal(entry.updatedAt, authored.updatedAt, `${locale}/${slug}: stale sitemap/article date`);
@@ -35,7 +44,7 @@ test("authored metadata survives English normalization and localized template cl
   for (const locale of REVIEWED_LOCALES) {
     for (const slug of REVIEWED_SLUGS) {
       const entry = getLocalizedEntry(slug, locale)!;
-      const authored = copy[locale][slug];
+      const authored = { ...copy[locale][slug], ...revisions[locale][slug] };
       assert.equal(entry.seoTitle, authored.seoTitle, `${locale}/${slug}: changed title`);
       assert.equal(entry.seoDescription, authored.seoDescription, `${locale}/${slug}: changed description`);
       assert.ok(entry.seoTitle.length <= 70, `${locale}/${slug}: title too long`);

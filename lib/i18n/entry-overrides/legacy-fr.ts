@@ -19,7 +19,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Il arrive qu’on hésite à téléphoner à une vieille connaissance de peur de découvrir que les souvenirs communs comptent davantage pour soi que pour elle. En prêtant attention à la façon dont vous avez attendu une réponse, vous pourrez peut-être distinguer la crainte de paraître sentimental de la tristesse plus simple de ne plus avoir cette personne à vos côtés."
       ],
       "spiritual": [
-        "Il existe des manières discrètes de prendre soin de ce qu’on a reçu. Votre grand-mère entretenait peut-être une tombe ou posait une bougie près de la fenêtre le soir d’une fête. Quel geste auriez-vous plaisir à transmettre à un [enfant](/dreams/child) curieux de savoir pourquoi vous y tenez ? Sa question pourrait vous aider à trouver des mots personnels pour une coutume longtemps suivie sans y réfléchir."
+        "Il existe des manières discrètes de prendre soin de ce qu’on a reçu. Votre grand-mère entretenait peut-être une tombe ou posait une bougie près de la fenêtre le soir d’une fête. Quel geste auriez-vous plaisir à transmettre à un enfant curieux de savoir pourquoi vous y tenez ? Sa question pourrait vous aider à trouver des mots personnels pour une coutume longtemps suivie sans y réfléchir."
       ],
       "islamic": [
         "Pour une personne musulmane, la visite en rêve peut évoquer le respect dû aux lieux de prière d’autrui. Le verset 40 de la sourate Al-Hajj mentionne notamment des églises parmi plusieurs lieux de culte menacés de destruction. Cette évocation peut éveiller une question de voisinage très concrète. Que souhaiteriez-vous préserver pour ceux qui se recueillent encore dans un édifice dont vous ignorez les usages ?"
@@ -41,7 +41,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Quelques notes suffisent parfois à retrouver sa place dans un groupe dont on croyait avoir oublié jusqu’aux visages."
         },
         {
-          "title": "Vous laissez la [porte](/dreams/door) ouverte",
+          "title": "Vous laissez la porte ouverte",
           "meaning": "Vous pourriez vouloir rendre cet endroit accessible à d’autres tout en vous accordant la liberté de poursuivre votre route."
         }
       ],
@@ -71,7 +71,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "« Il est gentil, vous pouvez entrer ! » Le voisin s’éloigne déjà dans le jardin. Entre vous et lui, un chien montre les dents. Vous avez le bras chargé de plats encore chauds et la poignée du portail vous scie la paume. Il faudrait appeler le voisin assez fort pour couvrir les aboiements. Par la fenêtre de la cuisine, vous voyez les invités se mettre à table. Vous cherchez une phrase qui vous permettrait de demander qu’on rentre le chien sans avoir à avouer devant tout le monde que vous avez peur."
       ],
       "general": [
-        "Qui décide du moment où vous pouvez franchir le portail ? Le maître connaît son [chien](/dreams/dog) depuis des années. Vous le rencontrez pour la première fois, les deux mains prises. Vous avez chacun de bonnes raisons de juger la situation différemment.",
+        "Qui décide du moment où vous pouvez franchir le portail ? Le maître connaît son chien depuis des années. Vous le rencontrez pour la première fois, les deux mains prises. Vous avez chacun de bonnes raisons de juger la situation différemment.",
         "Cette différence de point de vue peut faire écho à une invitation récente. On vous a peut-être proposé de rejoindre une équipe où chacun connaît les règles depuis longtemps. Les anciens vous assurent que vous prendrez vite vos marques. De votre côté, vous aimeriez surtout que quelqu’un vous attende à l’entrée et vous accompagne le temps de faire connaissance avec les autres."
       ],
       "psychological": [
@@ -97,7 +97,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Ce brusque changement peut rappeler une dispute qui vous a surpris dans une relation où vous vous sentiez généralement à votre aise."
         },
         {
-          "title": "Vous cachez vos [mains](/dreams/hands) dans vos manches",
+          "title": "Vous cachez vos mains dans vos manches",
           "meaning": "Ce geste de protection peut traduire une hésitation à tendre de nouveau la main après un accueil particulièrement froid."
         },
         {
@@ -108,7 +108,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Pourquoi le chien ne mord-il jamais ?",
-          "answer": "Toute la tension peut tenir dans l’attente. Une [morsure de chien](/dreams/dog-bite) déplacerait la question vers le mal déjà fait. Ici, vous disposez encore de plusieurs choix."
+          "answer": "Toute la tension peut tenir dans l’attente. Une morsure de chien déplacerait la question vers le mal déjà fait. Ici, vous disposez encore de plusieurs choix."
         },
         {
           "question": "Un chien agressif représente-t-il forcément un ennemi ?",
@@ -139,7 +139,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Si vous consultiez l’écran à chaque instant, cherchez quelle nouvelle vous aimeriez recevoir sans devoir la réclamer. Un message donnant une date de retour peut compter pour vous comme la preuve que quelqu’un songe aussi sérieusement que vous à ces retrouvailles et commence à s’organiser en conséquence."
       ],
       "spiritual": [
-        "Observez les gestes des gens qui attendent. Une femme lisse le papier autour de ses fleurs, un homme déplie une pancarte dessinée par ses filles. Même l’[attente à l’aéroport](/dreams/waiting-at-airport) peut devenir une façon de préparer une place à l’autre. Que pourriez-vous disposer chez vous pour qu’une personne longtemps absente voie dès son arrivée que vous avez gardé quelque chose de sa présence ?"
+        "Observez les gestes des gens qui attendent. Une femme lisse le papier autour de ses fleurs, un homme déplie une pancarte dessinée par ses filles. Même l’attente à l’aéroport peut devenir une façon de préparer une place à l’autre. Que pourriez-vous disposer chez vous pour qu’une personne longtemps absente voie dès son arrivée que vous avez gardé quelque chose de sa présence ?"
       ],
       "islamic": [
         "La sourate Youssouf raconte au verset 99 les retrouvailles de Joseph avec ses parents qu’il accueille auprès de lui en Égypte. Pour le lecteur musulman que le hall des arrivées a particulièrement ému, ce passage peut faire résonner la joie très concrète de savoir les siens en sécurité après le voyage. Quel signe attendez-vous pour pouvoir enfin vous réjouir avec eux ?"
@@ -161,7 +161,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le plaisir d’avoir tout l’espace à vous peut laisser place à la déception de partir sans un seul témoin de ce moment important."
         },
         {
-          "title": "Vous décidez finalement d’[embarquer](/dreams/boarding-a-plane)",
+          "title": "Vous décidez finalement d’embarquer",
           "meaning": "Repérez ce qui a rendu votre décision possible. Une promesse de vous revoir a peut-être suffi à rendre le départ plus léger."
         }
       ],
@@ -191,7 +191,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Votre veste est déjà passée de l’autre côté du portique. Vous tendez le bras pour la récupérer quand un agent fait glisser votre sac vers une petite table métallique. Sur son écran, on distingue une rangée de pointes noires. Vous reconnaissez aussitôt le peigne en écaille que votre tante vous a donné la veille de sa mort. L’agent enfile des gants et vous demande si vous avez fait vos bagages vous-même. Vous hochez la tête. Ce qui vous inquiète, à présent, c’est la façon dont il va saisir le peigne."
       ],
       "general": [
-        "Un contrôle à l’[aéroport](/dreams/airport) impose une étrange traduction. Un souvenir devient une silhouette aux rayons X. Une pochette à laquelle vous tenez depuis des années prend soudain une valeur qui dépend de son contenu exact aux yeux d’un inconnu.",
+        "Un contrôle à l’aéroport impose une étrange traduction. Un souvenir devient une silhouette aux rayons X. Une pochette à laquelle vous tenez depuis des années prend soudain une valeur qui dépend de son contenu exact aux yeux d’un inconnu.",
         "Quand avez-vous dû pour la dernière fois résumer un pan de votre vie dans une case de formulaire ? Raconter une période passée auprès d’un parent malade lors d’un entretien professionnel peut susciter une gêne comparable. Pour comprendre votre réaction, imaginez que l’agent vous laisse sortir le peigne de vos propres mains. Le soulagement éventuel vous dira peut-être combien vous tenez à garder la maîtrise de votre récit."
       ],
       "psychological": [
@@ -209,7 +209,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
       ],
       "commonScenarios": [
         {
-          "title": "Vous oubliez vos [clés](/dreams/keys) dans une poche",
+          "title": "Vous oubliez vos clés dans une poche",
           "meaning": "Le tintement familier peut brusquement vous rappeler toutes les responsabilités domestiques que vous espériez pouvoir laisser derrière vous pendant quelques jours."
         },
         {
@@ -222,7 +222,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Votre sac disparaît au contrôle",
-          "meaning": "La [perte des bagages](/dreams/lost-luggage-at-airport) à l’instant où vous en confiez la garde peut faire remonter une déception liée à une délégation récente."
+          "meaning": "La perte des bagages à l’instant où vous en confiez la garde peut faire remonter une déception liée à une délégation récente."
         }
       ],
       "faq": [
@@ -259,7 +259,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Au lieu de comparer votre poste actuel au métier rêvé, rappelez-vous le plaisir que vous imaginiez y trouver. Le désir de marcher au grand air ou de faire partie de la vie du quartier pourrait trouver une place dans votre semaine actuelle."
       ],
       "spiritual": [
-        "Que fait-on des attentions reçues si longtemps après le geste initial ? Quelqu’un a passé une soirée à trier vos dessins, puis a monté l’[escalier](/dreams/stairs) les bras chargés. En renouant avec la gratitude que vous inspire cette tâche silencieuse, vous penserez peut-être à une personne pour qui vous auriez envie de conserver une trace des jours ordinaires qu’elle traverse en ce moment."
+        "Que fait-on des attentions reçues si longtemps après le geste initial ? Quelqu’un a passé une soirée à trier vos dessins, puis a monté l’escalier les bras chargés. En renouant avec la gratitude que vous inspire cette tâche silencieuse, vous penserez peut-être à une personne pour qui vous auriez envie de conserver une trace des jours ordinaires qu’elle traverse en ce moment."
       ],
       "islamic": [
         "Dans la sourate Luqman, le verset 14 associe la reconnaissance envers Dieu à celle que l’on doit à ses parents. La découverte des cartons peut donner à ce rappel une dimension familière pour un lecteur musulman. Si une personne vous a raconté votre enfance avec tendresse, quelle histoire précise aimeriez-vous lui redemander pendant que vous avez encore la possibilité de la recueillir de vive voix ?"
@@ -274,7 +274,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Le grenier devient une chambre",
-          "meaning": "En aménageant un espace de la [maison](/dreams/house) longtemps réservé aux cartons, vous pourriez chercher comment reprendre une activité délaissée et lui consacrer de vraies heures."
+          "meaning": "En aménageant un espace de la maison longtemps réservé aux cartons, vous pourriez chercher comment reprendre une activité délaissée et lui consacrer de vraies heures."
         },
         {
           "title": "Vous entendez trotter un animal",
@@ -315,11 +315,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Si vous avez récemment accepté une responsabilité nouvelle, vous reconnaissez peut-être ce curieux mélange de fierté et de scrupule. On vous a expliqué comment procéder, puis les choses ont évolué sous vos yeux. À quel moment vous êtes-vous senti libre de faire confiance à ce que vous observiez ? Le rire partagé avec le petit peut avoir autant d’importance dans cette histoire que la consigne de départ."
       ],
       "psychological": [
-        "On écoute différemment les bruits de la maison quand un [nouveau-né](/dreams/newborn-baby) dort dans la pièce voisine. Le ronflement du réfrigérateur devient énorme et le moindre soupir appelle une vérification.",
+        "On écoute différemment les bruits de la maison quand un nouveau-né dort dans la pièce voisine. Le ronflement du réfrigérateur devient énorme et le moindre soupir appelle une vérification.",
         "Cette qualité d’écoute peut vous rappeler les premiers temps d’une relation où vous cherchiez à deviner le sens du moindre silence. Si le bébé vous regardait tranquillement, imaginez que vous puissiez soutenir ce regard sans chercher tout de suite quoi faire. Combien de temps vous faudrait-il pour vous sentir bien dans cette proximité ?"
       ],
       "spiritual": [
-        "Pour [prendre un bébé dans ses bras](/dreams/holding-a-baby), il faut parfois commencer par déposer ce qu’on tenait à finir. Ce petit renoncement peut éclairer votre manière d’accueillir les interruptions. Lesquelles se sont révélées précieuses après coup ? Une conversation improvisée dans un couloir a peut-être ouvert une amitié à laquelle vous n’auriez jamais trouvé le temps de songer au milieu de vos occupations."
+        "Pour prendre un bébé dans ses bras, il faut parfois commencer par déposer ce qu’on tenait à finir. Ce petit renoncement peut éclairer votre manière d’accueillir les interruptions. Lesquelles se sont révélées précieuses après coup ? Une conversation improvisée dans un couloir a peut-être ouvert une amitié à laquelle vous n’auriez jamais trouvé le temps de songer au milieu de vos occupations."
       ],
       "islamic": [
         "Dans la sourate Al-Qasas, au verset 13, le retour de Moïse auprès de sa mère vient apaiser son chagrin. Pour une personne musulmane qui rêve de rendre un bébé à ses parents, le soulagement de cette rencontre peut avoir une résonance particulière. À quel moment de votre journée aimeriez-vous recevoir vous aussi quelques nouvelles rassurantes d’une personne dont vous avez dû vous séparer ?"
@@ -334,7 +334,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Vous cherchez la cause de ses pleurs",
-          "meaning": "Un [bébé qui pleure](/dreams/crying-baby) peut rappeler votre frustration devant une demande pressante dont le sens vous échappe malgré toute votre bonne volonté."
+          "meaning": "Un bébé qui pleure peut rappeler votre frustration devant une demande pressante dont le sens vous échappe malgré toute votre bonne volonté."
         },
         {
           "title": "Le bébé prononce votre prénom",
@@ -371,7 +371,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "À chaque coup de talon du bébé, un peu d’eau saute par-dessus le bord de la baignoire et vient mouiller le bas de votre pantalon. Il attend de voir votre tête avant de recommencer. Vous faites mine de vous fâcher, il rit aux éclats. Puis vous remarquez que le reflet de la lampe au fond de la baignoire paraît très loin sous ses pieds. Vous savez pourtant combien d’eau vous avez fait couler. Vous la mesurez encore avec la main pendant que le petit tente de saisir les ronds qui s’élargissent autour de votre poignet."
       ],
       "general": [
-        "Que devient un jeu quand on commence à en mesurer les conséquences ? Le [bébé](/dreams/baby) semble enchanté de découvrir le pouvoir de ses jambes. À l’autre bout de la baignoire, vous êtes déjà en train de vous demander si le tapis va glisser sur le carrelage mouillé.",
+        "Que devient un jeu quand on commence à en mesurer les conséquences ? Le bébé semble enchanté de découvrir le pouvoir de ses jambes. À l’autre bout de la baignoire, vous êtes déjà en train de vous demander si le tapis va glisser sur le carrelage mouillé.",
         "Ces deux manières d’habiter un même instant peuvent vous être familières si vous accompagnez les débuts de quelqu’un dans une activité que vous connaissez bien. Vous avez appris à vos dépens où se trouvent les difficultés. Dans votre rêve, quel geste du petit vous a donné envie de participer à sa découverte avant de penser à la suite ?"
       ],
       "psychological": [
@@ -389,11 +389,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
       ],
       "commonScenarios": [
         {
-          "title": "Le bébé touche une [eau claire](/dreams/clear-water) du bout du doigt",
+          "title": "Le bébé touche une eau claire du bout du doigt",
           "meaning": "La prudence dont il fait preuve peut vous rassurer. Vous lui découvrez une capacité à prendre son temps que vous ne lui prêtiez pas encore."
         },
         {
-          "title": "La baignoire devient une [rivière](/dreams/river)",
+          "title": "La baignoire devient une rivière",
           "meaning": "Le courant impose soudain son rythme. Cette transformation peut rappeler le jour où une situation familiale a commencé à dépendre de décisions prises ailleurs."
         },
         {
@@ -431,11 +431,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "« Les oreilles de son grand-père ! » Votre oncle prend la photo du bébé et la passe à sa voisine qui reconnaît immédiatement le menton de votre frère. Le petit garçon dort contre vous, la joue enfoncée dans le pli de votre coude. Vous essayez de dégager son visage pour vérifier ces histoires de ressemblance. Au même instant il éternue trois fois de suite, avec une régularité parfaite. Vous attendez que quelqu’un dans la pièce revendique aussi cette particularité. Un grand silence accueille la première chose amusante que vous venez de découvrir chez lui."
       ],
       "general": [
-        "Reconnaître les traits d’un proche dans ceux d’un [nouveau-né](/dreams/newborn-baby) peut apporter une joie inattendue après un deuil. On pensait ne jamais revoir cette petite fossette et la voilà qui se creuse au milieu d’une joue toute ronde.",
+        "Reconnaître les traits d’un proche dans ceux d’un nouveau-né peut apporter une joie inattendue après un deuil. On pensait ne jamais revoir cette petite fossette et la voilà qui se creuse au milieu d’une joue toute ronde.",
         "Il arrive aussi qu’une comparaison devienne lourde à porter. Le garçon à peine arrivé se voit déjà confier le soin de ressembler à un homme que chacun admire. Si vous aviez envie de le soustraire à tous ces regards, repensez aux compliments qu’on vous faisait dans votre enfance. Lesquels aviez-vous plaisir à entendre et lesquels vous donnaient l’impression d’avoir une promesse à tenir ?"
       ],
       "psychological": [
-        "À quoi vous attendiez-vous en apprenant que le [bébé](/dreams/baby) était un garçon ? Vous avez peut-être entendu dans votre enfance des adultes s’attendrir sur les larmes des filles et se dépêcher de distraire les garçons pour qu’ils cessent de pleurer.",
+        "À quoi vous attendiez-vous en apprenant que le bébé était un garçon ? Vous avez peut-être entendu dans votre enfance des adultes s’attendrir sur les larmes des filles et se dépêcher de distraire les garçons pour qu’ils cessent de pleurer.",
         "Votre manière de consoler ce petit peut éclairer la place que vous accordez aujourd’hui à la vulnérabilité chez les hommes de votre entourage. Quel geste vous semblerait tout naturel avec lui et vous paraît encore difficile avec un ami qui traverse une période pénible ?"
       ],
       "spiritual": [
@@ -457,7 +457,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Cette marque de confiance peut aussi vous intimider si vous savez que plusieurs personnes espèrent secrètement vous voir honorer un membre de leur branche familiale."
         },
         {
-          "title": "Vous bercez un [garçon en pleurs](/dreams/crying-baby)",
+          "title": "Vous bercez un garçon en pleurs",
           "meaning": "Votre soulagement quand il se calme peut compter davantage que les conseils contradictoires que chacun s’empresse de vous donner."
         },
         {
@@ -524,7 +524,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La réorganisation du lieu peut rendre visible l’accueil qu’un commencement vous demande."
         },
         {
-          "title": "Votre fille redevient un [nourrisson](/dreams/newborn-baby)",
+          "title": "Votre fille redevient un nourrisson",
           "meaning": "Son autonomie actuelle vous rend peut-être plus sensible au souvenir des premières fois où vous avez appris à la consoler."
         }
       ],
@@ -652,7 +652,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le rêve vous laisse une marge avant de vous examiner. Demandez-vous si vous en profitez ou si vous cherchez aussitôt à dégager l’image."
         },
         {
-          "title": "La [porte fermée](/dreams/closed-door) laisse passer les voix",
+          "title": "La porte fermée laisse passer les voix",
           "meaning": "Même à l’abri des regards, vous restez peut-être attentif aux besoins des autres au point de ne plus pouvoir vous détendre."
         },
         {
@@ -722,7 +722,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La distance qui vous sépare de la mer paraît peut-être bien plus courte maintenant que vous pouvez la parcourir à votre guise."
         },
         {
-          "title": "Vous restez sur la [plage à la nuit tombée](/dreams/beach-at-night)",
+          "title": "Vous restez sur la plage à la nuit tombée",
           "meaning": "C’est peut-être au départ des derniers vacanciers que commence pour vous le vrai plaisir de cette journée."
         }
       ],
@@ -850,7 +850,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La disparition peut donner à l’acte de dessiner plus de poids qu’au projet de conserver l’image."
         },
         {
-          "title": "Une vague apporte un [objet inattendu](/dreams/finding-something-on-beach)",
+          "title": "Une vague apporte un objet inattendu",
           "meaning": "Une interruption que vous redoutiez a peut-être mis à votre portée une occasion qui vous serait autrement passée sous le nez."
         },
         {
@@ -916,7 +916,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Un seul repère suffit à faire un peu de place au repos, sans qu’il soit déjà nécessaire de vous sentir tout à fait chez vous."
         },
         {
-          "title": "La chambre est celle de votre [ancienne maison](/dreams/old-house)",
+          "title": "La chambre est celle de votre ancienne maison",
           "meaning": "Retrouver l’orientation exacte du lit peut réveiller la mémoire des bruits qui annonçaient autrefois la fin de la journée."
         },
         {
@@ -996,7 +996,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "answer": "Le rêve n’impose aucune stratégie. S’éloigner, appeler quelqu’un ou fermer une porte peuvent être des choix pertinents dans son récit."
         },
         {
-          "question": "Pourquoi est-ce un [cauchemar récurrent](/dreams/recurring-nightmare) ?",
+          "question": "Pourquoi est-ce un cauchemar récurrent ?",
           "answer": "Comparez deux épisodes récents. Votre itinéraire change peut-être à mesure que vous découvrez de nouvelles issues, même si la sensation au réveil vous paraît identique."
         },
         {
@@ -1048,7 +1048,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le soulagement peut refléter l’importance de pouvoir compter sur une présence sans avoir à tout lui expliquer."
         },
         {
-          "title": "Vous partagez une [chambre d’hôpital](/dreams/hospital-room)",
+          "title": "Vous partagez une chambre d’hôpital",
           "meaning": "La voix du voisin derrière le rideau peut vous apporter une compagnie inattendue autant que vous faire regretter un peu d’intimité."
         },
         {
@@ -1114,7 +1114,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous trouvez une manière d’ordonner votre propre récit, alors que l’ordre des événements vous est donné d’avance."
         },
         {
-          "title": "Vous recevez [une visite en prison](/dreams/visiting-someone-in-prison)",
+          "title": "Vous recevez une visite en prison",
           "meaning": "La personne qui a tenu sa promesse de venir peut vous rappeler ce que signifie être attendu et compter encore pour quelqu’un."
         },
         {
@@ -1185,7 +1185,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Vous vous réveillez en appelant quelqu’un",
-          "meaning": "Le souvenir de cet appel peut vous rappeler auprès de qui vous aimeriez trouver un peu de compagnie après [un réveil difficile](/dreams/waking-from-nightmare)."
+          "meaning": "Le souvenir de cet appel peut vous rappeler auprès de qui vous aimeriez trouver un peu de compagnie après un réveil difficile."
         }
       ],
       "faq": [
@@ -1246,7 +1246,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La difficulté concernait peut-être une information qui n’était pas parvenue jusqu’à vous."
         },
         {
-          "title": "Vous arrivez pendant un [examen](/dreams/school-exam)",
+          "title": "Vous arrivez pendant un examen",
           "meaning": "Le temps restant vous oblige à choisir par quelle question commencer. Que savez-vous déjà faire malgré le désavantage du départ ?"
         },
         {
@@ -1317,7 +1317,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Votre reflet dans la vitre vous surprend",
-          "meaning": "Vous découvrez peut-être le regard qu’un passant pourrait poser sur la [femme enceinte](/dreams/pregnant-woman) que vous êtes devenue pendant le voyage."
+          "meaning": "Vous découvrez peut-être le regard qu’un passant pourrait poser sur la femme enceinte que vous êtes devenue pendant le voyage."
         }
       ],
       "faq": [
@@ -1378,7 +1378,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous gardez une idée de votre prochaine destination. La difficulté est de savoir si quelqu’un reconnaît votre droit de la choisir."
         },
         {
-          "title": "Vous possédez un [trousseau de clés](/dreams/bunch-of-keys)",
+          "title": "Vous possédez un trousseau de clés",
           "meaning": "Pouvoir entrer dans chaque salon vous importe peut-être assez peu si la seule porte que vous souhaitez ouvrir reste celle de la cour."
         },
         {
@@ -1444,7 +1444,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’écoute vous rend une part de votre récit même si elle ne produit pas de changement immédiat."
         },
         {
-          "title": "On vous propose de [vous évader](/dreams/escaping-prison)",
+          "title": "On vous propose de vous évader",
           "meaning": "Le désir de rentrer chez vous se heurte peut-être au souhait que votre entourage reconnaisse publiquement l’erreur."
         },
         {
@@ -1510,7 +1510,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le cadre protège de son mouvement et facilite un face-à-face que vous n’auriez peut-être pas voulu dans l’eau."
         },
         {
-          "title": "Le [poisson bondit](/dreams/fish-jumping) hors de l’eau",
+          "title": "Le poisson bondit hors de l’eau",
           "meaning": "L’éclaboussure qui vous atteint peut vous rappeler combien il est difficile de rester spectateur de certaines découvertes."
         },
         {
@@ -1576,7 +1576,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La différence entre ce que vous anticipiez et ce que vous découvrez devient visible au fil du mouvement."
         },
         {
-          "title": "Vous confondez son ombre et une [araignée noire](/dreams/black-spider)",
+          "title": "Vous confondez son ombre et une araignée noire",
           "meaning": "La première alerte en a peut-être suscité une seconde avant que vous ayez eu le temps de vérifier leur origine commune."
         },
         {
@@ -1613,7 +1613,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Vous aviez pris le gros serpent pour un tuyau d’arrosage oublié au soleil. Vous étiez même en train de chercher du regard le robinet auquel il pouvait bien être raccordé quand les écailles ont glissé les unes après les autres devant vos chaussures. La tête disparaît dans un fourré. Vous attendez que la queue suive pour traverser le sentier. Une minute passe et le corps du serpent continue à défiler, si long que vous vous demandez si vous n’avez pas déjà vu cette même tache jaune sur son dos."
       ],
       "general": [
-        "Une chose est de voir tout un [serpent](/dreams/snake) enroulé sur lui-même. Une autre est de chercher sa fin alors qu’on vient de perdre de vue son début. Comment savoir combien de temps vous allez devoir attendre ?",
+        "Une chose est de voir tout un serpent enroulé sur lui-même. Une autre est de chercher sa fin alors qu’on vient de perdre de vue son début. Comment savoir combien de temps vous allez devoir attendre ?",
         "Vous avez peut-être accepté de rendre un service assez modeste à une personne de votre entourage. Chaque fois que vous pensez avoir terminé, elle vous montre la suite et vous découvrez une tâche dont vous n’aviez jamais entendu parler. Si le passage du serpent vous a semblé interminable, quelle question auriez-vous aimé poser dès le départ pour pouvoir décider du temps que vous étiez disposé à donner ?"
       ],
       "psychological": [
@@ -1639,11 +1639,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Son immobilité vous laisse le loisir de l’observer et le souci de décider quel mouvement de votre part pourrait le réveiller."
         },
         {
-          "title": "Vous découvrez [plusieurs serpents](/dreams/many-snakes)",
+          "title": "Vous découvrez plusieurs serpents",
           "meaning": "Une difficulté qui semblait immense se décompose en questions distinctes. Laquelle auriez-vous le plus de facilité à examiner séparément ?"
         },
         {
-          "title": "Le serpent traverse votre [maison](/dreams/house)",
+          "title": "Le serpent traverse votre maison",
           "meaning": "La succession des pièces vous indique peut-être jusqu’où une préoccupation professionnelle vous accompagne une fois rentré chez vous."
         }
       ],
@@ -1768,7 +1768,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’attention a peut-être été appelée par le mouvement, et la couleur est venue après."
         },
         {
-          "title": "Un [vol d’oiseaux](/dreams/flock-of-birds) assombrit le ciel",
+          "title": "Un vol d’oiseaux assombrit le ciel",
           "meaning": "L’impression de masse peut vous faire perdre de vue le premier individu que vous aviez pris le temps de suivre."
         },
         {
@@ -1834,7 +1834,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le rêve peut vous ramener au moment où le jugement d’une autre personne vous a fait douter de votre impression."
         },
         {
-          "title": "Un [chat blanc](/dreams/white-cat) le rejoint",
+          "title": "Un chat blanc le rejoint",
           "meaning": "La différence de vos réactions devant deux animaux qui se comportent exactement de la même façon peut mettre en évidence une association héritée de l’enfance."
         },
         {
@@ -1904,7 +1904,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Cette invitation à jouer peut vous rappeler une habitude que vous aviez laissé tomber malgré tout le plaisir que vous y trouviez."
         },
         {
-          "title": "Un [chien blanc](/dreams/white-dog) reste en retrait",
+          "title": "Un chien blanc reste en retrait",
           "meaning": "L’animal le plus visible se montre peut-être le plus réservé des deux. À qui avez-vous eu envie de donner le temps de s’approcher ?"
         }
       ],
@@ -1931,7 +1931,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "updatedAt": "2026-12-18",
     "sections": {
       "introduction": [
-        "La courroie noire de votre sac glisse sur le carrelage. Vous la rattrapez juste à temps pour voir une langue fourchue sortir du bout que vous alliez prendre entre deux doigts. Le serpent file sous un meuble sombre et vous perdez sa trace. Ce qui vous frappe au réveil, c’est le nombre de fois où vous êtes passé à côté de ce sac sans rien remarquer. Auriez-vous reconnu aussi tard un [serpent blanc](/dreams/white-snake) contre le même tissu, ou l’auriez-vous immédiatement repéré ?"
+        "La courroie noire de votre sac glisse sur le carrelage. Vous la rattrapez juste à temps pour voir une langue fourchue sortir du bout que vous alliez prendre entre deux doigts. Le serpent file sous un meuble sombre et vous perdez sa trace. Ce qui vous frappe au réveil, c’est le nombre de fois où vous êtes passé à côté de ce sac sans rien remarquer. Auriez-vous reconnu aussi tard un serpent blanc contre le même tissu, ou l’auriez-vous immédiatement repéré ?"
       ],
       "general": [
         "Un serpent noir apparaît volontiers quand quelque chose vous préoccupe sans que vous ayez encore mis de mots précis dessus. Il peut représenter une crainte sourde, un secret qui pèse ou une limite que vous hésitez à poser. S'il reste paisible, il peut aussi évoquer une force discrète et protectrice.",
@@ -1982,7 +1982,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Et si le serpent ne cherche pas à me mordre ?",
-          "answer": "Sa proximité peut suffire à vous faire redouter une [morsure](/dreams/snake-bite). Repensez à la direction qu’il a prise dès que vous avez fait un geste vers lui."
+          "answer": "Sa proximité peut suffire à vous faire redouter une morsure. Repensez à la direction qu’il a prise dès que vous avez fait un geste vers lui."
         }
       ]
     },
@@ -2033,7 +2033,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Votre propre engagement devient un espace où vous pouvez déjà faire une place à un autre trajet."
         },
         {
-          "title": "Vous montez dans le mauvais [avion](/dreams/plane)",
+          "title": "Vous montez dans le mauvais avion",
           "meaning": "Vous avez peut-être suivi des compagnons familiers avant de penser à vérifier si vous partagiez encore leur destination."
         }
       ],
@@ -2095,7 +2095,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le changement peut concerner le cadre plutôt que les liens. Voyez qui a traversé la rupture avec vous, par choix propre."
         },
         {
-          "title": "Vous emportez un carnet de [prison](/dreams/prison)",
+          "title": "Vous emportez un carnet de prison",
           "meaning": "Vous tenez peut-être à garder une trace de vos journées pour pouvoir raconter un jour comment vous avez réussi à traverser cette période."
         },
         {
@@ -2126,7 +2126,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "updatedAt": "2026-12-18",
     "sections": {
       "introduction": [
-        "Vous mordez dans une tranche de pain grillé et un bruit sec vous arrête. Sur la nappe à carreaux, parmi les miettes, vous retrouvez un éclat de dent. Vous passez la langue sur le bord rugueux qui reste en place. La personne assise en face de vous continue de lire le journal et vous devez vous y prendre à deux fois pour attirer son attention. Contrairement au rêve des [dents qui tombent](/dreams/teeth-falling-out), celui-ci vous laisse encore une partie de la dent à examiner."
+        "Vous mordez dans une tranche de pain grillé et un bruit sec vous arrête. Sur la nappe à carreaux, parmi les miettes, vous retrouvez un éclat de dent. Vous passez la langue sur le bord rugueux qui reste en place. La personne assise en face de vous continue de lire le journal et vous devez vous y prendre à deux fois pour attirer son attention. Contrairement au rêve des dents qui tombent, celui-ci vous laisse encore une partie de la dent à examiner."
       ],
       "general": [
         "Ce rêve survient volontiers dans les périodes où vous avez l'impression de forcer sur vos ressources : fatigue accumulée, peur de dire quelque chose de maladroit ou sentiment que votre image est fragilisée. Il peut aussi tout simplement traduire un serrement involontaire des mâchoires pendant le sommeil.",
@@ -2224,7 +2224,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La distance peut rendre plus net le sentiment de perdre un repère sans encore savoir comment lui donner une suite."
         },
         {
-          "title": "Les [cloches](/dreams/church-bells) continuent à sonner",
+          "title": "Les cloches continuent à sonner",
           "meaning": "Le son familier qui se prolonge peut vous aider à mesurer la différence entre ce dimanche et les précédents."
         },
         {
@@ -2422,7 +2422,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le rêve a pu privilégier le sentiment d’avoir trouvé une solution adaptée plutôt que celui d’avoir obtenu le plus beau modèle."
         },
         {
-          "title": "On vous remet les [clés](/dreams/car-keys) sans explication",
+          "title": "On vous remet les clés sans explication",
           "meaning": "Vous voilà responsable d’un objet dont vous aimeriez encore apprendre le fonctionnement auprès de la personne qui vous l’a présenté."
         },
         {
@@ -2554,7 +2554,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’aide consiste à rendre le lieu accessible. Voyez si vous l’avez sollicitée ou si vous attendiez qu’on comprenne seul votre difficulté."
         },
         {
-          "title": "Vous trouvez une [porte sans clé](/dreams/open-door)",
+          "title": "Vous trouvez une porte sans clé",
           "meaning": "Le soulagement d’avoir enfin accès à la pièce peut se mêler à la crainte que quelqu’un entre à son tour."
         },
         {
@@ -2620,7 +2620,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le changement de compagnie peut compter plus que la route qu’il reste à faire."
         },
         {
-          "title": "Vous confiez les [clés](/dreams/car-keys) à un proche",
+          "title": "Vous confiez les clés à un proche",
           "meaning": "Vous voyez peut-être sa compétence sous un jour nouveau au moment où vous lui demandez de vous remplacer pour le dernier trajet."
         },
         {
@@ -2686,7 +2686,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous avez peut-être surtout retenu la coupure nette entre l’élan et l’immobilité."
         },
         {
-          "title": "Vous êtes [passager](/dreams/passenger-in-car) au moment du choc",
+          "title": "Vous êtes passager au moment du choc",
           "meaning": "Vous avez peut-être vu approcher une difficulté sans avoir la possibilité de modifier directement la direction prise par le groupe."
         },
         {
@@ -2818,7 +2818,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Jusqu’au dernier moment, vous pensiez posséder ce qui était nécessaire. Le sentiment d’être tout près du but peut expliquer l’irritation."
         },
         {
-          "title": "Vous reconnaissez votre ancien [trousseau](/dreams/bunch-of-keys)",
+          "title": "Vous reconnaissez votre ancien trousseau",
           "meaning": "Le bruit des clés peut vous transporter à l’époque où vous choisissiez seul vos premiers itinéraires."
         },
         {
@@ -2884,7 +2884,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le château devient un lieu de tâches concrètes. Ces personnes vous montrent une manière d’y avoir une place sans en admirer les dorures."
         },
         {
-          "title": "Vous devez [habiter le château](/dreams/living-in-castle)",
+          "title": "Vous devez habiter le château",
           "meaning": "L’émerveillement du premier jour laisse peut-être place à une question pratique au moment de choisir la seule chambre que vous pourrez chauffer."
         },
         {
@@ -2950,7 +2950,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Il est possible d’apprécier un lieu depuis le bas et de choisir le genre de vie auquel on souhaite participer."
         },
         {
-          "title": "Un [escalier](/dreams/stairs) remplace le sentier",
+          "title": "Un escalier remplace le sentier",
           "meaning": "Le chemin devient plus raide mais chaque marche vous donne un moyen de compter ce qui reste à gravir."
         },
         {
@@ -3016,7 +3016,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le geste peut répondre à un besoin actuel sans viser une restitution totale du passé."
         },
         {
-          "title": "Une [porte](/dreams/door) tient encore debout",
+          "title": "Une porte tient encore debout",
           "meaning": "Votre hésitation à franchir ce seuil peut révéler la persistance d’une ancienne règle alors que chacun passe déjà à côté."
         },
         {
@@ -3086,7 +3086,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le moment choisi pour cette invitation peut vous rappeler que vous aviez promis une pause à quelqu’un avant de rouvrir votre ordinateur."
         },
         {
-          "title": "Un [chat noir](/dreams/black-cat) se cache dans votre manteau",
+          "title": "Un chat noir se cache dans votre manteau",
           "meaning": "Vous découvrez une présence discrète au moment même de sortir. Votre empressement à partir en a-t-il été modifié ?"
         }
       ],
@@ -3113,7 +3113,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "updatedAt": "2026-12-18",
     "sections": {
       "introduction": [
-        "Vous ramassez les trois grands coussins de velours tombés du fauteuil quand le [chat](/dreams/cat) vous barre la route. Les yeux fixes, il pose une patte sur le bord du tapis. Un [serpent](/dreams/snake) se dégage lentement des franges et vous reculez tous les deux de quelques centimètres. Vous appelez le chat par son nom. Pour la première fois depuis que vous le connaissez, vous aimeriez le voir renoncer à une partie de chasse avant même qu’il ait essayé de bondir sur sa proie."
+        "Vous ramassez les trois grands coussins de velours tombés du fauteuil quand le chat vous barre la route. Les yeux fixes, il pose une patte sur le bord du tapis. Un serpent se dégage lentement des franges et vous reculez tous les deux de quelques centimètres. Vous appelez le chat par son nom. Pour la première fois depuis que vous le connaissez, vous aimeriez le voir renoncer à une partie de chasse avant même qu’il ait essayé de bondir sur sa proie."
       ],
       "general": [
         "Observez qui s'est approché en premier, si une issue existait et comment la rencontre s'est terminée. Un animal familier peut mettre l'accent sur un lien personnel. Un serpent dans la maison ne prouve pas un conflit familial, et une scène paisible ne cache pas forcément une menace.",
@@ -3223,11 +3223,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Si vous ne pouviez rien voir venir, l’impression d’avoir eu le temps de comprendre mérite d’être distinguée de votre capacité à réagir."
         },
         {
-          "title": "Le chat vise vos [mains](/dreams/hands)",
+          "title": "Le chat vise vos mains",
           "meaning": "L’attaque touche précisément ce qui vous permettait de le caresser. Votre hésitation à refaire ce geste peut mériter une attention particulière."
         },
         {
-          "title": "Un [chat noir](/dreams/black-cat) surgit du fauteuil",
+          "title": "Un chat noir surgit du fauteuil",
           "meaning": "Le mouvement soudain d’un animal que vous aviez cru endormi peut vous surprendre davantage que le contact de sa patte."
         }
       ],
@@ -3289,7 +3289,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le peu de bruit et la possibilité de ralentir peuvent vous toucher indépendamment de la personne ou du nom que vous cherchiez."
         },
         {
-          "title": "Vous arrosez des [fleurs sur une tombe](/dreams/flowers-on-a-grave)",
+          "title": "Vous arrosez des fleurs sur une tombe",
           "meaning": "Vous retrouvez peut-être une manière familière de prendre soin de quelqu’un en consacrant quelques minutes à ce qui comptait pour lui."
         },
         {
@@ -3421,7 +3421,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La fuite a peut-être commencé sur un malentendu qui n’a jamais été vérifié. Le détail de la balle remet la peur en perspective."
         },
         {
-          "title": "Un [loup](/dreams/wolf-chasing-you) approche en silence",
+          "title": "Un loup approche en silence",
           "meaning": "Vous vous fiez davantage aux traces qu’aux bruits. Quelle preuve de sa présence vous a convaincu de presser le pas ?"
         },
         {
@@ -3487,7 +3487,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le passage d’une rue vide à un lieu public change vos possibilités. La présence des autres compte désormais dans la scène."
         },
         {
-          "title": "Une [porte s’ouvre](/dreams/open-door) devant vous",
+          "title": "Une porte s’ouvre devant vous",
           "meaning": "La simple possibilité de demander de l’aide peut changer le sentiment d’isolement que vous aviez éprouvé dans la rue."
         },
         {
@@ -3557,7 +3557,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le voir tenir sur une feuille peut vous donner la possibilité de décrire à quelqu’un ce que vous aviez tant de mal à raconter."
         },
         {
-          "title": "Un [escalier sans fin](/dreams/endless-stairs) vous ralentit",
+          "title": "Un escalier sans fin vous ralentit",
           "meaning": "Le décor contribue autant que le monstre à votre épuisement. Quelle sortie du bâtiment semblait rester hors de portée ?"
         }
       ],
@@ -3619,7 +3619,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La scène remet une habitude ancienne à l’épreuve de votre voix actuelle. La réaction des autres fait partie de ce nouveau récit."
         },
         {
-          "title": "Vous retrouvez le [grenier](/dreams/attic) entièrement vidé",
+          "title": "Vous retrouvez le grenier entièrement vidé",
           "meaning": "Vous comptiez peut-être sur les anciennes affaires pour vous aider à raconter une histoire dont les détails commencent à vous échapper."
         },
         {
@@ -3685,7 +3685,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous pouvez être revenu chercher une façon d’être accueilli ou écouté que cette personne incarnait à l’époque."
         },
         {
-          "title": "Vous reconnaissez un [ami d’école](/dreams/old-friend-from-school)",
+          "title": "Vous reconnaissez un ami d’école",
           "meaning": "L’aisance de vos premiers échanges peut vous faire regretter l’époque où une amitié se nourrissait de rencontres quotidiennes sans rendez-vous."
         },
         {
@@ -3817,7 +3817,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le silence soudain peut être le détail qui vous fait mesurer l’habitude que vous aviez déjà prise."
         },
         {
-          "title": "On entend un [mariage](/dreams/church-wedding) depuis la rue",
+          "title": "On entend un mariage depuis la rue",
           "meaning": "La joie d’inconnus rejoint votre propre journée et réveille peut-être le souvenir d’une fête à laquelle vous auriez aimé participer."
         },
         {
@@ -3883,7 +3883,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Votre silence peut tenir à la façon dont vous écoutez ou au désir de prendre encore un moment pour réfléchir."
         },
         {
-          "title": "Les [cloches](/dreams/church-bells) couvrent le chant",
+          "title": "Les cloches couvrent le chant",
           "meaning": "Une voix voisine vous aide à retrouver la mesure. Vous découvrez peut-être combien vous vous appuyez sur elle depuis le début de l’office."
         },
         {
@@ -3949,7 +3949,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La patience de cette personne peut éclairer le besoin d’avancer à un rythme que vous reconnaissez."
         },
         {
-          "title": "Vous avez la garde des [alliances](/dreams/wedding-ring)",
+          "title": "Vous avez la garde des alliances",
           "meaning": "La vérification répétée de votre poche peut faire sentir l’importance que vous accordez à la confiance du couple."
         },
         {
@@ -4081,11 +4081,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le regard des gens derrière vous peut peser davantage que le prix à payer."
         },
         {
-          "title": "Une pièce en [or](/dreams/gold) se glisse dans la monnaie",
+          "title": "Une pièce en or se glisse dans la monnaie",
           "meaning": "Vous êtes peut-être le seul à reconnaître la valeur d’un objet qui circule de main en main depuis longtemps."
         },
         {
-          "title": "Vous [trouvez de l’argent](/dreams/finding-money) dans un vieux manteau",
+          "title": "Vous trouvez de l’argent dans un vieux manteau",
           "meaning": "La surprise vous ramène à une période où cette somme aurait changé le programme de votre journée."
         }
       ],
@@ -4147,7 +4147,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous aviez peut-être besoin d’un point d’attention, plutôt que d’une vue complète du décor."
         },
         {
-          "title": "Vous déplacez l’[aquarium](/dreams/fish-tank) près de la fenêtre",
+          "title": "Vous déplacez l’aquarium près de la fenêtre",
           "meaning": "Vous cherchez peut-être à recréer les conditions exactes d’un moment heureux qui vous avait surpris la première fois."
         },
         {
@@ -4286,7 +4286,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La scène accorde autant d’importance au ton de votre voix qu’à vos actions."
         },
         {
-          "title": "Un [nouveau-né](/dreams/newborn-baby) pleure dès que vous sortez",
+          "title": "Un nouveau-né pleure dès que vous sortez",
           "meaning": "Le changement peut vous faire mesurer combien il est difficile de quitter une pièce quand vous savez que votre présence y est attendue."
         }
       ],
@@ -4348,7 +4348,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous aviez peut-être besoin de temps auprès de l’animal avant de reprendre le cours habituel des choses."
         },
         {
-          "title": "Votre [chat noir](/dreams/black-cat) reste visible dans un reflet",
+          "title": "Votre chat noir reste visible dans un reflet",
           "meaning": "Un jeu de lumière fait peut-être revivre en un instant la manière dont vous guettiez son retour à la tombée de la nuit."
         },
         {
@@ -4414,7 +4414,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La joie de la rencontre et la peine du départ peuvent coexister. Aucune des deux ne retire sa valeur à l’autre."
         },
         {
-          "title": "Vous entendez un collier derrière la [porte](/dreams/door)",
+          "title": "Vous entendez un collier derrière la porte",
           "meaning": "Le tintement peut ramener la seconde d’impatience qui précédait les retrouvailles après une journée passée loin de lui."
         },
         {
@@ -4480,7 +4480,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La perte porte sur une présence précise ; le reste de la scène peut continuer sans devenir insignifiant."
         },
         {
-          "title": "L’[eau trouble](/dreams/dirty-water) vous empêche de le voir",
+          "title": "L’eau trouble vous empêche de le voir",
           "meaning": "Vous cherchez peut-être d’abord à comprendre les conditions dans lesquelles cet animal vivait avant de lui dire adieu."
         },
         {
@@ -4616,7 +4616,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La distance qui reste peut faire remonter le désir de reprendre une conversation interrompue."
         },
         {
-          "title": "Vous vous retrouvez devant un [cimetière](/dreams/cemetery)",
+          "title": "Vous vous retrouvez devant un cimetière",
           "meaning": "Le lieu peut faire coïncider pour un instant le souvenir de la vie quotidienne et celui du jour où vous avez accompagné cette personne."
         }
       ],
@@ -4643,7 +4643,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "updatedAt": "2026-12-18",
     "sections": {
       "introduction": [
-        "Le lapin n’a pas touché aux feuilles de persil que vous aviez gardées pour lui. Vous glissez la main sous la petite cabane en bois et vous attendez le contact familier de ses moustaches. Ce matin, il reste immobile. En comprenant qu’il est mort, vous pensez brusquement à la personne qui devait venir le nourrir pendant votre absence. Vous aviez passé la soirée à lui expliquer les préférences de votre [lapin](/dreams/rabbit), en insistant sur ce qui lui faisait plaisir et sur les endroits où il aimait se cacher."
+        "Le lapin n’a pas touché aux feuilles de persil que vous aviez gardées pour lui. Vous glissez la main sous la petite cabane en bois et vous attendez le contact familier de ses moustaches. Ce matin, il reste immobile. En comprenant qu’il est mort, vous pensez brusquement à la personne qui devait venir le nourrir pendant votre absence. Vous aviez passé la soirée à lui expliquer les préférences de votre lapin, en insistant sur ce qui lui faisait plaisir et sur les endroits où il aimait se cacher."
       ],
       "general": [
         "Le trouver mort, assister à sa mort ou tenter de le ranimer sont des moments différents. La surprise ou le manque de temps pour agir peut compter. Si la cause n'apparaissait pas, n'en inventez pas et ne blâmez personne.",
@@ -4754,7 +4754,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Votre souvenir de la personne peut avoir une dimension intime, même dans une histoire partagée par toute la famille."
         },
         {
-          "title": "Vous retrouvez un [grand-parent disparu](/dreams/deceased-grandparent) en cuisine",
+          "title": "Vous retrouvez un grand-parent disparu en cuisine",
           "meaning": "Quelques minutes à deux près de la cuisinière vous permettent peut-être de poser une question que vous réserviez pour la fin du repas."
         }
       ],
@@ -4781,7 +4781,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "updatedAt": "2026-12-18",
     "sections": {
       "introduction": [
-        "Vous posez la tondeuse au bord de l’allée. Sous les feuilles sèches, un [serpent](/dreams/snake) reste immobile alors que le moteur vient de passer tout près de lui. Vous coupez le contact et attendez. En découvrant qu’il est mort, vous retirez enfin votre main de la poignée que vous serriez depuis plusieurs minutes. Une question vous vient aussitôt. Depuis combien de jours aviez-vous contourné cette partie du jardin en pensant que quelque chose de vivant se glissait chaque matin entre les hautes herbes ?"
+        "Vous posez la tondeuse au bord de l’allée. Sous les feuilles sèches, un serpent reste immobile alors que le moteur vient de passer tout près de lui. Vous coupez le contact et attendez. En découvrant qu’il est mort, vous retirez enfin votre main de la poignée que vous serriez depuis plusieurs minutes. Une question vous vient aussitôt. Depuis combien de jours aviez-vous contourné cette partie du jardin en pensant que quelque chose de vivant se glissait chaque matin entre les hautes herbes ?"
       ],
       "general": [
         "Le plus souvent, un serpent mort symbolise une peur ou un problème qui n'a plus prise sur vous. Il peut accompagner la clôture d'un conflit, l'apaisement d'un doute ou le moment où vous réalisez qu'une situation redoutée n'était plus aussi menaçante.",
@@ -4797,7 +4797,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Dans le jardin, un passage se dessine à l’endroit où vous avez pris l’habitude de faire un détour. En retournant sur le chemin plus court, vous pourriez regretter le temps de promenade supplémentaire que vous vous accordiez chaque matin sans le savoir."
       ],
       "islamic": [
-        "Pour une personne musulmane, la découverte de l’animal peut ouvrir une réflexion sur la prudence dans les récits qu’on partage. Si vous aviez prévenu les voisins de la présence de [plusieurs serpents](/dreams/many-snakes), comment leur raconteriez-vous ce que vous venez de voir ? Le souci de distinguer ce dont vous avez été témoin de ce que vous aviez imaginé peut vous guider au moment de les rassurer."
+        "Pour une personne musulmane, la découverte de l’animal peut ouvrir une réflexion sur la prudence dans les récits qu’on partage. Si vous aviez prévenu les voisins de la présence de plusieurs serpents, comment leur raconteriez-vous ce que vous venez de voir ? Le souci de distinguer ce dont vous avez été témoin de ce que vous aviez imaginé peut vous guider au moment de les rassurer."
       ],
       "biblical": [
         "Dans une perspective biblique, voir une menace neutralisée évoque le retour de la paix et la sortie d'une période d'inquiétude.",
@@ -4883,7 +4883,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le retour d’un son peut concentrer votre étonnement devant la vie qui se poursuit."
         },
         {
-          "title": "Vous pensez à [votre propre mort](/dreams/own-death)",
+          "title": "Vous pensez à votre propre mort",
           "meaning": "La présence de vos proches peut vous ramener aux mots que vous voudriez leur adresser pendant un repas ordinaire."
         }
       ],
@@ -4945,7 +4945,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le repos devient possible en assumant une tâche que vous pensiez déjà réglée."
         },
         {
-          "title": "La [salle de bain](/dreams/bathroom) est impeccable",
+          "title": "La salle de bain est impeccable",
           "meaning": "Ce contraste peut rendre difficile de décider si vous êtes prêt à vous installer ou si vous souhaitez encore changer de chambre."
         },
         {
@@ -5015,7 +5015,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le temps d’observation peut faire partie de la réponse cherchée dans le rêve."
         },
         {
-          "title": "Une [rivière](/dreams/river) brunit après la pluie",
+          "title": "Une rivière brunit après la pluie",
           "meaning": "Le souvenir d’une averse en amont peut vous rappeler qu’un changement survenu loin de chez vous vient modifier votre journée."
         }
       ],
@@ -5077,11 +5077,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Votre inquiétude peut aller vers le lien lui-même ou vers la responsabilité que recouvrait le fait de le surveiller."
         },
         {
-          "title": "Un [chien noir](/dreams/black-dog) vous précède",
+          "title": "Un chien noir vous précède",
           "meaning": "Vous découvrez peut-être un chemin que vous n’aviez encore jamais eu de raison d’explorer en allant seul au marché."
         },
         {
-          "title": "Un [chien agressif](/dreams/aggressive-dog) se tient derrière une grille",
+          "title": "Un chien agressif se tient derrière une grille",
           "meaning": "Vous ralentissez pour observer son comportement avant de choisir votre chemin. Quel signe vous aurait permis de retrouver votre allure habituelle ?"
         }
       ],
@@ -5111,10 +5111,10 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "shortMeaning": "Un tremblement de terre suivi d’un tsunami peut rendre sensible le délai entre un événement soudain et la découverte de ses conséquences.",
     "sections": {
       "introduction": [
-        "La première tasse tombe de l’étagère et vient se briser sur le carrelage de la cuisine. Les autres se mettent à tinter toutes ensemble. Vous voilà dans la rue en chaussettes avec une poignée de voisins qui se demandent si le [tremblement de terre](/dreams/earthquake) est terminé. La boulangère montre du doigt la rue en pente qui descend au port. Du palier où vous êtes, vous voyez les mâts des voiliers disparaître derrière une masse d’eau grise. Quelqu’un vous demande où se trouve votre sœur."
+        "La première tasse tombe de l’étagère et vient se briser sur le carrelage de la cuisine. Les autres se mettent à tinter toutes ensemble. Vous voilà dans la rue en chaussettes avec une poignée de voisins qui se demandent si le tremblement de terre est terminé. La boulangère montre du doigt la rue en pente qui descend au port. Du palier où vous êtes, vous voyez les mâts des voiliers disparaître derrière une masse d’eau grise. Quelqu’un vous demande où se trouve votre sœur."
       ],
       "general": [
-        "La particularité de cette scène tient au très court répit entre deux événements. Vous aviez eu le temps de constater que votre voisin allait bien et de penser aux morceaux de porcelaine qu’il faudrait ramasser en rentrant. Le [tsunami](/dreams/tsunami) change aussitôt la taille de vos préoccupations.",
+        "La particularité de cette scène tient au très court répit entre deux événements. Vous aviez eu le temps de constater que votre voisin allait bien et de penser aux morceaux de porcelaine qu’il faudrait ramasser en rentrant. Le tsunami change aussitôt la taille de vos préoccupations.",
         "Vous avez peut-être appris récemment qu’un service allait fermer dans votre quartier. Après la surprise, vous avez commencé à imaginer ce que cette décision impliquerait pour les habitants privés de voiture et pour les personnes qui y travaillaient. De quelle conséquence imprévue avez-vous pris la mesure au moment où vous pensiez en avoir fini avec cette affaire ?"
       ],
       "psychological": [
@@ -5281,7 +5281,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Sa réaction peut déplacer votre attention vers ce qui l’empêchait de reculer ou de choisir lui-même la direction à prendre."
         },
         {
-          "title": "Vous regardez vos [mains](/dreams/hands) intactes",
+          "title": "Vous regardez vos mains intactes",
           "meaning": "La surprise d’avoir été épargné vous fait peut-être mesurer ce que vous aviez craint de perdre pendant l’incident."
         }
       ],
@@ -5347,7 +5347,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Son calme peut être le détail qui vous rend un espace pour agir."
         },
         {
-          "title": "Vous [nagez sous l’eau](/dreams/swimming-underwater) avant de manquer d’air",
+          "title": "Vous nagez sous l’eau avant de manquer d’air",
           "meaning": "Un jeu qui vous plaisait vous a demandé davantage d’efforts que vous ne le pensiez en quittant le bord."
         }
       ],
@@ -5409,7 +5409,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’écart entre les signes d’activité et l’absence de voyageurs peut porter l’impression d’un départ préparé sans vous."
         },
         {
-          "title": "Un [avion](/dreams/plane) décolle sans passagers visibles",
+          "title": "Un avion décolle sans passagers visibles",
           "meaning": "Vous soupçonnez peut-être que tout fonctionne selon un calendrier dont personne n’a pensé à vous donner les horaires."
         },
         {
@@ -5475,7 +5475,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le lieu rend le rendez-vous plus incertain sans que vous ayez reçu de message. La saison du décor et la durée de l’attente peuvent se répondre."
         },
         {
-          "title": "Les [vagues](/dreams/beach-waves) effacent vos traces",
+          "title": "Les vagues effacent vos traces",
           "meaning": "Cette disparition peut vous apporter le soulagement de traverser les lieux sans avoir à expliquer votre itinéraire à qui que ce soit."
         },
         {
@@ -5541,7 +5541,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La vacance du lieu peut vous offrir une pause que vous ne vous accordiez pas tant qu’il y avait du mouvement."
         },
         {
-          "title": "Une [chambre](/dreams/hospital-room) vient d’être rangée",
+          "title": "Une chambre vient d’être rangée",
           "meaning": "Le lit préparé vous donne peut-être le sentiment que quelqu’un a pensé à votre venue malgré le silence de l’étage."
         },
         {
@@ -5607,7 +5607,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous avez reçu les moyens matériels de rester et vous cherchez encore un contact ou une réponse."
         },
         {
-          "title": "Toutes les [chambres](/dreams/bedroom) sont disponibles",
+          "title": "Toutes les chambres sont disponibles",
           "meaning": "Une liberté de choix inattendue peut vous obliger à reconnaître la préférence que vous auriez volontiers laissée au réceptionniste."
         },
         {
@@ -5673,7 +5673,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous profitez peut-être d’un espace où rien ne réclame votre attention. Le temps passé assis en dira plus sur le calme que la seule absence de meubles."
         },
         {
-          "title": "Vous ouvrez la [chambre](/dreams/bedroom) des enfants",
+          "title": "Vous ouvrez la chambre des enfants",
           "meaning": "Les marques de taille sur le montant de la porte rendent peut-être toute une période de la vie familiale à cette pièce nue."
         },
         {
@@ -5743,7 +5743,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le signal qui mettait autrefois des centaines d’élèves en mouvement vous laisse seul à décider de votre prochaine occupation."
         },
         {
-          "title": "Vous cherchez un [ancien camarade](/dreams/old-friend-from-school)",
+          "title": "Vous cherchez un ancien camarade",
           "meaning": "Le souvenir de l’école peut tenir pour vous à quelques minutes de conversation avant le premier cours de la journée."
         }
       ],
@@ -5805,7 +5805,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Il se peut que vous apportiez un savoir du lieu que vous n’aviez pas encore osé revendiquer."
         },
         {
-          "title": "Une [porte](/dreams/door) latérale vous mène directement aux cuisines",
+          "title": "Une porte latérale vous mène directement aux cuisines",
           "meaning": "Vous découvrez les personnes dont dépend la fête avant d’apercevoir les invités. Avec qui avez-vous eu envie de rester ?"
         },
         {
@@ -5941,7 +5941,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Votre désaccord porte peut-être moins sur le résultat que sur l’appréciation du professeur concernant les efforts que vous aviez fournis."
         },
         {
-          "title": "Toute la [classe](/dreams/school-classroom) doit recommencer",
+          "title": "Toute la classe doit recommencer",
           "meaning": "La difficulté partagée vous permet enfin de comparer vos méthodes et de découvrir à quel endroit l’explication avait manqué à plusieurs élèves."
         }
       ],
@@ -6007,7 +6007,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La surprise du contact avec le sol vous oblige peut-être à prendre la pause que vous repoussiez depuis le début de la journée."
         },
         {
-          "title": "Vous [vous réveillez en tombant](/dreams/falling-and-waking-up)",
+          "title": "Vous vous réveillez en tombant",
           "meaning": "Le mouvement reste inachevé. Cherchez si la sensation de basculer est plus présente dans votre mémoire que le décor de l’escalier."
         }
       ],
@@ -6073,7 +6073,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Une prise familière vous donne un point de repère tangible alors que la marche que vous cherchiez a déjà disparu."
         },
         {
-          "title": "Une voix dans la [chambre](/dreams/bedroom) vous rappelle votre prénom",
+          "title": "Une voix dans la chambre vous rappelle votre prénom",
           "meaning": "La présence d’une personne éveillée à vos côtés peut vous faire quitter plus vite le sentiment d’être encore en mouvement."
         }
       ],
@@ -6135,7 +6135,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Regardez si l’appel vous a distrait, vous a rassuré ou vous a fait tourner vers un endroit que vous ne vouliez pas regarder."
         },
         {
-          "title": "Vous [tombez dans l’eau](/dreams/falling-into-water)",
+          "title": "Vous tombez dans l’eau",
           "meaning": "L’arrivée dans un autre élément peut faire naître une préoccupation entièrement nouvelle au moment où vous pensiez la chute terminée."
         },
         {
@@ -6205,7 +6205,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous pourriez ressentir une gêne très concrète à l’idée de devoir poursuivre votre trajet pieds nus une fois revenu sur la terre ferme."
         },
         {
-          "title": "Vous découvrez une [eau trouble](/dreams/dirty-water)",
+          "title": "Vous découvrez une eau trouble",
           "meaning": "L’incertitude sur ce que vos pieds pourraient rencontrer vous préoccupe peut-être davantage que la surprise de la chute."
         }
       ],
@@ -6271,7 +6271,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le souvenir d’une période professionnelle peut se mêler au vertige de quitter un lieu où vous aviez mis longtemps à trouver votre place."
         },
         {
-          "title": "Vous voyez le [jardin](/dreams/garden) de la résidence",
+          "title": "Vous voyez le jardin de la résidence",
           "meaning": "Le regard se fixe peut-être sur le seul endroit de l’immeuble où vous aviez l’habitude de vous retrouver sans rendez-vous."
         }
       ],
@@ -7217,10 +7217,10 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "garden": {
     "sections": {
       "introduction": [
-        "Dans le jardin de votre grand-mère, l’arrosoir cabossé est encore là. Vous voulez arroser les [fleurs](/dreams/flowers) près du portail mais le chemin de gravier a disparu. Il faut enjamber des rangées de haricots pour atteindre l’[arbre](/dreams/tree) qui portait la balançoire. Une petite fille que vous n’avez jamais vue plante des étiquettes au pied des semis. Elle vous tend un petit crayon vert tout juste taillé au canif. Quel nom allez-vous écrire sur la dernière étiquette, celle où personne n’a encore rien inscrit ?"
+        "Dans le jardin de votre grand-mère, l’arrosoir cabossé est encore là. Vous voulez arroser les fleurs près du portail mais le chemin de gravier a disparu. Il faut enjamber des rangées de haricots pour atteindre l’arbre qui portait la balançoire. Une petite fille que vous n’avez jamais vue plante des étiquettes au pied des semis. Elle vous tend un petit crayon vert tout juste taillé au canif. Quel nom allez-vous écrire sur la dernière étiquette, celle où personne n’a encore rien inscrit ?"
       ],
       "general": [
-        "Regardez ensuite ce que vous faisiez. Planter et semer sont des rêves de débuts et de foi en une récolte encore invisible ; ils accompagnent nouveaux projets, déménagements et débuts de grossesse. Arroser et désherber parlent de l'entretien, ce milieu sans gloire de tout engagement. Rester devant une grille fermée, ou voir un beau jardin par-dessus un mur infranchissable, marque l'exclusion et le désir : quelque chose fleurit et vous vous sentez dehors. Et notez si quelque chose d'hostile est apparu parmi les massifs : un [serpent](/dreams/snake) dans le jardin est l'une des plus vieilles images de la bibliothèque humaine — la faille ou la tentation au cœur même de ce que vous avez cultivé avec tant de soin.",
+        "Regardez ensuite ce que vous faisiez. Planter et semer sont des rêves de débuts et de foi en une récolte encore invisible ; ils accompagnent nouveaux projets, déménagements et débuts de grossesse. Arroser et désherber parlent de l'entretien, ce milieu sans gloire de tout engagement. Rester devant une grille fermée, ou voir un beau jardin par-dessus un mur infranchissable, marque l'exclusion et le désir : quelque chose fleurit et vous vous sentez dehors. Et notez si quelque chose d'hostile est apparu parmi les massifs : un serpent dans le jardin est l'une des plus vieilles images de la bibliothèque humaine — la faille ou la tentation au cœur même de ce que vous avez cultivé avec tant de soin.",
         "Au premier regard, cherchiez-vous les plantes ou le chemin qui vous permettait de les rejoindre ?"
       ],
       "psychological": [
@@ -7276,10 +7276,10 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
-        "Un [cygne](/dreams/swan) doré traverse le lac. Vous sortez votre téléphone mais l’écran montre un oiseau blanc tout à fait ordinaire. À peine avez-vous baissé la main que le plumage retrouve son éclat. Vous faites signe à un ami sur l’autre rive. Le temps qu’il traverse le pont, le soleil disparaît derrière le toit du hangar à bateaux. Maintenant le cygne est blanc pour vous aussi. Que regrettez-vous le plus, la lumière perdue ou le fait que personne n’ait pu la voir avec vous ?"
+        "Un cygne doré traverse le lac. Vous sortez votre téléphone mais l’écran montre un oiseau blanc tout à fait ordinaire. À peine avez-vous baissé la main que le plumage retrouve son éclat. Vous faites signe à un ami sur l’autre rive. Le temps qu’il traverse le pont, le soleil disparaît derrière le toit du hangar à bateaux. Maintenant le cygne est blanc pour vous aussi. Que regrettez-vous le plus, la lumière perdue ou le fait que personne n’ait pu la voir avec vous ?"
       ],
       "general": [
-        "La scène précise le message. Un cygne doré qui nage vers vous est une valeur qui arrive à son propre rythme ; un cygne qui s'éloigne, l'occasion de reconnaître ce qui compte avant qu'il ne passe. Une [eau](/dreams/water) calme sous l'oiseau renvoie à une valeur posée sur une vie émotionnelle apaisée ; une eau sombre ou agitée met trésor et émotion sous tension. Notez aussi la différence avec son cousin sombre : le [cygne noir](/dreams/black-swan) annonce l'événement rare ; le doré, la valeur rare.",
+        "La scène précise le message. Un cygne doré qui nage vers vous est une valeur qui arrive à son propre rythme ; un cygne qui s'éloigne, l'occasion de reconnaître ce qui compte avant qu'il ne passe. Une eau calme sous l'oiseau renvoie à une valeur posée sur une vie émotionnelle apaisée ; une eau sombre ou agitée met trésor et émotion sous tension. Notez aussi la différence avec son cousin sombre : le cygne noir annonce l'événement rare ; le doré, la valeur rare.",
         "Peut-être vouliez-vous partager une découverte avec quelqu’un qui vous est cher. Et si votre ami croyait à votre histoire de plumage doré sans avoir besoin de voir la moindre photo ?"
       ],
       "psychological": [
@@ -7287,7 +7287,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "La photo a presque valeur de second avis. Quel poids lui donnez-vous ?"
       ],
       "spiritual": [
-        "Lu ainsi, le rêve invite au discernement plutôt qu'à l'acquisition. Quelque chose dans votre vie demande à être séparé — le lait de l'eau, ce qui est vraiment précieux de ce qui ne fait que briller — et le rêve présente la faculté capable de le faire comme déjà vôtre, déjà à flot. Un trésor de cette sorte se contemple, il ne se dépense pas ; la réponse qu'il appelle est l'attention, la gratitude et un regard plus calme sur ce qui [brille](/dreams/gold) vraiment."
+        "Lu ainsi, le rêve invite au discernement plutôt qu'à l'acquisition. Quelque chose dans votre vie demande à être séparé — le lait de l'eau, ce qui est vraiment précieux de ce qui ne fait que briller — et le rêve présente la faculté capable de le faire comme déjà vôtre, déjà à flot. Un trésor de cette sorte se contemple, il ne se dépense pas ; la réponse qu'il appelle est l'attention, la gratitude et un regard plus calme sur ce qui brille vraiment."
       ],
       "islamic": [
         "Le verset 41 de la sourate An-Nur évoque les oiseaux aux ailes déployées parmi les êtres qui célèbrent Dieu. Regardez comme le cygne continue à nager après la disparition de la lumière. Que trouvez-vous encore admirable dans ce mouvement ? La couleur des plumes ne permet ni de prédire une rentrée d’argent ni de mesurer la qualité de votre foi. Vous pouvez simplement admirer le sillage sur le lac."
@@ -7336,10 +7336,10 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
-        "Une [vache](/dreams/cow) passe devant la vitre du train. Elle mâche en vous regardant. Rien de bien étonnant jusqu’à ce que vous réalisiez que le train traverse un pont très haut et que la vache vole toujours à la hauteur de votre siège. Une enfant en face de vous lui fait signe. Quand vous levez la main à votre tour, la vache change de direction et plane au-dessus du fleuve. Vous regardez les voyageurs autour de vous. Comment peuvent-ils continuer à lire leur journal ?"
+        "Une vache passe devant la vitre du train. Elle mâche en vous regardant. Rien de bien étonnant jusqu’à ce que vous réalisiez que le train traverse un pont très haut et que la vache vole toujours à la hauteur de votre siège. Une enfant en face de vous lui fait signe. Quand vous levez la main à votre tour, la vache change de direction et plane au-dessus du fleuve. Vous regardez les voyageurs autour de vous. Comment peuvent-ils continuer à lire leur journal ?"
       ],
       "general": [
-        "Les détails orientent. Une vache qui plane tranquillement promet de l'aisance : la subsistance voyage avec vous, et un changement de lieu ou de rythme ne vous privera pas de ce qui nourrit. Une vache qui bat de petites ailes ridicules signale l'effort pour rendre léger ce qui est lourd. Une vache emportée par le vent appartient à la famille de la [tornade](/dreams/tornado) : stabilité arrachée par des forces extérieures à votre choix. Et tout un troupeau dans les airs parle souvent d'un système — famille, équipe, travail — qui s'est déplacé d'un bloc.",
+        "Les détails orientent. Une vache qui plane tranquillement promet de l'aisance : la subsistance voyage avec vous, et un changement de lieu ou de rythme ne vous privera pas de ce qui nourrit. Une vache qui bat de petites ailes ridicules signale l'effort pour rendre léger ce qui est lourd. Une vache emportée par le vent appartient à la famille de la tornade : stabilité arrachée par des forces extérieures à votre choix. Et tout un troupeau dans les airs parle souvent d'un système — famille, équipe, travail — qui s'est déplacé d'un bloc.",
         "La petite fille a pu saluer la vache sans demander la moindre explication. À quel plaisir pourriez-vous vous abandonner aujourd’hui si vous vous accordiez quelques minutes de la même liberté ?"
       ],
       "psychological": [
@@ -7347,7 +7347,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         "Quel visage avez-vous cherché dans le wagon ? Peut-être aviez-vous simplement envie de rire à deux."
       ],
       "spiritual": [
-        "Le vol pose aussi une question de confiance. Une provision qui flotte ne peut être clôturée, traite à heure fixe ni comptée ; elle ne peut qu'être reçue comme elle vient. Si votre sécurité reposait entièrement sur ce que vous contrôlez, la vache aérienne peut vous inviter à desserrer la main : gratitude pour ce qui vous nourrit au lieu de crispation — la même leçon que les meilleurs rêves de [vol](/dreams/flying)."
+        "Le vol pose aussi une question de confiance. Une provision qui flotte ne peut être clôturée, traite à heure fixe ni comptée ; elle ne peut qu'être reçue comme elle vient. Si votre sécurité reposait entièrement sur ce que vous contrôlez, la vache aérienne peut vous inviter à desserrer la main : gratitude pour ce qui vous nourrit au lieu de crispation — la même leçon que les meilleurs rêves de vol."
       ],
       "islamic": [
         "Dans la sourate Yusuf, au verset 43, le roi raconte que sept vaches grasses ont été dévorées par sept maigres. L’interprétation de Yusuf concerne les récoltes et les réserves de nourriture. À la fenêtre du train, la vache continue de mâcher paisiblement en plein vol. Quel souci lié à la subsistance de votre foyer s’allège un instant quand vous repensez à ce mouvement ?"
@@ -7710,15 +7710,18 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "sections": {
       "introduction": [
         "Au supermarché, le caissier coupe la radio au milieu du refrain. Vous fredonnez la suite et reconnaissez la chanson que vous chantiez dans le train avec votre sœur. Seule vous échappe la partie où elle prenait le relais.",
+        "Partez de la scène plutôt que d’un dictionnaire universel des chansons. De la musique à un [mariage](/dreams/wedding), dans une [église](/dreams/church), via un [téléphone](/dreams/phone) ou venue d’un [oiseau qui chante](/dreams/singing-bird) ne raconte pas la même histoire. Si une parole compte, notez exactement les mots dont vous vous souvenez sans chercher à les compléter après le réveil.",
         "Partez de la scène plutôt que d’un dictionnaire universel des chansons. De la musique à un [mariage](/dreams/wedding), dans une [église](/dreams/church), via un [téléphone](/dreams/phone) ou venue d’un [oiseau qui chante](/dreams/singing-bird) ne raconte pas la même histoire. Si une parole compte, notez exactement les mots dont vous vous souvenez sans chercher à les compléter après le réveil."
       ],
       "general": [
         "Une musique agréable peut évoquer l’appartenance, le soulagement, une fête partagée ou l’envie d’un rythme plus doux. Une musique agressive, déformée ou subie peut faire écho à une intrusion, à une pression ou à l’impression que l’humeur d’autrui occupe tout l’espace. Une chanson triste peut aussi réconforter. Demandez-vous si le son soutenait votre émotion ou vous dictait ce que vous deviez ressentir.",
-        "Votre rôle compte tout autant. Choisir un morceau diffère de ne pas pouvoir l’arrêter ; chanter seul diffère de se produire devant une foule. Une scène peut placer la reconnaissance et l’exposition au centre, surtout si une [célébrité](/dreams/celebrity) est présente. Répéter dans une école peut mettre en jeu l’apprentissage ou l’évaluation plutôt que la notoriété."
+        "Votre rôle compte tout autant. Choisir un morceau diffère de ne pas pouvoir l’arrêter ; chanter seul diffère de se produire devant une foule. Une scène peut placer la reconnaissance et l’exposition au centre, surtout si une [célébrité](/dreams/celebrity) est présente. Répéter dans une école peut mettre en jeu l’apprentissage ou l’évaluation plutôt que la notoriété.",
+        "Votre rôle compte tout autant. Choisir un morceau diffère de ne pas pouvoir l’arrêter ; chanter seul diffère de se produire devant une foule. Une scène peut placer la reconnaissance et l’exposition au centre, surtout si une [célébrité](/dreams/celebrity) est présente. Répéter dans une [école](/dreams/school) peut mettre en jeu l’apprentissage ou l’évaluation plutôt que la notoriété."
       ],
       "psychological": [
         "Une lecture personnelle commence par vos associations : quand avez-vous entendu cette chanson pour la dernière fois, et à qui pensez-vous ? Un air lié à l’enfance peut raviver la sécurité, la gêne, la nostalgie ou les attentes familiales. Une musique entendue dans la journée, un appareil proche ou un concert récent peut aussi fournir une source toute simple au rêve ; chaque détail n’a pas besoin d’une explication cachée.",
-        "Que reste-t-il de cette musique si vous imaginez que vous l’écoutez en rentrant seul avec vos courses ? La présence de votre sœur dans votre souvenir peut compter davantage que les paroles elles-mêmes."
+        "Que reste-t-il de cette musique si vous imaginez que vous l’écoutez en rentrant seul avec vos courses ? La présence de votre sœur dans votre souvenir peut compter davantage que les paroles elles-mêmes.",
+        "Observez les décalages émotionnels. Un refrain gai sur une scène inquiétante peut ressembler à la pression de paraître aller bien quand vous luttez. Une berceuse associée à votre [mère](/dreams/mother) ou à un [enfant](/dreams/child) peut toucher au réconfort et à la responsabilité. Si la musique accompagnait des [pleurs](/dreams/crying), demandez-vous ce qu’elle vous a permis de ressentir plutôt que de voir la tristesse comme une prédiction."
       ],
       "spiritual": [
         "Comme métaphore spirituelle, la musique peut inviter à réfléchir à l’écoute, à l’harmonie, au silence et au rythme auquel vous vivez. L’harmonie n’exige pas que chacun chante la même note : un ensemble en rêve peut poser la question de la coopération sans renoncer à votre propre voix. Il s’agit d’une lecture réflexive, non de la preuve d’un message surnaturel.",
@@ -7730,7 +7733,8 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
       ],
       "biblical": [
         "Si le rêve se déroule dans une église, observez si le chant évoque l’accueil, l’obligation ou l’exclusion. Une fausse note ne prouve pas un échec spirituel, et un beau chœur ne valide pas automatiquement une décision. Laissez la réflexion mener vers une prière sincère, un échange honnête et des actes évaluables dans la vie quotidienne.",
-        "Quelle voix familière aimeriez-vous retrouver dans cette assemblée si vous pouviez vous y asseoir dimanche ?"
+        "Quelle voix familière aimeriez-vous retrouver dans cette assemblée si vous pouviez vous y asseoir dimanche ?",
+        "Si le rêve se déroule dans une [église](/dreams/church), observez si le chant évoque l’accueil, l’obligation ou l’exclusion. Une fausse note ne prouve pas un échec spirituel, et un beau chœur ne valide pas automatiquement une décision. Laissez la réflexion mener vers une prière sincère, un échange honnête et des actes évaluables dans la vie quotidienne."
       ],
       "commonScenarios": [
         {
@@ -7752,6 +7756,18 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         {
           "title": "Une mélodie inconnue",
           "meaning": "Un sentiment naissant, de la curiosité ou une scène créative sans référence évidente dans la vie éveillée."
+        },
+        {
+          "title": "Entendre une chanson préférée",
+          "meaning": "Un souvenir personnel, une relation ou une humeur peut revenir. Identifiez la période de vie que vous y associez."
+        },
+        {
+          "title": "Chanter seul",
+          "meaning": "Le désir d’exprimer quelque chose en privé, ou le plaisir d’avoir une voix sans avoir besoin de public."
+        },
+        {
+          "title": "Chanter sur scène et oublier les paroles",
+          "meaning": "L’exposition, le regard des autres ou la pression de réussir peuvent compter plus que la chanson elle-même."
         }
       ],
       "faq": [
@@ -7785,7 +7801,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "pope": {
     "sections": {
       "introduction": [
-        "Devant les barrières, vous répétez la question préparée à l’[hôtel](/dreams/hotel). Le pape s’arrête et vous tend la main. Dans votre poche, vous trouvez à la place du billet la note du petit déjeuner.",
+        "Devant les barrières, vous répétez la question préparée à l’hôtel. Le pape s’arrête et vous tend la main. Dans votre poche, vous trouvez à la place du billet la note du petit déjeuner.",
         "Rencontrer le pape peut donner forme à une question de repères ou d'accueil. Recevoir une bénédiction diffère d'une discussion tendue ou d'une observation depuis la foule. Partez de l'échange et de votre propre rapport à la religion, plutôt que de supposer une injonction divine.",
         "Si le lieu dominait, comparez [église](/dreams/church). Si le fait d'être remarqué par une figure célèbre primait, consultez [célébrité](/dreams/celebrity). Ces détails pèsent parfois plus que la fonction elle-même."
       ],
@@ -8210,7 +8226,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "snake-and-tree": {
     "sections": {
       "introduction": [
-        "Dans le [jardin](/dreams/garden) de votre grand-père, vous tendez la main vers la cerise la plus mûre. Un serpent s’enroule autour de la branche qui supporte votre poids.",
+        "Dans le jardin de votre grand-père, vous tendez la main vers la cerise la plus mûre. Un serpent s’enroule autour de la branche qui supporte votre poids.",
         "Que faisait le serpent : grimper loin de vous, descendre ou rester posé sur une branche ? Observer avec curiosité diffère de voir son passage bloqué. L'arbre ne représente pas forcément votre famille, et l'animal ne désigne aucun ennemi en son sein.",
         "Comparez vos associations avec [arbre](/dreams/tree) et [serpent](/dreams/snake). Un jardin familier ou un arbre d'enfance peut avoir un sens personnel sans transformer automatiquement la scène en récit religieux."
       ],
@@ -8284,7 +8300,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
-        "Le sac de riz bruisse dans le placard. Vous le poussez pour déloger le rat qui a réveillé toute la [maison](/dreams/house). Un serpent arrive avant vous.",
+        "Le sac de riz bruisse dans le placard. Vous le poussez pour déloger le rat qui a réveillé toute la maison. Un serpent arrive avant vous.",
         "Voir un serpent poursuivre un rongeur peut éveiller de la pitié pour le plus petit animal, de la curiosité ou un malaise face à la prédation. Commencez par cette réaction. Aucune des deux créatures ne doit représenter une personne précise, et leur taille ne fonde aucune hiérarchie morale.",
         "Gardez l'animal dont vous vous souvenez : un rat n'a pas à devenir une souris pour coller à une lecture. Comparez [serpent](/dreams/snake) et [rat](/dreams/rat), puis revenez à leur interaction."
       ],
@@ -8358,7 +8374,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "swimming-with-whales": {
     "sections": {
       "introduction": [
-        "La guide coupe le moteur du [bateau](/dreams/boat). Vous entrez dans l’eau. Un souffle à gauche, un dos qui perce la surface, puis l’ombre d’une baleine occupe tout l’espace sous vos pieds.",
+        "La guide coupe le moteur du bateau. Vous entrez dans l’eau. Un souffle à gauche, un dos qui perce la surface, puis l’ombre d’une baleine occupe tout l’espace sous vos pieds.",
         "Une baleine calme à vos côtés peut sembler rassurante ; une immense silhouette sous vos pieds peut inquiéter. La taille seule ne décide pas du sens. Avez-vous choisi de vous approcher, respiriez-vous aisément et saviez-vous comment rentrer ?",
         "L'article sur la [baleine](/dreams/whale) explore l'animal, tandis que [océan](/dreams/ocean) éclaire le décor. Ici vous êtes dans l'eau, ce qui diffère d'une observation sécurisée depuis un bateau."
       ],
@@ -8696,7 +8712,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "teeth-falling-out": {
     "sections": {
       "introduction": [
-        "Au milieu d’un discours, votre langue retient une [incisive](/dreams/teeth) détachée. Vous hésitez entre terminer la phrase et demander un mouchoir à la personne assise devant vous.",
+        "Au milieu d’un discours, votre langue retient une incisive détachée. Vous hésitez entre terminer la phrase et demander un mouchoir à la personne assise devant vous.",
         "Peu de rêves laissent une sensation physique aussi nette que celui des dents qui tombent. Au réveil, beaucoup vérifient d'instinct leur mâchoire. Pour comprendre le vôtre, partez du détail marquant : les dents tombaient-elles une par une ou toutes ensemble, y avait-il de la douleur ou du sang, et quelqu'un vous regardait-il ?",
         "Selon ce qui arrive exactement aux dents, le sens se nuance. Si elles se cassent ou bougent avant de tomber, voyez aussi [dents cassées](/dreams/broken-teeth) et [dents qui bougent](/dreams/loose-teeth) pour comparer les scénarios."
       ],
@@ -9458,7 +9474,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La trace de ce moment doux vous suit au travail. La brossez-vous avant d’entrer ou souriez-vous en la retrouvant ?"
         },
         {
-          "title": "Le chat blanc rejoint un [chien blanc](/dreams/white-dog)",
+          "title": "Le chat blanc rejoint un chien blanc",
           "meaning": "Regardez comment ils se répartissent le coussin. Avez-vous dû arbitrer ou ont-ils trouvé seuls de quoi se tenir chaud ?"
         }
       ],
@@ -9586,7 +9602,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’éloignement efface le contour progressivement, sans que la scène ait besoin de se terminer par une fuite."
         },
         {
-          "title": "Il se pose près d’une [rivière](/dreams/river)",
+          "title": "Il se pose près d’une rivière",
           "meaning": "Le reflet se dédouble dans les remous. Aviez-vous cru à l’arrivée d’un second oiseau et que vous a fait sa disparition ?"
         },
         {
@@ -9617,7 +9633,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "spider": {
     "sections": {
       "introduction": [
-        "Dehors, la [pluie](/dreams/rain) commence. Entre la vitre et le tissu, l’araignée regagne son coin dès que vous faites mine de refermer.",
+        "Dehors, la pluie commence. Entre la vitre et le tissu, l’araignée regagne son coin dès que vous faites mine de refermer.",
         "En ouvrant les rideaux, vous ne voyez d’abord qu’un point dans le coin. Il faut attendre que l’araignée bouge pour découvrir le fil en travers de la fenêtre. Cette seconde de retard compte : avez-vous eu peur de l’animal, ou simplement de n’avoir rien vu alors qu’il était là depuis un moment ?",
         "Si vous n’avez jamais vu ses pattes et vous souvenez surtout des fils tendus, [la toile d’araignée](/dreams/spider-web) est probablement le motif principal."
       ],
@@ -9718,7 +9734,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le choc a pu être vif sans occuper durablement le rêve."
         },
         {
-          "title": "Une [toile](/dreams/spider-web) reste au poignet",
+          "title": "Une toile reste au poignet",
           "meaning": "Les fils collants prolongent la sensation après le départ de l’animal. Quel geste vous a enfin permis de penser à autre chose ?"
         },
         {
@@ -9784,7 +9800,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le plaisir de découvrir une structure jusque-là invisible l’emporte sur la sensation d’être pris."
         },
         {
-          "title": "La toile relie deux branches d’un [arbre](/dreams/tree)",
+          "title": "La toile relie deux branches d’un arbre",
           "meaning": "Le vent tend puis relâche les fils. Qu’avez-vous appris en voyant le dessin tenir malgré ces mouvements ?"
         },
         {
@@ -9947,7 +9963,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "missing-flight": {
     "sections": {
       "introduction": [
-        "Vous entendez les roues de votre valise tourner encore un instant. Au fond de la poche, le [téléphone](/dreams/phone) vibre. La personne venue vous chercher veut savoir si vous avez décollé.",
+        "Vous entendez les roues de votre valise tourner encore un instant. Au fond de la poche, le téléphone vibre. La personne venue vous chercher veut savoir si vous avez décollé.",
         "L’écran porte encore votre destination, mais le personnel retire le cordon devant la porte. Une seconde plus tôt, vous couriez. Votre arrêt net est peut-être le souvenir qui organise toute la scène.",
         "Si la compagnie avait annulé le départ pour tout le monde, le rêve de [vol annulé](/dreams/cancelled-flight) explore l’effet d’une décision venue de l’extérieur."
       ],
@@ -10013,7 +10029,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "passenger-in-car": {
     "sections": {
       "introduction": [
-        "À travers la vitre arrière, on aperçoit encore le panneau de la [plage](/dreams/beach). Le conducteur monte le son au moment où vous ouvrez la bouche.",
+        "À travers la vitre arrière, on aperçoit encore le panneau de la plage. Le conducteur monte le son au moment où vous ouvrez la bouche.",
         "Vous aviez envie de passer par le bord de mer, mais la voiture tourne dans l’autre sens. La personne au volant vous paraît accessible ou, au contraire, vous n’osez pas l’interrompre. C’est cette possibilité de parler qui fait souvent basculer l’impression du rêve.",
         "La scène est différente si vous tenez vous-même le volant : [conduire en rêve](/dreams/driving-car) met davantage en relief le moment où vous choisissez la direction."
       ],
@@ -10119,7 +10135,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Se tromper d’étage au retour",
-          "meaning": "Le couloir familier débouche sur une [chambre inconnue](/dreams/strange-hotel-room). Un changement de numéro suffit parfois à réveiller le sentiment de passage."
+          "meaning": "Le couloir familier débouche sur une chambre inconnue. Un changement de numéro suffit parfois à réveiller le sentiment de passage."
         }
       ],
       "faq": [
@@ -10145,7 +10161,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "strange-hotel-room": {
     "sections": {
       "introduction": [
-        "Une carte porte votre nom devant la seule assiette vide. Le groom a déjà refermé la [porte](/dreams/door) et vous entendez l’ascenseur repartir.",
+        "Une carte porte votre nom devant la seule assiette vide. Le groom a déjà refermé la porte et vous entendez l’ascenseur repartir.",
         "Vous ouvrez la porte en pensant trouver un lit et vous découvrez une longue table avec des assiettes déjà dressées. Les draps sont rangés sur une chaise. La disposition vous oblige à vous demander ce qu’on est censé faire dans cette pièce.",
         "Lorsque vous doutiez surtout du soin avec lequel la chambre avait été préparée, [le rêve d’une chambre sale](/dreams/dirty-hotel-room) permet de suivre ce décalage."
       ],
@@ -10185,7 +10201,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Voir entrer sa famille",
-          "meaning": "Votre [séjour à l’hôtel](/dreams/staying-in-hotel) devient un repas de fête. Qui semble le plus surpris de vous trouver à cette table ?"
+          "meaning": "Votre séjour à l’hôtel devient un repas de fête. Qui semble le plus surpris de vous trouver à cette table ?"
         }
       ],
       "faq": [
@@ -10312,7 +10328,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La demeure réclame un effort répété. Demandez-vous si l’attention qu’elle exige fait encore partie du plaisir de l’habiter."
         },
         {
-          "title": "Découvrir une [pièce inutilisée](/dreams/unused-room)",
+          "title": "Découvrir une pièce inutilisée",
           "meaning": "La pièce a gardé sa couleur initiale. Quel usage voudriez-vous lui donner avant d’y apporter vos propres affaires ?"
         },
         {
@@ -10378,7 +10394,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Les conditions sont aussi importantes que le projet. La scène vous montre la place qu’une activité pourrait reprendre sans devoir tout réorganiser."
         },
         {
-          "title": "Des cartons bloquent la [porte](/dreams/door)",
+          "title": "Des cartons bloquent la porte",
           "meaning": "Vous connaissez le contenu de chacun. Lequel hésitiez-vous à déplacer et à qui appartenaient les objets que vous vouliez préserver ?"
         },
         {
@@ -10515,7 +10531,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Un enfant passe sous la table",
-          "meaning": "Sa liberté de mouvement vous amuse. Auriez-vous envie de quitter la réception pour lui faire visiter le [jardin](/dreams/garden) ?"
+          "meaning": "Sa liberté de mouvement vous amuse. Auriez-vous envie de quitter la réception pour lui faire visiter le jardin ?"
         }
       ],
       "faq": [
@@ -10645,7 +10661,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous gardez le cahier ouvert. Quel sujet vous intéressait au point de renoncer aux premières minutes de récréation ?"
         },
         {
-          "title": "Vous arrivez [en retard](/dreams/being-late-to-school)",
+          "title": "Vous arrivez en retard",
           "meaning": "Personne ne relève votre entrée discrète. Le décalage entre l’accueil reçu et la remarque redoutée mérite attention."
         }
       ],
@@ -11371,7 +11387,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le gardien et vous regardez la même horloge pour des raisons différentes. Qu’est-ce que cette attente vous a permis de vous dire ?"
         },
         {
-          "title": "Le gardien prépare le [parloir](/dreams/visiting-someone-in-prison)",
+          "title": "Le gardien prépare le parloir",
           "meaning": "Son soin à déplacer une chaise vous touche. Qui a pensé à faciliter votre rencontre sans participer à la conversation ?"
         }
       ],
@@ -11662,7 +11678,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "pregnancy": {
     "sections": {
       "introduction": [
-        "Sur la tablette du haut, un vieux pull attend d’être descendu. Vous le reconnaissez au premier coup d’œil. C’est celui que vous portiez pour déménager dans cette [maison](/dreams/house).",
+        "Sur la tablette du haut, un vieux pull attend d’être descendu. Vous le reconnaissez au premier coup d’œil. C’est celui que vous portiez pour déménager dans cette maison.",
         "Vous ouvrez un placard et découvrez que quelqu’un l’a vidé, à l’exception d’une seule étagère. Le rêve vous laisse comprendre qu’on prépare la place pour un enfant. Ce petit espace disponible peut vous marquer davantage que l’annonce elle-même.",
         "Pour une scène vécue à la première personne, lisez [rêver d’être enceinte](/dreams/being-pregnant), qui donne plus de place au ressenti dans votre propre corps."
       ],
@@ -11728,7 +11744,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "pregnancy-test": {
     "sections": {
       "introduction": [
-        "Un message s’affiche sur votre [téléphone](/dreams/phone). La personne qui vous attend de l’autre côté de la porte propose de rentrer si vous le souhaitez.",
+        "Un message s’affiche sur votre téléphone. La personne qui vous attend de l’autre côté de la porte propose de rentrer si vous le souhaitez.",
         "Vous mettez le test à plat sur le bord du lavabo et vous promettez de regarder plus tard. Quelques secondes passent et vous essayez déjà de lire le résultat à distance. Avant même l’apparition du signe, vous savez à quel point vous aviez besoin d’une réponse.",
         "Si la grossesse était déjà certaine dans la scène et que vous réfléchissiez à la suite, revenez au rêve [d’être enceinte](/dreams/being-pregnant)."
       ],
@@ -11895,7 +11911,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’image a peut-être surtout résonné par sa simplicité ou réveillé une pensée à laquelle vous ne vous attendiez pas."
         },
         {
-          "title": "Elle vous présente son [nouveau-né](/dreams/newborn-baby) aussitôt",
+          "title": "Elle vous présente son nouveau-né aussitôt",
           "meaning": "Tout le temps de l’attente a disparu. Quelle conversation auriez-vous voulu avoir avant cette rencontre ?"
         },
         {
@@ -11926,7 +11942,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "newborn-baby": {
     "sections": {
       "introduction": [
-        "Dans la paume du [bébé](/dreams/baby), vous remarquez un petit fil de la couverture. Vous aviez choisi cette laine des mois auparavant sans savoir quelle main viendrait un jour s’y accrocher.",
+        "Dans la paume du bébé, vous remarquez un petit fil de la couverture. Vous aviez choisi cette laine des mois auparavant sans savoir quelle main viendrait un jour s’y accrocher.",
         "Quelqu’un vient d’ouvrir le lange et la pièce se tait un instant. Vous essayez de distinguer la couleur des yeux. Le rêve peut s’attarder précisément là, au moment où ce que tout le monde attendait devient une présence singulière.",
         "Si l’instant le plus net est celui où l’enfant change de bras, comparez avec [tenir un bébé dans ses bras](/dreams/holding-a-baby)."
       ],
@@ -12164,7 +12180,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Vous retrouvez un billet oublié",
-          "meaning": "Comme dans le rêve de [trouver de l’argent](/dreams/finding-money), la surprise peut modifier le projet d’achat. À qui réserveriez-vous ce petit supplément ?"
+          "meaning": "Comme dans le rêve de trouver de l’argent, la surprise peut modifier le projet d’achat. À qui réserveriez-vous ce petit supplément ?"
         }
       ],
       "faq": [
@@ -12290,7 +12306,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Vous retrouvez un moyen d’agir dont vous disposiez déjà. La bonne surprise vient aussi de la facilité du premier geste."
         },
         {
-          "title": "Un [portefeuille](/dreams/wallet) rempli de billets étrangers",
+          "title": "Un portefeuille rempli de billets étrangers",
           "meaning": "La somme vous impressionne, mais vous ignorez sa valeur sur place. Une possibilité nouvelle demande peut-être encore un peu de traduction."
         },
         {
@@ -12356,7 +12372,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "La question de le rendre modifie ce qui ressemblait d’abord à un simple cadeau du hasard."
         },
         {
-          "title": "Une [bague](/dreams/ring) roule vers la mer",
+          "title": "Une bague roule vers la mer",
           "meaning": "La brièveté du choix peut vous avoir marqué davantage que la valeur du bijou. Aviez-vous peur de regretter votre geste ?"
         },
         {
@@ -12684,7 +12700,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’aller-retour peut vous avoir rendu la liberté de repartir ou de rester en connaissance de cause."
         },
         {
-          "title": "Vous passez au-dessus de votre [maison](/dreams/house)",
+          "title": "Vous passez au-dessus de votre maison",
           "meaning": "Regarder votre propre toit depuis la rue peut vous donner un instant le point de vue de celui qui vient vous rendre visite."
         },
         {
@@ -12750,11 +12766,11 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Il se peut que l’effort soit bien là malgré une trajectoire que votre regard ne peut pas mesurer."
         },
         {
-          "title": "Il transporte une brindille vers son [nid](/dreams/bird-nest)",
+          "title": "Il transporte une brindille vers son nid",
           "meaning": "Chaque traversée semble modeste. Refaire plusieurs fois le même trajet peut être votre manière de rendre habitable un lieu nouveau."
         },
         {
-          "title": "Il rejoint une [volée d’oiseaux](/dreams/flock-of-birds)",
+          "title": "Il rejoint une volée d’oiseaux",
           "meaning": "Vous avez suivi un individu et le perdez dans la foule. Vous réjouissez-vous pour lui ou regrettez-vous de ne plus savoir le distinguer ?"
         }
       ],
@@ -12947,7 +12963,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "L’interruption peut rappeler une aisance qui se réduit quand on vous demande de refaire volontairement quelque chose de spontané."
         },
         {
-          "title": "Vous passez devant un [oiseau](/dreams/bird)",
+          "title": "Vous passez devant un oiseau",
           "meaning": "L’animal bat des ailes et vous avancez sans effort visible. Deux personnes peuvent apprendre par des chemins différents et arriver ensemble."
         },
         {
@@ -13079,7 +13095,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
           "meaning": "Le rêve peut parler du plaisir de respecter l’itinéraire d’un autre."
         },
         {
-          "title": "Un [oiseau](/dreams/bird) donne l’alerte",
+          "title": "Un oiseau donne l’alerte",
           "meaning": "Son cri vous révèle une présence encore invisible. Peut-être êtes-vous attentif à la façon dont les autres réagissent avant de vous faire votre propre idée."
         },
         {
@@ -13176,7 +13192,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "friendly-elephant": {
     "sections": {
       "introduction": [
-        "Vous tendez une pomme à un [éléphant](/dreams/elephant). Sa trompe passe à côté de votre main pour ramasser dans la poussière le gant que vous venez de perdre. Vous sentez le cuir humide contre vos doigts et vous reculez d’un pas. Il attend. Vous aviez imaginé la force qu’il faudrait pour retenir cet animal et vous voilà à chercher comment le remercier d’un geste si délicat. Au réveil, de quoi vous souvenez-vous le mieux, du poids de la pomme ou du contact du gant ?"
+        "Vous tendez une pomme à un éléphant. Sa trompe passe à côté de votre main pour ramasser dans la poussière le gant que vous venez de perdre. Vous sentez le cuir humide contre vos doigts et vous reculez d’un pas. Il attend. Vous aviez imaginé la force qu’il faudrait pour retenir cet animal et vous voilà à chercher comment le remercier d’un geste si délicat. Au réveil, de quoi vous souvenez-vous le mieux, du poids de la pomme ou du contact du gant ?"
       ],
       "general": [
         "Un éléphant bienveillant représente souvent une force fiable — chez quelqu'un de votre entourage ou en vous-même — qui n'a pas besoin de s'imposer par la brusquerie. S'il vous porte ou vous guide, le rêve peut traduire le désir de vous appuyer sur quelque chose de stable ou la fierté de porter une responsabilité importante avec calme.",
@@ -13830,7 +13846,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "haunted-house": {
     "sections": {
       "introduction": [
-        "Tous les bruits sont ordinaires jusqu’à celui qui vient de la chambre interdite. Votre compagnon dit qu’il l’entend depuis toujours. Dans [le rêve d’un fantôme chez soi](/dreams/ghost-in-your-house), une silhouette se détache parfois du décor. Ici le bruit seul vous suffit. Que se passerait-il si vous aviez la permission de visiter [la pièce inutilisée](/dreams/unused-room) ? À la différence du guide rencontré dans un [château hanté](/dreams/haunted-castle), votre compagnon connaît les lieux depuis son enfance. Le plus troublant est peut-être sa façon de monter le son de la radio."
+        "Tous les bruits sont ordinaires jusqu’à celui qui vient de la chambre interdite. Votre compagnon dit qu’il l’entend depuis toujours. Dans le rêve d’un fantôme chez soi, une silhouette se détache parfois du décor. Ici le bruit seul vous suffit. Que se passerait-il si vous aviez la permission de visiter la pièce inutilisée ? À la différence du guide rencontré dans un château hanté, votre compagnon connaît les lieux depuis son enfance. Le plus troublant est peut-être sa façon de monter le son de la radio."
       ],
       "general": [
         "Dans certains rêves, on joue à se faire peur et la visite s’arrête à la sortie. Dans d’autres, c’est votre logement et vous devez traverser le palier chaque soir. L’exposition répétée est une donnée différente de la peur ponctuelle.",
@@ -14553,7 +14569,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
   "hurricane": {
     "sections": {
       "introduction": [
-        "Un parasol rouge traverse votre champ de vision, encore vissé à la table de jardin du voisin. Jusque-là l’ouragan était surtout un bruit derrière le mur. À présent vous reconnaissez la table où vous avez dîné dimanche dernier. Où sont passés vos voisins ? Vous cherchez le numéro de téléphone qu’ils vous ont laissé. Dans le tiroir il ne reste que des serviettes en papier du même rouge. Si votre souvenir se concentre sur un entonnoir ou une vague, comparez la [tornade](/dreams/tornado) et le [tsunami](/dreams/tsunami) à cette longue [tempête](/dreams/storm)."
+        "Un parasol rouge traverse votre champ de vision, encore vissé à la table de jardin du voisin. Jusque-là l’ouragan était surtout un bruit derrière le mur. À présent vous reconnaissez la table où vous avez dîné dimanche dernier. Où sont passés vos voisins ? Vous cherchez le numéro de téléphone qu’ils vous ont laissé. Dans le tiroir il ne reste que des serviettes en papier du même rouge. Si votre souvenir se concentre sur un entonnoir ou une vague, comparez la tornade et le tsunami à cette longue tempête."
       ],
       "general": [
         "Voir un ouragan approcher peut exprimer l’attente plus que la catastrophe : la tension avant une annonce, un déménagement, un conflit ou une décision familiale. Être à l’intérieur d’une maison solide peut attirer l’attention sur les appuis dont vous disposez déjà. Un toit endommagé peut refléter la crainte pour le lieu ou les personnes sur lesquels vous comptez. Le rêve n’est ni un bulletin météo ni une prédiction de perte.",
@@ -14653,7 +14669,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Vous cherchez à vous cacher",
-          "meaning": "Si [la cachette](/dreams/hiding-from-someone) vous reste en mémoire, demandez-vous de quel regard vous aviez le plus peur et ce que vous auriez voulu expliquer."
+          "meaning": "Si la cachette vous reste en mémoire, demandez-vous de quel regard vous aviez le plus peur et ce que vous auriez voulu expliquer."
         }
       ],
       "faq": [
@@ -14714,7 +14730,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Une fuite sous l’évier",
-          "meaning": "La nappe d’[eau](/dreams/water) qui gagne le sol peut rappeler une petite réparation repoussée chaque fois qu’un repas plus urgent se présente."
+          "meaning": "La nappe d’eau qui gagne le sol peut rappeler une petite réparation repoussée chaque fois qu’un repas plus urgent se présente."
         },
         {
           "title": "Le voisin apporte ses propres casseroles",
@@ -14911,7 +14927,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "La clé reste dans la serrure",
-          "meaning": "Voir la clé de l’autre côté de la [porte](/dreams/door) peut accentuer la frustration de dépendre d’un geste très simple que seul un autre peut faire."
+          "meaning": "Voir la clé de l’autre côté de la porte peut accentuer la frustration de dépendre d’un geste très simple que seul un autre peut faire."
         },
         {
           "title": "On vous remet un horaire",
@@ -15244,7 +15260,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Votre sœur paie pour vous",
-          "meaning": "La facilité avec laquelle votre [sœur](/dreams/sister) avance le prix du trajet peut réveiller un souvenir d’entraide ou une gêne à son égard."
+          "meaning": "La facilité avec laquelle votre sœur avance le prix du trajet peut réveiller un souvenir d’entraide ou une gêne à son égard."
         }
       ],
       "faq": [
@@ -15310,7 +15326,7 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
         },
         {
           "title": "Votre mère revient avec le petit dans les bras",
-          "meaning": "En voyant votre [mère](/dreams/mother), vous pouvez éprouver à la fois un immense soulagement et le besoin de lui demander pourquoi elle a quitté la pièce sans vous prévenir."
+          "meaning": "En voyant votre mère, vous pouvez éprouver à la fois un immense soulagement et le besoin de lui demander pourquoi elle a quitté la pièce sans vous prévenir."
         }
       ],
       "faq": [

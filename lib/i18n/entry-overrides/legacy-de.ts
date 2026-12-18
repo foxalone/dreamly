@@ -1261,15 +1261,18 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
     "sections": {
       "introduction": [
         "An der Kasse hören Sie aus einem winzigen Lautsprecher die ersten Takte eines Liedes. Sie wissen noch nicht, wie es heißt, aber Ihre Hand klopft schon den Rhythmus auf den Griff des Einkaufswagens. Plötzlich riecht es nach dem Auto, in dem Ihr Vater Sie früher zum Schwimmen gefahren hat.",
+        "Beginnen Sie mit dem Schauplatz: Musik auf einer [Hochzeit](/dreams/wedding), in einer [Kirche](/dreams/church), aus einem [Telefon](/dreams/phone) oder der Gesang eines [Vogels](/dreams/singing-bird) gehört jeweils zu einer anderen Geschichte. Erinnern Sie sich an eine Textzeile, notieren Sie nur das tatsächlich Gehörte, ohne Lücken nachträglich mit dem bekannten Liedtext zu füllen.",
         "Beginnen Sie mit dem Schauplatz: Musik auf einer [Hochzeit](/dreams/wedding), in einer [Kirche](/dreams/church), aus einem [Telefon](/dreams/phone) oder der Gesang eines [Vogels](/dreams/singing-bird) gehört jeweils zu einer anderen Geschichte. Erinnern Sie sich an eine Textzeile, notieren Sie nur das tatsächlich Gehörte, ohne Lücken nachträglich mit dem bekannten Liedtext zu füllen."
       ],
       "general": [
         "Angenehme Musik kann Zugehörigkeit, Entlastung, gemeinsames Feiern oder den Wunsch nach einem passenderen Lebenstempo anklingen lassen. Aufgedrängte, verzerrte oder nicht abstellbare Musik kann dagegen an Überforderung erinnern: Die Stimmung anderer nimmt den ganzen Raum ein. Auch traurige Musik kann trösten. Begleitete der Klang Ihr Gefühl, oder schrieb er Ihnen vor, was Sie fühlen sollten?",
-        "Die eigene Rolle verändert die Deutung. Ein Lied auszuwählen ist etwas anderes, als die Auswahl eines anderen hinnehmen zu müssen. Allein zu singen unterscheidet sich von einem Auftritt. Eine [berühmte Person](/dreams/celebrity) kann Anerkennung und Vergleiche in den Vordergrund rücken; eine Probe in der Schule eher Lernen, Bewertung und den Umgang mit Fehlern."
+        "Die eigene Rolle verändert die Deutung. Ein Lied auszuwählen ist etwas anderes, als die Auswahl eines anderen hinnehmen zu müssen. Allein zu singen unterscheidet sich von einem Auftritt. Eine [berühmte Person](/dreams/celebrity) kann Anerkennung und Vergleiche in den Vordergrund rücken; eine Probe in der Schule eher Lernen, Bewertung und den Umgang mit Fehlern.",
+        "Die eigene Rolle verändert die Deutung. Ein Lied auszuwählen ist etwas anderes, als die Auswahl eines anderen hinnehmen zu müssen. Allein zu singen unterscheidet sich von einem Auftritt. Eine [berühmte Person](/dreams/celebrity) kann Anerkennung und Vergleiche in den Vordergrund rücken; eine Probe in der [Schule](/dreams/school) eher Lernen, Bewertung und den Umgang mit Fehlern."
       ],
       "psychological": [
         "Fragen Sie zunächst nach Ihrer persönlichen Verbindung: Wann haben Sie das Lied gehört, und an wen erinnert es Sie? Dieselbe Melodie kann Geborgenheit, einen peinlichen Schulabend oder eine Trennung aufrufen. Die eigene Geschichte ist aussagekräftiger als das Genre. Auch tagsüber gehörte Musik kann schlicht zum Material eines Traums werden, ohne eine verborgene Botschaft tragen zu müssen.",
-        "Achten Sie auf Widersprüche zwischen Klang und Handlung. Ein fröhlicher Refrain in einer bedrohlichen Szene kann an den Druck erinnern, nach außen unbeschwert zu wirken. Ein Wiegenlied bei der Mutter oder einem Kind kann Fürsorge und Ruhe berühren. Wenn Sie dabei weinen, fragen Sie nach dem Gefühl, das Raum bekam, statt nach einer Vorhersage."
+        "Achten Sie auf Widersprüche zwischen Klang und Handlung. Ein fröhlicher Refrain in einer bedrohlichen Szene kann an den Druck erinnern, nach außen unbeschwert zu wirken. Ein Wiegenlied bei der Mutter oder einem Kind kann Fürsorge und Ruhe berühren. Wenn Sie dabei weinen, fragen Sie nach dem Gefühl, das Raum bekam, statt nach einer Vorhersage.",
+        "Achten Sie auf Widersprüche zwischen Klang und Handlung. Ein fröhlicher Refrain in einer bedrohlichen Szene kann an den Druck erinnern, nach außen unbeschwert zu wirken. Ein Wiegenlied bei der [Mutter](/dreams/mother) oder einem [Kind](/dreams/child) kann Fürsorge und Ruhe berühren. Wenn Sie dabei [weinen](/dreams/crying), fragen Sie nach dem Gefühl, das Raum bekam, statt nach einer Vorhersage."
       ],
       "spiritual": [
         "Als spirituelles Bild kann Musik Fragen nach Zuhören, Zusammenspiel und dem eigenen Rhythmus öffnen. Harmonie bedeutet nicht, dass alle dieselbe Stimme haben: Ein Ensemble kann dafür stehen, verbunden zu sein und dennoch die eigene Ausdrucksweise zu bewahren. Das ist eine Möglichkeit zur Selbstbetrachtung, kein Nachweis einer übernatürlichen Mitteilung.",
@@ -1281,9 +1284,26 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
       ],
       "biblical": [
         "In einer christlichen Betrachtung kann Musik mit Gebet, Dankbarkeit, Klage und Gemeinschaft verbunden sein. Singen kann Trauer ebenso einen Ausdruck geben wie Freude. Solche Bezüge sind mögliche Anregungen für die Glaubensreflexion, kein fester biblischer Deutungsschlüssel und keine Regel, nach der jede Melodie eine göttliche Anweisung oder Vorhersage darstellt.",
-        "Wenn Sie in einer Kirche singen, achten Sie darauf, ob Sie sich willkommen, verpflichtet oder ausgeschlossen fühlen. Ein falscher Ton beweist kein geistliches Versagen; ein schöner Chor bestätigt nicht automatisch eine Entscheidung. Prüfen lässt sich eine Einsicht durch ehrliches Gespräch, Gebet und verantwortliches Handeln im Alltag."
+        "Wenn Sie in einer Kirche singen, achten Sie darauf, ob Sie sich willkommen, verpflichtet oder ausgeschlossen fühlen. Ein falscher Ton beweist kein geistliches Versagen; ein schöner Chor bestätigt nicht automatisch eine Entscheidung. Prüfen lässt sich eine Einsicht durch ehrliches Gespräch, Gebet und verantwortliches Handeln im Alltag.",
+        "Wenn Sie in einer [Kirche](/dreams/church) singen, achten Sie darauf, ob Sie sich willkommen, verpflichtet oder ausgeschlossen fühlen. Ein falscher Ton beweist kein geistliches Versagen; ein schöner Chor bestätigt nicht automatisch eine Entscheidung. Prüfen lässt sich eine Einsicht durch ehrliches Gespräch, Gebet und verantwortliches Handeln im Alltag."
       ],
       "commonScenarios": [
+        {
+          "title": "Ein Lieblingslied hören",
+          "meaning": "Eine persönliche Verbindung kann eine Beziehung, Lebensphase oder vertraute Sicht auf sich selbst wachrufen."
+        },
+        {
+          "title": "Allein singen",
+          "meaning": "Privater Ausdruck, Freude an der eigenen Stimme oder der Wunsch, etwas ohne Bewertung auszusprechen."
+        },
+        {
+          "title": "Auf der Bühne den Text vergessen",
+          "meaning": "Sichtbarkeit, Bewertungsdruck oder die Sorge, eine erwartete Rolle nicht fehlerfrei erfüllen zu können."
+        },
+        {
+          "title": "Laute Musik lässt sich nicht abstellen",
+          "meaning": "Überforderung oder Schwierigkeiten, den eigenen Raum vor fremden Ansprüchen und Stimmungen zu schützen."
+        },
         {
           "title": "Ein Lieblingslied hören",
           "meaning": "Eine persönliche Verbindung kann eine Beziehung, Lebensphase oder vertraute Sicht auf sich selbst wachrufen."
@@ -1313,6 +1333,14 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         {
           "question": "Kann eine Liedzeile die Zukunft vorhersagen?",
           "answer": "Eine erinnerte Textzeile liefert kein verlässliches Wissen über die Zukunft. Hilfreicher ist der Vergleich mit eigenen Erinnerungen und gegenwärtigen Umständen."
+        },
+        {
+          "question": "Was bedeutet 🎶 auf der Dreamly-Karte?",
+          "answer": "Das Symbol kennzeichnet das in einem Traum erkannte Thema Musik oder Musiknoten. Es führt zu diesem allgemeinen Artikel und zeigt nicht den vollständigen Traum einer anderen Person."
+        },
+        {
+          "question": "Ist Musik im Traum ein gutes Zeichen?",
+          "answer": "Sie hat keine festgelegte positive oder negative Bedeutung. Wichtiger ist, ob Sie die Musik als angenehm, aufdringlich, fröhlich oder traurig erlebt haben."
         }
       ]
     },
@@ -1324,10 +1352,10 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
-        "Auf dem See schwimmt ein goldener Schwan. Sie holen das Telefon heraus, doch auf dem Bildschirm erscheint ein ganz gewöhnlicher weißer Vogel. Erst als Sie die Hand sinken lassen, leuchtet sein Gefieder wieder auf. Sie rufen jemanden vom anderen Ufer herüber. In den wenigen Minuten, die er für den Weg über die Brücke braucht, verschwindet die Sonne hinter dem Dach des Bootshauses. Jetzt ist der [Schwan](/dreams/swan) auch für Sie weiß. Was bedauern Sie mehr, das verlorene Licht oder den fehlenden Zeugen?"
+        "Auf dem See schwimmt ein goldener Schwan. Sie holen das Telefon heraus, doch auf dem Bildschirm erscheint ein ganz gewöhnlicher weißer Vogel. Erst als Sie die Hand sinken lassen, leuchtet sein Gefieder wieder auf. Sie rufen jemanden vom anderen Ufer herüber. In den wenigen Minuten, die er für den Weg über die Brücke braucht, verschwindet die Sonne hinter dem Dach des Bootshauses. Jetzt ist der Schwan auch für Sie weiß. Was bedauern Sie mehr, das verlorene Licht oder den fehlenden Zeugen?"
       ],
       "general": [
-        "Die Szene schärft die Botschaft. Ein goldener Schwan, der auf Sie zuschwimmt, ist Wert, der im eigenen Takt eintrifft; einer, der davonzieht, die Gelegenheit, Wert zu erkennen, ehe er vorübergeht. Ruhiges [Wasser](/dreams/water) unter dem Vogel deutet auf Wert, der auf geklärtem Gefühl ruht; dunkles, unruhiges Wasser setzt Schatz und Gefühl unter Spannung. Und beachten Sie den Unterschied zum dunklen Vetter: Der [schwarze Schwan](/dreams/black-swan) kündigt das seltene Ereignis an, der goldene den seltenen Wert.",
+        "Die Szene schärft die Botschaft. Ein goldener Schwan, der auf Sie zuschwimmt, ist Wert, der im eigenen Takt eintrifft; einer, der davonzieht, die Gelegenheit, Wert zu erkennen, ehe er vorübergeht. Ruhiges Wasser unter dem Vogel deutet auf Wert, der auf geklärtem Gefühl ruht; dunkles, unruhiges Wasser setzt Schatz und Gefühl unter Spannung. Und beachten Sie den Unterschied zum dunklen Vetter: Der schwarze Schwan kündigt das seltene Ereignis an, der goldene den seltenen Wert.",
         "Vielleicht möchten Sie eine Entdeckung mit jemandem teilen, der Ihnen wichtig ist. Was wäre, wenn der andere Ihnen die Geschichte vom goldenen Gefieder auch ohne ein einziges Foto glauben würde?"
       ],
       "psychological": [
@@ -1335,7 +1363,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         "Das Foto kann hier wie eine zweite Meinung wirken. Wie viel Gewicht geben Sie ihr?"
       ],
       "spiritual": [
-        "So gelesen lädt der Traum zur Unterscheidung ein, nicht zum Erwerb. Etwas in Ihrem Leben will getrennt werden – Milch von Wasser, das wirklich Kostbare vom bloß Glänzenden –, und der Traum zeigt die Fähigkeit dazu als bereits Ihre, bereits schwimmend. Ein Schatz dieser Art wird betrachtet, nicht ausgegeben; die Antwort, um die er bittet, sind Aufmerksamkeit, Dankbarkeit und ein stillerer Blick für das, was wirklich [glänzt](/dreams/gold)."
+        "So gelesen lädt der Traum zur Unterscheidung ein, nicht zum Erwerb. Etwas in Ihrem Leben will getrennt werden – Milch von Wasser, das wirklich Kostbare vom bloß Glänzenden –, und der Traum zeigt die Fähigkeit dazu als bereits Ihre, bereits schwimmend. Ein Schatz dieser Art wird betrachtet, nicht ausgegeben; die Antwort, um die er bittet, sind Aufmerksamkeit, Dankbarkeit und ein stillerer Blick für das, was wirklich glänzt."
       ],
       "islamic": [
         "In Sure 24, Vers 41, werden auch die Vögel mit ausgebreiteten Flügeln unter denen genannt, die Allah lobpreisen. Für die Betrachtung des Schwans eröffnet sich damit ein stiller Zugang. Beobachten Sie, wie er nach dem Verschwinden des Lichts weiterschwimmt. Was bleibt an seiner Bewegung bewundernswert? Aus der Farbe seines Gefieders lässt sich weder eine Zusage von Reichtum noch ein Urteil über Ihren Glauben ableiten."
@@ -1384,10 +1412,10 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
-        "Am Fenster des Regionalzugs zieht eine [Kuh](/dreams/cow) vorbei. Sie kaut und sieht Sie an. Eigentlich nichts Besonderes, bis Sie merken, dass der Zug gerade über eine hohe Brücke fährt und die Kuh auf gleicher Höhe mit dem Fenster bleibt. Ein Kind auf dem Sitz gegenüber winkt ihr zu. Als Sie selbst die Hand heben, schwenkt sie ab und segelt über den Fluss. Sie schauen sich im Abteil um. Warum ist hier niemand so erstaunt wie Sie? Der Schaffner kontrolliert ungerührt die Fahrkarten."
+        "Am Fenster des Regionalzugs zieht eine Kuh vorbei. Sie kaut und sieht Sie an. Eigentlich nichts Besonderes, bis Sie merken, dass der Zug gerade über eine hohe Brücke fährt und die Kuh auf gleicher Höhe mit dem Fenster bleibt. Ein Kind auf dem Sitz gegenüber winkt ihr zu. Als Sie selbst die Hand heben, schwenkt sie ab und segelt über den Fluss. Sie schauen sich im Abteil um. Warum ist hier niemand so erstaunt wie Sie? Der Schaffner kontrolliert ungerührt die Fahrkarten."
       ],
       "general": [
-        "Die Einzelheiten steuern die Deutung. Eine ruhig dahingleitende Kuh verspricht Leichtigkeit: Die Versorgung reist mit, ein Orts- oder Tempowechsel kostet nicht, was Sie nährt. Eine Kuh, die mit absurd kleinen Flügeln schlägt, zeigt die Mühe, Schweres leicht erscheinen zu lassen. Eine vom Wind fortgerissene Kuh gehört zur Familie des [Tornados](/dreams/tornado): Stabilität, die äußere Kräfte losreißen, nicht Ihre Wahl. Und eine ganze Herde am Himmel spricht meist von einem System – Familie, Team, Arbeitsplatz –, das sich auf einmal bewegt hat; wie solche Träume arbeiten, erklärt die Seite übers [Fliegen](/dreams/flying).",
+        "Die Einzelheiten steuern die Deutung. Eine ruhig dahingleitende Kuh verspricht Leichtigkeit: Die Versorgung reist mit, ein Orts- oder Tempowechsel kostet nicht, was Sie nährt. Eine Kuh, die mit absurd kleinen Flügeln schlägt, zeigt die Mühe, Schweres leicht erscheinen zu lassen. Eine vom Wind fortgerissene Kuh gehört zur Familie des Tornados: Stabilität, die äußere Kräfte losreißen, nicht Ihre Wahl. Und eine ganze Herde am Himmel spricht meist von einem System – Familie, Team, Arbeitsplatz –, das sich auf einmal bewegt hat; wie solche Träume arbeiten, erklärt die Seite übers Fliegen.",
         "Das Kind im Zug braucht keine Erklärung, um zu winken. Vielleicht fällt Ihnen etwas ein, das Ihnen längst Freude machen könnte, wenn Sie sich erlauben würden, für einen Moment ebenso unbekümmert darauf zu reagieren."
       ],
       "psychological": [
@@ -1444,10 +1472,10 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "garden": {
     "sections": {
       "introduction": [
-        "Im Garten Ihrer Großmutter steht noch die verbeulte Gießkanne. Sie wollen die [Blumen](/dreams/flowers) am Zaun gießen, doch der vertraute Kiesweg ist verschwunden. Zwischen den Beeten hat jemand Bohnen gepflanzt. Sie müssen über die niedrigen Schnüre steigen, um zu dem alten [Baum](/dreams/tree) zu gelangen, an dem früher die Schaukel hing. Dort kniet ein fremdes Kind und steckt kleine Schilder mit Pflanzennamen in die Erde. Es bietet Ihnen einen frisch gespitzten grünen Stift aus seiner Schultasche an. Was würden Sie auf das leere Schild schreiben?"
+        "Im Garten Ihrer Großmutter steht noch die verbeulte Gießkanne. Sie wollen die Blumen am Zaun gießen, doch der vertraute Kiesweg ist verschwunden. Zwischen den Beeten hat jemand Bohnen gepflanzt. Sie müssen über die niedrigen Schnüre steigen, um zu dem alten Baum zu gelangen, an dem früher die Schaukel hing. Dort kniet ein fremdes Kind und steckt kleine Schilder mit Pflanzennamen in die Erde. Es bietet Ihnen einen frisch gespitzten grünen Stift aus seiner Schultasche an. Was würden Sie auf das leere Schild schreiben?"
       ],
       "general": [
-        "Dann sehen Sie, was Sie getan haben. Pflanzen und Säen sind Träume vom Anfang und vom Glauben an eine Ernte, die noch nicht zu sehen ist; sie häufen sich um neue Vorhaben, Umzüge und frühe Schwangerschaften. Gießen und Jäten handeln von Instandhaltung, der unglamourösen Mitte jeder Verpflichtung. Vor einem verschlossenen Tor zu stehen oder einen schönen Garten über eine Mauer hinweg zu sehen, die Sie nicht überwinden können, zeigt Ausschluss und Sehnsucht: Etwas blüht, und Sie fühlen sich ausgesperrt. Und notieren Sie, ob sich etwas Feindliches zwischen den Beeten zeigte: eine [Schlange](/dreams/snake) im Garten ist eines der ältesten Bilder der menschlichen Bibliothek — der Makel oder die Versuchung mitten in dem, was Sie so sorgfältig kultiviert haben.",
+        "Dann sehen Sie, was Sie getan haben. Pflanzen und Säen sind Träume vom Anfang und vom Glauben an eine Ernte, die noch nicht zu sehen ist; sie häufen sich um neue Vorhaben, Umzüge und frühe Schwangerschaften. Gießen und Jäten handeln von Instandhaltung, der unglamourösen Mitte jeder Verpflichtung. Vor einem verschlossenen Tor zu stehen oder einen schönen Garten über eine Mauer hinweg zu sehen, die Sie nicht überwinden können, zeigt Ausschluss und Sehnsucht: Etwas blüht, und Sie fühlen sich ausgesperrt. Und notieren Sie, ob sich etwas Feindliches zwischen den Beeten zeigte: eine Schlange im Garten ist eines der ältesten Bilder der menschlichen Bibliothek — der Makel oder die Versuchung mitten in dem, was Sie so sorgfältig kultiviert haben.",
         "Was haben Sie beim Wiedersehen zuerst gesucht, die Pflanzen oder den Weg zu ihnen?"
       ],
       "psychological": [
@@ -1659,7 +1687,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "dead-rabbit": {
     "sections": {
       "introduction": [
-        "Beim Aufräumen im [Garten](/dreams/garden) findest du unter der umgedrehten Schubkarre ein totes Kaninchen. Du stellst die Karre behutsam zurück und bleibst mit dem Laubrechen in der Hand daneben stehen. Wem solltest du davon erzählen?",
+        "Beim Aufräumen im Garten findest du unter der umgedrehten Schubkarre ein totes Kaninchen. Du stellst die Karre behutsam zurück und bleibst mit dem Laubrechen in der Hand daneben stehen. Wem solltest du davon erzählen?",
         "Dein eigenes Kaninchen zu erkennen kann Bindung und Verlustangst hervorheben. Ein unbekanntes Tier hinterlässt vielleicht eher einen Eindruck von Verletzlichkeit. Beginne mit diesem Unterschied: Ein geträumter Tod kündigt keinen realen Trauerfall an.",
         "Der Artikel über das [Kaninchen](/dreams/rabbit) betrachtet das lebende Tier, der über den [Tod](/dreams/death) Verlust allgemein. Hier sind eure Beziehung und dein Versuch zu helfen zentral."
       ],

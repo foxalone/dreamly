@@ -68,7 +68,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "cat-and-snake": {
     "sections": {
       "introduction": [
-        "O gato cutuca com a pata um cinto enrolado junto à [porta](/dreams/door). Você ri de tanto cuidado, até ver uma língua bifurcada sair do cinto. Do outro lado, uma chave começa a girar na fechadura.",
+        "O gato cutuca com a pata um cinto enrolado junto à porta. Você ri de tanto cuidado, até ver uma língua bifurcada sair do cinto. Do outro lado, uma chave começa a girar na fechadura.",
         "Se o gato entrou na frente da cobra para proteger você, lembre primeiro do que sentiu: segurança ou medo por ele? Receber ajuda e querer cuidar do animal são experiências diferentes. Nenhum dos dois identifica, por si só, alguém confiável ou perigoso na sua vida.",
         "Um gato caçando sozinho não conta a mesma história que um gato defendendo você. Depois de reconstruir a sequência, compare suas associações com [gato](/dreams/cat) e [cobra](/dreams/snake)."
       ],
@@ -146,7 +146,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "dead-rabbit": {
     "sections": {
       "introduction": [
-        "Você chega com um punhado de trevo ainda molhado de orvalho. Pela primeira vez não ouve as unhas arranhando a [porta](/dreams/door) de madeira. Ao abrir o trinco, percebe que o coelho morreu.",
+        "Você chega com um punhado de trevo ainda molhado de orvalho. Pela primeira vez não ouve as unhas arranhando a porta de madeira. Ao abrir o trinco, percebe que o coelho morreu.",
         "Reconhecer seu coelho pode trazer apego e medo de perdê-lo. Um animal desconhecido talvez deixe uma impressão de fragilidade ou apenas uma imagem triste. Comece por essa diferença: uma morte sonhada não anuncia necessariamente um luto real.",
         "O artigo sobre [coelho](/dreams/rabbit) trata do animal vivo; o de [morte](/dreams/death), da perda de forma mais ampla. Aqui importam o vínculo e o que você tentou fazer."
       ],
@@ -450,7 +450,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "swimming-with-whales": {
     "sections": {
       "introduction": [
-        "A guia desliga o motor do [barco](/dreams/boat) e você entra na água. Um sopro comprido soa à esquerda. O dorso de uma baleia rompe a superfície e a sombra ocupa todo o espaço entre seus pés e o fundo.",
+        "A guia desliga o motor do barco e você entra na água. Um sopro comprido soa à esquerda. O dorso de uma baleia rompe a superfície e a sombra ocupa todo o espaço entre seus pés e o fundo.",
         "Uma baleia tranquila ao lado pode parecer companhia; uma sombra enorme passando por baixo pode assustar. O tamanho não decide o significado. Você escolheu chegar perto? Conseguia respirar e sabia como voltar?",
         "O artigo sobre [baleia](/dreams/whale) explora o animal; o de [oceano](/dreams/ocean), o ambiente. Aqui você está dentro da água, numa posição diferente de quem observa de um barco."
       ],
@@ -524,7 +524,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-tree": {
     "sections": {
       "introduction": [
-        "Você sobe na jabuticabeira do [jardim](/dreams/garden) do seu avô para colher a fruta mais escura. Ao esticar o braço, vê a jabuticaba tremer logo acima da cabeça de uma cobra enrolada no galho em que você está apoiado.",
+        "Você sobe na jabuticabeira do jardim do seu avô para colher a fruta mais escura. Ao esticar o braço, vê a jabuticaba tremer logo acima da cabeça de uma cobra enrolada no galho em que você está apoiado.",
         "A cobra subia para longe, descia na sua direção ou descansava num galho? Observar com curiosidade é diferente de ter o caminho bloqueado. A árvore não precisa representar sua família, nem o animal um inimigo dela.",
         "Compare suas associações com [árvore](/dreams/tree) e [cobra](/dreams/snake). Um jardim conhecido pode ter importância pessoal sem transformar automaticamente a cena num relato religioso."
       ],
@@ -598,7 +598,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
-        "Toda vez que você abre o armário da cozinha, alguma coisa farfalha atrás do saco de arroz. Você puxa o pacote para enfrentar o rato que acordou a [casa](/dreams/house) inteira e vê uma cobra chegar primeiro ao buraco na parede.",
+        "Toda vez que você abre o armário da cozinha, alguma coisa farfalha atrás do saco de arroz. Você puxa o pacote para enfrentar o rato que acordou a casa inteira e vê uma cobra chegar primeiro ao buraco na parede.",
         "Ver uma cobra atrás de um rato pode provocar preocupação com o animal pequeno, curiosidade ou incômodo com a caça. Comece por essa reação. Nenhum dos dois precisa representar uma pessoa, e o tamanho não define quem é bom ou mau.",
         "Se era um camundongo ou uma ratazana, preserve o detalhe. Compare [cobra](/dreams/snake) e [rato](/dreams/rat), mas volte ao encontro entre eles em vez de apenas somar definições."
       ],
@@ -746,7 +746,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "pope": {
     "sections": {
       "introduction": [
-        "Junto à grade da praça, você ensaia a pergunta que escreveu antes de sair do [hotel](/dreams/hotel). O papa para na sua frente e estende a mão. No bolso, em vez do papel com a pergunta, você encontra a conta do café da manhã.",
+        "Junto à grade da praça, você ensaia a pergunta que escreveu antes de sair do hotel. O papa para na sua frente e estende a mão. No bolso, em vez do papel com a pergunta, você encontra a conta do café da manhã.",
         "Receber uma bênção, discutir com o papa e vê-lo numa multidão são encontros diferentes. A imagem pode abrir uma pergunta sobre orientação ou acolhimento. Comece pela interação e pela sua relação com a religião, sem presumir uma mensagem divina.",
         "Se o prédio era o principal, compare [igreja](/dreams/church). Se importava ser reconhecido por alguém famoso, leia sobre [celebridade](/dreams/celebrity). O detalhe pode dizer mais que o cargo."
       ],
@@ -2275,15 +2275,18 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
     "sections": {
       "introduction": [
         "Na fila do mercado começam a tocar os primeiros acordes de uma música. Você ainda não lembra o título, mas seus dedos já marcam o ritmo no carrinho. De repente vem o cheiro do carro em que seu pai levava você para a natação.",
+        "O cenário muda a leitura: música em um [casamento](/dreams/wedding), em uma [igreja](/dreams/church), saindo do [celular](/dreams/phone) ou no canto de um [pássaro](/dreams/singing-bird) participa de histórias diferentes. Se lembrar de uma frase da letra, registre só o que apareceu no sonho, sem completar as partes que faltam depois de acordar.",
         "O cenário muda a leitura: música em um [casamento](/dreams/wedding), em uma [igreja](/dreams/church), saindo do [celular](/dreams/phone) ou no canto de um [pássaro](/dreams/singing-bird) participa de histórias diferentes. Se lembrar de uma frase da letra, registre só o que apareceu no sonho, sem completar as partes que faltam depois de acordar."
       ],
       "general": [
         "Uma música agradável pode sugerir companhia, alívio, comemoração ou vontade de viver num ritmo mais seu. Som distorcido, imposto ou impossível de desligar pode lembrar a sensação de não ter espaço diante das exigências dos outros. Uma canção triste também pode acolher. Pergunte se a música acompanhava seu sentimento ou parecia mandar no que você deveria sentir.",
-        "Escolher a faixa é diferente de aguentar a seleção de outra pessoa. Cantar sozinho permite algo diferente de se apresentar para uma plateia. A presença de uma [celebridade](/dreams/celebrity) pode destacar reconhecimento e comparação; ensaiar numa escola pode trazer aprendizado, avaliação e a possibilidade de errar enquanto se aprende."
+        "Escolher a faixa é diferente de aguentar a seleção de outra pessoa. Cantar sozinho permite algo diferente de se apresentar para uma plateia. A presença de uma [celebridade](/dreams/celebrity) pode destacar reconhecimento e comparação; ensaiar numa escola pode trazer aprendizado, avaliação e a possibilidade de errar enquanto se aprende.",
+        "Escolher a faixa é diferente de aguentar a seleção de outra pessoa. Cantar sozinho permite algo diferente de se apresentar para uma plateia. A presença de uma [celebridade](/dreams/celebrity) pode destacar reconhecimento e comparação; ensaiar numa [escola](/dreams/school) pode trazer aprendizado, avaliação e a possibilidade de errar enquanto se aprende."
       ],
       "psychological": [
         "O ponto de partida é pessoal: quando você ouviu essa música e com quem ela ficou associada? Para alguém, a mesma canção lembra acolhimento; para outra pessoa, uma festa constrangedora ou uma despedida. O gênero musical conta menos do que essa história. Uma música ouvida durante o dia também pode entrar no sonho sem precisar de uma explicação escondida.",
-        "Repare quando o som e a cena não combinam. Uma trilha animada num momento de medo pode lembrar a obrigação de parecer bem. Uma cantiga ligada à sua mãe ou a uma criança pode abrir questões sobre cuidado e descanso. Se você estava chorando, observe qual sentimento pôde aparecer, em vez de tomar a tristeza como previsão."
+        "Repare quando o som e a cena não combinam. Uma trilha animada num momento de medo pode lembrar a obrigação de parecer bem. Uma cantiga ligada à sua mãe ou a uma criança pode abrir questões sobre cuidado e descanso. Se você estava chorando, observe qual sentimento pôde aparecer, em vez de tomar a tristeza como previsão.",
+        "Repare quando o som e a cena não combinam. Uma trilha animada num momento de medo pode lembrar a obrigação de parecer bem. Uma cantiga ligada à sua [mãe](/dreams/mother) ou a uma [criança](/dreams/child) pode abrir questões sobre cuidado e descanso. Se você estava [chorando](/dreams/crying), observe qual sentimento pôde aparecer, em vez de tomar a tristeza como previsão."
       ],
       "spiritual": [
         "Como imagem espiritual, a música pode convidar à escuta, à harmonia e à atenção ao próprio ritmo. Um conjunto não precisa de vozes idênticas para funcionar: o sonho talvez permita pensar em pertencer sem abandonar sua maneira de se expressar. Essa é uma leitura reflexiva, não uma confirmação de mensagem sobrenatural.",
@@ -2295,9 +2298,26 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
       ],
       "biblical": [
         "Numa leitura cristã, a música pode se ligar à oração, à gratidão, ao lamento e à vida em comunidade. Cantar pode dar lugar à dor tanto quanto à alegria. São associações possíveis para a reflexão de fé, não um código bíblico que transforma toda melodia em previsão ou ordem divina.",
-        "Se você cantava numa igreja, perceba se havia acolhimento, obrigação ou exclusão. Uma nota desafinada não demonstra fracasso espiritual, e um coro bonito não comprova que uma decisão está certa. A reflexão pode acompanhar oração, conversa honesta e atitudes que possam ser avaliadas na vida desperta."
+        "Se você cantava numa igreja, perceba se havia acolhimento, obrigação ou exclusão. Uma nota desafinada não demonstra fracasso espiritual, e um coro bonito não comprova que uma decisão está certa. A reflexão pode acompanhar oração, conversa honesta e atitudes que possam ser avaliadas na vida desperta.",
+        "Se você cantava numa [igreja](/dreams/church), perceba se havia acolhimento, obrigação ou exclusão. Uma nota desafinada não demonstra fracasso espiritual, e um coro bonito não comprova que uma decisão está certa. A reflexão pode acompanhar oração, conversa honesta e atitudes que possam ser avaliadas na vida desperta."
       ],
       "commonScenarios": [
+        {
+          "title": "Ouvir uma música favorita",
+          "meaning": "Uma pessoa, fase da vida ou sensação de identidade pode voltar por meio de uma associação pessoal."
+        },
+        {
+          "title": "Cantar sozinho",
+          "meaning": "Expressão íntima, liberdade para experimentar a própria voz ou vontade de dizer algo sem ser avaliado."
+        },
+        {
+          "title": "Esquecer a letra no palco",
+          "meaning": "Exposição, receio de errar ou pressão para corresponder às expectativas diante de outras pessoas."
+        },
+        {
+          "title": "Não conseguir desligar o som alto",
+          "meaning": "Sobrecarga ou dificuldade de preservar seu espaço diante das demandas e do humor dos outros."
+        },
         {
           "title": "Ouvir uma música favorita",
           "meaning": "Uma pessoa, fase da vida ou sensação de identidade pode voltar por meio de uma associação pessoal."
@@ -2327,6 +2347,14 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         {
           "question": "Uma letra de música pode prever o futuro?",
           "answer": "Uma frase lembrada não oferece conhecimento confiável do futuro. Compare-a com suas memórias e com as circunstâncias atuais."
+        },
+        {
+          "question": "O que 🎶 significa no mapa de Dreamly?",
+          "answer": "O ícone marca o tema de música ou notas musicais identificado num sonho. Ele leva a esta explicação geral e não revela o relato completo de outra pessoa."
+        },
+        {
+          "question": "Sonhar com música é um bom sinal?",
+          "answer": "Não existe um valor positivo ou negativo fixo. Importa mais se, para você, o som era agradável, invasivo, alegre ou triste."
         }
       ]
     },
@@ -2338,10 +2366,10 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
-        "No lago nada um cisne dourado. Você pega o celular, mas na tela aparece uma ave branca comum. É só baixar a mão que a plumagem volta a brilhar. Você chama alguém da outra margem. Nos poucos minutos que a pessoa leva para atravessar a ponte, o sol se esconde atrás do telhado do galpão de barcos. Agora o [cisne](/dreams/swan) também parece branco para você. O que faz mais falta, aquela luz ou alguém que tivesse chegado a tempo de vê-la?"
+        "No lago nada um cisne dourado. Você pega o celular, mas na tela aparece uma ave branca comum. É só baixar a mão que a plumagem volta a brilhar. Você chama alguém da outra margem. Nos poucos minutos que a pessoa leva para atravessar a ponte, o sol se esconde atrás do telhado do galpão de barcos. Agora o cisne também parece branco para você. O que faz mais falta, aquela luz ou alguém que tivesse chegado a tempo de vê-la?"
       ],
       "general": [
-        "A cena afina o recado. Um cisne dourado nadando na sua direção é valor chegando no próprio ritmo; um que se afasta, a chance de reconhecer o que vale antes que passe. A [água](/dreams/water) calma sob a ave aponta valor assentado num sentir resolvido; água escura ou agitada põe tesouro e emoção em tensão. E note a diferença do primo sombrio: o [cisne negro](/dreams/black-swan) anuncia o acontecimento raro; o dourado, o valor raro.",
+        "A cena afina o recado. Um cisne dourado nadando na sua direção é valor chegando no próprio ritmo; um que se afasta, a chance de reconhecer o que vale antes que passe. A água calma sob a ave aponta valor assentado num sentir resolvido; água escura ou agitada põe tesouro e emoção em tensão. E note a diferença do primo sombrio: o cisne negro anuncia o acontecimento raro; o dourado, o valor raro.",
         "Talvez você queira dividir uma descoberta com alguém importante. E se essa pessoa acreditasse na sua história sobre as penas douradas sem pedir uma única foto como prova?"
       ],
       "psychological": [
@@ -2349,7 +2377,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         "A foto pode funcionar como uma segunda opinião. Que peso você dá a ela?"
       ],
       "spiritual": [
-        "Lido assim, o sonho convida ao discernimento mais que à aquisição. Algo na sua vida pede para ser separado — o leite da água, o de fato precioso do meramente brilhante — e o sonho apresenta a faculdade capaz disso como já sua, já flutuando. Tesouro dessa espécie se contempla, não se gasta; a resposta que pede é atenção, gratidão e um olho mais quieto para o que de verdade [reluz](/dreams/gold)."
+        "Lido assim, o sonho convida ao discernimento mais que à aquisição. Algo na sua vida pede para ser separado — o leite da água, o de fato precioso do meramente brilhante — e o sonho apresenta a faculdade capaz disso como já sua, já flutuando. Tesouro dessa espécie se contempla, não se gasta; a resposta que pede é atenção, gratidão e um olho mais quieto para o que de verdade reluz."
       ],
       "islamic": [
         "A passagem de An-Nur, no versículo 41, convida a pensar na glorificação de Deus até no voo dos pássaros. Quando o último raio de sol se apaga, o cisne continua nadando. Que detalhe do movimento ainda prende sua atenção? É possível agradecer pela beleza que você viu sem calcular o preço das penas ou esperar que o brilho se transforme em dinheiro."
@@ -2398,10 +2426,10 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
-        "Uma [vaca](/dreams/cow) passa pela janela do trem. Ela mastiga olhando para você. Nada de extraordinário até você perceber que o trem está cruzando uma ponte altíssima e a vaca continua voando na altura da janela. Uma criança no banco da frente acena para ela. Quando você também levanta a mão, a vaca muda de direção e desliza sobre o rio. Você olha em volta à procura de alguém que tenha visto a mesma coisa. Como é que ninguém naquele vagão parece espantado?"
+        "Uma vaca passa pela janela do trem. Ela mastiga olhando para você. Nada de extraordinário até você perceber que o trem está cruzando uma ponte altíssima e a vaca continua voando na altura da janela. Uma criança no banco da frente acena para ela. Quando você também levanta a mão, a vaca muda de direção e desliza sobre o rio. Você olha em volta à procura de alguém que tenha visto a mesma coisa. Como é que ninguém naquele vagão parece espantado?"
       ],
       "general": [
-        "Os detalhes orientam. Uma vaca planando tranquila promete folga: o sustento viaja com você, e mudar de lugar ou de ritmo não vai tirar o que alimenta. Uma vaca batendo asinhas absurdas mostra o esforço de obrigar o pesado a se passar por leve. Uma vaca arrancada pelo vento pertence à família do [tornado](/dreams/tornado): estabilidade arrancada por forças que você não escolheu. E uma boiada inteira no ar costuma falar de um sistema — família, equipe, trabalho — que se moveu todo de uma vez; o mecanismo desses sonhos está na página sobre [voar](/dreams/flying).",
+        "Os detalhes orientam. Uma vaca planando tranquila promete folga: o sustento viaja com você, e mudar de lugar ou de ritmo não vai tirar o que alimenta. Uma vaca batendo asinhas absurdas mostra o esforço de obrigar o pesado a se passar por leve. Uma vaca arrancada pelo vento pertence à família do tornado: estabilidade arrancada por forças que você não escolheu. E uma boiada inteira no ar costuma falar de um sistema — família, equipe, trabalho — que se moveu todo de uma vez; o mecanismo desses sonhos está na página sobre voar.",
         "A criança não precisa de explicação para acenar. Talvez você se lembre de algo que já poderia aproveitar se conseguisse reagir por um instante com a mesma liberdade daquela criança."
       ],
       "psychological": [
@@ -2458,10 +2486,10 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "garden": {
     "sections": {
       "introduction": [
-        "No jardim da sua avó ainda está o regador amassado. Você quer molhar as [flores](/dreams/flowers) perto do portão, mas o caminho de pedrinhas sumiu. Alguém plantou feijão ali. É preciso pular os barbantes para chegar à [árvore](/dreams/tree) onde ficava o balanço. Uma menina que você nunca viu está ajoelhada junto ao tronco, fincando plaquinhas com nomes de plantas na terra. Ela oferece a você um lápis verde que acabou de apontar. O que escrever na única plaquinha que ainda está em branco?"
+        "No jardim da sua avó ainda está o regador amassado. Você quer molhar as flores perto do portão, mas o caminho de pedrinhas sumiu. Alguém plantou feijão ali. É preciso pular os barbantes para chegar à árvore onde ficava o balanço. Uma menina que você nunca viu está ajoelhada junto ao tronco, fincando plaquinhas com nomes de plantas na terra. Ela oferece a você um lápis verde que acabou de apontar. O que escrever na única plaquinha que ainda está em branco?"
       ],
       "general": [
-        "Depois, veja o que você fazia. Plantar e semear são sonhos de começos e de fé numa colheita que ainda não aparece; rondam projetos novos, mudanças de casa e inícios de gravidez. Regar e capinar falam de manutenção, esse meio sem glória de todo compromisso. Ficar diante de um portão trancado, ou ver um jardim lindo por cima de um muro que não dá para atravessar, marca exclusão e desejo: algo floresce e você se sente do lado de fora. E anote se algo hostil apareceu entre os canteiros: uma [cobra](/dreams/snake) no jardim é uma das imagens mais velhas da biblioteca humana — a falha ou a tentação dentro justamente daquilo que você cultivou com tanto zelo.",
+        "Depois, veja o que você fazia. Plantar e semear são sonhos de começos e de fé numa colheita que ainda não aparece; rondam projetos novos, mudanças de casa e inícios de gravidez. Regar e capinar falam de manutenção, esse meio sem glória de todo compromisso. Ficar diante de um portão trancado, ou ver um jardim lindo por cima de um muro que não dá para atravessar, marca exclusão e desejo: algo floresce e você se sente do lado de fora. E anote se algo hostil apareceu entre os canteiros: uma cobra no jardim é uma das imagens mais velhas da biblioteca humana — a falha ou a tentação dentro justamente daquilo que você cultivou com tanto zelo.",
         "O que você procurou primeiro ao voltar, as plantas ou o caminho que levava até elas?"
       ],
       "psychological": [
