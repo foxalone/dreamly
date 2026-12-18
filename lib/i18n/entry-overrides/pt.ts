@@ -1,3 +1,7 @@
+import { PT_READINGS_04 } from "./pt-readings-04";
+import { PT_READINGS_03 } from "./pt-readings-03";
+import { PT_READINGS_02 } from "./pt-readings-02";
+import { PT_READINGS_01 } from "./pt-readings-01";
 import { REVIEWED_PT } from "../../dreams/reviewed-content/pt";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
@@ -879,4 +883,8 @@ export const ENTRY_OVERRIDES_PT: Record<string, EntryL10nOverride> = {
       ],
     },
   },
+  ...PT_READINGS_01,
+  ...PT_READINGS_02,
+  ...PT_READINGS_03,
+  ...PT_READINGS_04,
 };

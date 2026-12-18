@@ -1,3 +1,7 @@
+import { DE_READINGS_04 } from "./de-readings-04";
+import { DE_READINGS_03 } from "./de-readings-03";
+import { DE_READINGS_02 } from "./de-readings-02";
+import { DE_READINGS_01 } from "./de-readings-01";
 import { REVIEWED_DE } from "../../dreams/reviewed-content/de";
 import { MUSIC_CONTENT } from "../../dreams/music-content";
 import { MUD_CONTENT } from "../../dreams/mud-content";
@@ -879,4 +883,8 @@ export const ENTRY_OVERRIDES_DE: Record<string, EntryL10nOverride> = {
       ],
     },
   },
+  ...DE_READINGS_01,
+  ...DE_READINGS_02,
+  ...DE_READINGS_03,
+  ...DE_READINGS_04,
 };
