@@ -1,3 +1,4 @@
+import { EDITED_JA } from "./i18n/entry-overrides/legacy-ja";
 import { ENTRY_OVERRIDES_JA_BATCH_11 } from "./i18n/entry-overrides/ja-batch-11";
 import { ENTRY_OVERRIDES_JA_BATCH_10 } from "./i18n/entry-overrides/ja-batch-10";
 import { ENTRY_OVERRIDES_JA_BATCH_09 } from "./i18n/entry-overrides/ja-batch-09";
@@ -11,6 +12,7 @@ import { getJapaneseDreamArticle } from "./jaDreamArticles";
 import { JA_PILOT_SLUGS } from "./jaPilotPaths";
 
 const expandedJapaneseSlugs = new Set([
+  ...Object.keys(EDITED_JA),
   ...Object.keys(ENTRY_OVERRIDES_JA_BATCH_09),
   ...Object.keys(ENTRY_OVERRIDES_JA_BATCH_10),
   ...Object.keys(ENTRY_OVERRIDES_JA_BATCH_11),

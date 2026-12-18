@@ -29,12 +29,17 @@ test("the Japanese Android catalog includes every web article and preserves the 
   assert.ok(snake.aliases.includes("へび"));
   assert.deepEqual(snake.sections, webEntries.find(e => e.slug === "snake")?.sections);
 
-  const music = catalog.entries.find(e => e.slug === "music");
-  const manual = JA_WEB_DREAM_ARTICLES.music;
-  assert.ok(music);
-  assert.equal(music.shortMeaning, manual.summary);
-  assert.deepEqual(music.sections.commonScenarios, manual.scenes.map(({ title, text }) => ({ title, meaning: text })));
-  assert.equal(music.sections.faq[0]?.answer, manual.reflection);
+  const revised = ["friendly-elephant", "hurricane", "mud", "music", "sinking-in-mud", "someone-dying", "walking-in-mud"];
+  for (const slug of revised) {
+    const mobile = catalog.entries.find(e => e.slug === slug);
+    const web = webEntries.find(e => e.slug === slug);
+    assert.ok(mobile && web, slug);
+    assert.equal(mobile.title, web.title, slug);
+    assert.equal(mobile.shortMeaning, web.shortMeaning, slug);
+    assert.deepEqual(mobile.sections, web.sections, slug);
+    assert.ok(mobile.sections.commonScenarios.length >= 4, slug);
+    assert.ok(mobile.sections.faq.length >= 3, slug);
+  }
 });
 
 test("the shared mobile catalogs include the full text of all 40 new translations", () => {

@@ -206,7 +206,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "There is a particular discipline in keeping still while a [child](/dreams/child) sleeps on you. The phone may be within reach, the dishes piled high, and for a little while your attention stays with the rise and fall of a small back. Where else would you welcome a stretch of time in which giving your full attention to one person felt like enough?"
       ],
       "islamic": [
-        "A Muslim reader might think of the trust involved when someone places a baby in your arms. Who gave you that responsibility, and did they also show you how to hold the little one comfortably? If you have been trying to meet a family obligation alone, the offer of help in the dream may be worth discussing with a relative who knows the household well."
+        "For a Muslim reader, the moment somebody places a baby in your arms might bring up the question of trust. Who gave you that responsibility, and did they also show you how to hold the little one comfortably? If you have been trying to meet a family obligation alone, the offer of help in the dream may be worth discussing with a relative who knows the household well."
       ],
       "biblical": [
         "In Exodus 2 the infant Moses survives through the efforts of several people. His sister watches from a distance and speaks up at a crucial moment. A reader drawn to that scene might notice the people at the edges of the dream. Who brought the blanket, opened the [door](/dreams/door) or made breakfast while you were occupied? Their contributions may come into focus only in the retelling."
@@ -573,7 +573,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "For a Muslim reader, a borrowed vehicle might bring the responsibility of returning something entrusted to you into sharp focus. Did you take the trouble to fill the tank even when you were running late? You might remember somebody who once lent you a car without asking for anything in return and consider what made that gesture so valuable at the time."
       ],
       "biblical": [
-        "The traveler in the story of the good Samaritan in Luke 10 makes room for an injured stranger on his own animal. If your dream involved slowing down beside someone on the shoulder, a Christian reflection might begin with the inconvenience of stopping. Who in your life has been willing to rearrange an entire afternoon just to make sure you got home?"
+        "In the parable Jesus tells in Luke 10, the Samaritan gives an injured stranger a place on his own animal. If your dream involved slowing down beside someone on the shoulder, a Christian reflection might begin with the inconvenience of stopping. Who in your life has been willing to rearrange an entire afternoon just to make sure you got home? How did that ride change the rest of your day?"
       ],
       "commonScenarios": [
         {
@@ -1489,7 +1489,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "It is worth remembering who packed the bags as well. Perhaps a small adjustment before leaving home would have made it easier for both of you to move at a comfortable pace through the crowds."
       ],
       "biblical": [
-        "In Luke 10 the Samaritan interrupts his journey to care for a stranger. If you stopped to help someone, imagine what the scene looked like from the floor beside the fallen bag.",
+        "The traveler from Samaria in Luke 10 makes time for an injured man he finds beside the road. If you stopped to help someone, imagine what the scene looked like from the floor beside the fallen bag.",
         "One moment you were a blur among the passing shoes. The next you were a face close enough to recognize. When have you been grateful to a busy person who took the trouble to notice you?"
       ],
       "commonScenarios": [
@@ -1554,7 +1554,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "Perhaps the first thing you missed was a meal at a crowded table. If you were bringing food to someone on the far side of the journey, whom did you hope it would remind them of?"
       ],
       "biblical": [
-        "Psalm 139 imagines traveling to the far side of the sea and still being within God's reach. A Christian far from familiar surroundings might find comfort in that image.",
+        "In Psalm 139 even a journey across the sea leaves the traveler close enough for God's hand to offer guidance. A Christian far from familiar surroundings might find comfort in that image.",
         "The psalm also speaks of being known in ordinary movements like sitting down and getting up. A long flight can hold both scales of experience together as you cross enormous distances while barely moving from your seat."
       ],
       "commonScenarios": [
@@ -2846,7 +2846,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         "For a Muslim reader, remembering a former relationship may raise a question about the privacy of experiences two people once shared. If you want advice about the feelings that returned overnight, consider how much of the other person's story you need to tell. You may be able to speak quite openly about your own longing while keeping an old confidence intact."
       ],
       "biblical": [
-        "The different seasons described in Ecclesiastes 3 include a time to embrace and a time to refrain from embracing. A Christian who dreamed of [kissing an ex](/dreams/kissing-an-ex) might find that distinction helpful. What made closeness possible in the season you remember? Which circumstances have changed enough that the same gesture would mean something quite different if you met today? Remember what each of you has promised since then."
+        "The poem in Ecclesiastes 3 considers both the moment for an embrace and the occasion for holding back. A Christian who dreamed of [kissing an ex](/dreams/kissing-an-ex) might find that distinction helpful. What made closeness possible in the season you remember? Which circumstances have changed enough that the same gesture would mean something quite different if you met today? Remember what each of you has promised since then."
       ],
       "commonScenarios": [
         {
@@ -2997,9 +2997,9 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "A flame that warms a room can cross a boundary in seconds. Notice where it went and who noticed the change first.",
     "seoTitle": "Fire Dream Meaning: Warmth, Destruction and What Survives",
     "seoDescription": "A small flame warms a room or a fire spreads beyond its edges. Compare the first spark, what you want to save and how the scene ends.",
-    "shortMeaning": "Transformation, Passion, Anger, Destruction, Purification, And Energy That Can Either Warm Or Consume.",
     "updatedAt": "2026-12-18"
   },
   "flying": {
@@ -3055,9 +3055,9 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Flying may give you the freedom to choose your own route. Where did you want to land once you learned to steer?",
     "seoTitle": "Flying Dream Meaning: Taking Off, Steering and Coming Down",
     "seoDescription": "You rise easily or struggle to stay above the rooftops. Compare the pleasures of freedom, the effort of steering and the place you choose to land.",
-    "shortMeaning": "Freedom, Ambition, Perspective, Escape, Confidence, And The Desire To Move Beyond Limits.",
     "updatedAt": "2026-12-18"
   },
   "flying-cow": {
@@ -3113,9 +3113,9 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "A flying cow may delight everyone except the person trying to bring it home. Which side of the adventure were you on?",
     "seoTitle": "Flying Cow Dream Meaning: An Ordinary Animal Takes to the Sky",
     "seoDescription": "A cow floats over a familiar field and everybody looks up. Explore the humor, relief and surprise of seeing a dependable presence become weightless.",
-    "shortMeaning": "The Impossible Taking Off: Provision Loosed From The Ground, A Sacred Duty Coming Untethered, Or A Hope That Refuses To Stay Realistic.",
     "updatedAt": "2026-12-18"
   },
   "garden": {
@@ -3171,9 +3171,1343 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "A garden can hold the work of several generations. How much of what you inherited would you like to keep growing?",
     "seoTitle": "Garden Dream Meaning: What Is Growing and Who Tends It?",
     "seoDescription": "A garden blooms, runs wild or reveals a path you never noticed. Explore the seasons of care and the small signs that your work is taking root.",
-    "shortMeaning": "Cultivated Growth, Patient Care And Its Visible Results, A Private Inner Space, And What Flourishes Or Withers Under Your Attention.",
+    "updatedAt": "2026-12-18"
+  },
+  "ghost-and-demon": {
+    "sections": {
+      "introduction": [
+        "You recognize your grandfather's cough before you see him. He is sitting in his usual chair beside the radio, turning the dial with two fingers. In the dream you know he is a [ghost](/dreams/ghost), and for a few minutes you are delighted to have him back. Then a voice from the hall says there is a [demon](/dreams/demon) in the room. You look at the chair again. Nothing about your grandfather has changed, but now you are afraid to go near him."
+      ],
+      "general": [
+        "A ghost and a demon in the same dream can raise a question about who gets to name what frightens you. Were there two separate figures, or did a warning change the way you saw somebody familiar? Try remembering the last thing you noticed before you heard the warning. A small gesture like turning a radio dial might have given you a welcome sense of recognition after a [death](/dreams/death). If a second figure interrupted the visit, your strongest feeling may have been anger at losing a few precious moments of company. There is room to remember the pleasure of the visit alongside the fear."
+      ],
+      "psychological": [
+        "A confident voice can alter the atmosphere of a room even when the person speaking stays out of sight. You may remember being told as a child that a place you enjoyed was dangerous or that a story you loved had a frightening ending. Think about whether the voice in the hallway sounded like somebody whose opinion you once accepted without question. A recent horror film can also provide a ready sequence of sounds and images for a dream about a familiar room."
+      ],
+      "spiritual": [
+        "You may find it helpful to remember the person in the chair as you knew them in daylight. Which radio program did they like? What did they do when a favorite song came on? Giving those ordinary memories some space can help you decide what you wish to carry from the experience without having to settle a question about the unseen."
+      ],
+      "islamic": [
+        "A Muslim reader can seek refuge in Allah after a disturbing dream without deciding that a jinn appeared in the room or that a deceased relative is in distress. If remembering your grandfather moved you to pray for him, you can do so for the affection you still feel. The frightening voice has no authority to tell you what became of him."
+      ],
+      "biblical": [
+        "In Luke 24 the disciples are frightened because they think they are seeing a spirit. The conversation that follows gives them time to look and listen. A Christian reader might find comfort in that pause before reaching a conclusion. Who in your own community would be able to hear the whole story without immediately adding a frightening interpretation of their own?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "A ghost warns you about a demon",
+          "meaning": "The warning may sound like the practical advice a relative once gave you before you went somewhere unfamiliar."
+        },
+        {
+          "title": "The two figures exchange faces",
+          "meaning": "A shifting appearance can capture uncertainty about whether to trust a first impression or a later description."
+        },
+        {
+          "title": "You turn on the radio",
+          "meaning": "Filling a frightening silence with a familiar sound may be a way of making a room feel like yours again."
+        },
+        {
+          "title": "A friend enters and sees nothing",
+          "meaning": "The disappointment of having no witness can feel especially sharp when you were hoping somebody would take your fear seriously."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does this prove my home is haunted?",
+          "answer": "A dream cannot establish the presence of a supernatural being. A familiar room can supply a convincing setting precisely because you know its details so well."
+        },
+        {
+          "question": "Why did I feel affection for a frightening figure?",
+          "answer": "You may have recognized a gesture or expression belonging to someone you loved. That moment of familiarity can survive a sudden change in the rest of the scene."
+        },
+        {
+          "question": "Must I repeat what the voice said?",
+          "answer": "You can ask a trusted person for support without repeating words that upset you. Describing how the encounter felt may be enough to explain why you want company."
+        }
+      ]
+    },
+    "shortMeaning": "Did a second figure enter the room or did a warning change how you saw a familiar face? Recall the instant a welcome visit became frightening.",
+    "seoTitle": "Ghost and Demon Dream Meaning: Fear, Guilt & Protection",
+    "seoDescription": "Dreaming of ghosts and demons together: unresolved memory meeting intense fear. What it means, sleep paralysis links, and Islamic and Christian protection.",
+    "updatedAt": "2026-12-18"
+  },
+  "golden-swan": {
+    "sections": {
+      "introduction": [
+        "The first photograph comes out white. You wipe the lens on your sleeve and try again. Out on the [river](/dreams/river) a golden [swan](/dreams/swan) turns its head to settle a feather against its back. You can see every fine line in the shining plumage, yet the little screen shows an ordinary white bird. Someone behind you asks what you are trying to photograph. You hand them the camera and point across the water, hoping the swan will stay in the sunlight long enough for another person to see it."
+      ],
+      "general": [
+        "A golden swan can bring together two quite different pleasures, seeing something rare and being able to show somebody else that you saw it. Which mattered more once the camera failed? Perhaps you were perfectly happy to put the phone away and watch the bird drift under a bridge. Perhaps the disappointment stayed with you because a particular friend would have loved the picture. Think about the last time somebody asked what was so special about an experience you treasured. How much of its value could you put into words, and how much depended on being there at exactly the right hour?"
+      ],
+      "psychological": [
+        "A photograph gives you a chance to check your memory against a second version of the scene. In the dream the two versions disagree. When that happens in a conversation with a friend, you might begin to wonder how much you added to the occasion in the retelling. Remember whether the failure of the camera changed what you saw with your own eyes. The answer may tell you something about how readily you allow another account to displace your first impression."
+      ],
+      "spiritual": [
+        "Consider the difference between a swan made of [gold](/dreams/gold) and a living bird caught in a few minutes of evening light. One could sit on a shelf for generations. The other might disappear while you were still pointing it out. What kind of beauty do you find easiest to appreciate without trying to keep a piece of it for yourself?"
+      ],
+      "islamic": [
+        "A Muslim standing beside the river in this dream might feel moved to give thanks for a moment of unexpected beauty. The appearance of gold need carry no promise of money or good fortune. If sharing the sight was especially important, remember who taught you to notice the birds in your neighborhood. A walk together might offer another opportunity to look closely."
+      ],
+      "biblical": [
+        "A Christian reader may remember the lilies in Matthew 6 and the comparison Jesus makes with the splendor of Solomon. The passage invites attention to beauty that does not have to be manufactured. If the swan lost its golden color in the shade, what did you still enjoy about the way it moved? The ordinary white bird might deserve a second glance."
+      ],
+      "commonScenarios": [
+        {
+          "title": "The swan leaves a gold feather",
+          "meaning": "A small souvenir may express the wish for something tangible to show a person who missed the encounter."
+        },
+        {
+          "title": "Two swans swim together",
+          "meaning": "Notice whether one seemed less valuable beside its brilliant companion. You may be thinking about how easily comparison changes what you admire."
+        },
+        {
+          "title": "The swan turns into a statue",
+          "meaning": "The loss of movement can reveal what you would miss if a living experience became a perfect display."
+        },
+        {
+          "title": "You follow it along the bank",
+          "meaning": "An unexpected detour may have given you the pleasure of exploring a familiar place at a much slower pace."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does a golden swan predict wealth?",
+          "answer": "Its appearance cannot forecast your finances. Consider what made the encounter valuable to you before anybody mentioned what the bird might be worth."
+        },
+        {
+          "question": "Why was I sad when it flew away?",
+          "answer": "A brief encounter can be hard to leave even when nothing went wrong. You may also have been hoping to share the sight with someone still on their way."
+        },
+        {
+          "question": "What if I was the swan?",
+          "answer": "Remember whether you enjoyed the attention of the people on the bank. Being admired can feel different when everybody expects you to stay perfectly still for a picture."
+        }
+      ]
+    },
+    "shortMeaning": "A swan glowing in evening light may capture the pleasure of seeing something rare and the frustration of being unable to share it.",
+    "seoTitle": "Golden Swan Dream Meaning: A Rare Glimpse on the Water",
+    "seoDescription": "A golden swan glides past or lets you approach. Consider the moment admiration turns into a wish to follow, protect or possess something rare.",
+    "updatedAt": "2026-12-18"
+  },
+  "house": {
+    "sections": {
+      "introduction": [
+        "The key still sticks halfway around, so you lift the handle the way your [mother](/dreams/mother) taught you. The door opens into the hallway of the house where you grew up. There is the dent in the plaster from moving the piano. There is your coat on the second hook. Beyond the [kitchen](/dreams/kitchen), where the back steps ought to be, a long corridor leads to a room with tall windows and a desk already set up for the work you do today."
+      ],
+      "general": [
+        "A house in a dream can put different periods of your life within walking distance of one another. You may have an adult office next to a childhood bedroom or find the first apartment you rented tucked into the attic of a much larger building. Take a slow walk through the rooms in the order you discovered them. Where did you expect to find somebody waiting? Which spaces could you enter without asking permission? The arrangement may show you how much of an old household routine you still follow even though the people who made the rules moved out years ago."
+      ],
+      "psychological": [
+        "A room can carry a very precise set of expectations. You might lower your voice as soon as you pass a study or stand up automatically when a guest comes into the dining room. If the new room in your dream had no history attached to it, the freedom to decide what happens there could be surprisingly moving. Picture the first object you would bring in from another part of the house. What do you want to keep from the place you knew?"
+      ],
+      "spiritual": [
+        "The idea of making room for someone becomes wonderfully concrete when you have to move a desk or find a second pillow. If a visitor arrived in your dream, notice which space you were happy to offer and which you wanted to keep private. Generosity may feel easier when you know there is still a quiet corner you can return to afterward."
+      ],
+      "islamic": [
+        "A Muslim reader might remember the guidance about asking permission and greeting the people of a home in Surah An-Nur, verse 27. Returning to a house that once belonged to your family can make the question of permission especially interesting. Did you use your old key or knock at the [door](/dreams/door)? What would a welcome from the present occupants have meant to you?"
+      ],
+      "biblical": [
+        "In John 14 Jesus speaks of the many dwelling places in his Father's house. For a Christian who dreamed of finding a room prepared for them, the thought that someone expected their arrival may be particularly comforting. What made the room feel ready for you personally? A familiar book on a desk could convey as much warmth as an elaborate reception."
+      ],
+      "commonScenarios": [
+        {
+          "title": "The roof leaks over one bed",
+          "meaning": "The way you decide who gets the dry spot may recall an arrangement in which one person's comfort regularly comes first."
+        },
+        {
+          "title": "You cannot find the front entrance",
+          "meaning": "Approaching a familiar place as a stranger can capture how much a relationship with a former household has changed."
+        },
+        {
+          "title": "The rooms are full of boxes",
+          "meaning": "An unfinished move may leave you wondering which parts of your old life you actually want to unpack."
+        },
+        {
+          "title": "You show someone around",
+          "meaning": "Notice the room you saved for last. It might contain the story you most wanted your visitor to understand."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does every room represent part of me?",
+          "answer": "You can explore that possibility, but a room may also recall a real task or a particular person. Begin with what you usually did there."
+        },
+        {
+          "question": "Why do I keep returning to a house I disliked?",
+          "answer": "A building you knew well supplies a detailed setting even for an unwelcome memory. Notice whether you have more choice about leaving in the latest version."
+        },
+        {
+          "question": "What if the house looks tiny now?",
+          "answer": "You may be seeing it from the height of the adult you are today. Remember which places once seemed enormous when you had to reach up for a handle."
+        }
+      ]
+    },
+    "shortMeaning": "A house can put different years of your life in adjoining rooms. Notice where you feel welcome and where you still knock before entering.",
+    "seoTitle": "House Dream Meaning: Familiar Rooms and Unexpected Spaces",
+    "seoDescription": "A childhood hallway opens into an unfamiliar wing. Explore how the rooms you enter, avoid or share can change what home means in the dream.",
+    "updatedAt": "2026-12-18"
+  },
+  "lion-and-snake": {
+    "sections": {
+      "introduction": [
+        "A [lion](/dreams/lion) has stretched out in the strip of shade beside a dry stream. You have been watching its enormous paws long enough to notice a thorn caught in the fur. Then the lion raises its head and looks directly at your feet. A [snake](/dreams/snake) is crossing the dust between your sandals. You hold perfectly still. For the first time it occurs to you that the animal you have spent the entire morning watching might have a better view of your surroundings than you do."
+      ],
+      "general": [
+        "Two animals can divide your attention in very different ways. A lion is hard to overlook even when it sleeps. A snake might be close enough to touch before a movement gives it away. Think of a situation where one very public concern has occupied most of the conversation while a quieter matter has come increasingly close to home. Which one would you like somebody else to keep an eye on for a while? If the animals seemed comfortable together, the tension may have belonged entirely to you as you tried to decide where it was safe to put your feet."
+      ],
+      "psychological": [
+        "Following the lion's gaze gives you a brief experience of seeing yourself from outside. A person you had been watching nervously may have been concerned about something quite unrelated to your performance. Perhaps a supervisor glanced up during a difficult presentation and you immediately assumed you had made a mistake. When did you learn what they were actually looking at? The dream can be an invitation to revisit the gap between a look you noticed and the meaning you supplied for it."
+      ],
+      "spiritual": [
+        "Strength can be very quiet under a [tree](/dreams/tree) at midday. If the lion merely lifted its head and let the snake pass, consider what you expected a powerful animal to do. Did you feel safer because it refrained from charging? There may be an occasion when somebody's decision to wait gave you the time you needed to find your own footing."
+      ],
+      "islamic": [
+        "A Muslim reader might reflect on the care needed before drawing conclusions about another person's character. An animal that frightened you may have alerted you to something useful, and the snake may have crossed your path without causing harm. Neither image identifies a hidden enemy. What could you ask directly about a concern that has so far rested on a glance or a rumor?"
+      ],
+      "biblical": [
+        "Psalm 91 brings a lion and a serpent together in a passage about protection. A Christian who remembers those lines may also notice a difference in the dream. Here the animals have paths of their own and there may be room for everybody to move aside. What kind of protection were you hoping for when you first saw the lion look up?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "The snake shelters beneath the lion",
+          "meaning": "An unlikely arrangement can bring to mind the advantage of staying close to someone whose presence discourages interruptions."
+        },
+        {
+          "title": "The lion backs away",
+          "meaning": "Seeing a powerful creature yield ground may challenge an expectation that the strongest party must always press ahead."
+        },
+        {
+          "title": "You warn the lion",
+          "meaning": "The impulse to call out can be surprising when the animal you are trying to protect frightened you moments earlier."
+        },
+        {
+          "title": "Both animals drink together",
+          "meaning": "A shared need for water might remind you of a practical matter on which two very different people can agree."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does one animal have to represent me?",
+          "answer": "You might identify most closely with the observer trying to understand what is happening. Your position beside the animals is already a role worth exploring."
+        },
+        {
+          "question": "Why did I notice the snake so late?",
+          "answer": "Consider what held your attention first. An impressive sight can make it difficult to register a small movement just outside your field of view."
+        },
+        {
+          "question": "What if the lion killed the snake?",
+          "answer": "Remember which feeling followed the encounter. Relief at having a clear path and sadness at seeing a creature die can occur in the same moment."
+        }
+      ]
+    },
+    "shortMeaning": "A lion can hold your attention so completely that you barely notice a snake nearby. What drew your gaze to the smaller movement?",
+    "seoTitle": "Lion and Snake Dream Meaning: Courage vs Hidden Danger",
+    "seoDescription": "Dreaming of a lion and a snake: open courage against hidden deceit. What a lion killing a snake or a snake biting a lion means, including Psalm 91:13.",
+    "updatedAt": "2026-12-18"
+  },
+  "lion-and-tiger": {
+    "sections": {
+      "introduction": [
+        "The keeper gives you two bowls and points to a pair of gates. One has a painted mane and the other has black stripes. It seems easy enough until both gates swing open and the [lion](/dreams/lion) walks straight past its bowl to lie down beside the [tiger](/dreams/tiger). The crowd behind you starts chanting as if a match were about to begin. The animals look up together, apparently more interested in the noise of the people than in anything the other cat might do."
+      ],
+      "general": [
+        "The question of which animal would win can be so absorbing that it takes a moment to notice who actually wants a contest. Perhaps the dream put you among spectators who had already picked a favorite. Perhaps you were responsible for feeding two animals that seemed quite content to share a patch of ground. Remember the last time you found yourself compared with a colleague whose work you admired. Who drew up the comparison, and what did it do to your ability to work together? The loudest disagreement in the dream might be between the crowd and the person holding the bowls."
+      ],
+      "psychological": [
+        "It can feel reassuring to sort two powerful figures into neat categories. You might give the lion the role of a public leader and imagine the tiger as a solitary hunter. Then the tiger approaches the audience and the lion disappears behind a [tree](/dreams/tree). Think of the details that upset your first impression. A relative who usually fills a room with conversation may have fallen quiet recently. Somebody you relied on to stay in the background may have asked to take charge."
+      ],
+      "spiritual": [
+        "There is a modest kind of authority in knowing what time two hungry animals need to eat. It offers very little excitement to a crowd hoping for a spectacle. Consider the people who keep a group going while others debate who deserves the credit. Which part of their work have you had occasion to appreciate from close range lately? Who makes sure the work continues when they rest?"
+      ],
+      "islamic": [
+        "For a Muslim reader asked to distribute food between two imposing animals, fairness may be the question that lingers. Did you give more to the louder one or check what each animal needed? A similar choice can arise when two people ask you for time on the same busy day. Think about whose request you might miss because they ask more quietly."
+      ],
+      "biblical": [
+        "A lion can remind Christian readers of very different passages, from the lion of Judah in Revelation to the image of a prowling lion in First Peter. That variety gives good reason to pause before choosing sides in a dream. What did each animal actually do when the gates opened? Consider how your expectations influenced the credit you gave either creature."
+      ],
+      "commonScenarios": [
+        {
+          "title": "They fight over shade",
+          "meaning": "Competition for a single comfortable spot may have more to do with limited resources than with any lasting dislike between the rivals."
+        },
+        {
+          "title": "You stand between them",
+          "meaning": "Being expected to mediate a dispute between confident people can leave you keenly aware of how little room you have to maneuver."
+        },
+        {
+          "title": "The tiger follows the lion",
+          "meaning": "An unexpected partnership may suggest an opportunity to learn from somebody you once saw primarily as competition."
+        },
+        {
+          "title": "Both cats leave the enclosure",
+          "meaning": "Notice whether you wanted to follow them or explain their departure to the audience. Your answer may reveal whose approval mattered most."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is the lion always the stronger one?",
+          "answer": "The dream can give either animal an advantage. Remember who chose where to rest and who had to adjust their movements around the other."
+        },
+        {
+          "question": "Why did I want them to fight?",
+          "answer": "You may have wanted a clear answer after a long period of uncertainty. Imagine what decision you could have made once a winner was declared."
+        },
+        {
+          "question": "What if I was afraid for both animals?",
+          "answer": "You may have felt responsible for preventing an encounter neither of them chose. Was there anyone willing to help you close the gates?"
+        }
+      ]
+    },
+    "shortMeaning": "A lion and tiger sharing a patch of shade can surprise a crowd expecting a contest. Who wanted to see them compete?",
+    "seoTitle": "Lion and Tiger Dream Meaning: Power, Rivalry & Courage",
+    "seoDescription": "Dreaming of a lion and a tiger together: open authority beside hidden intensity. What fighting, calm, or chasing big cats reveal about power in your life.",
+    "updatedAt": "2026-12-18"
+  },
+  "money": {
+    "sections": {
+      "introduction": [
+        "There is a folded banknote inside the cover of a library book. You smooth it against the table and recognize the amount immediately. It is exactly what you need to get home after leaving your wallet on the [train](/dreams/train). On the back somebody has written a shopping list in pencil. Milk, onions, two birthday candles. You look up at the desk where the librarian is stacking returns. A minute ago you were already counting the stops to your station. Now you are wondering whose birthday it is."
+      ],
+      "general": [
+        "Money in a dream can move very quickly between being a number and being a story about what somebody needs. Perhaps you remember the amount down to the last coin because it settled a particular bill. Perhaps you had a whole drawer full of notes in a currency nobody would accept. Try naming the first thing you wanted the money to make possible. Getting home, leaving a job and treating a friend to lunch are different kinds of freedom. If the money belonged to somebody else, what changed when you began to imagine what they might have set it aside for?"
+      ],
+      "psychological": [
+        "The arithmetic of a dream can be wonderfully convenient. You find exactly enough for the fare or discover you are one coin short no matter how many times you count. That narrow margin can capture a feeling of always being on the verge of having enough room to relax. Think about the person standing behind you while you counted. Would the shortfall have bothered you as much without an audience? Sometimes the hardest part is asking someone to wait while you check your pockets again."
+      ],
+      "spiritual": [
+        "Giving money can be a way of saying that you trust somebody to know what they need. It can also come with a long list of instructions. Remember whether the gift in your dream was handed over freely or accompanied by an expectation about how it would be used. Which arrangement would have felt most generous if you were receiving it?"
+      ],
+      "islamic": [
+        "A Muslim reader who dreams of finding money may think about the trust involved in looking after property that belongs to someone else. The handwritten list gives the unknown owner a place in the scene. How did knowing a little about their household affect your choice? If you have a real question about returning lost property, seek guidance appropriate to the actual circumstances."
+      ],
+      "biblical": [
+        "In Luke 15 a woman searches her [house](/dreams/house) for one missing coin and invites her friends and neighbors to celebrate when she finds it. A Christian reader might be interested in the distance between the face value of a coin and the relief it can bring. Who would understand why such a small amount mattered so much to you that day?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "You pay twice",
+          "meaning": "Having to produce a receipt can recall the frustration of defending a contribution you thought everybody had already recognized."
+        },
+        {
+          "title": "You inherit a box of coins",
+          "meaning": "The pleasure of sorting them may be tied to memories of the person who collected them and the places they visited."
+        },
+        {
+          "title": "You lend money to a friend",
+          "meaning": "Notice whether you set a date for repayment. An unspoken expectation can change how comfortable the next meeting feels."
+        },
+        {
+          "title": "Paper notes turn into gold",
+          "meaning": "The weight of [gold](/dreams/gold) may surprise you if you expected greater wealth to make the journey easier."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does finding money predict a windfall?",
+          "answer": "A dream cannot tell you what will happen to your finances. The purchase you imagined making may tell you something about what you have been missing."
+        },
+        {
+          "question": "Why did I hide the money?",
+          "answer": "Perhaps you wanted the pleasure of deciding what to do with it before anybody asked for a share. Whose request did you expect first?"
+        },
+        {
+          "question": "What if I gave everything away?",
+          "answer": "Recall what you had left afterward. Relief at having enough to help someone and concern about meeting your own needs deserve equal attention."
+        }
+      ]
+    },
+    "shortMeaning": "A banknote may mean a fare home to one person and a week of groceries to another. What did you hope the money would make possible?",
+    "seoTitle": "Money Dream Meaning: Finding, Losing or Giving It Away",
+    "seoDescription": "You find cash in a pocket, lose your wallet or pay someone else's bill. Explore the choices that became possible or disappeared with the money.",
+    "updatedAt": "2026-12-18"
+  },
+  "music": {
+    "sections": {
+      "introduction": [
+        "The radio has been unplugged for years. Still, as you pass the spare room, you hear the opening bars of a song your [mother](/dreams/mother) used to play on Sunday mornings. You know exactly when the drums will come in. You even lift a wooden spoon to mark the beat against the doorframe. The drums never arrive. Instead a voice you have never heard before begins to sing your name to the tune, and you find yourself answering in the same key."
+      ],
+      "general": [
+        "Music in a dream can return you to a particular place before you have recognized a single word. A scratch in a recording may put you back in the [kitchen](/dreams/kitchen) where you heard it a hundred times. A new voice singing the old melody may make you curious about who else knows the song. Begin with the first change you heard. Was somebody playing too fast for you to join in, or did a familiar tune suddenly slow enough for you to understand the words? Think of a recent conversation where timing made a similar difference to what you could hear."
+      ],
+      "psychological": [
+        "Listening to a song you know well involves a constant little pleasure of anticipation. A missed beat stands out because you were already moving toward it. If you woke frustrated by a piece that stopped before the final note, consider what you had been waiting to hear during the day. Perhaps you expected a familiar response from somebody who surprised you with a different answer. The dream may also have picked up a simple sound like [rain](/dreams/rain) ticking steadily against the windowsill."
+      ],
+      "spiritual": [
+        "There is a particular intimacy in keeping time with other people. You can share the length of a breath with somebody whose name you never learn. If you dreamed of singing in a crowd, remember the moment your voice became part of the larger sound. Did you enjoy losing track of which notes were yours or did you want a chance to be heard alone?"
+      ],
+      "islamic": [
+        "Muslim readers bring different family experiences and convictions to music. It may be useful to recall exactly what you heard, especially if a familiar melody reminded you of a voice reciting words you hold sacred. A dream creates no ruling about what you should listen to. Consider what the memory of that voice brought back about the person who first taught you to listen."
+      ],
+      "biblical": [
+        "Psalm 137 remembers people asked to sing the songs of home in a foreign land. A Christian reader who dreamed of being unable to perform a familiar piece may recognize the difference between choosing to sing and being asked to entertain somebody else. Who wanted to hear the music in your dream, and what did the song mean to them? Would you have chosen a different audience for that particular piece?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "You hear an orchestra tuning up",
+          "meaning": "The scattered sounds before a performance may express the excitement of a group almost ready to begin working together."
+        },
+        {
+          "title": "You forget a verse",
+          "meaning": "The way the audience responds might matter more than the missing words. Did somebody sing the first line to help you back in?"
+        },
+        {
+          "title": "A stranger hums your tune",
+          "meaning": "The pleasure of recognition can recall finding an unexpected shared interest with somebody from a very different background."
+        },
+        {
+          "title": "You turn down the volume",
+          "meaning": "A favorite song can become an interruption when you are trying to hear what a quiet companion has to say."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can I dream of music I have never heard?",
+          "answer": "A melody can feel entirely new in sleep. If you want to keep it, humming the part you remember into a recorder may be easier than trying to describe it."
+        },
+        {
+          "question": "Why was a happy song so sad?",
+          "answer": "The occasion you associate with it may be out of reach now. Remember who was present the last time you enjoyed the song together."
+        },
+        {
+          "question": "What if the words made no sense?",
+          "answer": "Try describing the sound of the voice without the lyrics. A whisper and a shout can give the same melody very different emotional weight."
+        }
+      ]
+    },
+    "shortMeaning": "A familiar tune can bring back an entire room. What happened when the voice or the rhythm changed?",
+    "seoTitle": "Music in Dreams: A Song You Know or a Tune You Can't Place",
+    "seoDescription": "A song starts in an empty room or the whole crowd sings along. Explore how rhythm, familiar lyrics and the person listening with you shape the dream.",
+    "updatedAt": "2026-12-18"
+  },
+  "plane-crash": {
+    "sections": {
+      "introduction": [
+        "A [plane](/dreams/plane) passes so low over the supermarket that you can read the letters on its side. You turn to point it out to the person beside you. By the time you look back, the aircraft has dipped behind a row of apartment buildings. There is a dull sound, and everybody in the parking lot stops moving. You reach for your [phone](/dreams/phone) to call a friend who left for the airport this morning. Suddenly you cannot remember which direction she was going."
+      ],
+      "general": [
+        "A plane crash in a dream can be an event you witness from a distance or a terrifying interruption of a journey you are making yourself. The difference matters. From the ground you may spend the rest of the dream trying to establish who was on board and whether anybody has reliable news. Inside the cabin you may remember the person who reached across the aisle for your hand. Try to distinguish what you saw from what you feared when the aircraft disappeared. The period of not knowing can account for a great deal of the distress you felt on waking."
+      ],
+      "psychological": [
+        "Once somebody you love leaves for the [airport](/dreams/airport), you may have hours to wait before the next ordinary message. A vivid dream can fill that interval with the most frightening explanation for a silence that was entirely expected. Consider what you knew about the journey before going to sleep. If you recently watched news coverage of an accident, you may also recognize specific images from the report. There is no reason to treat their appearance in a dream as information about a particular flight."
+      ],
+      "spiritual": [
+        "After a shock, people who have never met may turn toward each other almost immediately. One person asks what happened and another offers a place to sit. If a stranger stayed beside you in the dream, remember the words or gestures that helped while nobody had answers. You may recognize a kind of presence you would like to offer on another difficult day."
+      ],
+      "islamic": [
+        "A Muslim worried about a traveler might make a prayer for their safety and wait for news through the usual channels. A dream offers no basis for telling another family that somebody has been harmed. If you were about to pass along a frightening message, remember the moment you paused to check the destination. That care with uncertain information can be valuable in waking life too."
+      ],
+      "biblical": [
+        "The account of a shipwreck in Acts 27 includes a meal shared after a long interval of fear and uncertainty. A Christian reader might notice the attention given to ordinary needs before the journey reaches its conclusion. What did somebody do for you while you waited for news? Perhaps a glass of water was the first thing that made you aware of how long you had been standing."
+      ],
+      "commonScenarios": [
+        {
+          "title": "You hear the crash without seeing it",
+          "meaning": "Trying to locate a distant sound may express the frustration of having to interpret fragments of information on your own."
+        },
+        {
+          "title": "You survive and look for your seatmate",
+          "meaning": "Concern for a recent acquaintance can show how quickly a shared experience made somebody important to you."
+        },
+        {
+          "title": "A model plane breaks apart",
+          "meaning": "The loss may be tied to the work of building something delicate and the disappointment of seeing its first test go badly."
+        },
+        {
+          "title": "You watch the aircraft land safely after a steep dive",
+          "meaning": "The sudden release of tension may be the part you remember most clearly after a period of expecting bad news."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does this dream mean I should cancel a flight?",
+          "answer": "A dream cannot assess the safety of a journey. Use current travel information and your actual circumstances when deciding what to do."
+        },
+        {
+          "question": "Why did I recognize the airline?",
+          "answer": "A familiar logo may come from a recent booking, advertisement or trip. Recognition can make a dream exceptionally convincing without making it predictive."
+        },
+        {
+          "question": "What if the same image keeps coming back?",
+          "answer": "Notice when it returns and what you saw or heard earlier that day. If the experience is distressing, you can share it with someone you trust without trying to interpret it alone."
+        }
+      ]
+    },
+    "shortMeaning": "Watching a plane disappear from the ground may bring up the strain of waiting for news. A dream cannot predict an accident.",
+    "seoTitle": "Plane Crash Dream Meaning: Watching From Below or Being Aboard",
+    "seoDescription": "An aircraft disappears from view or a flight ends abruptly. Explore the difference between fearing for someone far away and being a passenger yourself.",
+    "updatedAt": "2026-12-18"
+  },
+  "pregnancy": {
+    "sections": {
+      "introduction": [
+        "You are sitting on the bathroom floor with a calendar spread across your knees. In the dream you have just learned that you are pregnant, and the first thing you do is count forward to your [sister](/dreams/sister)'s [wedding](/dreams/wedding). You picture the dress already hanging in the wardrobe. Then you imagine telling her why it might need altering. You start to laugh and find yourself crying before you have even reached for the phone. Both reactions feel completely sincere to you."
+      ],
+      "general": [
+        "A pregnancy dream can change the way every future date looks in a matter of seconds. There may be delight in imagining a [baby](/dreams/baby) at a family gathering and real sadness about a trip you expected to make alone. Let each response have its own place in your account. If pregnancy is a possibility you have been thinking about, the ordinary business of waiting for information may be central. If it feels remote from your life, consider what else you have been carrying privately that could change the plans of people close to you once you decide to announce it."
+      ],
+      "psychological": [
+        "Notice who found out first. The wish to tell somebody immediately can coexist with a strong desire to keep the news entirely your own for another hour. You may know exactly which questions a relative will ask and feel tired before the conversation even begins. Think of an occasion when somebody allowed you to share news at your own pace. What did they do that made it easier to hear your own reaction among all the opinions you expected to receive?"
+      ],
+      "spiritual": [
+        "Waiting can make even a distant event feel present in the smallest decisions. You look at a chair and imagine who might sit there next year. That capacity to make room in your imagination can be tender and painful, especially after a loss. You are free to keep the experience private if explaining it would take more from you than you want to give."
+      ],
+      "islamic": [
+        "A Muslim reader may remember a personal prayer for a child or a conversation about the responsibilities of raising a family. A dream of pregnancy cannot confirm that a prayer will be answered in a particular way or on a particular date. If a friend came to sit beside you while you counted the months, consider what made their company especially welcome."
+      ],
+      "biblical": [
+        "In Luke 1 Mary visits Elizabeth and the two women greet each other during their pregnancies. A Christian reader might be drawn to the experience of sharing extraordinary news with somebody able to receive it warmly. If you were searching for a particular person in the dream, what did you hope they would say before asking you any questions about the future?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Somebody announces your pregnancy for you",
+          "meaning": "Frustration at losing the chance to choose your own words can point to a need for privacy around a personal decision."
+        },
+        {
+          "title": "You discover the pregnancy very late",
+          "meaning": "A sudden shortage of time may recall learning that a change you expected to be distant is already well underway."
+        },
+        {
+          "title": "You feel movement",
+          "meaning": "A small physical sensation can make a possibility feel immediate. Remember whether you wanted another person to share the moment."
+        },
+        {
+          "title": "A friend is pregnant",
+          "meaning": "Your response to their news may include curiosity about how the friendship will change alongside genuine happiness for them."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can a dream tell me I am pregnant?",
+          "answer": "No. You need information from outside the dream to establish pregnancy. The feelings you remember may help you decide whom you want beside you while you wait."
+        },
+        {
+          "question": "Why was I anxious about news I have wanted for years?",
+          "answer": "A deeply wanted change can still bring uncertainty about timing, support and everyday arrangements. Being worried about one of those details leaves room for genuine joy."
+        },
+        {
+          "question": "What if I never wanted to become a parent?",
+          "answer": "The dream does not overrule your preferences. You may be responding to the experience of having your future reorganized without being asked what you wanted."
+        }
+      ]
+    },
+    "shortMeaning": "A pregnancy dream may rearrange your future in an instant. Consider which plans you thought of first and who you wanted to tell.",
+    "seoTitle": "Pregnancy Dream Meaning: Waiting, Wonder and Changing Plans",
+    "seoDescription": "A pregnancy comes as welcome news or a startling change of plans. Explore timing, privacy and what it felt like to tell someone in the dream.",
+    "updatedAt": "2026-12-18"
+  },
+  "sex": {
+    "sections": {
+      "introduction": [
+        "The detail you remember is the lamp. Someone asked whether you wanted it left on, and you were surprised to hear yourself say yes. The rest of the dream comes back in fragments, a familiar laugh, a hand reaching past you for a glass of [water](/dreams/water), a long conversation after sex that seemed perfectly clear until you woke. You spend breakfast trying to remember the person's face. What you know for certain is how easy it felt to answer that first question honestly."
+      ],
+      "general": [
+        "A dream about sex can leave you curious about a particular person or about a quality of the encounter that you have been missing. Perhaps you liked being asked what you wanted. Perhaps you were relieved to have time together without watching the clock. Attraction can be part of the experience too. Try describing the scene without naming the other person, then put their name back in. What changes? An encounter with an [ex](/dreams/ex) might recall a period of easy conversation even if you have no desire to renew the relationship. An unfamiliar partner may have made it easier to speak freely."
+      ],
+      "psychological": [
+        "There can be a considerable distance between an experience in sleep and a choice you would make while awake. This matters especially if the encounter was unwelcome or left you feeling uneasy. You do not have to discover a hidden wish in something you found upsetting. Consider how much choice you felt you had in the scene. Could you change your mind, ask for a pause or leave the room? The answer may help you name what felt comfortable or uncomfortable without making a judgment about your character."
+      ],
+      "spiritual": [
+        "Being seen by another person involves a measure of trust. The question about the lamp may matter because someone paused long enough to hear an answer and then respected it. Think about where you experience that kind of attention outside an intimate relationship. How do you let another person know that they are equally free to give you an unexpected answer?"
+      ],
+      "islamic": [
+        "A Muslim reader may wake concerned about a dream involving someone outside a marriage. An involuntary experience in sleep is different from a deliberate action. You can honor your commitments and protect the privacy of the people involved without treating a dream as an instruction to approach somebody. Questions about religious practice can be taken to a trusted adviser in your own community."
+      ],
+      "biblical": [
+        "The Song of Songs gives both longing and the voice of the beloved considerable space. A Christian reader might notice who had a chance to speak in the dream and whose preferences shaped the encounter. If you remember the conversation afterward more clearly than anything else, what made it possible to say something you usually find difficult to put into words?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "You keep getting interrupted",
+          "meaning": "A search for privacy may express frustration with a schedule in which every quiet moment seems to belong to somebody else."
+        },
+        {
+          "title": "You decide to stop",
+          "meaning": "Relief when your choice is accepted can highlight the importance of being able to change your mind without having to defend it."
+        },
+        {
+          "title": "A friend appears as a partner",
+          "meaning": "Consider whether you recognized a familiar ease of conversation or felt surprised by a new sense of attraction."
+        },
+        {
+          "title": "You worry about being discovered",
+          "meaning": "The fear of [cheating](/dreams/cheating) in a dream may bring up questions about loyalty even when you have made no such choice while awake."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does this dream define my orientation?",
+          "answer": "A single dream cannot determine how you identify. You can be curious about your experience without feeling obliged to adopt a label or explain it to anyone else."
+        },
+        {
+          "question": "Should I tell my partner?",
+          "answer": "That depends on your relationship and what you hope to communicate. You may prefer to talk about a wish for more time together without naming another person."
+        },
+        {
+          "question": "Why did I wake up feeling sad?",
+          "answer": "You may have missed the closeness as soon as the dream ended. If the encounter was distressing, you can seek support without sharing details you would prefer to keep private."
+        }
+      ]
+    },
+    "shortMeaning": "An intimate dream may leave you thinking about how easily you could speak, choose or change your mind with another person.",
+    "seoDescription": "An intimate dream can bring up attraction, trust or an uncomfortable loss of choice. Explore what felt welcome and what you wanted to change.",
+    "seoTitle": "Sex Dream Meaning: Attraction, Trust and Personal Choice",
+    "updatedAt": "2026-12-18"
+  },
+  "sex-with-a-coworker": {
+    "sections": {
+      "introduction": [
+        "The person who usually sends you the weekly figures is making toast in your [kitchen](/dreams/kitchen). In the dream you have just spent the night together. They know which cupboard holds the plates and exactly how dark you like the bread. Then your work [phone](/dreams/phone) rings on the counter. You both reach to silence it with the same impatient gesture. By the time you sit down at your real desk in the morning, you are dreading the perfectly ordinary email you know is about to arrive."
+      ],
+      "general": [
+        "A dream about sex with a coworker can make the first meeting of the day feel awkward because you have experienced a private version of somebody who knows nothing about it. Consider which part of the scene felt most surprising. Perhaps you were attracted to them. Perhaps you were startled to see a person you associate with deadlines moving unhurriedly around your home. Try remembering the last ordinary exchange you had at work. Did they notice an effort nobody else saw or trust you with a difficult task? The pleasure of being understood can make its way into a much more intimate setting in sleep."
+      ],
+      "psychological": [
+        "Work gives you access to a particular side of a person. You know how they handle a difficult client and how they take their coffee, yet you may have no idea what they do on a quiet Sunday. A dream can furnish that missing part of the picture with remarkable confidence. The breakfast you imagined may be much closer to your own idea of a comfortable morning than to anything you know about your colleague. Which habits in the scene were actually yours?"
+      ],
+      "spiritual": [
+        "There is a difference between appreciating a quality in another person and asking them to bring it into your private life. If the ease of that breakfast appealed to you, consider what made it possible. Perhaps both people knew how to divide the work without keeping score. You can look for ways to practice that generosity in relationships you already have."
+      ],
+      "islamic": [
+        "A Muslim reader might find it helpful to keep an involuntary dream separate from the responsibilities of working alongside another person. Their dignity and privacy still matter when you are deciding whether to repeat an amusing or unsettling story to colleagues. If you would like to discuss your reaction with somebody you trust, you can do so without identifying the coworker."
+      ],
+      "biblical": [
+        "A Christian reflecting on the instruction to love a neighbor might begin with the ordinary courtesy owed to the person arriving at work today. They have their own reasons for being there and their own expectations of privacy. What would it mean to give them the same fair hearing in a meeting that you would have offered before the dream?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "You dream about your manager",
+          "meaning": "Notice who had the freedom to say no. Differences in authority can make a dream uncomfortable even when the setting is far from work."
+        },
+        {
+          "title": "A rival becomes affectionate",
+          "meaning": "The pleasure of cooperation might surprise you if most of your contact involves competing for the same assignments."
+        },
+        {
+          "title": "You hide from colleagues",
+          "meaning": "The fear of [cheating](/dreams/cheating) or gossip may center on how quickly a private story could travel through a small team."
+        },
+        {
+          "title": "You return to work together",
+          "meaning": "The abrupt switch back to ordinary tasks can leave you wondering how easily you move between professional and personal roles."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does my coworker feel the same way?",
+          "answer": "The dream gives you no information about their interest or consent. Continue to interpret their professional behavior in the context in which it actually occurs."
+        },
+        {
+          "question": "Should I tell them about the dream?",
+          "answer": "An intimate disclosure can put somebody in an uncomfortable position at work. You can process your own surprise privately and keep your conversations with them professional."
+        },
+        {
+          "question": "How can I stop feeling awkward around them?",
+          "answer": "Start with the ordinary task you have in common. The person replying to your email has no part in the scene you remember from breakfast."
+        }
+      ]
+    },
+    "shortMeaning": "A coworker appearing in a private setting can highlight a quality you enjoy at work or the surprise of imagining them away from it.",
+    "seoDescription": "How do you face a coworker after an intimate dream? Explore attraction, authority and the difference between a private experience and a professional relationship.",
+    "seoTitle": "Sex Dream About a Coworker: Why It Happens & What It Means",
+    "updatedAt": "2026-12-18"
+  },
+  "shark-and-crocodile": {
+    "sections": {
+      "introduction": [
+        "A fin circles the boat just as the bow nudges the bank. You have been waiting to step onto dry ground for what feels like hours. Then the log beside the landing opens one yellow eye. There is a [crocodile](/dreams/crocodile) lying across the only set of steps. Somebody behind you asks why you have stopped. You try to point out the animal without losing sight of the [shark](/dreams/shark), and for a ridiculous second you wish you had brought a longer boat."
+      ],
+      "general": [
+        "A shark and a crocodile can turn the boundary between water and land into the most difficult part of a journey. You may have spent the whole crossing thinking that reaching the bank would solve everything. Discovering another concern there can resemble the experience of leaving a demanding job only to find a new set of responsibilities waiting at home. Notice which animal you expected to encounter and which came as a surprise. The unexpected one might command your attention even if the other was closer. What did you still have available once the obvious way out became difficult to use?"
+      ],
+      "psychological": [
+        "Trying to monitor two moving targets can make you feel responsible for anything that happens while you look away. In the dream you may have had a boat full of passengers perfectly capable of watching the fin while you examined the steps. Did it occur to you to ask? A similar habit can develop in a household where one person has become the keeper of everybody's appointments. There may be more people ready to take a turn than you have had occasion to discover."
+      ],
+      "spiritual": [
+        "The pause before you step ashore can feel like failure when people behind you are ready to move. Yet the person at the front has a view the others lack. Consider the last time somebody slowed you down for a reason you could see only later. How did they keep you company while you waited for a better place to land?"
+      ],
+      "islamic": [
+        "A Muslim reflecting on this crossing might remember the value of consultation when a decision affects everybody on board. A passenger who knows the [river](/dreams/river) may be able to suggest another landing. Asking what others can see from their seats leaves room for practical judgment alongside prayer. A frightening encounter in sleep gives no grounds for calling two people in your life enemies."
+      ],
+      "biblical": [
+        "The disciples in Mark 4 bring their fear to Jesus during a storm on the water. The particular danger in your dream is different, yet you may recognize the urgency of wanting somebody else to notice what is happening to the boat. A Christian reader could begin with the question of whom they turn to when the shore offers little reassurance."
+      ],
+      "commonScenarios": [
+        {
+          "title": "The animals fight each other",
+          "meaning": "Relief at being overlooked may coexist with uncertainty about how long you have to find another way home."
+        },
+        {
+          "title": "The shark swims away",
+          "meaning": "Having one concern disappear can reveal how tired you are from keeping track of both at once."
+        },
+        {
+          "title": "The crocodile slips into the water",
+          "meaning": "A clear set of steps may still feel difficult to use once you lose sight of what was lying there."
+        },
+        {
+          "title": "A second boat arrives",
+          "meaning": "The first thing you ask its passengers may tell you whether you wanted advice, company or a ride somewhere else."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can these animals appear together in a dream even if I have never seen them?",
+          "answer": "Yes. Images from separate trips, stories or films can share a setting in sleep. You may recognize the landing much more clearly than either animal."
+        },
+        {
+          "question": "Does the dream mean I have no good options?",
+          "answer": "The dream shows the choices you could see in that moment. Try picturing the scene from another passenger's position and notice whether a different route comes into view."
+        },
+        {
+          "question": "Why was I more afraid of the still animal?",
+          "answer": "The fin gave you a way to follow the shark's movements. An animal that blends into the bank can be unsettling precisely because you almost missed it."
+        }
+      ]
+    },
+    "shortMeaning": "A shark near the boat and a crocodile at the landing can capture the frustration of discovering another concern where you expected relief.",
+    "seoDescription": "A shark circles the boat as a crocodile blocks the landing. Explore divided attention, unexpected obstacles and the help available from fellow travelers.",
+    "seoTitle": "Shark and Crocodile Dream Meaning: Danger in Deep Water",
+    "updatedAt": "2026-12-18"
+  },
+  "shark-and-dolphin": {
+    "sections": {
+      "introduction": [
+        "Two fins appear just beyond the end of the pier. Your cousin shouts that a [dolphin](/dreams/dolphin) has come to play and starts kicking off her sandals. You are sure you saw a [shark](/dreams/shark). Before either of you can get a better look, the animals pass beneath the boards and come up on opposite sides. One breaks the surface with a tremendous splash. The other is already heading out to sea. You and your cousin have switched places without realizing it, each looking for the animal the other one saw."
+      ],
+      "general": [
+        "A shark and a dolphin can give two people very different reasons to hurry toward the same stretch of [ocean](/dreams/ocean). One wants a closer look and the other wants to call everybody back. If you have recently shared a decision with somebody whose appetite for uncertainty differs from yours, the conversation on the pier might sound familiar. What would have allowed you to enjoy the sight together? Perhaps you wanted one more minute to look before deciding what to do. Perhaps you wanted your cousin to acknowledge that you had seen something real even if she had been watching the other side."
+      ],
+      "psychological": [
+        "Once you decide that one animal is a rescuer and the other a threat, every movement can seem to confirm the arrangement. A dolphin swimming toward you becomes a reassuring escort. A shark following the same current appears to be giving chase. Try describing the movement without assigning either creature a motive. You may find that much of the story came from an earlier encounter, a favorite film or the tone of the voice that first called your attention to the fins."
+      ],
+      "spiritual": [
+        "There is a generous impulse in wanting somebody else to see a beautiful animal before it disappears. The urge to warn them of a possible danger can come from an equally caring place. Consider how you respond when somebody interrupts your excitement with a concern. What would help you hear the care in their voice without giving up the pleasure of discovery?"
+      ],
+      "islamic": [
+        "For a Muslim reader, the sight of two creatures moving through the same sea may invite wonder at the variety of life beyond the shoreline. If you felt grateful for the dolphin's company, you can appreciate the relief without assigning it a special mission. Caution about what you could see and gratitude for what you enjoyed can belong to the same experience."
+      ],
+      "biblical": [
+        "Psalm 104 describes the sea teeming with living things of many sizes. A Christian who remembers the animals continuing on their way beneath the pier might enjoy that wider view of the water. What else was moving there while you watched the two fins? The question may help recover some of the curiosity that vanished in the first rush of alarm."
+      ],
+      "commonScenarios": [
+        {
+          "title": "A dolphin moves between you and a shark",
+          "meaning": "The sudden comfort of having company can recall a friend who stood beside you before you had asked for help."
+        },
+        {
+          "title": "You cannot tell the fins apart",
+          "meaning": "Being expected to make a quick judgment from a partial view may be the most familiar part of the scene."
+        },
+        {
+          "title": "The shark ignores you",
+          "meaning": "Relief can make room for a closer look at a creature you had imagined only as a danger."
+        },
+        {
+          "title": "Both animals follow your boat",
+          "meaning": "Attention from two very different companions might leave you wondering how much responsibility you have for where they go next."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does the dolphin guarantee a happy ending?",
+          "answer": "The comfort you felt can matter without telling you how a future event will turn out. Remember what changed in your own behavior when it appeared."
+        },
+        {
+          "question": "Why was the dolphin frightening too?",
+          "answer": "A large animal moving quickly toward you can be startling even when you expected to enjoy its company. How much distance would have felt comfortable?"
+        },
+        {
+          "question": "What if I wanted to swim with both of them?",
+          "answer": "You may have enjoyed the chance to observe something unfamiliar up close. A dream gives you room to imagine an encounter under conditions quite unlike waking life."
+        }
+      ]
+    },
+    "shortMeaning": "Two fins in the same stretch of water can prompt excitement and alarm. Whose view of the encounter did you trust?",
+    "seoTitle": "Shark and Dolphin Dream Meaning: Danger and Rescue",
+    "seoDescription": "Dreaming of sharks and dolphins together: threat and kindness in the same waters. What a dolphin protecting you from a shark means, with faith readings.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake": {
+    "sections": {
+      "introduction": [
+        "You pull a warm towel from the washing line and discover that a small [green snake](/dreams/green-snake) has been resting along the top fold. It slips into the grass before you have time to drop the towel. A moment later your neighbor opens the gate barefoot. You start to call out and realize you have no idea which way the animal went. While you could see it, you knew exactly where to stand. Now you are looking at every blade of grass in the [garden](/dreams/garden)."
+      ],
+      "general": [
+        "A snake in a dream can move from being a fascinating sight to an urgent problem without ever approaching you. Look at the moment your concern changed. Perhaps you were content to watch the animal until somebody else entered the scene. Perhaps you were frightened at first and then spent the rest of the dream trying to keep it from being harmed. The difference between seeing a snake and losing track of one can be especially revealing. Have you recently had to decide how much to tell another person about a situation you glimpsed briefly and could no longer check for yourself?"
+      ],
+      "psychological": [
+        "An unexpected movement in something you handle every day can make a familiar place feel newly complicated. You may remember shaking out every remaining towel long after the snake had gone. A single surprise can change how closely you inspect the next ordinary thing that comes your way. If the dream followed an actual encounter or a striking photograph, the memory of the animal itself may account for much of the detail. What did you do once you felt sure the immediate surprise had passed?"
+      ],
+      "spiritual": [
+        "A shed skin can preserve the shape of the animal that left it behind down to the smallest scale. If that was what you found, consider an old habit you can still describe perfectly even though you no longer need it. What made it useful when you first acquired it? There may be something worth honoring in a way of life you have outgrown."
+      ],
+      "islamic": [
+        "A Muslim reader tempted to identify a snake with a particular enemy might recall the caution about suspicion in Surah Al-Hujurat, verse 12. If you woke uneasy about a neighbor, give some thought to what has actually passed between you. The dream can leave you with a feeling worth acknowledging without giving you evidence against the person who happened to open the gate."
+      ],
+      "biblical": [
+        "In Genesis 3 the serpent begins a conversation with a question about what God has said. In Matthew 10 Jesus draws on the serpent as an image of wisdom alongside the innocence of doves. A Christian reader has good reason to pay attention to context. Did the snake speak, or was your own choice of words the difficult part of the encounter?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "A snake crosses the path",
+          "meaning": "Waiting for it to pass may remind you of an interruption that required very little action once you could see where it was going."
+        },
+        {
+          "title": "You find one indoors",
+          "meaning": "The particular room may help you identify which ordinary activity suddenly felt less private or predictable."
+        },
+        {
+          "title": "A snake bites your hand",
+          "meaning": "After a [snake bite](/dreams/snake-bite), notice whom you wanted to tell and whether they took your concern seriously."
+        },
+        {
+          "title": "You watch a snake climb",
+          "meaning": "Curiosity about how the animal finds support on a smooth surface may have held your attention longer than any fear."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does dreaming of a snake mean betrayal?",
+          "answer": "No. A dream cannot establish another person's intentions. If something they said worries you, consider the actual conversation and what you would like to clarify."
+        },
+        {
+          "question": "Why do I remember the color so clearly?",
+          "answer": "Color may explain how you first noticed the snake or why it was hard to see. Think about what surrounded it and how the light changed."
+        },
+        {
+          "question": "What if I liked holding it?",
+          "answer": "A pleasurable encounter may reflect your own interest in animals or the satisfaction of handling something delicate with confidence. How did the snake respond when you relaxed your grip?"
+        }
+      ]
+    },
+    "shortMeaning": "A snake disappearing into grass can be more unsettling than one in plain sight. What changed when you could no longer follow it?",
+    "seoTitle": "Snake Dream Meaning: Transformation, Hidden Fear & Instinct",
+    "seoDescription": "Dreams about snakes: explore bites, chases and colors, with psychological, spiritual, Islamic and biblical meanings. Reflect on your dream with Dreamly.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-crocodile": {
+    "sections": {
+      "introduction": [
+        "The guide has asked you to count the eyes shining back from the bank. You get to six before a [snake](/dreams/snake) drops from the branch above the canoe and lands across the folded map. Everybody leans away at once. The boat rocks and a [crocodile](/dreams/crocodile) slides off the bank so quietly that you are the only person who notices. You keep trying to give the guide the number you counted, although by now you have no idea how many eyes are still there."
+      ],
+      "general": [
+        "A dream of a snake and a crocodile can turn a simple assignment into a question of priorities. The guide asked you to pay attention to the bank. The animal on the map is suddenly close enough to change the balance of the boat. Consider what you felt responsible for when the two demands came together. Perhaps somebody has asked you to keep track of a long term concern while interruptions at close range repeatedly take up your day. How much of the tension came from wanting to deliver an accurate count even after the circumstances that made the count useful had changed?"
+      ],
+      "psychological": [
+        "A small movement overhead can be startling when you have been concentrating on a distant point. The group reaction may then hold your attention as firmly as the animal itself. If you remember being the only person watching the crocodile, consider whether you often take on the task of noticing what everybody else misses. There can be satisfaction in having a useful observation to share and real frustration when nobody is quiet enough to hear it. What would you have liked the guide to ask you?"
+      ],
+      "spiritual": [
+        "A folded map is a promise of sorts. Somebody has traveled this [river](/dreams/river) before and taken the trouble to show others where it leads. When an unexpected visitor covers the route, the people in the canoe have to look at the banks again. Which part of your own surroundings have you come to know well enough to describe without a guide?"
+      ],
+      "islamic": [
+        "For a Muslim reader, the effort to report only what you actually saw might be worth remembering. Perhaps you counted six eyes before the boat moved and could no longer see the bank afterward. Saying exactly that can be more helpful than offering a confident guess. The animals give you no basis for naming people you suspect of planning harm against you."
+      ],
+      "biblical": [
+        "The question in Job 41 about drawing out Leviathan with a hook may come to mind for readers who remember the scale of the crocodile. The passage gives a vivid picture of the limits of human mastery. You can reflect on those limits without deciding that the creature in the poem is identical to the one you saw beside the canoe."
+      ],
+      "commonScenarios": [
+        {
+          "title": "The snake rides on the crocodile",
+          "meaning": "Seeing a small creature make use of a larger one may prompt curiosity about an arrangement that seems surprisingly convenient for both."
+        },
+        {
+          "title": "You lose the map",
+          "meaning": "The disappearance of familiar directions can bring the group's dependence on local knowledge into sudden focus."
+        },
+        {
+          "title": "Both animals remain perfectly still",
+          "meaning": "Waiting for a movement may be more tiring than the brief encounter you had expected when the trip began."
+        },
+        {
+          "title": "You reach the opposite bank",
+          "meaning": "Notice whose hand you take as you step out. Trust in a companion may be the most memorable result of the crossing."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does seeing two dangerous animals mean I have two enemies?",
+          "answer": "No. The number of animals cannot identify people or their intentions. Try recalling how you divided your attention between different parts of the scene."
+        },
+        {
+          "question": "Why was I more concerned about the boat?",
+          "answer": "The boat was the space you shared with everyone else. Protecting a shared resource may have felt more urgent than following either animal."
+        },
+        {
+          "question": "What if I enjoyed counting the eyes?",
+          "answer": "You may have welcomed a chance to use your powers of observation. The presence of danger in a scene does not rule out genuine interest in wildlife."
+        }
+      ]
+    },
+    "shortMeaning": "A snake close at hand and a crocodile on the bank may leave you wondering who else can help watch both at once.",
+    "seoDescription": "A snake lands in your canoe while a crocodile slips into the river. What happens when an immediate interruption competes with a distant concern?",
+    "seoTitle": "Snake and Crocodile Dream Meaning: Two Things to Watch",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-frog": {
+    "sections": {
+      "introduction": [
+        "You are trying to record the chorus of frogs behind the cottage. Every time you lift your [phone](/dreams/phone), one voice stops and then another until the whole pond falls silent. A [snake](/dreams/snake) draws a narrow line across the reflection of the moon. On the flat stone beside you a single [frog](/dreams/frog) is sitting with its throat puffed out, apparently halfway through a note. You wait for the sound to start again. Even the smallest splash now seems loud enough to wake the house."
+      ],
+      "general": [
+        "A snake and a frog can make you conscious of how much you learn about a place by listening to it. You may have known something had changed before you caught sight of either animal. Think of a room where a lively conversation stopped as soon as somebody walked in. Was there a particular voice you wanted to hear again? If the frog jumped away and the chorus resumed, remember how quickly you relaxed. If the silence continued, the uncertainty about what happened beyond the stone may have mattered more to you than any part of the hunt you actually witnessed."
+      ],
+      "psychological": [
+        "The person holding the phone has a small puzzle to solve. Did the frogs fall quiet because a snake was nearby or because you moved closer to record them? When a group becomes unusually quiet, it can be tempting to assume you caused the change. The sight of another creature crossing the pond gives you a second explanation to consider. Recall a time you learned about a conversation that had taken place before you arrived. What did that information change about the way you remembered your entrance?"
+      ],
+      "spiritual": [
+        "Listening without trying to keep a recording can offer a different experience of an evening by the pond. You can hear the spaces between the calls and the moment a distant voice joins in. What would you be content to enjoy once, knowing that you could never play it back for anyone else? The first returning note might be enough for one night."
+      ],
+      "islamic": [
+        "A Muslim who remembers the frogs mentioned in Surah Al-Araf may recognize the distance between that account and a single animal resting beside a pond. There is no reason to read an ordinary evening encounter as punishment. If the return of the chorus brought you joy, a moment of gratitude for the living sounds around your home may feel especially fitting."
+      ],
+      "biblical": [
+        "Frogs appear in Exodus 8 in such numbers that they enter houses and beds. A Christian reader who dreamed of straining to hear just one frog might notice the striking difference in scale. When does a sound you welcome outside become an intrusion indoors? Consider whether there was a boundary you wanted to preserve between the life of the pond and the quiet of the cottage."
+      ],
+      "commonScenarios": [
+        {
+          "title": "The frog jumps over the snake",
+          "meaning": "A sudden burst of movement may capture the pleasure of seeing a small creature find a way past an obstacle."
+        },
+        {
+          "title": "You hear a frog inside the house",
+          "meaning": "A familiar call in an unexpected place may draw your attention to something you thought you had left outside."
+        },
+        {
+          "title": "The snake swallows the frog",
+          "meaning": "The loss of one distinctive voice may be what stays with you even after the rest of the chorus resumes."
+        },
+        {
+          "title": "You move the stone",
+          "meaning": "Changing the setting to help one creature can leave you uncertain about how your intervention affected the other."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is the frog always a symbol of transformation?",
+          "answer": "A tadpole becoming a frog may suggest change. An adult frog calling across a pond could bring up a very different memory of summer nights or familiar company."
+        },
+        {
+          "question": "Why did I feel sorry for the snake?",
+          "answer": "Perhaps it had been searching for food for a long time. You may have found yourself able to understand both sides of a difficult encounter."
+        },
+        {
+          "question": "What if I woke before the frog moved?",
+          "answer": "An unfinished pause invites you to supply the ending. Keep the last detail you saw separate from what you imagined might happen afterward."
+        }
+      ]
+    },
+    "shortMeaning": "A sudden silence by the pond may be the first sign of a change. Remember which voice you wanted to hear again.",
+    "seoDescription": "The frogs fall silent when a snake crosses the pond. Explore the sudden quiet, an attempted escape or the return of a familiar voice.",
+    "seoTitle": "Snake and Frog Dream Meaning: Change Meets Vulnerability",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-tiger": {
+    "sections": {
+      "introduction": [
+        "There is a [tiger](/dreams/tiger) walking along the other side of the fence. Each time it reaches the end it turns around and walks back. You begin counting the seconds between turns so you can get a photograph as it passes. On the third circuit it stops. A [snake](/dreams/snake) has wound itself around the lowest rail and the tiger is waiting with one paw in the air. You lower the camera. You have never seen such a large animal take so much care over a single step."
+      ],
+      "general": [
+        "The surprise of a snake and a tiger meeting may lie in which animal sets the pace. A creature that could cross the enclosure in a few strides suddenly has all the time in the world. Think about somebody whose confidence usually makes you hurry to keep up. Have you seen them slow down recently for a reason you barely noticed at first? If you were willing the tiger to charge ahead, consider what you hoped a show of force would settle. If you wanted it to wait, perhaps you were glad to see your own caution reflected in such an imposing companion."
+      ],
+      "psychological": [
+        "Counting the seconds gave you a way to predict what the tiger would do. One small interruption made the calculation useless. That can feel familiar if you have become very good at anticipating another person's routine and suddenly find yourself having to ask what they want. There might even be relief in putting the camera down. Once you stop planning the exact moment to press the button, what can you see about either animal that you missed while you were counting?"
+      ],
+      "spiritual": [
+        "Patience looks different when the creature waiting has the strength to push ahead. Imagine the fence opening onto a [forest](/dreams/forest) where there are dozens of other ways to go. Would you still wait for this particular stretch of ground to clear? Perhaps the freedom you want most is the ability to choose your route without having to prove that nothing frightens you."
+      ],
+      "islamic": [
+        "A Muslim reader might reflect on the restraint involved in letting another creature pass. If two people have asked you to settle a disagreement, remember how little you knew about the snake until the tiger paused. Making time to hear a quieter account may change your understanding of what happened. Neither animal in the dream identifies the person who deserves your trust."
+      ],
+      "biblical": [
+        "In James 1 the instruction to be quick to listen and slow to speak offers a Christian reader one way to think about the pause beside the fence. What did you learn in the few seconds when the tiger stood still? A conversation that seemed ready to end may deserve a similar interval before you decide you have heard everything important."
+      ],
+      "commonScenarios": [
+        {
+          "title": "The tiger steps over the snake",
+          "meaning": "A dispute you expected to become dramatic may have a surprisingly simple route to an uneventful ending."
+        },
+        {
+          "title": "The snake strikes first",
+          "meaning": "Your surprise at the smaller animal's speed may recall an occasion when somebody reacted before you had understood their discomfort."
+        },
+        {
+          "title": "You stand inside the enclosure",
+          "meaning": "The loss of a barrier can make an encounter feel personal after a long period of watching from a distance."
+        },
+        {
+          "title": "The tiger turns away",
+          "meaning": "Whether you felt disappointed or relieved may reveal how much you wanted to see a definite winner."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is the tiger a sign of anger?",
+          "answer": "It could remind you of anger if the animal was roaring or lunging. A quiet tiger measuring its next step may bring up concentration or caution instead."
+        },
+        {
+          "question": "Why did I remember the stripes so clearly?",
+          "answer": "A repeating pattern can make a sudden break in movement particularly noticeable. Consider where the stripes blended into the background and where they stood out."
+        },
+        {
+          "question": "Does a fight tell me who will win an argument?",
+          "answer": "No. The outcome may tell you which side you were cheering for or how you feel about the cost of winning, without predicting another person's response."
+        }
+      ]
+    },
+    "shortMeaning": "A tiger pausing before a snake can make you reconsider which animal sets the pace and what strength looks like.",
+    "seoDescription": "A tiger stops beside a snake. What can a pause, a sudden strike or a change of direction suggest about strength and patience?",
+    "seoTitle": "Snake and Tiger Dream Meaning: The Pause Before a Step",
+    "updatedAt": "2026-12-18"
+  },
+  "spider": {
+    "sections": {
+      "introduction": [
+        "A spider has stretched a thread from the handle of your mug to the sugar bowl. You notice it only because the morning sun hits the silk just as you reach for your coffee. You pull your hand back. Yesterday you would have wiped the table without a second thought. Today you sit down to watch the spider make the crossing with a second thread. The coffee goes cold while you try to work out how it ever got the first one across."
+      ],
+      "general": [
+        "A spider in a dream can bring you up against two equally strong wishes. You want to leave a remarkable piece of work intact and you would also like to use your own [kitchen](/dreams/kitchen). How much room did you offer the visitor before you decided it had taken enough? If the web stretched across a doorway, you might remember the trouble you took to avoid breaking it. Think about a project somebody close to you has put a great deal of care into. What has become difficult to reach while you are trying to keep their work safe from disturbance?"
+      ],
+      "psychological": [
+        "The distance between you and the spider can change the quality of your attention in an instant. From across a table you might be curious about the movements of its legs. On your wrist the very same movements could be unbearable. That shift may be worth remembering if you have been judging yourself for reacting strongly to something you once found easy to tolerate. How much closer has it come to your daily life? Have you had a say in the change of distance?"
+      ],
+      "spiritual": [
+        "There is a lot of work in a single line of silk that most people will never see. If the first thread held your interest, think about the quiet beginning of something you have been building. Who made the introduction, cleared a little time or found the right tools? Perhaps you are in a position to offer that first connection to somebody else."
+      ],
+      "islamic": [
+        "Surah Al-Ankabut, verse 41, uses the spider's dwelling in a comparison about reliance. A Muslim reader might notice the difference between admiring the intricacy of a web and asking whether it could offer shelter. Which part of your own arrangements looks impressive until you consider what it would need to support? The question may be useful without treating the spider as a warning about a person."
+      ],
+      "biblical": [
+        "In Job 8 the image of a spider's web appears in a speech by Bildad about fragile confidence. A Christian reader might remember that Bildad is speaking to a friend in considerable distress. How would it feel to hear somebody offer an explanation of your troubles when you needed company? The identity of the speaker matters when borrowing an image from a conversation like this one."
+      ],
+      "commonScenarios": [
+        {
+          "title": "A web covers the bed",
+          "meaning": "An unfinished task may feel especially intrusive if it follows you into the part of the day you usually reserve for rest."
+        },
+        {
+          "title": "You carry the spider into the garden",
+          "meaning": "The [garden](/dreams/garden) can offer a compromise when you want a creature out of your space and also want it to survive."
+        },
+        {
+          "title": "A spider lowers itself onto your hair",
+          "meaning": "The difficulty of seeing something caught in your [hair](/dreams/hair) may explain why you immediately wanted another person's help."
+        },
+        {
+          "title": "You watch a damaged web take shape again",
+          "meaning": "A patient repair can be encouraging when you are deciding how much of an interrupted project can still be used."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Why did I like the spider when I usually fear them?",
+          "answer": "You may have had enough distance to notice the animal's skill. What made it possible to stay and watch without feeling cornered?"
+        },
+        {
+          "question": "Does a web mean somebody is deceiving me?",
+          "answer": "A web cannot establish another person's motives. Think about whether the dream actually involved a trap or whether you were looking at the structure itself."
+        },
+        {
+          "question": "What if I saw only the thread?",
+          "answer": "Follow it from one object to the other. The connection between two familiar things may be more interesting than the identity of the creature that put it there."
+        }
+      ]
+    },
+    "shortMeaning": "A web may be a remarkable piece of work and an obstacle to your morning routine. How close were you willing to get?",
+    "seoTitle": "Spider Dream Meaning: Watching the Web or Feeling Trapped",
+    "seoDescription": "A spider spins above the bed or crosses your hand. Explore what draws your attention to the web, the distance and the creature's patient movements.",
+    "updatedAt": "2026-12-18"
+  },
+  "teeth-falling-out": {
+    "sections": {
+      "introduction": [
+        "You are halfway through a toast when something hard taps against the rim of your glass. A front tooth is floating among the ice cubes. You put the glass down carefully and feel another tooth slide onto your tongue. Around the table everyone is still smiling, waiting for the end of the story. You remember the punch line perfectly. What you cannot work out is how to say it without letting the rest of your [teeth](/dreams/teeth) fall into your open hand in front of the guests."
+      ],
+      "general": [
+        "A dream of teeth falling out can make an ordinary act like speaking feel suddenly complicated. Perhaps you were about to make an announcement and the first loose tooth gave you a reason to wait. Perhaps you wanted desperately to keep talking before anybody noticed the gap. Try remembering what you intended to say next. The subject of the conversation might be quite personal even if the audience was large. If you were alone in front of a [mirror](/dreams/mirror), what did you check first? The way your smile looked and the question of whether you could still eat are different concerns."
+      ],
+      "psychological": [
+        "A loose tooth invites repeated checking. You touch it with your tongue, feel it move and immediately want to know whether the next one is secure. That little sequence can feel familiar when a single piece of unexpected news sends you back through a series of decisions you had considered settled. What finally made you stop checking in the dream? Perhaps somebody offered you a napkin and carried on listening to your story as though there was still plenty of time to finish it."
+      ],
+      "spiritual": [
+        "Think of the first tooth you remember losing as a [child](/dreams/child). There may have been considerable excitement about an empty space that promised something new. An adult dreaming of the same gap may feel a very different uncertainty about whether anything will take its place. What would you need to know before you could welcome a change that begins with a loss?"
+      ],
+      "islamic": [
+        "Some Muslim readers have heard family interpretations linking particular teeth with particular relatives. A dream cannot tell you that someone is going to die or establish which member of a household needs help. If the image brought a loved one to mind, you can pray for them or ask how they are doing without passing along a frightening prediction you cannot verify."
+      ],
+      "biblical": [
+        "James 3 considers the power of the tongue through images of small things that influence a much larger course. A Christian reader who remembers weighing every word around a loose tooth might reflect on the sentence they were trying to finish. Was it a joke at somebody's expense, a long overdue thank you or a piece of news that belonged to somebody else?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Your teeth crumble while you chew",
+          "meaning": "The loss of something you counted on to handle an ordinary task may be more striking than the appearance of the fragments."
+        },
+        {
+          "title": "You collect the teeth in your palm",
+          "meaning": "Keeping every piece can express a wish to show somebody exactly what happened and ask what can be put back together."
+        },
+        {
+          "title": "One tooth comes out without pain",
+          "meaning": "Relief may surprise you if the anticipation of losing it had occupied most of the dream."
+        },
+        {
+          "title": "A new tooth appears immediately",
+          "meaning": "The pleasure of finding a replacement may bring back an early memory of showing somebody how much you had grown."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does losing teeth in a dream mean someone will die?",
+          "answer": "No. The image can be frightening, especially if you grew up hearing that interpretation, but it cannot provide information about another person's future."
+        },
+        {
+          "question": "Why could I actually feel the teeth moving?",
+          "answer": "A familiar sensation like touching a loose tooth can be vividly remembered in sleep. Keep any concern about what you notice while awake separate from the dream."
+        },
+        {
+          "question": "What if nobody noticed the gap?",
+          "answer": "You may have felt relieved to keep speaking or disappointed that nobody offered help. Which response would you have wanted from the person nearest you?"
+        }
+      ]
+    },
+    "shortMeaning": "Losing teeth as you speak can put a conversation on hold. What did you hope to say before you noticed the first gap?",
+    "seoTitle": "Teeth Falling Out in Dreams: From a Loose Tooth to a Handful",
+    "seoDescription": "Teeth crumble, loosen or fall into your palm. Follow the details of speaking, smiling and checking the mirror to explore what made the loss so vivid.",
+    "updatedAt": "2026-12-18"
+  },
+  "tunnel": {
+    "sections": {
+      "introduction": [
+        "A cyclist enters the tunnel ahead of you with a little red light under the seat. For several minutes you can judge the curve of the path by watching that light. Then it goes out. You stop walking and hear the wheels turning somewhere around the bend. A moment later a voice asks whether you have a spare battery. You had been counting on the rider to show you the way through. Now the two of you are standing together comparing what you have in your pockets."
+      ],
+      "general": [
+        "A tunnel puts a limit on how far ahead you can see while giving you a fairly clear idea of which direction to travel. That combination may feel familiar when you know the next step in a lengthy process but nobody can tell you how long it will take. Notice what you used to measure the distance. A row of lights, the fading noise of a [train](/dreams/train) or the footsteps of somebody behind you can each give a different sense of progress. What happened to your confidence when the signal you had been following disappeared for a moment? Which other signs did you begin to notice in its absence?"
+      ],
+      "psychological": [
+        "Following a red light can make you feel as though you have a guide even when the person ahead has no idea you are there. The request for a battery changes the arrangement. Suddenly the person you thought knew the route has a problem you may be able to solve. Consider a relationship in which you have been quietly relying on somebody else's example. What might you discover if you asked them how much of the way they can actually see?"
+      ],
+      "spiritual": [
+        "There is a pleasure in hearing your own voice come back from a distant wall. You can learn something about the size of the place you are in by listening to what returns. If you called out in the dream, remember whether you wanted an echo or an answer. What would have changed if a second voice had spoken your name?"
+      ],
+      "islamic": [
+        "A Muslim reader might think about companionship on a difficult journey. The person with the bicycle has a way to travel quickly and you may have the light they need to do it. How would you arrange the next stretch so that neither traveler is left alone in the dark? Patience may mean agreeing on a pace that both people can sustain."
+      ],
+      "biblical": [
+        "In Psalm 119 the image of a lamp brings God's word close enough to illuminate the ground beneath the traveler's feet. A Christian who hoped for a view of the entire tunnel may appreciate the smaller scale of that first image. How much ground did you actually need to see before taking another step? Consider what would offer that measure of clarity in a decision you face today."
+      ],
+      "commonScenarios": [
+        {
+          "title": "You turn back toward the entrance",
+          "meaning": "Recognizing a limit may feel like a relief if you entered only because the person ahead seemed so certain."
+        },
+        {
+          "title": "The ceiling gets lower",
+          "meaning": "When you find yourself [crawling through a tunnel](/dreams/crawling-through-a-tunnel), the effort required for each yard may matter more than the total distance."
+        },
+        {
+          "title": "You hear water running",
+          "meaning": "The sound of [water](/dreams/water) beyond the wall can be reassuring if it tells you that a familiar stream is close."
+        },
+        {
+          "title": "The exit opens onto an unfamiliar street",
+          "meaning": "The surprise of arriving somewhere new may reveal how little thought you had given to the journey beyond the tunnel."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does a light at the end mean success?",
+          "answer": "It may give you a sense of direction or relief without guaranteeing an outcome. Remember whether the light grew larger as you moved or stayed exactly the same size."
+        },
+        {
+          "question": "Why did I enjoy the darkness?",
+          "answer": "A quiet passage can offer a break from being observed or interrupted. What could you hear there that you usually miss in daylight?"
+        },
+        {
+          "question": "What if the tunnel had no visible exit?",
+          "answer": "A curve can hide the destination while leaving the next few steps clear. Think about what gave you enough confidence to enter in the first place."
+        }
+      ]
+    },
+    "shortMeaning": "A tunnel can leave the next step clear while hiding the end of the journey. What helped you judge how far you had come?",
+    "seoTitle": "Tunnel Dream Meaning: Going In, Getting Through and Turning Back",
+    "seoDescription": "You see an exit, hear an echo or lose track of the entrance. Trace how distance, direction and company shape the experience of a tunnel dream.",
+    "updatedAt": "2026-12-18"
+  },
+  "walking-with-my-mother": {
+    "sections": {
+      "introduction": [
+        "Your [mother](/dreams/mother) stops outside a shop that closed twenty years ago and asks whether you remember the shoes she bought you there. You remember them perfectly. They were red and they rubbed the backs of your heels all the way home. She laughs and takes your arm as you cross the street. Only halfway to the next corner do you realize that she is leaning on you. You slow down a little without mentioning it, and she starts telling you about her first pair of [shoes](/dreams/shoes)."
+      ],
+      "general": [
+        "Walking with your mother in a dream gives you time to notice how the distance between you changes. Perhaps you begin by trying to keep up with her and end the walk waiting while she looks at a shop window. A small adjustment of pace can hold years of change in the way you care for one another. Which of you knew the route? You may have been guiding her around a neighborhood you chose as an adult or following her toward a [house](/dreams/house) you left as a child. What did you most want her to recognize when you turned the corner?"
+      ],
+      "psychological": [
+        "Some conversations come more easily when two people are looking in the same direction. You can pause to cross a road, take a breath and come back to a question without making a formal announcement that you have something important to say. If you remember speaking unusually freely on the walk, consider what the movement gave you that a conversation across a table might lack. Perhaps you were able to hear a story about your mother's childhood before thinking about her role in yours."
+      ],
+      "spiritual": [
+        "A familiar walk can carry a little of somebody's presence long after you have stopped making the trip together. You may still cross at the corner she preferred or pause beside a tree she liked. If you miss her, which part of that route would you like to show someone else? You can pass along a memory simply by pointing out a place."
+      ],
+      "islamic": [
+        "For a Muslim reader, walking at a mother's pace may recall the attention to kind speech toward parents in Surah Al-Isra, verse 23. Think of the way you spoke when you had to wait for her or when she waited for you. If your relationship is complicated, you can reflect on a particular exchange without expecting one dream to resolve the whole history."
+      ],
+      "biblical": [
+        "In John 19 Jesus entrusts his mother and the beloved disciple to one another. A Christian reader might think about the people who share the ordinary work of companionship in a family. Who else knows which bench your mother likes or where she prefers to stop for tea? Remembering those details can be one way of making care a shared responsibility."
+      ],
+      "commonScenarios": [
+        {
+          "title": "She walks ahead without turning",
+          "meaning": "You may remember the effort of matching an adult stride or the pleasure of knowing somebody else has chosen the way."
+        },
+        {
+          "title": "You take a wrong turn together",
+          "meaning": "A shared laugh over a mistake may be especially welcome if one of you usually feels obliged to have every answer."
+        },
+        {
+          "title": "She looks much younger",
+          "meaning": "The route might belong to a period you know only through her stories. Which part of her life were you curious to see?"
+        },
+        {
+          "title": "Neither of you speaks",
+          "meaning": "The silence may feel wonderfully companionable or painfully unfinished. What did you expect to hear when you reached the end of the street?"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Why did I dream of walking with my mother after her death?",
+          "answer": "A familiar movement or landmark can bring back the experience of being beside her. The pleasure of the walk and the sadness of waking can both be genuine."
+        },
+        {
+          "question": "Does her slow pace mean she is unwell?",
+          "answer": "The dream cannot assess her health. You may have been noticing a change in your own willingness to slow down and give a conversation more time."
+        },
+        {
+          "question": "What if we rarely see each other?",
+          "answer": "You can enjoy an imagined hour together without deciding anything about future contact. Consider which conditions made the walk comfortable for you."
+        }
+      ]
+    },
+    "shortMeaning": "The pace of a walk with your mother can carry years of changes in the way you look after one another.",
+    "seoTitle": "Walking With My Mother in a Dream: Pace, Place and Memory",
+    "seoDescription": "You match your mother's pace, revisit a favorite street or walk together in silence. Follow the small details that bring the relationship into view.",
+    "updatedAt": "2026-12-18"
+  },
+  "water": {
+    "sections": {
+      "introduction": [
+        "A thin sheet of water is moving across the [kitchen](/dreams/kitchen) tiles. At first you think the refrigerator has leaked. Then a tiny silver [fish](/dreams/fish) swims under the table and disappears beneath your chair. You open the back door and find the entire street covered to the same depth. Your neighbor is sweeping the pavement as usual, sending little waves toward your steps. You stand there with a towel in your hand, wondering where you could possibly begin to dry a whole neighborhood."
+      ],
+      "general": [
+        "Water in a dream can make the limits of a task visible. A puddle under the fridge is something you might expect to deal with before breakfast. A street full of water asks a different question about who else is involved. Try tracing the water back to where you first noticed it and then forward to where it went. Did a stream that seemed harmless outdoors become alarming when it crossed the threshold? Did the sight of a fish make you curious enough to put down the towel? Your response to the changing scene may matter more than the depth you measured."
+      ],
+      "psychological": [
+        "Clarity can change what you are willing to do. You might step into [clear water](/dreams/clear-water) without hesitation because you can see the bottom and stop at the edge of a much shallower muddy pool. Consider how much information you usually want before joining an unfamiliar activity. Perhaps a friend walked ahead and showed you where to put your feet. If that made the crossing enjoyable, you may have discovered something about the kind of introduction you appreciate when you are new to a place."
+      ],
+      "spiritual": [
+        "Water takes the shape of the container you give it and follows the smallest slope when it spills. Imagine what would happen if you watched for a minute before trying to gather it up. Where does it naturally collect? There may be a part of your day that could benefit from noticing where your attention goes when nobody has planned the next task."
+      ],
+      "islamic": [
+        "Surah Al-Anbiya, verse 30, connects water with living things. A Muslim reader who remembers the unexpected fish may be drawn to the contrast between a household inconvenience and a habitat for another creature. If you were trying to save the fish while cleaning the floor, what did you decide to do first? The order of your actions may be worth remembering."
+      ],
+      "biblical": [
+        "In John 4 a conversation beside a well begins with a request for a drink and turns toward living water. A Christian who dreamed of handing someone a glass might remember the exchange that followed. What became possible once one person had asked another for something ordinary? Perhaps you would like to return to the well just to hear the rest of that conversation."
+      ],
+      "commonScenarios": [
+        {
+          "title": "You watch a rising tide",
+          "meaning": "The gradual loss of dry ground can capture the experience of having less room to maneuver with each passing hour."
+        },
+        {
+          "title": "You drink from a familiar cup",
+          "meaning": "The taste may bring back a particular home or a person who knew exactly what you wanted after a long walk."
+        },
+        {
+          "title": "You turn off a tap",
+          "meaning": "The sudden quiet can reveal how much attention a small but persistent interruption had been taking up."
+        },
+        {
+          "title": "You cross a stream with someone",
+          "meaning": "Notice when you let go of each other's hands. The timing may tell you when you began to trust your footing."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does clear water always mean something good?",
+          "answer": "You might appreciate seeing the bottom or feel uneasy about being visible from above. Consider which direction you were looking and who else could see you."
+        },
+        {
+          "question": "Why did I dream of water indoors?",
+          "answer": "A household setting can make an ordinary element feel out of place. Remember what you rushed to lift off the floor before it got wet."
+        },
+        {
+          "question": "What if I chose to jump in?",
+          "answer": "The decision to enter may be more memorable than the swim. Think about what changed between standing on the bank and feeling ready to leave it."
+        }
+      ]
+    },
+    "shortMeaning": "Water crossing a threshold can turn a familiar setting into a new landscape. Notice what you wanted to protect or explore.",
+    "seoTitle": "Water Dream Meaning: What Changes With Depth and Clarity?",
+    "seoDescription": "Compare clear water, a rising tide and a muddy stream. Where you stood and whether you chose to enter can change the feeling of the whole scene.",
+    "updatedAt": "2026-12-18"
+  },
+  "wedding": {
+    "sections": {
+      "introduction": [
+        "You arrive early enough to help put the place cards on the tables. There is your [sister](/dreams/sister) beside the window, your oldest friend beside the band and your uncle as far from the speakers as possible. You go around the room twice before somebody explains why you cannot find your own name. You are getting married today. There is a suit bag hanging behind the [door](/dreams/door) with a note pinned to it asking you to be ready in ten minutes."
+      ],
+      "general": [
+        "A wedding dream can take you from being the person who makes everything comfortable for the guests to being the person everybody has come to see. The change of role may be more startling than the prospect of marriage. Think about what you wanted to know first. Did you ask who was waiting for you, who had chosen the date or whether your family had arrived? Each question points toward a different part of making a commitment in public. If you knew exactly whom you were marrying, try remembering what the two of you had agreed to before anybody else became involved."
+      ],
+      "psychological": [
+        "A seating plan can reveal an astonishing amount of knowledge about other people's preferences. You remember who needs a quiet corner and which relatives are speaking again. It may take longer to notice that nobody has asked where you would like to sit. If the dream left you irritated by the arrangements, consider a decision in which you have been working hard to anticipate everybody else's reaction. What would you choose if the people on the guest list were already happy for you?"
+      ],
+      "spiritual": [
+        "A promise made in front of witnesses gives the people who heard it a part in the story. Perhaps somebody in the room once helped you through a difficult decision or showed you what a lasting partnership could look like. Whose presence made it easier to speak? There may be someone you would like to thank outside the ceremony. What would you like them to remember about the occasion?"
+      ],
+      "islamic": [
+        "A Muslim reader may remember a family wedding where a simple agreement between two people grew into a celebration involving an entire neighborhood. If the dream was full of preparations, try recalling whether you heard the wishes of the couple themselves. A dream cannot choose a spouse for you. Your own willingness and the conversations you have while awake deserve careful attention."
+      ],
+      "biblical": [
+        "In John 2 the account of the wedding at Cana gives considerable attention to a practical shortage that many guests never notice. A Christian who spent the dream working behind the scenes might recognize the efforts of the people serving the meal. What did you hope the couple would be free to enjoy while somebody else took care of the details?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "You cannot find the ring",
+          "meaning": "A missing [ring](/dreams/ring) can draw attention to the pressure of producing a visible sign of a commitment you already feel."
+        },
+        {
+          "title": "You attend a stranger's wedding",
+          "meaning": "The pleasure of joining an unfamiliar family for an evening might reflect curiosity about a different way of celebrating."
+        },
+        {
+          "title": "You arrive in everyday clothes",
+          "meaning": "The discomfort of standing out may be mixed with relief at being able to move and dance freely."
+        },
+        {
+          "title": "You postpone the ceremony",
+          "meaning": "Notice who listens when you ask for more time. The quality of that response may matter as much as the delay."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does a wedding dream predict a proposal?",
+          "answer": "No. The scene might reflect a recent celebration or an ongoing conversation about the future. Only the people involved can tell you what they intend."
+        },
+        {
+          "question": "Why did I marry someone I barely know?",
+          "answer": "Consider the one thing you do know about them. A brief encounter may have supplied a face for a story concerned mainly with being asked to make a quick decision."
+        },
+        {
+          "question": "What if I am already married?",
+          "answer": "A second ceremony can bring back the day you first made your promises. Notice which guests, words or arrangements you would choose differently with the experience you have now."
+        }
+      ]
+    },
+    "shortMeaning": "A wedding can put a private promise in full view of a crowd. Who chose the arrangements and whose presence mattered most?",
+    "seoTitle": "Wedding Dream Meaning: The Vows, the Guests and the Timing",
+    "seoDescription": "You arrive at your own wedding unprepared or watch someone else exchange vows. Explore commitment, expectations and the people you wanted there.",
     "updatedAt": "2026-12-18"
   },
   "mother-and-father": {
@@ -3479,7 +4813,7 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "What if the teeth and hair grow back?",
-          "answer": "Regrowth usually signals recovery and renewed confidence."
+          "answer": "Think of the first moment you noticed the change. Were you finally willing to smile for the camera again, or did you still feel the urge to cover your mouth?"
         }
       ]
     },

@@ -73,9 +73,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Deine Mutter lässt deinem Vater etwas ausrichten, obwohl er direkt neben ihr sitzt. Wie vertraut ist dir die Rolle als Bote zwischen den beiden?",
     "seoTitle": "Mutter und Vater im Traum: Eltern gemeinsam träumen",
     "seoDescription": "Von Mutter und Vater träumen – glücklich, streitend oder verstorben: Familienmuster, Fürsorge und Autorität, mit Koran 17,23 und dem vierten Gebot.",
-    "shortMeaning": "Deine Herkunft in einer Szene: die Bindung an die Eltern, Familienmuster, Fürsorge und Autorität und wie ihre Beziehung in dir weiterlebt.",
     "updatedAt": "2026-12-18"
   },
   "being-chased-and-flying": {
@@ -152,9 +152,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du entkommst deinem Verfolger im Flug. Die Schritte sind längst verstummt, aber deine Beine strampeln weiter. Wann fühlst du dich wieder sicher?",
     "seoTitle": "Verfolgt werden und wegfliegen – Traumdeutung",
     "seoDescription": "Träumen, dass du verfolgt wirst und davonfliegst: Flucht, neue Perspektive oder Ausweichen. Was es heißt, nicht hoch genug zu kommen – mit Psalm 55,7.",
-    "shortMeaning": "Dem Druck entkommen, indem man sich darüber erhebt: Flucht vor einer Bedrohung, neue Perspektive oder ein Problem umgehen, das weiter folgt.",
     "updatedAt": "2026-12-18"
   },
   "storm-and-tree": {
@@ -179,7 +179,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         "Vielleicht beginnt Fürsorge hier mit dem aufmerksamen Blick ins nasse Gras."
       ],
       "islamic": [
-        "Der Koran vergleicht ein gutes Wort mit einem guten Baum, dessen Wurzeln fest und dessen Zweige im Himmel sind, und ein schlechtes Wort mit einem Baum, der aus der Erde gerissen ist und keinen Halt hat (14:24–26); nach einem Hadith gleicht die Dattelpalme dem Gläubigen. Der Wind erscheint als Bote der Barmherzigkeit und mitunter der Strafe. In Träumen werden Bäume oft als Menschen oder Familien gelesen.",
+        "In Sure 14, Verse 24 bis 26, dient ein fest verwurzelter Baum mit Zweigen hoch am Himmel als Bild für das gute Wort. Dem steht ein entwurzelter Baum gegenüber. Denk an die Worte, die dir in einer unruhigen Zeit noch lange nach einem Gespräch Halt gegeben haben.",
         "Der abgebrochene Ast sagt nichts über die Stärke deines Glaubens aus. Mit welchen Worten könntest du heute einem Menschen in deiner Nähe Halt geben?"
       ],
       "biblical": [
@@ -215,11 +215,11 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Was, wenn der Baum den Sturm übersteht?",
-          "answer": "Ein stehender Baum steht meist für Widerstandskraft und tiefe Wurzeln."
+          "answer": "Was hat ihm geholfen, die Böen auszuhalten? Vielleicht denkst du an die nachgiebigen Zweige oder daran, wie gut der Boden die Wurzeln gehalten hat."
         },
         {
           "question": "Was bedeutet ein Baum, der aufs Haus fällt?",
-          "answer": "Er kann die Sorge zeigen, dass äußerer Stress dein Zuhause trifft."
+          "answer": "Wen hast du zuerst im Haus gesucht? Der Einschlag kann die Sorge ausdrücken, dass eine Belastung von draußen bis in deinen privaten Rückzugsort reicht."
         },
         {
           "question": "Was bedeutet der Traum im Islam?",
@@ -227,13 +227,13 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Ist der Traum ein schlechtes Zeichen?",
-          "answer": "Er zeigt Belastung und das Bedürfnis nach Halt, keinen sicheren Verlust."
+          "answer": "Der Sturm kündigt keinen Verlust an. Überleg einmal, ob dich der Lärm oder die plötzliche Stille danach stärker beunruhigt hat."
         }
       ]
     },
+    "shortMeaning": "Der Sturm biegt den Birnbaum bis fast auf den Boden. Als es plötzlich still wird, wonach siehst du zuerst?",
     "seoTitle": "Sturm und Baum im Traum: Wurzeln unter Druck",
     "seoDescription": "Von Sturm und Bäumen träumen, die sich biegen, umstürzen oder vom Blitz getroffen werden: Stabilität auf dem Prüfstand, mit Psalm 1 und Sure 14.",
-    "shortMeaning": "Wurzeln auf dem Prüfstand: Stabilität bei emotionalem Unwetter, erschütterte Familienfundamente oder eine Kraft, die sich biegt, ohne zu brechen.",
     "updatedAt": "2026-12-18"
   },
   "teeth-and-hair": {
@@ -302,17 +302,17 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Warum kehrt dieser Traum wieder?",
-          "answer": "Wiederkehrende Verlustträume begleiten oft anhaltenden Stress, Unsicherheit oder einen unverarbeiteten Übergang."
+          "answer": "Achte darauf, wann das Bild wiederkehrt. Vielleicht steht öfter ein Termin an, an dem du dich zeigen musst und besonders genau auf dein Aussehen achtest."
         },
         {
           "question": "Was, wenn Zähne und Haare nachwachsen?",
-          "answer": "Nachwachsen steht meist für Erholung und neues Selbstvertrauen."
+          "answer": "Wie hast du die Veränderung bemerkt? Vielleicht konntest du zum ersten Mal wieder unbefangen in die Kamera lächeln und möchtest dieses Gefühl festhalten."
         }
       ]
     },
+    "shortMeaning": "Ein Zahn steckt zwischen den Haaren im Waschbecken. Draußen wartet die Familie aufs Foto. Was würdest du jetzt am liebsten verbergen?",
     "seoTitle": "Zähne und Haare fallen aus – Traumdeutung: Kontrollverlust",
     "seoDescription": "Träumen, dass Zähne und Haare gleichzeitig ausfallen: Angst vor dem Verlust von Kraft, Aussehen und Kontrolle. Was Spiegel, Verstecken und Nachwachsen bedeuten.",
-    "shortMeaning": "Angst, das zu verlieren, was Kraft und Lebendigkeit zeigt: Aussehen, Selbstvertrauen, Älterwerden und Kontrolle, die zugleich entgleiten.",
     "updatedAt": "2026-12-18"
   },
   "fish-and-water": {
@@ -373,7 +373,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Was bedeuten Fische in klarem Wasser?",
-          "answer": "Häufig Klarheit, Glück und Wachstum in einem förderlichen Umfeld."
+          "answer": "Im klaren Wasser erkennst du jede Bewegung. Macht es dir Freude, dem Fisch zuzusehen, oder verfolgst du besorgt jede kleine Abweichung von seinem Kurs?"
         },
         {
           "question": "Was, wenn das Wasser trüb ist?",
@@ -389,9 +389,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Mit einem Fisch im Wasserbeutel spürst du jede Kurve des Busses. Die Fahrt kann zeigen, wie anstrengend es ist, ständig für Ausgleich zu sorgen.",
     "seoTitle": "Fische im Wasser im Traum: Fluss, Fülle und Klarheit",
     "seoDescription": "Von Fisch und Wasser träumen – Fische in klarem oder trübem Wasser, Angeln, ein Fisch auf dem Trockenen: Fülle und Gefühl, islamisch und biblisch gedeutet.",
-    "shortMeaning": "Leben, das sich im Gefühl bewegt: Fülle, Ideen und Chancen in deiner Innenwelt und wie klar oder trüb diese Welt ist.",
     "updatedAt": "2026-12-18"
   },
   "lion-and-snake": {
@@ -452,7 +452,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Was, wenn der Löwe die Schlange tötet?",
-          "answer": "Oft zurückkehrendes Selbstvertrauen und eine Grenze gegenüber etwas Schädlichem."
+          "answer": "Kam die Erleichterung sofort oder hat dich die Wucht des Angriffs erschreckt? Deine Reaktion kann zeigen, welche Mittel du in einem Streit vertretbar findest."
         },
         {
           "question": "Was ist die biblische Bedeutung?",
@@ -468,9 +468,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Der Löwe weicht vor einer Schlange zurück. Vielleicht hat gerade sein Zögern dir geholfen, eine Gefahr am Wegrand rechtzeitig zu erkennen.",
     "seoTitle": "Löwe und Schlange im Traum: Mut gegen Täuschung",
     "seoDescription": "Von Löwe und Schlange träumen: offener Mut gegen verborgene List. Was es heißt, wenn der Löwe die Schlange tötet oder sie ihn beißt – mit Psalm 91,13.",
-    "shortMeaning": "Mut gegenüber verborgener Gefahr: offene Stärke gegen Täuschung, Autorität herausgefordert von einer leisen Bedrohung oder Schutz unter Druck.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-bird": {
@@ -546,9 +546,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du warnst den Spatz vor deiner Katze. Wie fühlt es sich an, einem Tier den Jagderfolg zu verderben, das dir selbst ans Herz gewachsen ist?",
     "seoTitle": "Katze und Vogel im Traum: Instinkt und zerbrechliche Hoffnung",
     "seoDescription": "Von Katze und Vogel träumen: eine Hoffnung in Reichweite der Gefahr. Was es heißt, wenn die Katze den Vogel fängt, jagt oder sich mit ihm anfreundet.",
-    "shortMeaning": "Instinkt, der der Freiheit auflauert: eine Hoffnung in Reichweite der Gefahr oder die Spannung zwischen Bodenhaftung und Fliegen.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-rat": {
@@ -624,9 +624,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Die Ratte ist längst entwischt, doch die Katze bewacht noch immer das Loch. Wo wartest du auf etwas, das sich inzwischen anderswo abspielt?",
     "seoTitle": "Katze und Ratte (Maus) im Traum: das Katz-und-Maus-Spiel",
     "seoDescription": "Von Katze und Ratte oder Maus träumen: ein Problem, das immer entwischt, Katz-und-Maus-Dynamiken und was Fangen, Entkommen oder eine umgekehrte Jagd bedeutet.",
-    "shortMeaning": "Die Jagd zwischen Kontrolle und einem Problem, das entwischt: Katz-und-Maus-Spiel mit einer Sorge oder mit einem anderen Menschen.",
     "updatedAt": "2026-12-18"
   },
   "lion-and-tiger": {
@@ -701,9 +701,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du wolltest einen Kampf fotografieren, doch Löwe und Tiger teilen sich das Wasserloch. Wer hatte hier eigentlich mit einem Wettstreit gerechnet?",
     "seoTitle": "Löwe und Tiger im Traum: Macht, Rivalität und Mut",
     "seoDescription": "Was es bedeutet, von Löwe und Tiger zu träumen – gemeinsam, kämpfend oder dich jagend: Autorität und Leidenschaft, psychologisch, islamisch und biblisch gedeutet.",
-    "shortMeaning": "Zwei Arten von Macht in einer Szene: sichtbare Autorität und verborgene Intensität, Stolz und Instinkt oder eine Rivalität zwischen starken Kräften.",
     "updatedAt": "2026-12-18"
   },
   "snake-and-crocodile": {
@@ -779,9 +779,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du beugst dich zur Schlange hinunter und bemerkst erst jetzt das Krokodil. Was übersiehst du, wenn dich ein Detail völlig in seinen Bann zieht?",
     "seoTitle": "Schlange und Krokodil im Traum: Gefahr von zwei Seiten",
     "seoDescription": "Von Schlange und Krokodil träumen, oft im Wasser: verborgene Täuschung neben erdrückender Kraft. Psychologisch, islamisch und biblisch (Leviathan) gedeutet.",
-    "shortMeaning": "Gefahr von zwei Seiten: verborgener Verrat und uralte rohe Kraft oder eine Bedrohung, die in emotionalem Wasser lauert.",
     "updatedAt": "2026-12-18"
   },
   "snake-and-frog": {
@@ -845,7 +845,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Was, wenn der Frosch entkommt?",
-          "answer": "Entkommen steht meist für Widerstandskraft und Flexibilität unter Druck."
+          "answer": "Wo hast du den Frosch zuletzt gesehen? Vielleicht genügte dir ein Rascheln im Schilf, um dir vorzustellen, dass er sein Versteck erreicht hat."
         },
         {
           "question": "Was bedeuten Frosch und Schlange in der Bibel?",
@@ -857,9 +857,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du willst die Frösche aufnehmen, doch als die Schlange auftaucht, verstummt der Chor. Welche Stimme hast du in der plötzlichen Stille vermisst?",
     "seoTitle": "Schlange und Frosch im Traum: Wandel trifft Verletzlichkeit",
     "seoDescription": "Von Schlange und Frosch träumen – die Schlange frisst oder jagt den Frosch: Wandlung, die Empfindsames bedroht, mit Exodus- und islamischer Deutung.",
-    "shortMeaning": "Wandlung trifft Verletzlichkeit: eine Veränderung, die etwas Kleines und Empfindsames bedroht, oder eine Erneuerung, die einen Räuber überleben muss.",
     "updatedAt": "2026-12-18"
   },
   "earthquake-and-tsunami": {
@@ -920,7 +920,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Sagt der Traum eine echte Katastrophe voraus?",
-          "answer": "Nein. Er spiegelt Stress, Angst oder aufgenommene Nachrichten, keine Prognose."
+          "answer": "Nein. Erinnerungen an Nachrichtenbilder können mit eigenen Sorgen zusammenkommen. Für die tatsächliche Lage vor Ort sind die örtlichen Warnmeldungen maßgeblich."
         },
         {
           "question": "Was, wenn ich beides überlebe?",
@@ -936,9 +936,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du sammelst noch die Scherben nach dem Erdbeben ein, da kommt die Welle. Wie viel Zeit blieb dir, den ersten Schreck zu verarbeiten?",
     "seoTitle": "Erdbeben und Tsunami im Traum: erst der Schock, dann die Welle",
     "seoDescription": "Von einem Erdbeben mit anschließendem Tsunami träumen: ein Stoß gegen dein Fundament und die Gefühlswelle danach. Überleben, Flucht und Glaubensdeutungen.",
-    "shortMeaning": "Ein Schock, dem eine Flut folgt: plötzliche Instabilität, die eine Welle von Gefühlen freisetzt, oder eine Krise, die die nächste auslöst.",
     "updatedAt": "2026-12-18"
   },
   "ghost-and-demon": {
@@ -1015,9 +1015,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Am Klang seiner Schritte erkennst du deinen Großvater. Was geschah zwischen der Freude über das Wiedersehen und der Angst vor einem Dämon?",
     "seoTitle": "Geister und Dämonen im Traum: Angst, Schuld und Schutz",
     "seoDescription": "Von Geistern und Dämonen träumen: unverarbeitete Erinnerung trifft heftige Angst. Was es bedeutet, der Bezug zur Schlafparalyse und Schutz im Glauben.",
-    "shortMeaning": "Angst aus der Vergangenheit trifft eine dunklere Bedrohung: unverarbeitete Erinnerung und Schuld, spirituelle Angst oder eine Nacht, die sich heimgesucht anfühlt.",
     "updatedAt": "2026-12-18"
   },
   "shark-and-crocodile": {
@@ -1086,7 +1086,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Was, wenn ich entkomme?",
-          "answer": "Entkommen zeigt Widerstandskraft und die Fähigkeit, Abstand zu gewinnen."
+          "answer": "Erinnere dich an den ersten sicheren Ort. Hattest du ihn schon vorher gesehen oder hat dir jemand vom Ufer aus einen Weg gezeigt?"
         },
         {
           "question": "Was ist die spirituelle Bedeutung?",
@@ -1094,9 +1094,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Unter dem Steg schwimmt ein Hai, am Ufer wartet ein Krokodil. Was hilft dir, einen Ausweg zu finden, wenn der vertraute Rückweg versperrt scheint?",
     "seoTitle": "Hai und Krokodil im Traum: Gefahr im tiefen Wasser",
     "seoDescription": "Von Hai und Krokodil träumen: Bedrohung an jedem Ufer. Was Angriffe, Kämpfe und Flucht bedeuten, mit Leviathan-Deutung und islamischer Lesart.",
-    "shortMeaning": "Zwei Räuber im tiefen Wasser: überwältigende emotionale Gefahr, rücksichtslose Menschen von mehreren Seiten oder Angst ohne sicheren Ort zum Schwimmen.",
     "updatedAt": "2026-12-18"
   },
   "shark-and-dolphin": {
@@ -1157,7 +1157,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Was, wenn ein Delfin mich vor einem Hai rettet?",
-          "answer": "Oft rechtzeitige Hilfe – durch andere Menschen oder deine eigenen Kräfte."
+          "answer": "Wie leicht fiel es dir, dem Delfin zu folgen? Die Begegnung kann daran erinnern, wie du Hilfe annimmst, wenn du die Lage selbst kaum überblickst."
         },
         {
           "question": "Was, wenn ein Hai einen Delfin angreift?",
@@ -1173,9 +1173,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Alle laufen ins Wasser, um den Delfin zu sehen. Ein Kind zeigt auf eine zweite Flosse. Was sagst du, wenn es fragt, ob das ein Hai sein könnte?",
     "seoTitle": "Hai und Delfin im Traum: Gefahr und Rettung",
     "seoDescription": "Von Haien und Delfinen träumen: Bedrohung und Güte im selben Wasser. Was es bedeutet, wenn ein Delfin dich vor einem Hai schützt – mit Glaubensdeutungen.",
-    "shortMeaning": "Bedrohung und Rettung im selben Wasser: Gefahr neben Freundlichkeit oder emotionale Tiefen, in denen Räuber und Beschützer leben.",
     "updatedAt": "2026-12-18"
   },
   "snake-and-tiger": {
@@ -1205,7 +1205,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
       ],
       "biblical": [
         "Tiger kommen in der Bibel nicht vor, doch die Schrift unterscheidet Arten der Gefahr: der umhergehende Löwe und die listige Schlange beschreiben beide den Widersacher (1. Petrus 5,8; 1. Mose 3). Dieser Kontrast hilft zu fragen, ob du offener Einschüchterung oder stiller Versuchung gegenüberstehst.",
-        "Für beides gilt derselbe Rat: nüchtern sein, wachen, fest im Glauben widerstehen. Psalm 91,13 verheißt, über Löwen und Ottern zu gehen – ausgeführt unter Löwe und Schlange."
+        "Psalm 91 verwendet das Bild eines Weges über gefährliche Tiere. Woran würdest du auf deinem Weg merken, dass du trotz deiner Angst wieder aufmerksam und besonnen handeln kannst?"
       ],
       "commonScenarios": [
         {
@@ -1252,9 +1252,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Der Tiger füllt das ganze Bild. Erst auf dem Foto siehst du die Schlange neben deinem Schuh. Was entgeht dir, wenn du dich ganz auf ein Ziel konzentrierst?",
     "seoTitle": "Schlange und Tiger im Traum: List gegen rohe Kraft",
     "seoDescription": "Von Schlange und Tiger träumen – kämpfend, beißend oder dich verfolgend: verborgene List gegen offene Kraft und was der Sieger über deine Lage verrät.",
-    "shortMeaning": "List gegen rohe Kraft: eine leise und eine offene Bedrohung oder Instinkt und Leidenschaft im Streit um die Kontrolle.",
     "updatedAt": "2026-12-18"
   },
   "music": {
@@ -1316,9 +1316,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Noch bevor der Titel des Liedes einfällt, klopft die Hand schon den Takt. Ein paar Töne können eine ganze Autofahrt mit dem Vater zurückbringen.",
     "seoTitle": "Musik im Traum: Lieder, Singen und Musiknoten deuten",
     "seoDescription": "Was kann Musik im Traum bedeuten? Bekannte Lieder, Singen, Konzerte, laute Musik und Noten aus psychologischer, spiritueller und religiöser Sicht.",
-    "shortMeaning": "Gefühlsausdruck, persönliche Erinnerungen, Zugehörigkeit und Raum für die eigene Stimme.",
     "updatedAt": "2026-12-18"
   },
   "golden-swan": {
@@ -1376,9 +1376,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "seoDescription": "Auf dem See glänzt ein Schwan golden, auf dem Foto ist er weiß. Was bleibt von einem kostbaren Augenblick, wenn niemand ihn mit dir gesehen hat?",
+    "shortMeaning": "Der Schwan glänzt golden, auf dem Foto bleibt er weiß. Manchmal zeigt sich erst beim Versuch, einen Augenblick zu teilen, was ihn so kostbar macht.",
     "seoTitle": "Goldener Schwan im Traum: Anmut, die sich als Schatz erweist",
-    "seoDescription": "Ein goldener Schwan in Ihrem Traum? Was das seltene Bild über Wert, Hingabe und ans Licht kommende Gaben sagt – mit psychologischer, islamischer und biblischer Deutung.",
-    "shortMeaning": "Seltener Wert wird sichtbar: Anmut, die sich als Schatz erweist, eine Liebe oder Begabung, die kostbar ist, oder Schönheit, die bewahrt und nicht ausgegeben werden will.",
     "updatedAt": "2026-12-18"
   },
   "flying-cow": {
@@ -1436,9 +1436,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Hoch über der Brücke fliegt eine Kuh am Zugfenster vorbei. Ein Kind winkt ihr zu. Wie leicht fällt es, sich auf diesen seltsamen Anblick einzulassen?",
     "seoTitle": "Fliegende Kuh im Traum: wenn das Unmögliche abhebt",
     "seoDescription": "Eine Kuh am Traumhimmel? Was das surreale Bild über Versorgung, Pflicht und unmögliche Hoffnungen sagt – mit psychologischer, islamischer und biblischer Deutung.",
-    "shortMeaning": "Das Unmögliche hebt ab: Versorgung, die sich vom Boden löst, eine heilige Pflicht, die sich losmacht, oder eine Hoffnung, die nicht vernünftig bleiben will.",
     "updatedAt": "2026-12-18"
   },
   "garden": {
@@ -1495,9 +1495,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "seoDescription": "Was bedeutet der Garten im Traum, wenn plötzlich Bohnen auf dem vertrauten Weg wachsen? Wie Erinnerungen und Veränderungen in der Familie zusammenfinden.",
+    "shortMeaning": "Die alte Gießkanne steht noch da, der Weg durch Großmutters Garten ist verschwunden. Was macht einen vertrauten Ort nach Jahren wieder zum Zuhause?",
     "seoTitle": "Traumdeutung Garten: Wachstum, Pflege und Innenleben",
-    "seoDescription": "Ein blühender, verwilderter oder geheimer Garten im Traum? Was er über Pflege und Vernachlässigung verrät — mit psychologischer, islamischer und biblischer Deutung.",
-    "shortMeaning": "Kultiviertes Wachstum, geduldige Pflege und ihre sichtbaren Früchte, ein eigener innerer Raum und das, was unter deiner Aufmerksamkeit blüht oder verdorrt.",
     "updatedAt": "2026-12-18"
   },
   "baby-and-water": {
@@ -1557,7 +1557,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Kündigt der Traum eine Schwangerschaft an?",
-          "answer": "Nein. Ein geträumtes Baby bestätigt und prognostiziert keine Schwangerschaft."
+          "answer": "Eine Schwangerschaft lässt sich daran nicht erkennen. Das Baden kann dich an den Augenblick erinnern, in dem dir zum ersten Mal jemand ein Baby anvertraut hat."
         },
         {
           "question": "Wird das geträumte Ertrinken passieren?",
@@ -1573,9 +1573,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Das Handtuch liegt außer Reichweite, das Baby sitzt in der Wanne. Wie leicht fiel es dir, die Hilfe aus dem Flur anzunehmen?",
     "seoTitle": "Baby im Wasser im Traum: Baden, Hineinfallen und Rettung",
     "seoDescription": "Ein ruhiges Baby baden ist etwas anderes als ein Sturz ins Wasser. Deutungen zu Fürsorge und Verantwortung ohne Schwangerschafts- oder Unfallvorhersage.",
-    "shortMeaning": "Ein friedliches Bad und ein Baby, das ins Wasser fällt, sind unterschiedliche Szenen. Der Traum kann Fürsorge und Verantwortung berühren, sagt aber keinen Schaden voraus.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-snake": {
@@ -1647,13 +1647,13 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Verspricht die getötete Schlange einen Erfolg?",
-          "answer": "Nein. Ein gelöstes Traumgeschehen garantiert keinen Ausgang im Wachleben."
+          "answer": "Nein. Beobachte lieber, ob du nach dem Ende der Begegnung noch immer die Schwelle im Auge behalten hast. Manchmal bleibt die Wachsamkeit länger als der Anlass."
         }
       ]
     },
+    "shortMeaning": "Zwischen den Pfoten deiner Katze bewegt sich eine Schlange. Warst du erleichtert, dass die Katze dich aufhielt, oder hattest du Angst um sie?",
     "seoTitle": "Katze und Schlange im Traum: Schutz, Kampf oder Ruhe",
     "seoDescription": "Eine Katze schützt dich vor einer Schlange, wird gebissen oder lebt friedlich mit ihr. Deutungen nach Handlung und Gefühl, ohne verborgene Feinde zu unterstellen.",
-    "shortMeaning": "Eine Katze, die dich vor einer Schlange schützt, kann Rückhalt oder den Wunsch nach Sicherheit ausdrücken. Der Traum entlarvt keine Feinde; entscheidend ist dein Erleben.",
     "updatedAt": "2026-12-18"
   },
   "dead-rabbit": {
@@ -1725,9 +1725,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Ein totes Kaninchen unter der Schubkarre kann Erinnerungen an ein Haustier wecken. Was hättest du in diesem Moment gern für das Tier getan?",
     "seoTitle": "Totes Kaninchen im Traum: Verlust, Fürsorge und Erinnerung",
     "seoDescription": "War es dein Haustier oder ein unbekanntes Kaninchen? Deutungen zu Trauer, Schuldgefühlen und Rettungsversuchen, ohne einen Todesfall vorherzusagen.",
-    "shortMeaning": "Ein totes Kaninchen kann Trauer, Hilflosigkeit oder Erinnerungen an ein Haustier wecken. Der Traum kündigt keinen Tod an und beweist kein Versagen bei der Fürsorge.",
     "updatedAt": "2026-12-18"
   },
   "dog-and-snake": {
@@ -1799,9 +1799,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Dein Hund bleibt auf der Brücke stehen und du entdeckst eine Schlange. Wann hast du gemerkt, dass es sich lohnt, auf sein Zögern zu achten?",
     "seoTitle": "Hund und Schlange im Traum: Schutz, Biss und Konflikt",
     "seoDescription": "Ein Hund verteidigt dich, wird gebissen oder kämpft mit einer Schlange. Deutungen zu Handlung und Gefühl, ohne Verrat oder kommende Verletzungen vorherzusagen.",
-    "shortMeaning": "Hund und Schlange können Schutz, Sorge um ein Tier oder einen Konflikt in den Vordergrund rücken. Die Handlung zählt; der Traum identifiziert keinen realen Feind.",
     "updatedAt": "2026-12-18"
   },
   "hurricane": {
@@ -1852,11 +1852,11 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Sagt ein Hurrikantraum eine Katastrophe voraus?",
-          "answer": "Nein. Träume liefern keine Wetterprognosen und bestimmen keine persönlichen Ereignisse."
+          "answer": "Nein. Der fliegende Gartentisch kann mehrere Sorgen um vertraute Menschen in einem einzigen Bild bündeln. Nach wem wolltest du zuerst sehen?"
         },
         {
           "question": "Was bedeutet es, den Hurrikan zu überleben?",
-          "answer": "Das kann Widerstandskraft, Erleichterung oder die Sehnsucht nach Zuversicht ausdrücken."
+          "answer": "Was hast du gesucht, als du wieder nach draußen konntest? Vielleicht ging es dir vor allem darum, die Stimmen deiner Nachbarn wiederzuhören."
         },
         {
           "question": "Sind Hurrikan und Tornado im Traum dasselbe?",
@@ -1864,9 +1864,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Der Hurrikan reißt den Gartentisch samt Schirm mit sich. Wem gilt die erste Sorge, wenn plötzlich die ganze Nachbarschaft betroffen ist?",
     "seoTitle": "Hurrikan im Traum: Schutz, Umbruch und was Bestand hat",
     "seoDescription": "Was bedeutet ein Traum von einem Hurrikan? Deutungen zu herannahendem Wind, Zuflucht, Haus und Stille danach aus mehreren Perspektiven.",
-    "shortMeaning": "Eine Krise, die an Kraft gewinnt, die Suche nach Schutz und das, was danach Bestand hat.",
     "updatedAt": "2026-12-18"
   },
   "mud": {
@@ -1929,9 +1929,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Im Garten stört der Schlamm an den Stiefeln kaum. Im Flur fällt jeder Abdruck auf. Wer könnte die Spuren sehen, die man hinterlässt?",
     "seoTitle": "Schlamm im Traum: Spuren, Scham und unfertige Vorhaben",
     "seoDescription": "Schlamm an den Schuhen oder mitten auf dem Weg: Welche Rolle spielen Anstrengung, Ordnung und eigene Erinnerungen in Ihrem Traum?",
-    "shortMeaning": "Sichtbare Spuren, Sorge um den eigenen Eindruck und Vorhaben, die noch keine feste Form haben.",
     "updatedAt": "2026-12-18"
   },
   "sinking-in-mud": {
@@ -1982,7 +1982,7 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Ist das eine Warnung vor echter Gefahr?",
-          "answer": "Aus dem Traumbild allein lässt sich keine zukünftige Gefahr ableiten."
+          "answer": "Der Traum allein sagt keine Gefahr voraus. Das langsame Versinken kann aber anschaulich machen, wie anstrengend sich eine lange Wartezeit für Sie anfühlt."
         },
         {
           "question": "Ist Schlamm hier dasselbe wie Treibsand?",
@@ -1994,9 +1994,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Der Schlamm steigt am Stiefel immer höher. Wann kam der Gedanke, dass es diesmal ohne fremde Hilfe schwierig werden könnte?",
     "seoTitle": "Im Schlamm versinken im Traum: Halt und Hilfe finden",
     "seoDescription": "Feststecken, tiefer einsinken oder herausgezogen werden: Erkunden Sie den Traum anhand seiner Wendepunkte, ohne daraus eine Vorhersage zu machen.",
-    "shortMeaning": "Fehlender Halt, schwer lösbare Verpflichtungen und erreichbare Unterstützung.",
     "updatedAt": "2026-12-18"
   },
   "walking-in-mud": {
@@ -2059,9 +2059,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Der Bus steht schon an der Haltestelle, doch die Holzplanken enden mitten im Schlamm. Wer bestimmt auf diesem Weg das Tempo?",
     "seoTitle": "Durch Schlamm gehen im Traum: Mühe und das eigene Tempo",
     "seoDescription": "Schwere Schritte, festsitzende Schuhe oder endlich fester Boden: Fragen zu einem Traum, in dem das Vorankommen ungewöhnlich viel Kraft kostet.",
-    "shortMeaning": "Mühsames Vorankommen, fremde Zeitvorgaben und die Suche nach günstigeren Bedingungen.",
     "updatedAt": "2026-12-18"
   },
   "pope": {
@@ -2137,9 +2137,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Der Papst braucht deine Hilfe am Fahrkartenautomaten. Was wolltest du ihn fragen, als ihr für einen Moment die Rollen getauscht habt?",
     "seoTitle": "Papst im Traum: Segen, Gespräch und Autorität verstehen",
     "seoDescription": "Der Papst spricht mit dir, segnet dich oder besucht dein Zuhause: mögliche Bezüge zu Glauben und Anerkennung, ohne den Traum als Auftrag zu behandeln.",
-    "shortMeaning": "Der Papst kann Glauben, Autorität, Anerkennung oder persönliche Erinnerungen aufrufen. Die Begegnung und dein Gefühl zählen; der Traum schreibt keine Glaubensentscheidung vor.",
     "updatedAt": "2026-12-18"
   },
   "sick-family-member": {
@@ -2215,9 +2215,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Dein Bruder fragt im Wartezimmer nach dem Einkauf. Manchmal hilft eine vertraute Aufgabe, wenn du dir um einen Angehörigen Sorgen machst.",
     "seoTitle": "Krankes Familienmitglied im Traum: Sorge und Fürsorge",
     "seoDescription": "Ist dein Angehöriger tatsächlich krank oder nur im Traum? Deutungen zu Pflege, Warten und Hilflosigkeit, ohne Diagnose oder Vorhersage des Krankheitsverlaufs.",
-    "shortMeaning": "Ein kranker Angehöriger im Traum kann Sorge, Verantwortung oder Hilflosigkeit ausdrücken. Der Traum stellt keine Diagnose und sagt keine Genesung voraus.",
     "updatedAt": "2026-12-18"
   },
   "snake-and-fish": {
@@ -2273,11 +2273,11 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Zählt ein Aal als Schlange und Fisch?",
-          "answer": "Nicht unbedingt. Ein einzelner langer Fisch verlangt keine Deutung zweier Tiere."
+          "answer": "Ein Aal kann dich durch seine Bewegung an eine Schlange erinnern. Wenn du nur ein Tier gesehen hast, musst du keine Begegnung zwischen zwei Arten hineinlesen."
         },
         {
           "question": "Kündigen die Fische Geld an?",
-          "answer": "Nein. Der Traum prognostiziert weder Einkommen noch Gewinne oder Verluste."
+          "answer": "Ein bestimmter Gewinn lässt sich daraus nicht ableiten. Denk lieber daran, wer die Fische füttern wollte und was die Person dabei von dir erwartete."
         },
         {
           "question": "Bedeutet die Schlange Verrat?",
@@ -2285,13 +2285,13 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Macht klares Wasser den Traum positiv?",
-          "answer": "Sicht kann Orientierung und Sicherheit beeinflussen, bestimmt aber keinen Ausgang."
+          "answer": "Du kannst die Tiere besser unterscheiden. Das kann beruhigen oder dich erst auf eine Bewegung aufmerksam machen, die du vorher lieber nicht gesehen hättest."
         }
       ]
     },
+    "shortMeaning": "Zwischen den Fischen bewegt sich etwas, das wie eine Schlange aussieht. Was sagst du dem Kind am Steg, solange du dir selbst noch unsicher bist?",
     "seoTitle": "Schlange und Fisch im Traum: Zwei Tiere oder ein Aal?",
     "seoDescription": "Sahst du eine Schlange bei Fischen oder einen einzigen langen Fisch? Deutungen zu Wasser, Jagd und deiner Rolle, ohne Geld oder Verrat vorherzusagen.",
-    "shortMeaning": "Unterscheide zuerst eine Schlange neben Fischen von einem aalartigen Tier. Das Geschehen kann Neugier oder Verletzlichkeit wecken, sagt aber keinen Gewinn oder Verrat voraus.",
     "updatedAt": "2026-12-18"
   },
   "snake-and-rat": {
@@ -2363,9 +2363,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Eben wolltest du die Ratte noch loswerden. Jetzt versperrt ihr eine Schlange den Ausgang. Was hat dein Mitgefühl für das kleine Tier geweckt?",
     "seoTitle": "Schlange und Ratte im Traum: Verfolgung und Verletzlichkeit",
     "seoDescription": "Eine Schlange jagt oder verschlingt eine Ratte oder Maus. Deutungen zu Flucht und Eingreifen, ohne Angehörigen Feindschaft oder Täuschung zu unterstellen.",
-    "shortMeaning": "Eine Schlange auf der Jagd nach einem Nagetier kann Verletzlichkeit oder den Wunsch zu helfen ansprechen. Der Traum enthüllt keine Feinde oder Absichten von Angehörigen.",
     "updatedAt": "2026-12-18"
   },
   "snake-and-tree": {
@@ -2437,9 +2437,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Beim Äpfelpflücken bewegt sich der Ast unter deiner Hand. Wie verändert die Schlange am Stamm deinen Blick auf den vertrauten Baum?",
     "seoTitle": "Schlange im Baum: Klettern, Herabkommen und Umwinden im Traum",
     "seoDescription": "Eine Schlange klettert am Stamm, ruht auf einem Ast oder kommt herunter. Deutungen zu Bewegung und Abstand, ohne eine Gefahr für Angehörige anzunehmen.",
-    "shortMeaning": "Eine kletternde, herabkommende oder ruhende Schlange im Baum erzeugt unterschiedliche Begegnungen. Beginne bei Bewegung und Abstand; eine Familiengefahr ist daraus nicht abzulesen.",
     "updatedAt": "2026-12-18"
   },
   "swimming-with-whales": {
@@ -2499,11 +2499,11 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Warum hatte ich Angst, obwohl er nicht angriff?",
-          "answer": "Größe, Tiefe und Nähe können genügen, ohne verborgene Feindseligkeit."
+          "answer": "Schon das Geräusch beim Ausatmen kann dich erschrecken, wenn du so nah neben einem riesigen Tier schwimmst und unter dir keinen Grund siehst."
         },
         {
           "question": "Ist Begleitung wichtig?",
-          "answer": "Ja. Unterstützung, gemeinsame Neugier oder Alleinsein verändern die Erfahrung."
+          "answer": "Ja. Vielleicht wolltest du sofort jemanden anstupsen, damit er den zweiten Wal auch sieht. Allein hättest du denselben Augenblick womöglich still genossen."
         },
         {
           "question": "Geht es um Jona oder Yunus?",
@@ -2511,9 +2511,9 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Du hörst einen Wal direkt neben dir ausatmen. Wie viel Abstand brauchst du, um die Begegnung beim Schwimmen genießen zu können?",
     "seoTitle": "Mit Walen schwimmen im Traum: Nähe, Staunen und Angst",
     "seoDescription": "Neben einem Wal schwimmen oder seinen Schatten unter dir sehen: Deutungen zu Abstand, Wellen, Begleitung und dem Weg zurück ans Ufer.",
-    "shortMeaning": "Mit Walen zu schwimmen kann Staunen, Verbundenheit oder Angst vor etwas Großem wecken. Abstand, Meer und Bewegungsfreiheit prägen das Erlebnis.",
     "updatedAt": "2026-12-18"
   }
 };

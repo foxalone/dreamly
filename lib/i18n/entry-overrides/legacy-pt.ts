@@ -48,7 +48,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "Sonhar com furacão prevê desastre?",
-          "answer": "Não. Sonhos não fornecem previsão do tempo nem de acontecimentos pessoais."
+          "answer": "Não dá para saber pela cena que tempo vai fazer. Vale lembrar se você passou a noite preocupado com notícias de uma região onde mora alguém querido."
         },
         {
           "question": "O que significa sobreviver ao furacão?",
@@ -348,7 +348,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "É sinal de gravidez?",
-          "answer": "Não. Um sonho com bebê não confirma nem prevê gravidez."
+          "answer": "O sonho não confirma uma gravidez. Se o bebê ria na banheira, talvez o que tenha ficado seja a lembrança de um momento de intimidade com uma criança."
         },
         {
           "question": "Sonhar com afogamento significa que vai acontecer?",
@@ -504,11 +504,11 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Por que senti medo sem haver ataque?",
-          "answer": "Tamanho, profundidade e proximidade podem assustar sem uma ameaça escondida."
+          "answer": "Talvez a sombra tenha coberto todo o fundo antes de você ver o animal. A incerteza sobre o tamanho do que se aproxima pode assustar mesmo sem agressão."
         },
         {
           "question": "Importa estar acompanhado?",
-          "answer": "Sim. Apoio, curiosidade compartilhada ou solidão mudam a experiência."
+          "answer": "Faz diferença ter com quem dividir o espanto ou sentir que todos nadaram para longe. Quem olhou para você na hora em que a baleia veio respirar?"
         },
         {
           "question": "Tem relação com Jonas ou Yunus?",
@@ -726,7 +726,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "Os peixes anunciam dinheiro?",
-          "answer": "Não. O sonho não permite prever renda, ganhos ou perdas."
+          "answer": "A quantidade de peixes na rede não prevê ganhos. Você pensava no preço da pesca ou estava mais interessado em entender o que se mexia no meio dela?"
         },
         {
           "question": "A cobra indica traição?",
@@ -1089,9 +1089,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Um recado entre seus pais pode trazer de volta o papel que você tinha na infância. Você ainda se sente responsável por fazer os dois conversarem?",
     "seoTitle": "Sonhar com pai e mãe juntos: significado",
     "seoDescription": "Sonhar com sua mãe e seu pai — felizes, brigando ou já falecidos: padrões de família, cuidado e autoridade, com o Alcorão 17:23 e Êxodo 20:12.",
-    "shortMeaning": "Suas origens numa cena só: o vínculo com os pais, os padrões da família, cuidado e autoridade, e como a relação deles continua viva em você.",
     "updatedAt": "2026-12-18"
   },
   "being-chased-and-flying": {
@@ -1168,9 +1168,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Seguir pedalando no ar quando já não há passos atrás de você pode lembrar quanto custa relaxar depois de uma fuga.",
     "seoTitle": "Sonhar que é perseguido e sai voando: significado",
     "seoDescription": "Sonhar que alguém te persegue e você foge voando: escape, nova perspectiva ou fuga do problema. O que significa não conseguir subir, com o Salmo 55:6.",
-    "shortMeaning": "Fugir da pressão subindo acima dela: escapar de uma ameaça, ganhar perspectiva ou evitar um problema que continua atrás.",
     "updatedAt": "2026-12-18"
   },
   "storm-and-tree": {
@@ -1230,7 +1230,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "E se a árvore aguentar a tempestade?",
-          "answer": "Árvore de pé geralmente fala de resiliência e raízes fundas."
+          "answer": "Lembre se ela vergava com as rajadas ou se havia alguém sustentando o tronco. Essa diferença pode destacar a sua flexibilidade ou o apoio recebido durante uma fase difícil."
         },
         {
           "question": "O que significa árvore caindo em cima da casa?",
@@ -1242,13 +1242,13 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "É mau sinal?",
-          "answer": "Aponta estresse e necessidade de enraizamento, não uma perda certa."
+          "answer": "A cena não anuncia uma perda. O que preocupava você quando o vento apertou, o risco de perder a sombra da árvore ou a possibilidade de um galho atingir alguém?"
         }
       ]
     },
+    "shortMeaning": "Quando o galho para de bater na janela, aquilo que você procura primeiro no jardim pode revelar o que mais temia perder.",
     "seoTitle": "Sonhar com tempestade e árvore: raízes sob pressão",
     "seoDescription": "Sonhar com temporal e árvores que envergam, caem ou são atingidas por raio: estabilidade à prova, com o Salmo 1 e a surata 14 do Alcorão.",
-    "shortMeaning": "Raízes postas à prova: estabilidade sob tempo ruim emocional, bases da família sacudidas ou uma força que enverga sem quebrar.",
     "updatedAt": "2026-12-18"
   },
   "teeth-and-hair": {
@@ -1320,13 +1320,13 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "E se crescerem de novo?",
-          "answer": "Crescer de novo geralmente fala de recuperação e confiança renovada."
+          "answer": "Talvez a mudança devolva a vontade de sorrir ou de sair sem esconder o cabelo. Em que situação você gostaria de se sentir à vontade de novo?"
         }
       ]
     },
+    "shortMeaning": "Achar um dente entre os fios de cabelo antes da foto de família pode revelar o receio de que os outros percebam uma mudança em você.",
     "seoTitle": "Sonhar com dente e cabelo caindo: perda de controle",
     "seoDescription": "Sonhar que os dentes e o cabelo caem ao mesmo tempo: medo de perder força, aparência e controle. O que significam espelho, esconder e ver crescer de novo.",
-    "shortMeaning": "Medo de perder o que mostra força e vitalidade: aparência, confiança, envelhecimento e controle escapando juntos.",
     "updatedAt": "2026-12-18"
   },
   "fish-and-water": {
@@ -1387,7 +1387,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "O que significa peixe em água limpa?",
-          "answer": "Geralmente, clareza, boa sorte e crescimento num ambiente favorável."
+          "answer": "A água limpa permite acompanhar cada movimento. Você aproveitou para admirar o peixe ou ficou preocupado porque ele já não tinha onde se esconder?"
         },
         {
           "question": "E se a água estiver suja?",
@@ -1482,9 +1482,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Quando o leão recua e revela a cobra no caminho, você pode descobrir o cuidado que existe no gesto de parar.",
     "seoTitle": "Sonhar com leão e cobra: coragem contra o engano",
     "seoDescription": "Sonhar com leão e cobra: coragem aberta contra engano escondido. O que significa o leão matar a cobra ou a cobra picar o leão, com o Salmo 91:13.",
-    "shortMeaning": "Coragem diante do perigo escondido: força aberta contra engano, autoridade desafiada por uma ameaça silenciosa ou proteção sob pressão.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-bird": {
@@ -1552,7 +1552,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "É sonho de mau agouro?",
-          "answer": "Não. Mostra uma tensão que merece atenção, não um destino fixo."
+          "answer": "Nada na cena permite prever um acidente. Tente lembrar se você se preocupou mais com a liberdade do pássaro ou com o risco de o gato cair da janela."
         },
         {
           "question": "O que significa gato e passarinho em paz?",
@@ -1560,9 +1560,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Você espanta o pássaro para salvá-lo e recebe um olhar surpreso do gato. Que preço tem contrariar quem você ama para proteger outro ser?",
     "seoTitle": "Sonhar com gato e passarinho: instinto e esperança frágil",
     "seoDescription": "Sonhar com gato e passarinho: uma esperança ao alcance do perigo. O que significa o gato caçar, perseguir ou ficar amigo do pássaro, com leituras de fé.",
-    "shortMeaning": "O instinto espreitando a liberdade: uma esperança ao alcance do perigo, ou a tensão entre ficar no chão e voar.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-rat": {
@@ -1638,9 +1638,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "O gato vigia o buraco mesmo depois que o rato escapa. Talvez valha a pena mudar de lugar para enxergar o que mudou.",
     "seoTitle": "Sonhar com gato e rato: a brincadeira da perseguição",
     "seoDescription": "Sonhar com gato e rato: um problema que sempre escapa, a dinâmica de gato e rato e o que significa pegar, perder ou ver a caça invertida.",
-    "shortMeaning": "A perseguição entre controle e um problema que escapa: brincar de gato e rato com uma preocupação ou com outra pessoa.",
     "updatedAt": "2026-12-18"
   },
   "lion-and-tiger": {
@@ -1859,7 +1859,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "E se o sapo escapar?",
-          "answer": "Geralmente fala de resiliência e flexibilidade diante da pressão."
+          "answer": "Repare em como ele saiu do alcance da cobra. Encontrar uma fresta, mudar de rumo e receber ajuda de alguém sugerem maneiras diferentes de lidar com um aperto."
         },
         {
           "question": "O que cobra e sapo significam na Bíblia?",
@@ -2100,7 +2100,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "E se eu fugir?",
-          "answer": "Fugir mostra resiliência e capacidade de se afastar do que ameaça."
+          "answer": "Ao se afastar, você talvez tenha encontrado uma saída que ninguém no barco enxergava. O alívio veio quando chegou à terra ou só depois de ver todos em segurança?"
         },
         {
           "question": "Qual o significado espiritual?",
@@ -2179,7 +2179,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "É sonho bom ou ruim?",
-          "answer": "É misto: reconhece o perigo, mas também mostra proteção e resiliência."
+          "answer": "O prazer de avistar o golfinho pode coexistir com o susto do segundo vulto. Qual emoção ficou quando você já não conseguia ver nenhum dos dois?"
         },
         {
           "question": "O que o mar representa?",
@@ -2219,7 +2219,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
       ],
       "biblical": [
         "O tigre não aparece na Bíblia, mas as Escrituras contrapõem dois tipos de perigo: o leão que ronda e a serpente sutil descrevem o adversário (1 Pedro 5:8; Gênesis 3). Esse contraste ajuda a perguntar se o que você enfrenta é intimidação aberta ou tentação silenciosa.",
-        "Para os dois casos, o conselho é o mesmo: ser sóbrio, vigiar e resistir firme na fé. O Salmo 91:13 promete pisar o leão e a víbora, como discutimos em leão e cobra."
+        "Ao recordar o Salmo 91, verso 13, pense no amparo que você procura ao atravessar um caminho difícil. De quem gostaria de ter companhia quando o medo dificulta escolher por onde seguir?"
       ],
       "commonScenarios": [
         {
@@ -2352,7 +2352,7 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         "Lido assim, o sonho convida ao discernimento mais que à aquisição. Algo na sua vida pede para ser separado — o leite da água, o de fato precioso do meramente brilhante — e o sonho apresenta a faculdade capaz disso como já sua, já flutuando. Tesouro dessa espécie se contempla, não se gasta; a resposta que pede é atenção, gratidão e um olho mais quieto para o que de verdade [reluz](/dreams/gold)."
       ],
       "islamic": [
-        "No versículo 41 da surata An-Nur, o Alcorão menciona as aves de asas abertas entre os seres que glorificam a Deus. Repare como o cisne continua nadando depois que o brilho desaparece. O que ainda encanta naquele movimento? A cor das penas não permite concluir que você vai receber dinheiro nem serve para medir a qualidade da sua fé. A beleza da cena já merece atenção."
+        "A passagem de An-Nur, no versículo 41, convida a pensar na glorificação de Deus até no voo dos pássaros. Quando o último raio de sol se apaga, o cisne continua nadando. Que detalhe do movimento ainda prende sua atenção? É possível agradecer pela beleza que você viu sem calcular o preço das penas ou esperar que o brilho se transforme em dinheiro."
       ],
       "biblical": [
         "À Escritura pertence um dos versos mais belos sobre ave dourada: «asas de pomba cobertas de prata, e as suas penas de ouro amarelo» (Salmo 68:13) — beleza concedida depois da fadiga a quem antes jazia entre as panelas. O cisne dourado senta-se com naturalidade ao lado dessa promessa: graça que passou pela cozinha e pela lama e agora aparece no acabamento verdadeiro. A pergunta do sonho, nessa chave, é se você sabe ver o dourado que Deus já pôs sobre as coisas comuns e fiéis da sua vida."
@@ -2390,9 +2390,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "O cisne que perde o brilho na foto pode deixar saudade de alguém com quem você gostaria de dividir aquele momento.",
     "seoTitle": "Sonhar com cisne dourado: a graça revelada como tesouro",
     "seoDescription": "Um cisne dourado deslizando pelo seu sonho? O que essa imagem rara diz sobre valor, devoção e talentos vindo à luz: leitura psicológica, islâmica e bíblica.",
-    "shortMeaning": "Valor raro tornado visível: graça revelada como tesouro, um amor ou talento mostrado como precioso, ou beleza que pede para ser guardada e não gasta.",
     "updatedAt": "2026-12-18"
   },
   "flying-cow": {
@@ -2450,9 +2450,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Ver uma vaca voar pela janela do trem pode dar vontade de dividir com alguém a alegria de ver acontecer uma coisa que parecia impossível.",
     "seoTitle": "Sonhar com vaca voadora: quando o impossível levanta voo",
     "seoDescription": "Uma vaca cruzando o céu do sonho? O que essa imagem surreal diz sobre sustento, dever e esperanças impossíveis: leitura psicológica, islâmica e bíblica.",
-    "shortMeaning": "O impossível levantando voo: a provisão solta do chão, um dever sagrado que se desamarra ou uma esperança que se recusa a ser realista.",
     "updatedAt": "2026-12-18"
   },
   "garden": {
@@ -2509,9 +2509,9 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "seoDescription": "Você volta ao jardim da sua avó e encontra feijão no lugar do caminho. Entenda por que uma mudança tão pequena pode mexer com a memória da família.",
+    "shortMeaning": "Voltar a um jardim que outra pessoa mudou pode revelar quanto da sua história você deseja guardar e o que já consegue dividir.",
     "seoTitle": "Sonhar com jardim: crescimento, cuidado e vida interior",
-    "seoDescription": "Um jardim florido, abandonado ou secreto no sonho? O que ele diz sobre o que você cultiva e o que deixa de lado, com leitura psicológica, islâmica e bíblica e 7 cenários.",
-    "shortMeaning": "Crescimento cultivado, o cuidado paciente e seus frutos visíveis, um espaço interior só seu e o que floresce ou murcha conforme a sua atenção.",
     "updatedAt": "2026-12-18"
   }
 };

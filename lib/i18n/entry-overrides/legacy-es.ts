@@ -73,9 +73,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Un recado entre tus padres te devuelve al lugar que ocupabas de niño. ¿Qué parte de ese papel sigues desempeñando hoy?",
     "seoTitle": "Soñar con mamá y papá juntos: significado",
     "seoDescription": "Soñar con tu mamá y tu papá —felices, peleando o ya fallecidos—: patrones familiares, cuidado y autoridad, con el Corán 17:23 y Éxodo 20:12.",
-    "shortMeaning": "Tus orígenes en una sola escena: el vínculo con tus padres, los patrones familiares, cuidado y autoridad, y cómo su relación sigue viva en ti.",
     "updatedAt": "2026-12-18"
   },
   "being-chased-and-flying": {
@@ -152,9 +152,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Si sigues corriendo en el aire cuando ya nadie te persigue, quizá tu cuerpo aún recuerde el esfuerzo de escapar.",
     "seoTitle": "Soñar que te persiguen y sales volando: significado",
     "seoDescription": "Soñar que te persiguen y escapas volando: huida, nueva perspectiva o evasión. Qué significa no poder elevarte, con el Salmo 55:6 y lecturas islámicas.",
-    "shortMeaning": "Escapar de la presión elevándose por encima: huir de una amenaza, ganar perspectiva o evitar un problema que sigue detrás.",
     "updatedAt": "2026-12-18"
   },
   "storm-and-tree": {
@@ -226,13 +226,13 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Es mala señal?",
-          "answer": "Señala estrés y necesidad de arraigo, no una pérdida segura."
+          "answer": "No anuncia una pérdida. Fíjate en lo que buscaste al salir al jardín. ¿Te preocupaba el estado de las raíces o el nido entre las ramas?"
         }
       ]
     },
+    "shortMeaning": "Cuando una rama deja de golpear la ventana, lo primero que buscas en el jardín puede decirte qué temías perder.",
     "seoTitle": "Soñar con tormenta y árboles: raíces bajo presión",
     "seoDescription": "Soñar con una tormenta y árboles que se doblan, caen o reciben un rayo: estabilidad puesta a prueba, con el Salmo 1 y la sura 14 del Corán.",
-    "shortMeaning": "Raíces puestas a prueba: estabilidad bajo mal tiempo emocional, cimientos familiares sacudidos o una fuerza que se dobla sin quebrarse.",
     "updatedAt": "2026-12-18"
   },
   "teeth-and-hair": {
@@ -304,13 +304,13 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Y si vuelven a crecer?",
-          "answer": "Que crezcan de nuevo suele hablar de recuperación y confianza renovada."
+          "answer": "Quizá recuerdes la primera vez que sonreíste de nuevo sin taparte la boca. ¿En qué situación reciente has recuperado una soltura parecida?"
         }
       ]
     },
+    "shortMeaning": "Encontrar un diente entre el pelo justo antes de una foto familiar puede sacar a la luz el temor de que un cambio se haga visible.",
     "seoTitle": "Soñar que se caen los dientes y el cabello: perder el control",
     "seoDescription": "Soñar que se te caen los dientes y el pelo a la vez: miedo a perder fuerza, imagen y control. Qué significan el espejo, esconderlo y que vuelvan a crecer.",
-    "shortMeaning": "Miedo a perder lo que muestra fuerza y vitalidad: apariencia, seguridad, envejecimiento y control que se escapan a la vez.",
     "updatedAt": "2026-12-18"
   },
   "fish-and-water": {
@@ -371,7 +371,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Qué significa soñar con peces en agua clara?",
-          "answer": "Habitualmente, claridad, buena fortuna y crecimiento en un entorno favorable."
+          "answer": "Puedes seguir cada giro del pez. ¿Te daba gusto observarlo o sentías la obligación de vigilar todo lo que pasaba bajo la superficie?"
         },
         {
           "question": "¿Y si el agua está sucia?",
@@ -466,9 +466,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "El paso atrás del león te permite ver la serpiente a tiempo. Quizá estés descubriendo el valor de saber cuándo detenerte.",
     "seoTitle": "Soñar con león y serpiente: coraje ante el engaño",
     "seoDescription": "Soñar con un león y una serpiente: valentía abierta contra engaño escondido. Qué significa que el león la mate o que ella lo muerda, con el Salmo 91:13.",
-    "shortMeaning": "El coraje frente al peligro escondido: fuerza abierta contra engaño, autoridad desafiada por una amenaza silenciosa o protección bajo presión.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-bird": {
@@ -536,7 +536,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Es de mal agüero?",
-          "answer": "No. Describe una tensión que conviene atender, no un destino fijo."
+          "answer": "No predice el destino del pájaro ni el de una persona querida. El instante en que decidiste golpear el cristal puede decirte a quién deseabas proteger."
         },
         {
           "question": "¿Qué significa un gato y un pájaro en paz?",
@@ -544,9 +544,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "Al avisar al pájaro sorprendes a tu propio gato. ¿Qué sientes cuando proteger a alguien significa contrariar a quien quieres?",
     "seoTitle": "Soñar con gato y pájaro: instinto, libertad y esperanza frágil",
     "seoDescription": "Qué significa soñar con un gato y un pájaro: una esperanza al alcance del peligro. Gato que caza, persigue o se hace amigo de un ave, con lecturas de fe.",
-    "shortMeaning": "El instinto acechando a la libertad: una esperanza o un mensaje al alcance del peligro, o la tensión entre quedarse en tierra y volar.",
     "updatedAt": "2026-12-18"
   },
   "cat-and-rat": {
@@ -622,9 +622,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "shortMeaning": "El gato sigue vigilando el agujero por donde la rata ya escapó. ¿Qué detalle se te escapa mientras miras siempre en la misma dirección?",
     "seoTitle": "Soñar con gato y rata (o ratón): el juego de la persecución",
     "seoDescription": "Soñar con un gato y una rata o un ratón: un problema que se escapa, el juego del gato y el ratón y qué significa atraparlo, perderlo o que se invierta la caza.",
-    "shortMeaning": "La persecución entre el control y un problema que se escapa: jugar al gato y al ratón con una preocupación o con otra persona.",
     "updatedAt": "2026-12-18"
   },
   "lion-and-tiger": {
@@ -839,7 +839,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Qué significa que la rana escape?",
-          "answer": "Suele hablar de resiliencia y flexibilidad frente a la presión."
+          "answer": "¿Viste el salto o solo oíste el chapoteo? Quizá te baste una pequeña señal para recuperar la tranquilidad cuando alguien que te importa sale de un apuro."
         },
         {
           "question": "¿Qué significan la rana y la serpiente en la Biblia?",
@@ -1159,7 +1159,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Es un sueño bueno o malo?",
-          "answer": "Es mixto: reconoce el peligro, pero también muestra protección y resiliencia."
+          "answer": "El miedo a la aleta y la alegría de reconocer al delfín pueden convivir. ¿Qué emoción siguió contigo una vez que volviste a la arena?"
         },
         {
           "question": "¿Qué representa el mar?",
@@ -1370,9 +1370,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "seoDescription": "El cisne brilla en el lago, pero sale blanco en la foto. ¿Qué te dice el sueño sobre tu deseo de compartir con alguien un instante de belleza?",
+    "shortMeaning": "Si el cisne pierde su brillo en la foto, quizá te importe tanto compartir el instante como haberlo vivido.",
     "seoTitle": "Soñar con un cisne dorado: la gracia revelada como tesoro",
-    "seoDescription": "¿Un cisne dorado deslizándose por tu sueño? Qué dice esta imagen rara del valor, la devoción y los talentos que salen a la luz: lectura psicológica, islámica y bíblica.",
-    "shortMeaning": "Valor raro hecho visible: gracia revelada como tesoro, un amor o talento mostrado como precioso, o belleza que pide ser cuidada y no gastada.",
     "updatedAt": "2026-12-18"
   },
   "flying-cow": {
@@ -1430,9 +1430,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "seoDescription": "Una vaca vuela junto al tren y nadie se sorprende. Descubre qué cambia al saludarla, reírte o buscar a alguien con quien compartir la escena.",
+    "shortMeaning": "Ver volar una vaca y buscar con quién reírte puede recordarte el placer de dejar en suspenso por un instante lo que creías imposible.",
     "seoTitle": "Soñar con una vaca voladora: cuando lo imposible despega",
-    "seoDescription": "¿Una vaca cruzando el cielo de tu sueño? Qué dice esta imagen surrealista del sustento, el deber y las esperanzas imposibles: lectura psicológica, islámica y bíblica.",
-    "shortMeaning": "Lo imposible despegando: la provisión suelta del suelo, un deber sagrado que pierde amarras o una esperanza que se niega a ser realista.",
     "updatedAt": "2026-12-18"
   },
   "garden": {
@@ -1489,9 +1489,9 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         }
       ]
     },
+    "seoDescription": "Vuelves al jardín de tu abuela y alguien ha plantado judías en el sendero. Explora lo que cambia al compartir un lugar que creías tuyo.",
+    "shortMeaning": "Volver a un jardín que alguien ha cambiado puede despertar la pregunta de qué recuerdos quieres conservar y qué estás dispuesto a compartir.",
     "seoTitle": "Soñar con un jardín: crecimiento, cuidado y vida interior",
-    "seoDescription": "¿Un jardín floreciente, descuidado o secreto en tu sueño? Qué dice de lo que cultivas y lo que desatiendes, con lectura psicológica, islámica y bíblica y 7 escenarios.",
-    "shortMeaning": "Crecimiento cultivado, el cuidado paciente y sus frutos visibles, un espacio interior propio y lo que florece o se marchita según tu atención.",
     "updatedAt": "2026-12-18"
   },
   "baby-and-water": {
@@ -1551,7 +1551,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "¿Este sueño anuncia un embarazo?",
-          "answer": "No. Soñar con un bebé no confirma ni predice un embarazo."
+          "answer": "Un sueño no confirma un embarazo. La escena del baño puede recuperar una experiencia de cuidado o tu inquietud al hacerte cargo de alguien por primera vez."
         },
         {
           "question": "¿Soñar que se ahoga significa que va a pasar?",
@@ -1701,7 +1701,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "¿Anuncia la muerte de alguien?",
-          "answer": "No. Un conejo muerto en un sueño no permite predecir fallecimientos."
+          "answer": "No. Si el conejo se parecía a una mascota querida, quizá reviviste el cariño que le tienes y tu temor a perderla."
         },
         {
           "question": "¿Por qué siento culpa?",
@@ -1841,7 +1841,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
       "faq": [
         {
           "question": "¿Soñar con un huracán anuncia una desgracia?",
-          "answer": "No. El sueño no pronostica fenómenos naturales ni sucesos personales."
+          "answer": "No permite anticipar desgracias. El parasol del vecino volando frente a tu ventana puede mostrar hasta qué punto te importa lo que sucede en tu calle."
         },
         {
           "question": "¿Qué significa sobrevivir al huracán?",
@@ -2266,7 +2266,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
         },
         {
           "question": "¿Los peces anuncian dinero?",
-          "answer": "El sueño no permite pronosticar ingresos, ganancias ni pérdidas."
+          "answer": "Los peces no permiten calcular ganancias o pérdidas. ¿Estabas pensando en su precio o te interesaba sobre todo ver cómo reaccionaban a las migas?"
         },
         {
           "question": "¿La serpiente significa engaño?",
