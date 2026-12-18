@@ -1,6 +1,1022 @@
 import type { EntryL10nOverride } from "./types";
 
 export const EDITED_PT: Record<string, EntryL10nOverride> = {
+  "hurricane": {
+    "sections": {
+      "introduction": [
+        "As palmeiras se dobram diante do hotel e uns dez celulares tocam ao mesmo tempo no corredor. Os hóspedes descem com as malas. Você tenta ligar para quem ficou de buscar você de manhã, mas a cada tentativa fica mais difícil ouvir o sinal de chamada no meio da ventania.",
+        "Vale distinguir as imagens. Um funil estreito de vento se aproxima do [tornado](/dreams/tornado); uma onda enorme, do [tsunami](/dreams/tsunami). A página sobre [tempestade](/dreams/storm) trata do tempo ruim de modo mais amplo. No furacão, a extensão e a duração do evento podem ser justamente o que tornou o sonho marcante."
+      ],
+      "general": [
+        "Um furacão no horizonte pode dar forma à espera por uma notícia, mudança ou conversa difícil. Ficar numa casa firme pode destacar os apoios que você já tem. Se o telhado se abre, pergunte que proteção parece frágil agora. O sonho não prevê uma tragédia nem informa como estará o tempo.",
+        "Talvez a sua maior vontade naquele instante fosse desmarcar o encontro a tempo. Assusta imaginar que alguém possa sair de casa em pleno furacão só para cumprir uma promessa. Conhece alguém tão dedicado a um compromisso de vocês que chega a preocupar? Imagine que a pessoa finalmente atendeu. Quais foram as primeiras palavras que você conseguiu dizer?"
+      ],
+      "psychological": [
+        "Pela psicologia, o vento pode transformar um estresse difuso numa cena com começo, meio e fim. Arrumar uma bolsa, fechar janelas ou procurar uma pessoa são ensaios possíveis de resposta. Quem já passou por uma tempestade real, ou viu imagens recentes de desastres, também pode estar revisitando memórias. O sentimento ao acordar ajuda a separar essas possibilidades.",
+        "No meio de tanta gente cuidando da própria bagagem, dá para sentir uma solidão enorme. Alguma voz na escada chamou você pelo nome? Como foi ouvir esse chamado?"
+      ],
+      "spiritual": [
+        "Numa leitura espiritual, a pergunta pode ser onde você encontra amparo quando não controla as circunstâncias. O abrigo pode ser uma pessoa, uma prática de fé, descanso ou um plano concreto. A calmaria ao fim sugere esperança, mas não garante que dificuldades reais vão desaparecer depressa.",
+        "Registre no Dreamly a distância do furacão, as condições do abrigo, quem estava junto e o que aconteceu depois. Se o sonho veio após um alerta verdadeiro, cuide da segurança com base nas informações reais. Suas anotações podem mostrar como a pressão mudou com o tempo."
+      ],
+      "islamic": [
+        "Para uma pessoa muçulmana, um sonho assustador não comprova castigo nem revela o futuro da família. Ventos e tempestades aparecem em diferentes contextos religiosos; uma imagem sonhada não recebe significado fixo por isso. Buscar refúgio em Allah pode trazer conforto, enquanto decisões práticas devem seguir fatos e orientação confiável.",
+        "Se alguém traduziu os avisos para os estrangeiros, lembre o alívio que uma frase compreensível trouxe a quem estava longe de casa."
+      ],
+      "biblical": [
+        "Numa reflexão bíblica, Jesus acalma a tempestade em Marcos 4:35–41, e a casa sobre a rocha resiste à chuva e ao vento em Mateus 7:24–27. Essas passagens podem ajudar a pensar em medo e fundamento, sem transformar todo furacão sonhado em aviso divino. Considere de que apoio você precisa hoje.",
+        "Cada passageiro do barco teria uma história diferente para contar. Com qual deles você se sentiria à vontade para falar do próprio medo?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "O furacão se aproxima",
+          "meaning": "A espera e a preparação podem importar mais do que um dano que nem chegou a ocorrer."
+        },
+        {
+          "title": "Abrigo com a família",
+          "meaning": "Cuidado, responsabilidade e convivência aparecem na mesma cena."
+        },
+        {
+          "title": "A casa resiste",
+          "meaning": "Perceba os recursos e vínculos que sustentaram você."
+        },
+        {
+          "title": "Sair depois da tempestade",
+          "meaning": "O final pode trazer alívio, perdas ou vontade de recomeçar."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Sonhar com furacão prevê desastre?",
+          "answer": "Não. Sonhos não fornecem previsão do tempo nem de acontecimentos pessoais."
+        },
+        {
+          "question": "O que significa sobreviver ao furacão?",
+          "answer": "A sobrevivência pode destacar resistência, alívio ou o desejo de atravessar uma fase difícil."
+        },
+        {
+          "question": "Furacão e tornado são iguais no sonho?",
+          "answer": "Ambos envolvem vento e perigo, mas o furacão costuma cobrir uma área maior por mais tempo. Preserve a cena que você viu."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com furacão: abrigo, mudança e o que permanece",
+    "seoDescription": "Sonhou com um furacão? Entenda a chegada dos ventos, o abrigo, a casa e a calmaria depois da tempestade em diferentes perspectivas.",
+    "shortMeaning": "Uma mudança que ganha força, a busca por abrigo e o que resiste depois da tempestade.",
+    "updatedAt": "2026-12-18"
+  },
+  "cat-and-snake": {
+    "sections": {
+      "introduction": [
+        "O gato cutuca com a pata um cinto enrolado junto à [porta](/dreams/door). Você ri de tanto cuidado, até ver uma língua bifurcada sair do cinto. Do outro lado, uma chave começa a girar na fechadura.",
+        "Se o gato entrou na frente da cobra para proteger você, lembre primeiro do que sentiu: segurança ou medo por ele? Receber ajuda e querer cuidar do animal são experiências diferentes. Nenhum dos dois identifica, por si só, alguém confiável ou perigoso na sua vida.",
+        "Um gato caçando sozinho não conta a mesma história que um gato defendendo você. Depois de reconstruir a sequência, compare suas associações com [gato](/dreams/cat) e [cobra](/dreams/snake)."
+      ],
+      "general": [
+        "Observe quem se aproximou, se havia saída e como terminou. Se era seu bichinho, o vínculo pode importar mais que um significado geral. Uma cobra dentro de casa não comprova problema familiar, e a convivência tranquila não precisa esconder uma ameaça.",
+        "No Dreamly, registre quem o gato protegia, o desfecho e a emoção ao acordar. Acrescente uma explicação cotidiana à leitura simbólica para não confundir uma possibilidade com certeza.",
+        "Quem vai entrar ainda não viu o que tem no chão. Você chamou essa pessoa pelo nome ou tentou atrair o gato para longe dali? A ordem dos gestos pode dizer em quem você confiava para se virar sem ajuda por alguns segundos."
+      ],
+      "psychological": [
+        "A cena pode lembrar a necessidade de amparo ou a preocupação com alguém querido. Veja se essa hipótese combina com uma situação concreta. Um vídeo ou encontro recente com animais também pode explicar a imagem sem um conflito por trás.",
+        "Dá até uma pontinha de inveja da concentração do gato. Enquanto você tentava entender como a cobra tinha entrado, ele acompanhava cada movimento dela. Na última discussão com um colega, quanto tempo vocês gastaram procurando a origem do problema enquanto alguém esperava uma resposta para aquela mesma tarde?"
+      ],
+      "spiritual": [
+        "Proteção pode abrir uma conversa sobre confiança e limites. Sua intuição ajuda a perceber uma emoção, mas não comprova a intenção de outra pessoa. Uma preocupação real merece fatos e diálogo.",
+        "O que costuma ficar na soleira quando você chega do trabalho? Às vezes a gente troca de roupa e continua ensaiando uma resposta para uma conversa que teve no escritório horas antes."
+      ],
+      "islamic": [
+        "Ensinamentos islâmicos sobre o cuidado com gatos não estabelecem o significado dessa luta sonhada. Não atribuímos a combinação a Ibn Sirin sem fonte verificável. A oração pode confortar sem transformar um conhecido em inimigo.",
+        "Cuidar do bicho sem acusar quem fechou a porta pela última vez pode exigir paciência. A vontade de achar um culpado às vezes só aparece depois que passa o susto."
+      ],
+      "biblical": [
+        "Gênesis 3 e Mateus 10:16 apresentam a serpente em contextos diferentes. Nenhum determina o sentido de um gato enfrentando uma cobra. A reflexão cristã pode tratar de cuidado e discernimento sem acusar alguém.",
+        "Que recado caberia no tempo de uma volta da chave? Talvez você encontre palavras que ajudem a outra pessoa a entender o perigo sem transmitir a ela todo o seu pavor."
+      ],
+      "commonScenarios": [
+        {
+          "title": "O gato me protege da cobra",
+          "meaning": "Pode expressar amparo ou desejo de segurança, sem anunciar um perigo."
+        },
+        {
+          "title": "O gato mata a cobra",
+          "meaning": "Alívio, tristeza ou incômodo mudam a leitura do mesmo final."
+        },
+        {
+          "title": "A cobra pica o gato",
+          "meaning": "O medo por um animal querido pode ficar em primeiro plano; não prevê uma lesão."
+        },
+        {
+          "title": "Os dois apenas se observam",
+          "meaning": "A espera ou a curiosidade pode importar mais que uma briga que não aconteceu."
+        },
+        {
+          "title": "Convivem em paz",
+          "meaning": "Uma aproximação inesperada pode questionar algo que parecia incompatível."
+        },
+        {
+          "title": "O gato traz uma cobra",
+          "meaning": "Lembre se aquilo parecia presente, surpresa ou responsabilidade indesejada."
+        }
+      ],
+      "faq": [
+        {
+          "question": "O que significa um gato me defender de uma cobra?",
+          "answer": "Pode dar forma à necessidade de apoio ou ao alívio de se sentir acompanhado. Considere também se você temia pelo gato."
+        },
+        {
+          "question": "A cobra indica uma pessoa falsa?",
+          "answer": "O sonho não revela intenções. Suspeitas sobre alguém precisam de fatos independentes da cena."
+        },
+        {
+          "question": "E se era meu gato?",
+          "answer": "Seu vínculo e experiências recentes podem ser mais relevantes que o símbolo geral. O sonho não informa a saúde dele."
+        },
+        {
+          "question": "Matar a cobra garante uma vitória?",
+          "answer": "Não. Resolver uma cena no sonho não garante o resultado de um problema real."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com gato e cobra: proteção, briga ou tranquilidade",
+    "seoDescription": "Um gato protege você de uma cobra, é picado ou convive com ela? Entenda as diferenças entre as cenas sem supor inimigos escondidos ou traição.",
+    "shortMeaning": "Um gato protegendo você de uma cobra pode expressar alívio ou vontade de receber apoio. A cena não revela inimigos; a ação dos animais e seus sentimentos fazem diferença.",
+    "updatedAt": "2026-12-18"
+  },
+  "dead-rabbit": {
+    "sections": {
+      "introduction": [
+        "Você chega com um punhado de trevo ainda molhado de orvalho. Pela primeira vez não ouve as unhas arranhando a [porta](/dreams/door) de madeira. Ao abrir o trinco, percebe que o coelho morreu.",
+        "Reconhecer seu coelho pode trazer apego e medo de perdê-lo. Um animal desconhecido talvez deixe uma impressão de fragilidade ou apenas uma imagem triste. Comece por essa diferença: uma morte sonhada não anuncia necessariamente um luto real.",
+        "O artigo sobre [coelho](/dreams/rabbit) trata do animal vivo; o de [morte](/dreams/death), da perda de forma mais ampla. Aqui importam o vínculo e o que você tentou fazer."
+      ],
+      "general": [
+        "Encontrá-lo morto, vê-lo morrer e tentar reanimá-lo são momentos diferentes. A surpresa ou a falta de tempo para ajudar pode ser central. Se a causa não apareceu, não invente uma nem procure um culpado.",
+        "No Dreamly, anote se conhecia o coelho e o que ficou sem resolução. Se era um pet que morreu, acrescente uma lembrança carinhosa. Sintomas reais, e não o sonho, orientam uma consulta veterinária.",
+        "O que fica na memória pode ser justamente o barulho que faltou. Quando o dia começa com o cuidado de um bicho, o corpo aprende o horário daquela pequena recepção antes mesmo de a gente abrir os olhos."
+      ],
+      "psychological": [
+        "Um pet falecido pode retornar em lembranças de carinho e decisões difíceis. A culpa sentida no sonho não comprova responsabilidade. Se ele está vivo, uma preocupação recente pode contribuir sem revelar doença.",
+        "Se você começou a conferir mentalmente o que fez na noite anterior, experimente separar numa folha o que realmente lembra de ter feito. Deixe para outra folha tudo o que imaginou depois de acordar. Que motivos para se culpar ainda aparecem quando você volta a ler só a primeira?"
+      ],
+      "spiritual": [
+        "Você pode acolher a tristeza sem exigir uma lição ou um recomeço. Nomear o que doeu e lembrar um momento bom pode bastar. O coelho não significa automaticamente perda de inocência ou fertilidade.",
+        "Deixar o trevo no lugar, lavar a tigela, fechar o trinco. Às vezes dá vontade de terminar uma tarefa mesmo quando ninguém mais precisa dela. Qual gesto trouxe algum sossego?"
+      ],
+      "islamic": [
+        "Para uma pessoa muçulmana, a morte do animal não anuncia falecimento na família nem comprova castigo. A compaixão pode orientar a reflexão sem atribuições não verificadas a intérpretes clássicos.",
+        "Talvez você se lembre de quem ensinou a cuidar dos bichos na infância. O que essa pessoa fazia para perceber as necessidades de uma criatura que não tinha como pedir ajuda em palavras?"
+      ],
+      "biblical": [
+        "Uma leitura cristã pode reconhecer o luto e o cuidado com seres vivos. A cena não julga sua fé nem exige encontrar um pecado ou prever outra perda.",
+        "Na oração também cabem as miudezas difíceis de explicar aos outros. O calor das orelhas na palma da mão, a mania de escolher primeiro o pedaço mais gostoso. Qual lembrança gostaria de dividir com quem conheceu seu coelho?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Seu pet aparece morto",
+          "meaning": "Apego e medo de perder podem estar presentes; o sonho não informa a saúde dele."
+        },
+        {
+          "title": "Um coelho desconhecido",
+          "meaning": "A fragilidade da cena pode importar mais que uma relação específica."
+        },
+        {
+          "title": "Você tenta salvá-lo",
+          "meaning": "Vontade de ajudar e impotência podem coexistir sem provar fracasso."
+        },
+        {
+          "title": "Você o enterra",
+          "meaning": "A despedida pode dar espaço à tristeza de um jeito pessoal."
+        },
+        {
+          "title": "Ele volta a se mover",
+          "meaning": "Alívio ou surpresa não garantem uma recuperação real."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Esse sonho prevê a morte de alguém?",
+          "answer": "Não. A imagem não permite prever a morte de uma pessoa ou de um animal."
+        },
+        {
+          "question": "Por que sinto culpa?",
+          "answer": "A emoção pode acompanhar a vontade de proteger ou uma lembrança de perda. Não comprova que você causou dano."
+        },
+        {
+          "question": "E se meu coelho morreu há muito tempo?",
+          "answer": "O vínculo pode continuar importante. Não é preciso dar prazo ao luto ou buscar uma perda nova para explicar o sonho."
+        },
+        {
+          "question": "Devo levar meu pet ao veterinário?",
+          "answer": "O sonho sozinho não indica doença. Sintomas reais ou dúvidas práticas de cuidado justificam orientação."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com coelho morto: perda, cuidado e lembranças",
+    "seoDescription": "Era seu coelho de estimação ou um animal desconhecido? Explore tristeza, culpa e tentativa de salvá-lo sem interpretar o sonho como anúncio de morte.",
+    "shortMeaning": "Um coelho morto pode despertar tristeza, impotência ou lembranças de um pet. O sonho não prevê morte nem prova que você falhou ao cuidar de alguém.",
+    "updatedAt": "2026-12-18"
+  },
+  "dog-and-snake": {
+    "sections": {
+      "introduction": [
+        "Na trilha de sempre, seu cachorro empaca e puxa a guia para trás. Você insiste, ele recua. Ao se abaixar para soltar a guia de um galho, você vê uma cobra cruzar o caminho bem na frente do seu pé.",
+        "Um cachorro entre você e uma cobra pode trazer segurança. Se ele é picado, a preocupação pode se voltar para protegê-lo. Diferencie assistir ao encontro, ser defendido e tentar separar os animais: cada papel muda a experiência.",
+        "A relação com um [cachorro](/dreams/dog) específico pode pesar mais que uma ideia geral de lealdade. Compare [cobra](/dreams/snake), ou [gato e cobra](/dreams/cat-and-snake) se era um felino."
+      ],
+      "general": [
+        "Quem se aproximou primeiro? Havia como sair? Uma briga não comprova traição. Evite escolher herói e vilão antes de lembrar a sequência; a cena pode vir de uma imagem da natureza.",
+        "Registre no Dreamly quem iniciou o encontro e quem você queria proteger. Se ficou preocupado com seu pet, diferencie a emoção de sinais reais de doença ou ferimento.",
+        "Pode ser que a sua voz impaciente continue soando no ouvido depois de acordar. É fácil confundir uma recusa com teimosia quando a gente não enxerga o que o outro está vendo lá de baixo. Quem tentou chamar sua atenção para um detalhe que passou despercebido recentemente?"
+      ],
+      "psychological": [
+        "Intervir pode lembrar a vontade de ajudar e o receio do custo dessa ajuda. A preocupação literal com seu cachorro é outra possibilidade. Confira a relação com sua vida, sem tomar uma hipótese como diagnóstico.",
+        "Quando um companheiro de anos muda de comportamento, dá para confiar nele e ainda assim ficar irritado com o atraso. Quanto dessa irritação sumiu quando a cobra apareceu? Talvez você precisasse de uma prova visível para se permitir mudar de ideia na frente de quem acompanhava o passeio."
+      ],
+      "spiritual": [
+        "Cuidar não exige entrar em todo confronto. Afastar-se, buscar apoio ou interromper a disputa também podem ser formas de proteção. Pense na resposta que você gostaria de ter conseguido dar.",
+        "Na próxima caminhada, o que você descobriria se deixasse a outra pessoa escolher a velocidade e as paradas? Às vezes a pressa de chegar na hora que estipulamos por conta própria estraga o gosto da companhia."
+      ],
+      "islamic": [
+        "Uma reflexão muçulmana não precisa transformar os animais em pessoas. O sonho não demonstra hostilidade, impureza moral ou dano futuro. Compaixão e fatos são referências mais cuidadosas.",
+        "Se doeu ter dado uma bronca antes de entender a reação do animal, talvez você queira tratar com mais delicadeza quem depende dos seus cuidados. Onde cabe hoje uma pausa para perceber um pedido difícil de expressar?"
+      ],
+      "biblical": [
+        "A leitura cristã pode perguntar sobre cuidado e paz. A cobra não torna a cena uma repetição automática do Gênesis, nem o cachorro um guardião enviado. Separe associação religiosa de afirmação sobre a realidade.",
+        "Essa troca de papéis lembra que também podemos aprender com quem costumamos proteger. Como agradecer a quem apontou um engano seu depois que você já tinha julgado a atitude dessa pessoa e exigido obediência?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "O cachorro protege você",
+          "meaning": "O alívio pode expressar confiança ou necessidade de apoio."
+        },
+        {
+          "title": "A cobra pica o cachorro",
+          "meaning": "O medo por um ser querido pode ocupar o centro, sem prever lesão."
+        },
+        {
+          "title": "O cachorro mata a cobra",
+          "meaning": "Sua reação ao final ajuda a distinguir alívio, tristeza e desconforto."
+        },
+        {
+          "title": "Você separa os dois",
+          "meaning": "Pode se destacar a responsabilidade de intervir."
+        },
+        {
+          "title": "Os dois convivem tranquilos",
+          "meaning": "A calma pode questionar uma oposição que parecia inevitável."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Isso anuncia traição de um amigo?",
+          "answer": "Não. Ligar cachorro a lealdade não transforma a cobra em prova de traição."
+        },
+        {
+          "question": "E se era meu cachorro?",
+          "answer": "Considere seu vínculo e preocupações recentes. O sonho não avalia a saúde dele."
+        },
+        {
+          "question": "Importa quem vence?",
+          "answer": "Importa para a história e sua emoção, sem garantir vitória ou dano na vida real."
+        },
+        {
+          "question": "E se o sonho se repete?",
+          "answer": "Observe o sentimento recorrente e o contexto do dia. Se pesadelos prejudicam o descanso, vale buscar apoio profissional."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com cachorro e cobra: proteção, picada e confronto",
+    "seoDescription": "Um cachorro enfrenta uma cobra ou é picado por ela? Explore proteção, medo pelo animal e tentativa de separar a briga, sem anunciar traições.",
+    "shortMeaning": "Cachorro e cobra podem trazer proteção, preocupação com um animal querido ou conflito à cena. As ações importam; o sonho não identifica um inimigo real.",
+    "updatedAt": "2026-12-18"
+  },
+  "baby-and-water": {
+    "sections": {
+      "introduction": [
+        "O bebê empurra um barquinho amarelo na banheira. Com uma mão você apoia as costas dele e com a outra tenta alcançar a toalha. O barco vira. Seu corpo dá um pulo como se fosse o pequeno que tivesse afundado. Aí vem a gargalhada dele.",
+        "Dar banho num bebê contente pode destacar proximidade e cuidado cotidiano. Uma queda ou tentativa de resgate traz medo e responsabilidade para a frente. Comece pelo que ocorreu: água, por si só, não transforma o sonho em afogamento.",
+        "Compare [bebê](/dreams/baby) para pensar no vínculo e [água](/dreams/water) para o ambiente. O artigo sobre [afogamento](/dreams/drowning) é mais próximo quando submersão e falta de ar dominam."
+      ],
+      "general": [
+        "Era uma criança conhecida? A água era rasa ou um mar aberto? Alguém ajudava? Acordar antes do fim de um resgate deixa a história incompleta, sem demonstrar que você vai falhar.",
+        "No Dreamly, anote de quem era o bebê, como estava a água e que ajuda havia. Na vida real, segurança na água depende de supervisão atenta, não do desfecho do sonho.",
+        "Repare na distância entre o que aconteceu com o brinquedo e o que você temeu pela criança. Num segundo, a preocupação de secar o cabelo virou a pior cena que você conseguia imaginar. Foi possível rir junto e retomar a brincadeira quando o barco voltou à superfície?"
+      ],
+      "psychological": [
+        "Cuidados reais, uma responsabilidade nova ou imagens recentes podem participar. Um bebê desconhecido não precisa representar um projeto. E ter um pesadelo não comprova desejo de machucar alguém.",
+        "Com uma das mãos ocupada o tempo todo, cada gesto exige cálculo. Que falta faz outro adulto a quem bastaria dizer onde está a toalha! Pense numa noite recente em que você cuidou de várias coisas ao mesmo tempo. O que podia esperar dez minutos? Quem conseguiria assumir uma dessas tarefas se soubesse da sua dificuldade?"
+      ],
+      "spiritual": [
+        "A cena pode convidar à delicadeza e à divisão de responsabilidades. O medo não mede sua capacidade de cuidar; salvar o bebê não garante controle de todas as circunstâncias.",
+        "O banho inteiro pode passar na expectativa de um acidente, e você acaba perdendo o instante em que o bebê aprende a desvirar o barco sozinho. Como conciliar atenção e alegria ao acompanhar as primeiras descobertas dele?"
+      ],
+      "islamic": [
+        "Para um leitor muçulmano, a imagem não confirma gravidez nem revela o destino de uma criança. A oração pode trazer calma enquanto os cuidados seguem as necessidades reais.",
+        "A lembrança daquela risada pode inspirar gratidão a Deus por um momento de alegria em família. Quem ensinou você a fazer um barquinho de papel na infância? Que brincadeira gostaria de ensinar a uma criança hoje?"
+      ],
+      "biblical": [
+        "A água pode lembrar o batismo a alguns cristãos, mas um banho sonhado não é automaticamente uma cena religiosa. Considere o cuidado sem transformar a queda em julgamento moral.",
+        "O brinquedo também lembra a paciência que o amor pede no fim do dia. Tirar o barco do fundo da banheira pela décima vez custa quando bate o sono. O que você pediria na oração de uma noite assim?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Dar banho com tranquilidade",
+          "meaning": "Proximidade, rotina e confiança podem estar no centro."
+        },
+        {
+          "title": "Um bebê flutua sereno",
+          "meaning": "A sensação de paz pode importar mais que a impossibilidade da imagem."
+        },
+        {
+          "title": "O bebê cai na água",
+          "meaning": "Pode aparecer o medo de perder o controle, sem prever acidente."
+        },
+        {
+          "title": "Você o resgata",
+          "meaning": "Observe alívio, apoio e responsabilidade."
+        },
+        {
+          "title": "Acorda antes de alcançá-lo",
+          "meaning": "A cena incompleta não determina incapacidade ou um resultado real."
+        },
+        {
+          "title": "Água turva ou agitada",
+          "meaning": "A pouca visibilidade pode destacar incerteza, sem revelar doença."
+        }
+      ],
+      "faq": [
+        {
+          "question": "É sinal de gravidez?",
+          "answer": "Não. Um sonho com bebê não confirma nem prevê gravidez."
+        },
+        {
+          "question": "Sonhar com afogamento significa que vai acontecer?",
+          "answer": "Não. Um pesadelo não prevê acidente nem revela vontade de que aconteça."
+        },
+        {
+          "question": "Importa se era meu filho?",
+          "answer": "Sim, a identidade pode aproximar a cena de responsabilidades pessoais. Não atribua uma identidade a um bebê desconhecido sem motivo."
+        },
+        {
+          "question": "O que significa salvar o bebê?",
+          "answer": "Pode expressar esperança, alívio ou vontade de proteger, sem garantir controle sobre a realidade."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com bebê na água: banho, queda e resgate",
+    "seoDescription": "Dar banho num bebê tranquilo é diferente de vê-lo cair na água. Explore cuidado e responsabilidade sem previsões de gravidez ou acidente.",
+    "shortMeaning": "Um banho tranquilo e um bebê caindo na água despertam emoções diferentes. O sonho pode explorar cuidado e responsabilidade; não anuncia gravidez nem perigo.",
+    "updatedAt": "2026-12-18"
+  },
+  "sick-family-member": {
+    "sections": {
+      "introduction": [
+        "Sua tia liga do hospital pedindo a xícara velha de asa quebrada. Você pega a peça, embrulha num pano e guarda na bolsa. Só então percebe que nem perguntou o que ela tinha.",
+        "Separe duas situações: alguém saudável que aparece doente e alguém que já está em tratamento. Na primeira, pode surgir o medo de perder apoio ou proximidade. Na segunda, o sonho pode retomar espera, cansaço e esperança. Nenhuma oferece informação médica sobre a pessoa.",
+        "Se as visitas e a espera dominavam, compare [hospital](/dreams/hospital). Se o vínculo era o centro, pense nas suas associações com [mãe](/dreams/mother) ou [pai](/dreams/father), conforme o caso."
+      ],
+      "general": [
+        "Dar remédio, fazer companhia e não conseguir chegar perto são formas diferentes de participar. Pergunte o que estava ao seu alcance. A melhora pode expressar esperança; a piora, medo. O desfecho não é um prognóstico.",
+        "No Dreamly, separe o que você sabe hoje do que temeu no sonho. Se há sobrecarga real, escolha uma tarefa para compartilhar. Se não há doença, uma conversa tranquila pode ser suficiente.",
+        "Talvez o pedido simples tenha dado um alívio. Você sabe onde fica a xícara e como levar a peça inteira até o quarto. No meio de tantas dúvidas, apareceu uma tarefa que você sabe fazer bem."
+      ],
+      "psychological": [
+        "Cuidar pode envolver amor e esgotamento ao mesmo tempo. Impaciência ou vontade de se afastar dentro do sonho não provam falta de afeto. Talvez seja útil identificar uma necessidade real de descanso, informação ou divisão de tarefas.",
+        "Comprar outra xícara seria fácil, mas perderia o sentido do pedido. Num quarto de hospital pouca coisa fica a critério de quem está na cama. Ao conversar com um parente cansado, você começa pelos conselhos que reuniu ou pergunta primeiro o que ele gostaria de ter por perto?"
+      ],
+      "spiritual": [
+        "A vulnerabilidade pode convidar ao cuidado sem tornar você responsável por tudo. Ouvir, perguntar como a pessoa está ou aceitar ajuda já são atitudes possíveis. A intensidade do sonho não cria uma urgência por si só.",
+        "A intimidade sobrevive em detalhes curiosos, como a insistência de tomar café sempre na mesma louça. Que mania de família você conhece desde pequeno? Quem abriria um sorriso só de saber o que sua tia pediu?"
+      ],
+      "islamic": [
+        "Uma reflexão muçulmana pode se concentrar na compaixão e na companhia durante a doença. O sonho não prova castigo nem doença escondida. Decisões de saúde dependem de sintomas reais e orientação profissional.",
+        "Dá para rezar pela pessoa e perguntar se hoje é um bom dia para visitas. Quando todos ligam ao mesmo tempo, quem poderia, com a autorização dela, dar notícias à família enquanto ela descansa?"
+      ],
+      "biblical": [
+        "Na leitura cristã, pode haver espaço para acompanhar quem sofre e também receber apoio. O sonho não anuncia uma morte nem mede a fé da família. Oração e cuidados concretos podem caminhar juntos.",
+        "Imagine puxar uma cadeira e deixar a pessoa escolher o assunto. Talvez queira ouvir novidades de casa para esquecer a doença um pouco. Que notícia boa você guardou para contar nesse encontro?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Um familiar saudável aparece doente",
+          "meaning": "Pode destacar preocupação com a pessoa ou com o vínculo, sem revelar uma doença."
+        },
+        {
+          "title": "Alguém já doente aparece",
+          "meaning": "A incerteza e os cuidados atuais podem fornecer material ao sonho."
+        },
+        {
+          "title": "Você cuida em casa",
+          "meaning": "Observe afeto, cansaço e quem divide a responsabilidade."
+        },
+        {
+          "title": "Não consegue ajudar",
+          "meaning": "A impotência sonhada não comprova abandono ou fracasso."
+        },
+        {
+          "title": "A pessoa melhora",
+          "meaning": "O alívio pode expressar esperança, sem garantir recuperação."
+        },
+        {
+          "title": "Espera notícias no hospital",
+          "meaning": "A falta de informação pode importar mais que a doença específica."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Esse familiar vai adoecer?",
+          "answer": "Não é possível saber pelo sonho. Dúvidas de saúde devem considerar sintomas e orientação profissional."
+        },
+        {
+          "question": "E se ele já estiver doente?",
+          "answer": "A cena pode refletir sua experiência atual, mas não permite prever a resposta ao tratamento."
+        },
+        {
+          "question": "Não ajudar significa que não me importo?",
+          "answer": "Não. O sonho não mede amor; pode expressar distância, limites ou cansaço."
+        },
+        {
+          "question": "Devo contar para a pessoa?",
+          "answer": "Se for oportuno, compartilhe sentimentos sem apresentar o sonho como aviso. Perguntar como ela está pode ser mais acolhedor."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com familiar doente: preocupação e vontade de cuidar",
+    "seoDescription": "Seu familiar está doente de verdade ou apenas no sonho? Explore cuidar, esperar notícias e não conseguir ajudar, sem tratar a cena como diagnóstico.",
+    "shortMeaning": "A doença de um familiar no sonho pode expressar preocupação, responsabilidade ou impotência. A cena não diagnostica a saúde dele nem prevê a recuperação.",
+    "updatedAt": "2026-12-18"
+  },
+  "swimming-with-whales": {
+    "sections": {
+      "introduction": [
+        "A guia desliga o motor do [barco](/dreams/boat) e você entra na água. Um sopro comprido soa à esquerda. O dorso de uma baleia rompe a superfície e a sombra ocupa todo o espaço entre seus pés e o fundo.",
+        "Uma baleia tranquila ao lado pode parecer companhia; uma sombra enorme passando por baixo pode assustar. O tamanho não decide o significado. Você escolheu chegar perto? Conseguia respirar e sabia como voltar?",
+        "O artigo sobre [baleia](/dreams/whale) explora o animal; o de [oceano](/dreams/ocean), o ambiente. Aqui você está dentro da água, numa posição diferente de quem observa de um barco."
+      ],
+      "general": [
+        "Lembre a distância e separe o medo das ondas do medo da baleia. Se ela foi embora, diferencie tristeza e alívio antes de chamar a partida de abandono. O final não tem um sentido único.",
+        "Registre no Dreamly a distância, o mar, os acompanhantes e a saída da água. Separe a emoção do começo da emoção do fim: a mudança pode ser o detalhe mais expressivo.",
+        "Dava para voltar à escada quando você quisesse? Ficar perto da baleia por escolha própria é uma experiência bem diferente de perceber que a embarcação se afastou e ninguém mais ouve quando você chama."
+      ],
+      "psychological": [
+        "O encontro pode lembrar algo que você admira e também teme. Desejos de viagem, lembranças de natação ou documentários são outras fontes possíveis. Um sonho isolado não permite avaliar seu estado psicológico.",
+        "É difícil calcular o tamanho do que passa embaixo quando se nada na superfície. Você se vira para ver a cauda e perde a cabeça de vista. Conhece algum trabalho em que gosta de fazer sua pequena parte, mas sente um frio na barriga ao imaginar quantas pessoas esperam a entrega?"
+      ],
+      "spiritual": [
+        "O encantamento pode abrir espaço para humildade e gratidão. O medo também merece ser ouvido, sem precisar virar uma mensagem positiva. Que distância ou companhia traria segurança?",
+        "Quando a baleia mergulhou, sobrou o som da sua respiração. O ritmo mudou? Talvez você tenha conseguido aproveitar o que ficou do encontro sem precisar seguir o animal até onde seus olhos já não alcançavam."
+      ],
+      "islamic": [
+        "A história de Yunus tem seu próprio contexto religioso e não fornece uma regra para nadar ao lado de baleias. Uma reflexão muçulmana pode considerar confiança sem prometer sustento ou alívio futuro.",
+        "Ao lembrar a volta à superfície, uma única inspiração pode despertar gratidão por uma dádiva que costuma passar despercebida. Deu tempo de agradecer a quem ficou ao pé da escada e estendeu a mão?"
+      ],
+      "biblical": [
+        "O livro de Jonas fala de um grande peixe e não interpreta todo cetáceo sonhado. A reflexão cristã pode abordar medo e confiança sem atribuir uma missão divina ao encontro.",
+        "Pense na distância entre quem ficou a bordo e quem entrou na água. Se fosse você a esperar, como resistiria à vontade de apressar o retorno do seu companheiro sem perder de vista a hora de oferecer ajuda?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Nadar junto de uma baleia calma",
+          "meaning": "Companhia e admiração podem coexistir; preserve seu sentimento."
+        },
+        {
+          "title": "Uma baleia passa por baixo",
+          "meaning": "Profundidade e falta de visibilidade podem concentrar a incerteza."
+        },
+        {
+          "title": "Ela chega perto demais",
+          "meaning": "Pode aparecer uma necessidade de espaço mesmo sem ataque."
+        },
+        {
+          "title": "Nadar entre ondas fortes",
+          "meaning": "O mar pode ser a dificuldade principal, não o animal."
+        },
+        {
+          "title": "A baleia se afasta",
+          "meaning": "Alívio e saudade apontam para leituras diferentes."
+        }
+      ],
+      "faq": [
+        {
+          "question": "É um bom presságio?",
+          "answer": "Não há um presságio universal. Uma experiência acolhedora não promete um acontecimento favorável."
+        },
+        {
+          "question": "Por que senti medo sem haver ataque?",
+          "answer": "Tamanho, profundidade e proximidade podem assustar sem uma ameaça escondida."
+        },
+        {
+          "question": "Importa estar acompanhado?",
+          "answer": "Sim. Apoio, curiosidade compartilhada ou solidão mudam a experiência."
+        },
+        {
+          "question": "Tem relação com Jonas ou Yunus?",
+          "answer": "Pode ser uma associação sua, mas o relato religioso não é uma chave automática para o sonho."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar que nada com baleias: distância, encanto e medo",
+    "seoDescription": "Nadar ao lado de uma baleia é diferente de vê-la sob você. Explore a distância, as ondas, a companhia e a possibilidade de voltar para a margem.",
+    "shortMeaning": "Nadar com baleias pode trazer encanto, companhia ou receio diante de algo imenso. A distância, o mar e sua liberdade de movimento mudam a experiência.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-tree": {
+    "sections": {
+      "introduction": [
+        "Você sobe na jabuticabeira do [jardim](/dreams/garden) do seu avô para colher a fruta mais escura. Ao esticar o braço, vê a jabuticaba tremer logo acima da cabeça de uma cobra enrolada no galho em que você está apoiado.",
+        "A cobra subia para longe, descia na sua direção ou descansava num galho? Observar com curiosidade é diferente de ter o caminho bloqueado. A árvore não precisa representar sua família, nem o animal um inimigo dela.",
+        "Compare suas associações com [árvore](/dreams/tree) e [cobra](/dreams/snake). Um jardim conhecido pode ter importância pessoal sem transformar automaticamente a cena num relato religioso."
+      ],
+      "general": [
+        "Descreva altura, distância e espaço para sair. Descer pode aproximar o animal sem ser ataque. Enrolar-se pode ser uma posição de descanso; não suponha dano ao tronco se ele não apareceu.",
+        "Desenhe no Dreamly sua posição e a direção da cobra. Anote como a emoção mudou quando ela se moveu; a sequência pode ajudar mais que um significado fixo para a cor.",
+        "O que você fez com o cesto pendurado no braço? Se passou a colheita para alguém lá embaixo antes de procurar apoio para o pé, talvez tenha tentado proteger o fruto do seu trabalho quando quem mais precisava de amparo era você."
+      ],
+      "psychological": [
+        "A posição elevada pode lembrar algo difícil de alcançar ou acompanhar. Também pode vir de uma imagem da natureza. Uma cena marcante não prova um conflito escondido nem define o caráter de alguém.",
+        "Você subia nessa árvore de olhos fechados. Descobrir que um lugar tão familiar exige atenção redobrada pode impressionar mais que a própria cobra. Já voltou a uma casa antiga esperando encontrar tudo no lugar e só percebeu quanto tempo tinha passado quando abriu uma gaveta e achou objetos de outra pessoa?"
+      ],
+      "spiritual": [
+        "Estabilidade e movimento podem formar um contraste para reflexão, se fizer sentido para você. O que permaneceu firme e o que mudou? A resposta não precisa ser um veredito sobre sua segurança.",
+        "A fruta madura dá vontade de colher logo. O que mudaria se você deixasse aquela jabuticaba no pé mais um dia? Uma pequena espera às vezes permite descobrir um jeito mais tranquilo de alcançar o que se quer."
+      ],
+      "islamic": [
+        "O Alcorão, em 20:120, menciona a sugestão de Satanás sobre a árvore, não uma cobra como chave desse sonho. Preserve a diferença entre tradições e não deduza inveja ou ameaça ao sustento.",
+        "Também vale lembrar quem plantou e regou aquela árvore quando você era criança. Agradecer pelo cuidado recebido e incluir essa pessoa nas suas orações pode trazer mais conforto do que procurar um culpado na história."
+      ],
+      "biblical": [
+        "Gênesis 3 pode ser uma associação cristã, mas um sonho com cobra e árvore não repete automaticamente sua mensagem. É possível refletir sobre escolhas sem produzir uma acusação.",
+        "Se a copa fazia sombra sobre a mesa dos almoços de família, quem sente falta dessas reuniões hoje? Que pessoa você levaria para passear no quintal e ouvir as histórias do que o avô dela cultivava com as próprias mãos?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Subindo pelo tronco",
+          "meaning": "Observe se ela se afastava de você ou chamava sua atenção para o alto."
+        },
+        {
+          "title": "Descendo de um galho",
+          "meaning": "A aproximação não é necessariamente agressão."
+        },
+        {
+          "title": "Enrolada no tronco",
+          "meaning": "Diferencie descanso e movimento de um dano realmente visível."
+        },
+        {
+          "title": "Parada num galho alto",
+          "meaning": "Distância e dificuldade de enxergar podem ser centrais."
+        },
+        {
+          "title": "Caindo perto de você",
+          "meaning": "A surpresa e sua reação podem ser o principal."
+        }
+      ],
+      "faq": [
+        {
+          "question": "A árvore representa minha família?",
+          "answer": "Pode ser uma associação sua, mas não uma regra. O sonho não comprova perigo para parentes."
+        },
+        {
+          "question": "Cobra descendo é mau sinal?",
+          "answer": "Não. Lembre se ela atacou, se aproximou ou só mudou de lugar, e como você reagiu."
+        },
+        {
+          "question": "É a história de Adão?",
+          "answer": "Depende de suas associações. Os relatos bíblico e corânico têm detalhes diferentes e não interpretam todo sonho semelhante."
+        },
+        {
+          "question": "A cor identifica uma pessoa?",
+          "answer": "Não. Pode ajudar a lembrar a cena, sem revelar identidade, intenção ou futuro."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com cobra na árvore: subir, descer ou se enrolar",
+    "seoDescription": "Uma cobra sobe pelo tronco, repousa no galho ou desce perto de você. Entenda movimento e distância sem deduzir uma ameaça à sua família.",
+    "shortMeaning": "Uma cobra subindo, descendo ou parada na árvore cria encontros diferentes. Comece pela ação e pela distância; o sonho não revela uma ameaça familiar.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-rat": {
+    "sections": {
+      "introduction": [
+        "Toda vez que você abre o armário da cozinha, alguma coisa farfalha atrás do saco de arroz. Você puxa o pacote para enfrentar o rato que acordou a [casa](/dreams/house) inteira e vê uma cobra chegar primeiro ao buraco na parede.",
+        "Ver uma cobra atrás de um rato pode provocar preocupação com o animal pequeno, curiosidade ou incômodo com a caça. Comece por essa reação. Nenhum dos dois precisa representar uma pessoa, e o tamanho não define quem é bom ou mau.",
+        "Se era um camundongo ou uma ratazana, preserve o detalhe. Compare [cobra](/dreams/snake) e [rato](/dreams/rat), mas volte ao encontro entre eles em vez de apenas somar definições."
+      ],
+      "general": [
+        "A perseguição deixa aberta a possibilidade de fuga; ser engolido pode dar à cena um caráter definitivo. Tentar salvar o rato é diferente de observar. A casa como cenário não identifica os animais com sua família.",
+        "Anote no Dreamly quem perseguia quem, se você interveio e o desfecho. Inclua imagens de animais vistas recentemente antes de relacionar a cena a uma pessoa.",
+        "Antes de abrir o armário, você daria tudo para se livrar daquele barulho. Mudou de ideia quando viu o rato encurralado? Talvez a surpresa tenha sido descobrir o quanto importa para você a maneira como se resolve um incômodo."
+      ],
+      "psychological": [
+        "A diferença de força pode lembrar uma situação difícil de mudar. Um documentário ou contato real com animais também pode explicar a imagem. Use a comparação para nomear uma emoção, não para adivinhar intenções.",
+        "É possível sentir pena do bicho que tirou seu sono. Algo parecido acontece quando alguém registra uma reclamação depois de vários aborrecimentos e descobre que a punição prevista para a outra pessoa é muito mais dura do que imaginava. Que resultado você esperava no dia em que resolveu falar?"
+      ],
+      "spiritual": [
+        "Compaixão e limites da ajuda podem ser perguntas úteis: o que você queria proteger e o que podia fazer? Não é necessário procurar uma ameaça escondida.",
+        "Há uma diferença entre querer dormir em paz e desejar mal a quem interrompeu o descanso. Procure dizer em poucas palavras o que pretendia de início antes de decidir se ficou contente com o desfecho da história."
+      ],
+      "islamic": [
+        "Não atribuímos essa combinação a Ibn Sirin sem referência verificável. O sonho não comprova hostilidade, inveja ou engano entre parentes. A reflexão muçulmana pode incluir oração sem reivindicar conhecimento do oculto.",
+        "Se houve discussão na cozinha, você conseguiu ouvir os motivos de quem queria salvar o rato sem esquecer o cansaço de quem passou a noite em claro tomando conta da despensa?"
+      ],
+      "biblical": [
+        "Imagens bíblicas de serpentes não estabelecem uma leitura fixa para a caça de um roedor. Uma reflexão cristã pode considerar a vulnerabilidade e a cautela antes de julgar alguém.",
+        "Ao pensar em misericórdia, qual dos animais pareceu precisar mais dela? A cena pode ajudar a olhar para o tratamento que você dá a quem esgotou sua paciência quando finalmente surge a oportunidade de revidar."
+      ],
+      "commonScenarios": [
+        {
+          "title": "A cobra persegue o rato",
+          "meaning": "A espera e a chance de escapar podem ser centrais."
+        },
+        {
+          "title": "A cobra o engole",
+          "meaning": "Pode se destacar a impotência ou uma imagem de natureza lembrada."
+        },
+        {
+          "title": "O rato escapa",
+          "meaning": "O alívio não garante que um problema real desapareça."
+        },
+        {
+          "title": "Você tenta salvá-lo",
+          "meaning": "O papel de cuidador pode pesar mais que os símbolos."
+        },
+        {
+          "title": "Os animais estão em casa",
+          "meaning": "O cenário familiar não é prova de hostilidade entre parentes."
+        }
+      ],
+      "faq": [
+        {
+          "question": "A cobra representa um parente?",
+          "answer": "O sonho não identifica pessoas ou intenções. Preocupações assim precisam de fatos independentes."
+        },
+        {
+          "question": "O que significa engolir o rato?",
+          "answer": "Considere impotência, sensação de fim ou uma cena natural lembrada, sem prever perda ou vitória."
+        },
+        {
+          "question": "É uma interpretação de Ibn Sirin?",
+          "answer": "Não apresentamos uma atribuição específica sem uma fonte verificada para essa cena."
+        },
+        {
+          "question": "Rato e camundongo são iguais no sonho?",
+          "answer": "Suas associações podem mudar. Preserve o animal que lembra em vez de impor um código universal."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com cobra e rato: perseguição e vulnerabilidade",
+    "seoDescription": "Uma cobra persegue ou engole um rato? Explore fuga, medo e vontade de intervir sem apontar inimigos entre parentes ou prever traição.",
+    "shortMeaning": "A perseguição entre cobra e rato pode despertar vulnerabilidade ou vontade de ajudar. O sonho não revela inimigos, inveja ou intenções de familiares.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-fish": {
+    "sections": {
+      "introduction": [
+        "O pescador vira a rede na ponta do cais. Peixes prateados saltam em volta dos seus pés. De repente um corpo comprido e escuro desliza entre eles e você recolhe a mão antes mesmo de encostar na primeira escama.",
+        "Havia dois tipos de animal ou um peixe alongado parecido com cobra? Uma enguia não precisa ser tratada como dois símbolos juntos. Se não consegue identificar o animal, mantenha a dúvida em vez de substituir a lembrança por um nome.",
+        "Para animais separados, compare [cobra](/dreams/snake) e [peixe](/dreams/fish). Se a correnteza ou a visibilidade dominava, consulte [água](/dreams/water). A relação importa mais que somar significados."
+      ],
+      "general": [
+        "Nadar entre peixes é diferente de capturar um. Um aquário limita a fuga de outra maneira que um rio aberto. A captura não comprova perda financeira; a fuga não promete lucro.",
+        "No Dreamly, descreva quantos animais havia, o formato e seus movimentos. Se talvez fosse uma enguia, registre a possibilidade. A dúvida fiel à lembrança é melhor que um detalhe inventado.",
+        "O pescador talvez saiba distinguir uma espécie da outra só pelo movimento da cauda, enquanto você precisa olhar com calma para entender o que veio na rede. Deram tempo para você observar ou pediram que pegasse logo o bicho?"
+      ],
+      "psychological": [
+        "Curiosidade e cautela podem lembrar uma experiência desconhecida. Pesca, alimentação ou uma visita a um aquário também podem fornecer a imagem. Considere essas associações antes de transformar animais em pessoas.",
+        "Com tanta gente olhando, dá vergonha de admitir que não sabe. Volte ao instante em que você recolheu a mão. A possibilidade de alguém rir da sua hesitação incomodou mais do que o animal molhado? Em que grupo você tem se esforçado para acompanhar o ritmo de pessoas bem mais experientes?"
+      ],
+      "spiritual": [
+        "Você pode refletir sobre quando se aproximar e quando manter distância. A leitura ajuda se esclarece seus valores, sem criar expectativa de recompensa nem suspeitas sem fundamento.",
+        "Uma das alegrias de ficar no cais é aprender com quem vive do mar. O que você perguntaria ao pescador se os dois pudessem conversar longe do barulho dos compradores e dos gritos dos vendedores de manhã cedo?"
+      ],
+      "islamic": [
+        "A expressão árabe ثعبان السمك pode nomear a enguia, e não uma cobra ao lado de peixes. A distinção vem antes da interpretação. Peixes não garantem sustento e cobras não comprovam inimigos.",
+        "Um cuidado ao falar com os outros é evitar descrever a pesca com uma certeza que você ainda não tem. Talvez uma pergunta a quem lançou a rede faça falta antes de passar a notícia adiante."
+      ],
+      "biblical": [
+        "Peixes e serpentes aparecem em contextos bíblicos diferentes. Juntos, não formam uma regra sobre riqueza e perigo. A reflexão cristã pode considerar cuidado e prudência sem prever resultados.",
+        "Imagine que o pescador largou o trabalho para mostrar a diferença entre os dois animais. Quem já ensinou um ofício a você com essa paciência? Como você recebe a pergunta de um aprendiz quando está com pressa de terminar o serviço?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "A cobra nada entre peixes",
+          "meaning": "Proximidade não significa necessariamente perseguição."
+        },
+        {
+          "title": "Ela captura um peixe",
+          "meaning": "Pode importar a perda de controle ou uma cena de alimentação lembrada."
+        },
+        {
+          "title": "Os peixes fogem",
+          "meaning": "Alívio é uma emoção, não promessa de vantagem material."
+        },
+        {
+          "title": "Um único animal parecido com enguia",
+          "meaning": "Talvez o sonho envolva apenas um peixe alongado."
+        },
+        {
+          "title": "Água turva esconde os animais",
+          "meaning": "A incerteza pode ser central; não complete um final que não viu."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Enguia conta como cobra e peixe?",
+          "answer": "Não necessariamente. Um único peixe comprido não exige interpretação de dois animais."
+        },
+        {
+          "question": "Os peixes anunciam dinheiro?",
+          "answer": "Não. O sonho não permite prever renda, ganhos ou perdas."
+        },
+        {
+          "question": "A cobra indica traição?",
+          "answer": "A cena não revela intenções alheias. Considere a ação e suas associações sem acusar ninguém."
+        },
+        {
+          "question": "Água limpa torna o sonho positivo?",
+          "answer": "A visibilidade pode mudar a sensação de segurança, mas não determina um resultado."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com cobra e peixe: dois animais ou uma enguia?",
+    "seoDescription": "Você viu uma cobra com peixes ou um único peixe comprido? Explore água, perseguição e seu papel na cena, sem previsões de dinheiro ou traição.",
+    "shortMeaning": "Antes de interpretar, diferencie uma cobra junto de peixes de um animal parecido com uma enguia. A cena não prevê ganhos financeiros nem revela traição.",
+    "updatedAt": "2026-12-18"
+  },
+  "pope": {
+    "sections": {
+      "introduction": [
+        "Junto à grade da praça, você ensaia a pergunta que escreveu antes de sair do [hotel](/dreams/hotel). O papa para na sua frente e estende a mão. No bolso, em vez do papel com a pergunta, você encontra a conta do café da manhã.",
+        "Receber uma bênção, discutir com o papa e vê-lo numa multidão são encontros diferentes. A imagem pode abrir uma pergunta sobre orientação ou acolhimento. Comece pela interação e pela sua relação com a religião, sem presumir uma mensagem divina.",
+        "Se o prédio era o principal, compare [igreja](/dreams/church). Se importava ser reconhecido por alguém famoso, leia sobre [celebridade](/dreams/celebrity). O detalhe pode dizer mais que o cargo."
+      ],
+      "general": [
+        "Guarde as palavras que lembra sem completar o que faltou. O silêncio não comprova rejeição nem significa que você já saiba a resposta. Uma visita em casa pode aproximar autoridade e vida privada; a distância numa praça pode destacar pertencimento ou exclusão.",
+        "Anote no Dreamly quem era, o que disse e como você se sentiu. Se reconheceu Francisco, Leão XIV ou outro papa, acrescente suas lembranças concretas dele em vez de dar um significado fixo ao nome.",
+        "Curioso como o nome do garçom está ali, perfeitamente legível, enquanto suas próprias palavras desapareceram. A quem você deu atenção naquela manhã? A troca dos papéis pode sugerir uma segunda olhada nos encontros para os quais a gente raramente se prepara."
+      ],
+      "psychological": [
+        "A figura pode reunir lembranças de família, escola, notícias e expectativas morais. Conforto e incômodo são possibilidades pessoais. Uma reportagem recente também explica sua presença sem exigir um significado profundo.",
+        "Enquanto a fila andava, dava para se esconder atrás de um texto pronto. Agora é preciso improvisar. Se a frase ideal continua fugindo depois que você acordou, escreva a pergunta como se fosse conversar com um amigo durante o café. Que palavras deixaria de fora se tivesse certeza de que seria ouvido até o fim?"
+      ],
+      "spiritual": [
+        "Se houve acolhimento, pergunte de que aceitação você precisa. Se houve severidade, diferencie medo de julgamento de um julgamento real sobre seu valor. Quem não é católico não precisa ler a cena como pedido de conversão.",
+        "Imagine que só resta o tempo de um aperto de mão. Talvez você prefira passar esses segundos em silêncio. Ao lado de quem já conseguiu ficar assim, sem precisar explicar o que se passava por dentro?"
+      ],
+      "islamic": [
+        "Para uma pessoa muçulmana, o papa pode ser uma figura pública ou uma imagem de autoridade de outra tradição. Não atribuímos uma interpretação clássica sem fonte verificada. A cena não determina sua fé ou suas obrigações.",
+        "A curiosidade pela experiência de alguém de outra fé pode abrir espaço para uma boa conversa. O que você gostaria de perguntar longe das câmeras, do protocolo e da multidão que se reuniu na praça?"
+      ],
+      "biblical": [
+        "A tradição católica relaciona o papado a Pedro, incluindo Mateus 16:18–19 e João 21:15–17. Esses textos permitem refletir sobre responsabilidade e cuidado, mas não interpretam seu sonho. Outras tradições cristãs entendem a autoridade eclesial de modo diferente.",
+        "Se você ia pedir uma oração por alguém querido, lembre o rosto dessa pessoa agora. O que pode oferecer a ela hoje, quando a praça sumiu e ficou a preocupação que motivou a viagem?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Receber uma bênção",
+          "meaning": "Pode haver consolo ou vontade de aprovação, sem garantia de sucesso."
+        },
+        {
+          "title": "Conversar a sós",
+          "meaning": "O assunto e a forma de escuta podem importar mais que a posição religiosa."
+        },
+        {
+          "title": "Vê-lo na multidão",
+          "meaning": "Observe pertencimento, distância ou vontade de ser notado."
+        },
+        {
+          "title": "Recebê-lo em casa",
+          "meaning": "Fé e autoridade podem se aproximar das relações privadas."
+        },
+        {
+          "title": "O papa está bravo",
+          "meaning": "Explore o medo de julgamento sem tratar a expressão como condenação divina."
+        },
+        {
+          "title": "Sua morte ou funeral",
+          "meaning": "Notícias e lembranças podem participar; não é previsão de morte."
+        }
+      ],
+      "faq": [
+        {
+          "question": "O que significa receber a bênção do papa?",
+          "answer": "Pode expressar alívio ou vontade de se sentir aceito. Não confirma automaticamente uma escolha."
+        },
+        {
+          "question": "E se eu não for católico?",
+          "answer": "Figuras públicas aparecem por notícias, memórias e associações. O sonho não define sua religião."
+        },
+        {
+          "question": "Francisco e Leão XIV têm sentidos diferentes?",
+          "answer": "Suas lembranças e emoções podem mudar, mas não há um significado universal para cada nome."
+        },
+        {
+          "question": "Devo seguir o conselho que ele deu?",
+          "answer": "Reflita sobre as palavras e avalie decisões com fatos, valores e orientação de confiança. Um sonho não é uma ordem."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com o papa: bênção, conversa e autoridade",
+    "seoDescription": "O papa falou com você, deu uma bênção ou visitou sua casa? Explore fé, acolhimento e autoridade sem transformar o sonho em ordem religiosa.",
+    "shortMeaning": "O papa pode trazer ao sonho fé, autoridade, aprovação ou lembranças pessoais. O encontro e suas emoções orientam a leitura, sem impor uma decisão religiosa.",
+    "updatedAt": "2026-12-18"
+  },
+  "mud": {
+    "sections": {
+      "introduction": [
+        "Na volta da horta, você esconde no colo a manga enlameada da camisa assim que alguém entra no ônibus.",
+        "Uma coisa é voltar de uma trilha com o tênis enlameado; outra é entrar assim numa sala onde todo mundo está arrumado. A lama é a mesma, mas o constrangimento muda a história. Também há sonhos em que mexer na terra molhada dá prazer. Comece por essa sensação, não por uma regra de que sujeira sempre significa algo ruim.",
+        "Quando o sonho se concentra no esforço dos passos, veja [andar na lama](/dreams/walking-in-mud). Se o chão prende e puxa você, leia [afundar na lama](/dreams/sinking-in-mud). Já [água suja](/dreams/dirty-water) pode ser mais próxima de uma cena sem terra pegajosa."
+      ],
+      "general": [
+        "Lama trazida para dentro de casa pode lembrar a dificuldade de encerrar um dia puxado. Roupa suja numa festa pode destacar o medo de julgamento. Um quintal depois da chuva pode evocar infância, jardim ou uma tarefa concreta. A memória pessoal dá o tom; o símbolo não decide sozinho.",
+        "No canteiro, aquela terra era a prova do seu trabalho. Como virou sinal de desleixo tão depressa? Mudou a plateia. Os passageiros não sabem que você acabou de colher a primeira cenoura que plantou na vida. Já se pegou ensaiando explicações sobre sua aparência antes que alguém perguntasse qualquer coisa? Quem sabe tenha sido um alívio ver outro passageiro com as folhas de cenoura escapando da sacola."
+      ],
+      "psychological": [
+        "Observe quem precisava aprovar sua aparência. Você queria se limpar por conforto ou para não ouvir críticas? Essa pergunta pode revelar uma cobrança que anda pesada. Antes disso, vale considerar se o sonho apenas reaproveitou uma imagem recente, como uma rua molhada.",
+        "Você procurava seu reflexo no vidro? Quanto mais a gente examina a mancha, mais difícil acreditar que o resto do ônibus nem reparou nela. Que rosto você procurava na janela e o que gostaria de ouvir se aquela pessoa viesse sentar ao seu lado?"
+      ],
+      "spiritual": [
+        "Terra úmida também pode representar algo que ainda está sendo preparado. Há processos que ficam bagunçados antes de ganhar forma. Essa leitura combina com curiosidade e paciência; não precisa ser aplicada se o que ficou foi medo ou repulsa.",
+        "No Dreamly, anote onde a lama apareceu e o que você tentou preservar limpo. Depois registre uma lembrança pessoal ligada à cena. Isso ajuda a separar a sua história de significados prontos que talvez não sirvam para você."
+      ],
+      "islamic": [
+        "Para quem é muçulmano, a lama sonhada não determina pureza ritual nem caráter. A reflexão pode passar pela paciência e pela intenção, sem transformar o sonho em acusação contra outra pessoa ou anúncio de punição.",
+        "Se a manga suja fosse a do vizinho, talvez você oferecesse um lenço sem perguntar o que aconteceu. Será que dá para tratar a si mesmo com essa delicadeza?"
+      ],
+      "biblical": [
+        "Numa leitura cristã, a terra pode sugerir fragilidade e possibilidade de transformação. São aproximações para meditar, não uma interpretação bíblica obrigatória. Estar sujo no sonho não significa estar moralmente em falta.",
+        "Nas mãos de quem trabalha com cerâmica, o barro ainda úmido permite corrigir a borda do vaso com um dedo. Que erro recente você ainda tem tempo de reparar antes que a argila seque?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Sujar a casa sem querer",
+          "meaning": "Pode destacar a preocupação de levar tensões para um lugar de descanso."
+        },
+        {
+          "title": "Brincar na lama",
+          "meaning": "O prazer pode apontar para espontaneidade e menos cobrança por perfeição."
+        },
+        {
+          "title": "Lavar os pés",
+          "meaning": "Pode representar uma pausa para encerrar uma experiência e se recompor."
+        },
+        {
+          "title": "A lama seca se desfaz sozinha",
+          "meaning": "Você se preparou para esfregar a roupa e bastou sacudir a manga. Uma conversa difícil também pode ficar mais simples depois que os dois esfriam a cabeça."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Sonhar com lama dá azar?",
+          "answer": "Não existe um resultado fixo associado à lama. O sentido depende da cena e das suas próprias associações."
+        },
+        {
+          "question": "Barro e lama mudam a interpretação?",
+          "answer": "Use a palavra que combina com o sonho. Barro de modelar, terra molhada e lama que prende os pés podem trazer experiências bem diferentes."
+        },
+        {
+          "question": "Por que gostei tanto do cheiro da lama?",
+          "answer": "A terra molhada pode ter cheiro de férias, de quintal ou de pátio da escola depois da chuva. Tente reconstruir o lugar pelo cheiro. De quem você sente saudade entre as pessoas que brincavam ali?"
+        }
+      ]
+    },
+    "seoTitle": "Sonhar com lama: sujeira, cobrança ou vontade de recomeçar?",
+    "seoDescription": "Lama no quintal, na roupa ou nos pés: entenda como o cenário e a sensação ajudam a pensar no sonho, sem presságios prontos.",
+    "shortMeaning": "Cobrança por aparência, bagunça passageira e processos que ainda estão ganhando forma.",
+    "updatedAt": "2026-12-18"
+  },
+  "sinking-in-mud": {
+    "sections": {
+      "introduction": [
+        "Você arma o tripé na beira do rio, liga o temporizador e corre para a foto da turma. Faltam cinco segundos. Suas botas afundaram na lama até os tornozelos e, quanto mais você tenta sair, mais o chão cede.",
+        "Afundar na lama pode ser especialmente angustiante quando cada tentativa parece prender mais. É uma imagem que pode combinar com a sensação de estar atolado em compromissos. Ainda assim, não é preciso encontrar um problema equivalente à força: primeiro reconheça o que sentiu.",
+        "Compare [andar na lama](/dreams/walking-in-mud) se ainda havia movimento. Quando a água e a falta de ar dominam a cena, [afogamento](/dreams/drowning) pode ser mais pertinente. A página sobre [lama](/dreams/mud) reúne outros contextos."
+      ],
+      "general": [
+        "Ficar preso pelos pés difere de desaparecer no terreno. Alguém estender uma mão, surgir uma corda ou alcançar uma beirada muda o rumo do sonho. Acordar antes da saída não significa que a vida também ficou sem solução.",
+        "Talvez o que mais tenha doído seja o sorriso do amigo para quem você acenou com os dois braços. Da margem ele só vê a metade de cima do seu corpo e pode ter pensado que era um cumprimento. Em que tarefa as pessoas só enxergam a parte que você faz sorrindo? O que seria preciso mostrar de perto para que entendessem quanto custa essa leveza?"
+      ],
+      "psychological": [
+        "Você tenta resolver tudo sozinho? Há uma obrigação que cresce cada vez que aceita mais uma parte? Essas perguntas podem ajudar a identificar sobrecarga, mas não autorizam culpar uma pessoa que apareceu na cena.",
+        "Ninguém quer ser o primeiro a estragar um passeio que a turma esperou tanto tempo. Ainda na esperança de sair na foto, você gasta segundos preciosos tentando se soltar sem ajuda. O que aconteceria se chamasse seu amigo pelo nome? Que resposta imagina ouvir agora que acordou?"
+      ],
+      "spiritual": [
+        "Receber apoio pode ser o centro do relato, mesmo que o medo seja mais fácil de lembrar. Volte ao instante em que encontrou firmeza. Dependência momentânea e capacidade de agir podem existir juntas.",
+        "Anote no Dreamly o que piorava o atolamento e o que oferecia apoio. Depois formule um pedido pequeno e específico, adequado à sua situação real, sem transformar o sonho numa obrigação."
+      ],
+      "islamic": [
+        "Para um leitor muçulmano, o susto não comprova castigo nem ameaça escondida. Oração e companhia confiável podem acolher o desconforto; decisões sobre pessoas precisam de fatos fora do sonho.",
+        "Às vezes um sorriso conhecido esconde o aperto de quem está na nossa frente. Se você lembrou de um amigo que responde a toda oferta de ajuda com uma piada, que tal perguntar em particular como ele tem passado?"
+      ],
+      "biblical": [
+        "Uma leitura cristã pode acolher a busca por sustentação numa fase difícil. A lama não mede a sua fé, e o resgate sonhado não promete uma solução imediata. Pense na ajuda concreta que pode ser pedida.",
+        "Imagine a oração mais curta que daria tempo de fazer antes do clique. Qual seria o primeiro pedido? Chão firme, alguém por perto ou voz suficiente para conseguir chamar?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Alguém ajuda você a sair",
+          "meaning": "Pode tornar mais visível a possibilidade de dividir uma dificuldade."
+        },
+        {
+          "title": "Outros olham sem agir",
+          "meaning": "O sentimento de não ser acolhido pode ser a parte mais marcante."
+        },
+        {
+          "title": "Apoiar-se numa borda firme",
+          "meaning": "Um limite claro pode representar o próximo passo possível."
+        },
+        {
+          "title": "Ver numa foto a lama pela cintura",
+          "meaning": "Só de fora deu para entender a profundidade. Às vezes demora até a gente reconhecer como foi duro um período que hoje rende histórias engraçadas."
+        }
+      ],
+      "faq": [
+        {
+          "question": "É sinal de que algo ruim vai acontecer?",
+          "answer": "O sonho não permite prever um acontecimento. Ele pode ser explorado como experiência emocional."
+        },
+        {
+          "question": "Ficar atolado é o mesmo que afundar?",
+          "answer": "Nem sempre. No atolamento, a imobilidade pode importar mais que a profundidade; descreva exatamente o que lembra."
+        },
+        {
+          "question": "Por que senti vergonha depois do resgate?",
+          "answer": "Diante de quem você queria manter a pose? Se a ajuda veio de alguém que costuma se apoiar em você, pode levar um tempo até se acostumar com a troca de papéis."
+        }
+      ]
+    },
+    "seoTitle": "Sonhar que afunda na lama: limites e um lugar de apoio",
+    "seoDescription": "Ficar atolado, tentar sair ou receber ajuda: perguntas para pensar no sonho de afundar na lama sem tratar a cena como previsão.",
+    "shortMeaning": "Ficar atolado em obrigações, reconhecer limites e aceitar apoio concreto.",
+    "updatedAt": "2026-12-18"
+  },
+  "walking-in-mud": {
+    "sections": {
+      "introduction": [
+        "A luz vermelha do último ônibus aparece do outro lado do campo. Você pegou um atalho, mas o barro gruda na sola. Seu amigo deu a volta pela cerca e já chegou ao ponto.",
+        "Você faz força, mas parece sair pouco do lugar. Andar na lama pode dar uma imagem àqueles dias em que resolver uma coisa cria mais três pendências. O ponto não é concluir que falta empenho: talvez a cena ajude a perguntar por que o caminho ficou tão trabalhoso.",
+        "O tema geral está em [lama](/dreams/mud). Se o tênis ou a bota chamavam mais atenção, compare [sapatos](/dreams/shoes). Se você parou de conseguir dar passos, consulte [afundar na lama](/dreams/sinking-in-mud)."
+      ],
+      "general": [
+        "Chegar ao fim da trilha pode trazer satisfação. Nunca alcançar a entrada de casa pode deixar cansaço. Observe também se escolheu esse percurso ou seguiu alguém sem querer: o grau de escolha faz diferença para a leitura.",
+        "Por que você quis cortar caminho? Uma coisa é garantir o próprio lugar no ônibus. Outra é chegar antes para guardar um assento para o amigo. No segundo caso, pode doer um pouco perceber que só você está pagando o preço de um favor oferecido de bom grado. Se os ombros relaxaram quando as lanternas sumiram na curva, talvez você esperasse desde cedo uma desculpa para parar de correr."
+      ],
+      "psychological": [
+        "Pense em atividades cujo esforço fica escondido: cuidar de alguém, organizar uma casa, refazer trabalho sem orientação clara. O sonho pode lembrar essa experiência, mas não prova uma causa. Pergunte se o peso maior era a tarefa ou a falta de reconhecimento.",
+        "Quando dá vontade de voltar, os dois pés já estão cobertos de lama. Parece um desperdício desistir depois de tanto esforço. Se pudesse conversar com a pessoa que você era na entrada da trilha e descrever o terreno, ainda recomendaria o atalho?"
+      ],
+      "spiritual": [
+        "Persistência não precisa significar insistir no mesmo jeito. Encontrar uma passagem firme, descansar e aceitar companhia também fazem parte de seguir. Talvez a reflexão mais útil seja sobre condições melhores, não sobre aguentar mais.",
+        "Registre no Dreamly para onde ia e como se sentiu ao chegar ou parar. Escolha um ajuste possível na rotina, como combinar um prazo mais claro ou dividir uma etapa.",
+        "Como seria o percurso se seu amigo diminuísse o passo para acompanhar você do outro lado da cerca?"
+      ],
+      "islamic": [
+        "Uma pessoa muçulmana pode refletir sobre paciência e busca de orientação, sem entender o caminho sonhado como uma ordem para manter qualquer compromisso. A realidade continua sendo a base das escolhas.",
+        "Uma possibilidade seria pedir ao amigo que fosse na frente conversar com o motorista. Separar o trecho que você precisa percorrer com as próprias pernas daquilo que alguém pode resolver por você ajuda a entender o que pedir em oração."
+      ],
+      "biblical": [
+        "Na reflexão cristã, vale olhar para quem acompanha a caminhada. Cuidado mútuo e descanso cabem nessa imagem tanto quanto perseverança; o sonho não exige sofrimento silencioso.",
+        "Imagine duas pessoas dividindo o peso de uma mala. Seu amigo segurou a outra alça para alcançar o ônibus ou para ouvir o resto da sua história pelo caminho? O que muda se os dois se atrasarem juntos?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "O tênis fica preso",
+          "meaning": "Pode dar destaque ao custo de continuar nas mesmas condições."
+        },
+        {
+          "title": "Achar um trecho seco",
+          "meaning": "Uma alternativa simples pode trazer alívio."
+        },
+        {
+          "title": "Andar sem pressa",
+          "meaning": "O ritmo lento pode estar confortável, sem representar fracasso."
+        },
+        {
+          "title": "O pé se solta quando você anda de costas",
+          "meaning": "Funcionou uma manobra que parecia estranha. Talvez uma dica antiga de alguém da família tenha ganhado um uso novo justamente agora."
+        }
+      ],
+      "faq": [
+        {
+          "question": "O sonho quer dizer que estou atrasado na vida?",
+          "answer": "Não. Essa comparação não é uma conclusão do sonho; vale perguntar de onde vem a régua usada para se cobrar."
+        },
+        {
+          "question": "E se eu conseguir atravessar?",
+          "answer": "O final pode expressar alívio ou satisfação, sem garantir o resultado de um projeto real."
+        },
+        {
+          "question": "Por que vejo o ponto mas nunca chego?",
+          "answer": "Uma distância curta pode dar muito trabalho. Pense no que falta para terminar um projeto quase pronto. Você incluiu na conta o tempo de espera pela resposta das outras pessoas antes de entregar?"
+        }
+      ]
+    },
+    "seoTitle": "Sonhar que anda na lama: quando tudo custa mais esforço",
+    "seoDescription": "Passos pesados, tênis preso e um caminho difícil. Explore o que o sonho pode trazer sobre sobrecarga, ritmo e formas de seguir.",
+    "shortMeaning": "Trabalho invisível, ritmo pesado e alternativas para diminuir a sobrecarga.",
+    "updatedAt": "2026-12-18"
+  },
   "mother-and-father": {
     "sections": {
       "introduction": [

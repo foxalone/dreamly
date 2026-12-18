@@ -2056,6 +2056,1464 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "seoDescription": "La porte s’ouvre, la passerelle rapproche de l’appareil. Reprenez le mouvement où le départ devient enfin une action.",
     "shortMeaning": "Embarquer peut faire sentir le moment où vous cessez de préparer un trajet et où vous entrez réellement dans les conditions du départ."
   },
+  "breaking-out-of-prison": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous répétez à voix basse la phrase que vous n’avez jamais réussi à prononcer ici : vous partez. Le reste paraît presque abstrait, comme un décor qui change brusquement. Ce qui revient au réveil est la seconde pendant laquelle vous avez cessé de vous demander quand quelqu’un viendrait décider pour vous.",
+        "La scène peut continuer [au-delà de cette sortie](/dreams/escaping-prison). La longueur de la première heure dehors pose une autre question que la décision difficile de rompre.",
+        "Vous avez même préparé votre manteau sur une chaise pour ne pas avoir à le chercher au dernier moment."
+      ],
+      "general": [
+        "Le point de bascule peut arriver quand une autre personne dit enfin ce qu’elle endure, ou quand vous vous entendez promettre encore une fois que vous allez patienter. Le mouvement prend un sens différent selon que la décision vous rapproche des autres ou vous en sépare.",
+        "Notez la phrase entendue juste avant la décision. Puis écrivez le choix qu’elle a rendu possible, sans détailler les mouvements de la scène.",
+        "Parfois la [cellule](/dreams/prison-cell) reste ouverte pendant des heures avant qu’on se lève enfin. Repensez à ce qui vous a décidé. Une nouvelle venue de l’extérieur peut vous avoir rendu brusquement sensible au temps qui passe derrière ces murs."
+      ],
+      "psychological": [
+        "Pensez à un engagement qui continuait parce qu’aucune occasion de le reconsidérer ne semblait se présenter. Le rêve peut prêter une force spectaculaire au geste très sobre qui consiste à cesser de le reconduire.",
+        "Vous aviez prévu de prévenir les autres avant de passer la porte. Avez-vous oublié votre promesse ou avez-vous craint qu’ils vous retiennent ? Lorsqu’un changement personnel concerne toute une équipe, le moment choisi pour l’annoncer peut vous demander autant de courage que la décision de partir elle-même."
+      ],
+      "spiritual": [
+        "La sortie rêvée donne une forme nette à un changement d’accord. Avant, vous vous demandiez comment tenir dans les conditions existantes. Après, même si rien n’est résolu, la question devient l’usage de ce que vous êtes prêt à changer.",
+        "Une fois dans la rue, vous pouvez vous retourner et chercher la fenêtre d’un compagnon resté derrière vous. Que souhaitez-vous faire de votre liberté qui puisse compter aussi pour lui ?"
+      ],
+      "islamic": [
+        "Dans un cadre musulman, la réflexion peut porter sur la liberté intérieure, la difficulté d’endurer et la recherche d’une issue juste. La vigueur du rêve ne fait pas de ses gestes une conduite à transposer.",
+        "Dans la sourate Youssouf, au verset 50, Joseph demande à l’envoyé du roi de revenir sur l’affaire qui le concerne. Que voudriez-vous voir éclairci avant de quitter définitivement ces lieux ?"
+      ],
+      "biblical": [
+        "Les Actes des Apôtres décrivent plusieurs sorties de prison sur des registres très différents. Retenez cette diversité pour accueillir une question concrète : le choix est-il venu de vous ou vous est-il devenu possible grâce à quelqu’un ?",
+        "Dans Actes 12, Pierre se rend chez Marie où plusieurs personnes sont réunies. Quel nom vous est venu spontanément quand vous avez cherché un premier endroit où vous rendre ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Déclarer à voix haute que vous partez",
+          "meaning": "Nommer une décision peut être le point le plus inhabituel du rêve si vous attendiez jusque-là qu’elle devienne évidente pour les autres."
+        },
+        {
+          "title": "Se retrouver dehors avec les mêmes personnes",
+          "meaning": "Le changement peut concerner le cadre plutôt que les liens. Voyez qui a traversé la rupture avec vous, par choix propre."
+        },
+        {
+          "title": "Vous emportez un carnet de [prison](/dreams/prison)",
+          "meaning": "Vous tenez peut-être à garder une trace de vos journées pour pouvoir raconter un jour comment vous avez réussi à traverser cette période."
+        },
+        {
+          "title": "On vous attend en voiture",
+          "meaning": "Un projet préparé seul prend une autre dimension lorsque vous découvrez que quelqu’un s’est organisé pour vous accompagner dès les premières minutes."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pourquoi la décision paraît-elle plus intense que la sortie ?",
+          "answer": "Le rêve donne du relief à l’instant où endurer cesse d’être la seule posture imaginable. La suite peut rester vague tout en laissant ce choix très net."
+        },
+        {
+          "question": "Pourquoi suis-je retourné chercher une affaire oubliée ?",
+          "answer": "Que contenait votre poche en revenant ? Un objet minuscule peut représenter le lien avec une partie de votre histoire que vous tenez à conserver malgré votre départ."
+        },
+        {
+          "question": "Que signifie rester immobile dehors ?",
+          "answer": "Le premier choix sans consigne peut être déconcertant. Quelle direction auriez-vous prise si vous aviez seulement eu à décider de la suite de votre matinée ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver de sortir de force d’une prison : la décision de rompre",
+    "seoDescription": "La scène s’attarde sur le moment où vous refusez de rester. Est-ce un geste solitaire, un choix collectif ou la fin d’une trop longue attente ?",
+    "shortMeaning": "Le rêve de sortie forcée peut faire sentir le passage de l’endurance à une décision qui transforme le rapport au lieu."
+  },
+  "broken-teeth": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous mordez dans une tranche de pain grillé et un bruit sec vous arrête. Sur la nappe à carreaux, parmi les miettes, vous retrouvez un éclat de dent. Vous passez la langue sur le bord rugueux qui reste en place. La personne assise en face de vous continue de lire le journal et vous devez vous y prendre à deux fois pour attirer son attention. Contrairement au rêve des [dents qui tombent](/dreams/teeth-falling-out), celui-ci vous laisse encore une partie de la dent à examiner."
+      ],
+      "general": [
+        "Ce rêve survient volontiers dans les périodes où vous avez l'impression de forcer sur vos ressources : fatigue accumulée, peur de dire quelque chose de maladroit ou sentiment que votre image est fragilisée. Il peut aussi tout simplement traduire un serrement involontaire des mâchoires pendant le sommeil.",
+        "Notez dans Dreamly quelle dent était touchée, si vous aviez mal et si vous cherchiez immédiatement un dentiste dans le rêve.",
+        "Si vous vous souvenez de [dents qui bougeaient](/dreams/loose-teeth) depuis longtemps déjà, la cassure peut avoir apporté un étonnant soulagement. Vous savez enfin ce qui vous gênait depuis des semaines et vous pouvez le montrer à quelqu’un."
+      ],
+      "psychological": [
+        "Sur le plan psychologique, la cassure met en avant l'idée de faille : quelque chose qui semblait solide demande aujourd'hui à être ménagé ou réparé.",
+        "Qu’avez-vous fait de l’éclat retrouvé sur la nappe ? L’envelopper soigneusement dans une serviette vous donne peut-être l’espoir qu’un spécialiste saura remettre les choses en place. Le jeter avec les miettes peut signifier que vous aviez déjà accepté de vivre quelque temps avec une petite irrégularité, pourvu qu’elle cesse de vous gêner au moment de parler à vos proches."
+      ],
+      "spiritual": [
+        "Symboliquement, une dent abîmée invite à ralentir et à vérifier ce qui vous coûte trop d'énergie dans votre quotidien.",
+        "Devant le [miroir](/dreams/mirror), votre premier sourire hésite. Un proche vous reconnaîtrait sans peine malgré ce qui vous paraît si visible. De quel autre petit défaut aimeriez-vous pouvoir parler librement au lieu de consacrer autant de temps à le dissimuler aux yeux des autres ?"
+      ],
+      "islamic": [
+        "Dans une perspective musulmane, on pourrait s’attarder à la manière de rassurer une personne qui vient de découvrir un changement dans son apparence. Quelles paroles vous auraient aidé à rester à table avec les vôtres ? Attribuer une dent cassée au malheur futur d’un membre de votre famille risquerait de transformer votre inquiétude en inquiétude partagée sans vous donner le moindre élément pour la comprendre."
+      ],
+      "biblical": [
+        "Dans une lecture biblique, la fragilité rappelle simplement le besoin de repos et de soin envers soi-même, sans valeur de présage.",
+        "La première lettre aux Corinthiens évoque au chapitre 12 la solidarité des membres du corps lorsque l’un d’entre eux souffre. Une dent minuscule suffit à interrompre un repas entier. Qui autour de la table a pensé à vous demander ce dont vous aviez besoin ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Une dent de devant qui se casse",
+          "meaning": "Renvoie souvent à la peur du regard des autres, à l'image sociale ou à la gêne en public."
+        },
+        {
+          "title": "Une dent qui se brise en mangeant",
+          "meaning": "Peut évoquer un effort quotidien qui devient soudain trop lourd ou une contrariété inattendue."
+        },
+        {
+          "title": "Plusieurs dents qui s'effritent",
+          "meaning": "Traduit fréquemment un épuisement progressif ou un stress qui dure depuis plusieurs semaines."
+        },
+        {
+          "title": "Faire réparer une dent cassée",
+          "meaning": "Suggère une démarche active pour retrouver votre équilibre et reprendre confiance."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Rêver de dents cassées annonce-t-il un problème de santé ?",
+          "answer": "Le rêve seul ne permet pas de connaître l’état de vos dents. Pour comprendre votre émotion, distinguez la peur de vous faire mal de la gêne à l’idée de devoir sourire devant tout le monde."
+        },
+        {
+          "question": "Pourquoi ce rêve est-il si réaliste ?",
+          "answer": "Le bruit sec et le passage de la langue sur le bord irrégulier se répondent dans cette scène. Quel souvenir de repas vous revient en essayant de retrouver la texture de cet aliment ?"
+        },
+        {
+          "question": "Pourquoi suis-je surtout inquiet pour ma voix ?",
+          "answer": "La gêne à prononcer un mot après la cassure peut rappeler une discussion imminente. Quelle phrase aviez-vous particulièrement envie de faire entendre sans être interrompu ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver de dents cassées : fragilité, stress ou parole retenue",
+    "seoDescription": "Une dent qui se fissure, se brise en mangeant ou s'effrite : quelles pistes concrètes pour comprendre ce rêve fréquent ?",
+    "shortMeaning": "Rêver de dents cassées reflète souvent une vulnérabilité passagère, une fatigue nerveuse ou la crainte de perdre en assurance."
+  },
+  "burning-church": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous voyez des gens sortir par une porte latérale. L’un a emporté un livre, l’autre est resté les mains vides et appelle quelqu’un de l’autre côté de la rue. Le rêve peut être construit autour de cette divergence de réactions, même si la hauteur des flammes reste très présente au réveil.",
+        "Si vous contemplez surtout un lieu déserté depuis longtemps, [l’église abandonnée en rêve](/dreams/abandoned-church) s’attache à une autre manière de perdre un usage commun.",
+        "Sur les marches du parvis, la chorale attend encore en rangs, comme si le chef allait donner le signal de reprendre le chant."
+      ],
+      "general": [
+        "Si vous connaissez bien le bâtiment, la scène peut ramener des souvenirs directement attachés à ses objets ou à son emplacement. Dans un lieu inconnu, vous pouvez chercher ce qui vous a fait vous sentir concerné malgré votre arrivée tardive.",
+        "Notez ce que vous avez fait avant de regarder les dégâts et ce que vous aviez besoin de revoir intact.",
+        "Dans une [église](/dreams/church) où vous aviez vos habitudes, un détail très ordinaire peut vous manquer avant même que vous sachiez ce que les flammes ont atteint. Qui ouvrait chaque semaine la petite salle où vous preniez le café après la célébration ?"
+      ],
+      "psychological": [
+        "L’urgence rend visibles des priorités qu’il serait difficile de classer à froid. Rappelez-vous le geste vers lequel vous êtes parti spontanément.",
+        "Lorsque les personnes sont enfin rassemblées dehors, les rôles peuvent changer. Celui qui parlait devant toute la communauté reste sans voix tandis qu’une femme dont vous ignorez le prénom trouve à chacun un endroit où s’asseoir. Quelle surprise avez-vous éprouvée en découvrant sur qui vous pouviez compter dans la confusion générale et qui avait besoin de votre soutien ? Qui auriez-vous appelé pour prendre le relais ?"
+      ],
+      "spiritual": [
+        "Un objet sorti du lieu peut prendre un autre sens sur le trottoir. Le fait de l’avoir emporté montre ce que vous teniez à rendre encore disponible après la scène.",
+        "Un livre de chants partagé entre plusieurs familles peut garder dans ses marges les annotations de voix qui ne se font plus entendre. Quelle chose de peu de valeur marchande auriez-vous regretté de ne jamais pouvoir transmettre ?"
+      ],
+      "islamic": [
+        "Une réflexion liée à l’islam peut s’attarder sur le soin accordé aux personnes et au lieu qu’elles respectent. Une image éprouvante ne permet pas de connaître un jugement divin.",
+        "Au verset 40 de la sourate Al-Hajj, des églises figurent parmi les lieux de culte évoqués. Le souci de voir vos voisins retrouver un endroit où prier peut vous toucher même si vous ne partagiez pas leur pratique."
+      ],
+      "biblical": [
+        "Dans une lecture chrétienne, le rassemblement qui se forme dehors peut avoir une importance propre. La présence des uns auprès des autres continue à compter alors que l’édifice change.",
+        "Au chapitre 12 de la première lettre aux Corinthiens, Paul compare la communauté à un corps aux nombreux membres. À la sortie de l’édifice, lequel de ces visages vous a manqué avant tous les autres ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Vous aidez à compter les personnes sorties",
+          "meaning": "Ce comptage peut donner un point très concret à la responsabilité que vous ressentiez."
+        },
+        {
+          "title": "Vous regardez le bâtiment depuis la place d’en face",
+          "meaning": "La distance peut rendre plus net le sentiment de perdre un repère sans encore savoir comment lui donner une suite."
+        },
+        {
+          "title": "Les [cloches](/dreams/church-bells) continuent à sonner",
+          "meaning": "Le son familier qui se prolonge peut vous aider à mesurer la différence entre ce dimanche et les précédents."
+        },
+        {
+          "title": "Une famille ouvre sa maison au groupe",
+          "meaning": "Une relation de voisinage jusque-là discrète devient peut-être le premier appui de personnes qui pensaient avoir perdu leur lieu de rencontre."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dois-je prendre ce rêve pour un avertissement ?",
+          "answer": "Un rêve ne permet pas de prévoir un incendie. Les liens que vous avez avec un lieu ou avec les personnes présentes peuvent éclairer la force de la scène."
+        },
+        {
+          "question": "Pourquoi ai-je pensé à mon mariage ?",
+          "answer": "Ce bâtiment peut être pour vous le décor d’une promesse partagée. Qui parmi les témoins de ce jour aimeriez-vous retrouver pour évoquer cette cérémonie ?"
+        },
+        {
+          "question": "Et si je n’entre jamais dans les églises ?",
+          "answer": "Un clocher aperçu tous les jours depuis votre fenêtre fait partie de votre quartier. Sa disparition peut vous inquiéter autant que celle d’un commerce auquel vous teniez."
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’une église en feu et regarder ce qu’on emporte",
+    "seoDescription": "Vous voyez des flammes, des personnes sortir ou des objets que l’on met à l’abri. Le rêve peut insister sur ce que chacun pense pouvoir sauver.",
+    "shortMeaning": "Une église en feu peut mettre en scène l’écart entre l’attachement à un lieu partagé et les choix concrets qui vous importent lorsqu’il est menacé."
+  },
+  "burning-forest": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Depuis le chemin, les flammes ne se voient pas encore, mais la lumière a changé entre deux groupes d’arbres. Vous reconnaissez les lieux en même temps que vous n’osez plus les considérer de la même façon. Au réveil, avez-vous retenu la propagation ou la perte d’un endroit précis ?",
+        "Dans [la forêt sombre](/dreams/dark-forest), l’impossibilité de voir loin n’a pas forcément de cause visible. Si votre forêt brûle, ce que vous ne voyez pas a un rapport avec la façon dont le paysage se transforme autour de vous.",
+        "Un promeneur fait demi-tour à votre hauteur et vous demande depuis combien de temps vous sentez cette odeur de résine chaude."
+      ],
+      "general": [
+        "Revenir devant des troncs noircis peut évoquer un chagrin très concret pour une habitude ou un lieu dont la forme a changé, plutôt qu’une angoisse face à l’urgence.",
+        "Décrivez l’endroit le plus familier dont la lumière avait changé. Aviez-vous envie d’y retourner ou simplement de savoir ce qu’il en restait ?",
+        "La première question qui vous vient concerne peut-être un chemin bien précis. Pouvez-vous encore passer près de l’arbre où vous vous donniez rendez-vous ? Quand on connaît intimement une [forêt](/dreams/forest), l’idée de perdre une clairière familière prend quelquefois plus de place que celle de voir disparaître des hectares qu’on n’a jamais parcourus."
+      ],
+      "psychological": [
+        "Une transformation étendue redistribue les priorités. Ce vers quoi vous avez regardé en premier, un refuge familier ou une personne, renseigne sur ce que vous teniez à préserver.",
+        "Regardez le premier changement auquel vous avez cru. Une odeur, une teinte inhabituelle ou la parole d’un passant vous ont fait arrêter la marche. Vous souvenez-vous d’un moment où vous aviez remarqué avant les autres les premiers signes d’une difficulté commune et où il vous avait fallu trouver comment en parler sans inquiéter inutilement ceux qui vous accompagnaient ?"
+      ],
+      "spiritual": [
+        "L’image d’un feu qui atteint plusieurs parcelles se distingue de celle d’un incident qu’on sait circonscrire à une seule pièce.",
+        "Un chemin familier peut rester longtemps impraticable. Si vous avez imaginé y retourner, combien de saisons aviez-vous laissé passer ? Ce délai est peut-être une façon de reconnaître le temps dont vous avez besoin avant de retrouver un endroit associé à une perte importante."
+      ],
+      "islamic": [
+        "Un regard musulman peut laisser une place à la responsabilité collective et au soin des lieux partagés, sans chercher dans le sinistre une sanction.",
+        "La sourate Al-Anam, au verset 38, évoque les communautés que forment les animaux terrestres et les oiseaux. Si votre première pensée est allée aux [animaux de la forêt](/dreams/forest-animals), à quelle vie discrète aviez-vous appris à prêter attention lors de vos promenades ?"
+      ],
+      "biblical": [
+        "Dans une lecture chrétienne, le retour après le passage du feu peut déplacer l’attention vers la manière de prendre soin de ce qui subsiste.",
+        "Dans la lettre de Jacques, au chapitre 3, l’incendie d’une forêt illustre la portée d’une parole. Quelle phrase entendue récemment a continué son chemin de personne en personne en produisant des conséquences que son auteur aurait eu du mal à prévoir ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "L’incendie reste de l’autre côté de la vallée",
+          "meaning": "La distance peut suffire à vous laisser regarder, sans vous empêcher de vous sentir concerné."
+        },
+        {
+          "title": "On revient, et la forêt est méconnaissable",
+          "meaning": "Le rêve peut s’attarder sur la disparition de vos repères plutôt que sur le danger du feu."
+        },
+        {
+          "title": "Vous cherchez un sentier sur une carte",
+          "meaning": "Un ancien plan vous est peut-être devenu inutile parce que les conditions ont changé plus rapidement que vos repères."
+        },
+        {
+          "title": "La pluie finit par tomber",
+          "meaning": "Le soulagement de voir arriver une aide extérieure peut souligner depuis combien de temps vous essayiez de tout protéger seul."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ce rêve annonce-t-il un incendie ?",
+          "answer": "Il n’en prévoit aucun. Vous pouvez en revanche distinguer la crainte de la propagation et la tristesse de voir un lieu modifié."
+        },
+        {
+          "question": "Pourquoi ne vois-je que de la fumée ?",
+          "answer": "Vous percevez déjà les effets de quelque chose dont vous ignorez encore l’étendue. Quelle information auriez-vous aimé recevoir du promeneur qui revenait de cette direction ?"
+        },
+        {
+          "question": "Que signifie retrouver un arbre intact ?",
+          "answer": "Reconnaître une forme familière peut vous permettre de vous orienter à nouveau. Quel point de repère avez-vous conservé après une transformation récente de votre quotidien ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’une forêt en feu : quand le paysage change",
+    "seoDescription": "Feu aperçu sur une lisière, fumée sur un chemin connu ou retour après l’incendie : la distance et le moment changent ce que vous voyez.",
+    "shortMeaning": "Une forêt en feu agrandit la portée d’un changement : ce qui semblait limité à une zone commence à transformer des endroits qui n’avaient rien demandé."
+  },
+  "burning-house": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Dans le couloir, vous tenez une boîte à chaussures et vous ne savez plus quand vous l’avez prise. Dehors, vous vous apercevez qu’une autre personne a gardé des clés, alors que vous cherchiez des photos. Le rêve donne toute leur importance à des gestes que vous n’avez pas eu le temps de justifier.",
+        "Si vous vous souvenez davantage de l’effort pour trouver l’issue, comparez avec [sortir d’un incendie](/dreams/escaping-a-fire). Ici, c’est l’attachement aux pièces, aux objets et aux personnes qui change l’histoire. Si vous êtes revenu après le départ de tous, [la maison vide](/dreams/empty-house) donne un autre éclairage sur ce que laisse une absence.",
+        "Vous soulevez le couvercle avec précaution."
+      ],
+      "general": [
+        "La maison abrite souvent plusieurs années ou plusieurs personnes à la fois. Un feu limité à un placard n’a pas la même portée qu’une scène où chacun se retrouve dans la rue. Dans la première, on cherche ce qu’il faut isoler. Dans la seconde, ce qui permettra de rester ensemble.",
+        "Écrivez ce que vous avez mis à l’abri, et pas seulement ce que vous avez perdu. Si vous n’avez rien pris, précisez ce que vous cherchiez des yeux en sortant.",
+        "Si cette [maison](/dreams/house) devait être votre adresse pour plusieurs générations, la perspective de devoir chercher dès ce soir un autre endroit où dormir peut rendre la perte très concrète."
+      ],
+      "psychological": [
+        "Une urgence réelle ou imaginaire court-circuite la liste des choses que l’on croit importantes. L’objet pris à la volée peut surprendre, surtout s’il a peu de valeur et qu’il ne compte que pour vous.",
+        "Vous avez peut-être emporté un objet sans valeur apparente et oublié les papiers que vous aviez pourtant rassemblés pour ce genre de circonstance. Avant de vous juger sur ce choix, cherchez le souvenir qui accompagne la boîte. Qui dans votre famille saurait immédiatement pourquoi vous ne vouliez pas la laisser derrière vous ?"
+      ],
+      "spiritual": [
+        "Le feu défait très vite l’accord entre posséder et habiter. On peut perdre l’accès aux objets tout en retrouvant, sur le trottoir, la personne avec qui le lieu faisait maison.",
+        "Dans le premier logement où vous pourriez vous installer, quelle habitude essaieriez-vous de reprendre dès le lendemain matin ? La réponse tient parfois au café que deux personnes s’accordent chaque jour avant de sortir travailler."
+      ],
+      "islamic": [
+        "Dans un regard musulman, les différences entre ce que chacun emporte peuvent ouvrir une réflexion sur les responsabilités et l’entraide. Chercher à qui imputer les flammes détournerait de ces gestes.",
+        "Le verset 80 de la sourate An-Nahl évoque les demeures comme lieux de repos. Après une nuit passée à chercher un abri, qui vous a offert une chambre où vous pouviez enfin fermer les yeux ?"
+      ],
+      "biblical": [
+        "La scène biblique de la demeure éprouvée renvoie volontiers à ce qui reste solide dans l’épreuve. Si votre rêve se concentrait sur un album ou un vêtement, c’est peut-être le lien porté par cet objet qui mérite ce rôle.",
+        "Quelle conversation aimeriez-vous avoir avec les voisins venus spontanément offrir un repas aux habitants de la maison ? Le geste de dresser une table supplémentaire prend toute sa portée au milieu de ce désordre."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Une pièce brûle derrière une porte fermée",
+          "meaning": "Le rêve délimite l’urgence. La fonction de la pièce et la question d’y laisser quelque chose peuvent éclairer ce qui vous occupe."
+        },
+        {
+          "title": "Vous comptez les personnes sur le trottoir",
+          "meaning": "La sécurité du groupe reprend le dessus sur la maison. Repérez sur qui vous comptiez pour rendre ce rassemblement possible."
+        },
+        {
+          "title": "Vous retrouvez un album dans le jardin",
+          "meaning": "Le soulagement de pouvoir encore montrer certains visages aux enfants peut vous rappeler le rôle que vous jouez dans la transmission de cette histoire."
+        },
+        {
+          "title": "Votre cuisine est intacte",
+          "meaning": "La possibilité de préparer quelque chose pour les autres vous rend peut-être une part de votre assurance après des heures à dépendre de leur aide."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Faut-il s’inquiéter si la maison était la mienne ?",
+          "answer": "La familiarité du lieu explique en partie la force du réveil. Le rêve ne prédit pas un incendie. Il peut rendre très présentes les choses que vous voulez préserver."
+        },
+        {
+          "question": "Pourquoi est-ce la maison de mes parents qui brûle ?",
+          "answer": "Vous y conservez peut-être encore des affaires alors que vous vivez ailleurs depuis longtemps. Quelle partie de cette adresse considériez-vous toujours comme la vôtre ?"
+        },
+        {
+          "question": "Et si je ne ressens rien sur le moment ?",
+          "answer": "Le calme de celui qui distribue les couvertures n’exclut pas un chagrin plus tardif. À quel moment avez-vous eu la possibilité de vous asseoir sans qu’on vous demande rien ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’une maison en feu : qu’emportez-vous d’abord ?",
+    "seoDescription": "Le feu atteint-il une pièce ou toute la maison ? L’objet que vous prenez, les personnes que vous cherchez et l’endroit où vous allez orientent la lecture.",
+    "shortMeaning": "Dans un rêve de maison en feu, le premier choix révèle ce à quoi vous tenez lorsqu’il n’est plus possible de tout préserver."
+  },
+  "buying-a-car": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Dans le garage, la voiture vous plaisait tant qu’on vous la présentait. Au moment de prendre le stylo, vous vous demandez où vous la garerez le lendemain. C’est souvent lorsqu’un usage réel remplace l’enthousiasme du choix que le rêve devient intéressant.",
+        "Si la remise des clés est déjà passée et que vous découvrez comment conduire, le rêve de [voiture neuve](/dreams/new-car) correspond mieux à cette deuxième étape.",
+        "Vous ressortez votre téléphone pour retrouver la photo du portail de l’immeuble. L’écart entre les poteaux vous semble soudain très étroit."
+      ],
+      "general": [
+        "Relisez mentalement la scène de vente : qui était impatient de conclure et qu’auriez-vous encore comparé si vous aviez eu une heure ? La pression peut venir du vendeur, d’un proche ou de votre propre envie d’en finir.",
+        "Notez la première raison qui vous a fait choisir ce modèle et la première objection que vous avez tue.",
+        "Projetez-vous dans le premier trajet ordinaire au volant de cette [voiture](/dreams/car). Un coffre immense vous permettra enfin de transporter vos instruments de musique, mais il faudra sortir plus tôt pour trouver où vous garer. Quel avantage avez-vous raconté au vendeur et quel inconvénient avez-vous préféré garder pour vous ?"
+      ],
+      "psychological": [
+        "Faire un choix rassure parfois davantage que posséder ce qu’on a choisi. Ce soulagement peut coexister avec un doute très pratique sur la suite.",
+        "Un proche enthousiaste a peut-être déjà choisi la couleur des sièges à votre place. L’assurance de ceux qui vous accompagnent peut vous donner l’impression que vous avez perdu le droit de sortir du garage sans acheter. Que demanderiez-vous au vendeur si vous reveniez demain dans le calme avec le temps de faire un essai de plus ?"
+      ],
+      "spiritual": [
+        "Signer rend la décision transportable dans la vie ordinaire. La voiture incarne alors moins un trophée que les tâches qu’on accepte avec elle.",
+        "Une voiture assez grande pour les départs en famille vous engage peut-être aussi à devenir celui qui conduit à chaque occasion. Avec qui aimeriez-vous partager la joie de ce premier voyage et comment souhaiteriez-vous répartir les trajets moins agréables qui viendront ensuite ?"
+      ],
+      "islamic": [
+        "Un regard musulman sur l’achat peut s’attarder sur la clarté de l’accord et sur ce que chacun savait au moment de s’engager.",
+        "Le verset 29 de la sourate An-Nisa évoque le consentement mutuel dans les échanges commerciaux. Quelle précision demandée au sujet du contrat vous aurait permis de donner votre accord de bon cœur ? Vous rappelez-vous la manière dont le vendeur a accueilli votre hésitation ?"
+      ],
+      "biblical": [
+        "Une lecture chrétienne peut vous ramener à l’usage du bien et à ce qu’il rend possible pour d’autres, au-delà de l’envie de l’obtenir.",
+        "Dans Luc 14, la personne qui envisage de construire une tour s’assied pour calculer la dépense. L’image peut vous aider à retrouver le moment où vous avez commencé à envisager ce que l’achat vous demanderait dans la durée, une fois les premiers jours d’enthousiasme passés."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Vous quittez le garage sans signer",
+          "meaning": "Garder le choix ouvert avait peut-être, à cet instant, plus de valeur que le plaisir de partir avec la voiture."
+        },
+        {
+          "title": "Vous optez pour un modèle modeste",
+          "meaning": "Le rêve a pu privilégier le sentiment d’avoir trouvé une solution adaptée plutôt que celui d’avoir obtenu le plus beau modèle."
+        },
+        {
+          "title": "On vous remet les [clés](/dreams/car-keys) sans explication",
+          "meaning": "Vous voilà responsable d’un objet dont vous aimeriez encore apprendre le fonctionnement auprès de la personne qui vous l’a présenté."
+        },
+        {
+          "title": "Vous achetez une voiture d’occasion",
+          "meaning": "Les petites traces laissées par le conducteur précédent peuvent vous rassurer sur la vie du véhicule ou vous rendre curieux de son histoire."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Acheter en rêve veut-il dire que je dois me lancer ?",
+          "answer": "Ce n’est pas une consigne. Ce que le rêve peut mettre au jour, c’est le point précis où votre intérêt devient hésitation ou conviction."
+        },
+        {
+          "question": "Pourquoi acheter alors que je ne conduis pas ?",
+          "answer": "Vous pensiez peut-être au passager que vous voudriez emmener ou à la personne à qui vous comptiez confier le volant. Quel projet vous réunissait autour de cet achat ?"
+        },
+        {
+          "question": "Que signifie regretter immédiatement ma signature ?",
+          "answer": "Précisez ce que vous aimeriez encore changer. Le regret d’une option coûteuse et la déception de ne plus pouvoir comparer tranquillement plusieurs modèles demandent des réponses différentes."
+        }
+      ]
+    },
+    "seoTitle": "Acheter une voiture en rêve : signer pour quel trajet ?",
+    "seoDescription": "Choisir, comparer, payer ou hésiter à signer : rêver d’acheter une voiture s’attarde souvent sur l’engagement avant le premier trajet.",
+    "shortMeaning": "Acheter une voiture en rêve peut évoquer le moment où une possibilité séduisante prend la forme d’un engagement concret, avec un coût et une durée."
+  },
+  "cancelled-flight": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous avez déjà acheté le sandwich du déjeuner lorsque le mot « annulé » apparaît. Ce n’est pas vous qui avez raté le départ. Vous vous êtes dépêché pour arriver à l’heure et, soudain, vous ne savez plus quoi faire de votre avance. Le sandwich vous rappelle que la journée continue sur place.",
+        "Dans [l’attente à l’aéroport](/dreams/waiting-at-airport), il existe encore un départ vers lequel le temps avance. Une annonce d’annulation oblige le rêve à choisir un autre point de repère.",
+        "Au téléphone, votre frère demande si vous serez tout de même là pour souffler les bougies."
+      ],
+      "general": [
+        "L’échange d’un billet soulage si l’essentiel est d’arriver. Si vous éprouviez une satisfaction secrète à l’idée de rester, ce même échange peut ressembler à une obligation de reconstituer immédiatement un projet dont vous aviez besoin de vous reposer.",
+        "Écrivez à qui vous auriez annoncé le changement en premier, puis ce que vous auriez aimé avoir le droit de faire de ces heures.",
+        "Si le vol suivant n’arrive que le lendemain matin, une journée de décalage peut suffire à vous faire manquer le seul moment pour lequel vous aviez entrepris ce voyage. Qu’avez-vous essayé de sauver en premier, votre billet ou la possibilité de voir ce visage au moment de la surprise ?"
+      ],
+      "psychological": [
+        "Comparez votre première réaction à celle que vous avez montrée au guichet. Regretter de décevoir quelqu’un, redouter de perdre l’argent et être soulagé de ne pas partir sont trois raisons différentes de rester planté devant le panneau.",
+        "En cas de [vol manqué](/dreams/missing-flight), vous auriez pu refaire le trajet en cherchant l’erreur commise. Ici, la compagnie prend la décision. Avez-vous éprouvé un peu de soulagement en apprenant que personne ne pourrait vous reprocher de ne pas avoir organisé votre journée avec suffisamment de soin ?"
+      ],
+      "spiritual": [
+        "Le voyage préparé existe toujours dans votre tête alors que l’itinéraire matériel a disparu. Le rêve peut éprouver la distance entre tenir à la destination et tenir à la manière précise d’y parvenir.",
+        "L’heure libre au milieu de l’[aéroport](/dreams/airport) peut aussi vous révéler le plaisir de parler sans regarder votre montre à un inconnu qui attendait le même avion. Quel détour de ce genre vous est resté précieux ?"
+      ],
+      "islamic": [
+        "Une lecture musulmane peut laisser une place à ce qui échappe au projet et examiner les engagements que l’on peut encore honorer. La patience, ici, peut consister à joindre une personne plutôt qu’à accepter le premier remplacement proposé.",
+        "Lorsque plusieurs passagers ont besoin du dernier siège disponible, quel renseignement au sujet de votre voisin pourrait vous amener à lui laisser une priorité que vous pensiez pourtant mériter ?"
+      ],
+      "biblical": [
+        "Dans l’épître de Jacques, la fragilité des projets de voyage invite à la modestie à propos du lendemain. Cette lecture laisse tout son poids à la déception du voyageur et à sa capacité de décider pour aujourd’hui.",
+        "Quelle part de votre projet repose sur une certitude que vous n’avez pas vraiment ? Le changement de vol peut vous faire découvrir une façon différente de tenir la promesse de partager cette fête."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Faire la queue pour le dernier vol de remplacement",
+          "meaning": "La destination conserve sa valeur. La scène permet de voir quel effort supplémentaire vous paraissait encore raisonnable."
+        },
+        {
+          "title": "Quitter le terminal avec une légère gaieté",
+          "meaning": "Le trajet annulé vous rend un choix dont vous n’aviez peut-être pas mesuré le prix lorsque le vol était confirmé."
+        },
+        {
+          "title": "Votre bagage part sans vous",
+          "meaning": "Ce décalage peut vous rappeler que vous aviez déjà confié une partie de votre projet à d’autres et qu’il suit désormais son propre calendrier."
+        },
+        {
+          "title": "Une autre destination vous est proposée",
+          "meaning": "La curiosité devant ce nouvel itinéraire peut vous surprendre au beau milieu d’une déception que vous aviez du mal à cacher."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quelle différence avec un avion que j’ai raté ?",
+          "answer": "Votre préparation n’est pas en cause dans cette scène. Voyez plutôt ce que vous faites quand une décision extérieure défait un plan pourtant bien engagé."
+        },
+        {
+          "question": "Pourquoi ai-je conservé mon billet inutilisable ?",
+          "answer": "Vous aviez peut-être besoin d’une trace de vos efforts pour rejoindre quelqu’un. Qui aurait aimé savoir que vous étiez déjà au terminal lorsque la nouvelle est tombée ?"
+        },
+        {
+          "question": "Que signifie rentrer chez moi avec plaisir ?",
+          "answer": "Le retour à la maison peut rendre visible votre fatigue. Quelle obligation vous a semblé soudain moins pressante dès qu’on vous a annoncé que vous ne pouviez plus partir ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un vol annulé : que faire du temps qui se libère ?",
+    "seoDescription": "Vous étiez à l’heure, puis le tableau a changé. Entre le remboursement, le contretemps et le soulagement, repérez à quoi vous teniez dans ce voyage.",
+    "shortMeaning": "Un vol annulé défait un plan auquel vous étiez prêt. Le rêve gagne à être lu à partir de ce que vous faites de la journée ainsi rendue."
+  },
+  "cannot-find-bathroom": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Quelqu’un vous indique le couloir au fond. Vous y trouvez toute une rangée de portes, mais la première n’a plus de verrou et la deuxième est occupée sans qu’on sache par qui. Vous cherchez un lieu très simple. Le rêve le rend compliqué à chaque étape, jusqu’à faire du trajet le problème principal.",
+        "Si vous aviez déjà franchi le seuil et butiez surtout sur des interruptions, retrouvez le rêve [d’une salle de bain](/dreams/bathroom). Le manque d’espace n’y commence pas au même moment.",
+        "Derrière la dernière [porte fermée](/dreams/closed-door), quelqu’un vous répond qu’il en a encore pour un bon moment."
+      ],
+      "general": [
+        "Une envie physique peut devenir le point de départ de cette histoire nocturne. Cela ne retire rien au caractère inventif du détour par une école fermée, des panneaux illisibles ou une file qui refuse d’avancer. Voyez ce que vous auriez accepté comme solution assez bonne.",
+        "Repérez le premier obstacle qui vous a fait repartir. Était-ce un panneau, une personne, un manque de place ou une porte que vous pouviez ouvrir sans pouvoir la fermer ?",
+        "Faites le compte des gens à qui vous avez dû demander votre chemin. Une nécessité intime finit par être connue de tout l’étage avant même que vous ayez pu la satisfaire."
+      ],
+      "psychological": [
+        "Le rêve peut grossir un embarras très quotidien : savoir qu’on a besoin d’interrompre quelque chose, et ne pas réussir à demander une pause assez tôt pour le faire tranquillement.",
+        "Vous avez peut-être attendu la fin d’une réunion pour vous lever, alors que vous pouviez sortir quand vous le souhaitiez. À force de chercher un moment où votre absence passera inaperçue, vous risquez de ne plus entendre une seule phrase de la discussion que vous craigniez tant de troubler en vous éloignant."
+      ],
+      "spiritual": [
+        "Des WC accessibles signalent un lieu où les besoins ordinaires sont prévus. Lorsqu’il faut circuler sans fin pour en trouver, le décor peut figurer une organisation pensée comme si vous n’aviez jamais à vous occuper de vous.",
+        "Un lieu accueillant se reconnaît parfois à une petite flèche placée au bon endroit. Quelle attention discrète vous a permis récemment d’éviter à une autre personne de devoir expliquer sa gêne ?"
+      ],
+      "islamic": [
+        "Pour une lecture musulmane, la dignité du corps et le respect de l’intimité offrent des repères plus solides qu’une interprétation littérale de la propreté des lieux. Qu’auriez-vous demandé à quelqu’un pour accéder au calme ?",
+        "Le souci de préserver la pudeur d’un visiteur peut commencer au moment de lui faire découvrir votre maison. Qu’auriez-vous aimé qu’on vous indique dès votre arrivée pour vous laisser ensuite circuler tranquillement ?"
+      ],
+      "biblical": [
+        "L’attention biblique aux gestes indispensables, comme offrir à boire ou se retirer pour se reposer, légitime des besoins simples. Dans votre scène, qui acceptait de vous laisser interrompre le programme ?",
+        "Le récit de l’accueil des voyageurs par Abraham dans Genèse 18 mentionne l’eau apportée pour leurs pieds. Quels besoins devinez-vous chez un visiteur fatigué du trajet avant même qu’il vous demande quoi que ce soit ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "La cabine est libre mais donne sur la rue",
+          "meaning": "Vous avez trouvé une solution technique, sans que le besoin de discrétion soit entendu. C’est peut-être ce défaut, plutôt que le retard, qui vous épuise."
+        },
+        {
+          "title": "Un employé vous mène vers une autre porte",
+          "meaning": "L’aide consiste à rendre le lieu accessible. Voyez si vous l’avez sollicitée ou si vous attendiez qu’on comprenne seul votre difficulté."
+        },
+        {
+          "title": "Vous trouvez une [porte sans clé](/dreams/open-door)",
+          "meaning": "Le soulagement d’avoir enfin accès à la pièce peut se mêler à la crainte que quelqu’un entre à son tour."
+        },
+        {
+          "title": "Vous cédez votre place dans la file",
+          "meaning": "Il vous est peut-être plus facile de reconnaître l’urgence d’un inconnu que de lui expliquer combien votre propre attente devient pénible."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ce rêve a-t-il un sens si j’ai eu envie d’aller aux toilettes au réveil ?",
+          "answer": "La sensation au réveil peut expliquer le besoin à partir duquel le rêve a construit son parcours. Vous pouvez retenir un détail du parcours s’il vous parle, sans devoir tout interpréter."
+        },
+        {
+          "question": "Pourquoi les toilettes sont-elles si loin ?",
+          "answer": "Reprenez votre trajet depuis la première envie de partir. Combien de détours avez-vous faits pour éviter de croiser une connaissance ou de devoir vous justifier ?"
+        },
+        {
+          "question": "Et si je me réveille avant de les trouver ?",
+          "answer": "Il vous reste parfois un souvenir étonnamment précis des lieux traversés. Reconnaissez-vous un bâtiment où il fallait autrefois demander la permission de quitter la salle ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver de chercher des toilettes sans en trouver",
+    "seoDescription": "Vous tournez en rond, trouvez des portes fermées ou des cabines sans intimité. Le rêve distingue le besoin pressant du droit de s’occuper de soi.",
+    "shortMeaning": "Dans cette quête, une porte ouverte ne suffit pas toujours : il faut aussi que le lieu soit utilisable et qu’on puisse vous laisser tranquille."
+  },
+  "car": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous vous asseyez dans la voiture sans avoir bien regardé par quelle portière vous êtes entré. Ce n’est qu’un peu plus tard que vous cherchez le volant. Vous comprenez alors que l’essentiel du rêve tenait peut-être à votre place, avant même de concerner le trajet.",
+        "Comparez [le rêve où vous conduisez](/dreams/driving-car) et [celui où vous êtes passager](/dreams/passenger-in-car) si le rôle de chacun était net. Une voiture à l’arrêt laisse aussi la possibilité que la vraie question soit de partir ou de rester.",
+        "La radio s’allume sur une station dont vous ne reconnaissez pas la langue et vous cherchez à baisser le son."
+      ],
+      "general": [
+        "Le véhicule peut faire partie d’une scène très ordinaire : attendre quelqu’un sous la pluie, reconnaître une odeur de siège, laisser une place libre. Ce détail fait souvent davantage pour l’interprétation que la marque ou la couleur.",
+        "Notez qui a embarqué en premier et quel arrêt vous auriez ajouté si vous aviez eu le choix.",
+        "Vous pouvez connaître l’adresse de votre destination sans avoir choisi la route pour y aller. Qu’est-ce qui vous a fait réagir au premier tournant inhabituel ? Le souvenir d’une rue que vous aimez peut vous inciter à accepter un long détour alors que l’heure d’un rendez-vous vous invite à protester."
+      ],
+      "psychological": [
+        "Voir un itinéraire s’imposer sans avoir choisi son moyen de transport peut rappeler un projet engagé avant que vous ayez dit ce que vous vouliez en faire.",
+        "L’espace réduit de l’habitacle se prête à certaines conversations qu’on évite en face à face. Assis côte à côte, vous pouvez laisser un silence durer le temps de franchir un carrefour sans devoir aussitôt le remplir. Si vous avez choisi ce moment pour parler, quelle réponse espériez-vous entendre avant que la personne assise à vos côtés descende ?"
+      ],
+      "spiritual": [
+        "La voiture délimite un espace privé au milieu d’un monde en mouvement. L’image est particulièrement parlante si vous aviez besoin d’y rester un instant seul.",
+        "Une vitre ouverte laisse entrer le parfum du marché que vous êtes sur le point de dépasser. Les lieux que vous traversez ont leur propre vie. À quel endroit auriez-vous volontiers interrompu le trajet quelques minutes pour retrouver un visage ou faire un achat banal ?"
+      ],
+      "islamic": [
+        "Le voyage, dans une réflexion musulmane, soulève des questions d’intention et d’attention portée aux compagnons. La destination rêvée ne vous assigne aucune conduite.",
+        "La sourate Az-Zukhruf associe au verset 13 le fait de prendre place sur une monture au souvenir d’un bienfait. Quelle personne vous a rendu un service en mettant une voiture à votre disposition à une époque où vous aviez peu de moyens de vous déplacer ?"
+      ],
+      "biblical": [
+        "Dans une lecture chrétienne, partager le trajet peut être plus parlant que réussir à rester celui qui décide des moindres virages.",
+        "Dans le récit du Samaritain en Luc 10, un voyageur installe le blessé sur sa propre monture. La place libre à côté de vous peut prendre un sens particulier si vous avez récemment hésité à proposer un trajet à une personne qui se tenait à l’écart du groupe."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Attendre dans une voiture garée",
+          "meaning": "Le départ semblait possible, mais il manquait peut-être une décision ou la personne avec qui la prendre."
+        },
+        {
+          "title": "Rester seul après avoir déposé quelqu’un",
+          "meaning": "Le changement de compagnie peut compter plus que la route qu’il reste à faire."
+        },
+        {
+          "title": "Vous confiez les [clés](/dreams/car-keys) à un proche",
+          "meaning": "Vous voyez peut-être sa compétence sous un jour nouveau au moment où vous lui demandez de vous remplacer pour le dernier trajet."
+        },
+        {
+          "title": "Les vitres restent ouvertes sous la pluie",
+          "meaning": "Votre désir de continuer à entendre ce qui se passe dehors vous expose aussi à quelques désagréments que vous n’aviez pas prévus."
+        }
+      ],
+      "faq": [
+        {
+          "question": "La voiture représente-t-elle toujours ma vie ?",
+          "answer": "Ce serait trop large pour être utile. Commencez par la fonction du véhicule dans cette scène : abri, outil de travail, lieu d’attente ou moyen d’aller quelque part."
+        },
+        {
+          "question": "Pourquoi suis-je dans une voiture de mon enfance ?",
+          "answer": "Le tissu des sièges ou l’odeur du garage peuvent faire revenir l’impression de voyager sans connaître l’heure du retour. Qui prenait alors les décisions pour vous ?"
+        },
+        {
+          "question": "Que signifie une voiture pleine à craquer ?",
+          "answer": "Regardez ce que vous avez accepté de garder sur vos genoux pour que tout le monde puisse monter. Avez-vous pu vous installer confortablement à votre tour ?"
+        }
+      ]
+    },
+    "seoTitle": "Une voiture en rêve : comment se passe le trajet ?",
+    "seoDescription": "Voiture empruntée, trajet familier ou route imprévue : le détail qui compte est souvent la place que vous occupez dans l’habitacle.",
+    "shortMeaning": "La voiture donne au rêve un moyen de se déplacer selon une destination, avec plus ou moins de liberté sur la route, le rythme et les arrêts."
+  },
+  "car-crash": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Il n’y a presque pas de dialogue dans le rêve : une lumière, un bruit, puis vous êtes réveillé. Vous ne savez pas toujours qui a percuté qui. Le souvenir revient à l’instant où vous vous êtes aperçu qu’il ne restait plus de place entre les deux véhicules.",
+        "Si ce sont les appels, les personnes présentes et les décisions après le choc qui vous reviennent, voyez [l’accident de voiture](/dreams/car-accident), dont le récit se poursuit au-delà de l’impact.",
+        "Le bruit du réveil vous paraît étrangement faible après celui du choc. Vous cherchez encore à identifier la couleur de l’autre [voiture](/dreams/car)."
+      ],
+      "general": [
+        "Une rencontre qui tourne mal en une phrase, deux délais impossibles à respecter ensemble ou une interruption soudaine donnent parfois un écho à ce sentiment de manque d’espace. Ce sont des pistes pour réfléchir, pas des événements désignés par le rêve.",
+        "Sans inventer le reste, décrivez ce que vous avez perçu une seconde avant de vous réveiller.",
+        "Le mot accident recouvre beaucoup de situations. Ici, vous vous rappelez surtout la fraction de seconde où les deux trajectoires se croisent. À quel instant avez-vous compris que les conducteurs ne pouvaient pas tous les deux passer les premiers ? Quelle information manquait à celui qui venait de votre droite ?"
+      ],
+      "psychological": [
+        "Un réveil brutal peut donner au bruit rêvé une force inhabituelle. Cette force ne renseigne pas sur la gravité de quelque chose qui arriverait ensuite.",
+        "Après le réveil, on peut avoir envie de revoir le croisement depuis le trottoir pour savoir lequel des deux véhicules disposait du meilleur angle de vue. Cette recherche de précision peut rappeler un désaccord où chacun vous raconte la même scène depuis une place différente. De quel point de vue n’avez-vous encore entendu personne parler ?"
+      ],
+      "spiritual": [
+        "Deux mouvements jusqu’alors continus sont forcés de s’arrêter dans le même cadre. C’est cette simultanéité qui distingue la collision d’une simple panne.",
+        "Le silence qui suit le choc peut vous renvoyer à la fragilité d’une journée dont vous connaissiez par avance tout le programme. Quel appel auriez-vous eu envie de passer sans attendre si vous aviez retrouvé votre téléphone dans les secondes qui ont suivi ?"
+      ],
+      "islamic": [
+        "Dans une lecture musulmane, l’absence de temps pour décider peut rappeler les limites du contrôle que l’on s’attribue sur un événement.",
+        "Une intention de prudence peut se traduire par la patience envers un compagnon qui demande à avancer plus lentement que prévu. Si quelqu’un vous avait signalé sa fatigue avant le départ, comment sa demande avait-elle été accueillie par les autres occupants du véhicule ?"
+      ],
+      "biblical": [
+        "Dans une lecture chrétienne, distinguer ce qui était sous votre responsabilité de ce qui ne l’était pas peut éviter de transformer la peur en culpabilité.",
+        "Dans la lettre aux Romains, au chapitre 12, Paul encourage à pleurer avec ceux qui pleurent. Si vous avez eu besoin de raconter le choc au réveil, quelle personne a su accueillir votre émotion avant de chercher une explication à ces images ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "L’autre véhicule arrive de côté",
+          "meaning": "Le détour soudain vers ce que vous ne surveilliez pas peut expliquer pourquoi l’impression de surprise domine."
+        },
+        {
+          "title": "Le choc est silencieux",
+          "meaning": "Vous avez peut-être surtout retenu la coupure nette entre l’élan et l’immobilité."
+        },
+        {
+          "title": "Vous êtes [passager](/dreams/passenger-in-car) au moment du choc",
+          "meaning": "Vous avez peut-être vu approcher une difficulté sans avoir la possibilité de modifier directement la direction prise par le groupe."
+        },
+        {
+          "title": "La voiture est vide quand vous approchez",
+          "meaning": "Votre première préoccupation a pu être de retrouver ses occupants. À quel visage avez-vous pensé en regardant derrière le pare-brise ?"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pourquoi ne me souviens-je que de l’impact ?",
+          "answer": "C’était peut-être le moment du réveil. Un souvenir bref ne nécessite pas qu’on remonte à une cause cachée ou qu’on imagine des conséquences."
+        },
+        {
+          "question": "Ce rêve annonce-t-il une collision ?",
+          "answer": "Une telle scène ne permet pas de prévoir un accident. Vous pouvez examiner la place de la surprise dans le récit sans chercher à reconnaître une route à éviter."
+        },
+        {
+          "question": "Pourquoi le choc se répète-t-il au ralenti ?",
+          "answer": "Chaque passage vous donne peut-être l’impression qu’un détail pourrait encore changer. Quel geste auriez-vous voulu pouvoir faire avant que les trajectoires se rejoignent ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’une collision : l’instant où tout s’arrête",
+    "seoDescription": "Freinage, bruit sec ou réveil au moment de l’impact : ce type de rêve retient parfois une fraction de seconde et rien d’autre.",
+    "shortMeaning": "La collision concentre l’attention sur le moment très court où deux mouvements deviennent incompatibles et où l’élan s’interrompt."
+  },
+  "car-in-water": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Le tableau de bord est encore allumé, mais la voiture ne réagit plus comme sur la chaussée. Peut-être étiez-vous à l’intérieur. Peut-être regardiez-vous de la rive un objet familier devenir presque méconnaissable à mesure que l’eau changeait ses contours.",
+        "Si votre souvenir porte surtout sur la chute elle-même, [tomber dans l’eau](/dreams/falling-into-water) se rapproche de cette sensation. Ici, on peut également se rappeler le silence soudain de la voiture ou la manière dont le trajet avait perdu son utilité.",
+        "La radio diffuse toujours le bulletin de circulation et cette voix tranquille vous semble venue d’un monde très lointain."
+      ],
+      "general": [
+        "Un outil efficace dans un contexte peut devenir encombrant dans un autre. Chercher à régler un rapprochement humain comme on tranche une question d’organisation donne parfois la même impression de gestes qui ne répondent plus.",
+        "Écrivez votre position exacte au moment de voir l’eau. La même scène n’a pas la même histoire depuis la rive ou depuis l’habitacle.",
+        "Notez le premier geste auquel vous avez renoncé. Essayer de tourner le volant ou chercher à remettre le moteur en marche vous semblait sans doute naturel dans une [voiture](/dreams/car). Qu’avez-vous ressenti en comprenant que vous alliez devoir trouver un moyen tout différent de rejoindre la rive ?"
+      ],
+      "psychological": [
+        "Si la voiture était vide, la scène peut susciter du chagrin pour un moyen devenu inutilisable, sans la peur d’un corps en danger.",
+        "Il est possible que vous ayez assisté depuis la berge à la lente disparition d’un objet qui représentait des années d’économies. Le premier soulagement en constatant que tous les passagers sont présents peut alors laisser place à des préoccupations très concrètes. Comment allez-vous vous rendre au travail dès demain matin et emmener les enfants à l’école ? Qui vous proposerait un trajet ?"
+      ],
+      "spiritual": [
+        "La rive marque une frontière entre deux façons de se déplacer. Le rêve la rend particulièrement sensible en faisant franchir cette limite à un objet mal adapté à l’autre côté.",
+        "La ligne que l’[eau](/dreams/water) dessine sur la carrosserie vous fait voir la vitesse du changement. À partir de quel instant avez-vous cessé de regarder le véhicule pour tourner enfin les yeux vers les gens autour de vous ?"
+      ],
+      "islamic": [
+        "Une réflexion musulmane peut se concentrer sur le changement de conditions et sur la souplesse nécessaire face à ce qu’on ne maîtrise plus.",
+        "On peut s’interroger sur la place de la gratitude au moment où l’on découvre que chacun a pu rejoindre les siens. Avec qui aimeriez-vous partager le premier repas du retour et quelle personne de passage voudriez-vous remercier pour son aide inattendue ?"
+      ],
+      "biblical": [
+        "Sous un angle chrétien, chercher du regard une personne plutôt que le véhicule peut rendre explicite l’ordre de vos préoccupations.",
+        "Le chapitre 27 des Actes rapporte un naufrage dont tous les passagers gagnent la terre, certains sur des morceaux du navire. Quel détail apparemment insignifiant vous a permis de garder confiance au moment où vous vous demandiez comment la scène pourrait se terminer ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Vous reconnaissez une voiture vide sous une eau calme",
+          "meaning": "Le calme peut rendre étrange la perte d’usage, sans que le rêve évoque une urgence personnelle."
+        },
+        {
+          "title": "La voiture s’immobilise à la limite de l’eau",
+          "meaning": "Vous avez peut-être surtout retenu le seuil où une méthode familière allait cesser de vous servir."
+        },
+        {
+          "title": "Vous retrouvez le véhicule après la décrue",
+          "meaning": "La liste des objets encore utilisables peut traduire votre besoin de savoir sur quoi compter pour organiser la suite."
+        },
+        {
+          "title": "Les feux brillent sous la surface",
+          "meaning": "Un dernier signe visible vous retient peut-être auprès d’un projet que tout le monde autour de vous estime déjà abandonné."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ce rêve annonce-t-il un accident dans l’eau ?",
+          "answer": "Il ne permet pas de prédire un accident. Le contraste entre vos gestes habituels et un environnement différent offre une piste de réflexion plus proche du récit."
+        },
+        {
+          "question": "Que signifie une voiture qui flotte ?",
+          "answer": "Ce délai supplémentaire vous donne une possibilité de réfléchir. Qui avez-vous cherché du regard pendant que vous repreniez vos esprits ?"
+        },
+        {
+          "question": "Pourquoi avais-je surtout peur de perdre mes photos ?",
+          "answer": "Pensez à ce qu’elles étaient les seules à conserver. Un objet facile à remplacer peut avoir bien peu de valeur face à un souvenir sans autre copie."
+        }
+      ]
+    },
+    "seoTitle": "Une voiture dans l’eau en rêve : le trajet devient autre chose",
+    "seoDescription": "Une voiture entre dans l’eau ou s’y trouve déjà lorsque vous arrivez. L’habitacle, la rive et le silence changent votre lecture.",
+    "shortMeaning": "La voiture dans l’eau associe un outil familier à un milieu où il n’a plus le même usage. L’impression de décalage peut être plus forte que la peur."
+  },
+  "car-keys": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Le manteau est mis. La rue est visible derrière la porte vitrée. Vous retournez votre poche et retrouvez le porte-clés, mais la bonne clé n’y est plus. Ce qui vous gêne tient parfois moins au retard qu’à la petitesse de la chose qui décide de tout.",
+        "Si les clés sont là et que le véhicule lui-même vous échappe, c’est plutôt [le rêve de voiture introuvable](/dreams/losing-car). Ici, la solution semblait tenir dans la paume de la main.",
+        "Vous secouez le manteau au-dessus du tapis et vous entendez seulement quelques pièces rouler sous le meuble de l’entrée."
+      ],
+      "general": [
+        "Recevoir les clés sans avoir demandé peut ressembler à une marque de confiance ou à une charge qu’on vous confie dans l’urgence. La personne qui vous les donne et son ton comptent.",
+        "Notez dans quelle main se trouvaient les clés au début et à la fin. Si elles ont changé de main, décrivez le geste plutôt que le métal.",
+        "Dehors, la [voiture](/dreams/car) est déjà chargée et votre passager vous fait signe à travers la vitre. Tout est prêt à une exception près. Dans quel projet récent avez-vous consacré autant de temps aux préparatifs avant de réaliser qu’une dernière autorisation vous manquait encore ?"
+      ],
+      "psychological": [
+        "En prêtant un accès, on peut fixer ce qui est permis sans savoir exactement comment il sera utilisé. Le rêve peut placer le malaise dans cette part d’incertitude.",
+        "Comparez le plaisir que vous avez à prêter votre voiture pour une occasion importante avec la gêne que vous ressentez à devoir rappeler l’heure de retour. Peut-être aimeriez-vous pouvoir faire confiance à l’emprunteur sans renoncer à lui expliquer de quelle manière son retard pourrait compliquer le reste de votre journée. Ce rendez-vous vous importe aussi."
+      ],
+      "spiritual": [
+        "Un petit morceau de métal concentre ici toute la différence entre regarder un véhicule et pouvoir ouvrir sa porte.",
+        "À force de le porter dans votre poche, vous avez oublié le poids de ce petit objet. En le posant dans une autre main, vous vous souvenez peut-être de la personne qui vous a permis pour la première fois de partir sans elle."
+      ],
+      "islamic": [
+        "Dans une lecture musulmane, garder des clés confiées fait penser au soin d’un dépôt. Le détail le plus parlant peut être ce que vous avez promis d’en faire.",
+        "La sourate An-Nisa évoque au verset 58 la restitution de ce qui a été confié. Si vous deviez rendre les clés au réveil, aviez-vous prévu de refaire le plein ou de rapporter la voiture dans l’état exact où vous l’aviez reçue ?"
+      ],
+      "biblical": [
+        "Les images bibliques de la clé concernent souvent une autorité ou un accès. Dans cette scène ordinaire, elles permettent de s’interroger sur le pouvoir très concret de faire entrer ou de laisser partir.",
+        "Dans Matthieu 16, les clés du Royaume sont évoquées dans les paroles adressées à Pierre. Quelle responsabilité accompagne le geste de celui qui vous tend les clés devant tous les membres de votre famille ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "On vous prête la clé pour un seul trajet",
+          "meaning": "La confiance reçue a des contours précis, ce qui a pu la rendre plus facile à accepter."
+        },
+        {
+          "title": "Une clé presque identique ne tourne pas",
+          "meaning": "Jusqu’au dernier moment, vous pensiez posséder ce qui était nécessaire. Le sentiment d’être tout près du but peut expliquer l’irritation."
+        },
+        {
+          "title": "Vous reconnaissez votre ancien [trousseau](/dreams/bunch-of-keys)",
+          "meaning": "Le bruit des clés peut vous transporter à l’époque où vous choisissiez seul vos premiers itinéraires."
+        },
+        {
+          "title": "La pile de la télécommande est vide",
+          "meaning": "Vous redécouvrez peut-être un geste manuel que vous aviez l’habitude de laisser à un dispositif automatique."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Des clés trouvées annoncent-elles une occasion ?",
+          "answer": "Elles ne la prédisent pas. Si leur découverte vous a soulagé, demandez-vous ce que vous aviez déjà envie de faire avant de les retrouver."
+        },
+        {
+          "question": "Que signifie une clé cassée dans la serrure ?",
+          "answer": "Vous étiez tout près du départ. Une difficulté minuscule qui exige une aide extérieure peut vous rappeler la frustration d’avoir perdu toute une matinée à attendre un dépannage."
+        },
+        {
+          "question": "Et si je refuse de confier mes clés ?",
+          "answer": "Que savez-vous des projets de celui qui vous les demande ? Vous auriez peut-être répondu autrement si vous aviez eu le temps de convenir ensemble de quelques limites."
+        }
+      ]
+    },
+    "seoTitle": "Des clés de voiture en rêve : le dernier geste avant de partir",
+    "seoDescription": "Chercher ses clés, tendre la main pour les recevoir ou les rendre à quelqu’un : le geste indique à qui revient la possibilité de partir.",
+    "shortMeaning": "Les clés de voiture attirent l’attention sur un détail matériel qui autorise ou bloque un mouvement dont tout le reste semblait prêt."
+  },
+  "castle": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Depuis la cour, vous levez la tête vers les appartements dont les fenêtres sont toutes allumées. Au rez-de-chaussée, une personne balaie les copeaux de bois. Le château change de sens quand l’œil redescend de la silhouette royale vers le travail qui maintient l’endroit habitable.",
+        "Si la visite vous fait assister à une réception ou chercher la salle du trône, [le château royal](/dreams/royal-castle) porte plus précisément sur les usages du pouvoir.",
+        "La personne vous tend un plan plié en quatre. Pour rejoindre les appartements, il vous faudra d’abord ressortir dans la cour et traverser tout le bâtiment."
+      ],
+      "general": [
+        "Le bâtiment peut abriter tout un groupe ou tenir les visiteurs à distance. Regardez qui apparaissait chez soi, qui devait se faire annoncer et qui prenait les décisions sans être vu. Le tableau des accès peut être aussi net que la façade.",
+        "Écrivez le nom de la pièce dont vous connaissiez déjà l’usage et celui de la pièce pour laquelle vous avez dû poser une question.",
+        "En visitant un [vieux château](/dreams/old-castle), on peut trouver dans une cuisine minuscule davantage de signes de vie que dans la plus grande salle de réception. Où aviez-vous envie de tirer une chaise pour vous installer au milieu de ceux qui étaient déjà là ?"
+      ],
+      "psychological": [
+        "Certains lieux vous donnent l’impression qu’une personne ordinaire doit faire deux fois plus d’efforts pour qu’une demande atteigne celui qui pourrait l’entendre. Le château peut matérialiser cet écart sous la forme de couloirs, d’attentes et de personnes intermédiaires.",
+        "Observez votre façon de vous tenir quand on vient vous accueillir. Vous êtes-vous redressé en vous voyant dans les glaces ou avez-vous eu envie de cacher vos chaussures boueuses derrière une colonne ? Une invitation prestigieuse peut réveiller le souvenir des premiers endroits où vous avez cru devoir modifier vos habitudes pour passer inaperçu."
+      ],
+      "spiritual": [
+        "L’épaisseur des murs sert à la fois la protection et la séparation. Le sentiment du rêve dépend de ce qui devait être gardé dedans et de ce que cette protection tenait également dehors.",
+        "Pour que le grand escalier soit éclairé ce soir, quelqu’un a dû passer une partie de la journée à remplacer des ampoules. Quelle personne vous a permis de profiter d’un lieu magnifique sans que vous ayez eu l’occasion de la rencontrer ?"
+      ],
+      "islamic": [
+        "Une lecture musulmane peut s’intéresser aux responsabilités qui accompagnent l’autorité. Dans votre château, qui bénéficiait de l’abri et qui s’assurait que d’autres pouvaient en profiter ?",
+        "Les versets 15 et 16 de la sourate Al-Fajr évoquent les réactions humaines devant l’abondance et la restriction. Au moment de franchir le portail, aviez-vous déjà une opinion sur les qualités du propriétaire simplement à cause de la richesse de sa demeure ?"
+      ],
+      "biblical": [
+        "Le château peut rappeler les images bibliques de forteresse. Si vous veniez chercher refuge, regardez si l’endroit protégeait un corps vulnérable ou le rang de la personne reconnue à l’entrée.",
+        "Dans Jacques 2, l’attention excessive accordée au visiteur riche contraste avec l’accueil réservé au pauvre. Dans quelle partie du château avez-vous vu arriver les autres visiteurs et qui a reçu le droit de prendre place près du maître des lieux ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Attendre qu’on vous indique où vous asseoir",
+          "meaning": "La hiérarchie se manifeste par un geste courant. Votre hésitation peut compter plus que la magnificence du lieu."
+        },
+        {
+          "title": "Traverser la cour avec les gens qui y travaillent",
+          "meaning": "Le château devient un lieu de tâches concrètes. Ces personnes vous montrent une manière d’y avoir une place sans en admirer les dorures."
+        },
+        {
+          "title": "Vous devez [habiter le château](/dreams/living-in-castle)",
+          "meaning": "L’émerveillement du premier jour laisse peut-être place à une question pratique au moment de choisir la seule chambre que vous pourrez chauffer."
+        },
+        {
+          "title": "On vous confie le pont-levis",
+          "meaning": "Le choix des personnes à faire entrer vous donne une influence que vous n’aviez jamais souhaité exercer sur vos amis."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Est-ce un rêve d’ambition ?",
+          "answer": "Parfois. Le château peut aussi figurer une protection recherchée, une préférence pour la solitude ou le coût d’un ordre dont on reste à la périphérie."
+        },
+        {
+          "question": "Pourquoi ne vois-je que les fenêtres ?",
+          "answer": "Une fenêtre éclairée peut laisser deviner un repas ou une fête. À laquelle avez-vous continué à regarder en traversant la cour et quelle personne espériez-vous voir apparaître ?"
+        },
+        {
+          "question": "Et si je connais déjà tous les passages secrets ?",
+          "answer": "Cette aisance peut vous rappeler une organisation complexe dont vous maîtrisez enfin les usages. À qui aimeriez-vous montrer le raccourci qui vous a demandé le plus de temps à découvrir ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un château : pouvoir, distance et accès",
+    "seoDescription": "Derrière la silhouette spectaculaire, cherchez l’endroit où les gens vivent, prennent des décisions ou attendent d’être admis.",
+    "shortMeaning": "Un château peut donner une architecture aux privilèges : qui franchit quel seuil, jusqu’où et pour faire quoi ?"
+  },
+  "castle-on-a-hill": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous voyez votre destination depuis le village et la perdez à chaque tournant du sentier. À certains endroits, il n’y a plus que le versant de la colline devant vous. La hauteur du château tient alors moins au panorama qu’à tout le chemin parcouru sans avoir confirmation de votre arrivée.",
+        "Dans [le rêve d’entrer au château](/dreams/entering-a-castle), c’est le seuil qui porte l’attente. Sur la colline, la montée a déjà donné sa forme à la visite.",
+        "Quand la tour réapparaît enfin au-dessus d’un muret, votre compagnon affirme qu’elle semble encore plus loin que tout à l’heure."
+      ],
+      "general": [
+        "Depuis le bas, le bâtiment paraît proche parce qu’il domine tout. Depuis le haut, la simple décision de descendre chercher quelqu’un a un coût. Ce changement d’échelle peut faire apparaître une responsabilité plus isolante que prévu.",
+        "Notez un détail perdu à mesure que vous montiez et un détail devenu visible seulement depuis le sommet.",
+        "Le clocher du village, lui, rapetisse chaque fois que vous vous retournez. Si vous avez peine à estimer la distance qui vous sépare du [château](/dreams/castle), le point de départ peut vous fournir une autre mesure du chemin accompli. Quel progrès récent avez-vous remarqué en regardant pour la première fois derrière vous ?"
+      ],
+      "psychological": [
+        "Un objectif souvent visible peut tirer les pas vers lui et rester indifférent à la fatigue du trajet. Regardez à quel moment de la montée vous avez cessé de penser au sommet pour vous occuper du prochain tournant.",
+        "Les habitants qui vous ont indiqué la route avaient parlé de vingt minutes de marche. Vous avez déjà fait deux pauses. Qu’éprouvez-vous en découvrant que votre allure diffère de celle de quelqu’un qui gravit la pente tous les jours depuis son enfance ?"
+      ],
+      "spiritual": [
+        "L’altitude donne une vue d’ensemble et retire une partie de la proximité. Une scène de rêve peut avoir besoin des deux perspectives pour que l’on voie ce que vaut réellement la place la plus haute.",
+        "Depuis la terrasse, la maison isolée que vous aviez remarquée près de la route se révèle reliée au village par un jardin. Quel lien entre deux personnes avez-vous découvert simplement en changeant de place ?"
+      ],
+      "islamic": [
+        "Un regard musulman peut relier la hauteur à la responsabilité envers ceux qui ne font pas le même trajet. Le rêve invite à considérer qui pouvait participer aux décisions prises là-haut.",
+        "Le chemin peut inviter à tenir compte de celui qui monte moins vite. Si vous marchiez en tête, vous êtes-vous aperçu du moment où votre compagnon a cessé de répondre à vos remarques sur le paysage ?"
+      ],
+      "biblical": [
+        "La ville située sur une montagne, dans l’Évangile de Matthieu, ne passe pas inaperçue. Si le château vous rendait visible de loin, quels gestes souhaitiez-vous vraiment que l’on voie ?",
+        "Dans Matthieu 5, au verset 14, cette ville ne peut rester cachée. Quelle responsabilité accompagne le fait d’être si visible et quelle part de votre travail souhaiteriez-vous au contraire mener loin des regards ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Faire halte sur un replat avant la dernière montée",
+          "meaning": "L’ambition et le besoin de ménager ses forces coexistent. La halte peut être une manière de poursuivre le chemin."
+        },
+        {
+          "title": "Rester dans le village alors que le château s’allume",
+          "meaning": "Il est possible d’apprécier un lieu depuis le bas et de choisir le genre de vie auquel on souhaite participer."
+        },
+        {
+          "title": "Un [escalier](/dreams/stairs) remplace le sentier",
+          "meaning": "Le chemin devient plus raide mais chaque marche vous donne un moyen de compter ce qui reste à gravir."
+        },
+        {
+          "title": "Le brouillard couvre le sommet",
+          "meaning": "Vous devez décider de continuer en vous fiant à votre souvenir des lieux. Qui vous a donné des indications assez précises pour cela ?"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pourquoi est-ce que je regardais surtout le village une fois arrivé ?",
+          "answer": "Le trajet a peut-être changé l’objet de votre attention. La vue rend certaines attaches plus précises au moment même où le sommet cesse d’être un but."
+        },
+        {
+          "question": "Pourquoi suis-je déçu une fois arrivé ?",
+          "answer": "Descendez mentalement de quelques tournants. Quelle partie de la promenade auriez-vous volontiers prolongée si personne n’avait insisté pour arriver avant la fermeture des grilles ?"
+        },
+        {
+          "question": "Que signifie regarder les autres monter depuis une tour ?",
+          "answer": "Vous reconnaissez peut-être leur effort pour avoir emprunté le même chemin. Quel conseil ou quel encouragement auriez-vous aimé leur faire parvenir depuis le haut ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un château sur une colline : la distance jusqu’au sommet",
+    "seoDescription": "Le bâtiment est visible de toute la vallée. La pente, le temps de montée et le désir d’être vu depuis le haut orientent la lecture.",
+    "shortMeaning": "Une place élevée peut donner la vue et coûter l’accès. Le rêve peut mettre ces deux dimensions de la hauteur en regard."
+  },
+  "castle-ruins": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Des herbes poussent au centre de la salle. Il faut lire les anciennes fondations à partir de morceaux de mur pour savoir où les gens se tenaient. Vous ne ressentez pas nécessairement une perte. Certaines parties du lieu sont devenues accessibles pour la première fois depuis que le toit a disparu.",
+        "Le rêve [d’un vieux château encore habité](/dreams/old-castle) s’attache plutôt à ce qu’on continue de faire sous des règles héritées.",
+        "Un enfant traverse en courant ce qui devait être une cloison et installe son goûter à l’endroit où le guide situe le trône."
+      ],
+      "general": [
+        "Vous pouvez chercher à remettre chaque pièce en état ou préférer garder une arche pour abriter un banc. Le projet choisi renseigne sur ce que vous avez envie de recevoir du passé, sans vous charger du bâtiment entier.",
+        "Écrivez ce qu’on peut encore faire là, au présent. Ensuite seulement, racontez à quoi cela aurait servi avant la ruine.",
+        "Quand vous avez voulu expliquer à votre compagnon comment se distribuait l’espace dans le [château](/dreams/castle), vous avez peut-être dessiné une chambre plus vaste que le salon. Quelles dimensions donnez-vous aujourd’hui aux endroits où les rencontres les plus importantes de votre vie ont eu lieu ?"
+      ],
+      "psychological": [
+        "Après la fin d’une activité ou d’un ordre familial, on peut découvrir que l’habitude de se retrouver existe encore sans l’ancien cadre. Le rêve peut donner à cette forme survivante deux pierres et une place au soleil.",
+        "La pièce disparue peut vous rappeler un groupe dont vous faisiez partie avant que chacun prenne un autre chemin. Qui serait encore capable de vous aider à retrouver le plan exact de la salle où vous travailliez ensemble et la place que vous aviez choisie le premier jour ?"
+      ],
+      "spiritual": [
+        "La ruine expose des lignes que la façade cachait. Le défaut de protection, souvent très réel dans la scène, s’accompagne parfois d’un nouveau point de vue.",
+        "L’herbe pousse sans difficulté à travers une ouverture autrefois gardée jour et nuit. Que pourriez-vous faire aujourd’hui dans un espace où une autorisation vous était nécessaire autrefois ? Prenez le temps de constater ce qui est devenu accessible."
+      ],
+      "islamic": [
+        "Une lecture musulmane peut faire place à la responsabilité de mémoire : regarder les traces, considérer les personnes qui ont vécu là, puis choisir ce que vos actes peuvent préserver aujourd’hui.",
+        "Le verset 46 de la sourate Al-Hajj lie le parcours de la terre à la faculté de comprendre et d’écouter. Quel récit vous a aidé à voir dans ces pierres la trace d’une vie humaine ?"
+      ],
+      "biblical": [
+        "Dans les récits bibliques de reconstruction, la possibilité de relever un mur pose aussi la question de son usage. Remonter entièrement l’édifice et rendre un seul passage de nouveau praticable relèvent de projets différents.",
+        "Dans Néhémie 2, le tour des murailles de Jérusalem se fait de nuit avant la discussion sur les travaux. Que voudriez-vous examiner tranquillement avant de proposer à vos proches de remettre quelque chose sur pied ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Une arche ouvre sur un paysage inattendu",
+          "meaning": "Il reste une forme qui cadre une vue, même après la fin du rôle pour lequel elle avait été construite."
+        },
+        {
+          "title": "Vous remettez debout une petite partie du mur",
+          "meaning": "Le geste peut répondre à un besoin actuel sans viser une restitution totale du passé."
+        },
+        {
+          "title": "Une [porte](/dreams/door) tient encore debout",
+          "meaning": "Votre hésitation à franchir ce seuil peut révéler la persistance d’une ancienne règle alors que chacun passe déjà à côté."
+        },
+        {
+          "title": "Un concert se prépare entre les remparts",
+          "meaning": "Vous imaginez peut-être une façon de faire revivre les lieux sans devoir reconstituer la cour qui les occupait."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Et si les ruines me semblaient plus belles que le château entier ?",
+          "answer": "Vous avez peut-être apprécié une ouverture dont les occupants d’origine n’auraient pas voulu. Le rêve vous laisse la liberté d’aimer l’usage présent des pierres."
+        },
+        {
+          "question": "Pourquoi cherchais-je un souterrain ?",
+          "answer": "Vous connaissiez peut-être une histoire absente des explications du guide. Quel secret transmis par une personne de votre entourage auriez-vous aimé retrouver dans les fondations ?"
+        },
+        {
+          "question": "Que signifie emporter une pierre ?",
+          "answer": "Vous tenez peut-être à garder un contact avec les lieux une fois rentré. Où comptiez-vous poser ce souvenir et à qui vouliez-vous en raconter l’origine ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver des ruines d’un château : ce qui porte encore",
+    "seoDescription": "Les murs ne ferment plus les pièces, mais un escalier ou une arcade rendent l’ancien plan perceptible. Regardez ce qui sert aujourd’hui.",
+    "shortMeaning": "Les ruines changent le rapport à l’ancien château : une structure qui se voulait entière devient un paysage traversable autrement."
+  },
+  "cat": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous ouvrez la fenêtre et le chat sort. Rien ne dit qu’il reviendra. Quand vous le retrouvez quelques instants plus tard sur le dossier de la chaise, vous n’êtes pas certain de l’avoir attendu. La facilité avec laquelle il s’absente ou revient peut donner sa couleur à toute la pièce.",
+        "Si l’échange a changé de ton quand vous avez voulu toucher le chat, [le rêve d’un chat qui attaque](/dreams/cat-attack) revient sur ce passage.",
+        "Une feuille sèche reste accrochée à ses moustaches. Vous la retirez et le chat appuie brièvement le front contre vos doigts."
+      ],
+      "general": [
+        "Dans un même rêve, le chat peut réclamer de l’attention puis se désintéresser de votre présence. Vous pouvez y retrouver le plaisir d’un lien qui respire, ou le léger désarroi qui vous saisit quand quelqu’un dispose autrement de son temps.",
+        "Dans votre journal, notez une entrée et une sortie. L’endroit où vous attendiez réellement le retour du chat peut vous surprendre.",
+        "Dans une [maison](/dreams/house) où l’on ouvre souvent les fenêtres, l’animal connaît des trajets que vous ignorez entièrement. Imaginez un instant le chemin qu’il vient de suivre pour retrouver sa place auprès de vous. Quelle partie de cette promenade aimeriez-vous avoir pu partager ?"
+      ],
+      "psychological": [
+        "Un chat réel a des manies que vous êtes parfois seul à connaître. Une place favorite ou un bruit de porte peuvent suffire à le ramener en rêve. Commencer par ces souvenirs rend la lecture plus personnelle.",
+        "Le bruit du sachet de nourriture peut sembler une explication suffisante à son retour. Pourtant vous espériez peut-être qu’il vous ait choisi pour votre compagnie. Que ressentez-vous lorsqu’un ami vous téléphone en dehors des moments où il vient habituellement vous demander un coup de main ?"
+      ],
+      "spiritual": [
+        "Une fenêtre ouverte figure une circulation laissée possible. Elle maintient un lien avec le dehors sans que personne ait à décider à chaque instant qui peut entrer.",
+        "Le chat a le temps d’inspecter chaque feuille du rebord avant de choisir celle qu’il va mordiller. Quel endroit de votre quartier mérite que vous lui accordiez une attention semblable après des années à le traverser sans ralentir ?"
+      ],
+      "islamic": [
+        "Dans une réflexion nourrie par l’islam, arrêtez-vous sur le soin que peut demander une présence discrète. Avez-vous laissé de l’eau dehors ou ménagé un coin tranquille sans attendre que l’animal y reste ?",
+        "La sourate Al-Anam évoque au verset 38 les communautés animales. Votre chat passe peut-être une partie de la journée à fréquenter des voisins que vous ne connaissez pas. Que savez-vous de ses habitudes loin de vous ?"
+      ],
+      "biblical": [
+        "Une lecture chrétienne peut s’intéresser à cette façon de faire de la place à une vie qui a son propre rythme. Votre accueil et l’usage qu’en fait le chat ont chacun leur sens.",
+        "Le livre des Proverbes évoque en 12,10 le soin que le juste accorde à ses bêtes. Quelle habitude quotidienne vous a appris à reconnaître les préférences de ce chat même quand elles dérangent votre emploi du temps ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Le chat dort pendant que vous travaillez",
+          "meaning": "Sa proximité vous apaise peut-être parce qu’elle laisse chacun occupé à sa façon."
+        },
+        {
+          "title": "Il s’éloigne, puis revient de lui-même",
+          "meaning": "La scène peut vous aider à nommer ce que vous ressentez devant une affection qui ne se commande pas."
+        },
+        {
+          "title": "Le chat vous apporte un jouet",
+          "meaning": "Le moment choisi pour cette invitation peut vous rappeler que vous aviez promis une pause à quelqu’un avant de rouvrir votre ordinateur."
+        },
+        {
+          "title": "Un [chat noir](/dreams/black-cat) se cache dans votre manteau",
+          "meaning": "Vous découvrez une présence discrète au moment même de sortir. Votre empressement à partir en a-t-il été modifié ?"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pourquoi le chat revient-il dans plusieurs rêves ?",
+          "answer": "Le souvenir d’un animal, une pièce familière ou une situation de proximité régulièrement vécue peuvent rendre cette image récurrente. Comparez son rôle d’un rêve à l’autre."
+        },
+        {
+          "question": "Que signifie rêver d’un chat que je ne connais pas ?",
+          "answer": "Souvenez-vous du premier geste qui vous a rapprochés. Avez-vous attendu de reconnaître un signe de confiance avant d’essayer de le caresser ?"
+        },
+        {
+          "question": "Pourquoi mon chat parlait-il dans le rêve ?",
+          "answer": "Essayez de retrouver le ton de sa voix. Les mots que vous lui prêtez peuvent ressembler à ceux d’une personne dont vous connaissez les demandes avant même qu’elle les formule."
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un chat qui va et vient à sa guise",
+    "seoDescription": "Un chat s’installe chez vous, laisse sa place vide ou vient vous retrouver. Les allées et venues peuvent aider à comprendre votre réaction.",
+    "shortMeaning": "Le chat qui s’approche et s’éloigne à sa guise peut rendre sensible la liberté que chacun garde dans un lien qui a de l’importance."
+  },
+  "cat-and-snake": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous ramassez les trois grands coussins de velours tombés du fauteuil quand le [chat](/dreams/cat) vous barre la route. Les yeux fixes, il pose une patte sur le bord du tapis. Un [serpent](/dreams/snake) se dégage lentement des franges et vous reculez tous les deux de quelques centimètres. Vous appelez le chat par son nom. Pour la première fois depuis que vous le connaissez, vous aimeriez le voir renoncer à une partie de chasse avant même qu’il ait essayé de bondir sur sa proie."
+      ],
+      "general": [
+        "Observez qui s'est approché en premier, si une issue existait et comment la rencontre s'est terminée. Un animal familier peut mettre l'accent sur un lien personnel. Un serpent dans la maison ne prouve pas un conflit familial, et une scène paisible ne cache pas forcément une menace.",
+        "Dans Dreamly, notez qui le chat protégeait, l'issue de la scène et votre ressenti au réveil. Ajoutez une explication quotidienne à côté de toute lecture symbolique. Garder plusieurs pistes ouvertes évite de transformer une hypothèse en certitude.",
+        "Un [serpent noir](/dreams/black-snake) caché sur un tapis sombre pourrait aussi vous faire admirer le regard du chat qui l’a distingué avant vous."
+      ],
+      "psychological": [
+        "La scène peut faire écho à un besoin de soutien ou à une inquiétude pour un proche. Confrontez cette piste à votre quotidien. Une vidéo animalière ou une rencontre récente peut aussi expliquer l'image sans conflit sous-jacent.",
+        "Il peut être inconfortable de devoir votre tranquillité à quelqu’un que vous aviez promis de protéger. La dernière fois qu’un proche a pris votre défense dans une dispute, avez-vous eu le temps de lui demander ce que cette intervention devant toute la famille lui avait coûté ?"
+      ],
+      "spiritual": [
+        "La protection peut ouvrir une réflexion sur la confiance et les limites. Un malaise mérite d'être écouté, mais il ne vérifie pas les intentions d'autrui. Appuyez-vous sur le dialogue et les faits lorsqu'une inquiétude réelle doit être éclaircie.",
+        "Votre façon d’appeler le chat après sa découverte mérite aussi une place dans votre récit. La gratitude peut se reconnaître à l’effort que vous faites pour le soustraire au danger."
+      ],
+      "islamic": [
+        "Le verset 38 de la sourate Al-Anam évoque les communautés que forment les animaux. La scène peut inviter le lecteur musulman à observer ce que cherchent deux créatures dont les intérêts se rencontrent momentanément sur un tapis. Par où chacune pourrait-elle regagner son abri ? Cette question vous laisse la possibilité de souhaiter la sécurité du chat sans devoir imaginer une intention malveillante chez le serpent."
+      ],
+      "biblical": [
+        "La Genèse 3 et Matthieu 10, 16 évoquent le serpent dans des contextes différents. Aucun de ces textes ne donne une lecture figée d'un chat face à un serpent. Une réflexion chrétienne peut porter sur le soin et le discernement, sans faire du rêve une accusation.",
+        "Si vous connaissez ces deux passages, lequel vous est revenu le premier et comment a-t-il modifié votre regard sur l’animal en train de se retirer ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un chat me protège d'un serpent",
+          "meaning": "La scène peut exprimer un soutien ou un besoin de sécurité, sans prédire un danger."
+        },
+        {
+          "title": "Le chat tue le serpent",
+          "meaning": "Soulagement, tristesse ou dégoût orientent chacun différemment la lecture de la fin."
+        },
+        {
+          "title": "Le serpent mord le chat",
+          "meaning": "L'inquiétude pour un animal ou un être vulnérable peut dominer ; aucune blessure n'est annoncée."
+        },
+        {
+          "title": "Ils s'observent à distance",
+          "meaning": "L'attente ou la curiosité peut compter davantage qu'un combat qui n'a pas lieu."
+        },
+        {
+          "title": "Ils vivent ensemble en paix",
+          "meaning": "Une cohabitation inattendue peut remettre en question une incompatibilité supposée."
+        },
+        {
+          "title": "Le chat vous apporte un serpent",
+          "meaning": "Était-ce un cadeau, une surprise ou une charge indésirable ? Ce n'est pas forcément un avertissement."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Que signifie un chat qui me protège d'un serpent ?",
+          "answer": "Cela peut traduire un soulagement, un soutien ou un besoin de sécurité. Demandez-vous aussi si vous avez eu peur pour le chat."
+        },
+        {
+          "question": "Le serpent révèle-t-il une personne hypocrite ?",
+          "answer": "Non. Un rêve ne peut pas établir les intentions d'autrui. Une inquiétude réelle exige des éléments concrets."
+        },
+        {
+          "question": "Et si c'était mon propre chat ?",
+          "answer": "Votre attachement et vos expériences récentes avec votre animal comptent souvent plus qu'un symbole général."
+        },
+        {
+          "question": "Tuer le serpent promet-il une réussite ?",
+          "answer": "Non. Une scène résolue en rêve ne garantit aucun résultat dans la vie éveillée."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de chat et serpent : protection, conflit ou calme",
+    "seoDescription": "Un chat vous protège d'un serpent, se fait mordre ou cohabite avec lui. Explorez les actions et vos émotions sans supposer d'ennemis cachés.",
+    "shortMeaning": "Un chat qui vous protège d'un serpent peut exprimer un soulagement ou un besoin de soutien. Combat et calme appellent des lectures distinctes, sans désigner d'ennemi caché."
+  },
+  "cat-attack": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Le chat joue avec un bout de ficelle. Quelques secondes plus tard, il s’agrippe à votre poignet. Vous avez à peine le temps de voir si vous avez continué le jeu trop longtemps, ou si lui a simplement cessé de suivre le mouvement. Cette rupture du rythme peut être le souvenir central.",
+        "Si le chat s’éloigne de lui-même sans vous toucher, la question de la distance est également développée dans [le rêve de chat](/dreams/cat).",
+        "Vous lâchez la ficelle et le chat s’assied à l’autre bout du canapé pour faire sa toilette."
+      ],
+      "general": [
+        "Un départ brusque ou un mot sec peut vous prendre plus au dépourvu quand la situation venait d’être agréable. Le rêve peut remettre en scène ce passage. Repensez aux signes de changement que vous aviez déjà vus, et à ceux qui n’apparaissent qu’après coup.",
+        "Dans Dreamly, notez la dernière chose que vous avez trouvée normale et le premier signal qui vous a fait changer de comportement.",
+        "Au milieu d’une partie de jeu, repensez au premier changement de rythme. Le chat s’était peut-être déjà arrêté plusieurs fois avant de bondir. Aviez-vous pris son immobilité pour une invitation à le taquiner davantage ?"
+      ],
+      "psychological": [
+        "L’affection peut donner de l’assurance et vous faire oublier de regarder ce que l’autre trouve confortable. Si l’animal vous a surpris en sautant de loin, la scène peut au contraire porter sur la vigilance dans un endroit où vous vous sentiez tranquille.",
+        "Dans une plaisanterie entre amis, on peut attendre le rire de l’autre avant de comprendre qu’il aimerait changer de sujet. Qui vous a récemment montré avec une franchise inhabituelle que ce qui vous amusait encore commençait à lui coûter un effort ?"
+      ],
+      "spiritual": [
+        "La griffe trace une limite dont l’existence vient de se manifester. La taille de la marque peut importer moins que le moment où vous réalisez que la situation a changé.",
+        "Pendant les minutes où chacun retrouve son calme, une distance nouvelle s’installe entre vous. Vous pourriez avoir envie de réparer tout de suite une maladresse alors que l’autre apprécie surtout qu’on le laisse tranquille."
+      ],
+      "islamic": [
+        "Une réflexion inspirée par l’islam peut s’intéresser à votre retenue une fois la surprise passée. Donner de l’espace à l’animal ou se mettre à l’abri sont des gestes que vous pouvez décrire avant d’expliquer ses intentions.",
+        "Dans le souci de traiter un animal avec douceur, la manière de cesser un jeu peut compter autant que celle de l’entamer. À quel moment avez-vous laissé tomber la ficelle ?"
+      ],
+      "biblical": [
+        "Dans une lecture chrétienne, il peut être utile de regarder qui vous aide à retrouver une place tranquille quand l’échange prend fin. Le récit du choc peut revenir plus tard, lorsque vous avez un peu de recul.",
+        "Dans Jacques 1, la recommandation d’être lent à la colère peut accompagner le souvenir du premier geste après la griffure. De quoi auriez-vous eu besoin avant de réagir ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Le chat vous griffe quand vous essayez de le porter",
+          "meaning": "Le rêve peut concentrer votre attention sur un contact que vous pensiez bienvenu et qui a été reçu autrement."
+        },
+        {
+          "title": "Il s’élance du haut d’une armoire",
+          "meaning": "Si vous ne pouviez rien voir venir, l’impression d’avoir eu le temps de comprendre mérite d’être distinguée de votre capacité à réagir."
+        },
+        {
+          "title": "Le chat vise vos [mains](/dreams/hands)",
+          "meaning": "L’attaque touche précisément ce qui vous permettait de le caresser. Votre hésitation à refaire ce geste peut mériter une attention particulière."
+        },
+        {
+          "title": "Un [chat noir](/dreams/black-cat) surgit du fauteuil",
+          "meaning": "Le mouvement soudain d’un animal que vous aviez cru endormi peut vous surprendre davantage que le contact de sa patte."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Une griffure légère change-t-elle le sens du rêve ?",
+          "answer": "La surprise d’un geste minime peut être forte. Regardez ce que vous vouliez faire de la relation juste après la griffure."
+        },
+        {
+          "question": "Pourquoi mon propre chat me fait-il peur ?",
+          "answer": "Vous comptiez sur une connaissance intime de ses habitudes. Une seule réaction inattendue peut modifier pour un temps votre assurance au moment de vous approcher de lui."
+        },
+        {
+          "question": "Que signifie rire malgré la griffure ?",
+          "answer": "Le rire vient parfois de la surprise de vous voir pris à votre propre jeu. L’avez-vous partagé avec un témoin ou cherchiez-vous à lui cacher votre gêne ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un chat qui attaque après vous avoir laissé approcher",
+    "seoDescription": "Le chat griffe pendant le jeu, se défend quand vous le saisissez ou surgit sans bruit. Reprenez les secondes précédant sa réaction.",
+    "shortMeaning": "Un chat qui griffe ou saute sur vous peut représenter un contact dont l’intensité change au moment où vous croyiez savoir comment il allait se passer."
+  },
+  "cemetery": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous passez devant plusieurs pierres en pensant reconnaître une date. Le nom n’est pas le bon et pourtant vous ralentissez. Cette façon de regarder un souvenir qui n’est pas tout à fait le vôtre peut rendre le cimetière étonnamment proche.",
+        "Si vous étiez surtout retenu par un bâtiment désert et les marques de ses anciens usages, [l’église abandonnée en rêve](/dreams/abandoned-church) propose une autre piste sur les traces du temps.",
+        "Au bas de la pierre, dans le petit vase de granit, une branche de mimosa est encore fraîche malgré la chaleur."
+      ],
+      "general": [
+        "Chercher une tombe connue peut rappeler un lien avec une personne en particulier. S’arrêter devant plusieurs noms inconnus peut plutôt marquer la curiosité ou l’émotion d’imaginer des vies dont vous n’avez vu qu’une trace.",
+        "Notez si vous cherchiez un nom précis et la raison pour laquelle vous vous êtes arrêté ailleurs, si vous vous souvenez de cet écart.",
+        "Quand vous empruntez une allée au hasard, les noms de famille vous permettent peut-être de retrouver le fil d’une histoire racontée autrefois au déjeuner. Quelle personne pourriez-vous encore interroger sur le lien entre ces voisins dont vous découvrez aujourd’hui les sépultures côte à côte ?"
+      ],
+      "psychological": [
+        "L’allée peut vous permettre de prendre votre temps, ou vous faire sentir que d’autres avancent plus vite que vous. Cette différence de rythme mérite de garder sa place dans le récit.",
+        "La [visite d’une tombe](/dreams/visiting-a-grave) peut avoir été longtemps accompagnée du trajet en voiture avec un parent. Vous rappelez-vous ce que vous faisiez en sortant du cimetière ? L’arrêt à la boulangerie et la conversation sur le chemin du retour comptaient peut-être autant pour vous que le temps passé devant la pierre."
+      ],
+      "spiritual": [
+        "Une date gravée tient ensemble un temps très long et un morceau de pierre immédiatement lisible. Vous pouvez être touché par ce contraste avant d’en trouver une explication.",
+        "Entre les deux dates inscrites sur la plaque, imaginez un mercredi ordinaire de la vie de cette personne. Qu’aurait-elle préparé pour le repas et quelle nouvelle aurait-elle eu le plus de plaisir à raconter ?"
+      ],
+      "islamic": [
+        "Dans une réflexion liée à l’islam, le passage au cimetière peut rappeler la brièveté de la vie et le souvenir que les vivants gardent des morts. Le rêve peut rendre cette pensée plus ou moins proche selon le geste que vous y faites.",
+        "Quel bien concret reçu de cette personne souhaiteriez-vous prolonger auprès de quelqu’un qui n’aura jamais eu la possibilité de la rencontrer ?"
+      ],
+      "biblical": [
+        "Une lecture chrétienne peut prêter attention à une présence qui vous accompagne dans l’allée. Le temps partagé pour se souvenir peut compter même si vous cherchiez deux tombes différentes.",
+        "Au début de Jean 20, Marie de Magdala se rend au tombeau alors qu’il fait encore sombre. Quel souvenir vous revient de ces heures où vous avez souhaité vous recueillir avant que la journée commence ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Vous laissez des fleurs sur une tombe connue",
+          "meaning": "Le geste peut vous rendre sensible à une relation dont vous prenez encore soin par la mémoire."
+        },
+        {
+          "title": "Vous traversez l’allée en appréciant le calme",
+          "meaning": "Le peu de bruit et la possibilité de ralentir peuvent vous toucher indépendamment de la personne ou du nom que vous cherchiez."
+        },
+        {
+          "title": "Vous arrosez des [fleurs sur une tombe](/dreams/flowers-on-a-grave)",
+          "meaning": "Vous retrouvez peut-être une manière familière de prendre soin de quelqu’un en consacrant quelques minutes à ce qui comptait pour lui."
+        },
+        {
+          "title": "Vous retrouvez un voisin au portail",
+          "meaning": "Une personne que vous connaissez à peine possède peut-être une histoire inédite sur celui dont vous croyiez avoir entendu tous les récits."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un cimetière en rêve annonce-t-il un décès ?",
+          "answer": "Le rêve ne permet pas d’annoncer un décès. Les souvenirs, le rapport au temps et les personnes présentes dans le lieu peuvent expliquer la force de l’image."
+        },
+        {
+          "question": "Pourquoi étais-je de bonne humeur ?",
+          "answer": "Vous avez peut-être retrouvé le goût des histoires drôles que racontait la personne disparue. Le plaisir de les redire à quelqu’un peut accompagner le chagrin de son absence."
+        },
+        {
+          "question": "Et si la tombe que je cherche reste introuvable ?",
+          "answer": "Demandez-vous à qui vous auriez pu demander le chemin autrefois. Cette absence supplémentaire explique parfois pourquoi le détour entre les allées vous a autant touché."
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un cimetière et suivre les noms le long d’une allée",
+    "seoDescription": "Vous cherchez une tombe, lisez des noms inconnus ou vous asseyez dans le calme. L’attention que vous portez au lieu éclaire le rêve.",
+    "shortMeaning": "Un cimetière en rêve peut donner une place à la mémoire et au passage du temps, parfois à travers la recherche d’un nom ou d’un chemin précis."
+  },
+  "cemetery-at-night": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous vous servez de la lumière d’un téléphone pour lire les pancartes. Elle révèle la première lettre d’un nom et du gravier tout autour, le reste demeure noir. Votre souvenir peut alors porter sur ce petit champ de certitude au milieu du lieu inconnu.",
+        "Pour une traversée où les distances et les détours comptaient davantage que l’obscurité, reprenez [la marche à travers le cimetière](/dreams/walking-through-cemetery).",
+        "L’écran vous annonce qu’il reste peu de batterie. Vous l’éteignez pour économiser les dernières minutes de lumière et attendez que vos yeux s’habituent."
+      ],
+      "general": [
+        "Interrogez le motif de votre présence à cette heure. Vous aviez pu choisir le calme et l’absence de visiteurs. Si vous vous êtes retrouvé là trop tard, le souci de retrouver la sortie donne une autre trajectoire au récit.",
+        "Reconstituez le premier son entendu, le dernier objet visible et la direction vers laquelle vous vous tourniez.",
+        "Si vous connaissez ce [cimetière](/dreams/cemetery) depuis longtemps, vous avez peut-être essayé de compter les arbres comme vous le faisiez en plein jour. Une silhouette en moins suffit à vous faire douter de toute l’allée. Quel changement auriez-vous souhaité qu’on vous signale avant cette visite ?"
+      ],
+      "psychological": [
+        "Avec moins d’informations visuelles, un bruit prend facilement toute la place. Repérer sa source ou admettre que vous ne l’aviez jamais trouvée aide à comprendre comment l’inquiétude a pris de l’ampleur.",
+        "Le nom dont vous avez lu la première lettre peut se compléter de plusieurs façons. Lequel avez-vous imaginé avant de revenir éclairer la pierre ? On se souvient parfois davantage de la personne qu’on s’attendait à trouver que de celle dont on vient de découvrir l’inscription en écartant les feuilles."
+      ],
+      "spiritual": [
+        "Une petite lumière tenue à la main laisse la possibilité de choisir le prochain pas. Le rêve peut s’organiser autour de ce progrès limité et suffisant à cet instant.",
+        "La lumière de la [lune](/dreams/moon) remplace un instant celle du téléphone. En levant les yeux au-dessus des pierres, quel détail du paysage avez-vous reconnu qui vous relie à la vie du quartier tout proche ?"
+      ],
+      "islamic": [
+        "Si vous abordez ce rêve depuis une sensibilité musulmane, l’inquiétude nocturne peut inviter à chercher le calme et le sentiment d’être accompagné, sans attribuer une présence invisible aux sons du rêve.",
+        "En vous rappelant le silence du soir, demandez-vous quelle prière vous auriez eu envie de dire pour les morts dont vous ne pouviez déchiffrer le nom. Que souhaitiez-vous aussi aux familles qui viendraient demain ?"
+      ],
+      "biblical": [
+        "Une lecture biblique peut être sensible à l’image d’une lampe proche de vos pas. Elle permet de relire la scène à partir de ce que vous pouviez effectivement éclairer.",
+        "Le psaume 130 compare l’attente du Seigneur à celle des veilleurs qui guettent le matin. Quel premier bruit de la ville vous aurait fait comprendre que votre longue veille touchait enfin à sa fin ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Entrer pour rester seul quelques minutes",
+          "meaning": "La nuit peut offrir une tranquillité choisie, surtout si vous connaissiez la sortie."
+        },
+        {
+          "title": "Suivre la lumière portée par un compagnon",
+          "meaning": "L’assurance peut provenir du fait que cette personne partage votre progression."
+        },
+        {
+          "title": "Revenir vers la grille au premier bruit",
+          "meaning": "Le passage du silence au bruit peut être le détail autour duquel toute la scène change."
+        },
+        {
+          "title": "Vous entendez un portail grincer",
+          "meaning": "L’idée de devoir partir avant d’avoir atteint la tombe vous fait peut-être regretter les minutes passées à hésiter à l’entrée."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pourquoi ai-je eu peur alors que rien ne s’est passé ?",
+          "answer": "L’impossibilité de vérifier ce que vous entendiez peut suffire à créer la peur. Le rêve a déjà une histoire à cet endroit, même sans rencontre."
+        },
+        {
+          "question": "Pourquoi avoir choisi une heure aussi tardive ?",
+          "answer": "La nuit vous laissait peut-être parler à voix haute sans croiser les habitués. Que souhaitiez-vous dire que vous auriez eu du mal à formuler devant eux ?"
+        },
+        {
+          "question": "Et si quelqu’un m’accompagne sans parler ?",
+          "answer": "Le souvenir des pas sur le gravier peut suffire à vous rappeler ce que cette personne vous apporte. À quel endroit avez-vous ralenti pour marcher ensemble ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un cimetière de nuit et avancer dans la pénombre",
+    "seoDescription": "Une grille qui grince, une lampe trop faible ou une sortie repérée à temps. Retrouvez ce que la nuit changeait dans votre trajet.",
+    "shortMeaning": "La nuit réduit les repères dans le cimetière et met en relief la façon dont vous avancez lorsque vous voyez mal autour de vous."
+  },
+  "chased-by-animal": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "La barrière est ouverte. Lorsque vous la franchissez, la bête qui se tenait au fond du pré cesse de brouter et lève la tête. Avant de l’appeler agressive, revenez à ce détail : sans votre entrée, la scène aurait-elle même donné lieu à une poursuite ?",
+        "Si l’espèce changeait à chaque détour ou ne ressemblait à rien de vivant, [le monstre qui vous poursuit](/dreams/chased-by-monster) déplace la question vers ce qui reste impossible à nommer.",
+        "Votre manche se prend dans un fil de fer et l’animal ralentit aussitôt que vous cessez de courir."
+      ],
+      "general": [
+        "L’espèce importe par son comportement et par votre histoire avec elle. Un chien que vous connaissez peut courir pour vous rejoindre. Une vache qui change de direction quand vous reculez paraît défendre une distance. Le même galop n’a pas le même sens dans ces deux scènes.",
+        "Notez le dernier mouvement calme de l’animal, puis le vôtre juste avant qu’il se mette à courir. Vous aurez déjà les deux côtés de la scène.",
+        "S’il s’agissait d’un [chien](/dreams/dog), sa façon de vous rattraper pouvait ressembler au début d’un jeu habituel. Qu’est-ce qui vous a fait comprendre que cette fois vous ne vouliez pas participer ?"
+      ],
+      "psychological": [
+        "Il arrive qu’on réponde à un élan chez l’autre comme à une menace, notamment quand on manque de temps pour l’observer. Cherchez ce qui, dans le mouvement de la bête, vous a fait adopter la fuite sans essayer une autre réponse.",
+        "Le pré avait peut-être toujours été votre raccourci préféré. Apprendre que quelqu’un en occupe maintenant le milieu vous oblige à demander la permission ou à modifier vos habitudes. Quelle limite récemment apparue sur un trajet familier vous a semblé particulièrement difficile à accepter ?"
+      ],
+      "spiritual": [
+        "L’animal rappelle une négociation avec ce qui ne suit pas les mêmes règles que vous. Parler plus fort est parfois sans effet, alors que changer de position modifie la scène.",
+        "À l’extérieur de la barrière, vous pouvez prendre le temps de regarder ce que l’animal faisait avant votre arrivée. Quel endroit aviez-vous traversé sans vous douter qu’une autre vie y suivait son cours ?"
+      ],
+      "islamic": [
+        "Une lecture musulmane peut revenir à la présence d’un être vivant et à la mesure des gestes de chacun. La peur n’exige pas de faire de l’animal, ou de la personne qu’il vous rappelle, un ennemi moral.",
+        "Prendre en considération la place d’une bête dans son milieu peut changer le récit de la poursuite. Quel espace vouliez-vous chacun conserver lorsque vos chemins se sont croisés dans ce pré ?"
+      ],
+      "biblical": [
+        "Les images bibliques du berger font une place au soin du troupeau et à l’attention au terrain. Si quelqu’un comprenait mieux que vous la réaction de la bête, regardez comment cette personne s’y prenait.",
+        "Le psaume 104 décrit les lieux que trouvent les créatures pour se nourrir et s’abriter. Dans votre souvenir du champ, où l’animal pouvait-il retrouver les siens après votre passage ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un taureau ne vous suit plus hors du champ",
+          "meaning": "La limite du territoire donne un sens au mouvement de la bête. Un conflit peut paraître moins diffus quand on sait où il s’arrête."
+        },
+        {
+          "title": "Un chien continue avec une balle dans la gueule",
+          "meaning": "La fuite a peut-être commencé sur un malentendu qui n’a jamais été vérifié. Le détail de la balle remet la peur en perspective."
+        },
+        {
+          "title": "Un [loup](/dreams/wolf-chasing-you) approche en silence",
+          "meaning": "Vous vous fiez davantage aux traces qu’aux bruits. Quelle preuve de sa présence vous a convaincu de presser le pas ?"
+        },
+        {
+          "title": "La bête reste derrière un ruisseau",
+          "meaning": "Une séparation très mince vous permet de reprendre votre souffle. Quelle convention simple vous aiderait à retrouver cette tranquillité dans une relation tendue ?"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un animal noir a-t-il une signification particulière ?",
+          "answer": "Sa couleur joue sur l’ambiance, surtout quand elle le rend difficile à voir. Demandez-vous ce qu’elle vous empêchait de lire dans ses mouvements."
+        },
+        {
+          "question": "Pourquoi ne puis-je pas reconnaître l’espèce ?",
+          "answer": "Votre souvenir a peut-être gardé la cadence des pas plutôt que l’apparence de la bête. Quelle distance avez-vous réussi à maintenir entre vous ?"
+        },
+        {
+          "question": "Que signifie revenir chercher l’animal ?",
+          "answer": "Vous vouliez peut-être comprendre sa réaction une fois la première frayeur passée. Aviez-vous l’impression d’avoir dérangé un petit ou d’avoir laissé la barrière ouverte derrière vous ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’être poursuivi par un animal : lire son mouvement",
+    "seoDescription": "Un chien vous suit, un cheval charge ou un ours défend son passage : regardez ce qui déclenche la course de l’animal et ce qui l’interrompt.",
+    "shortMeaning": "L’animal qui poursuit suit parfois une logique visible dans le rêve. Sa course peut commencer au moment où vous entrez dans son espace."
+  },
+  "chased-by-man": {
+    "updatedAt": "2026-12-18",
+    "sections": {
+      "introduction": [
+        "Vous changez de trottoir et l’homme le fait aussi. Vous ne savez toujours pas s’il cherche à vous parler, mais vous savez que vous voulez de l’espace. Les deux incertitudes ne se valent pas. Votre souhait de distance est déjà clair, même si son intention ne l’est pas.",
+        "Si le poursuivant n’avait ni visage ni silhouette distincte, revenez au rêve [d’être poursuivi](/dreams/being-chased), où le trajet prend souvent le premier rôle.",
+        "Dans la vitrine du fleuriste, son reflet se rapproche du vôtre. Vous cherchez du regard un commerce encore ouvert et assez fréquenté pour vous y arrêter."
+      ],
+      "general": [
+        "Un rêve peut emprunter un visage connu sans reproduire une relation réelle. Une posture, un timbre de voix ou un écart de taille suffisent à donner du relief à la scène. Un inconnu, lui, n’a pas de passé commun à vous rappeler : il faut juger de son comportement sur le moment.",
+        "Quel était le premier geste par lequel vous avez essayé de reprendre de la distance ? Une phrase ou un changement de direction suffisent pour votre note.",
+        "La présence de témoins peut changer toute votre manière de marcher. Que vous a apporté le premier regard échangé avec un passant qui venait en sens inverse ?"
+      ],
+      "psychological": [
+        "Le moment où vous arrêtez d’hésiter peut éclairer une difficulté à poser une limite tant que vous n’avez pas assez d’éléments pour la justifier. Au réveil, séparez les gestes de l’homme et votre lecture de ses intentions.",
+        "Dans une conversation où l’autre insiste pour obtenir une réponse, la distance peut aussi se mesurer au nombre de minutes qu’on vous laisse pour réfléchir. Quelle personne a accepté récemment de vous laisser rentrer chez vous avant de reprendre une discussion devenue difficile à poursuivre ?"
+      ],
+      "spiritual": [
+        "Le trottoir partagé, le seuil ou l’entrée d’un magasin sont autant de distances négociables. Le rêve devient plus intense quand il n’est plus possible de choisir celle qui vous convient.",
+        "Retrouver son allure après une longue course prend du temps. Quel geste du commerçant vous a permis de sentir que vous pouviez demeurer quelques instants à cet endroit sans avoir à justifier votre présence ?"
+      ],
+      "islamic": [
+        "Dans une approche musulmane, il est possible de prendre au sérieux votre gêne et de rechercher un cadre sûr sans attribuer une faute à la personne dont le rêve a pris le visage.",
+        "Le verset 27 de la sourate An-Nour rappelle la permission à demander avant de pénétrer dans une demeure. Au seuil de la [maison](/dreams/house), qui dans votre rêve s’est montré attentif à votre souhait de rester seul ?"
+      ],
+      "biblical": [
+        "L’hospitalité biblique ne fait pas disparaître le seuil d’une maison. Cette scène peut ouvrir une réflexion sur l’accueil choisi et le droit de décider à qui l’on ouvre.",
+        "En Genèse 18, Abraham propose aux voyageurs de se reposer sous un arbre avant de poursuivre leur chemin. Quel endroit modeste vous aurait donné le temps de reprendre votre souffle en compagnie de quelqu’un de confiance ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un homme connu vous appelle mais ne vous rattrape pas",
+          "meaning": "L’appel peut peser plus que le risque d’être rejoint. Relevez le mot utilisé et la possibilité que vous aviez d’y répondre."
+        },
+        {
+          "title": "Un inconnu vous suit jusqu’à un commerce éclairé",
+          "meaning": "Le passage d’une rue vide à un lieu public change vos possibilités. La présence des autres compte désormais dans la scène."
+        },
+        {
+          "title": "Une [porte s’ouvre](/dreams/open-door) devant vous",
+          "meaning": "La simple possibilité de demander de l’aide peut changer le sentiment d’isolement que vous aviez éprouvé dans la rue."
+        },
+        {
+          "title": "L’homme s’arrête pour ramasser un objet",
+          "meaning": "Ce bref répit vous laisse choisir une nouvelle direction. De quel côté avez-vous eu envie de tourner sans attendre de comprendre ses intentions ?"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Est-ce que cela révèle que cet homme me veut du mal ?",
+          "answer": "Le rêve ne renseigne pas sur ses intentions. Il peut rappeler ce que vous aimeriez pouvoir faire lorsque quelqu’un vous rapproche d’une conversation dont vous ne voulez pas."
+        },
+        {
+          "question": "Pourquoi ai-je perdu ma voix ?",
+          "answer": "La difficulté à appeler un passant peut être le moment le plus pénible du rêve. De quelle autre façon avez-vous tenté de lui faire comprendre votre gêne ?"
+        },
+        {
+          "question": "Et si l’homme voulait me rendre mon portefeuille ?",
+          "answer": "La surprise finale ne retire rien à la peur du trajet. Quel mot ou quel geste de sa part vous aurait permis de comprendre plus tôt ce qu’il cherchait à faire ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’être poursuivi par un homme : une distance imposée",
+    "seoDescription": "Un homme vous suit dans la rue, vous appelle ou accélère quand vous changez de trottoir. L’identité du personnage n’explique pas tout le rêve.",
+    "shortMeaning": "La poursuite par un homme peut mettre en scène une distance que vous essayez de préserver sans que l’autre s’y ajuste."
+  },
   "mother-and-father": {
     "sections": {
       "introduction": [
@@ -2908,6 +4366,1028 @@ export const EDITED_FR: Record<string, EntryL10nOverride> = {
     "seoTitle": "Rêver de serpent et de grenouille : changement et fragilité",
     "seoDescription": "Rêver d'un serpent et d'une grenouille — le serpent qui la chasse ou la poursuit : une transformation qui menace quelque chose de sensible, avec Exode et islam.",
     "shortMeaning": "La transformation face au vulnérable : un changement qui menace quelque chose de petit et sensible, ou un renouveau qui doit survivre à un prédateur.",
+    "updatedAt": "2026-12-18"
+  },
+  "shark-and-crocodile": {
+    "sections": {
+      "introduction": [
+        "Sur le bateau, chacun vous indique où accoster pour échapper au requin. Vous touchez de la rame une souche échouée sur le sable. Le crocodile ouvre les yeux. Curieusement, plus personne ne veut vous dire quelle direction prendre.",
+        "Ce rêve arrive souvent dans des périodes de stress intense : conflits au travail et à la maison, pression financière ajoutée à des soucis de santé, ou relation hostile sur plusieurs fronts. Si les prédateurs se battent entre eux, il peut s'agir de rivaux dont le conflit vous éclabousse. Voyez [attaque de requin](/dreams/shark-attack) et [attaque de crocodile](/dreams/crocodile-attack)."
+      ],
+      "general": [
+        "Demandez-vous ce qu'est « l'eau » : vos émotions, votre emploi, vos finances, votre famille. Puis si le danger paraît soudain (requin) ou à l'affût (crocodile). Nommer chacun aide à préparer la réponse.",
+        "Rejoindre la terre ferme, un bateau ou un pont est significatif : cela indique que vous pouvez prendre de la distance et du recul. Rester paralysé dans l'eau reflète la saturation. Liés : [serpent et crocodile](/dreams/snake-and-crocodile) et [requin et dauphin](/dreams/shark-and-dolphin).",
+        "Si ce silence vous a paru cruel, rappelez-vous ce qui était convenu au départ. Qui devait surveiller la rive pendant que vous ramiez ? Il arrive qu’une responsabilité collective repose soudain sur une seule paire d’épaules."
+      ],
+      "psychological": [
+        "Psychologiquement, les prédateurs aquatiques incarnent des peurs qui remontent de sous la conscience. Deux à la fois peuvent refléter une anxiété généralisée : le sentiment que le coup peut venir de n'importe où, fréquent après un long stress ou une vive frayeur.",
+        "Ce n'est pas une prédiction mais un signal d'alerte. Dormir, ralentir et partager la charge avec une personne de confiance réduisent ces rêves mieux que l'analyse. S'ils reviennent avec terreur, voyez [comment arrêter les cauchemars](/dreams/how-to-stop-nightmares).",
+        "Imaginez la même traversée à bord d’une barque vide. Sentez-vous vos muscles se détendre ?"
+      ],
+      "spiritual": [
+        "Spirituellement, ces deux animaux sont d'anciens symboles de force primitive. Les affronter peut marquer une épreuve de foi ou de courage : traverser le chaos sans lâcher ce qui vous soutient.",
+        "Survivre, ou voir les prédateurs s'éloigner, se lit comme une protection et le signe que vous êtes plus fort que le chaos qui vous entoure.",
+        "À qui confieriez-vous la seconde rame maintenant que tous hésitent ?"
+      ],
+      "islamic": [
+        "Les interprètes musulmans voient souvent les créatures aquatiques dangereuses comme des personnes puissantes ou oppressives, et la mer comme un lieu d'épreuves mais aussi de subsistance. Un requin et un crocodile ensemble peuvent refléter la crainte d'un tort venant d'adversaires forts ou d'une situation hors de contrôle.",
+        "Leur échapper s'entend comme une délivrance, en souvenir de la façon dont Allah a sauvé Yunus des profondeurs. On recommande de chercher refuge, de répéter l'invocation de Yunus et de poser des gestes concrets vers la sécurité."
+      ],
+      "biblical": [
+        "L'Écriture parle de Léviathan, monstre des eaux qu'aucun humain ne peut dompter (Job 41), et de la victoire de Dieu sur le chaos marin (Psaume 74:13–14). Beaucoup de lecteurs voient ainsi les crocodiles et les grandes créatures marines : des forces hors de portée humaine, mais non hors de celle de Dieu.",
+        "Ésaïe 43:2 offre une promesse pour ce rêve : « Si tu traverses les eaux, je serai avec toi. » Cela peut inviter à porter des circonstances accablantes dans la prière et le conseil plutôt que de les affronter seul. Voyez aussi tremblement de terre et tsunami."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un requin et un crocodile vous attaquent",
+          "meaning": "Saturation venue de plusieurs fronts ; chercher un pas sûr à la fois."
+        },
+        {
+          "title": "Requin et crocodile qui se battent",
+          "meaning": "Rivaux en conflit qui vous touchent, ou deux peurs qui se disputent votre attention."
+        },
+        {
+          "title": "S'échapper sur la terre ferme",
+          "meaning": "Retrouver recul et sécurité après un stress intense."
+        },
+        {
+          "title": "Les observer depuis un bateau",
+          "meaning": "Conscience du danger tout en restant protégé."
+        },
+        {
+          "title": "Les deux s'éloignent à la nage",
+          "meaning": "Soulagement ; une période menaçante qui s'achève."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Que signifie rêver d'un requin et d'un crocodile ?",
+          "answer": "Cela reflète souvent un danger venu de plusieurs côtés — menaces soudaines et menaces à l'affût — souvent dans une situation émotionnelle."
+        },
+        {
+          "question": "Et s'ils se battent entre eux ?",
+          "answer": "Cela peut signaler des rivaux dont le conflit vous éclabousse, ou deux soucis qui se disputent votre énergie."
+        },
+        {
+          "question": "Est-ce un mauvais présage ?",
+          "answer": "Cela reflète le stress et la peur, sans prédire un malheur. C'est un signal pour alléger la pression et chercher du soutien."
+        },
+        {
+          "question": "Que signifie s'échapper ?",
+          "answer": "Cela parle de résilience et de la capacité de vous éloigner de ce qui vous menace."
+        },
+        {
+          "question": "Quelle est la signification spirituelle ?",
+          "answer": "Beaucoup de traditions voient ces prédateurs comme le chaos ou l'épreuve, et la fuite comme protection et force."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de requin et de crocodile : danger en eaux profondes",
+    "seoDescription": "Rêver d'un requin et d'un crocodile : menace de tous côtés dans l'eau. Ce que signifient attaques, combats et fuites, avec Léviathan et lectures islamiques.",
+    "shortMeaning": "Deux prédateurs en eaux profondes : danger émotionnel écrasant, personnes impitoyables de plusieurs côtés ou peur sans lieu sûr où nager.",
+    "updatedAt": "2026-12-18"
+  },
+  "shark-and-dolphin": {
+    "sections": {
+      "introduction": [
+        "Votre fils réclame les jumelles pour voir le dauphin. En réglant la netteté, vous apercevez un aileron de requin. Lui rendrez-vous les jumelles ?",
+        "De nombreux récits parlent de dauphins éloignant des requins d'un nageur, et beaucoup de gens rêvent exactement de cela. Cela reflète souvent une aide qui arrive — un ami, une intuition, un éclair de clarté — au moment où vous vous sentez exposé. Si les dauphins ne suffisent pas à vous protéger, le rêve exprime la crainte que le soutien ne soit pas à la hauteur. Voyez [nager avec des dauphins](/dreams/swimming-with-dolphins) et [nager avec des requins](/dreams/swimming-with-sharks)."
+      ],
+      "general": [
+        "Pensez à vos « eaux » : le travail, la famille, les amis, les réseaux. Qui tourne comme un requin en cherchant l'avantage ? Qui joue et veille comme un dauphin ? Le rêve vous invite peut-être à rester près de ces derniers.",
+        "Il peut aussi parler de vous : une part compétitive et sur ses gardes, une autre généreuse et légère. L'équilibre entre les deux décide à quel point les autres se sentent en sécurité avec vous. Liés : [attaque de requin](/dreams/shark-attack) et [dauphin qui saute](/dreams/dolphin-jumping).",
+        "Les deux animaux nageaient peut-être chacun de leur côté avant que les lentilles les réunissent dans un cercle trop étroit pour apprécier la distance."
+      ],
+      "psychological": [
+        "Psychologiquement, la mer représente l'inconscient et l'émotion profonde. Les requins incarnent des anxiétés qui surgissent brusquement ; les dauphins, la résilience, l'humour et le lien social qui apaisent la peur. Le rêve montre comment vous tenez bon : l'anxiété monte et quelque chose vous porte.",
+        "Si les requins dominent, le stress demande peut-être plus que de la volonté : repos, parole ou aide professionnelle. Si les dauphins dominent, le rêve confirme que votre réseau de soutien fonctionne.",
+        "Tendre les jumelles, c’est aussi renoncer pendant quelques secondes à surveiller soi-même la scène."
+      ],
+      "spiritual": [
+        "Sur le plan spirituel, le dauphin est vu comme un guide et un symbole d'harmonie, et le requin comme l'instinct de survie et le danger des profondeurs. Ensemble, ils suggèrent une protection au cours d'une traversée risquée.",
+        "La pratique qu'ils proposent est de remercier ceux qui vous aident et d'oser continuer à nager, plutôt que de rester figé sur la rive par peur."
+      ],
+      "islamic": [
+        "Le Coran présente la mer comme un signe du pouvoir et de la provision d'Allah, d'où l'on tire une chair fraîche et des parures (16:14), et rappelle Yunus sauvé du ventre du grand poisson. Les interprètes lisent souvent les créatures marines dangereuses comme des personnes nuisibles ou puissantes, et les créatures douces comme des aides.",
+        "Un dauphin qui protège le rêveur d'un requin peut s'entendre comme une aide et un abri face au mal ; être mordu, comme la crainte d'un oppresseur. Ce sont des lectures prudentes ; on répond par la gratitude, les invocations et la recherche d'un soutien concret."
+      ],
+      "biblical": [
+        "La mer biblique est lieu de danger et de salut : Dieu a créé les grands monstres marins (Genèse 1:21), a préparé un grand poisson pour Jonas (Jonas 1:17) et a calmé la tempête devant des disciples effrayés (Marc 4:39). Tout ce qui vit dans la mer est sous son autorité.",
+        "Une réflexion biblique demande où vous vous sentez entouré de menaces et qui Dieu a placé à vos côtés. Le Psaume 107 parle de ceux qui « descendent sur la mer dans des navires » et sont conduits au port désiré. Voyez [requin et crocodile](/dreams/shark-and-crocodile) et poisson et eau."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Des dauphins vous protègent d'un requin",
+          "meaning": "Une aide qui arrive quand vous vous sentez exposé ; des amis ou votre propre résilience."
+        },
+        {
+          "title": "Un requin qui attaque un dauphin",
+          "meaning": "Crainte que l'agression ne blesse quelqu'un de bon ou votre côté le plus léger."
+        },
+        {
+          "title": "Nager entre requins et dauphins",
+          "meaning": "Un milieu mêlant risque et amitié ; mieux vaut rester vigilant sans paniquer."
+        },
+        {
+          "title": "Un dauphin qui se transforme en requin",
+          "meaning": "Une situation ou une personne aimable qui montre un côté compétitif ou hostile."
+        },
+        {
+          "title": "Les observer depuis un bateau",
+          "meaning": "Recul et sécurité tout en observant une situation émotionnelle complexe."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Que signifie rêver de requins et de dauphins ?",
+          "answer": "Cela montre souvent menace et soutien dans le même espace : danger et bienveillance cohabitant dans votre monde émotionnel ou social."
+        },
+        {
+          "question": "Et si un dauphin me sauve d'un requin ?",
+          "answer": "Cela reflète une aide opportune, venue d'autrui ou de vos propres ressources intérieures."
+        },
+        {
+          "question": "Que signifie un requin qui attaque un dauphin ?",
+          "answer": "Cela peut exprimer la crainte que l'agression ne blesse une personne douce, ou que votre part joyeuse soit sous pression."
+        },
+        {
+          "question": "Est-ce un bon ou un mauvais rêve ?",
+          "answer": "Il est nuancé : il reconnaît le danger, mais montre aussi protection et résilience."
+        },
+        {
+          "question": "Que représente la mer ?",
+          "answer": "Elle représente souvent l'émotion profonde ou l'inconscient, où vivent à la fois les peurs et les aides."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de requin et de dauphin : danger et secours",
+    "seoDescription": "Rêver de requins et de dauphins : menace et bienveillance dans les mêmes eaux. Ce que signifie qu'un dauphin vous protège d'un requin, avec lectures de foi.",
+    "shortMeaning": "Menace et secours dans les mêmes eaux : danger aux côtés de la bienveillance, ou profondeurs émotionnelles où cohabitent prédateurs et protecteurs.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-tiger": {
+    "sections": {
+      "introduction": [
+        "Vous suivez des traces de tigre en consultant votre guide illustré. Une ombre traverse la page. Un serpent pend à la branche juste au-dessus du livre.",
+        "La scène la plus fréquente est le combat, et le vainqueur indique quel type de pouvoir domine aujourd'hui. Si le tigre gagne, il est peut-être temps d'être direct ; si le serpent gagne, la subtilité ou l'endurance valent peut-être mieux que la force. Pour un duo voisin, voyez [lion et serpent](/dreams/lion-and-snake), et pour une rivalité entre félins, [lion et tigre](/dreams/lion-and-tiger)."
+      ],
+      "general": [
+        "Observez lequel des deux vous menaçait. Un tigre qui vous poursuit renvoie à une pression bruyante et évidente : échéances, colère, confrontation. Un serpent proche, à des inquiétudes plus difficiles à nommer. Les deux à la fois, au sentiment d'être acculé.",
+        "Si vous regardiez calmement, le rêve montre que vous comprenez assez bien le conflit pour choisir votre stratégie. Les lectures séparées figurent sur [tigre](/dreams/tiger), [un tigre qui vous poursuit](/dreams/tiger-chasing-you) et [serpent](/dreams/snake).",
+        "Vous aviez fait exprès de suivre le tigre. L’envie de le voir a-t-elle résisté à la surprise ? On peut convoiter un poste exigeant et se trouver désarmé le premier jour devant une difficulté minuscule."
+      ],
+      "psychological": [
+        "Psychologiquement, le tigre représente des émotions qui veulent sortir tout de suite — colère, désir —, et le serpent les stratégies par lesquelles nous les gérons ou les cachons. Leur lutte reflète un débat intérieur : est-ce que je parle maintenant ou est-ce que j'attends et planifie ?",
+        "Le duo peut aussi correspondre à deux personnes : l'une dominante au grand jour et l'autre influente en silence. Ces rêves aident à répéter comment répondre à chaque style sans devenir ni arrogant ni manipulateur.",
+        "Le livre était ouvert à la bonne page, pourtant il vous fallait improviser."
+      ],
+      "spiritual": [
+        "Sur le plan spirituel, le tigre est courage et vitalité, et le serpent sagesse et renouveau. Leur rencontre appelle à équilibrer audace et discernement, surtout avant une grande décision.",
+        "S'ils cohabitent en paix, le rêve montre une intégration mûre : une force qui sait attendre et une sagesse qui sait quand agir.",
+        "Étiez-vous libre de rentrer sans avoir aperçu le fauve, après tout ce chemin ?"
+      ],
+      "islamic": [
+        "Les interprètes musulmans lisent souvent les grands prédateurs comme des personnes puissantes et le serpent comme un ennemi. Un tigre et un serpent ensemble peuvent s'entendre comme une rivalité entre adversaires forts, ou comme une hostilité à la fois ouverte et cachée contre le rêveur.",
+        "Échapper ou les voir vaincus s'interprète comme un soulagement face à cette pression. On insiste pour ne pas agir sur la seule base d'un rêve : chercher refuge auprès d'Allah et demander un conseil sensé sont les réponses recommandées."
+      ],
+      "biblical": [
+        "Le tigre n'apparaît pas dans la Bible, mais les Écritures opposent deux sortes de danger : le lion qui rôde et le serpent rusé décrivent l'adversaire (1 Pierre 5:8 ; Genèse 3). Ce contraste aide à demander si ce que vous affrontez est une intimidation ouverte ou une tentation silencieuse.",
+        "Dans les deux cas, la Bible conseille la même chose : être sobre, veiller et résister ferme dans la foi. Le Psaume 91:13 promet de marcher sur le lion et la vipère ; nous le développons dans lion et serpent."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Tigre qui combat un serpent",
+          "meaning": "Force ouverte contre ruse ; le vainqueur indique quelle approche domine votre situation."
+        },
+        {
+          "title": "Serpent qui mord un tigre",
+          "meaning": "Une faiblesse cachée ou un opposant discret qui atteint quelqu'un de puissant, peut-être vous."
+        },
+        {
+          "title": "Tigre qui tue le serpent",
+          "meaning": "Franchise et courage qui l'emportent sur une menace cachée."
+        },
+        {
+          "title": "Poursuivi par les deux",
+          "meaning": "Pression à la fois d'exigences évidentes et d'inquiétudes tues."
+        },
+        {
+          "title": "Tigre et serpent au repos ensemble",
+          "meaning": "Équilibre entre audace et patience."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Que signifie rêver d'un serpent et d'un tigre ?",
+          "answer": "Cela oppose souvent la ruse à la force brute : menaces cachées face à des menaces évidentes, ou prudence contre passion."
+        },
+        {
+          "question": "Et s'ils se battent ?",
+          "answer": "Le combat reflète un choc de styles ; le vainqueur indique si, dans votre vie, la franchise ou la subtilité l'emporte."
+        },
+        {
+          "question": "Que signifie le serpent qui mord le tigre ?",
+          "answer": "Cela peut signaler une vulnérabilité cachée chez quelqu'un de fort, ou une influence discrète qui sape une force ouverte."
+        },
+        {
+          "question": "Est-ce un avertissement ?",
+          "answer": "Cela signale des pressions concurrentes, pas une issue certaine. Réfléchissez à la manière de répondre séparément à chaque défi."
+        },
+        {
+          "question": "Et s'ils ne font pas attention à moi ?",
+          "answer": "Le conflit appartient peut-être à des personnes de votre entourage, et vous l'observez plus que vous n'y participez."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de serpent et de tigre : ruse contre force",
+    "seoDescription": "Rêver d'un serpent et d'un tigre — qui se battent, se mordent ou vous poursuivent : ruse cachée contre force ouverte, et ce que révèle le vainqueur.",
+    "shortMeaning": "Ruse contre force brute : une menace silencieuse et une autre ouverte, ou instinct et passion qui se disputent le contrôle.",
+    "updatedAt": "2026-12-18"
+  },
+  "music": {
+    "sections": {
+      "introduction": [
+        "Au supermarché, le caissier coupe la radio au milieu du refrain. Vous fredonnez la suite et reconnaissez la chanson que vous chantiez dans le train avec votre sœur. Seule vous échappe la partie où elle prenait le relais.",
+        "Partez de la scène plutôt que d’un dictionnaire universel des chansons. De la musique à un [mariage](/dreams/wedding), dans une [église](/dreams/church), via un [téléphone](/dreams/phone) ou venue d’un [oiseau qui chante](/dreams/singing-bird) ne raconte pas la même histoire. Si une parole compte, notez exactement les mots dont vous vous souvenez sans chercher à les compléter après le réveil."
+      ],
+      "general": [
+        "Une musique agréable peut évoquer l’appartenance, le soulagement, une fête partagée ou l’envie d’un rythme plus doux. Une musique agressive, déformée ou subie peut faire écho à une intrusion, à une pression ou à l’impression que l’humeur d’autrui occupe tout l’espace. Une chanson triste peut aussi réconforter. Demandez-vous si le son soutenait votre émotion ou vous dictait ce que vous deviez ressentir.",
+        "Votre rôle compte tout autant. Choisir un morceau diffère de ne pas pouvoir l’arrêter ; chanter seul diffère de se produire devant une foule. Une scène peut placer la reconnaissance et l’exposition au centre, surtout si une [célébrité](/dreams/celebrity) est présente. Répéter dans une école peut mettre en jeu l’apprentissage ou l’évaluation plutôt que la notoriété."
+      ],
+      "psychological": [
+        "Une lecture personnelle commence par vos associations : quand avez-vous entendu cette chanson pour la dernière fois, et à qui pensez-vous ? Un air lié à l’enfance peut raviver la sécurité, la gêne, la nostalgie ou les attentes familiales. Une musique entendue dans la journée, un appareil proche ou un concert récent peut aussi fournir une source toute simple au rêve ; chaque détail n’a pas besoin d’une explication cachée.",
+        "Que reste-t-il de cette musique si vous imaginez que vous l’écoutez en rentrant seul avec vos courses ? La présence de votre sœur dans votre souvenir peut compter davantage que les paroles elles-mêmes."
+      ],
+      "spiritual": [
+        "Comme métaphore spirituelle, la musique peut inviter à réfléchir à l’écoute, à l’harmonie, au silence et au rythme auquel vous vivez. L’harmonie n’exige pas que chacun chante la même note : un ensemble en rêve peut poser la question de la coopération sans renoncer à votre propre voix. Il s’agit d’une lecture réflexive, non de la preuve d’un message surnaturel.",
+        "Le silence peut aussi être le temps précieux où chacun attend le départ de son partenaire dans un duo."
+      ],
+      "islamic": [
+        "Distinguez une chanson de la parole, de la récitation et d’autres sons entendus : ils ne sont pas interchangeables. Si la scène se déroule dans un lieu religieux, tenez compte du lieu autant que du son. Un rêve seul ne tranche pas une règle religieuse ni ne justifie une accusation ; les questions de pratique relèvent d’un conseiller fiable et qualifié.",
+        "Entendre une mélodie familière à l’occasion d’une fête peut donner envie de remercier Dieu pour ces retrouvailles."
+      ],
+      "biblical": [
+        "Si le rêve se déroule dans une église, observez si le chant évoque l’accueil, l’obligation ou l’exclusion. Une fausse note ne prouve pas un échec spirituel, et un beau chœur ne valide pas automatiquement une décision. Laissez la réflexion mener vers une prière sincère, un échange honnête et des actes évaluables dans la vie quotidienne.",
+        "Quelle voix familière aimeriez-vous retrouver dans cette assemblée si vous pouviez vous y asseoir dimanche ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Chanter seul",
+          "meaning": "Le désir d’exprimer quelque chose en privé, ou le plaisir d’avoir une voix sans avoir besoin de public."
+        },
+        {
+          "title": "Chanter sur scène et oublier les paroles",
+          "meaning": "L’exposition, le regard des autres ou la pression de réussir peuvent compter plus que la chanson elle-même."
+        },
+        {
+          "title": "Une musique forte impossible à arrêter",
+          "meaning": "Une exigence subie ou l’humeur d’autrui peut sembler difficile à tenir hors de votre espace."
+        },
+        {
+          "title": "Une chanson triste qui réconforte",
+          "meaning": "Faire place au chagrin ou à la tendresse, plutôt qu’un avertissement qu’un malheur va arriver."
+        },
+        {
+          "title": "Une mélodie inconnue",
+          "meaning": "Un sentiment naissant, de la curiosité ou une scène créative sans référence évidente dans la vie éveillée."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Que signifie 🎶 sur la carte Dreamly ?",
+          "answer": "L’icône signale le thème de la musique ou des notes musicales associé à un rêve. Elle renvoie vers cet article général et ne révèle pas le rêve complet d’une autre personne."
+        },
+        {
+          "question": "Entendre de la musique en rêve est-il bon signe ?",
+          "answer": "Elle n’a pas de valeur positive ou négative fixe. Savoir si le son semblait bienvenu, intrusif, joyeux ou triste offre un meilleur point de départ."
+        },
+        {
+          "question": "Les paroles d’une chanson prédisent-elles l’avenir ?",
+          "answer": "Des paroles retenues ne constituent pas une information fiable sur l’avenir. Comparez-les plutôt à vos souvenirs et à votre situation actuelle."
+        },
+        {
+          "question": "Et si je me réveille avec une chanson en tête ?",
+          "answer": "Notez ce dont vous vous souvenez et vérifiez si vous l’avez entendue récemment. Qu’un air reste en mémoire n’établit pas en soi un message particulier."
+        },
+        {
+          "question": "Cet article peut-il interpréter tout mon rêve ?",
+          "answer": "Il propose des pistes autour d’un symbole. Pour une réflexion plus complète, notez dans Dreamly le lieu, les personnes, les événements et vos émotions afin de les lire ensemble."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de musique : chansons, chant et notes de musique",
+    "seoDescription": "Que peut signifier la musique en rêve ? Explorez les chansons familières, le chant, les concerts, la musique forte et les notes selon quatre perspectives.",
+    "shortMeaning": "Expression émotionnelle, souvenirs personnels, compagnie et espace pour trouver sa propre voix.",
+    "updatedAt": "2026-12-18"
+  },
+  "hurricane": {
+    "sections": {
+      "introduction": [
+        "Les palmiers plient devant l’hôtel. Dix téléphones sonnent ensemble dans le couloir. Les clients descendent leurs valises et vous, vous cherchez à joindre la personne qui doit venir vous chercher. Avec ce vent, vous distinguez à peine la tonalité.",
+        "L’ouragan est une tempête vaste et durable. Si votre rêve tournait autour d’un entonnoir étroit, comparez avec [tornade](/dreams/tornado) ; si l’eau montait plus haut que le vent, voyez [tsunami](/dreams/tsunami). L’article plus large sur la [tempête](/dreams/storm) aborde les conflits, le tonnerre et les intempéries passagères. Ces distinctions aident à respecter la scène réelle de votre rêve plutôt que de plaquer un symbole sur un autre."
+      ],
+      "general": [
+        "Voir un ouragan approcher peut exprimer l’attente plus que la catastrophe : la tension avant une annonce, un déménagement, un conflit ou une décision familiale. Être à l’intérieur d’une maison solide peut attirer l’attention sur les appuis dont vous disposez déjà. Un toit endommagé peut refléter la crainte pour le lieu ou les personnes sur lesquels vous comptez. Le rêve n’est ni un bulletin météo ni une prédiction de perte.",
+        "Peut-être vouliez-vous surtout annuler ce rendez-vous à temps. L’idée que quelqu’un sorte en plein ouragan pour tenir sa promesse peut suffire à vous glacer. Connaissez-vous une personne si dévouée que vous redoutez parfois les risques qu’elle prend pour vous ? Imaginez qu’elle décroche enfin. Quels mots lui viennent quand vous lui dites de rester chez elle ?"
+      ],
+      "psychological": [
+        "Sur le plan psychologique, la tempête donne à un stress diffus la forme d’un événement visible, avec un début et une fin. Le rêveur peut répéter une évacuation, protéger ses proches ou constater qu’aucun plan ne semble suffire. Si vous avez vécu un véritable ouragan ou suivi des images de catastrophe, la mémoire récente peut offrir une explication plus directe que le symbolisme. Observez si le sentiment dominant était la panique, la responsabilité, le chagrin ou le soulagement.",
+        "Au milieu des bagages, on peut se sentir terriblement seul. Avez-vous entendu quelqu’un vous appeler par votre prénom dans l’escalier ? Quel effet cette voix a-t-elle eu sur vous ?"
+      ],
+      "spiritual": [
+        "Sur le plan spirituel, l’image invite à se demander ce qui sert d’abri lorsque les circonstances échappent à tout contrôle. Cela peut être une communauté, la prière, le repos ou un plan concret. Survivre à la tempête peut susciter un sentiment de renouveau, sans promettre que chaque difficulté réelle disparaîtra vite. Laissez le rêve orienter vers le soin et la stabilité plutôt que vers des certitudes sur l’avenir."
+      ],
+      "islamic": [
+        "Dans une réflexion islamique, un rêve effrayant ne constitue pas une connaissance certaine d’un mal à venir ni un jugement sur votre foyer. Le vent et les tempêtes évoquent la puissance et l’épreuve dans le langage religieux, sans qu’un sens unique s’impose pour chaque rêve. Si le rêve vous a troublé, cherchez refuge auprès d’Allah et revenez aux gestes concrets et aux bons conseils. Les décisions de sécurité suivent les conditions réelles, non le rêve.",
+        "Si un voyageur traduisait les consignes, souvenez-vous du soulagement de ceux qui ne parlaient pas la langue du pays."
+      ],
+      "biblical": [
+        "Dans une lecture biblique, Jésus apaisant la tempête (Marc 4,35–41) donne un langage à la peur et à la confiance, tandis que la maison bâtie sur le roc (Matthieu 7,24–27) interroge ce qui tient face aux intempéries. Aucun de ces passages ne fait d’un ouragan rêvé un avertissement divin automatique. Vous pouvez plutôt vous demander où vous avez besoin d’aide, d’une base plus solide ou de compassion pour quelqu’un d’autre dans la tourmente.",
+        "Chaque passager de la barque raconterait différemment la tempête. Auprès de qui oseriez-vous avouer votre peur ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un ouragan approche",
+          "meaning": "L’attente et la préparation comptent parfois davantage que des dégâts qui n’arrivent jamais."
+        },
+        {
+          "title": "S’abriter avec sa famille",
+          "meaning": "Le rêve peut mettre au premier plan la sécurité partagée, la responsabilité ou une proximité tendue."
+        },
+        {
+          "title": "Une maison résiste à l’ouragan",
+          "meaning": "Observez la solidité et les appuis qui ont tenu, même si la scène était effrayante."
+        },
+        {
+          "title": "Sortir après la tempête",
+          "meaning": "L’après-coup peut tourner autour du deuil, du soulagement, de la reconstruction ou d’une vue plus claire de l’essentiel."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Rêver d’un ouragan annonce-t-il une catastrophe ?",
+          "answer": "Non. Un rêve ne prévoit ni la météo ni des événements personnels. Tenez compte du stress récent, des souvenirs et des détails de la scène."
+        },
+        {
+          "question": "Et si j’ai survécu à l’ouragan ?",
+          "answer": "Survivre peut souligner la résilience, le soulagement ou le désir de savoir que vous pouvez traverser une période agitée."
+        },
+        {
+          "question": "Un ouragan et une tornade ont-ils le même sens en rêve ?",
+          "answer": "Ils partagent le thème de la perte de maîtrise, mais un ouragan couvre souvent une vaste zone dans la durée tandis qu’une tornade est un entonnoir plus étroit et soudain. Gardez l’image que vous avez réellement vue."
+        }
+      ]
+    },
+    "seoTitle": "Rêver d’un ouragan : abri, bouleversement et ce qui résiste",
+    "seoDescription": "Rêver d’un ouragan : explorez l’abri, les dégâts et le calme après la tempête selon les lectures psychologique, spirituelle, islamique et biblique.",
+    "shortMeaning": "Une crise qui enfle, la recherche d'un abri et ce qui demeure après la tempête.",
+    "updatedAt": "2026-12-18"
+  },
+  "pope": {
+    "sections": {
+      "introduction": [
+        "Devant les barrières, vous répétez la question préparée à l’[hôtel](/dreams/hotel). Le pape s’arrête et vous tend la main. Dans votre poche, vous trouvez à la place du billet la note du petit déjeuner.",
+        "Rencontrer le pape peut donner forme à une question de repères ou d'accueil. Recevoir une bénédiction diffère d'une discussion tendue ou d'une observation depuis la foule. Partez de l'échange et de votre propre rapport à la religion, plutôt que de supposer une injonction divine.",
+        "Si le lieu dominait, comparez [église](/dreams/church). Si le fait d'être remarqué par une figure célèbre primait, consultez [célébrité](/dreams/celebrity). Ces détails pèsent parfois plus que la fonction elle-même."
+      ],
+      "general": [
+        "Gardez les paroles retenues sans combler les blancs. Le silence ne prouve ni un rejet ni que vous connaissez déjà la réponse. Une visite à domicile amène l'autorité publique dans l'intime ; une apparition lointaine souligne parfois l'appartenance ou la mise à l'écart.",
+        "Notez l'identité de la personne, ses mots et votre réaction dans Dreamly. Si vous avez reconnu François, Léon XIV ou un autre pape, ajoutez vos souvenirs personnels à son sujet. Un nom n'a pas de sens onirique universel.",
+        "Le nom du serveur reste bien lisible alors que vos mots vous échappent. Auquel de ces deux hommes aviez-vous prêté attention ce matin ? La confusion des papiers peut vous ramener aux rencontres que vous ne préparez jamais."
+      ],
+      "psychological": [
+        "Cette figure peut rassembler des souvenirs de famille, d'école, d'actualité et d'attentes morales. Réconfort et malaise sont tous deux possibles. Un journal télévisé récent peut suffire à expliquer l'image, sans qu'un profil psychologique en découle.",
+        "Tant que la file avançait, vous pouviez vous abriter derrière un texte. Il faut maintenant improviser. Essayez de formuler votre question comme si vous la posiez à un ami autour d’un café. Quels mots pourriez-vous supprimer si vous aviez la certitude qu’on vous écouterait jusqu’au bout ?"
+      ],
+      "spiritual": [
+        "Si la rencontre semblait bienveillante, demandez-vous quel type de reconnaissance vous recherchez. Si elle paraissait sévère, distinguez la peur du jugement d'un verdict sur votre valeur. Un rêveur non catholique n'a pas à y lire un appel à se convertir.",
+        "Si vous n’aviez que le temps d’une poignée de main, préféreriez-vous le silence ? Près de qui pouvez-vous rester ainsi sans avoir à vous expliquer ?"
+      ],
+      "islamic": [
+        "Pour un lecteur musulman, le pape peut représenter une figure publique, un interlocuteur interreligieux ou une image d'autorité. Nous n'attribuons aucune interprétation classique sans source vérifiée. Le rêve ne définit ni votre foi ni vos obligations religieuses.",
+        "La curiosité pour la vie d’un homme d’une autre confession peut inviter à écouter. Que voudriez-vous lui demander loin des caméras et du protocole, si vous vous retrouviez seuls ?"
+      ],
+      "biblical": [
+        "La tradition catholique relie la papauté à Pierre, notamment dans Matthieu 16, 18–19 et Jean 21, 15–17. Ces passages éclairent la responsabilité et le soin, non le sens de votre rêve. Les traditions chrétiennes diffèrent sur l'autorité ecclésiale.",
+        "Si vous alliez demander une prière pour un proche, songez à son visage. Que pouvez-vous lui offrir maintenant que la place a disparu et que demeure votre souci de lui ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Recevoir une bénédiction",
+          "meaning": "Réconfort ou désir d'approbation peuvent être présents, sans garantie de réussite."
+        },
+        {
+          "title": "Parler en privé",
+          "meaning": "Le sujet abordé et la qualité d'écoute comptent souvent plus que le titre."
+        },
+        {
+          "title": "L'observer dans une foule",
+          "meaning": "Repérez un sentiment d'appartenance, de distance ou le désir d'être reconnu."
+        },
+        {
+          "title": "Une visite chez vous",
+          "meaning": "L'autorité ou la foi peuvent croiser vos relations privées."
+        },
+        {
+          "title": "Un pape en colère",
+          "meaning": "Explorez la crainte du jugement sans y voir une condamnation divine."
+        },
+        {
+          "title": "Sa mort ou ses funérailles",
+          "meaning": "L'actualité, des souvenirs ou la fin d'une époque peuvent jouer ; aucun décès n'est prédit."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Que signifie une bénédiction papale en rêve ?",
+          "answer": "Elle peut exprimer un réconfort ou un désir d'acceptation selon vos associations. Elle ne valide pas automatiquement une décision."
+        },
+        {
+          "question": "Et si je ne suis pas catholique ?",
+          "answer": "Une personnalité publique peut apparaître via l'actualité, la mémoire ou l'idée d'autorité. Le rêve n'impose aucune identité religieuse."
+        },
+        {
+          "question": "L'identité précise du pape compte-t-elle ?",
+          "answer": "Vos souvenirs de François, Léon XIV ou d'un autre pape peuvent modifier le contexte. Aucun sens fixe n'est attaché à chaque nom."
+        },
+        {
+          "question": "Dois-je suivre ses instructions ?",
+          "answer": "Réfléchissez aux paroles, puis évaluez toute décision avec des faits, vos valeurs et des conseils fiables. Un rêve n'est pas un ordre."
+        }
+      ]
+    },
+    "seoTitle": "Rêver du pape : bénédiction, dialogue et autorité",
+    "seoDescription": "Vous avez rencontré le pape, reçu sa bénédiction ou parlé avec lui ? Explorez la foi, l'appartenance et l'approbation sans voir le rêve comme un ordre.",
+    "shortMeaning": "Le pape peut faire entrer la foi, l'autorité, l'approbation ou des souvenirs dans un rêve. Ses gestes et votre ressenti comptent ; le rêve ne dicte aucune décision religieuse.",
+    "updatedAt": "2026-12-18"
+  },
+  "sick-family-member": {
+    "sections": {
+      "introduction": [
+        "Votre tante appelle de l’hôpital pour réclamer sa vieille tasse ébréchée. Vous l’emballez dans un torchon et réalisez soudain que vous avez oublié de demander ce qu’elle avait.",
+        "Distinguez d'abord deux situations : un proche en bonne santé qui apparaît malade, et une personne déjà suivie médicalement. La première peut révéler des craintes liées à la sécurité ou à l'attachement. La seconde peut rejouer l'attente, la fatigue et l'espoir. Aucune ne fournit d'information médicale.",
+        "Si les salles d'attente et les visites dominaient, consultez [hôpital](/dreams/hospital). Si le lien familial primait, explorez [mère](/dreams/mother) ou [père](/dreams/father) selon le cas."
+      ],
+      "general": [
+        "Donner un médicament, rester au chevet ou ne pas réussir à joindre la personne relèvent d'implications différentes. Demandez-vous ce qui dépendait de vous. Une amélioration peut traduire l'espoir, une aggravation la peur ; la fin du rêve n'est pas un pronostic.",
+        "Dans Dreamly, séparez ce que vous savez aujourd'hui de ce que vous avez redouté en rêve. Si l'aide quotidienne vous épuise, identifiez une tâche à partager. S'il n'y a aucune maladie réelle, un simple appel calme peut suffire.",
+        "Une demande aussi simple peut procurer un certain soulagement. Vous savez où trouver la tasse et comment la transporter sans la casser. Au milieu de tant d’incertitudes, voilà une tâche que vous maîtrisez."
+      ],
+      "psychological": [
+        "Aider un proche mêle souvent affection et épuisement. Ressentir de l'impatience ou vouloir prendre de la distance en rêve ne prouve aucune indifférence. Voyez plutôt si vous avez besoin de repos, d'informations plus claires ou d'aide concrète.",
+        "Il aurait suffi d’en acheter une neuve, mais vous seriez passé à côté de ce que votre tante vous demandait. Dans une chambre d’hôpital, on choisit peu de choses. Lorsque vous appelez un proche fatigué, lui demandez-vous ce qu’il aimerait avoir à portée de main ?"
+      ],
+      "spiritual": [
+        "La vulnérabilité invite à l'attention sans vous rendre responsable de chaque issue. Écouter, prendre des nouvelles ou accepter de l'aide peut déjà suffire. Un rêve intense n'impose pas à lui seul une démarche urgente.",
+        "L’intimité tient parfois à cette manie de toujours boire dans la même tasse. Qui dans votre famille sourirait en apprenant ce que votre tante vous a demandé ?"
+      ],
+      "islamic": [
+        "Une réflexion musulmane peut s'appuyer sur la compassion et la présence auprès du malade. Le rêve ne démontre ni châtiment, ni maladie cachée, ni devoir de sacrifice sans limite. Les décisions de santé reposent sur les faits éveillés.",
+        "Vous pouvez prier pour la personne et vérifier si une visite lui convient. Qui pourrait donner de ses nouvelles avec son accord et lui laisser le temps de dormir ?"
+      ],
+      "biblical": [
+        "Une lecture chrétienne laisse place à l'accompagnement dans l'épreuve et au fait de recevoir soi-même du soutien. La maladie en rêve n'est ni une annonce de décès ni une mesure de la foi familiale.",
+        "Imaginez que vous tirez une chaise et laissez votre tante choisir le sujet. Peut-être aimerait-elle entendre des nouvelles de la maison. Quelle histoire avez-vous gardée pour elle ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un proche en bonne santé tombe malade",
+          "meaning": "La scène peut exprimer une inquiétude pour lui ou pour votre lien, sans révéler de maladie."
+        },
+        {
+          "title": "Un proche déjà malade apparaît",
+          "meaning": "L'incertitude actuelle, les visites et les soins fournissent souvent la matière du rêve."
+        },
+        {
+          "title": "S'occuper de lui à la maison",
+          "meaning": "Notez l'affection, la fatigue et le partage — ou non — des responsabilités."
+        },
+        {
+          "title": "Ne pas réussir à l'aider",
+          "meaning": "L'impuissance en rêve ne prouve ni négligence ni échec."
+        },
+        {
+          "title": "Le proche se rétablit",
+          "meaning": "Le soulagement peut exprimer un espoir sans garantir une amélioration réelle."
+        },
+        {
+          "title": "Attendre des nouvelles à l'hôpital",
+          "meaning": "L'incertitude peut compter davantage que la maladie elle-même."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Cela veut-il dire que mon proche va tomber malade ?",
+          "answer": "Non. Les rêves ne diagnostiquent ni ne prédisent la maladie. Évaluez la santé à partir de symptômes réels et d'un avis médical."
+        },
+        {
+          "question": "Et s'il est déjà malade ?",
+          "answer": "Le rêve peut refléter votre vécu d'aidant et l'incertitude. Son déroulement n'annonce pas le résultat des soins."
+        },
+        {
+          "question": "Pourquoi n'arrivais-je pas à l'aider ?",
+          "answer": "La scène peut traduire des limites ou une distance. Elle ne mesure pas votre amour et ne prouve aucun échec."
+        },
+        {
+          "question": "Dois-je lui raconter ce rêve ?",
+          "answer": "Partagez vos sentiments si c'est bienvenu, sans présenter le rêve comme un avertissement. Prendre des nouvelles avec douceur est souvent plus utile."
+        }
+      ]
+    },
+    "seoTitle": "Rêver d'un proche malade : inquiétude et soin",
+    "seoDescription": "Votre proche était-il malade uniquement en rêve ou aussi dans la réalité ? Explorez l'aide, l'impuissance, l'hôpital et le rétablissement sans prédire la santé.",
+    "shortMeaning": "La maladie d'un proche en rêve peut traduire l'inquiétude, la responsabilité ou l'impuissance. Elle ne diagnostique pas sa santé et ne prédit pas son évolution.",
+    "updatedAt": "2026-12-18"
+  },
+  "mud": {
+    "sections": {
+      "introduction": [
+        "Dans le bus, vous cachez votre manche boueuse dès que quelqu’un s’assied en face de vous.",
+        "La boue transforme un trajet ordinaire en passage à négocier. En rêve, elle peut donner forme à un projet plein d’imprévus, à une conversation délicate ou à la gêne d’être vu avant d’avoir tout maîtrisé. Pourtant, la boue appartient aussi aux jardins, au jeu et au travail en plein air. Le dégoût, la peur ou le plaisir ressenti change bien plus la lecture que sa couleur.",
+        "Commencez par l’action : [marcher dans la boue](/dreams/walking-in-mud) met l’accent sur l’effort, tandis que [s’enfoncer dans la boue](/dreams/sinking-in-mud) souligne la perte d’appui. S’il s’agit surtout d’un liquide trouble plutôt que de terre collante, comparez avec [eau sale](/dreams/dirty-water)."
+      ],
+      "general": [
+        "Observez où se déplace la salissure. De la boue sur les chaussures peut évoquer une journée difficile ramenée à la maison ; de la boue sur le visage peut mettre l’embarras au centre. La laver peut exprimer le désir de repartir proprement, tandis que jouer avec la boue peut renouer avec la permission de lâcher prise. Aucune de ces scènes n’établit de faute ni n’annonce la malchance.",
+        "Au potager, cette terre témoignait de votre première récolte. En ville, elle vous donne l’air négligé. Seuls les témoins ont changé. Les passagers ignorent tout des carottes que vous venez d’arracher avec tant de fierté."
+      ],
+      "psychological": [
+        "Demandez-vous qui regardait. Un couloir boueux après l’arrivée d’invités peut toucher à l’exigence de paraître irréprochable, alors que lutter seul sur un chemin de campagne correspond plutôt à une fatigue intime. Pensez aussi à une rencontre récente avec la boue avant de chercher un sens caché.",
+        "Avez-vous cherché votre reflet dans la vitre ? À force d’examiner la tache, on a du mal à croire que personne d’autre ne la remarque. Quel regard guettiez-vous en montant dans le bus ? Pourquoi celui-là en particulier ?"
+      ],
+      "spiritual": [
+        "Comme image de réflexion, la terre humide se situe entre ce qui n’a pas encore de forme et ce qui peut pousser. Vous traversez peut-être une étape inachevée plutôt qu’un échec. Cette lecture convient surtout si le rêve comporte de la curiosité, une plantation ou un sol ferme à la fin ; la peur appelle une autre attention.",
+        "Dans Dreamly, notez ce qui s’est sali, si vous pouviez le nettoyer et le sentiment au réveil. Relisez cette note après l’évolution d’une tâche difficile : la comparaison en dit souvent plus qu’une définition isolée."
+      ],
+      "islamic": [
+        "Pour un lecteur musulman, distinguez la boue ordinaire des questions de pureté rituelle : un rêve ne détermine ni votre pureté ni votre valeur morale. La réflexion peut porter sur la patience dans la difficulté et sur des gestes concrets vers plus de clarté. Évitez d’y voir un verdict sur les intentions d’autrui.",
+        "À votre voisin, vous auriez sans doute proposé un mouchoir sans exiger d’explication. Méritez-vous moins d’égards ?"
+      ],
+      "biblical": [
+        "Une lecture chrétienne peut tenir ensemble deux images : la vase comme figure de détresse, et la terre comme matière qui peut être façonnée. Ce sont des pistes de méditation possibles, non un code biblique figé. Demandez-vous si vous avez besoin de soutien, d’humilité ou d’espace pour recommencer.",
+        "Le potier profite de l’humidité de l’argile pour rectifier le bord du vase. Quelle maladresse pouvez-vous encore réparer ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "De la boue sur vos vêtements",
+          "meaning": "Une tache visible peut souligner l’embarras ou la pression de paraître irréprochable."
+        },
+        {
+          "title": "Jouer dans la boue",
+          "meaning": "Le plaisir ressenti peut évoquer la spontanéité et un répit face au perfectionnisme."
+        },
+        {
+          "title": "Nettoyer des chaussures boueuses",
+          "meaning": "Une limite entre une expérience exigeante et l’espace que vous souhaitez préserver."
+        },
+        {
+          "title": "La terre sèche tombe toute seule",
+          "meaning": "Vous vous prépariez à frotter, il suffit de secouer la manche. Une explication difficile gagnerait peut-être à attendre un peu."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Rêver de boue est-il un mauvais présage ?",
+          "answer": "Aucun présage fixe ne découle de la boue. Vos émotions et l’issue de la scène comptent davantage qu’une étiquette positive ou négative."
+        },
+        {
+          "question": "Que signifie un terrain boueux dans un rêve ?",
+          "answer": "Le mot renvoie souvent à un sol, des vêtements ou une eau couverts de boue. Appuyez-vous sur le détail dont vous vous souvenez pour choisir l’article le plus proche."
+        },
+        {
+          "question": "Pourquoi cette odeur me plaisait-elle ?",
+          "answer": "La terre mouillée peut sentir les vacances ou la cour de récréation après l’averse. Qui aimeriez-vous retrouver parmi ceux qui jouaient là avec vous ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver de boue : désordre, effort et sol ferme",
+    "seoDescription": "Vous avez rêvé de boue ? Explorez les chaussures salies, le terrain collant et le fait de se dégager selon des lectures psychologique, spirituelle, islamique et biblique.",
+    "shortMeaning": "Désordre, gêne face aux autres et processus qui demandent encore du temps.",
+    "updatedAt": "2026-12-18"
+  },
+  "walking-in-mud": {
+    "sections": {
+      "introduction": [
+        "Au bout du champ brillent les feux du dernier bus. Votre ami a longé la clôture et vous devance malgré votre raccourci.",
+        "Vous levez un pied, le dégagez, et le pas suivant est tout aussi pénible. Marcher dans la boue peut traduire la frustration de faire tout ce qui est attendu alors que les progrès restent lents. La question utile n’est pas de savoir si vous avez fait assez d’efforts, mais si ce chemin demande trop aux ressources dont vous disposez.",
+        "Lisez l’article plus général sur la [boue](/dreams/mud) pour le désordre et la gêne. Comparez avec [chaussures](/dreams/shoes) si elles dominent la scène, ou [s’enfoncer dans la boue](/dreams/sinking-in-mud) si avancer devient impossible."
+      ],
+      "general": [
+        "Atteindre l’autre rive peut évoquer la persévérance avec une limite visible. Une route qui s’étire sans fin correspond parfois à des obligations sans terme clair. Pieds nus, botte perdue, compagnon ou sentier sec à proximité changent chacun le type d’aide ou d’ajustement que la scène suggère.",
+        "Pourquoi avoir coupé à travers champ ? Courir pour avoir une place assise ou pour garder un siège à votre ami change la déception. Dans le second cas, il peut être amer de payer seul le prix d’un service proposé de bon cœur. Avez-vous senti vos épaules se détendre quand le bus a enfin démarré ?"
+      ],
+      "psychological": [
+        "Pensez à une tâche dont personne ne compte les étapes invisibles : révisions répétées, soin aux proches ou démarches longues. Le rêve peut faire écho à cette expérience sans en prouver la cause. Remarquez si vous vous sentiez déterminé, irrité ou honteux d’aller moins vite qu’un autre.",
+        "Quand vous songez à rebrousser chemin, vos deux pieds sont déjà sales. Quel dommage de renoncer après tant d’efforts ! Si vous pouviez décrire le terrain à la personne que vous étiez à l’entrée du sentier, lui conseilleriez-vous encore ce raccourci ?"
+      ],
+      "spiritual": [
+        "Avancer lentement peut inviter à la patience, mais la patience n’oblige pas à rester sur n’importe quel chemin. Choisir un terrain plus ferme ou accepter une main tendue peut compter autant que de forcer le passage. Laissez le rêve questionner la direction autant que l’endurance.",
+        "Dans Dreamly, notez votre destination et si vous aviez choisi cet itinéraire. Nommez ensuite un changement concret qui allégerait la tâche réelle : une échéance plus claire, moins d’étapes ou une responsabilité partagée."
+      ],
+      "islamic": [
+        "Dans une réflexion musulmane personnelle, un trajet difficile peut inviter à la patience et à la recherche d’un bon conseil. Cela n’établit ni qu’un obstacle précis soit une épreuve divine ni que vous deviez poursuivre un engagement nuisible.",
+        "Vous pourriez demander à votre compagnon de prévenir le chauffeur. Quelle part du trajet reste à parcourir par vos propres moyens et où accepter son concours ?"
+      ],
+      "biblical": [
+        "Une lecture chrétienne peut se demander ce qui soutient le marcheur et qui chemine à ses côtés. Lisez la scène à travers votre propre foi plutôt que d’y voir l’ordre de souffrir en silence.",
+        "Un ami saisit l’autre anse du sac. Veut-il atteindre l’arrêt plus vite ou entendre la fin de votre histoire ? Qu’est-ce qui change si vous arrivez en retard ensemble ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Perdre une botte",
+          "meaning": "Le coût de continuer dans les mêmes conditions devient peut-être plus visible."
+        },
+        {
+          "title": "Trouver un sentier sec",
+          "meaning": "Changer de méthode peut compter davantage qu’un effort supplémentaire."
+        },
+        {
+          "title": "Marcher à côté de quelqu’un",
+          "meaning": "Un rythme partagé peut apporter du réconfort, de la pression ou l’occasion de demander de l’aide."
+        },
+        {
+          "title": "Le pied se dégage en reculant",
+          "meaning": "Ce mouvement inattendu vous rappelle peut-être une astuce apprise en famille et qui retrouve aujourd’hui son utilité."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ce rêve signifie-t-il que je vais échouer ?",
+          "answer": "Non. Avancer lentement en rêve ne prédit aucun résultat. Cela peut simplement inviter à revoir votre charge et vos attentes."
+        },
+        {
+          "question": "Pourquoi tout le monde allait-il plus vite que moi ?",
+          "answer": "Ce détail peut refléter la comparaison. Demandez-vous selon quel calendrier vous vous jugez."
+        },
+        {
+          "question": "Pourquoi voir le but sans l’atteindre ?",
+          "answer": "Une courte distance peut réclamer beaucoup de travail. Avez-vous compté les délais de réponse de vos partenaires dans le temps nécessaire pour finir un projet ?"
+        }
+      ]
+    },
+    "seoTitle": "Rêver de marcher dans la boue : l’effort sans avancée facile",
+    "seoDescription": "Pas lourds, chaussures engluées ou route interminable : explorez ce que marcher dans la boue peut refléter du rythme, de la pression et du soutien.",
+    "shortMeaning": "Effort invisible, pression pour arriver et possibilité de changer de chemin.",
+    "updatedAt": "2026-12-18"
+  },
+  "sinking-in-mud": {
+    "sections": {
+      "introduction": [
+        "Vous réglez le retardateur et courez rejoindre vos amis pour la photo. Cinq secondes encore. La vase vous arrive déjà aux genoux.",
+        "S’enfoncer dans la boue fait passer le problème d’une avancée lente à la perte du sol sous vos pieds. L’image peut faire écho à un engagement qui s’alourdit dès que vous tentez de vous en dégager, ou à la crainte que l’aide n’arrive trop tard. La scène est troublante, mais elle n’annonce pas de catastrophe réelle.",
+        "Comparez avec [marcher dans la boue](/dreams/walking-in-mud) si vous parveniez encore à avancer, et [se noyer](/dreams/drowning) si le rêve portait surtout sur l’immersion dans l’eau. La page [boue](/dreams/mud) aborde la gêne, le désordre et le renouveau."
+      ],
+      "general": [
+        "La profondeur et la fin comptent. Être retenu aux chevilles diffère d’une disparition complète. Une branche, une corde ou une personne qui tend la main introduit un soutien disponible ; vous dégager seul peut souligner votre débrouillardise. Se réveiller avant de sortir laisse la scène inachevée, non votre avenir scellé.",
+        "Ce qui vous blesse le plus, c’est peut-être le sourire de l’ami à qui vous faites de grands signes. Depuis la berge, il ne voit que le haut de votre corps et croit que vous lui dites bonjour. Quel aspect de vos efforts faudrait-il montrer en gros plan pour qu’on en mesure la difficulté ?"
+      ],
+      "psychological": [
+        "Demandez-vous où dire non semble coûter de plus en plus cher : un rôle, une échéance ou une dispute qui absorbe chaque réponse. Utilisez la scène pour nommer le ressenti avec justesse avant de vérifier si une situation réelle y correspond.",
+        "Personne ne veut gâcher une sortie que la bande attendait depuis des semaines. Dans l’espoir de figurer sur la photo, vous perdez des secondes à vous débattre seul. Que se passerait-il si vous appeliez votre ami par son prénom ? Quelle réponse imaginez-vous maintenant ?"
+      ],
+      "spiritual": [
+        "L’image peut inviter à une relation plus apaisée avec la dépendance. Avoir besoin d’un coup de main n’est pas un défaut de caractère. Si le rêve se termine par un sauvetage, accordez autant d’attention au soulagement qu’à la peur qui l’a précédé.",
+        "Notez le tournant dans Dreamly : qu’est-ce qui vous faisait enfoncer davantage, et qu’est-ce qui a stoppé la chute ? Choisissez un soutien concret et mesuré, adapté à votre situation réelle plutôt qu’une décision brusque dictée par le rêve."
+      ],
+      "islamic": [
+        "Pour un lecteur musulman, un rêve pénible ne porte pas nécessairement un message de punition ou d’ennemis cachés. La prière et des proches de confiance peuvent apporter du réconfort ; les jugements sur les personnes et les engagements exigent des faits réels.",
+        "Un sourire familier peut dissimuler une vraie difficulté. À cet ami qui répond toujours par une plaisanterie, pourriez-vous demander en tête à tête comment se passent ses journées ?"
+      ],
+      "biblical": [
+        "Dans une réflexion chrétienne, le contraste entre la vase et un sol sûr peut évoquer l’espérance d’un appui dans la détresse. Cela ne doit devenir ni un reproche de foi faible ni la promesse qu’une situation changera à une date précise.",
+        "Quelle prière tiendrait dans ces cinq secondes ? Demanderiez-vous un sol ferme, une présence à portée de main ou simplement assez de voix pour appeler ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Quelqu’un vous tire de là",
+          "meaning": "La scène peut rendre plus envisageable le fait de recevoir de l’aide."
+        },
+        {
+          "title": "S’enfoncer sous le regard des autres",
+          "meaning": "La peur de ne pas être entendu ou d’être jugé peut compter plus que la boue elle-même."
+        },
+        {
+          "title": "Atteindre un bord solide",
+          "meaning": "Une limite gérable ou un premier appui peut représenter la prochaine étape utile."
+        },
+        {
+          "title": "La photo montre la profondeur de la vase",
+          "meaning": "Il faut parfois du recul pour mesurer la rudesse d’une période dont on tire aujourd’hui de bonnes histoires."
+        }
+      ],
+      "faq": [
+        {
+          "question": "S’enfoncer dans la boue est-il la même chose que les sables mouvants ?",
+          "answer": "Les deux peuvent partager la perte d’appui, mais gardez les détails exacts de votre rêve. Une boue collante n’a pas besoin d’être appelée sable mouvant."
+        },
+        {
+          "question": "Et si je ne m’en suis jamais sorti ?",
+          "answer": "Les rêves s’interrompent souvent avant la résolution. Cette fin ne prouve pas qu’un problème réel soit sans issue."
+        },
+        {
+          "question": "Pourquoi avoir honte une fois secouru ?",
+          "answer": "Devant qui teniez-vous à faire bonne figure ? Accepter le secours de celui qui compte habituellement sur vous peut demander un temps d’adaptation."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de s’enfoncer dans la boue : retrouver un appui",
+    "seoDescription": "Explorez un rêve où l’on s’enfonce dans un sol collant, où l’on appelle à l’aide ou dont on sort, en prêtant attention à la scène et aux émotions.",
+    "shortMeaning": "Manque de soutien, engagements qui piègent et espace pour demander de l'aide.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-fish": {
+    "sections": {
+      "introduction": [
+        "Le pêcheur retourne son filet sur le quai. Parmi les poissons argentés glisse une forme sombre et longue. Vous retirez la main avant même de toucher une écaille.",
+        "Y avait-il deux espèces différentes, ou un seul long poisson évoquant un serpent ? Une créature proche de l'anguille n'a pas besoin d'être lue comme deux symboles additionnés. Gardez le doute si vous n'avez pas pu l'identifier : le nom choisi au réveil ne doit pas remplacer ce que vous avez vu.",
+        "Pour deux animaux distincts, comparez [serpent](/dreams/snake) et [poisson](/dreams/fish). Si la visibilité ou le courant dominait, consultez [eau](/dreams/water). Leur relation compte plus que la somme de deux définitions."
+      ],
+      "general": [
+        "Un serpent nageant parmi des poissons diffère d'un serpent qui en capture un. Un aquarium limite la fuite autrement qu'une rivière. Un poisson attrapé ne prouve pas une perte d'argent, et un poisson qui s'échappe ne promet aucun gain.",
+        "Décrivez le nombre d'animaux, leur forme et vos gestes dans Dreamly. S'il pouvait s'agir d'une anguille, laissez cette possibilité visible. Nommer précisément une incertitude aide plus qu'un détail inventé.",
+        "Un pêcheur expérimenté reconnaît peut-être chaque espèce au mouvement de la queue. Vous a-t-on laissé le temps de regarder ou a-t-il fallu saisir la bête immédiatement, sous les yeux de tous les acheteurs ?"
+      ],
+      "psychological": [
+        "Une curiosité mêlée de prudence peut correspondre à une expérience nouvelle, mais la pêche, un repas ou un aquarium peuvent aussi expliquer la scène. Pensez aux souvenirs ordinaires avant d'identifier les animaux à des personnes.",
+        "Sous tant de regards, on hésite à dire qu’on ne sait pas. Quand vous avez retiré la main, redoutiez-vous davantage les rires des autres ou la morsure de la bête mouillée ? Dans quel groupe essayez-vous en ce moment de suivre le rythme de gens bien plus expérimentés ?"
+      ],
+      "spiritual": [
+        "Vous pouvez réfléchir au moment d'approcher et au moment de garder vos distances. Une lecture utile clarifie vos valeurs plutôt que d'annoncer une récompense ou de chercher une tromperie sans preuve.",
+        "Sur le quai, on peut apprendre auprès de ceux qui vivent de la mer. Quelle question poseriez-vous au pêcheur loin du vacarme des ventes du matin si vous pouviez partager son café ?"
+      ],
+      "islamic": [
+        "L'expression arabe ثعبان السمك désigne souvent l'anguille plutôt qu'un serpent à côté de poissons. Cette nuance linguistique compte avant toute interprétation. Ni poisson ni serpent n'apportent de certitude sur la subsistance ou d'éventuels ennemis.",
+        "Une façon de respecter les autres consiste à ne pas décrire la pêche avec plus de certitude qu’on en a. Qui a lancé le filet et pourrait vous renseigner ?"
+      ],
+      "biblical": [
+        "Poissons et serpents apparaissent dans des contextes bibliques variés ; leur réunion ne forme pas un code figé entre richesse et danger. Une réflexion chrétienne peut porter sur le soin et le discernement sans annoncer l'avenir.",
+        "Imaginez que le pêcheur interrompe son travail pour vous montrer la différence. Qui vous a enseigné son métier avec autant de patience ? Comment accueillez-vous la question d’un apprenti quand la journée s’annonce chargée ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Un serpent nage parmi des poissons",
+          "meaning": "La proximité ne signifie pas forcément poursuite ou attaque."
+        },
+        {
+          "title": "Il attrape un poisson",
+          "meaning": "Une perte de contrôle ou une scène naturelle mémorisée peut être en jeu."
+        },
+        {
+          "title": "Les poissons s'échappent",
+          "meaning": "Le soulagement est une émotion, pas une promesse de gain matériel."
+        },
+        {
+          "title": "Un seul animal proche de l'anguille",
+          "meaning": "Le rêve porte peut-être sur un poisson allongé plutôt que sur deux créatures."
+        },
+        {
+          "title": "Une eau trouble cache les animaux",
+          "meaning": "L'incertitude peut être centrale ; évitez d'inventer une fin invisible."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Une anguille compte-t-elle comme serpent et poisson ?",
+          "answer": "Pas forcément. Un seul poisson au corps allongé n'appelle pas une lecture à deux animaux."
+        },
+        {
+          "question": "Les poissons prédisent-ils de l'argent ?",
+          "answer": "Non. Le rêve ne peut prévoir ni revenus, ni gains, ni pertes."
+        },
+        {
+          "question": "Le serpent annonce-t-il une trahison ?",
+          "answer": "Il ne révèle pas les intentions d'autrui. Observez la scène et vos associations sans accuser personne."
+        },
+        {
+          "question": "Une eau claire rend-elle le rêve positif ?",
+          "answer": "La visibilité peut influencer le confort ou les repères, sans décider d'un résultat futur."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de serpent et poisson : deux animaux ou anguille ?",
+    "seoDescription": "Avez-vous vu un serpent près de poissons ou un long poisson proche de l'anguille ? Explorez distinction, eau, poursuite et rôle sans prédire d'argent.",
+    "shortMeaning": "Distinguez d'abord un serpent près de poissons d'un seul animal proche de l'anguille. Leur comportement évoque curiosité ou vulnérabilité, sans prédire gain ni trahison.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-tree": {
+    "sections": {
+      "introduction": [
+        "Dans le [jardin](/dreams/garden) de votre grand-père, vous tendez la main vers la cerise la plus mûre. Un serpent s’enroule autour de la branche qui supporte votre poids.",
+        "Que faisait le serpent : grimper loin de vous, descendre ou rester posé sur une branche ? Observer avec curiosité diffère de voir son passage bloqué. L'arbre ne représente pas forcément votre famille, et l'animal ne désigne aucun ennemi en son sein.",
+        "Comparez vos associations avec [arbre](/dreams/tree) et [serpent](/dreams/snake). Un jardin familier ou un arbre d'enfance peut avoir un sens personnel sans transformer automatiquement la scène en récit religieux."
+      ],
+      "general": [
+        "Précisez la hauteur, la distance et l'espace disponible. Descendre rapproche le serpent sans constituer une attaque. S'enrouler peut être une posture de repos ; ne supposez pas qu'il abîme l'arbre si aucun dégât n'apparaît.",
+        "Esquissez votre position et la direction du serpent dans Dreamly. Notez comment votre ressenti évolue avec son mouvement : cette progression éclaire souvent plus que la couleur de l'animal.",
+        "Qu’avez-vous fait du panier suspendu à votre bras ? Si vous avez tendu la récolte à quelqu’un avant même de chercher où poser le pied, peut-être avez-vous protégé le fruit de votre travail au moment où vous aviez vous-même besoin de soutien."
+      ],
+      "psychological": [
+        "Un animal en hauteur peut attirer l'attention sur quelque chose de difficile à atteindre ou à surveiller. Il peut aussi rappeler une simple image de nature. Une scène marquante ne prouve ni conflit caché ni trait de caractère chez autrui.",
+        "Vous saviez grimper ici les yeux fermés. Découvrir que cet endroit familier exige une vigilance nouvelle peut marquer davantage que le serpent. Vous est-il arrivé de revenir dans une ancienne demeure et de mesurer le temps écoulé en ouvrant un tiroir qui contenait désormais les affaires d’un autre ?"
+      ],
+      "spiritual": [
+        "Stabilité et mouvement peuvent offrir un contraste utile s'il correspond à vos associations. Demandez-vous ce qui reste ancré et ce qui bouge, sans faire du rêve un verdict sur la sécurité de votre vie.",
+        "Le fruit mûr donne envie de le cueillir tout de suite. Qu’arriverait-il en lui laissant un jour de plus ? Un délai donne parfois le temps de découvrir un accès plus simple."
+      ],
+      "islamic": [
+        "Le Coran 20:120 évoque la suggestion de Satan au sujet de l'arbre, non un serpent comme clé d'interprétation. Gardez ce récit distinct d'autres traditions. Le rêve n'établit ni envie ni menace sur la subsistance familiale.",
+        "Vous souvenez-vous de celui qui arrosait le cerisier dans votre enfance ? Lui témoigner votre reconnaissance dans vos prières vous ferait peut-être du bien si cet arbre évoque des moments heureux."
+      ],
+      "biblical": [
+        "La Genèse 3 peut être une association culturelle pour un lecteur chrétien, mais un serpent et un arbre rêvés n'en répètent pas automatiquement le message. Réfléchissez aux choix sans transformer la scène en accusation.",
+        "Si les déjeuners de famille avaient lieu à l’ombre du feuillage, à qui manquent-ils aujourd’hui ? Qui inviteriez-vous à parcourir le verger pour entendre le récit de ce que cultivait son propre grand-père ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Grimper le long du tronc",
+          "meaning": "Observez s'il s'éloignait de vous ou attirait votre regard vers le haut."
+        },
+        {
+          "title": "Descendre d'une branche",
+          "meaning": "Une proximité croissante ne signifie pas nécessairement agression."
+        },
+        {
+          "title": "S'enrouler autour du tronc",
+          "meaning": "Distinguez le repos et le mouvement d'un dommage réel infligé à l'arbre."
+        },
+        {
+          "title": "Rester posé très haut",
+          "meaning": "La distance et la difficulté à le voir peuvent dominer."
+        },
+        {
+          "title": "Tomber à proximité",
+          "meaning": "La surprise et votre réaction comptent souvent le plus."
+        }
+      ],
+      "faq": [
+        {
+          "question": "L'arbre représente-t-il ma famille ?",
+          "answer": "Cela peut être une association personnelle, mais ce n'est pas une règle et cela n'annonce aucun danger pour vos proches."
+        },
+        {
+          "question": "Un serpent qui descend est-il mauvais signe ?",
+          "answer": "Non. Revoyez s'il approchait, attaquait ou se déplaçait simplement, et ce que vous avez ressenti."
+        },
+        {
+          "question": "Est-ce l'histoire d'Adam ?",
+          "answer": "Cela dépend de vos associations. Les récits bibliques et coraniques diffèrent et ne sont pas des clés automatiques."
+        },
+        {
+          "question": "La couleur permet-elle d'identifier quelqu'un ?",
+          "answer": "Non. La couleur aide à décrire la scène mais ne révèle ni identité, ni intention, ni avenir."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de serpent dans un arbre : grimper ou descendre",
+    "seoDescription": "Un serpent grimpe un tronc, repose sur une branche ou descend vers vous. Explorez mouvement et distance sans supposer de menace pour votre famille.",
+    "shortMeaning": "Un serpent qui grimpe, descend ou repose dans un arbre crée des scènes différentes. Partez du mouvement et de la distance ; l'image ne révèle aucune menace familiale.",
+    "updatedAt": "2026-12-18"
+  },
+  "snake-and-rat": {
+    "sections": {
+      "introduction": [
+        "Le sac de riz bruisse dans le placard. Vous le poussez pour déloger le rat qui a réveillé toute la [maison](/dreams/house). Un serpent arrive avant vous.",
+        "Voir un serpent poursuivre un rongeur peut éveiller de la pitié pour le plus petit animal, de la curiosité ou un malaise face à la prédation. Commencez par cette réaction. Aucune des deux créatures ne doit représenter une personne précise, et leur taille ne fonde aucune hiérarchie morale.",
+        "Gardez l'animal dont vous vous souvenez : un rat n'a pas à devenir une souris pour coller à une lecture. Comparez [serpent](/dreams/snake) et [rat](/dreams/rat), puis revenez à leur interaction."
+      ],
+      "general": [
+        "La poursuite laisse une issue possible ; avaler la proie donne à la scène un air définitif. Tenter de sauver le rongeur vous place dans un autre rôle que celui de spectateur. Un décor intérieur ne désigne pas les animaux comme des membres de votre famille.",
+        "Notez qui poursuivait qui, si vous êtes intervenu et la fin de la scène dans Dreamly. Pensez aux images animalières récentes avant de relier le rêve à une relation.",
+        "Vous auriez tout donné pour retrouver le sommeil. À présent que le rat se trouve acculé, l’issue de cette chasse vous convient-elle encore ? Le choix des moyens compte parfois autant que le résultat."
+      ],
+      "psychological": [
+        "Un déséquilibre de force peut faire écho à une situation difficile à influencer. Un documentaire ou une rencontre réelle avec un animal peut aussi expliquer l'image. Servez-vous d'une comparaison pour nommer une émotion, pas pour prêter des intentions à autrui.",
+        "On peut avoir pitié de la bête qui nous empêchait de dormir. Un sentiment analogue survient quand on se plaint d’une personne après mille contrariétés et qu’on découvre la sanction disproportionnée qui l’attend. Quel résultat espériez-vous le jour où vous avez enfin parlé ?"
+      ],
+      "spiritual": [
+        "La compassion et les limites de l'intervention offrent des pistes utiles : que vouliez-vous protéger, et que pouviez-vous réellement faire ? Inutile de chercher une menace cachée.",
+        "Souhaiter une nuit paisible et vouloir du mal à celui qui a interrompu votre repos sont deux désirs très différents. Essayez de nommer votre souhait initial avant de juger le dénouement. Que vouliez-vous pouvoir faire dès le lendemain ?"
+      ],
+      "islamic": [
+        "Nous n'attribuons pas cette combinaison précise à Ibn Sirin sans référence vérifiable. Un rêve ne prouve ni hostilité, ni envie, ni tromperie parmi des proches. Une réflexion musulmane laisse place à la prière sans prétendre à un savoir caché.",
+        "Si la famille discutait dans la cuisine, avez-vous pu écouter celui qui voulait sauver le rat tout en tenant compte de la fatigue de celui qui veillait sur les provisions ?"
+      ],
+      "biblical": [
+        "L'imagerie biblique du serpent ne fixe pas le sens d'un serpent chassant un rongeur. Une réflexion chrétienne peut porter sur la vulnérabilité et la retenue dans le jugement, plutôt que sur la recherche d'un coupable.",
+        "Laquelle des deux bêtes avait le plus besoin de miséricorde à vos yeux ? Comment traitez-vous celui qui a épuisé votre patience lorsque vous avez enfin le pouvoir de lui rendre la pareille ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Le serpent poursuit le rongeur",
+          "meaning": "L'attente et la possibilité de fuir peuvent dominer la scène."
+        },
+        {
+          "title": "Le serpent l'avale",
+          "meaning": "Un sentiment d'irréversible ou d'impuissance peut ressortir, ou un souvenir animalier."
+        },
+        {
+          "title": "Le rongeur s'échappe",
+          "meaning": "Le soulagement ne garantit pas qu'un problème éveillé disparaîtra."
+        },
+        {
+          "title": "Vous tentez de le sauver",
+          "meaning": "Un rôle protecteur ou médiateur peut compter plus que les symboles animaux."
+        },
+        {
+          "title": "Les deux animaux sont chez vous",
+          "meaning": "Un lieu familier ne prouve aucune hostilité au sein de la famille."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Le serpent représente-t-il un proche ?",
+          "answer": "Le rêve ne peut identifier ni une personne ni ses intentions. De telles questions exigent des preuves concrètes."
+        },
+        {
+          "question": "Que signifie le fait qu'il avale le rat ?",
+          "answer": "Explorez l'impuissance, le caractère définitif ou une scène naturelle mémorisée. Votre ressenti compte plus qu'un présage figé."
+        },
+        {
+          "question": "Est-ce une interprétation d'Ibn Sirin ?",
+          "answer": "Nous ne présentons aucune attribution précise sans source vérifiée pour cette scène."
+        },
+        {
+          "question": "Rat et souris sont-ils interchangeables ?",
+          "answer": "Vos associations peuvent différer. Conservez l'animal exact dont vous vous souvenez plutôt que d'appliquer un code universel."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de serpent et rat : poursuite et vulnérabilité",
+    "seoDescription": "Un serpent poursuit ou avale un rat ou une souris. Explorez la poursuite, la fuite et l'envie d'intervenir sans chercher d'ennemis dans votre entourage.",
+    "shortMeaning": "Un serpent poursuivant un rat ou une souris peut évoquer la vulnérabilité ou l'élan d'intervenir. Le rêve ne révèle ni ennemis, ni ruse, ni intentions familiales.",
+    "updatedAt": "2026-12-18"
+  },
+  "swimming-with-whales": {
+    "sections": {
+      "introduction": [
+        "La guide coupe le moteur du [bateau](/dreams/boat). Vous entrez dans l’eau. Un souffle à gauche, un dos qui perce la surface, puis l’ombre d’une baleine occupe tout l’espace sous vos pieds.",
+        "Une baleine calme à vos côtés peut sembler rassurante ; une immense silhouette sous vos pieds peut inquiéter. La taille seule ne décide pas du sens. Avez-vous choisi de vous approcher, respiriez-vous aisément et saviez-vous comment rentrer ?",
+        "L'article sur la [baleine](/dreams/whale) explore l'animal, tandis que [océan](/dreams/ocean) éclaire le décor. Ici vous êtes dans l'eau, ce qui diffère d'une observation sécurisée depuis un bateau."
+      ],
+      "general": [
+        "Précisez la distance : juste à côté, au loin ou directement au-dessus. Séparez la peur des vagues de la peur de l'animal. Si la baleine s'éloigne, distinguez tristesse et soulagement avant de parler d'abandon.",
+        "Dans Dreamly, notez la distance, l'état de la mer, vos compagnons et la sortie possible. Consignez séparément l'émotion du début et celle de la fin : leur évolution est souvent le détail le plus éclairant.",
+        "Pouviez-vous regagner l’échelle à volonté ? Rester près de l’animal par choix procure une impression bien différente de celle qu’on éprouve en découvrant que l’embarcation s’est éloignée et que personne n’entend plus nos appels."
+      ],
+      "psychological": [
+        "La rencontre peut ressembler au fait d'approcher quelque chose que vous admirez tout en le trouvant intimidant. Une envie de voyage, des souvenirs de nage ou un documentaire sont aussi des sources plausibles. Un seul rêve ne définit aucun état psychologique.",
+        "Difficile de mesurer ce qui passe sous vous. Vous cherchez la queue et perdez la tête de vue. Connaissez-vous une tâche dont vous aimez accomplir votre petite part, mais qui vous donne le vertige dès que vous imaginez tous ceux qui dépendent de votre ponctualité ?"
+      ],
+      "spiritual": [
+        "L'émerveillement peut inviter à l'humilité ou à la gratitude. La peur mérite aussi d'être entendue sans la forcer à devenir positive. Demandez-vous quelle distance et quel soutien rendraient la rencontre confortable.",
+        "Après la plongée de la baleine, vous entendez votre propre souffle. A-t-il changé de rythme ? On peut savourer le souvenir d’une rencontre sans suivre l’autre jusque dans ses profondeurs."
+      ],
+      "islamic": [
+        "Le récit de Yunus possède son propre contexte religieux et ne fixe pas de règle pour nager près des baleines. Une réflexion musulmane peut porter sur la confiance sans promettre subsistance, soulagement ou mission particulière.",
+        "En repensant au retour à la surface, une seule inspiration peut éveiller votre gratitude. Avez-vous remercié la personne qui vous attendait près de l’échelle et vous a tendu la main ?"
+      ],
+      "biblical": [
+        "Le livre de Jonas évoque un grand poisson et n'interprète pas chaque cétacé rêvé. Une réflexion chrétienne peut explorer la crainte et la confiance sans faire de la scène un mandat divin.",
+        "Songez à la distance entre la personne restée à bord et le nageur. Si vous attendiez sur le pont, comment laisseriez-vous à votre compagnon le temps de découvrir la mer sans perdre de vue ses besoins ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Nager près d'une baleine calme",
+          "meaning": "Présence et émerveillement peuvent coexister ; gardez vos propres mots pour l'émotion."
+        },
+        {
+          "title": "Une baleine passe en dessous",
+          "meaning": "La profondeur et ce qui échappe au regard peuvent concentrer l'incertitude."
+        },
+        {
+          "title": "Elle s'approche trop près",
+          "meaning": "Vous pouvez ressentir un besoin d'espace même sans aucune attaque."
+        },
+        {
+          "title": "Nager dans des vagues agitées",
+          "meaning": "La mer peut constituer la vraie difficulté plutôt que la baleine."
+        },
+        {
+          "title": "La baleine s'éloigne",
+          "meaning": "Soulagement et regret orientent différemment la lecture du même départ."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Est-ce un bon présage ?",
+          "answer": "Il n'existe aucun présage universel. Une expérience apaisante ne promet pas un événement favorable."
+        },
+        {
+          "question": "Pourquoi avais-je peur sans attaque ?",
+          "answer": "L'échelle, la profondeur et la proximité peuvent impressionner sans aucune hostilité cachée."
+        },
+        {
+          "question": "La présence d'autres personnes compte-t-elle ?",
+          "answer": "Oui. Le soutien, la curiosité partagée ou le fait d'être laissé seul transforment l'expérience."
+        },
+        {
+          "question": "Est-ce lié à Jonas ou Yunus ?",
+          "answer": "Cela peut être une association personnelle, mais le récit religieux n'est pas une clé automatique du rêve."
+        }
+      ]
+    },
+    "seoTitle": "Rêver de nager avec des baleines : émerveillement et peur",
+    "seoDescription": "Nager près d'une baleine diffère d'en voir une sous soi. Explorez distance, mer calme ou agitée, présence et capacité à regagner la rive.",
+    "shortMeaning": "Nager avec des baleines peut éveiller émerveillement, présence ou peur face à l'immense. Distance, état de la mer et liberté de mouvement façonnent le ressenti.",
     "updatedAt": "2026-12-18"
   }
 };
