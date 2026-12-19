@@ -8,6 +8,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Perderte entre los árboles puede expresar el cansancio de tomar decisiones sin saber si cada paso te acerca a donde quieres llegar.",
     "sections": {
       "introduction": [
+        "Soñar con perderse en un bosque suele indicar una situación donde te sientes atrapado en una decisión difícil sin ver claramente el camino a seguir. La sensación de estar rodeado por la oscuridad y la vegetación densa refleja una falta de orientación cuando te enfrentas a cambios imprevistos que te hacen dudar de tus propios juicios.",
+        "Si te sientes abrumado por la incertidumbre, el sueño podría significar que necesitas más tiempo para procesar la información antes de actuar. Si, en cambio, sientes pánico o miedo, quizás tu mente está buscando respuestas donde no hay ninguna, lo que genera ansiedad por no poder controlar el desarrollo de la situación.",
         "Reconoces la botella azul que alguien dejó sobre un tronco. Hace media hora pasaste por aquí y hasta pensaste en recogerla al volver. Ahora llevas barro en las rodillas y apenas queda agua en tu mochila. Das media vuelta con mucho cuidado, contando las bifurcaciones para reconstruir tu recorrido. Cuando levantas la vista descubres la botella otra vez. Lo extraño es que esta vez tiene dentro una margarita recién cortada. Alguien ha pasado muy cerca de ti mientras buscabas la salida."
       ],
       "general": [
@@ -69,6 +71,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver cómo arde un bosque puede reunir el temor a perder algo construido durante años y la necesidad inmediata de decidir qué proteger.",
     "sections": {
       "introduction": [
+        "Soñar con un bosque en llamas suele marcar un cambio destructivo rápido o una transformación avasalladora que quema los recursos. La imagen de la vegetación consumida refleja una ansiedad por perder lo que construimos lentamente, como si la presión externa fueran a derribar todo de golpe.",
+        "Si sientes miedo, puede indicar que te sientes desbordado por una crisis que no controlas. Si, por el contrario, ves la llama como una purificación, tal vez vives esa necesidad de quemar lo viejo para nacer de nuevo.",
         "Estás descolgando ropa del tendedero cuando una camiseta blanca se llena de puntos grises. Sacudes la tela y vuelven a caer. Al otro lado de la carretera se encienden de golpe las copas de varios pinos. Desde aquí el incendio parece silencioso hasta que cierras la puerta y empiezan a vibrar los cristales. Alguien te pide que busques los documentos de la casa. Tú abres el cajón de los cubiertos, convencido de que allí guardaste una lista de los vecinos que viven solos."
       ],
       "general": [
@@ -130,6 +134,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El verde de un bosque puede expresar una recuperación que apenas empiezas a notar o la sorpresa de encontrar posibilidades donde antes veías sequedad.",
     "sections": {
       "introduction": [
+        "Soñar con un bosque verde suele hablar de esa energía renovadora que surge cuando dejamos que las cosas fluyan según su propio ritmo. Imaginar un entorno lleno de vida invita a confiar en la capacidad de las cosas para sanar o transformarse, incluso cuando no vemos resultados inmediatos. Este paisaje actúa como un recordatorio de que el tiempo necesario para crecer es esencial y que la paciencia a menudo es la clave para que las semillas prosperen.",
+        "La interpretación cambia según cómo te sientas en ese lugar: si el bosque te da paz, probablemente estés en un proceso de sanación interna o recuperando tu propia fe en el futuro. Si, en cambio, el lugar te parece lejano o incomprensible, podría indicar que luchas contra el miedo a perder el control mientras intentas forzar un cambio. La clave no es la velocidad, sino la confianza en que la naturaleza de tu crecimiento encontrará su camino.",
         "Al bajar del autobús tienes que apartar una rama para leer el nombre de la parada. Has venido a buscar una fuente que recuerdas entre dos colinas de tierra seca. Apenas reconoces el sitio. El musgo cubre hasta las letras grabadas en la piedra y las hojas brillan como si alguien acabara de limpiarlas una por una. Te quitas los zapatos para sentir la hierba fresca. El agua de la fuente sigue teniendo aquel sabor metálico que tanto te gustaba de pequeño."
       ],
       "general": [
@@ -191,6 +197,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Soñar con varios animales del bosque puede mostrar cómo regulas tu presencia en un grupo donde cada integrante necesita una distancia diferente.",
     "sections": {
       "introduction": [
+        "Soñar con animales del bosque suele indicar que fuerzas ocultas o instintos primitivos de tu personalidad están emergiendo en un entorno donde no hay control. Esa sensación de ser vigilado o observado por seres salvajes sin reglas suele reflejar la presencia de emociones reprimidas o impulsos que piden ser escuchados.",
+        "Si sientes miedo, es probable que esos aspectos de ti mismo te resulten ajenos o peligrosos en tu vida actual. Por el contrario, si notas emoción o curiosidad, quizás estés integrando nuevas partes de tu ser que antes ignorabas. La clave no es lo real, sino cómo te sientes frente a esos seres al entrar a tu propio interior.",
         "Estás sentado sobre una piedra tratando de quitarte una espina del calcetín. Primero asoma una nariz húmeda entre los helechos. Después ves dos orejas largas y, detrás del tronco caído, los ojos amarillos de un animal que no consigues identificar. Ninguno parece tener prisa. Cuando estiras la mano para sacar el teléfono del bolsillo, todos retroceden al mismo tiempo. Dejas el aparato en la mochila y esperas. Al cabo de un rato vuelve a oírse el ruido de unas mandíbulas que trituran hojas."
       ],
       "general": [
@@ -252,6 +260,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Correr entre árboles puede revelar qué haces con la energía que acumulas durante el día y cómo eliges una dirección cuando apenas hay tiempo para pensar.",
     "sections": {
       "introduction": [
+        "Correr por el bosque suele significar una urgencia interna donde tu mente busca huir de una amenaza que no ves clara. Esa sensación de acelerar sin rumbo definido refleja el miedo a que algo te persiga aunque no sepas exactamente qué es. El bosque representa un entorno confuso donde los caminos se pierden, y tu propia energía se gasta en intentos de escapar que a veces no llevan a ningún lado.",
+        "Si sientes una presión incontrolable, ese sueño puede ser la voz de tu necesidad de huir de una situación emocional abrumadora. En cambio, si te sentías a salvo al final de la huida, quizás tu subconsciente te está recordando que la evitación es una forma de protegerte cuando no tienes herramientas para enfrentar el problema directamente. Ambas versiones hablan de cómo gestionas el miedo en medio del caos.",
         "Llevas un buen rato corriendo cuando descubres que sabes de memoria dónde colocar cada pie. Antes de ver la primera piedra ya estás preparando el salto. Las ramas te rozan las mangas y una cinta naranja atada a un pino indica que debes girar a la izquierda. Escuchas pasos detrás de ti. Aceleras hasta que el camino termina en una explanada con mesas de madera. Te sorprende comprobar que podrías seguir corriendo y que una parte de ti quiere volver a entrar."
       ],
       "general": [
@@ -313,6 +323,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un bosque encantado puede ofrecerte un espacio para ensayar decisiones imaginativas cuando las soluciones habituales han dejado de despertar tu interés.",
     "sections": {
       "introduction": [
+        "Soñar con un bosque encantado suele señalar un momento de gran inspiración donde tu imaginación desborda los límites habituales. En este entorno, tus pensamientos fluyen libremente entre posibilidades sorprendentes, como si una oportunidad oculta estuviera esperando ser descubierta. La atmósfera mágica sugiere que estás en un estado de apertura total, donde el miedo a lo desconocido se disuelve ante la belleza de lo que puedes crear.",
+        "Este sueño puede indicar que hay un potencial enorme esperando ser liberado si dejas de restrictarte por normas externas. Si lo sueñas con alegría, probablemente sientes que tu mundo interior se expande y se llena de esperanza renovada. Si en cambio te da miedo o te asusta la naturaleza, quizás te sientes atrapado por situaciones que limitan tu creatividad real frente a la realidad cotidiana.",
         "Hay un pequeño cartel clavado en un tronco que te pide cantar para poder entrar. Miras alrededor por si alguien está preparando una broma. Al tararear la primera canción que recuerdas, dos ramas se apartan y aparece un sendero cubierto de botones de colores. Cada botón lleva grabado el nombre de una persona que conoces. Recoges el de tu hermana y oyes su risa de cuando tenía seis años. Entonces el sendero se divide en tantos caminos como botones quedan en el suelo."
       ],
       "general": [
@@ -374,6 +386,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los peces pueden representar intereses o sentimientos que empiezas a distinguir cuando reduces el ruido y esperas un poco antes de intervenir.",
     "sections": {
       "introduction": [
+        "Soñar con peces suele evocar la necesidad de confiar más en tu intuición y la fuerza de los recursos emocionales que a veces están bajo la superficie. Imaginar un agua profunda llena de vida puede significar que tienes abundancia de ideas o sentimientos latentes esperando ser expresados, tal como la fertilidad de un lago que da cría a todo lo que lo rodea.",
+        "Si sientes paz al verlos nadar, quizás el sueño confirma que tu interior está rico y que no necesitas hablar de todo. Pero si esos peces te asustan o se hunden en la oscuridad, puede indicar miedo a dejar fluir esas emociones o a usar tus propios recursos para navegar situaciones complejas.",
         "Te inclinas sobre el borde del muelle para lavar una taza. Al meterla en el agua aparece una línea plateada que se dobla alrededor de tus dedos. Después llega otra y en unos segundos tienes delante decenas de peces diminutos. Levantas la taza para mostrárselos a la persona que está sentada detrás de ti y todos desaparecen. Solo queda uno que parece interesado en el dibujo azul de la porcelana. Giras el asa con cuidado y el pez vuelve a seguirla."
       ],
       "general": [
@@ -435,6 +449,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un pez enorme puede dar escala visible a una oportunidad o responsabilidad que parecía manejable hasta que empezaste a conocer sus verdaderas dimensiones.",
     "sections": {
       "introduction": [
+        "Soñar con un pez grande suele hablar de una oportunidad inesperada o una ambición que crece más allá de lo habitual. Imagina cómo ese animal inunda con una fuerza casi sobrenatural, simbolizando un recurso emocional que se siente inusualmente grande dentro de ti mismo. Esa imagen invita a reconocer que tienes la capacidad de navegar situaciones complejas con una profundidad de recursos que quizás no habías descripto así antes.",
+        "Esto puede significar que tu instinto te indica que hay más vida en la situación que la superficie sugiere. Si sientes que ese crecimiento te abruma, el sueño podría reflejar la dificultad de gestionar esa nueva energía sin perder el equilibrio. Por el contrario, si lo percibes como una fuerza vital que te empuja hacia adelante, la visión confirma que estás a punto de aprovechar esa oportunidad mayor con la confianza que merece.",
         "Al principio crees que el fondo del lago está subiendo. Una plataforma gris se acerca a la superficie y por un instante puedes contar las pequeñas cicatrices que atraviesan su lomo. Entonces aparece un ojo tan grande como el plato donde acabas de desayunar. El pez gira despacio bajo tus pies. Tu compañero deja de remar y te entrega una cámara que pesa muchísimo. Apenas consigues encenderla cuando toda aquella masa vuelve a hundirse y levanta una ola que moja los dos asientos."
       ],
       "general": [
@@ -496,6 +512,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los peces muertos pueden expresar la impresión de haber descubierto demasiado tarde que algo querido dejó de encontrar condiciones para seguir creciendo.",
     "sections": {
       "introduction": [
+        "Soñar con un pez muerto suele señalar una oportunidad perdida o algo que dejó de crecer en tu vida. Imagina esa imagen como un recurso vital que se ha ahogado en la tierra firme, reflejando ese entumecimiento emocional que sientes cuando algo importante se estanca.",
+        "Si vives con esa sensación de arrepentimiento por no haber actuado a tiempo, ese sueño puede marcarte para recuperar ese valor. En cambio, si piensas que ese elemento no merecía existir o ya no sirve para ti, el sueño te invita a liberar ese peso y permitir que la energía fluya hacia cosas nuevas.",
         "Has salido temprano con una bolsa para recoger conchas. A pocos pasos de la escalera encuentras un pez tendido sobre la arena húmeda. Lo empujas con la punta de la sandalia y descubres otros cinco detrás de una franja de algas. Del paseo marítimo llega el olor del café recién hecho. Una pareja empieza a desplegar sus toallas con absoluta normalidad. Quieres avisarles de lo que acabas de encontrar y al abrir la boca descubres que has olvidado cómo se llama ese lugar."
       ],
       "general": [
@@ -557,6 +575,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Pescar en sueños puede expresar la relación que tienes con la espera y las decisiones que aparecen cuando por fin obtienes una respuesta.",
     "sections": {
       "introduction": [
+        "Soñar con la captura de un pez suele indicar un esfuerzo que finalmente da frutos o el encuentro con una oportunidad que antes permanecía oculta. Imaginar que atrapas algo vivo refleja cómo, tras una búsqueda persistente, tus acciones pueden materializarse en algo tangible y valioso. La escena de tener el pez en tus manos sugiere que has logrado controlar una situación que parecía escurridiza, transformando la incertidumbre en una posesión concreta.",
+        "Si la imagen te inspira alivio, es señal de que tus decisiones previas están cobrando la recompensa que merecías. Si el pez se escapa o la red se rompe, podría marcar un conflicto con la confianza en tu propio juicio o la creencia de que el éxito es inminente cuando no lo es, dejando sensación de frustración en medio del proceso.",
         "Has guardado el almuerzo y enrollado la manta cuando la caña empieza a doblarse. Corres a sujetarla con las manos todavía pegajosas de haber pelado una naranja. Del otro lado de la corriente alguien levanta ambos brazos para indicarte que tires despacio. Sigues sus instrucciones y pronto aparece un destello entre las piedras. El pez cabe perfectamente en la palma de tu mano. Después de tantas horas esperando habías imaginado algo mucho mayor, pero al mirarlo de cerca descubres que lleva un anillo dorado alrededor de la cola."
       ],
       "general": [
@@ -618,6 +638,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver peces que nadan puede mostrar cómo percibes los movimientos de un grupo y cuánto margen sientes para apartarte de su dirección.",
     "sections": {
       "introduction": [
+        "Soñar con peces nadando suele indicar una mente libre y en movimiento, donde la intuición guía el paso sin barreras. Esa imagen de agua fluida refleja un estado de ánimo relajado y una capacidad natural para adaptarse a cambios sin sentirse atrapada por reglas estrictas. El hecho de que nadéis sugiere que disfrutáis del proceso mismo del cambio, no solo el resultado final.",
+        "Depende totalmente de lo que sientas durante la visión: si el agua te rodea con calma y la visión es clara, es probable que estés disfrutando de una fase creativa o de recuperación. Pero si el movimiento se siente rápido, vertiginoso o sin control, puede significar que te sientes abrumada por la velocidad de los cambios actuales. En ambos casos, la clave está en cómo te percibes dentro de ese entorno acuático.",
         "Desde la pasarela de cristal ves cientos de peces avanzar como una sombra larga y compacta. Un niño apoya las dos manos sobre el suelo y los peces se abren en dos filas para pasar por debajo de sus dedos. Bajas la cabeza hasta quedar a su altura. Entre todos aquellos cuerpos brillantes descubres uno con una mancha roja que va en sentido contrario. Lo sigues con la mirada hasta que vuelve a encontrarse con el grupo mucho más adelante, después de rodear una piedra."
       ],
       "general": [
@@ -679,6 +701,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los peces que saltan pueden reflejar momentos breves en los que una idea, un deseo o una emoción consiguen hacerse visibles.",
     "sections": {
       "introduction": [
+        "Soñar con un pez saltando suele indicar que algo inesperado va a romper con tu rutina, trayendo una emoción o idea que de golpe te llega. Ese movimiento hacia arriba puede ser un recordatorio de que tu atención se desvía hacia lo que está pasando en lugar de lo que planeabas hacer, o simplemente una chispa de energía que no sabías tener.",
+        "Si esta sorpresa te llena de euforia, es posible que estés listo para abrazar esa nueva perspectiva y aprovecharla al máximo. En cambio, si esa misma visión te genera confusión o ansiedad, quizás sientas que tu mente está a punto de cambiar de rumbo sin que tú estés completamente lista para ello.",
         "Acabas de cortar una rodaja de sandía cuando un golpe seco te hace mirar hacia el lago. Un pez salta tan alto que durante un segundo parece suspendido delante del sol. Llamas a tu amigo para que mire y se quedan los dos esperando con la fruta a medio comer. Pasa una lancha, cambia el viento y empieza a refrescar. Justo cuando tu amigo se levanta para buscar las chaquetas, tres peces cruzan el aire al mismo tiempo y te salpican las rodillas."
       ],
       "general": [
@@ -740,6 +764,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los peces de colores pueden expresar el placer de descubrir diferencias pequeñas entre opciones que antes parecían iguales o difíciles de distinguir.",
     "sections": {
       "introduction": [
+        "Soñar con un pez de colores suele indicar una vivencia emocional intensa o un potencial creativo despertando. Este animal, lleno de vida, representa una oportunidad atractiva que destaca del resto, sugiriendo que algo nuevo está llegando a tu vida con gran energía.",
+        "Si esta aparición te llena de alegría, es que vives esa emoción como un regalo inesperado. Si, por el contrario, sientes que los colores te abruma, puede que esa misma energía te parezca demasiado intensa para manejarla ahora mismo.",
         "Esperas tu turno en una oficina de paredes grises. Encima de la mesa de recepción hay un recipiente lleno de piedras blancas y una planta artificial. De pronto una de las piedras se levanta y abre dos aletas de color naranja. Aparece otra de un azul casi eléctrico y luego una fila entera de peces amarillos que atraviesa el cristal de lado a lado. Cuando llaman tu número te cuesta levantarte de la silla. Quieres saber de qué color será la próxima piedra que despierte."
       ],
       "general": [
@@ -801,6 +827,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los peces en agua clara pueden representar la satisfacción de comprender mejor una situación y la sorpresa de descubrir que aún conserva cierta profundidad.",
     "sections": {
       "introduction": [
+        "Soñar con peces nadando libremente en agua cristalina suele indicar una situación donde todo fluye naturalmente, sin obstáculos ni mareas altas que dificultan el camino. Esta imagen evoca una sensación de transparencia en tu entorno, donde no hay secretos y las cosas son exactamente como parecen, permitiendo que la verdad resplandezca sin necesidad de esfuerzo.",
+        "Si sueñas así, probablemente sientas una gran alivio al ver que la situación se ha vuelto más sencilla y comprensible. En cambio, si la claridad te resulta incómoda, tal vez sientas que la honestidad te expone vulnerabilidades que antes podías cubrir. La clave está en cómo te sientes ante esa visibilidad total: paz o preocupación.",
         "Desde el puente distingues hasta los granos de arena que se levantan cuando un pez roza el fondo. Te parece que el agua apenas te llegaría a los tobillos. Bajas por una escalera de piedra y metes el bastón para comprobarlo. La punta sigue descendiendo hasta que la empuñadura queda a pocos centímetros de la superficie. Los peces que parecían tan pequeños desde arriba tienen ahora el tamaño de tu antebrazo. Te sientas en el último escalón y miras cómo pasan junto a tus zapatos."
       ],
       "general": [
@@ -862,6 +890,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una pecera puede hacer visible el trabajo cotidiano que mantiene en equilibrio un espacio querido y la dificultad de ausentarte cuando todo depende de ti.",
     "sections": {
       "introduction": [
+        "Soñar con una pecera a menudo simboliza cómo mantenemos nuestras emociones bajo una capa de control para protegernos del caos exterior. El agua que no se mueve sugiere que has decidido observar tu vida desde una distancia segura, evitando el contacto directo con lo que sucede dentro.",
+        "Un rasgo clave es la inmovilidad del agua, lo que puede relacionarse con la dificultad de expresar lo que realmente sientes ante un entorno que te exige ser fríola. Si sientes claustrofobia, quizás el aislamiento te satura y necesitas romper ese vidrio. Si sientes seguridad, tal vez ese control es una necesidad para sentirte protegido en un mundo impredecible.",
         "Estás a punto de cerrar la maleta cuando notas un silencio extraño en casa. A través de la pared siempre se oye el zumbido del filtro y ahora solo escuchas el reloj de la cocina. Corres a revisar el enchufe. Los peces se agrupan cerca de la superficie y sobre la tapa hay una nota de la vecina que iba a cuidarlos durante tus vacaciones. La letra está corrida por la humedad. Apenas puedes leer las últimas palabras, que parecen preguntar dónde guardas la llave."
       ],
       "general": [
@@ -923,6 +953,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La presencia de un pájaro puede interrumpir una rutina muy organizada y recordarte cuánto espacio dejas para responder a lo que surge sin aviso.",
     "sections": {
       "introduction": [
+        "Soñar con un pájaro suele indicarse como un recordatorio de que tu mente necesita volar alto para ver oportunidades que al suelo no son visibles. La imagen de un ave en pleno vuelo o cantando a menudo representa cómo una nueva perspectiva puede despejar la niebla de una situación difícil. Si tienes esa sensación de estar atrapado, el sueño puede ser la invitación a buscar ese mensaje diferente que te falta.",
+        "Si sientes que el pájaro te acerca esperanza, el sueño sugiere que algo positivo está a punto de llegar desde fuera o que tu situación mejorará pronto. Por el contrario, si el ave te asusta o se aleja, indica que aún necesitas confiar en tu propia capacidad para encontrar esa salida antes de que el miedo bloquee tu acción.",
         "Estás buscando el segundo zapato debajo del sofá cuando una sombra cruza el periódico abierto en la mesa. Un pájaro pequeño acaba de entrar por la ventana de la cocina. Da dos vueltas alrededor de la lámpara y aterriza encima de las llaves que necesitas para salir. Te acercas despacio con un solo zapato puesto. El pájaro ladea la cabeza y te mira como si llevara toda la mañana esperando que le dirigieras la palabra. Por la calle pasa el autobús que pensabas tomar."
       ],
       "general": [
@@ -984,6 +1016,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un pájaro en vuelo puede expresar tu manera de acompañar a alguien que se aleja o de imaginar una ruta distinta desde donde estás.",
     "sections": {
       "introduction": [
+        "Soñar con un pájaro volando suele indicar que tu mente busca una salida a una situación que te parece inmovilizada. Esa imagen de alas extendidas refleja un deseo profundo de romper con rutinas o bloqueos que te limitan el movimiento. Tu subconsciente está enviando una señal clara de que necesitas renovar la perspectiva para ver el futuro con más claridad y vitalidad.",
+        "Si este sueño te da alegría, probablemente busques activamente esas nuevas oportunidades que aparecen en tu camino. Por el contrario, si te causa inquietud, quizás sientas que tus propios sueños están volando demasiado lejos sin que tengas el control. La misma imagen puede ser una promesa de libertad o una advertencia de que estás demasiado lejos de lo necesario.",
         "Apoyas la frente en el cristal de la estación. Sobre los cables hay un pájaro de cola larga que levanta el vuelo en cuanto el tren empieza a moverse. Durante unos segundos avanza a la misma velocidad que el vagón donde viaja tu hermana. Ella te saluda desde la ventanilla y enseguida desaparece detrás de una curva. El pájaro sigue visible por encima de los edificios. Te quedas en el andén hasta que lo ves girar y emprender el camino de regreso."
       ],
       "general": [
@@ -1045,6 +1079,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un pájaro negro puede concentrar la atención en algo que percibes con intensidad aunque todavía te falten detalles para reconocer de qué se trata.",
     "sections": {
       "introduction": [
+        "Soñar con un pájaro negro a menudo simboliza esa sombra de lo desconocido que asoma en tu vida, como una noticia inesperada o un duelo que cambia el horizonte. Este ave representa un misterio que se desliza desde lo invisible hasta lo tangible, una fuerza que llega con tanta dificultad de prever que parece salir de otra dimensión. Su presencia sugiere que algo profundo está en transformación, aunque no siempre se vea claro el camino que tomará ese cambio.",
+        "Si ese pájaro te asusta porque no sabes qué portará, es posible que estés viviendo el miedo paralizante de un futuro impredecible. Por el contrario, si sientes una calma misteriosa al verlo, quizás tu subconsciente te está diciendo que estás aceptando el duelo o el tránsito necesario, confiando en que el misterio traerá claridad cuando menos lo esperes.",
         "Has subido a la azotea para recoger unas sábanas. En el extremo de la cuerda hay un pájaro negro que parece mucho más grande de lo que permitiría sostener aquel alambre fino. A cada paso tuyo se balancea un poco. El cielo tiene una franja naranja detrás de los edificios y apenas puedes distinguir el pico. Cuando extiendes una sábana delante de él, las plumas se llenan de reflejos verdes y violetas. Ahora reconoces al visitante habitual del patio de tu infancia."
       ],
       "general": [
@@ -1106,6 +1142,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un pájaro blanco puede traer a primer plano el deseo de un momento de calma durante una celebración o un cambio familiar importante.",
     "sections": {
       "introduction": [
+        "Soñar con un pájaro blanco suele indicar que tu mente necesita un respiro para recuperar esa claridad que a veces se pierde en la rutina. Esta ave representa una paz interior que surge cuando el caos externo deja de agitar tu espíritu. Su presencia en el sueño funciona como un consuelo, recordándote que hay un silencio seguro esperando que vuelvas a él.",
+        "Dependiendo de cómo te sientas al verla, el significado cambia. Si el pájaro te parece tranquilo y cercano, quizás tu instinto sabe que estás cerca de encontrar una solución o de sentir alivio en una situación incierta. Por el contrario, si la ave te parece distante o difícil de alcanzar, podría significar que, aunque sientas esperanza, aún falta una distancia que recorrer para que esa calma llegue a tu vida diaria.",
         "La mesa está puesta para doce personas y falta una silla. Mientras buscas dónde sentarte, un pájaro blanco aterriza sobre el respaldo vacío del único asiento que nadie se ha atrevido a ocupar. Lleva las patas manchadas de tierra roja. Camina por el mantel dejando huellas pequeñas entre los vasos y alguien empieza a reírse. Cuando levanta el vuelo queda una pluma encima de tu plato. La guardas en el bolsillo del vestido y por fin te animas a acercar la silla a la mesa."
       ],
       "general": [
@@ -1167,6 +1205,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El ataque de un pájaro puede mostrar la sorpresa de encontrar resistencia en un lugar que considerabas abierto y seguro para todos.",
     "sections": {
       "introduction": [
+        "Soñar con ser atacado por un pájaro suele señalar una tensión súbita por sentirse observado o criticado. Esa imagen de plumas que se abalanzan sin aviso refleja situaciones donde nos sentimos vulnerables ante la opinión ajena o sometidos a un mensaje que no hemos pedido. La sensación de ser golpeado desde arriba o de una distancia suele indicar una presión externa que nos hace dudar de nuestra propia voz.",
+        "Si el sueño te produce miedo puro, probablemente sientes que alguien te juzga injustamente sin darte oportunidad de defenderte. En cambio, si te sientes más irritado o ofendido, podría significar que tu propio instinto te alerta ante una crítica interna que te lastima más que una evaluación externa. La clave está en cómo te reacciona tu cuerpo ante ese contacto inesperado.",
         "Vas en bicicleta por la avenida de siempre cuando algo golpea la parte superior del casco. Miras hacia atrás pensando que un amigo acaba de darte alcance. Un pájaro gira sobre la acera y vuelve a lanzarse contra ti. Aceleras hasta el semáforo, donde el animal se detiene en seco y regresa a una rama. Al volver por la tarde decides cruzar a la acera de enfrente. Desde allí descubres dos picos diminutos que sobresalen de una maraña de ramitas encima de la señal de tráfico."
       ],
       "general": [
@@ -1228,6 +1268,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un pájaro muerto puede expresar la ausencia de una señal cotidiana de compañía y el tiempo que necesitas para acostumbrarte a su silencio.",
     "sections": {
       "introduction": [
+        "Soñar con un pájaro muerto suele señalar la pérdida de una esperanza vital o el estancamiento de un proyecto que ya no da vuelta. Imagina ese ave que ya no puede volar porque sus alas están pesadas, como quien lleva un plan estancado que nadie ha sabido cómo salvar.",
+        "Si el sueño te deja una sensación de vacío, quizás estás viviendo un duelo por una oportunidad que se cerró y es difícil aceptar que esa libertad se ha perdido para siempre. Pero si lo sueñas con una mezcla de tristeza y calma, puede que estés procesando el fin de una etapa, permitiendo que algo nuevo nazca de la tierra vacía donde antes creía vivir.",
         "Abres la persiana con cuidado porque a esa hora suele haber un pájaro sobre el alféizar. Hoy está en el suelo del balcón, inmóvil junto a una maceta de albahaca. Al principio crees que ha perdido una pluma y tardas un momento en comprender lo que ves. En la cocina empieza a hervir el agua. Apagas el fuego y regresas con una caja pequeña de zapatos. Te sorprende que todo el barrio siga despertando a la hora de siempre y con sus ruidos habituales."
       ],
       "general": [
@@ -1289,6 +1331,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un nido puede representar el esfuerzo de preparar un lugar seguro para algo que todavía necesita tiempo y tranquilidad antes de salir al mundo.",
     "sections": {
       "introduction": [
+        "Soñar con un nido de pájaro suele vincularse a la necesidad de proteger algo nuevo o a la gestión cuidadosa de un proyecto personal. Imagina que construyes un hogar para algo frágil; esa imagen evoca tanto el amor por lo que creas como la tensión de mantenerlo seguro mientras crece.",
+        "Si sientes que te agotas defendiendo esa idea, el nido puede simbolizar el miedo a perder el control ante el caos del mundo. Si al contrario, te da una sensación de calma, quizás el sueño celebra que tus esfuerzos por cuidar una familia o un proyecto están siendo reconocidos como necesarios y valiosos.",
         "Al sacar una toalla del armario encuentras un montón de hilos enredados entre dos sábanas. Vas a quitarlos cuando notas que forman una copa perfectamente redonda. Dentro hay tres huevos moteados y un trocito de cinta verde que reconoces enseguida. La cortaste ayer de un paquete que llegó por correo. Dejas la puerta entreabierta y durante el resto de la mañana todos en casa caminan de puntillas delante del armario. Por la tarde alguien pregunta dónde van a guardar ahora las toallas limpias."
       ],
       "general": [
@@ -1350,6 +1394,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El canto de un pájaro puede recuperar una emoción que habías olvidado y ofrecer una manera de expresarla antes de encontrar palabras.",
     "sections": {
       "introduction": [
+        "Soñar con un pájaro cantando suele señalar momentos de alivio y un mensaje de esperanza que llegaba de lo más inesperado. Esa imagen viva representa un aliento nuevo que busca romper la tensión acumulada en tu vida diaria. El ave que extiende la voz simboliza cómo tus emociones positivas pueden fluir hacia los demás, transformando situaciones difíciles en oportunidades de conexión y claridad.",
+        "Si la canción te llena de luz, probablemente necesitas celebrar esos pequeños logros que te dan energía y confianza. Si la melodía te parece distante o extraña, quizás sientas que ese mensaje interior no ha sido escuchado por tu entorno inmediato. Ambas reacciones dependen de cómo tu corazón recibe esa vibración, ya sea como un recordatorio de tu propia fuerza o como una invitación a aceptar ayuda.",
         "Estás barriendo el patio cuando oyes las primeras cuatro notas de una canción que tu madre cantaba mientras planchaba. Dejas quieta la escoba para escuchar la estrofa siguiente. En la antena de la casa vecina hay un pájaro diminuto que repite las mismas notas y espera. Sin pensarlo, completas la frase con un silbido. El pájaro responde desde otra antena y durante unos minutos se reparten la canción como si hubieran ensayado toda la semana para cantar juntos aquella mañana de domingo."
       ],
       "general": [
@@ -1411,6 +1457,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una bandada puede mostrar cómo te sitúas ante decisiones colectivas y qué sientes cuando muchas personas cambian de rumbo al mismo tiempo.",
     "sections": {
       "introduction": [
+        "Soñar con una bandada de pájaros sugiere que sientes una fuerte conexión con tu grupo social o que te mueves siguiendo un propósito común. Esa imagen evoca la sensación de estar en un lugar donde compartir el mismo rumbo, donde el ruido del mundo externo se reduce a una armonía colectiva que te da seguridad.",
+        "Si el sueño te llena de esperanza, probablemente buscas validar tu identidad dentro de ese entorno y disfrutar de esa pertenencia. Por el contrario, si la visión te genera angustia, es posible que te sientas atrapado en una dinámica grupal que no refleja tus valores reales, sintiéndote forzado a volar con una manada que no eliges.",
         "Sales del mercado con dos bolsas pesadas y descubres que todos los que esperan en el cruce miran hacia arriba. Una nube de pájaros se estira sobre los tejados, se recoge como una cortina y vuelve a abrirse encima de la plaza. Alguien deja pasar el autobús para seguir mirando. Tú apoyas las bolsas en el suelo. Durante unos segundos intentas elegir un pájaro concreto para seguirlo con la vista, pero cada giro lo devuelve al dibujo cambiante que forman todos juntos."
       ],
       "general": [
@@ -1472,6 +1520,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un caballo puede representar la energía disponible para emprender algo y la relación que estableces con esa fuerza antes de decidir hacia dónde dirigirla.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo suele simbolizar una energía vital intensa que busca liberarse y avanzar hacia un objetivo importante. Este animal representa el poder y el impulso instintivo que mueven tu vida, actuando como la fuerza motriz que te empuja a la carga. Verlo a menudo indica que llevas dentro una gran capacidad para transformar tus deseos en acciones concretas.",
+        "Si el caballo te parece salvaje y incontrolable, puede reflejar el miedo a dejar ir tu propia libertad o a ser arrastrado por impulsos que no dominas. Por el contrario, si te sientes con él o si vuela, sugiere que tu energía está alineada con tu destino, permitiéndote moverte con una libertad plena y confiando en tu propio instinto.",
         "Al abrir la puerta para recoger el periódico encuentras un caballo ensillado junto al buzón. Tiene el pelo húmedo en el cuello y de una alforja asoma una bolsa de pan recién hecho. Miras a ambos lados de la calle buscando al dueño. El caballo acerca el hocico a tu manga y respira con tanta fuerza que te hace cosquillas en el brazo. Sabes que alguien espera ese pan al otro lado del pueblo. Lo que ignoras es si el caballo conoce el camino."
       ],
       "general": [
@@ -1533,6 +1583,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un caballo blanco puede reunir la ilusión de presentar algo hermoso ante los demás y la responsabilidad de atender las necesidades que esa imagen oculta.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo blanco a menudo simboliza una nueva etapa llena de posibilidades y una energía vital que se desborda. Este animal puro sugiere que algo dentro de ti está listo para avanzar con una intención clara y sin ataduras previas. Su presencia puede indicar que las barreras que antes te frenaban están desapareciendo, dejando paso a una visión más clara de los objetivos que deseas alcanzar.",
+        "Si te sientes empoderado y ligero al imaginarlo, es señal de que tu fe en tu capacidad para cambiar la realidad es fuerte. En cambio, si sientes que el caballo te huye o te asusta, podría reflejar tu miedo a ser demasiado optimista o a perder el control ante un cambio brusco.",
         "El fotógrafo pide a todos que retrocedan para dejar libre la entrada del jardín. Un caballo blanco avanza entre las sillas con una cinta de seda alrededor del cuello. Al llegar a tu lado se detiene y hunde una pata en el único charco que queda de la lluvia de ayer. Los invitados contienen la respiración. Tú ves que la cinta se ha enganchado en una hebilla y buscas unas tijeras. Por primera vez en toda la tarde dejas de pensar en cómo saldrás en las fotos."
       ],
       "general": [
@@ -1594,6 +1646,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un caballo negro puede representar una fuerza que reconoces por sus efectos antes de comprender su origen o decidir cómo acercarte a ella.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo negro suele señalar la presencia de un poder interno potente que aún no has dominado o que opera en tu inconsciente. Esta bestia silenciosa representa un impulso vibrante que se mueve con fuerza propia, a veces sin que sea plenamente consciente de su dirección, actuando como un instinto salvaje que exige ser escuchado.",
+        "Si este animal te parece un aliado capaz de llevarte a nuevas alturas, es probable que necesites confiar en esa energía oculta para impulsarte cuando la lógica no basta. En cambio, si ese mismo caballo te causa pánico o sensación de inestabilidad, podrías sentir que ese impulso se escapa de tu control, generando una ansiedad por no saber cómo regular esa fuerza desbordante.",
         "El concierto al aire libre acaba de terminar y los técnicos enrollan los cables sobre el césped. Queda un golpe grave que parece salir de los altavoces apagados. Al seguir el sonido descubres un caballo negro galopando detrás de la cerca. Solo distingues el brillo de las patas al pasar bajo las luces del escenario. De pronto se detiene delante de ti y el silencio resulta tan intenso que puedes oír la hebilla de tu reloj al rozar la baranda de metal."
       ],
       "general": [
@@ -1655,6 +1709,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Montar a caballo puede reflejar el aprendizaje de dirigir una situación que también tiene voluntad propia y responde a tus movimientos más pequeños.",
     "sections": {
       "introduction": [
+        "Soñar con montar a caballo simboliza la capacidad de tomar el control de tu propia vida y dirección. Esta imagen sugiere que tienes suficiente confianza para actuar sin depender demasiado de los demás, gestionando tu energía interior con firmeza. El caballo a menudo representa tu instinto y fuerza vital, lo que indica que estás listo para liderar tus acciones.",
+        "Sin embargo, si sientes pesadez al montar, podría significar que te sientes atrapado por circunstancias externas que limitan tu libertad real. Por el contrario, si el animal parece obedecerte fácilmente, refleja una sensación de poder y seguridad plena en tus decisiones. La interpretación cambia según si sientes que es tu propio caballo o si es ajeno y se le rinde a otros, ya que esto define si el control es auténtico o una ilusión temporal.",
         "Intentas recordar de qué lado se sube cuando el caballo se acerca por su cuenta a un muro bajo. Desde allí consigues pasar una pierna sobre la silla sin demasiada elegancia. El primer paso te sorprende y agarras un mechón de la crin. A los pocos minutos notas que puedes soltar una mano para apartarte el pelo de la cara. Entonces el camino se divide. Tú miras hacia la derecha y el caballo gira a la izquierda con la seguridad de quien regresa a casa."
       ],
       "general": [
@@ -1716,6 +1772,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un caballo salvaje puede expresar una necesidad de movimiento libre que se vuelve especialmente visible cuando intentas organizar cada aspecto de tu futuro.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo salvaje suele señalar una fuerza vital que no se quiere atar a reglas rígidas o rutinas impostadas. Esa energía brama porque busca huir de cualquier encierro, representando una ambición pura que ignora los límites que la sociedad impone.",
+        "Si sientes que este animal te persigue, es que tu deseo de libertad choca con tu necesidad de seguridad o un entorno que te limita. En cambio, si lo ves como un peligro inminente, quizás tu instinto te pide que protejas tu espacio personal sin importar el costo. Ambas lecturas dependen de si el sueño te hace sentir empoderado o asustado por esa energía no controlada.",
         "Has salido a medir un terreno con una cinta amarilla que se enreda en los matorrales. Al otro lado del campo aparece un caballo de crin larga que avanza sin prisa. Te quedas quieto y el animal se acerca hasta tocar la cinta con el hocico. Después corre hacia la ladera arrastrando el extremo suelto. Durante unos segundos intentas leer las cifras que pasan a toda velocidad por tus manos. Terminas soltando el carrete y te sorprendes de lo mucho que te divierte verlo rodar."
       ],
       "general": [
@@ -1777,6 +1835,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un caballo herido puede representar el momento en que reconoces el desgaste de alguien que llevaba mucho tiempo sosteniendo una parte importante del esfuerzo.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo herido suele hablar de una energía vital que se siente drenada o bloqueada por circunstancias externas. Imagina esa imagen de un animal fuerte que intenta correr pero se ve obstaculizado por una herida profunda; eso resuena con momentos en los que uno tiene el impulso necesario para avanzar, pero algo impide que esa fuerza se traduzca en acción real. Es como si el motor estuviera encendido pero las ruedas no quisieran moverse.",
+        "Si en el sueño hubo piedad hacia el animal, probablemente busca un descanso para recargar fuerzas sin culparse por no haber superado la lesión. Si la escena mostraba desesperación por el caballo, podría indicar que siente que su propia capacidad de reacción está disminuyendo porque un problema externo lo ha debilitado, aunque el deseo de recuperar el movimiento siga latente.",
         "El sonido de los cascos cambia al empezar la bajada. Cada cuatro pasos hay un silencio breve y después un golpe más fuerte sobre la grava. La persona que va delante te hace señas para que alcances al grupo. Te inclinas hacia un lado y ves una rama prendida de la correa junto a la pata del caballo. Al bajar de la silla descubres que llevas un buen rato apretando los dientes. El grupo ya ha doblado la curva cuando decides quedarte con el animal."
       ],
       "general": [
@@ -1838,6 +1898,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un caballo muerto puede expresar el final de una forma de avanzar que te sostuvo durante años y dejó costumbres difíciles de cambiar.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo muerto suele señalar un impulso perdido o el final de un esfuerzo que ya no sirve de nada. Imaginar a esta bestia sin vida puede reflejar cómo has dejado de lado una ambición grande porque ya no parece viable, o cómo sientes que la energía que antes dedicabas a moverte ahora se ha quedado paralizada y sin dirección.",
+        "Si es que llores al verla, quizás el duelo por esa parte de ti misma que ya no se mueve te necesita para poder liberarte. Si en cambio te sientes aburrido o indiferente, tal vez el sueño te indica que es hora de soltar ese peso y buscar algo que te dé vida de verdad, en lugar de seguir arrastrando una carga inútil.",
         "Al entrar en el establo llevas dos manzanas en los bolsillos. El caballo está tendido sobre la paja y el hombre que suele abrir la puerta te dice muy bajo que murió durante la noche. Te quedas mirando el cubo de agua recién lleno. Durante un buen rato te ocupas de limpiar las correas y de colocar cada cepillo en su sitio. Solo cuando muerdes una de las manzanas recuerdas que siempre cortabas la primera en cuatro trozos para ofrecérsela antes de empezar el paseo."
       ],
       "general": [
@@ -1899,6 +1961,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una carrera de caballos puede mostrar cómo distribuyes tu esfuerzo cuando otros miden los resultados y cuánto influye en ti la comparación con quienes avanzan cerca.",
     "sections": {
       "introduction": [
+        "Soñar con una carrera de caballos suele reflejar una presión interna por alcanzar metas con urgencia, donde la velocidad se mezcla con el miedo a perder. La imagen de caballos compitiendo ejemplifica esa tensión entre la ambición de adelantar a los demás y el cansancio de mantener un ritmo sostenido bajo el estrés del reloj.",
+        "Si te sientes agobiado por la velocidad, el sueño puede indicar que te exiges demasiado de ti mismo para superar el momento. Si en cambio te sentiste emocionado o motivado, quizás el conflicto no sea la presión, sino la falta de reconocimiento por el esfuerzo necesario para mantener esa alta marcha hacia un objetivo común.",
         "Desde la tribuna apenas distingues los colores de las camisetas. Has prometido seguir al caballo que lleva el número siete porque lo conoces desde que era un potrillo. Al pasar por la última curva va tercero y empieza a recuperar terreno. Todo el mundo se levanta al mismo tiempo y pierdes de vista la pista. Cuando vuelves a ver el marcador hay dos números empatados. Te sorprende descubrir que lo primero que quieres saber es si el siete terminó caminando bien después de aquel esfuerzo."
       ],
       "general": [
@@ -1960,6 +2024,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La persecución de un caballo puede representar una demanda de energía considerable que sigue acercándose aunque intentes dejarla para otro momento.",
     "sections": {
       "introduction": [
+        "Soñar con un caballo que te persigue suele indicar que una ambición propia se ha convertido en una presión incontrolable que no logras detener. Imagina cómo ese animal se acerca a ti con fuerza, como si la propia energía que intentas canalizar para algo grande te empezara a agobiar o incluso a huirte.",
+        "Dependiendo de lo que sientas al soñar, la interpretación cambia totalmente. Si te asustas, es señal de que te sientes abrumado por tus propios objetivos sin tener herramientas para frenarlos. Si en cambio te da miedo pero te da adrenalina, quizás esa fuerza que te persigue es en realidad el impulso necesario para avanzar, algo que solo necesitas aprender a dominar en lugar de temer.",
         "Has salido a comprar pan y todavía llevas las zapatillas de casa. Al doblar la esquina oyes cascos detrás de ti. Un caballo enorme baja por el centro de la calle con una cuerda suelta que golpea los coches estacionados. Te metes en un portal y el animal se detiene frente a la entrada. Cuando intentas salir por el patio ya está esperándote junto a la bicicleta del vecino. Entre los dientes lleva una gorra que reconoces por el bordado torcido de la visera."
       ],
       "general": [
@@ -2021,6 +2087,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un lobo puede representar la atención que prestas a los límites entre tu vida independiente y los vínculos que necesitas para sentirte acompañado.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo suele hablar de conflictos entre la necesidad de seguir al grupo y el deseo de actuar con libertad propia. La imagen de una bestia salvaje y territorial a menudo refleja cómo se siente la presión de integrarse en una situación laboral o social donde se exige obediencia ciego. Este instinto colectivo puede chocar con la necesidad interna de defender sus límites personales sin sentirse amenazado por la competencia de otros miembros.",
+        "Desde una perspectiva de miedo, el sueño sugiere que sientes que te observan o que tu independencia es vista como una amenaza para la armonía del equipo. Desde una visión más empoderada, sin embargo, el lobo puede simbolizar tu capacidad para liderar o proteger tu espacio personal incluso dentro de un entorno que te exige conformarse. Ambas lecturas dependen de si el animal te acecha o si tú eres el que camina con él.",
         "Has dejado el coche junto a una carretera secundaria para buscar una bufanda en el maletero. Al cerrar la puerta ves un lobo de pie sobre el terraplén. Tiene una oreja doblada y el pelo del pecho casi blanco. Mira hacia ti y después hacia un punto situado detrás de los matorrales. Repites el mismo movimiento con la cabeza. Durante unos segundos los dos parecen estar esperando que algo cruce la carretera antes de decidir si conviene avanzar o quedarse exactamente donde están."
       ],
       "general": [
@@ -2082,6 +2150,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un lobo negro puede concentrar la inquietud de sentirte observado cuando todavía te faltan datos para entender de dónde procede esa sensación.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo negro suele evocar ese instinto oculto que se mueve en la oscuridad, revelando un peligro que no hemos aprendido a leer bien. Esa presencia silenciosa y poderosa puede simbolizar miedos profundos que guardamos ocultos, enfrentando facetas de nosotros mismos que sentimos extrañas pero no podemos ignorar.",
+        "Si sientes que este animal te perseguía, probablemente te sientes inseguro ante algo que no controlas, como un secreto que amenaza tu tranquilidad. Si en cambio lo mirabas con calma o curiosidad, tal vez estés listo para enfrentar esa nueva faceta de tu personalidad, aunque sea difícil de entender.",
         "En el estacionamiento del edificio se encienden las luces por tramos a medida que avanzas. Cada vez que una lámpara se apaga detrás de ti, algo negro ocupa el último espacio iluminado. Te detienes junto a una columna con el número doce y por fin distingues el perfil de un lobo. Lleva una hoja seca pegada al lomo. Das un paso hacia la salida y el animal da otro. Al levantar el brazo para activar el sensor descubres tu propia sombra doblada sobre el suelo."
       ],
       "general": [
@@ -2143,6 +2213,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El lobo blanco puede expresar el deseo de encontrar una referencia en un paisaje nuevo sin perder la libertad de elegir tu propio rumbo.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo blanco suele indicar que tu subconsciente te está ofreciendo una guía interna fuerte para navegar la incertidumbre. Imagina ese animal como una presencia protectora que te ofrece seguridad cuando todo parece caótico.",
+        "Este sueño puede significar que necesitas esa confianza externa si te sientes solo frente a problemas nuevos. O bien, que has desarrollado dentro de ti ese instinto seguro que te ayuda a decidir sin dudar.",
         "Al abrir la puerta de la cabaña descubres una fila de huellas que llega hasta el escalón. Ha nevado tanto que apenas se distingue el camino hacia el cobertizo. Sigues las marcas con la mirada y tardas en reconocer al lobo blanco que espera junto a una pila de leña. Solo el hocico y la punta de las orejas destacan contra el fondo. Cuando el animal se levanta, la nieve cae de su espalda en pequeños bloques y aparece una sombra azul que se alarga hacia tus pies."
       ],
       "general": [
@@ -2204,6 +2276,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El ataque de un lobo puede dar forma a la experiencia de sentir que una amenaza ha cruzado por fin un límite que intentabas proteger.",
     "sections": {
       "introduction": [
+        "Soñar con un ataque de lobo suele señalar una ruptura en la confianza que tienes con alguien cercano. Esa imagen de depredadores acechando evoca bien la sensación de traición repentina, donde alguien que creías seguro te ataca desde dentro. Es como si esa relación se sentara sobre una base inestable y cualquier pequeña fricción pudiera desencadenar una crisis que te haga sentir completamente vulnerable y expuesto.",
+        "Si te sientes herido por la decepción, el sueño probablemente refleja el dolor de haber confiado en alguien que falló. Por otro lado, si vives una situación de conflicto social activo, puede representar tu defensa instintiva ante un grupo que te aísla o te ataca. En ambos casos, el lobo actúa como un símbolo de esa amenaza súbita que pone a prueba tu capacidad para confiar nuevamente en el mundo.",
         "Estás cerrando la verja del campamento cuando un lobo salta desde el otro lado y atrapa una correa de tu mochila. Tiras hacia atrás con tanta fuerza que pierdes un zapato. El animal sacude la cabeza y escuchas cómo se rompe una costura. De pronto recuerdas el broche que llevas sobre el pecho. Lo abres y la mochila cae al suelo con todo su contenido. Consigues cerrar la verja, pero sigues sujetando el broche entre los dedos mucho después de que el lobo se haya marchado."
       ],
       "general": [
@@ -2265,6 +2339,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una manada de lobos puede representar la forma en que lees las alianzas de un grupo y decides cuánto acercarte antes de conocer sus reglas.",
     "sections": {
       "introduction": [
+        "Soñar con una manada de lobos suele significar sentirse presionado por el grupo o intimidado por un poder coordinado que te hace sentir en minoría. Esa imagen de animales que persiguen enjambre puede reflejar situaciones donde el miedo a la exclusión o a ser \"comido\" por la opinión ajena te paraliza.",
+        "Si el sueño te deja asustado, indica que quizás te sientes rodeado de fuerzas sociales que te obligan a obedecer aunque no estés de acuerdo. Por el contrario, si te sientes más fuerte mirando a la manada, sugiere que has aprendido a defender tus límites y que, lejos de sentir miedo, ahora reconoces tu capacidad para resistir esa presión.",
         "En la orilla del lago hay seis lobos bebiendo agua. Te detienes detrás de una roca y empiezas a contarlos otra vez porque ahora parecen siete. Uno se ha quedado junto al sendero mirando hacia atrás. De los arbustos sale una cría que avanza con pasos torpes y cada pocos metros se sienta a descansar. Los demás esperan. Cuando por fin todos llegan al agua, descubres que han dejado libre una franja de arena que conduce directamente al lugar donde dejaste tu mochila."
       ],
       "general": [
@@ -2326,6 +2402,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un lobo amistoso puede representar una relación en la que descubres que la cercanía y el respeto por la autonomía pueden crecer juntos.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo amigable sugiere que tu instinto natural te está ofreciendo una lealtad inquebrantable. Esta imagen evoca la seguridad de confiar en alguien que no necesita correcciones ni reglas externas para ser leal. Sugiere que es momento de dejarte guiar por esa sabiduría antigua que llevas dentro, sin intentar forzar tu personalidad a un molde social.",
+        "Si sientes paz al ver a ese animal, es señal de que has encontrado un espacio seguro donde puedes ser auténtico. Si en cambio te sientes extrañado por su cercanía, puede indicar que aún resistes la idea de soltarte y dejarte llevar por impulsos que no controlas.",
         "El tren lleva varios minutos detenido en una estación pequeña. Frente a ti hay un asiento libre donde alguien dejó un periódico doblado. Al levantar la vista descubres que un lobo se ha acomodado junto a tus piernas y apoya el hocico sobre la punta de tu zapato. El revisor entra en el vagón y le hace un gesto de saludo como si fuera un pasajero habitual. Quieres acariciarlo, pero en cuanto mueves la mano el animal levanta una oreja y vuelve a mirarte con atención."
       ],
       "general": [
@@ -2387,6 +2465,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un lobo muerto puede expresar el final de una etapa de vigilancia y la dificultad de despedirte de una parte de tu historia que también admirabas.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo muerto suele significar el fin de una amenaza que ya no puede dañarte, o el reconocimiento de que ese instinto peligroso debe haber sido silenciado. Es como si algo que te perseguía hubiera perdido su fuerza, dejándote descansar de una tensión constante.",
+        "Si el animal se veía intacto pero inerte, podrías sentir alivio por la amenaza desaparecida, aunque te preguntes si ese instinto salvaje aún vive dentro de ti. En cambio, si el lobo estaba descompuesto o sufriendo, es probable que sientas una profunda tristeza por la lealtad perdida o por sentir que tu propio instinto ha sido ignorado, dejándote sin guía interna.",
         "Regresas a la casa de montaña después de varios inviernos. Junto al camino hay una figura gris que al principio confundes con una manta olvidada. Reconoces al lobo por una cicatriz sobre el hocico y te agachas a comprobar si respira. El silencio confirma lo que ya sospechabas. Durante años habías cerrado las ventanas antes de acostarte por miedo a escucharlo demasiado cerca. Esa noche las dejas abiertas y por primera vez te cuesta dormir porque falta su voz al otro lado del valle."
       ],
       "general": [
@@ -2448,6 +2528,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El aullido de un lobo puede expresar una necesidad de contacto a distancia y la incertidumbre de saber si alguien ha escuchado lo que intentabas comunicar.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo aullando suele indicar una necesidad urgente de conexión o una señal que exige atención inmediata. Esta imagen de un animal que grita en la noche refleja a menudo la sensación de aislamiento o la percepción de que estás siendo ignorado en tu entorno. El aullido actúa como una llamada de auxilio, sugiriendo que hay algo que permanece sin respuesta y que te genera inquietud por la falta de comunicación o apoyo.",
+        "Si el aullado te llena de energía y te motiva a buscar contacto, probablemente buscabas activamente esa unión para sanar tu soledad. Por el contrario, si el grito te produce pánico o ansiedad, es señal de que sientes que el silencio te ahoga y que necesitas urgencia para que alguien te escuche realmente, no solo físicamente, sino emocionalmente.",
         "Estás lavando los platos en una cabaña cuando un sonido largo atraviesa el ruido del grifo. Cierras el agua y apoyas las manos mojadas en el borde del fregadero. Desde la otra orilla llega un segundo aullido que empieza en una nota más baja. Tu compañero pregunta si quieres cerrar la ventana. Le pides que espere un momento. Has empezado a contar los segundos entre una voz y otra y tienes la impresión de que falta una tercera respuesta para completar aquella conversación nocturna."
       ],
       "general": [
@@ -2509,6 +2591,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La persecución de un lobo puede representar el esfuerzo de mantener a distancia una preocupación que parece conocer incluso tus lugares de descanso.",
     "sections": {
       "introduction": [
+        "Soñar con un lobo que te persigue suele indicar que sientes una presión inminente o un miedo profundo a ser traicionado por alguien cercano. Esa sensación de ser cazado refleja cómo un conflicto interno o externo te obliga a mantener la guardia alta, consumiendo tu energía vital en una huida constante. La bestia representa una amenaza que se siente instintiva y difícil de controlar, como si algo fundamental en tu vida estuviera bajo amenaza constante.",
+        "La interpretación cambia totalmente según tu reacción: si sientes pánico o huir desesperadamente, el sueño subraya tu vulnerabilidad ante una crítica social o una ruptura de confianza real. Por el contrario, si te detienes e intentas confrontarlo, sugiere que dominas ese miedo y tienes la capacidad de proteger tus límites. En ambos casos, el lobo actúa como un mensajero de tus propios instintos de defensa, no como una predicción del futuro.",
         "Entras al jardín por una abertura en el seto y corres hacia la puerta trasera. El lobo se ha detenido a olfatear la entrada, pero sabes que pronto encontrará el mismo hueco. Metes la llave en la cerradura y descubres que pertenece a otra casa. Desde la cocina alguien te mira a través del cristal sin comprender por qué golpeas la puerta con ambas manos. Al darte la vuelta ves al lobo sentado junto al limonero, observando con calma todos tus intentos de entrar."
       ],
       "general": [
@@ -2570,6 +2654,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un oso puede hacer visible la presencia de una necesidad grande que ocupa espacio en la vida familiar y exige negociar límites con cuidado.",
     "sections": {
       "introduction": [
+        "Soñar con un oso suele hablar de una fuerza interior fuerte que se siente en ti mismo. Esa imagen evoca tanto un sentido de protección ante amenazas externas como la necesidad de aislarte para mantener tu energía vital. El animal representa un instinto poderoso que puede nutrirte o, por el contrario, asustarte si sientes que esa misma potencia se vuelve incontrolable.",
+        "Si el oso te rodeaba y sentías calma, es probable que busques seguridad en tu propia capacidad para defenderte. Pero si te aparecía como una bestia salvaje que te perseguía, podrías estar luchando contra una parte de tu personalidad que sientes que se desborda sin que puedas gestionarla.",
         "Has sacado una mesa plegable al patio para desayunar al sol. Al volver con una jarra de leche descubres un oso sentado en el banco de madera donde suele acomodarse tu padre. Tiene las patas delanteras apoyadas sobre las rodillas y mira con interés una cesta de pan. El banco cruje bajo su peso. Desde la cocina te preguntan cuántas tazas vas a necesitar y durante unos segundos consideras seriamente la posibilidad de sacar una más antes de recordar quién acaba de ocupar aquel asiento."
       ],
       "general": [
@@ -2631,6 +2717,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un oso negro puede representar la inquietud de ver cómo una demanda inesperada alcanza recursos que habías protegido con mucho cuidado.",
     "sections": {
       "introduction": [
+        "Soñar con un oso negro suele hablar de una fuerza oculta o una amenaza que parece tranquila pero es peligrosa si no la manejas con cuidado. Esa bestia imponente que camina bajo la sombra puede representar un conflicto interno: la necesidad de frenar tu impulso o, por el contrario, el miedo a que esa misma energía te use.",
+        "Si sientes miedo, el sueño te pide reconocer que algo poderoso se acerca sin que lo sepas bien. Si en cambio sientes admiración, indica que llevas dentro un instinto fuerte que necesitas confiar en él para superar obstáculos que no ves. Ambas lecturas dependen de cómo te sientes frente a esa presencia en tu mente.",
         "En el refugio han apagado las luces y solo queda encendida una lámpara junto a la puerta. Oyes abrirse una cremallera y piensas que tu compañero busca una manta. Cuando enfocas el suelo con la linterna ves un oso negro con el hocico metido en tu mochila. Ha apartado la ropa y los mapas hasta encontrar una caja metálica de galletas. Lo que más te inquieta es que dentro de esa caja habías guardado también el dinero para comprar el billete de regreso."
       ],
       "general": [
@@ -2692,6 +2780,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La presencia de un oso pardo puede reunir fuerza y paciencia en una escena donde elegir el momento adecuado importa tanto como actuar con decisión.",
     "sections": {
       "introduction": [
+        "Soñar con un oso pardo suele significar que te sientes protegido por una fuerza interior fuerte y resistente. Esa imagen representa tu capacidad para mantener tu estabilidad ante adversidades, como si estuvieras anclado a la tierra. A menudo, este animal indica que tienes recursos internos confiables que te permiten enfrentar situaciones difíciles sin perder el control o tu sentido de pertenencia.",
+        "Si sueñas con este animal cuando te sientes solo, puede ser una señal de que necesitas reconectar contigo mismo para encontrar esa seguridad. En cambio, si sueñas con él mientras te sientes sobrecargado, podría indicarte que es momento de confiar en esa energía protectora para que tu entorno te respete y te dé espacio. En ambos casos, el oso actúa como un recordatorio de que tu propia resiliencia es tu mejor defensa.",
         "Llevas toda la mañana intentando fotografiar a un oso pardo que permanece de espaldas junto a una cascada. El agua le golpea las patas y de vez en cuando sacude una oreja para espantar a los insectos. Bajas la cámara para cambiar la batería y justo entonces escuchas un chapoteo enorme. Cuando vuelves a mirar, el oso sostiene un pez brillante entre los dientes. A tu lado una mujer que llevaba horas tejiendo deja las agujas sobre la roca y sonríe como si hubiera sabido exactamente cuándo levantar la vista."
       ],
       "general": [
@@ -2753,6 +2843,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El ataque de un oso puede expresar la presión de tener que reaccionar por varias personas a la vez cuando una situación cambia sin aviso.",
     "sections": {
       "introduction": [
+        "Soñar con un ataque de oso suele indicar una amenaza avasalladora que te hace sentir pequeño frente a una fuerza poderosa e incontrolable. Imagina ese animal grande y salvaje cerrando la distancia; esa escena representa un límite protector que ha colapsado, dejando al descubierto un miedo profundo a perder el control de tu entorno.",
+        "Dependiendo de cómo lo vivieras en el sueño, el significado cambia por completo. Si te sentiste ahogado y sin salida, podría reflejar una situación real donde te sientes vulnerable ante una autoridad o circunstancia que no puedes dominar. Por el contrario, si la presencia del oso te provocó pánico pero también una reacción inmediata de defensa, sugiere que esa misma fuerza podría ser un desafío necesario para fortalecer tu propia resistencia.",
         "Acabas de repartir las servilletas cuando un golpe levanta una esquina de la mesa. Las botellas ruedan por el suelo y un oso aparece detrás de la nevera portátil. Tu hermano grita que todos vuelvan al coche. Intentas contar las cabezas mientras recoges a una niña que se ha quedado debajo del banco. El oso golpea otra vez la madera y por encima de los gritos oyes un sonido agudo que llega desde el otro lado del sendero. Falta alguien en tu cuenta y no recuerdas quién."
       ],
       "general": [
@@ -2814,6 +2906,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un oso amistoso puede representar el deseo de contar con una compañía suficientemente fuerte para sostenerte y suficientemente atenta para respetar tus límites.",
     "sections": {
       "introduction": [
+        "Soñar con un oso amistoso suele indicar que tu instinto de protección está funcionando bien o que acabas de encontrar ese apoyo firme que necesitabas. La imagen de ese animal tranquilo cerca de ti simboliza cómo has aprendido a confiar en tus propias capacidades y a sentirte seguro incluso cuando las cosas parecen difíciles. Esa sensación de compañía refleja un momento en el que has dejado de buscar valentía externa y ahora la generas desde dentro.",
+        "Si el sueño te da paz, es un signo de que tu mundo interior se ha vuelto más fuerte y capaz de soportar lo que ocurra. Si por el contrario te causa inquietud, puede que sientas que esa confianza es demasiado nueva y aún no estás completamente seguro de ella. En ambos casos, el oso actúa como un espejo de tu propio estado emocional, confirmando que ya tienes recursos internos para enfrentar desafíos.",
         "Estás sentado sobre la maleta porque todos los bancos del andén están ocupados. Has pasado la noche viajando y apenas consigues mantener los ojos abiertos. Un oso se acomoda detrás de ti y coloca una pata enorme a cada lado de tus hombros. Al principio enderezas la espalda para evitar tocarlo. Después notas que está esperando y te permites apoyar la cabeza contra su pecho. Cuando anuncian tu tren por los altavoces, el oso levanta las patas antes de que tengas que pedírselo."
       ],
       "general": [
@@ -2875,6 +2969,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un osezno puede expresar la ternura que despierta algo vulnerable y la responsabilidad de considerar cómo cambiarán sus necesidades a medida que crezca.",
     "sections": {
       "introduction": [
+        "Soñar con un osito puede significar la aparición de una nueva responsabilidad que requiere tu atención o una parte de ti misma que aún está aprendiendo a crecer. Esa figura tierna sugiere que estás cuidando algo frágil, quizás una relación reciente, un proyecto en sus inicios o incluso tu propia confianza. La imagen evoca una necesidad de proteger con ternura, reconociendo que todo lo que está recién formado necesita tiempo y paciencia para consolidarse.",
+        "Si sientes que este \"niño\" depende demasiado de ti, podrías estar cargando el peso de una situación que no has compartido con nadie más. Si, en cambio, te hace sentir orgulloso por cuidar algo pequeño, es posible que estés ganando una fuerza interior que te da seguridad. Ambas lecturas dependen de cómo te sientes con esa figura: atrapada en la protección o empoderada por el cuidado.",
         "Escuchas arañazos a la altura del felpudo y bajas la mirada por la ventana lateral. Un osezno intenta sacar una bellota atrapada en la ranura de madera. Tiene una mancha de barro sobre la nariz y se sienta cada vez que pierde el equilibrio. Tu primera reacción es buscar una manta pequeña. Al regresar descubres unas huellas mucho mayores sobre el camino de entrada. Dejas la manta doblada en una silla y te quedas junto al cristal intentando averiguar hacia dónde se dirige la cría."
       ],
       "general": [
@@ -2936,6 +3032,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un oso muerto puede reflejar la ausencia de alguien que ofrecía seguridad y el momento en que empiezas a reconocer cuánto sostenía su presencia.",
     "sections": {
       "introduction": [
+        "Soñar con un oso muerto suele indicar que la energía que antes te daba fuerza ahora se ha disipado, dejando sentir una vulnerabilidad repentina. Imagina ese animal caído en el suelo: una figura que antes intimidaba o protegía, pero que ahora no ofrece cobijo. Esa imagen puede reflejar cómo has dejado atrás una etapa intensa y necesaria, dejando sentir un vacío donde antes había seguridad o un sentido de pérdida de control sobre tu entorno.",
+        "Si sientes alivio al ver el oso inerte, es probable que estés agradecido por haber superado una crisis que ahora no te amenaza. En cambio, si te produce pánico o tristeza, quizás te da miedo admitir que ya no tienes los recursos para defenderte como antes. Ambas lecturas dependen de si la situación actual te parece liberadora o si aún te sientes expuesto por haber perdido ese escudo.",
         "Has acompañado a tu prima a buscar moras detrás de la casa de verano. Cerca de una cueva descubren un oso muerto con hojas secas pegadas al pelo. Ninguna de las dos sabe qué decir. Tu prima deja la cesta sobre una piedra y señala unas huellas pequeñas que se alejan hacia el arroyo. De regreso a casa encuentran la puerta del cobertizo abierta y recuerdas que siempre había alguien encargado de cerrarla antes del anochecer. Por primera vez te preguntas quién lo hará esta noche."
       ],
       "general": [
@@ -2997,6 +3095,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un oso gigante puede dar proporciones físicas a una autoridad, una preocupación o una necesidad que parece dejar muy poco sitio para las tuyas.",
     "sections": {
       "introduction": [
+        "Soñar con un oso gigante suele señalar que alguna situación en tu vida te parece abrumadora o demasiado grande para manejar sola. Esa imagen de una bestia enorme a menudo refleja una responsabilidad que se siente pesada, como si el peso de las obligaciones te impidiera respirar o moverte con libertad. Es la sensación de estar bajo la mirada de algo inmenso que parece indiferente a tus esfuerzos por controlarlo.",
+        "Si en el sueño te sentías aterrorizado, probablemente estás viviendo una crisis donde el miedo a no enfrentar el problema te paraliza. Por el contrario, si lograste defender tu espacio sin miedo, indica que estás ganando fuerza para dominar esa carga. Ambas lecturas dependen de cómo te sentiste realmente al enfrentarlo, ya que el miedo sugiere parálisis, mientras la defensa muestra resiliencia.",
         "Entras a la cocina y descubres que el techo está mucho más bajo de lo que recordabas. Un oso enorme se ha instalado junto a la mesa y debe inclinar la cabeza para evitar la lámpara. Intentas pasar detrás de él para alcanzar un vaso. La distancia entre su espalda y la pared parece suficiente hasta que notas que también tus manos son pequeñas y necesitas ponerte de puntillas para llegar al estante. El oso estornuda y todos los platos vibran dentro del armario."
       ],
       "general": [
@@ -3058,6 +3158,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Huir de un oso puede representar la presión de alejarte de una demanda abrumadora cuando el recurso habitual para hacerlo parece fuera de alcance.",
     "sections": {
       "introduction": [
+        "Soñar con huir de un oso suele indicar que intentas evitar una amenaza seria que sientes que no puedes controlar. Esa persecusión representa una presión externa que te obliga a correr constantemente para proteger tu espacio personal sin tener que confrontar directamente la fuente del miedo.",
+        "Dependiendo de cómo te sientas en el sueño, la interpretación cambia. Si tu anhelo principal fue sobrevivir, el sueño refleja tu necesidad de distancia ante algo que te abruma, no necesariamente miedo. Si, sin embargo, sentiste una culpa o una ansiedad paralizante al huir, la imagen sugiere que estás evitando un conflicto inevitable que, al fin y al cabo, requiere que dejes de correr para enfrentar la realidad.",
         "Vuelves del mirador con una botella vacía en la mano cuando alguien grita desde el estacionamiento. Al mirar hacia el sendero ves un oso salir detrás de una roca. Empiezas a correr hacia el coche y metes la mano en el bolsillo donde siempre guardas las llaves. Solo encuentras un recibo arrugado. Las puertas están cerradas y puedes ver tu chaqueta sobre el asiento del conductor. Desde dentro del coche suena la alarma del teléfono que programaste para acordarte de volver antes de que oscureciera."
       ],
       "general": [
@@ -3119,6 +3221,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un león puede representar la presencia que deseas adquirir ante otras personas o la fuerza que atribuyes a quien ya ocupa un lugar destacado.",
     "sections": {
       "introduction": [
+        "Soñar con un león suele hablar de la tensión entre un orgullo muy grande y un miedo a perder el control. Esa imagen de una bestia poderosa representa una fuerza interna que a veces se siente como demasiado grande para manejar en la vida real, creando un conflicto entre querer liderar y tener miedo a ser visto como agresivo.",
+        "Si te sientes seguro, el sueño podría confirmar que tienes suficiente valentía para imponer tu voluntad o tomar decisiones difíciles. Pero si te sientes abrumado, el animal podría advertir que tu propio ego te impide ver alternativas más tranquilas o colaborativas. En ambos casos, la clave es reconocer si esa fuerza te sirve de guía o si te está bloqueando.",
         "Entras al auditorio con una carpeta bajo el brazo y buscas el asiento reservado para ti. En la primera fila hay un letrero con tu nombre y un león tendido sobre tres butacas. La presentadora sigue leyendo el programa como si aquello fuera habitual. Intentas llamar la atención de un acomodador, pero el león levanta la cabeza antes de que puedas hacerle una seña. Se aparta unos centímetros y deja libre una esquina del asiento. Todo el público espera ahora que decidas dónde sentarte."
       ],
       "general": [
@@ -3180,6 +3284,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El ataque de un león puede expresar el temor de quedar expuesto ante una fuerza desigual mientras intentas averiguar quién está dispuesto a ayudarte.",
     "sections": {
       "introduction": [
+        "Sueñan con ser atacados por un león cuando se sienten abrumados por una autoridad exigente que no cede ante sus argumentos. Esa imagen de una fuerza salvaje y súbita suele reflejar el miedo a perder el control o a verse atrapado en un conflicto donde se exige demostrar una valentía que se siente insuficiente. En ese momento, el animal enloquecido representa la presión que siente el soñante de que debe defenderse solo sin apoyo real.",
+        "Si el miedo domina la noche, el sueño advierte sobre la necesidad de no confrontar solo a alguien o algo que parece inmenso y letal. En cambio, si el soñante siente ira y ganas de luchar, el sueño sugiere que ese obstáculo es una oportunidad para mostrar su propio carácter. Ambas interpretaciones dependen de cómo se viva ese encuentro: como víctima pasiva o como protagonista activo de la defensa.",
         "Estás explicando una ruta sobre un mapa colgado en la pared cuando un león atraviesa la puerta del salón. Salta contra la mesa y derriba el proyector. Consigues interponer una silla entre sus patas y tus piernas. Desde el fondo de la sala alguien pregunta si puede hacer una foto. Te cuesta entender por qué siguen todos sentados con los cuadernos abiertos. Entonces una mujer se levanta, aparta una cortina gruesa y te muestra una salida que nadie había mencionado al comenzar la reunión."
       ],
       "general": [
@@ -3241,6 +3347,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un león amistoso puede representar una experiencia de seguridad en la que la fuerza de otra persona te ayuda a actuar con mayor independencia.",
     "sections": {
       "introduction": [
+        "Soñar con un león amistoso suele indicar que has ganado la confianza de un entorno que antes te parecía hostil. La imagen de una bestia salvaje que se muestra amable refleja un cambio interno o externo donde ahora te sientes más seguro y respetado, como si una autoridad o grupo de personas se hubiera puesto al lado tuyo.",
+        "Si sueñas con este animal porque hoy te sientes apoyado, significa que has logrado desactivar tu miedo a la confrontación. Pero si este sueño aparece cuando sueles sentirte solo en tu grupo, podría recordarte que tu liderazgo necesita más gente que realmente escuche lo que dices.",
         "Tienes una caja de libros contra el pecho y apenas ves dónde termina cada escalón. Al llegar al primer descanso descubres un león sentado junto a la baranda. Baja dos peldaños, vuelve la cabeza y espera. Cuando empiezas a seguirlo ajusta el paso para que puedas apoyar bien los pies. Una vecina abre la puerta de su apartamento, saluda al león por su nombre y vuelve a entrar. Al llegar a la calle el animal se sienta sobre la acera mientras tú decides hacia dónde llevar los libros."
       ],
       "general": [
@@ -3302,6 +3410,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La persecución de un león puede representar una exigencia que mantiene su fuerza incluso cuando cambias de actividad para intentar dejarla atrás.",
     "sections": {
       "introduction": [
+        "Soñar con un león que te persigue suele indicar una presión de la autoridad que te hace sentir atrapado o inseguro. Esa imagen conecta con el miedo al enfrentamiento directo, donde tu confianza se ve desafiada por una figura poderosa que no se detiene hasta que te sometas o te huyas. El animal no solo representa un peligro físico, sino una amenaza psicológica que no te permite respirar tranquilo.",
+        "Dos interpretaciones dependen de tu estado actual. Si sientes miedo paralizante, el sueño refleja cómo esa presión te impide actuar por miedo a la derrota. En cambio, si te sientes motivado o incluso furioso, ese mismo león puede simbolizar el reto necesario para romper viejos patrones y demostrar que eres capaz de enfrentar cualquier adversidad sin rendir.",
         "Estás en un mercado cubierto buscando la salida que lleva a la plaza. Detrás de un puesto de especias aparece la cabeza de un león. Empiezas a correr entre las cajas de fruta y un vendedor te señala un pasillo estrecho. Al final del pasillo vuelves a encontrar los mismos sacos de canela y el mismo reloj detenido a las once. El león apenas parece cansado. Tú ya has perdido la bolsa de compras y empiezas a preguntarte por qué todos los vendedores señalan siempre la misma dirección."
       ],
       "general": [
@@ -3363,6 +3473,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un león muerto puede reflejar el final de una influencia poderosa y las dudas que aparecen cuando debes decidir sin aquella referencia habitual.",
     "sections": {
       "introduction": [
+        "Soñar con un león muerto suele evocar la sensación de perder la autoridad o sentir que la confianza necesaria para liderar ha disminuido. Esa imagen del animal inerte conecta directamente con un conflicto interno donde uno se siente incapaz de ejercer el control que antes tenía en su entorno, como si un papel de importancia hubiera terminado de forma abrupta.",
+        "Dependiendo de lo que sientas, la interpretación cambia: si te sientes empoderado, el sueño podría indicar que es tiempo de dejar atrás ese rol para avanzar, pues ya no encaja. Por el contrario, si te sientes desorientado o solo, la escena podría reflejar una ansiedad real por no recuperar esa seguridad y la dificultad para encontrar nuevas vías de acción.",
         "En el centro de la plaza hay un león tendido al pie de la fuente. El reloj del ayuntamiento da las ocho y los comerciantes empiezan a levantar las persianas. Nadie se acerca hasta que una mujer deja un ramo de flores junto a la melena. Te das cuenta de que el animal ha muerto y de que durante años habías esperado su rugido para abrir tu propia tienda. Llevas las llaves en la mano, pero por primera vez tienes que decidir a qué hora empieza el día."
       ],
       "general": [
@@ -3424,6 +3536,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un león que ruge puede expresar el impacto de una voz dominante o el deseo de dar suficiente fuerza a algo que llevas tiempo intentando decir.",
     "sections": {
       "introduction": [
+        "Soñar con un león rugiendo suele señalar una necesidad urgente de poner límites firmes o expresar una autoridad que se siente reprimida. La voz potente de la bestia representa un grito interior que pide ser escuchado ante situaciones donde se ha estado callando por miedo o timidez. Esta imagen se vincula a la tensión entre el instinto de defenderse y la costumbre de someterse a otros.",
+        "Si el rugido te da miedo, podrías sentir que tu propia voz es demasiado grande o que la situación es incontrolable. Por el contrario, si te sentes empoderado, significa que has alcanzado la madurez para enfrentar retos difíciles sin temer el rechazo. En ambos casos, el animal no es el enemigo, sino el mensajero de tu propia fuerza contenida.",
         "Estás ensayando una canción en una sala con paredes de madera. Al llegar a la nota más baja, una vibración hace temblar los cristales y todos dejan de tocar. Detrás de una ventana aparece un león con la boca abierta. El rugido siguiente mueve las hojas de tu partitura hasta que una cae debajo del piano. La directora levanta la mano para indicar que vuelvan a empezar. Cuando te toca cantar descubres que tu propia voz sale con una profundidad que nunca habías escuchado antes."
       ],
       "general": [
@@ -3485,6 +3599,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un cachorro de león puede representar una capacidad prometedora que aún requiere cuidado, paciencia y límites antes de que puedas confiarle responsabilidades mayores.",
     "sections": {
       "introduction": [
+        "Soñar con un cachorro de león suele indicar una energía vital que está despertando en ti. Es como si tuvieses una fuerza interior enorme esperando solo que encuentre su camino para salir a la superficie. Esa juventud y la mirada inquisitiva del animal reflejan una confianza que se está construyendo desde la base, lista para actuar pero aún sin la experiencia completa de un adulto.",
+        "Si sientes que este instinto te impulsa a liderar, es una señal de que tu potencial es inmenso y puedes guiar a otros con esa misma intensidad natural. Si por el contrario sientes que ese poder te genera ansiedad, es porque tu propia seguridad es frágil y necesitas tiempo para madurar antes de tomar el relevo.",
         "Te piden que sostengas un cachorro de león mientras preparan una caja para trasladarlo a otro recinto. Calculas que pesará lo mismo que el gato de tu hermana, pero al recibirlo tienes que apoyar los codos sobre una mesa. El cachorro bosteza y deja ver una fila de dientes diminutos. Después se queda dormido con una pata metida en el bolsillo de tu camisa. Alguien trae la caja y descubres que las instrucciones para abrirla están impresas justo debajo del cuerpo que sostienes entre los brazos."
       ],
       "general": [
@@ -3546,6 +3662,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un león negro puede hacer visible una forma de autoridad que percibes con intensidad aunque todavía desconozcas de dónde procede o cómo responderá.",
     "sections": {
       "introduction": [
+        "Dormir con un león negro suele relacionarse con una autoridad que se siente presente pero no reconocida conscientemente. Esa figura poderosa puede ser alguien en tu vida que influye sin que te des cuenta, o bien tu propio potencial que aún no has permitido que el mundo vea. La oscuridad del animal sugiere que este poder funciona en un plano interno, lejos de la luz de la atención social.",
+        "Si este sueño te genera sorpresa o respeto, es probable que sientas que estás esperando ser validado por ese poder que ya posees. Por el contrario, si sientes miedo o rechazo, es señal de que tu confianza se ha estrellado contra la realidad de que nadie te ve como es. Ambas lecturas dependen de cómo vivas esa sensación de ser observado o ignorado.",
         "Has salido al patio a buscar una pelota que cayó detrás de los maceteros. Una sombra se separa de la pared y cruza las baldosas sin hacer ruido. Crees reconocer al gato del vecino hasta que la figura pasa delante de una bicicleta y comprendes que es mucho más grande. Un león de melena negra empuja la pelota con la pata y se queda mirando cómo rueda hacia ti. Desde el balcón alguien pregunta si ya la encontraste. Tardas varios segundos en contestar porque todavía estás calculando la distancia."
       ],
       "general": [
@@ -3607,6 +3725,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un león blanco puede expresar la tensión entre destacar por una cualidad especial y conservar un espacio donde puedas descansar de las expectativas ajenas.",
     "sections": {
       "introduction": [
+        "Soñar con un león blanco suele evocar una autoridad inquebrantable que se mantiene por encima de las disputas comunes. Esta figura representa una fuerza poderosa y rara que inspira respeto sin necesidad de gritos ni demostraciones de fuerza física. Su presencia sugiere que en algún ámbito de tu vida existe una guía que observa y regula las cosas con una pureza que otros no logran alcanzar.",
+        "Si sientes que este animal te protege, probablemente necesitas confiar en esa capacidad interior para liderar con sabiduría y calma. Por el contrario, si te resulta intimidante, puede indicar que estás cargando con responsabilidades que te exigen ser perfecto. La clave está en cómo te sientes frente a ese ser majestuoso: si te da seguridad, es una señal de fortalecimiento; si te paraliza, sugiere que aún no has desarrollado la confianza para usar ese liderazgo.",
         "Acabas de salir de una exposición cuando decenas de personas levantan sus teléfonos frente a la escalinata. Un león blanco baja los peldaños con los ojos entrecerrados por el sol. Cada vez que se detiene aumentan los comentarios y alguien intenta acercarle una corona de papel. Tú sostienes un paraguas abierto para protegerte del calor. El león se acerca despacio y mete la cabeza debajo de la tela. De pronto todas las cámaras apuntan hacia el pequeño círculo de sombra que comparten los dos."
       ],
       "general": [
@@ -3668,6 +3788,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tigre puede representar una intensidad que atrae toda tu atención y te obliga a reconsiderar cómo moverte en un territorio que creías conocer.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre suele hablar de una energía que se ha acumulado dentro y ahora exige salir a relucir. Imaginar ese animal a tu lado no es solo una visión de fuerza bruta, sino una señal de que hay algo que grita por ser escuchado.",
+        "Si sientes que este poder te da alas, es que tu independencia y tu pasión están funcionando como un escudo necesario contra la opresión. Pero si ese mismo instinto te hace sentir amenazante, quizás el tigre representa una agresión hacia ti misma por no haber puesto límites claros en una relación. La clave no es el animal, sino cómo te sientes con él al verte.",
         "Estás colocando etiquetas en unos árboles para una excursión escolar. Llevas varias tarjetas entre los dientes cuando descubres que las franjas de luz sobre el camino empiezan a moverse en dirección contraria al viento. Un tigre sale de la vegetación y cruza delante de ti con una tranquilidad desconcertante. En la última tarjeta que tienes en la mano aparece dibujado exactamente el mismo animal. Miras el dibujo y después las huellas recientes sobre el barro. De pronto te parece muy difícil explicar a los niños lo que acabas de ver."
       ],
       "general": [
@@ -3729,6 +3851,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El ataque de un tigre puede expresar la impresión de que incluso un momento reservado para recuperar fuerzas exige estar pendiente de una amenaza.",
     "sections": {
       "introduction": [
+        "Soñar con un ataque de tigre suele señalar un miedo profundo a un enfrentamiento inesperado o una amenaza que desafía tus límites personales. Esa imagen de una bestia feroz que se lanza sobre ti refleja a menudo la tensión que sentimos cuando creemos que nos rodean personas o situaciones demasiado poderosas, capaces de lastimarnos sin previo aviso. La sensación de vulnerabilidad es clave aquí, ya que el animal no es solo un enemigo, sino un reflejo de algo que nos asusta por su imprevisibilidad.",
+        "Si sientes que esa agresión es real y peligrosa, el sueño puede indicar que necesitas establecer límites claros para protegerte. Por el contrario, si no te da miedo sentirlo, quizás ese miedo no sea solo por el ataque, sino por la incapacidad de aceptar que alguien te ofenda. La interpretación cambia si la amenaza te paraliza o si logras resistir la furia del animal.",
         "Te has agachado junto a una fuente para llenar la botella después de una subida larga. En la superficie metálica ves un reflejo naranja que se agranda de golpe. Un tigre salta desde el muro y golpea con una pata el borde de piedra. La botella sale despedida y empieza a rodar cuesta abajo. Consigues apartarte detrás de una columna mientras el agua sigue cayendo sobre tus zapatos. Desde el otro lado del muro alguien repite tu nombre y te pide que mires hacia arriba."
       ],
       "general": [
@@ -3790,6 +3914,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tigre blanco puede reflejar la experiencia de atraer miradas por algo poco habitual y el deseo de decidir cuándo acercarte a quienes observan.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre blanco, esa criatura mitológica de pelaje puro, suele señalar una fuerza única o una individualidad que rompe con lo común. Esa imagen evoca un instinto poderoso y raro que destaca de lo ordinario, recordando al sueño que algo o alguien en su vida lleva una carga diferente a la de los demás.",
+        "Si en el sueño se sentía poderoso, el subconsciente podría estar celebrando esa capacidad para ser diferente o a brillar sin necesidad de encajar. Por el contrario, si esa presencia aterrorizaba o se sentía solo rodeado, podría reflejar el miedo a ser juzgado por su propia singularidad o la dificultad de aceptar ese \"sello\" único que lleva.",
         "En el vestíbulo del hotel hay una pared de cristal que da a un patio cubierto de bambú. Mientras esperas el ascensor aparece un tigre blanco y se coloca exactamente a tu altura al otro lado del vidrio. Inclinas la cabeza y el animal repite el gesto. Una familia se acerca para verlo y enseguida llegan otras personas con cámaras. Cuando las puertas del ascensor se abren, el tigre se aparta de todos y regresa a un rincón donde apenas se distinguen sus rayas entre las hojas."
       ],
       "general": [
@@ -3851,6 +3977,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tigre negro puede representar una fuerza que reconoces en ciertos gestos familiares y que todavía estás aprendiendo a distinguir de las expectativas ajenas.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre negro suele indicar una fuerza poderosa y compleja que se esconde detrás de la superficie, como una pasión desbordante o una agresión contenida que no se manifiesta abiertamente. Esa bestia oscura representa un poder interno o externo que es difícil de prever porque no sigue las reglas habituales del comportamiento, actuando con una intensidad que puede asustar si no se entiende su origen.",
+        "Si sientes que este animal te observa sin poder huir, es posible que estés reprimiendo una emoción fuerte o una intención que temes que salga a la luz. Por el contrario, si te sientes en el control de ese ser, significa que has logrado dominar un conflicto interno o una situación incierta con una valentía que no siempre se muestra.",
         "Has vuelto al taller para buscar una llave inglesa que necesitas en casa. Al encender la luz ves un tigre negro tumbado debajo del banco de trabajo. Entre las manchas de aceite del suelo apenas distingues dónde terminan sus patas. Abres un cajón y el animal levanta la cabeza justo al escuchar el sonido de las herramientas. Reconoces un movimiento que hacía tu padre cada vez que alguien tocaba sus cosas. Cierras el cajón con cuidado y por primera vez notas que llevas puesto su delantal."
       ],
       "general": [
@@ -3912,6 +4040,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tigre amistoso puede representar la posibilidad de convivir con una energía intensa sin tener que vigilarla constantemente ni renunciar a tu tranquilidad.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre amistoso sugiere que has encontrado una forma de gestionar tu propia intensidad sin que esta te consuma. Esa imagen evoca la capacidad de abrazar una fuerza poderosa, como una pasión o una emoción fuerte, y permitirla fluir sin que se convierta en una amenaza para tu paz mental.",
+        "Si sueñas con esa calma, probablemente estés integrando un cambio que te da seguridad ante situaciones que antes te asustaban. Si esa convivencia te parece extraña o difícil, podría significar que aún luchas contra la idea de dejar que esas energías intensas te definan.",
         "Has abierto un libro en el sofá y buscas con los pies la manta que suele caer al suelo. En lugar de lana encuentras un lomo tibio que sube y baja despacio. Un tigre descansa sobre la alfombra con la cabeza apoyada en tus zapatillas. Levantas el libro y el animal abre un ojo. Cuando vuelves a leer, acomoda las patas para dejarte un poco más de sitio. Al cabo de unas páginas descubres que estás leyendo en voz alta y que el tigre parece escuchar cada palabra."
       ],
       "general": [
@@ -3973,6 +4103,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tigre muerto puede expresar la desaparición de un temor antiguo y la necesidad de decidir qué hacer ahora con una libertad que habías dejado de imaginar.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre muerto sugiere que algo de la intensidad de tu vida se ha enfriado, como el final de una etapa muy dura pero poderosa. Esa imagen evoca la pérdida de una pasión que antes te movía con fuerza, tal vez porque la situación que generaba esa agresividad ya no existe.",
+        "Si sientes que la vida se ha vuelto aburrida, el sueño podría significar que ya no tienes la energía para luchar con la misma furia de antes. En cambio, si esa pérdida te duele, puede indicar que te sientes vacío tras dejar atrás un periodo difícil pero necesario de tu historia.",
         "Desde hace años das un rodeo para llegar al huerto porque en el camino corto vive un tigre. Esta mañana encuentras la verja abierta y al animal inmóvil bajo el árbol donde solía esconderse. Un cuidador te confirma que murió durante la madrugada. Avanzas unos metros con la cesta vacía y descubres que el sendero casi ha desaparecido debajo de las hierbas. Te sorprende cuánto echabas de menos el olor de aquellas hojas aplastadas bajo los zapatos y lo poco que recuerdas del recorrido hasta el huerto."
       ],
       "general": [
@@ -4034,6 +4166,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La persecución de un tigre puede representar una presión intensa que atraviesa la frontera entre tus obligaciones diarias y el tiempo que deseabas reservar para descansar.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre que te persigue suele simbolizar la sensación de estar atrapado por una presión inmensa o un rival muy fuerte que no deja escapar. Esa imagen de ser perseguido por una bestia peligrosa refleja bien cómo se siente cuando una situación se vuelve tan amenazante que parece imposible resistirla o evitarla.",
+        "Si el sueño te genera pánico, indica que sientes una ansiedad paralizante ante un conflicto que creces que no podrás controlar. En cambio, si lo sueñas con calma, podría significar que estás preparándote mentalmente para enfrentar ese desafío difícil. En ambos casos, el animal no es real, sino la proyección de tu propio miedo o la percepción de una fuerza externa que exige una reacción inmediata.",
         "Vuelves a casa con una caja de pasteles cuando oyes el golpe de unas patas sobre el pavimento. En el reflejo de una tienda ves a un tigre que cruza la calle detrás de ti. Sacas el teléfono para avisar que abran la puerta y descubres que tienes harina en los dedos. La pantalla apenas responde. A través de la ventana del comedor distingues a tu familia sentada alrededor de la mesa. Todos miran hacia el reloj mientras tú intentas recorrer los últimos metros sin dejar caer la caja."
       ],
       "general": [
@@ -4095,6 +4229,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Cuidar de un cachorro de tigre puede expresar la ilusión de acompañar un crecimiento cuyo alcance apenas empiezas a comprender.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre bebé puede indicar una fuerza en desarrollo que se muestra con mucha energía pero aún sin experiencia. Esta imagen capta esa etapa donde una pasión o una nueva capacidad nacen con gran valentía, aunque no han alcanzado todo su potencial todavía. El animal pequeño representa esa vitalidad cruda que busca su propio camino, a veces con un poco de imprudencia.",
+        "Si sueñas así mientras creces, quizás sientas que tu independencia está emergiendo y quieres probar tus propias aguas. Si eres mayor, podría significar que una parte de ti que aún no está totalmente madura te pide actuar con confianza. La actitud del tigre joven nos dice que la vida te está dando fuerzas nuevas para explorar, aunque aún no sepas cómo usarlas.",
         "El conductor del autobús pide que nadie deje paquetes en el pasillo. Levantas la cesta que llevas entre los pies y una cabeza rayada asoma por debajo de la manta. El cachorro te busca la mano con la nariz húmeda. Una niña pregunta si puede acariciarlo. Estás a punto de decirle que sí cuando ves los pequeños agujeros que dejaron sus uñas en el cuero del asiento. Faltan cuatro paradas para llegar a casa y recuerdas que tienes un gato."
       ],
       "general": [
@@ -4156,6 +4292,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tigre gigante puede dar proporciones visibles a una presencia que acapara tu atención incluso cuando permanece completamente quieta y en silencio.",
     "sections": {
       "introduction": [
+        "Soñar con un tigre gigante suele señalar una amenaza exagerada, intensidad avasalladora o un poder desproporcionado a la situación. La presencia de un depredador tan inmenso sugiere que algo en tu entorno se ha escalambrado, haciéndote sentir rodeado por una presión que parece imposible de controlar.",
+        "Si sientes terror puro, esto puede indicar que te sientes abrumado por una crisis o una demanda laboral que supera tus capacidades actuales. En cambio, si lo sueñas con calma o incluso con curiosidad, podría significar que estás dominando una situación difícil que otros temen, revelando una confianza oculta en tu propia fuerza.",
         "Desde el balcón del tercer piso puedes contar los pelos blancos del bigote del tigre. Su lomo llega a la altura de las ventanas y la punta de la cola barre las hojas de toda la calle. Abajo, el dueño de la panadería levanta la persiana como cada mañana. Quieres advertirle, pero el hombre pasa junto a una pata enorme sin levantar siquiera la vista. Cuando el animal respira, la ropa que tendiste anoche se infla de golpe contra la barandilla."
       ],
       "general": [
@@ -4217,6 +4355,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La presencia de un tiburón puede reflejar cómo evalúas una incertidumbre cuando cada persona a tu alrededor parece tener una opinión diferente.",
     "sections": {
       "introduction": [
+        "Soñar con un tiburón suele señalar un miedo profundo a una amenaza oculta que nos persigue sin que la sintamos directamente. Esa criatura que navega bajo el agua representa una dureza implacable y una fuerza que parece inevitable, como si nos aguardara un peligro que no hemos logrado ver ni evitar. La sensación de estar rodeado por algo grande y silencioso refleja cómo a veces nos asustan las circunstancias que no entendemos pero que nos limitan.",
+        "La interpretación cambia si la sensación predominante es terror o sorpresa; en ese caso, el tiburón advierte sobre una amenaza real que deberíamos evaluar con cuidado. Por el contrario, si el sueño se siente ligero o cálido, el tiburón simboliza una fuerza que necesitamos para protegernos de un adversario externo. En ambos casos, el animal nos invita a reconocer qué nos preocupa más: una amenaza que nos asusta o una protección que nos da seguridad.",
         "Alguien deja caer una naranja al mar y todos se asoman para verla flotar. Entre los reflejos aparece un triángulo gris que avanza en línea recta. Tu amigo sigue pelando otra naranja. Dice que seguramente es un delfín. Tú alcanzas a distinguir la forma de la cola y recoges los pies que llevabas un rato balanceando en el agua. La conversación continúa a tus espaldas mientras sigues con los ojos el recorrido de la aleta hasta perderla bajo el casco."
       ],
       "general": [
@@ -4278,6 +4418,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un ataque de tiburón puede mostrar la rapidez con que una experiencia agradable se convierte en una situación donde necesitas actuar y hacerte escuchar.",
     "sections": {
       "introduction": [
+        "Soñar con un ataque de tiburón suele señalar un peligro súbito o un miedo profundo a una traición que nos golpea sin previo aviso. Esa sensación de estar a merced de una fuerza implacable refleja cómo algunos conflictos emocionales nos hacen sentir atrapados y sin control ante situaciones que parecen imprevisibles y destructivas.",
+        "La interpretación cambia según cómo se viva esa experiencia: si el sueño genera una alerta y una necesidad de defenderse, se vincula a la necesidad de protegerse de una amenaza real o percibida en la vida diaria. En cambio, si la imagen produce una parálisis o un miedo abrumador, puede indicar que nos sentimos vulnerados por alguien que nos ha decepcionado, sintiendo que la confianza que teníamos ha sido destruida sin nuestra capacidad de reacción.",
         "El agua apenas te cubre los hombros. Desde donde estás se distingue perfectamente la toalla amarilla que tu hermana ha extendido sobre la arena. De pronto algo te golpea de costado y el mundo se llena de burbujas. Cuando recuperas el equilibrio ves la boca abierta del tiburón y levantas los brazos. Tu hermana te devuelve el saludo con una sonrisa. Intentas gritar su nombre y descubres que lo único que sale de tu garganta es un sonido muy pequeño."
       ],
       "general": [
@@ -4339,6 +4481,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tiburón muerto puede acompañar el final de una preocupación persistente y la sorpresa de seguir sintiendo algo por aquello que tanto temías.",
     "sections": {
       "introduction": [
+        "Sueñarlo con un tiburón muerto suele indicar el fin de una amenaza seria o un peligro que ya ha sido controlado. Esta imagen representa el alivio de dejar atrás algo que te asustaba, como una situación laboral difícil o un miedo que finalmente lograste enfrentar. El cuerpo inerte del depredador simboliza cómo la crisis ha perdido su poder letal y ya no controla tu vida.",
+        "Si sentías alivio al ver el animal muerto, es una buena noticia sobre cómo superaste una presión importante. Si, en cambio, la escena te hizo sentir vacío o depresivo, podría significar que al perder ese enemigo, también has perdido la motivación que tenía para sobrevivir o que ahora no sabes qué hacer sin esa lucha constante.",
         "El perro tira de la correa hacia una figura larga que la marea ha dejado entre las algas. Al principio crees que es un tronco. Después reconoces las branquias y las dos filas de dientes que sobresalen de la boca entreabierta. El tiburón lleva horas muerto. Te sorprende el impulso de taparle los ojos con la camiseta que llevas al hombro. Ayer habrías dado cualquier cosa por saber que ya no rondaba la pequeña cala donde tus hijos aprenden a nadar."
       ],
       "general": [
@@ -4400,6 +4544,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tiburón de dimensiones imposibles puede expresar la dificultad de estimar el alcance de algo cuando solo consigues observar una parte cada vez.",
     "sections": {
       "introduction": [
+        "Soñar con un tiburón gigante suele reflejar una amenaza que se siente desproporcionada respecto a la realidad. Imaginar una bestia inmensa que no cabe en la escena sugiere que el miedo domina tu pensamiento, haciendo que una preocupación menor pare una crisis inminente. Ese monstruo gigante simboliza la ansiedad por perder el control o la sensación de estar atrapado por fuerzas que parecen imposibles de dominar.",
+        "Si el miedo paraliza tu respiración, quizás te sientes abrumado por una responsabilidad que crees que no puedes manejar. Por el contrario, si el animal te asalta pero te deja intacto, puede indicar que el estrés es real pero manejable si dejas de temerle. En ambos casos, lo importante es recordar que el enemigo no es tan grande como lo pintas en tu cabeza.",
         "El suelo de la excursión en barco tiene un panel de cristal. Los niños se turnan para contar peces de colores hasta que una franja gris cubre toda la ventana. Primero pasa un ojo del tamaño de una rueda. Luego aparecen unas líneas verticales y después nada más que piel durante lo que parecen varios minutos. Miras el reloj. El guía ha dejado de hablar por el micrófono. Cuando por fin aparece la cola, descubres que llevas todo ese tiempo apretando la entrada de papel."
       ],
       "general": [
@@ -4461,6 +4607,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Compartir el agua con tiburones puede reflejar el esfuerzo de participar en un ambiente exigente conservando la libertad de elegir tu propia distancia.",
     "sections": {
       "introduction": [
+        "Nadar con tiburones suele indicar que estás enfrentando un peligro real con una mezcla de miedo y valentía. Imagina que el agua es un ambiente donde el control se escapa de las manos, pero el cuerpo sigue moviéndose con intención y dirección. Esa sensación de riesgo calculado refleja cómo manejas la tensión en una situación donde la amenaza está presente pero controlada.",
+        "La interpretación cambia según lo que sientas bajo la superficie: si el miedo te ahoga, significa que sientes que estás atrapado sin poder retirarte; si la adrenalina te empuja, indica que aceptas el desafío como una prueba de fuerza. El peso de la situación depende de si ves a los tiburones como enemigos a vencer o como fuerzas que te obligan a adaptarte para no ser arrastrado.",
         "El instructor te entrega unas gafas con una pequeña raya en el cristal izquierdo. Al sumergirte descubres que la raya coincide con el borde de una aleta. Un tiburón pasa a tu lado y otros dos describen un círculo amplio alrededor del grupo. Escuchas tu respiración dentro del tubo. Habías ensayado una señal para pedir que te sacaran del agua, pero al mirar hacia la escalera decides quedarte una vuelta más. Te llama la atención la elegancia con que giran todos juntos."
       ],
       "general": [
@@ -4522,6 +4670,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tiburón negro puede concentrar la atención en aquello que cuesta identificar cuando faltan detalles y la imaginación completa las partes oscuras.",
     "sections": {
       "introduction": [
+        "Soñar con un tiburón negro suele evocar una amenaza que se esconde detrás de algo que creías seguro. Esa bestia de color oscuro representa una dureza repentina que no se ve desde lejos, como un cambio de actitud inesperado de alguien cercano o una oportunidad que se cierra de golpe. La sensación de peligro oculto surge cuando el entorno se vuelve hostil sin previo aviso.",
+        "Si sentiste miedo o parálisis, probablemente te sientes abrumado por una situación que no puedes controlar y que se siente inminente. Si, en cambio, el tiburón no te asustaba y ni siquiera te miraba, quizás ese conflicto emocional se está resolviendo solo, ya que el miedo es lo que suele intensificar la sensación de peligro.",
         "Desde el restaurante del acuario ves pasar cientos de peces plateados detrás del cristal. Una mancha negra interrumpe el desfile y durante un instante crees que alguien ha apagado una de las luces del tanque. Entonces la mancha gira y reconoces el perfil de un tiburón. Su piel parece absorber todos los reflejos salvo un pequeño punto blanco junto al ojo. Llamas al camarero para preguntarle el nombre de la especie. Cuando vuelve con una ficha de colores ya no consigues encontrarla."
       ],
       "general": [
@@ -4583,6 +4733,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Sentir que un tiburón te persigue puede reflejar el desgaste de intentar avanzar mientras compruebas a cada instante cuánto te separa de una preocupación.",
     "sections": {
       "introduction": [
+        "Soñar con un tiburón que te persigue suele indicar que sientes una amenaza inescapable que te bloquea el avance. Esa sensación de ser cazar por una fuerza superior refleja a menudo el miedo a ser el blanco de una rivalidad implacable o a perder el control en una situación donde no ves salida. La imagen del animal en el agua representa un peligro que te rodea, generando una ansiedad constante por tu seguridad.",
+        "Si este sueño te causa pánico intenso, es probable que estés viviendo una situación real donde te sientes vulnerable y sin recursos para defenderte. Por el contrario, si lo sueñas mientras te sientes tranquilo, puede ser una forma de tu mente procesar un miedo antiguo o prepararte para un desafío difícil. En ambos casos, el sueño actúa como un espejo de tu estado emocional actual.",
         "La cuerda que divide la zona de baño termina en una boya roja. Acabas de pasarla cuando escuchas a alguien silbar desde la cubierta. Una aleta corta la superficie detrás de ti. Cambias de dirección y la aleta también gira. Cada vez que levantas la cabeza para comprobar dónde está pierdes el ritmo de las piernas. Tu primo baja una escalera metálica al agua. Consigues ver hasta la pequeña etiqueta azul del último peldaño y aun así parece que nunca vas a tocarlo."
       ],
       "general": [
@@ -4644,6 +4796,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver un tiburón en agua transparente puede expresar lo que ocurre cuando por fin reconoces las dimensiones y el recorrido de una dificultad.",
     "sections": {
       "introduction": [
+        "Soñar con un tiburón en agua transparente suele señalar que una amenaza real está a la vista, sin escondites que la oculten. Imaginar un depredador nadando libremente sugiere que has identificado un riesgo concreto en tu entorno, tal vez una persona o una situación que ya no esconde sus intenciones.",
+        "Si en el sueño te sentías tranquilo, el peligro podría ser algo que ahora controlas o que has preparado para enfrentar. Pero si la visión te causaba miedo intenso, quizás sientes que la claridad no te da paz, sino una presión constante. La diferencia radica en cómo procesas esa realidad: en uno lo ves como un desafío manejable, en otro como una fuente de ansiedad incontrolable.",
         "En la foto que acabas de tomar desde la pasarela se distinguen las conchas del fondo. Amplías la imagen para enseñarle a tu padre un pequeño cangrejo y descubres un tiburón junto al primer escalón. Levantas la vista del teléfono. Ahí sigue, perfectamente visible en el agua turquesa, con su sombra dibujada un poco más abajo sobre la arena. Tu padre quiere saber si aún piensas bajar. Le pides que espere mientras observas hacia dónde se dirige la cabeza del animal."
       ],
       "general": [
@@ -4705,6 +4859,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La mordida de un tiburón puede representar el momento en que una inquietud deja de parecer lejana y empieza a afectar una actividad concreta.",
     "sections": {
       "introduction": [
+        "Soñar con una mordida de tiburón suele señalar una pérdida súbita o una traición dolorosa que ha alterado tu vida de forma inesperada. La imagen de ser atacado por una bestia fuerte que no puedes controlar refleja cómo te sientes atrapado ante una amenaza que surge sin previo aviso, dejando sin fuerzas para defenderte inmediatamente.",
+        "Si el sueño surge tras un conflicto reciente, podría indicar que sientes traición por alguien que confiabas ciegamente, tal como lo haría un tiburón que se acerca a atacar. En cambio, si sientes miedo por una situación incierta, el sueño puede representar el terror de caer en una situación peligrosa donde no tienes control sobre el resultado final.",
         "Estás sentado sobre una nevera portátil con un pie apoyado en la rodilla de tu hermano. Él aparta la arena con una botella de agua y alrededor del tobillo aparecen varias marcas pequeñas en forma de media luna. Recuerdas perfectamente al tiburón soltándote cuando llegó la segunda ola. Lo extraño es que ahora te preocupa más el zapato que tienes que ponerte mañana para tocar en el desfile. Tu hermano busca el otro zapato entre las bolsas y te pregunta si puedes mover los dedos."
       ],
       "general": [
@@ -4766,6 +4922,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Soñar con un búho puede expresar el valor de observar en silencio cuando una búsqueda apresurada ya ha agotado las respuestas más evidentes.",
     "sections": {
       "introduction": [
+        "Soñar con un búho suele señalar una fase de reflexión profunda donde tu intuición te guía a ver soluciones que los demás pasan por alto. Esa criatura que observa desde lo alto representa esa voz interior que te dice que algo no encaja en la superficie, aunque todo parezca normal a primera vista.",
+        "Si el animal te acompañaba en silencio, probablemente buscabas entender una situación confusa sin tener miedo a descubrir la verdad. Si te sentías small frente a su mirada penetrante, quizás temes que alguien te juzgue por algo que aún no has resuelto. Ambas lecturas dependen de si el sueño te da fuerzas o te hace sentir observado.",
         "Has vaciado tres veces el cajón del escritorio buscando una carta. Cuando te agachas para comprobar si se deslizó detrás del mueble, ves dos ojos redondos al otro lado de la ventana. Un búho se ha posado en la barandilla. Gira la cabeza hacia el suelo y tú sigues la dirección de su mirada. Debajo de la alfombra asoma una esquina de papel azul. Al levantarla descubres un sobre dirigido a tu madre con una letra que reconoces de inmediato."
       ],
       "general": [
@@ -4827,6 +4985,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El búho blanco puede representar una diferencia sutil que se vuelve perceptible justo cuando empiezas a mirar con más calma algo aparentemente uniforme.",
     "sections": {
       "introduction": [
+        "Soñar con un búho blanco suele señalar una claridad mental repentina o la llegada de una guía interna que ilumina un camino oscuro. Esta ave representa una visión pura y profunda que surge justo cuando se necesita una perspectiva nueva para entender mejor una situación compleja. Su presencia indica que tu instinto o tu sabiduría interior están activándose para ofrecerte respuestas que antes parecían inalcanzables.",
+        "Si sientes paz y claridad, es una señal de que estás listo para confiar en tu guía espiritual y encontrar soluciones. Si te sientes observado o asustado, podría significar que esa nueva perspectiva te obliga a confrontar aspectos de tu personalidad que no querías reconocer, generando cierto miedo ante el cambio.",
         "Desde el tren ves una sucesión de campos blancos separados por cercas de madera. En uno de los postes hay un montón de nieve de forma curiosamente redonda. El tren se detiene y tienes tiempo de dibujarlo con el dedo sobre el vidrio empañado. Entonces el montón abre dos alas enormes. Un búho blanco cruza las vías y se instala a pocos metros de tu ventana. La mujer del asiento de enfrente te presta sus gafas para que puedas verle mejor la cara."
       ],
       "general": [
@@ -4888,6 +5048,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un búho negro puede dar forma a una presencia discreta que despierta preguntas precisamente porque todavía sabes muy poco acerca de ella.",
     "sections": {
       "introduction": [
+        "El búho negro suele señalar una intuición fuerte que el sueño interpreta como un sabiduría oculta esperando ser comprendida. Imagina esa visión penetrante y misteriosa que te dice algo que la lógica aún no alcanza, como un conocimiento antiguo que reside en el silencio de tu propio ser. Esta imagen representa esa chispa interior que ilumina caminos que no se ven desde fuera, invitando a confiar en esa percepción interna que guía sin explicaciones.",
+        "Si te sentiste tranquilo con esa visión, significa que aceptas tu capacidad para entender lo desconocido y buscas esa guía única. Si te aterra o asusta, puede que sientas inseguridad con esas intuiciones, temiendo que no sean reconocidas por los demás. Ambas reacciones reflejan cómo procesas esa sabiduría interior: como un tesoro seguro o como un peligro incierto.",
         "Estás a punto de cerrar el taller cuando oyes un golpecito sobre el techo de metal. Apagas la radio y el sonido se repite dos veces. Subes a una caja de herramientas para mirar por el tragaluz. Entre las ramas de un árbol se recorta una figura negra con dos ojos de color ámbar. El búho levanta una pata y ves caer una semilla sobre el techo. Te ríes al recordar todas las veces que habías llamado al vecino para que revisara las tuberías."
       ],
       "general": [
@@ -4949,6 +5111,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La mirada fija de un búho puede expresar el peso que adquiere tu propia evaluación cuando crees que alguien espera una respuesta de ti.",
     "sections": {
       "introduction": [
+        "Soñar con un búho que te observa a menudo refleja esa sensación de ser constantemente vigilado, como si hubiera un ojo atento en la oscuridad que revisa tus acciones. Ese ave nocturna puede simbolizar una conciencia interior que ha estado presente durante mucho tiempo, recordando detalles que hemos intentado olvidar o evadir conscientemente. Su mirada fija sugiere que algo en tu subconsciente no ha sido capaz de dejar de monitorear tu estado emocional o tus decisiones recientes.",
+        "Si sientes que esa mirada te genera una gran ansiedad y miedo, el sueño podría indicar que has estado reprimiendo una verdad o un miedo profundo que ahora te resulta incómodo reconocer. En cambio, si esa presencia te da una sensación de calma o claridad, tal vez esa misma conciencia interior te está ayudando a enfrentar una situación difícil con mayor sabiduría y perspectiva.",
         "En la mesa hay dos llaves de pisos distintos y un contrato que debes firmar antes del mediodía. Cada vez que acercas la mano a una llave, el búho posado sobre la silla de enfrente gira la cabeza. Haces la prueba de mover las dos a la vez. El ave deja las llaves de lado y te mira directamente a los ojos. Pasan varios segundos hasta que te das cuenta de que llevas todo ese rato intentando adivinar cuál de los dos pisos prefiere el búho."
       ],
       "general": [
@@ -5010,6 +5174,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Encontrar un búho muerto puede evocar la ausencia de una orientación familiar y la tarea de aprender a reconocer otras señales por tu cuenta.",
     "sections": {
       "introduction": [
+        "Soñar con un búho muerto suele señalar que alguna intuición profunda o consejo valioso que tenías a mano ha quedado sin ser utilizado en el momento oportuno. Esta imagen evoca una sabiduría que, aunque sigue ahí, parece haber perdido su fuerza o su utilidad práctica en tu vida actual. El ave muerta representa esa capacidad de ver lo que otros no ven que ya no ilumina tu camino como antes.",
+        "Si sientes que la situación ha mejorado, esto puede significar que tu percepción ya no es necesaria y que has encontrado otra forma de entender la realidad. Sin embargo, si esa situación aún es incierta, el sueño podría advertir que estás perdiendo una pista clave que podría haber cambiado el rumbo de tu decisión. Ambas lecturas dependen de si sientes alivio por avanzar o frustración por no aprovechar el conocimiento disponible.",
         "Tu abuela decía que era hora de cerrar el gallinero cuando el búho empezaba a cantar. Esta tarde llevas un buen rato esperando junto a la puerta con el manojo de llaves. El cielo se vuelve violeta y las gallinas entran por su cuenta. Al rodear la casa encuentras al búho muerto entre las macetas de barro. Te agachas y descubres que desde allí puedes ver el viejo reloj de la cocina, detenido desde hace años a las seis y cuarto."
       ],
       "general": [
@@ -5071,6 +5237,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El vuelo silencioso de un búho puede reflejar el deseo de realizar un cambio importante sin tener que anunciar cada paso por adelantado.",
     "sections": {
       "introduction": [
+        "Soñar con un búho volando suele señalar que tu intuición interna se ha puesto en marcha para ofrecer claridad en medio del caos. Imagina esa ave como un observador silencioso que, desde una altura superior, percibe patrones y conexiones que a menudo nos escapan a la vista inmediata. Esta imagen captura esa sabiduría que se mueve con gracia, transformando la incertidumbre en una perspectiva más amplia y serena.",
+        "Cuando sueñas así, podría sentirte empoderado al confiar en esa voz interior que guía tus decisiones, sintiendo que ya tienes respuestas antes de actuar. En cambio, si sientes temor o extrañeza ante el pájaro, quizás te sientes abrumado por la necesidad de interpretar todo, sintiendo que ese conocimiento superior te hace sentirte distante o inalcanzable en tu vida cotidiana.",
         "Los últimos invitados están recogiendo las sillas de la fiesta cuando una sombra cruza el mantel. Esperas oír el aleteo de una paloma, pero solo suenan las botellas vacías dentro de una caja. Al levantar la vista descubres un búho que pasa entre dos guirnaldas de papel sin moverlas. Da una vuelta sobre el patio y sale por el arco de la entrada. Tu amiga sigue explicando cómo piensa despedirse de su jefe. De pronto sabes exactamente qué quieres hacer mañana."
       ],
       "general": [
@@ -5132,6 +5300,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Escuchar un búho de noche puede revelar cómo buscas compañía o una referencia conocida durante las horas en que una preocupación parece ocuparlo todo.",
     "sections": {
       "introduction": [
+        "Soñar con un búho de noche suele señalar una claridad repentina en medio de la confusión, como si de repente entendieras algo que antes te resultaba incierto. Este ave nocturna representa esa percepción que aparece cuando tus defensas bajan, ofreciendo una verdad que emergió de la oscuridad y el incertidumbre que habitaba tu mente. Su presencia indica que el laberinto mental que intentabas atravesar ha encontrado un camino seguro hacia la comprensión.",
+        "La interpretación depende de tu estado actual: si sientes alivio, es un signo de que un enigma se ha resuelto y la ansiedad ha disminuido. Por el contrario, si sientes temor o extrañeza, quizás esa claridad te obliga a enfrentar algo incómodo que no querías admitir. En ambos casos, la imagen no predice el futuro, sino que refleja cómo tu mente procesa la transición de la duda a la certeza.",
         "Son las tres y doce cuando vuelves a mirar el teléfono. Has dejado la ventana entreabierta y desde el limonero llega el canto grave de un búho. Cuentas los segundos hasta que se repite. Al cuarto intento descubres que otro animal responde desde el terreno de enfrente. Te sientas en el borde de la cama para escuchar mejor. El mensaje que esperabas todavía no ha llegado, pero durante unos minutos se te olvida comprobar si la pantalla se ha encendido de nuevo."
       ],
       "general": [
@@ -5193,6 +5363,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un búho gigante puede expresar el peso de una opinión que aprecias tanto que llega a condicionar decisiones aparentemente pequeñas dentro de tu hogar.",
     "sections": {
       "introduction": [
+        "Soñar con un búho gigante suele señalar una sensación de ser observado intensamente o una sensación de ser abrumado por un problema que parece demasiado grande para enfrentarlo. Esa imagen de un ave enorme a lo lejos puede reflejar cómo nos sentimos vigilados constantemente por la opinión de otros o cómo nos sentimos incapaces de asumir la responsabilidad de una situación que exige un esfuerzo desproporcionado a nuestro alcance.",
+        "Si esa presencia te hace sentir expuesto y vulnerable, quizás sientas que nadie te da la oportunidad de hablar o que te juzgas por no ser lo suficientemente visible. En cambio, si ese ave te transmite una sabiduría silenciosa y calma, es posible que estés procesando una lección difícil que necesitas internalizar para superar una crisis personal.",
         "La sombra del búho cubre las dos ventanas del comedor. Al principio agradeces que por fin haya un poco de sombra en la mesa donde preparas las cuentas del mes. Luego oyes un crujido sobre tu cabeza y ves caer polvo encima de la calculadora. Sales a la calle en zapatillas. El búho ocupa el tejado entero y sostiene entre las garras una rama del tamaño de un poste. Cuando intentas entrar de nuevo, baja la cabeza para mirar cuánto has escrito."
       ],
       "general": [
@@ -5254,6 +5426,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un búho que habla puede reunir la autoridad de una voz conocida y la necesidad de formular una respuesta que solo tú puedes ofrecer.",
     "sections": {
       "introduction": [
+        "Soñar con un búho que habla suele indicar que encuentras una respuesta clara en tu mente que antes te parecía confusa. Imagina que ese ave es una voz interior que te ha dado una guía directa sobre algo que has estado tratando de entender desde hace tiempo. Esta conexión te permite ver la situación con mayor perspectiva y sentir que los misterios se están resolviendo solos.",
+        "Si esto te da paz, significa que has logrado integrar esa nueva información y aceptarlo como verdad. Pero si esa voz te produce inquietud, podría reflejar que sientes presión por actuar según unas directrices que no son totalmente tuyas. Ambas opciones dependen de cómo te recibas ese mensaje y qué impacto tiene en tu confianza actual.",
         "El búho está sentado encima del letrero de la parada y tiene la voz exacta de tu abuela. Te pregunta cuál de los autobuses llega al mercado viejo. Señalas el número que acabas de ver pasar y el ave te corrige con mucha educación. El mercado cerró hace quince años, dice. Antes de que puedas preguntarle para qué quiere ir entonces, te ofrece una moneda de cobre y espera. En el banco hay una bolsa de tela con dos limones y una receta escrita a mano."
       ],
       "general": [
@@ -5315,6 +5489,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La visita de una mariposa puede señalar un momento de transición en el que todavía estás descubriendo qué deseas conservar y qué puedes soltar.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa suele señalar un cambio profundo y necesario que está pasando en tu interior. Esta imagen captura esa sensación extraña de ligereza que sientes al dejar atrás viejos hábitos para adoptar una nueva forma de ser. La delicadeza del insecto recuerda que este proceso requiere cuidado y que no se trata de romper, sino de renacer en un estado más ligero.",
+        "Si te sientes empoderado por la transformación, la mariposa representa una liberación y la bienvenida a una versión mejor de ti mismo. Si, en cambio, la ves como algo frágil o inestable, podría reflejar tu miedo a perder tu esencia mientras intentas adaptarte a la nueva realidad.",
         "Acabas de cerrar la última caja de la mudanza cuando una mariposa naranja entra por la ventana. Se posa en la tira de cinta adhesiva que sobresale del cartón y mueve las alas muy despacio. Buscas unas tijeras para cortar la cinta sin tocarla. Al volver descubres que se ha instalado sobre la etiqueta donde escribiste la dirección nueva. Te sientas en el suelo a esperar. Es la primera vez en toda la semana que tienes la casa vacía para ti."
       ],
       "general": [
@@ -5376,6 +5552,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una mariposa blanca puede evocar la ligereza de un recuerdo familiar que regresa de pronto durante una tarea aparentemente corriente.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa blanca suele evocar la idea de una transición interior hacia un estado más sereno o puro. Esta imagen connota a menudo una liberación del estrés diario, permitiendo que la mente encuentre un refugio de calma sin juicios externos. Se trata de un momento donde lo innecesario se desvanece para dar paso a una claridad natural en los pensamientos.",
+        "La interpretación cambia según cómo se vivió ese encuentro: si la mariposa se acercó con curiosidad, puede señalar una apertura para abrazar nuevas ideas con esperanza. En cambio, si la criatura se fue sin que pudieras agarrarla, podría reflejar una sensación de que tu nuevo comienzo se ve amenazado por incertidumbres o miedos que aún no has superado.",
         "Estás descolgando la ropa seca cuando un pañuelo blanco se escapa de la cesta. Extiendes la mano para recuperarlo y descubres que entre los dedos casi has encerrado una mariposa. La ves subir hasta la cuerda más alta y quedarse allí junto a las sábanas. Desde la cocina llega el ruido de una cuchara contra un vaso. Vas a llamar a tu abuelo para que salga a verla y en ese momento recuerdas que la casa se vendió hace varios años."
       ],
       "general": [
@@ -5437,6 +5615,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una mariposa negra puede poner en primer plano la distancia entre lo que te enseñaron a temer y lo que percibes cuando miras por ti mismo.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa negra suele hablar de un cambio profundo e inesperado que desafía tu imaginación. Este insecto oscuro no representa necesariamente algo malo, sino una transformación personal que ocurre fuera de tu control, como una evolución interna que nadie puede ver ni predecir. La imagen evoca la sensación de estar en medio de un duelo o de procesar emociones complejas que se manifiestan de forma sutil y misteriosa.",
+        "Si esta aparición te da miedo, es posible que estés asustado por la pérdida de algo familiar o por un cambio que no comprendes completamente. En cambio, si te sientes tranquilo o incluso fascinado, significa que aceptas esta nueva fase con curiosidad. La mariposa negra actúa como un mensajero de adaptabilidad, indicando que estás listo para transformarte aunque el proceso no se vea claro a simple vista.",
         "Tu tía deja el cuchillo sobre la tabla de cortar y corre a abrir la puerta. Una mariposa negra está dando vueltas alrededor de la lámpara de la cocina. Tu hija acerca una silla para verle las alas y descubre una franja azul que aparece cada vez que el insecto pasa frente a la bombilla. Escuchas a tu tía murmurar una frase de tu infancia. Antes de repetirla en voz alta miras a la niña, que acaba de sacar sus lápices para dibujarla."
       ],
       "general": [
@@ -5498,6 +5678,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una mariposa de colores puede expresar el placer de descubrir facetas diferentes de una misma experiencia sin tener que elegir enseguida una sola versión.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa de colores suele señalar un momento de cambio creativo y alegría en tu vida. Esa figura vibrante representa una fase de expresión personal donde tu imaginación se libera para transformar tus preocupaciones en algo más vivo y ligero.",
+        "Si sientes que estas ideas te llenan de energía, el sueño confirma que tu mundo interior está floreciendo y que tus esfuerzos artísticos o emocionales están pagando frutos. Pero si te asustan los cambios repentinos, puede que sientas miedo a perder el control de tu rutina estable. Ambas lecturas dependen de cómo sientas esa sensación de libertad o alteración en tu propio día a día.",
         "En la tienda de pinturas has reunido ocho muestras para el cuarto que vas a convertir en estudio. Mientras las ordenas junto a la puerta, una mariposa se posa en el borde de la mesa. Desde tu lado parece azul intenso. La vendedora insiste en que es amarilla y te invita a cambiar de sitio. Al rodear la mesa descubres que tiene razón. Vuelves a tu posición y el azul reaparece. La vendedora se guarda el catálogo y empieza a buscar una lupa."
       ],
       "general": [
@@ -5559,6 +5741,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una mariposa muerta puede acompañar la despedida de un proyecto breve que dejó recuerdos valiosos aunque tomara un rumbo distinto del esperado.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa muerta puede indicar que algo de lo que esperabas o deseabas ha quedado en suspenso o no se ha cumplido como planeabas. Esta imagen suele hablar de un cambio que quedó a medias, donde el potencial o la esperanza se desvanecen antes de que la transformación finalice.",
+        "Es posible que el sueño refleje la tristeza de ver cómo una oportunidad se desvanece sin dejar rastro, dejando al sueñante con la sensación de que algo valioso se ha perdido. También podría significar que no se encuentra la fuerza suficiente para completar ese paso adelante, generando una profunda inseguridad sobre la propia capacidad para transformarse o adaptarse a nuevas situaciones.",
         "El manual de jardinería lleva años en el estante más alto. Lo bajas para buscar instrucciones sobre los rosales y entre dos páginas encuentras una mariposa seca. Una de las alas ha dejado una huella de polvo naranja sobre el dibujo de una raíz. Al lado hay una fecha escrita con lápiz. Reconoces el verano en que intentaste abrir una pequeña tienda de plantas con una amiga. Buscas el teléfono para enviarle una foto y dudas antes de tocar su nombre."
       ],
       "general": [
@@ -5620,6 +5804,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una mariposa gigante puede representar una ilusión que ha crecido tanto que ahora necesitas reconsiderar cuánto lugar ocupa entre tus otras prioridades.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa gigante suele simbolizar una transformación personal muy marcada, donde los cambios internos se sienten abrumadores. Esa sensación de algo inmenso volar sobre uno puede indicar que una nueva etapa en tu vida te parece demasiado grande para procesar con calma. Es como si una metamorfosis profunda estuviera ocurriendo dentro de ti, pero tu mente aún lucha por adaptarse a la magnitud de ese salto cualitativo.",
+        "Si sientes que este cambio es un alivio, la mariposa gigante representa una liberación de viejas limitaciones y una expansión de tu potencial. Sin embargo, si esa misma sensación te genera pánico o inseguridad, significa que te sientes desbordado por la velocidad de tu propia evolución. En ambos casos, el tamaño excesivo de la imagen refleja cómo tu subconsciente está amplificando la importancia de esta transición, ya sea para celebrar su nacimiento o para advertir de la vulnerabilidad que conlleva.",
         "El ensayo de la obra escolar empieza en diez minutos y todavía faltan dos botones del disfraz. Al desplegar las alas de cartón sobre la cama notas que se mueven solas. Una mariposa tan grande como la puerta sale de debajo de la tela y se instala en el respaldo de la silla. Cada aleteo hace volar los papeles del escritorio. Tu hijo entra con los zapatos en la mano y pregunta si también puede llevarla al escenario para que la vean sus amigos."
       ],
       "general": [
@@ -5681,6 +5867,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Que una mariposa se pose sobre ti puede reflejar la ternura de sentirte elegido y la dificultad de actuar con naturalidad mientras alguien te observa.",
     "sections": {
       "introduction": [
+        "Soñar con una mariposa que toca tu piel suele interpretarse como un mensaje de calma o una invitación a cambiar de perspectiva. Imagina que ese contacto suave es como una brisa inesperada que te recuerda que no todo debe ser rígido o rígido en tu vida diaria.",
+        "Si te sentiste tranquila al ser tocada, es probable que estés viviendo un momento de renovación interna o que recibas un apoyo inesperado. Pero si esa sensación te resultó intrusa o extraña, podría reflejar que sientes que algo externo te invade sin que tú lo hayas pedido tú mismo.",
         "Te quedan cinco minutos para llegar a la estación. Consultas la hora y una mariposa se posa sobre el cristal del reloj. Intentas girar la muñeca lo justo para ver las agujas sin molestarla. Un hombre que pasea a su perro se detiene para tomar una foto. Al otro lado de la plaza se oye el anuncio del tren. Podrías echar a correr, pero por algún motivo te parece muy importante esperar a que el insecto decida por su cuenta cuándo marcharse."
       ],
       "general": [
@@ -5742,6 +5930,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Muchas mariposas pueden expresar el entusiasmo de recibir varias posibilidades a la vez y el esfuerzo de elegir a cuál prestar atención primero.",
     "sections": {
       "introduction": [
+        "Sueñando con muchas mariposas suele indicar un cambio a gran escala o una renovación colectiva que está transformando tu entorno. Estas pequeñas metamorfosis que ocurren simultáneamente reflejan cómo tu vida interior se ha vuelto más fluida y receptiva a nuevas energías, donde lo que antes era estático ahora se mueve con una ligereza constante.",
+        "Si sientes emoción por este movimiento, es posible que estés vivo a una oportunidad única para reinventarte o que tu entorno esté cambiando a tu favor. Por el contrario, si te sientes abrumado por el caos de la actividad, podrías estar experimentando un estrés por demasiadas decisiones simultáneas que te impiden concentrarte en un solo objetivo, lo que genera una sensación de inestabilidad.",
         "El camino al vivero está cubierto de hojas amarillas. Cuando tu amiga da el primer paso, todas las hojas levantan el vuelo. Cientos de mariposas pasan a la altura de tu cara y durante unos segundos pierdes de vista a los demás. Intentas seguir a una que tiene dos puntos rojos cerca de las antenas. Cada vez que crees reconocerla encuentras otras cuatro iguales. Al despejarse el camino descubres que tus amigos han tomado una desviación que antes estaba oculta entre la hierba."
       ],
       "general": [
@@ -5803,6 +5993,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Presenciar la transformación de una mariposa puede expresar tu relación con los periodos de preparación que preceden a un cambio visible para los demás.",
     "sections": {
       "introduction": [
+        "Soñar con una transformación en mariposa sugiere que estás en un periodo de cambio interno profundo y necesario. Este proceso se describe como frágil porque requiere mucha delicadeza para no perder tu esencia, pero también es gradual al necesitar tiempo para adaptarte a nuevas formas de ser. Al final, esa metamorfosis se presenta como liberadora, indicando que estás listo para dejar atrás lo viejo y ver el brillo de lo nuevo.",
+        "Si sientes una emoción de emoción y alivio, es probable que estés procesando un crecimiento personal que necesitabas vivir. En cambio, si te asustan las marcas de ese cambio, quizás estás luchando contra la incertidumbre de perder tu identidad actual. Ambas situaciones reflejan cómo tu mente intenta integrar nuevas realidades con diferentes intensidades emocionales.",
         "Llevas semanas anotando en una libreta cualquier variación en la crisálida que cuelga del balcón. Esta mañana descubres una grieta diminuta y corres a buscar a tu hijo. Cuando regresan, la mariposa ya está fuera. Tiene las alas arrugadas y apenas consigue sujetarse a la rama. Tu hijo pregunta si hay que ayudarla a volar. Mientras buscas una respuesta ves que las alas empiezan a extenderse muy lentamente y que el color aparece primero en los bordes más alejados del cuerpo."
       ],
       "general": [
@@ -5864,6 +6056,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El fuego puede expresar la intensidad de algo que te reúne con otras personas y que también necesita límites para seguir siendo agradable.",
     "sections": {
       "introduction": [
+        "Soñar con fuego suele hablar de una energía interior intensa, donde la pasión y el calor de la vida mezclan momentos de creación con el riesgo de quemarse. Imagina ese fuego no como algo malo, sino como una llama viva que puede purificar cosas viejas o, si no se cuida, convertir la ira en una fuerza destructiva que te quema a ti mismo.",
+        "Si lo sueñas con miedo, quizás sientas que una emoción fuerte te ahoga o que no controlas bien tu temperamento en momentos difíciles. Por el contrario, si lo sueñas con alegría, puede indicar que vives una etapa de gran transformación personal donde la pasión te da valor y te impulsa a cambiar lo que ya no sirve.",
         "Durante la cena se corta la electricidad y tu hermano enciende una vela dentro de un vaso. La luz rebota en los cubiertos y alguien propone contar historias de miedo. Estás a mitad de una anécdota cuando observas que la llama ya llega al borde de la pantalla de tela que cuelga sobre la mesa. Nadie parece haberlo notado. Quieres terminar la frase porque todos esperan el desenlace, pero el olor de la tela caliente te hace levantar de golpe la cabeza."
       ],
       "general": [
@@ -5925,6 +6119,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Escapar de un incendio puede representar la mezcla de alivio y responsabilidad que aparece cuando consigues salir de una situación que otros todavía atraviesan.",
     "sections": {
       "introduction": [
+        "Soñar que escapas de un fuego suele indicar que tu instinto de supervivencia te pide actuar rápido ante una crisis que te parece incontrolable. Esa sensación de calor intenso simboliza una presión emocional que amenaza con consumir todo si no te mueves con decisión. El sueño funciona como una llamada a la acción, advirtiéndote que seguir quieto podría significar perder tu energía vital o tu paz mental ante un problema que se agrada día a día.",
+        "Si te alarmaste y corriste en pánico, es posible que estés viviendo una situación real que te causa ansiedad constante y sientas que no tienes el control. En cambio, si lograste salir sin miedo ni estrés, puede reflejar que, aunque la situación parece grave, tienes recursos internos para gestionarla y salir indemne.",
         "La primera cosa que notas al llegar a la acera es el frío del suelo a través de los calcetines. A tu alrededor hay gente en pijama, un gato dentro de una bolsa de viaje y varios vecinos llamando por teléfono. Acabas de salir de un incendio. Buscas la chaqueta verde del hombre que vive encima de tu piso. Nunca han cruzado más de tres palabras en el ascensor, pero conoces el sonido de sus pasos y esta noche necesitas verlo entre la gente."
       ],
       "general": [
@@ -5986,6 +6182,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Encender fuego puede expresar la responsabilidad de poner en marcha algo cuyo desarrollo dependerá también de las condiciones y de otras personas.",
     "sections": {
       "introduction": [
+        "Prender fuego en sueños suele hablar de una energía interna desatendida que busca liberarse. Imagina que la llama representa esa ira contenida o la necesidad urgente de romper el estancamiento que sientes en tu vida diaria. Es como si tu mente estuviera buscando una forma de activar un cambio drástico para quemar viejas rutinas que ya no sirven.",
+        "Si sientes que esa chispa te quema, quizás tu iniciativa es demasiado fuerte para el entorno y te hace sentir incómoda. Por el contrario, si la llama te asusta, podría indicar miedo a las consecuencias destructivas de actuar con tanta fuerza. En ambos casos, el fuego no es malo ni bueno, sino que es la señal de que algo dentro de ti está pidiendo acción o precaución.",
         "En el patio de la casa de campo hay una olla enorme y una fila de platos vacíos. Te han encargado encender el fuego para preparar el almuerzo. Tu padre te observa desde una silla baja mientras doblas las hojas de un periódico antiguo. La primera cerilla se rompe. La segunda prende con tanta facilidad que una esquina del papel sale volando hacia el mantel. Tu padre se levanta y por un instante vuelves a sentirte como cuando aprendías a cocinar a su lado."
       ],
       "general": [
@@ -6047,6 +6245,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Apagar un fuego puede expresar tu manera de intervenir en un conflicto y la dificultad de confiar en que la calma recién conseguida durará.",
     "sections": {
       "introduction": [
+        "Soñar con apagar un incendio suele significar que estás intentando controlar una situación volátil o resolver una crisis que te genera mucha tensión. Imaginar que eres el encargado de apagar las llamas implica que has asumido la responsabilidad de contener un problema que podría crecer si no actúas rápido, lo que a menudo implica un esfuerzo agotador y constante para evitar que se desborde.",
+        "Depende de cómo te sientas al hacerlo: si te sientes cansado pero valiente, probablemente estés sobrecargado pero necesario para mantener la calma en tu entorno. En cambio, si sientes miedo o pánico, podrías estar enfrentando una amenaza que te supera y no tienes recursos suficientes para dominarla por completo.",
         "El olor a papel quemado te lleva hasta la papelera del despacho. Entre los sobres viejos se levanta una llama pequeña que consigues apagar enseguida. Tus compañeros abren las ventanas y vuelven a sus mesas. Tú sigues junto a la papelera mirando un punto rojo que aparece y desaparece debajo de las cenizas. Cada vez que intentas regresar a tu silla alguien añade otro papel. Acabas colocando un cartel escrito a mano y te sorprende lo mucho que te cuesta decidir qué palabras utilizar."
       ],
       "general": [
@@ -6108,6 +6308,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un incendio forestal puede evocar la experiencia de ver cómo un cambio se extiende por lugares y relaciones que creías independientes entre sí.",
     "sections": {
       "introduction": [
+        "Soñar con un incendio forestal suele señalar que una emoción o cambio está avanzando con una velocidad que supera tu capacidad de control. Imagina una fuerza incontrolable que se extiende por todo el entorno, apagando lo que intentas proteger antes de que puedas reaccionar.",
+        "La primera interpretación surge si sientes pánico por la rapidez de los eventos externos, lo que te hace sentir vulnerabilidad ante fuerzas mayores que no dominas. La segunda aparece si, en cambio, la sensación es de miedo a perder algo valioso debido a esa expansión desbocada. En ambos casos, el fuego simboliza una energía que requiere atención inmediata pero que escapa a tu capacidad de regulación directa.",
         "En la pared del centro comunitario hay un mapa grande con chinchetas de colores. Una voluntaria mueve la primera chincheta hasta el puente donde aprendiste a pescar. Otra persona señala que las llamas ya cruzaron el camino del molino. Intentas recordar qué sendero conecta ese lugar con el pequeño vivero de tu hermano. Conoces la zona desde la infancia y, sin embargo, al verla dibujada desde arriba descubres que dos sitios que siempre parecieron muy lejanos casi se tocan detrás de una misma colina."
       ],
       "general": [
@@ -6169,6 +6371,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El humo puede representar indicios de un cambio que ya afecta tu rutina aunque todavía te cueste identificar dónde empezó y qué alcance tiene.",
     "sections": {
       "introduction": [
+        "Soñar con fuego y humo suele advertir un peligro incipiente o una situación que está volviéndose caótica. El humo que se escapa de una llama indica que algo se está quemando desde dentro antes de que el incendio sea visible, como cuando los signos de alerta ignorados hacen que el daño sea inevitable. Esta mezcla de calor y niebla simboliza una verdad que se esconde bajo una apariencia de normalidad hasta que explota.",
+        "Si lo sueñas con miedo, refleja tu sensación de que te estás quedando corto en algún conflicto activo. Si lo sueñas con curiosidad, puede significar que buscas comprender una verdad incómoda que estás evitando ver. Ambas lecturas dependen de cómo te sientes ante esa escena: si te aterra la confusión, quizás hay que abordar el problema antes de que arda todo; si te da curiosidad, tal vez necesitas entender la causa antes de que se consuma.",
         "La camisa blanca que acabas de planchar huele a leña. Miras la tabla, la suela de la plancha y el enchufe. Todo parece en orden. Una línea gris entra por debajo de la puerta del lavadero y se disuelve al llegar a tus pies. Desde el patio alguien pregunta de qué piso viene el humo. Tres voces responden al mismo tiempo con tres números distintos. Apoyas la camisa sobre una silla y notas que el olor también ha llegado al interior del armario cerrado."
       ],
       "general": [
@@ -6230,6 +6434,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La ropa en llamas puede expresar la incomodidad de sentir que una dificultad privada se vuelve visible en un momento de especial exposición.",
     "sections": {
       "introduction": [
+        "Soñar con ropa que arde suele señalar una situación donde la atención ajena pone en peligro tu paz mental. Imagínate que el fuego se apodera de lo que viste para el día a día; eso ocurre cuando la presión pública se vuelve insoportable. El conflicto surge al sentir que tu propia imagen o reputación se quema bajo el peso de un escándalo repentino.",
+        "Si sientes miedo a la vergüenza, el sueño advierte sobre una exposición que podría lastimarte más de lo que esperas. Si, en cambio, te sientes abrumado, puede indicar que esa misma presión es lo que te quita el control. En ambos casos, la clave no es el fuego mismo, sino cómo reaccionas ante la sensación de estar siendo juzgado o expuesto.",
         "Acaban de pronunciar tu nombre por el micrófono. Te levantas para recibir un diploma y una chispa de las velas de la mesa alcanza el puño de tu camisa. Ves una línea naranja subir hacia el codo. Una compañera tira de tu manga y otra persona aparta la silla. En medio del movimiento te oyes repetir que la chaqueta es prestada. Lo último que recuerdas antes de despertar es el fotógrafo bajando lentamente la cámara para mirarte por encima del objetivo."
       ],
       "general": [
@@ -6291,6 +6497,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un cielo en llamas puede expresar la sensación de que algo extraordinario cambia el horizonte que utilizabas para orientarte y hacer planes.",
     "sections": {
       "introduction": [
+        "Soñar con fuego en el cielo suele significar que algo grande está ocurriendo fuera de tu control, actuando como un aviso o un asombro ante fuerzas que no puedes dominar. Esta imagen dramática refleja cómo los eventos externos pueden impactarte con intensidad, haciendo que sientas que la realidad se vuelve inestable y caótica.",
+        "La sensación de impotencia ante la magnitud del fenómeno puede indicar que enfrentas situaciones que superan tu capacidad de reacción directa. Por otro lado, si ese fuego te genera asombro más que miedo, podría significar que estás reconociendo un cambio inevitable que necesitas aceptar, ya que la realidad a veces nos exige adaptarnos a fuerzas mayores que nuestra propia voluntad.",
         "Al levantar la persiana descubres que todas las ventanas del edificio de enfrente reflejan un naranja intenso. Subes a la azotea con una taza de café y encuentras allí a varios vecinos todavía en zapatillas. Una franja de fuego cruza el cielo desde la torre de la iglesia hasta las antenas del hospital. Las nubes siguen moviéndose detrás de las llamas. Un niño pregunta si van a abrir la escuela. Nadie le contesta hasta que vuelve a preguntar con la mochila puesta."
       ],
       "general": [
@@ -6352,6 +6560,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tornado puede expresar la experiencia de ver cómo asuntos que solías mantener separados empiezan a girar alrededor de un mismo cambio imprevisible.",
     "sections": {
       "introduction": [
+        "Sueñan con un tornado, lo que suele indicar que una emoción caótica o un trastorno súbito está desbordando su control. Ese vórtice rotatorio simboliza cómo la ansiedad se acumula hasta que, sin aviso, una fuerza destructiva derriba lo que había construido. Es la sensación de sentir que toda la estructura de su vida se agita y amenaza con desmoronarse ante un cambio inesperado e incontrolable.",
+        "La interpretación cambia según cómo se sienta durante la visión: si se ve tranquilo o incluso disfrutando el caos, es probable que esté procesando un cambio necesario aunque aterrador, liberando una carga de estrés antiguo. Por el contrario, si se siente asustado e impotente frente a la fuerza, sugiere que vive una crisis real donde teme perder el control sin poder reaccionar, sintiendo que la situación se escapa de sus manos de manera brutal.",
         "El vendedor del mercado recoge las monedas de la mesa cuando una ráfaga se lleva el toldo de la frutería. Al fondo de la avenida aparece un embudo gris que levanta cajas, hojas de periódico y una bicicleta roja. Reconoces la bicicleta de tu hija por la cinta del manillar. El tornado cambia de dirección en la esquina y durante unos segundos todo parece girar alrededor de una mesa de madera que permanece exactamente donde estaba. Tienes una lista de compras en la mano."
       ],
       "general": [
@@ -6413,6 +6623,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La llegada de un tornado puede expresar la tensión de tener que prepararte para un cambio cuyo momento exacto y consecuencias todavía desconoces.",
     "sections": {
       "introduction": [
+        "Soñar con un tornado que se acerca suele indicar una crisis inminente que sientes inminente pero que no puedes controlar. Esa sensación de estar siendo azotado por vientos violentos sin poder ponerte a salvo refleja a menudo el miedo paralizante ante un cambio imprevisto que altera todo tu entorno. La imagen de la estructura que se desmorona en segundos captura esa angustia por la imprevisibilidad del futuro.",
+        "Desde la calma, ese sueño podría significar que estás preparándote mentalmente para una transformación necesaria, aunque a veces espante. Si la sensación es de pánico, puede revelar que te sientes abrumado por fuerzas externas que no entiendes. En cambio, si lo sueñas con cierta indiferencia, quizás tu subconsciente te está invitando a aceptar que ciertos eventos no se detienen y que la resistencia es inútil.",
         "Desde la entrada del supermercado ves una columna de polvo detrás del depósito de agua. Al salir con las bolsas ya está delante del depósito. Haces una cuenta rápida para saber cuántos minutos tardará en llegar hasta el estacionamiento. Tu madre tarda en encontrar las llaves dentro del bolso y un carrito vacío empieza a rodar entre los coches. Cuando levantas de nuevo la mirada, la columna parece mucho más ancha, pero ya no sabes si se ha acercado o simplemente ha crecido."
       ],
       "general": [
@@ -6474,6 +6686,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Refugiarte de un tornado puede expresar la necesidad de reducir temporalmente las exigencias del entorno y encontrar una compañía que respete tu vulnerabilidad.",
     "sections": {
       "introduction": [
+        "Esconderse de un tornado suele significar que tu sistema de autoprotección se activa ante situaciones que te parecen impredecibles o peligrosas. Imaginar ese refugio implica buscar un lugar seguro cuando el entorno se vuelve caótico, lo que a menudo refleja cómo intentas aislarte emocionalmente para sobrevivir a crisis que sientes fuera de tu control.",
+        "Si sueñas así mientras sientes miedo paralizante, es posible que necesites validar esa necesidad de huir temporalmente. Por el contrario, si la sensación es de incertidumbre sin peligro real, puede indicar que estás evitando el problema en lugar de prepararte para él, dejando que la ansiedad se acumule en silencio.",
         "Estás sentado en el suelo de un cuarto pequeño con las rodillas pegadas al pecho. Afuera el viento hace vibrar una puerta y dentro alguien cuenta historias en voz baja para entretener a los niños. Te sorprende reconocer el dibujo de unas baldosas que dejaron de fabricarse cuando eras pequeño. Una mano busca la tuya en la oscuridad. Crees que es tu hija hasta que distingues el anillo grueso que lleva tu padre desde el día de su boda hace muchos años."
       ],
       "general": [
@@ -6535,6 +6749,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Sobrevivir a un tornado puede expresar el inicio de una etapa en que vuelves a elegir prioridades después de pasar mucho tiempo respondiendo a urgencias.",
     "sections": {
       "introduction": [
+        "Soñar con sobrevivir a un tornado suele indicar una gran capacidad de adaptación frente a crisis repentinas. El sueño refleja esa resiliencia que emerge justo cuando todo parece desestabilizarse, mostrando que tienes recursos internos para mantener tu equilibrio en medio del caos.",
+        "Si sueñas con salir indemne, es probable que estés buscando confirmación de tu fortaleza ante situaciones impredecibles en tu vida actual. Por el contrario, si el sueño te asusta, puede estar relacionado con el miedo a una pérdida de control o al agotamiento emocional tras un trauma reciente.",
         "Al abrir la puerta encuentras una maceta entera en mitad del pasillo y ninguna señal del techo del garaje. En algún sitio suena una canción de verano que conoces de memoria. Empiezas a tararearla mientras buscas tus zapatos y te interrumpes al ver la cara de tu vecino. Él también ha sobrevivido al tornado. Los dos se quedan quietos hasta que termina el estribillo. Luego te pregunta si recuerdas dónde guardaban las tazas grandes para preparar café a todos los que están saliendo."
       ],
       "general": [
@@ -6596,6 +6812,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Varios tornados pueden representar la dificultad de repartir tu atención entre problemas simultáneos que requieren respuestas diferentes y cambian de dirección rápidamente.",
     "sections": {
       "introduction": [
+        "Soñar con varios tornados simultáneos suele reflejar un mareo generalizado por demasiadas presiones que se acumulan a la vez. Imaginar múltiples vórtices girando juntos sugiere que sientes que tu energía se divide entre varios frentes, haciendo que la situación parezca incontrolable y que la calma se quite de la mesa. Esa sensación de caos repartido es el rasgo más evidente de la imagen.",
+        "Si el sueño te aterra, es porque te sabas abrumado por la velocidad de los cambios o por no saber por dónde empezar. Si en cambio lo sueñas con indiferencia, puede indicar que estás desbordado pero que te cuesta reconocer el peso real de cada tormenta que te rodea.",
         "El autobús escolar acaba de doblar la esquina cuando ves dos remolinos detrás de las colinas. Le pides al conductor que mire por el retrovisor. Él señala un tercer tornado que avanza por la carretera de enfrente. Los niños pegan la nariz a las ventanas y empiezan a contar en voz alta. Cada vez que intentas seguir una columna de viento pierdes de vista las otras dos. Una niña sentada junto al pasillo te pregunta cuál de todas está más cerca de su casa."
       ],
       "general": [
@@ -6657,6 +6875,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una casa destruida por un tornado puede expresar el temor a que un cambio repentino desorganice las rutinas y relaciones que te daban estabilidad.",
     "sections": {
       "introduction": [
+        "Soñar con un tornado que derriba tu casa suele señalar una crisis en la estabilidad emocional o en los fundamentos de tu vida. Esa fuerza destructiva que arranca los cimientos podría reflejar cómo un evento repentino, como un cambio laboral o una ruptura, ha sacudido tu sentido de pertenencia y seguridad.",
+        "Desde un lado, tal sueño sugiere que te sientes vulnerable ante cambios bruscos que amenazan con desmoronar tu mundo interior. Desde otro, indica que tu mente busca liberarse de viejos patrones que ya no te sostienen, incluso si eso duele al principio. En ambos casos, el sueño actúa como una advertencia de que necesitas reconstruir tu base con más conscientes que antes.",
         "La primera pared sale volando justo cuando vas a servir la sopa. Detrás aparece el campo de fútbol de la escuela, aunque sabes que queda a varias calles de tu casa. El tornado levanta después el techo y las cortinas desaparecen hacia arriba como dos pañuelos. Al quedarse todo en silencio ves la mesa puesta sobre las baldosas y las cucharas alineadas junto a los platos. Tu hermana recoge una silla caída y pregunta si conviene avisar a los demás de que ya pueden venir."
       ],
       "general": [
@@ -6718,6 +6938,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un tornado lejano puede representar una preocupación que todavía no altera tu vida inmediata pero que atrae la mirada hacia personas o lugares importantes.",
     "sections": {
       "introduction": [
+        "Soñar con un tornado a lo lejos suele señalar una sensación de inestabilidad que se siente a tu alrededor, aunque no esté a punto de golpearte. Es como estar bajo una lluvia continua sin tener el techo mojado todavía; el ruido y la fuerza del fenómeno te alertan sobre posibles cambios bruscos en tu entorno cercano.",
+        "Si sientes ansiedad por ese peligro inminente, el sueño podría reflejar tu miedo a perder el control ante eventos impredecibles que amenazan tu seguridad emocional. Por el contrario, si el fenómeno te parece distante e imposible de evitar, podría indicar que necesitas alejarte mentalmente de preocupaciones actuales para no dejarte paralizar por la incertidumbre futura.",
         "El tren avanza entre campos de girasoles cuando distingues una columna oscura junto a una carretera secundaria. Parece un tornado visto desde muy lejos. Los pasajeros del otro lado del vagón siguen jugando a las cartas. Tú apoyas el teléfono contra la ventana para calcular en el mapa la distancia hasta la casa de un amigo al que hace meses que no llamas. El tren cambia de dirección y el embudo se pierde detrás de un silo antes de que consigas decidir si marcar su número."
       ],
       "general": [
@@ -6779,6 +7001,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un terremoto puede expresar la sorpresa de descubrir que una condición importante para tu vida ha cambiado mientras estabas concentrado en otra cosa.",
     "sections": {
       "introduction": [
+        "Soñar con un terremoto sugiere que algo que considerabas estable o seguro ha sido sacudido repentinamente. La imagen de los cimientos que tiemblan refleja una profunda incertidumbre sobre la base de tu vida o proyecto. Sientes que las cosas que antes te parecían fijas ahora son frágiles y vulnerables ante cambios inesperados.",
+        "Esta inestabilidad activa un conflicto entre tu necesidad de seguridad y la realidad de que el entorno puede alterar sus reglas sin previo aviso. Si te sientes asustado, el sueño puede representar el miedo a perder el control o a que todo tu esfuerzo se desmorone. Por el contrario, si te sientes aliviado al ver el caos, quizás el cambio fue necesario para liberarte de una situación tóxica que mantenías por miedo.",
         "Habían quedado en la cafetería donde solían estudiar juntos. Tu amigo está a punto de explicarte por qué dejó de escribir cuando las cucharillas empiezan a golpear los bordes de las tazas. La lámpara se balancea y la mesa se desplaza varios centímetros. Durante el terremoto ninguno consigue terminar una frase. Al recuperar el equilibrio descubres que se han tomado de las manos por encima del mantel. Hacía más de diez años que evitaban incluso saludarse con un abrazo al coincidir en la calle."
       ],
       "general": [
@@ -6840,6 +7064,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La sensación de que el suelo se mueve puede reflejar la búsqueda de una referencia firme cuando tus hábitos habituales dejan de orientarte bien.",
     "sections": {
       "introduction": [
+        "Soñar con la tierra temblando suele indicar que algo que creías firme, como un trabajo o una relación, se siente de pronto inestable. Ese movimiento violento bajo tus pies refleja cómo la realidad te da la vuelta sin aviso, dejando al descubierto tus temores de que los cimientos se vayan derrumbando justo cuando más depende de ello.",
+        "Si sientes pánico al ver cómo tiembla el suelo, es posible que no esperes este colapso y te sientas indefenso ante un cambio repentino. Por el contrario, si vives con calma durante el temblor, quizás tu mente ya ha procesado que esa estructura no era tan sólida como parecía desde el principio.",
         "Caminas descalzo por la terraza con un vaso lleno hasta el borde. Bajo el pie izquierdo notas una ondulación que pasa al derecho y continúa hacia las macetas. Miras el vaso. El agua se mueve en círculos, pero las hojas del limonero están perfectamente quietas. Das otro paso para comprobar si la baldosa está suelta. Esta vez el movimiento recorre toda la terraza y tienes que apoyar una mano en la pared para evitar que el vaso se te escape entre los dedos."
       ],
       "general": [
@@ -6901,6 +7127,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un edificio que se derrumba puede expresar la dificultad de imaginar cómo continuará una actividad cuando desaparezca la organización que la sostenía.",
     "sections": {
       "introduction": [
+        "Soñar con un edificio que se derrumba suele indicar el miedo a que los cimientos de tu estabilidad se vayan desmoronando. Imagina una casa llena de recuerdos o una gran obra que construiste con mucho cuidado; cuando esta estructura falla, a menudo refleja la angustia de ver cómo lo que construiste con tanto esfuerzo termina por romperse de golpe. Es como si temieras perder el suelo bajo tus pies y que todo lo alcanzado se desvanezca sin razón aparente.",
+        "Esta experiencia puede significar ansiedad por el futuro si estás incierto sobre la solidez de tu carrera o proyecto actual. Por otro lado, si esa caída te causa una profunda tristeza, podría habitar la sensación de haber perdido algo muy valioso que ya no puedes recuperar. La interpretación depende de lo que sientas en ese momento: si hay pánico, es miedo a perderlo todo; si hay tristeza, es duelo por algo que ya no existe.",
         "Estás en la acera de enfrente esperando que abran la oficina cuando el último piso empieza a inclinarse. Ves caer primero el cartel con el nombre de la empresa. Después cede la planta donde guardaban los archivos y por un instante reconoces el armario azul que nunca cerraba bien. El edificio se derrumba por partes hasta dejar a la vista la escalera del vestíbulo. En tu bolsillo sigue la tarjeta que utilizabas cada mañana para entrar y saludar al encargado de recepción."
       ],
       "general": [
@@ -6962,6 +7190,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Sobrevivir a un terremoto puede expresar el esfuerzo de recuperar contacto con las personas y necesidades que dan orientación a tu vida diaria.",
     "sections": {
       "introduction": [
+        "Soñar con sobrevivir a un terremoto suele simbolizar tu capacidad para resistir crisis profundas que cambian tu vida. La imagen del edificio rompiéndose mientras tú permaneces en pie refleja la fuerza necesaria para mantener la estabilidad frente a un caos repentino que pone en peligro tu seguridad física y emocional.",
+        "Si este suceso reciente te ha dejado con el alma en el pecho, el sueño podría ser una validación de tu resiliencia ante un cambio forzado. Si, en cambio, sientes que el temblor es permanente y no para, quizás el sueño sugiera que aún no has aprendido a gestionar la nueva realidad tras ese golpe mayor.",
         "La plaza está llena de personas que sostienen mantas dobladas y botellas de agua. Acabas de sobrevivir a un terremoto y todavía llevas debajo del brazo el libro que estabas leyendo cuando empezó el movimiento. Un muchacho te ofrece un lugar en el banco. Antes de sentarte escuchas el silbido de tres notas que tu hermano inventó cuando eran niños para encontrarse en el mercado. Respondes con dos notas más. Por primera vez desde que saliste a la calle consigues soltar el libro."
       ],
       "general": [
@@ -7023,6 +7253,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Las grietas de un terremoto pueden expresar el deseo de conocer el alcance de una ruptura que empieza a modificar tu manera de acercarte a otros.",
     "sections": {
       "introduction": [
+        "Soñar con grietas en la tierra suele señalar tensiones acumuladas que están rompiendo la superficie de lo que antes parecía firme. No se trata solo de un terremoto físico, sino de una fractura en una relación, un equipo o incluso en uno mismo, donde algo que funcionaba empieza a mostrar su fragilidad ante la presión constante.",
+        "Esto puede significar que hay que confrontar una verdad incómoda sobre una pareja o un amigo que ya no es lo que creías. O, por el contrario, podría indicar que te sientes desbordado porque la carga emocional es demasiado pesada para mantener todo junto. La clave está en cómo te sientes ante esa fisura: si sientes angustia, es que el cambio te asusta; si sientes alivio, es que el colapso era necesario para empezar de nuevo.",
         "La línea aparece debajo de una pata de la mesa y sigue exactamente el dibujo de las baldosas hasta la puerta. Al principio parece una hebra de lana negra. Intentas levantarla con dos dedos y descubres que es una grieta profunda. El terremoto ya ha terminado. Al otro lado del comedor tu hermana sostiene una fuente de arroz y espera que le digas por dónde pasar. Buscas un tramo estrecho y notas que la línea continúa por la pared hasta la fotografía de la última reunión familiar."
       ],
       "general": [
@@ -7084,6 +7316,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un terremoto en casa puede expresar la inquietud de sentir que las reglas de convivencia están cambiando en el lugar donde esperabas descansar.",
     "sections": {
       "introduction": [
+        "Soñar con un terremoto en casa suele señalar una inestabilidad profunda dentro de tu entorno familiar o en los cimientos de tu vida personal. Esa sensación de que todo tiembla a tu alrededor refleja a menudo un conflicto real sobre la confianza que tienes en tu relación con tus seres queridos.",
+        "Si el miedo te paraliza, el sueño puede representar tu inseguridad ante cambios repentinos que no puedes controlar. Por el contrario, si el temblor te impulsa a moverte, quizás sientes que necesitas renegociar tus valores familiares para encontrar una nueva base firme.",
         "Estás rallando queso cuando los platos empiezan a vibrar en el estante. Tu padre pregunta si has puesto la lavadora. Antes de que puedas contestar, la mesa se desplaza hacia el refrigerador y se apaga la luz del horno. Reconoces el terremoto por el movimiento de las paredes. Lo extraño es que sigues sujetando el trozo de queso con muchísimo cuidado mientras tu padre repite la pregunta. En el piso de arriba alguien arrastra una silla y todos se quedan escuchando."
       ],
       "general": [
@@ -7145,6 +7379,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Las réplicas pueden expresar el cansancio de empezar a relajarte varias veces y descubrir que aún quedan consecuencias de una experiencia intensa.",
     "sections": {
       "introduction": [
+        "Soñar con réplicas puede significar que aún sientes el peso de una situación difícil que parece haberse estabilizado pero que sigue generando malestar. Imagina que has cruzado una montaña rusa y aunque el tren ha parado, el temblor en tu estómago no desaparece; esa sensación de alerta constante indica que tu mente aún escanea el entorno buscando peligros o errores en lo que acabas de superar.",
+        "Si te abruma la idea de que nada ha cerrado realmente, es probable que estés viviendo una crisis reciente que no has logrado resolver completamente. Por el contrario, si sientes paz interior, el sueño podría reflejar cómo tu cuerpo y mente están limpiando las heridas de un trauma pasado, preparándose para que esa tensión se disipe sin que tengas que mantener el control manualmente.",
         "Has colocado una moneda de canto sobre la mesa para comprobar si el suelo sigue moviéndose. Durante un buen rato permanece quieta. En cuanto te sientas a contestar un mensaje, la moneda cae y rueda hasta el borde de la alfombra. Es la tercera réplica desde el terremoto de madrugada. Tu pareja propone guardar la moneda en el bolsillo y desayunar juntos. Aceptas, pero al servir el café descubres que llevas varios minutos mirando cómo se refleja la ventana en la superficie de la taza."
       ],
       "general": [
@@ -7206,6 +7442,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La tormenta puede expresar el paso de una tensión contenida a un cambio visible que obliga a reorganizar planes, conversaciones y prioridades compartidas.",
     "sections": {
       "introduction": [
+        "Soñar con una tormenta suele indicar que estás viviendo un periodo de mucha presión emocional o conflictos internos que te han agotado. La fuerza del viento y la lluvia simbolizan una acumulación de estrés que ha sido necesario para liberar tensiones reprimidas. Aunque la escena puede parecer caótica e incontrolable, la naturaleza de este fenómeno es efímera.",
+        "Lo que significa depende totalmente de cómo te sentiste durante la noche. Si sentiste miedo o parálisis, quizás la situación real te está abrumando tanto que sientes que no puedes respirar. Por el contrario, si sintiste la necesidad de gritar o la sensación de que el agua te limpia, podría ser que tu alma necesita expresar lo reprimido. En ambos casos, el mensaje es que esta temporada difícil está llegando a su fin.",
         "Las servilletas llevan un rato levantándose por las esquinas y alguien ha puesto vasos encima para sujetarlas. El cumpleaños de tu madre se celebra en el patio. Justo cuando ella pide que acerquen el pastel, una ráfaga apaga todas las velas y empieza a caer agua sobre la mesa. Los invitados recogen platos y corren hacia la casa. Tu madre se queda sentada con el cuchillo en la mano, riéndose a carcajadas porque había pasado toda la tarde pensando qué deseo pedir."
       ],
       "general": [
@@ -7267,6 +7505,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los truenos y relámpagos pueden expresar la distancia entre descubrir algo de golpe y empezar a sentir las consecuencias emocionales de ese descubrimiento.",
     "sections": {
       "introduction": [
+        "Soñar con truenos y relámpagos suele indicar una liberación emocional intensa o un conflicto interno que estalla de forma repentina. La energía eléctrica que ilumina la oscuridad puede simbolizar una verdad revelada que no se puede ocultar, o bien la necesidad de descargar una acumulación de tensión por años.",
+        "Si el sueño te despertó con miedo, es posible que sientas que la situación real se siente incontrolable o que te excedes a una ira reprimida. En cambio, si la experiencia te dio alivio, quizás reflejara cómo has logrado superar un bloqueo emocional. La energía de este elemento sugiere que lo reprimido ahora busca salir a la luz.",
         "La habitación se ilumina durante un instante y en la pared aparece la sombra enorme de una planta. Empiezas a contar en voz baja como te enseñó tu hermana mayor. Llegas a siete antes de que el trueno haga temblar el cristal de la ventana. Desde el pasillo una voz pregunta cuántos segundos han pasado. Respondes y esperas el próximo relámpago con la atención de quien intenta resolver un acertijo. Esta vez la luz revela una puerta que estabas seguro de haber cerrado antes de acostarte."
       ],
       "general": [
@@ -7328,6 +7568,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Que una tormenta te sorprenda en plena calle puede expresar la dificultad de adaptar un compromiso importante cuando cambian las condiciones que habías previsto.",
     "sections": {
       "introduction": [
+        "Soñar que estás atrapado en una tormenta suele reflejar cómo te sientes abrumado por un conflicto repentino o una situación caótica sin que tengas dónde refugiarte. Esa sensación de estar expuesto en medio del caos emocional puede surgir cuando te enfrentas a una presión externa que te hace sentir vulnerable e indefenso ante circunstancias que no has elegido.",
+        "La interpretación cambia mucho según tu estado de ánimo: si sientes pánico o miedo intenso, es probable que busques activamente ayuda o un espacio seguro para protegerte. En cambio, si la tormenta te da miedo pero también te llena de energía, podría indicar que esta situación, aunque caótica, te está obligando a crecer y a desarrollar nuevas fortalezas que antes no tenías.",
         "El cielo estaba despejado cuando saliste de casa. A mitad del puente comienza a llover con tanta fuerza que las letras de la carpeta que llevas bajo el brazo empiezan a correrse. Dentro están los dibujos que ibas a presentar en la reunión de las nueve. Una mujer te ofrece espacio debajo de su paraguas y te pregunta hacia dónde vas. Al responder descubres que acabas de pasar de largo la calle de la oficina mientras intentabas proteger las esquinas del papel."
       ],
       "general": [
@@ -7389,6 +7631,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una tormenta que se aproxima puede expresar la incomodidad de advertir señales de cambio mientras otros siguen preparando con entusiasmo un plan común.",
     "sections": {
       "introduction": [
+        "Soñar con una tormenta que se acerca suele indicar que estás viviendo un momento de creciente tensión en tu vida, donde una situación difícil parece inevitable. Esta imagen refleja la energía acumulada cuando un conflicto latente empieza a ganar fuerza, creando una atmósfera de incertidumbre y alerta constante.",
+        "Si sientes que esta presión te ahoga, el sueño podría pedirte que busques ventilación antes de que la explosión sea irreversible. Por el contrario, si te da miedo perder el control, tal vez el entorno exterior es quien realmente necesita sanear sus emociones, y tú estés solo actuando como un escudo que absorbe el impacto.",
         "El fotógrafo pide que acerquen un poco más las sillas al arco de flores. Desde donde estás sujetando una cinta blanca ves una nube enorme detrás de la colina. Aún hace calor y la novia pregunta si alguien tiene un abanico. Una corriente de aire frío te levanta el pelo y llega un olor intenso a tierra mojada. Buscas con la mirada a la persona encargada de la ceremonia. Está al otro lado del césped celebrando con los invitados la suerte que han tenido con el tiempo."
       ],
       "general": [
@@ -7450,6 +7694,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Buscar refugio de una tormenta puede expresar el deseo de descansar en compañía sin saber todavía qué se espera de ti a cambio.",
     "sections": {
       "introduction": [
+        "Soñar con resguardarse de una tormenta suele indicar que necesitas proteger tu energía vital ante una situación que no puedes controlar. Imaginar un refugio temporal refleja cómo tu mente busca un espacio seguro mientras el mundo exterior se agita violentamente. Es una postura de supervivencia que prioriza la estabilidad interna sobre la confrontación directa con el caos.",
+        "La primera interpretación es que estás aprendiendo la paciencia necesaria para esperar que las circunstancias camben por sí mismas. Si sientes calma dentro, ese sueño confirma que tu estrategia de esperar es correcta y necesaria. Por el contrario, si esta postura te genera ansiedad o claustrofobia, podría significar que estás evitando un conflicto necesario o que el aislamiento ya te está afectando tu salud emocional.",
         "El autobús deja de circular justo cuando empieza el granizo. Corres hasta el porche de una casa con macetas de geranios y te arrinconas contra la pared para que no te vean desde dentro. Un hombre mayor abre la puerta y te ofrece una toalla doblada. Dices que solo vas a quedarte un minuto. Él señala el cielo, coloca otra taza junto a la suya y vuelve a sentarse frente a un tablero de ajedrez donde parece haber una partida a medias."
       ],
       "general": [
@@ -7511,6 +7757,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver alejarse una tormenta puede expresar el lento regreso de la confianza cuando las circunstancias ya han cambiado y tú todavía sigues esperando otro sobresalto.",
     "sections": {
       "introduction": [
+        "Soñar con una tormenta que se va puede marcar un punto de inflexión donde el caos inicial se disipa para dar paso a un respiro necesario. La imagen de ese cielo despejado después del trueno sugiere que, aunque el conflicto o la agitación hayan sido intensos, el momento más difícil ya está pasando y los problemas se están resolviendo solos.",
+        "Este sueño puede significar alivio profundo si la situación real ha dejado de ser tan tensa, indicando que tu esfuerzo para superar la crisis ya da frutos. Por el contrario, si la calma te resulta inquietante, quizás signifique que buscas volver a sentir esa urgencia ante la presión que sientes hoy. En ambos casos, el sueño actúa como un espejo que confirma que la vida ha encontrado un nuevo equilibrio tras el tumulto.",
         "El ruido de la lluvia se ha reducido a una gota que cae cada pocos segundos dentro de un cubo. Abres la ventana y entra un olor fresco a hojas de naranja. En el patio hay una silla volcada, tres limones en el suelo y un pájaro sacudiéndose el agua de las alas. Tu hijo pregunta si puede sacar otra vez la pelota. Le dices que espere un poco más y te quedas mirando una franja de cielo azul que crece detrás de las casas."
       ],
       "general": [
@@ -7572,6 +7820,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una tormenta en el mar puede expresar el esfuerzo de mantener un rumbo compartido cuando las condiciones cambian más rápido que tus planes.",
     "sections": {
       "introduction": [
+        "Soñar con una tormenta en el mar suele señalar una crisis emocional que surge cuando la vida se vuelve incontrolable. Esa turbulencia en aguas profundes refleja cómo sentimientos intensos o incertidumbres repentinas pueden sacudir tu estabilidad, haciendo que parezca que nada tiene sentido bajo la superficie.",
+        "Desde la incertidumbre, este sueño podría indicar que te sientes abrumado por fuerzas externas que no puedes dominar. Desde la ansiedad, quizás sientas el miedo a perder el control de tu propia vida. Ambas interpretaciones surgen de cómo experimentas esa sensación de caos: si te sientes atrapado, el agua representa lo que te ahoga; si te sientes excitado, podría simbolizar el renacimiento ante el cambio.",
         "La costa desaparece detrás de una cortina de agua. Hace unos minutos distinguías perfectamente las luces del restaurante donde habían reservado una mesa para seis. Ahora solo ves la espalda del hombre que lleva el timón y una boya amarilla que aparece por encima de las olas de vez en cuando. Tu amiga te entrega una bolsa con los teléfonos de todos y te pide que la sostengas. En la pantalla del tuyo aparece una llamada del restaurante preguntando si todavía piensan llegar a tiempo."
       ],
       "general": [
@@ -7633,6 +7883,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver sangre en un sueño puede despertar preguntas sobre la vulnerabilidad, el parentesco o la responsabilidad de cuidar a alguien cuando aún faltan datos.",
     "sections": {
       "introduction": [
+        "Soñar con sangre suele hablar de la energía vital que impulsa tu vida diaria o de una herida reciente que aún duele. Esa sustancia roja puede representar tanto la fuerza que gastas en un sacrificio por los demás como la necesidad de sanar una parte de ti que se siente vacía.",
+        "Si el sueño te da miedo, puede significar que te sientes vulnerable ante una crisis o que temes perder algo precioso. Si en cambio te sientes enérgico, quizás necesitas recordar que esa misma energía que se gasta es la que te mantiene vivo y conectado con los lazos familiares que más valoras.",
         "Están preparando mermelada de fresas cuando descubres una gota roja junto a la etiqueta del primer frasco. Tu hermano pasa un dedo por el borde de la mesa y enseguida te pide que le enseñes las manos. Comprendes que lo que parecía zumo es sangre. Todos dejan los cuchillos sobre la tabla y empiezan a revisarse los dedos. Tu madre trae una caja de vendas mientras tú intentas recordar quién estuvo sentado en esa silla antes de que llegaran las cestas de fruta."
       ],
       "general": [
@@ -7694,6 +7946,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Sangrar durante un sueño puede expresar la percepción de que una tarea exige recursos personales que hasta ahora habías logrado mantener fuera de la vista.",
     "sections": {
       "introduction": [
+        "Soñar con sangrar suele indicar que algo te está desgastando desde el interior, como una herida emocional que no has curado por completo. Imagina esa energía vital que se escurre sin que puedas detenerla; ese flujo constante puede ser la consecuencia de haber reprimido mucho tiempo un dolor o una frustración que nunca se nombró a sí misma.",
+        "Si sientes que ese dolor te quita la fuerza para actuar, el sueño te dice que necesitas dejar de ocultarlo. Si, en cambio, te llena de tristeza, puede significar que aún te duele la pérdida reciente. En ambos casos, lo importante es reconocer que esa hemorragia interna no se detiene sola y que el tiempo de la cura ha llegado.",
         "El último sobre de la tarde se resiste a cerrar. Pasas el dedo por el borde del papel y ves una línea roja que empieza a manchar la dirección escrita con tinta negra. Intentas copiarla en otro sobre y aparece una gota nueva. La persona que recoge el correo ya está junto a la puerta con la bolsa abierta. Le pides un minuto y buscas una servilleta en el bolsillo. Entonces recuerdas que llevas toda la tarde diciendo que solo te queda un sobre."
       ],
       "general": [
@@ -7755,6 +8009,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La sangre en las manos puede evocar la cercanía a una experiencia dolorosa y las preguntas que quedan sobre tu participación en lo ocurrido.",
     "sections": {
       "introduction": [
+        "Soñar con sangre en las manos suele señalar una carga emocional difícil de cargar, donde se siente una profunda culpa o una gran responsabilidad por un daño real o percibido. Esta imagen conecta directamente con el miedo a las consecuencias de tus acciones, haciendo que sientas que cada detalle de tu vida está manchado por algo que no has podido controlar.",
+        "La interpretación cambia según cómo te sientas ante esa imagen: si sientes pesadez, es posible que estés reprimiendo una vergüenza activa o evitando enfrentar una verdad dolorosa. Si, en cambio, sientes una energía aguda, quizás esa sensación de culpa es solo una forma de tu mente de pedirte perdón porque necesitas ese reconocimiento interno para sanar.",
         "El partido de fútbol se interrumpe cuando dos jugadores chocan junto a la portería. Corres a buscar la bolsa del entrenador y te quedas unos minutos al lado del muchacho que se ha golpeado la nariz. Cuando vuelve a levantarse, el público aplaude y los jugadores regresan al campo. Tú te apartas para abrir una botella y descubres sangre en las dos manos. Un niño te pregunta qué has hecho. Intentas contarle la historia desde el principio y descubres que has olvidado el marcador."
       ],
       "general": [
@@ -7816,6 +8072,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La sangre en la ropa puede expresar la inquietud de llevar a un encuentro nuevo una huella visible de algo que ocurrió en otro contexto.",
     "sections": {
       "introduction": [
+        "Soñar con sangre en la ropa suele indicar un conflicto interno donde emociones intensas o situaciones delicadas han escapado al control, dejando una marca que es imposible de borrar. Esta imagen conecta directamente con la tensión de querer mantener algo en privado mientras ocurre un evento que todo el mundo ve. La sangre representa algo vivo y crudo que se ha vuelto evidente, rompiendo la barrera que habías construido para proteger tu intimidad.",
+        "La primera interpretación surge si sientes alivio al ver la sangre, pues significa que al fin has dejado de ocultarte y te has permitido sentir lo que realmente sentías. En cambio, si la imagen te genera pánico o vergüenza, refleja el miedo a que esa revelación sea permanente y afecte tu autoimagen ante los demás. Ambas reacciones son normales porque dependen de si valoras más la confesión honesta o la protección de tu territorio emocional.",
         "Estás a punto de cerrar la puerta cuando el espejo del recibidor te devuelve una imagen extraña. En el cuello de la camisa blanca hay una mancha de sangre seca que no habías visto al vestirte. Te esperan para una entrevista dentro de media hora. Buscas otra camisa y solo encuentras una que lleva bordado el nombre de tu antiguo trabajo. Te quedas frente al armario con una percha en cada mano intentando decidir cuál de las dos prendas provocaría menos preguntas al llegar."
       ],
       "general": [
@@ -7877,6 +8135,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver sangrar a otra persona puede expresar tu sensibilidad ante una dificultad ajena y la incertidumbre de saber qué apoyo necesita realmente de ti.",
     "sections": {
       "introduction": [
+        "Soñar con alguien más sangrando suele indicar una profunda preocupación por el bienestar de otra persona cercana. Esta imagen refleja tu empatía hacia su lucha interior o exterior, donde sientes que el dolor que experimenta se extiende a tu propio mundo. Es como si estuvieras presenciando un daño real pero sin tener el poder físico para detenerlo o curarlo.",
+        "Esta sensación depende de cómo te sientas en ese momento. Si el miedo te ahoga, significa que te sientes impotente ante una crisis ajena que te duele ver. Si en cambio te sientes aliviado, indica que tu capacidad de apoyo a los demás es tan grande que te sientes como un escudo que intenta frenar un torrente que no puedes contener.",
         "Encuentras a un compañero de colegio sentado en el escalón del invernadero. Tiene una pequeña herida en el antebrazo y la sangre baja lentamente hasta la muñeca. Le preguntas dónde guarda las vendas. Él señala una caja junto a las macetas y te pide que te sientes un momento antes de marcharte. Mientras abre la caja empieza a contarte por qué dejó de participar en las reuniones de antiguos alumnos. Te sorprende descubrir que recuerda con exactitud el último mensaje que le enviaste hace cinco años."
       ],
       "general": [
@@ -7938,6 +8198,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un rastro de sangre en el suelo puede expresar la necesidad de reconstruir un suceso a partir de indicios dispersos que todavía admiten varias explicaciones.",
     "sections": {
       "introduction": [
+        "Soñar con sangre espolvoreada en el suelo suele traer a la mente recuerdos recientes de un conflicto o una situación que ya ha terminado. No se trata de una amenaza futura, sino de la evidencia tangible de un daño causado o de un evento que ha dejado marcas en la realidad. Esa sangre en el piso funciona como un recordatorio de que algo importante ha salido mal, dejando una huella que es difícil borrar aunque el incidente haya pasado.",
+        "Si la imagen te genera miedo, es probable que estés viviendo una crisis emocional y sientas que el caos que hay dentro de ti ha salido a la luz, como si no pudieras controlar el daño que has provocado. Por el contrario, si la vees con calma, puede significar que has superado la situación y ya no te preocupa tanto la culpa o la vergüenza por lo que ocurrió, sino que aceptas que ese dolor es una consecuencia necesaria de un paso adelante.",
         "Llegas con las llaves del apartamento que acaba de quedar vacío. El corredor huele a pintura fresca y hay periódicos extendidos junto a los zócalos. Entre dos hojas descubres una gota de sangre y luego otra a pocos centímetros. El rastro continúa hasta la habitación donde tu tío guardaba las herramientas. Levantas la mano para llamar antes de recordar que tienes todas las llaves y que nadie debería estar dentro. En el silencio del pasillo oyes el goteo regular del grifo de la cocina."
       ],
       "general": [
@@ -7999,6 +8261,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Toser sangre en un sueño puede expresar la inquietud de intentar comunicar algo importante y sentir que tu voz pierde fuerza justo cuando necesitas ayuda.",
     "sections": {
       "introduction": [
+        "Soñar con toser sangre suele señalar una tensión interior acumulada por preocupaciones de salud no resueltas o por emociones embotelladas que se han convertido en una carga demasiado pesada. Esa imagen de perder vitalidad desde adentro se vincula directamente con la sensación de agotamiento emocional, donde la ansiedad por un posible problema físico se mezcla con el miedo de que una verdad importante no pueda salir a la luz.",
+        "Si la sensación predominante es el pánico, la interpretación apunta a que la salud física está gritando por atención urgente, a veces como síntoma de un estrés crónico que el cuerpo no puede procesar. En cambio, si la preocupación se centra en la vergüenza o el sentimiento de debilidad, el significado reside en que la vitalidad se está consumiendo por palabras guardadas demasiado tiempo, haciendo que la energía vital se disperse en lugar de nutrir acciones concretas.",
         "La sala de reuniones tiene una mesa tan larga que apenas distingues las caras del otro extremo. Cuando llega tu turno de explicar por qué falta una página en el informe, empiezas a toser. Te cubres la boca con un pañuelo y al retirarlo ves varias manchas rojas. Levantas la mano para pedir una pausa. Alguien cambia la diapositiva y dos compañeros discuten sobre una cifra. La única persona que se levanta para acercarse es la mujer encargada de traducir la presentación."
       ],
       "general": [
@@ -8060,6 +8324,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El cabello en sueños puede reunir recuerdos de cómo aprendiste a presentarte ante los demás y preguntas sobre la imagen que hoy eliges para ti.",
     "sections": {
       "introduction": [
+        "Soñar con el pelo suele hablar de tu imagen personal y de la fuerza que proyectas ante los demás. Cuando los pelos se rebelan o te salen hacia adentro, a menudo simboliza que sientes que tu identidad está luchando por defenderse de presiones externas. Es como si el cuerpo quisiera comunicar un mensaje pero no encontrara la forma clara de hacerlo, generando una sensación de inestabilidad en cómo te presentas al mundo.",
+        "Esta situación emocional depende mucho de lo que sientas en el sueño. Si te sentiste estresada por el desorden, probablemente hayas sentido que te exigen mantener una fachada de control que te agota. En cambio, si el pelo estaba bien peinado pero te sentías triste, podría indicar que, aunque mantienes la calma aparente, tu interior está buscando liberarse de una presión constante que limita tu auténtica expresión.",
         "En el baño del restaurante hay un peine de madera idéntico al que guardaba tu madre en el bolso. Lo tomas y empiezas a hacerte la raya al otro lado de la cabeza. Enseguida reconoces el peinado que llevabas en las fotografías de la escuela. Tu hermana entra a buscarte porque ya han servido el postre. Al verte se ríe y te pregunta si también recuerdas la canción que cantaban mientras esperaban que se calentara el agua para lavarse el pelo los domingos."
       ],
       "general": [
@@ -8121,6 +8387,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La caída del cabello en sueños puede expresar inquietud ante un cambio visible que avanza a un ritmo diferente del que habrías elegido.",
     "sections": {
       "introduction": [
+        "Soñar con el pelo cayendo puede señalar una ansiedad por el paso del tiempo o el miedo a perder control sobre tu imagen. Imagina que cada mechón caído representa un momento en el que sientes que tu confianza se desmorona ante la presión de envejecer o de que algo salga mal. Esa sensación de vulnerabilidad suele aparecer cuando uno teme que el entorno juzgue su valor externo por su apariencia física o su capacidad de mantenerse joven.",
+        "La interpretación cambia según lo que sientas al ver la caída: si hay miedo e impaciencia, podría reflejar una crisis de salud oculta o el estrés de no ver resultados a pesar de cuidar de ti. Por el contrario, si sientes tristeza sin angustia, el sueño podría ser una advertencia emocional sobre la necesidad de aceptar los cambios naturales del cuerpo, separando tu identidad de tu aspecto.",
         "El fotógrafo ha pedido que todos lleven una camisa azul para la foto familiar. Estás quitando las últimas pelusas de la tuya cuando descubres varios cabellos en el hombro. Pasas el cepillo por la cabeza y entre las cerdas queda un mechón entero. Repites el movimiento con más cuidado y vuelve a ocurrir. Desde el salón te preguntan si quieres sentarte delante o detrás de tus hermanos. Te sorprende pensar que hace apenas cinco minutos tenías muchísimas ganas de aparecer en primera fila."
       ],
       "general": [
@@ -8182,6 +8450,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Cortarte el pelo puede mostrar cuánto espacio necesitas para probar una decisión propia sin tener que defenderla antes de conocer el resultado.",
     "sections": {
       "introduction": [
+        "Soñar con cortarse el pelo suele señalar un deseo profundo de cambiar tu identidad o soltar el pasado que te agobia. Imaginar que se va el cabello es como si quisieras recortar una parte de tu historia personal que ya no te sirve, buscando así una nueva forma de presentarte ante el mundo.",
+        "Si esa acción te da alivio, probablemente buscas liberarte de responsabilidades o situaciones que te sientes atrapada. Por el contrario, si te provoca dolor o miedo, indica que estás temiendo perder tu esencia misma o el apoyo que daban los recuerdos.",
         "Extiendes el periódico sobre la baldosa para recoger los mechones. Has visto tantas veces cómo lo hace tu peluquera que te parece sencillo copiar el movimiento. Sin embargo, cuando sueltas el primer mechón, la punta se encoge hasta la mitad de la frente. Te quedas un buen rato mirando esa pequeña media luna de pelo negro entre los anuncios de alquileres. Desde el pasillo alguien pregunta si ya puede entrar. Por primera vez en toda la tarde te dan ganas de reír."
       ],
       "general": [
@@ -8243,6 +8513,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una melena extraordinaria puede hacer visible tanto el placer de ver crecer algo propio como el trabajo diario que supone llevarlo contigo.",
     "sections": {
       "introduction": [
+        "Soñar con pelo largo suele evocar una sensación de libertad que se expande más allá de los límites diarios. Esa imagen de fibras que fluyen a lo largo del tiempo puede simbolizar una identidad que ha crecido con paciencia, encontrando su propia voz. Esta textura onírica también recuerda a la fuerza necesaria para mantenerse firme cuando las corrientes de la vida cambian constantemente.",
+        "Cualquier persona que sueñe con ello puede sentir cómo ese cabello representa su capacidad para adaptarse sin perder su esencia. Para otros, ese mismo rasgo puede significar la necesidad de conectar más profundamente con lo que les rodea. La interpretación depende de si el sueño trae una sensación de alivio o de una presión por mantener esa belleza natural intacta.",
         "El autobús está a punto de arrancar cuando una señora golpea el cristal desde la calle. El conductor abre de nuevo las puertas. Solo entonces descubres que las puntas de tu trenza siguen en la acera. La señora las levanta con las dos manos y te las entrega como si acabara de rescatar una bufanda de seda. Pasas el resto del viaje acomodando aquella cantidad increíble de pelo sobre las rodillas, con un orgullo que te da un poco de vergüenza admitir."
       ],
       "general": [
@@ -8304,6 +8576,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Las canas pueden señalar un desfase entre la edad que sientes por dentro y el lugar que otras personas empiezan a concederte en sus vidas.",
     "sections": {
       "introduction": [
+        "Soñar con pelo blanco o canas suele reflejar el peso de la madurez y el reconocimiento de que los años han dejado su huella en tu apariencia. Si esos filamentos se teñen solos sin esfuerzo, indica que has acumulado sabiduría que se manifiesta como calma ante la presión. Por el contrario, si la pérdida de color te parece repentina o sin razón, puede simbolizar la ansiedad de sentir que se agota tu energía vital.",
+        "En la primera opción, sentir orgullo por esa canidez sugiere que valoras tu trayectoria y que ya no te importa la aprobación ajena. En la segunda, si esa misma imagen te genera miedo, revela una preocupación por perder tu influencia o ser considerado obsoleto por los demás. Ambas lecturas dependen de cómo te recibes a ti mismo en ese momento de tu vida.",
         "Alguien reparte las fotografías de una comida familiar. Señalas a la persona de pelo blanco que está cortando el pastel y preguntas por qué lleva puesta tu camisa. Tu prima te mira extrañada. Reconoces el reloj de la muñeca izquierda, la cicatriz que te hiciste en verano y hasta la forma de sujetar el cuchillo. En la siguiente foto ya tienes el cabello de siempre. Lo curioso es que pides quedarte precisamente con la primera, donde casi no consigues reconocerte."
       ],
       "general": [
@@ -8365,6 +8639,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Dejar que otra persona te corte el cabello puede poner a prueba la diferencia entre confiar en su criterio y renunciar a expresar tus preferencias.",
     "sections": {
       "introduction": [
+        "Soñar que te corten el cabello sin tu consentimiento sugiere que alguien se ha apropiado de tu autonomía personal. Esta escena refleja cómo una influencia externa, ya sea familiar o social, ha comenzado a modificar activamente tu autoimagen sin que tú lo consentas. El pelo suele simbolizar la capacidad de crecer y cambiar, por lo que su pérdida en otro lugar indica que estás perdiendo el control de tu propia narrativa.",
+        "Esta experiencia puede interpretarse como una sensación de vulnerabilidad cuando sientes que tu identidad está siendo dictada por otros. Si el sueño te genera angustia, probablemente sientes que estás siendo manipulado o que tu voz queda silenciada en tu vida diaria. Por el contrario, si te sientes tranquilo o incluso curioso, puede indicar que aceptas un cambio necesario en tu estilo de vida o que confías plenamente en el consejo de una persona que realmente te respeta y guía.",
         "En la silla de la peluquería apenas puedes mover los brazos debajo de la capa. La persona que te atiende te muestra con los dedos cuánto piensa cortar. Asientes. Al escuchar el primer golpe de tijera ves caer sobre tus zapatos un mechón tan largo como tu antebrazo. Quieres levantarte, pero detrás de ti hay una fila de personas esperando y una voz conocida te asegura que al terminar vas a verte de maravilla. Buscas en el cristal a quien acaba de hablar."
       ],
       "general": [
@@ -8426,6 +8702,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Lavarte el pelo en sueños puede expresar la necesidad de recuperar un ritmo propio después de pasar horas pendiente de conversaciones y demandas ajenas.",
     "sections": {
       "introduction": [
+        "Soñar con lavarse el pelo suele indicar que necesitas un espacio para despejar tu mente de las preocupaciones acumuladas. La acción de bañarte el cabello representa una renovación interna donde el agua limpia y sacude las viejas cargas mentales, permitiendo que la cabeza se sienta ligera y libre. Es un momento de purificación donde lo que ya no sirve cae al desagüe.",
+        "Si este sueño te genera alivio, es señal de que tu subconsciente está procesando el estrés y preparándose para un repaso. Por el contrario, si te sientes mareado o irritado, podría reflejar que aún no has soltado todo lo necesario, por lo que la sensación de pesadez persiste. En cualquier caso, es un recordatorio de que tu mente necesita limpieza para funcionar con claridad.",
         "Inclinas la cabeza sobre el lavabo de una pensión y abres el pequeño frasco de champú que dejaron junto a las toallas. Huele exactamente a los caramelos de limón que comprabas al salir de clase. Mientras te frotas la nuca escuchas a dos personas reírse en el patio y tienes la certeza de que conoces esas voces. Quieres bajar a saludarlas. Enjuagas una vez, dos veces, y cada vez que vuelves a pasar los dedos por el pelo aparece más espuma."
       ],
       "general": [
@@ -8487,6 +8765,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Soñar con tu ex puede recuperar una manera antigua de relacionarte justo cuando tienes ocasión de hacer algo distinto en el presente.",
     "sections": {
       "introduction": [
+        "El sueño de un corazón abierto sugiere que algo emocional no ha quedado completamente resuelto, permitiendo que la nostalgia y el dolor de una relación pasada persistan sin una defensa natural. La imagen del pecho desnudo refleja vulnerabilidad y la sensación de estar expuesto a la crítica, lo que conecta directamente con el miedo a que un nuevo amor traumas o repita patrones destructivos del pasado.",
+        "Si sueñas con sentir calma, indica que has logrado integrar esas lecciones y que la nostalgia ahora se transforma en sabiduría en lugar de dolor. Por el contrario, si sientes miedo o angustia, significa que los patrones repetitivos de esa relación antigua siguen bloqueando tu capacidad de cerrar el ciclo emocional, impidiendo que el corazón cierre completamente y permita que la vida fluya.",
         "Buscas monedas para pagar el pan y alguien desliza una mano por encima de tu hombro para dejar el importe exacto sobre el mostrador. Reconoces de inmediato la pulsera de tu ex. Salen juntos de la tienda repartiendo los panes calientes entre dos bolsas, como hacían antes de separarse. Al llegar a la esquina cada uno toma una calle diferente. Durante todo el camino a casa te preguntas cómo pudo saber que hoy también te faltaban unas monedas para completar la compra."
       ],
       "general": [
@@ -8548,6 +8828,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La aparición de un exnovio puede traer de vuelta los planes que hacías durante el noviazgo y mostrarte cuáles todavía te pertenecen.",
     "sections": {
       "introduction": [
+        "Soñar con un ex novio suele señalar una emoción que nunca se cerró por completo, donde la imagen de esa relación sigue despertando recuerdos o hábitos en tu vida presente. Esa figura puede aparecer no porque te falte amor, sino porque tu mente aún procesa la forma en que te veían o cómo funcionasteis cuando cosas no se resolvieron bien.",
+        "Si lo sueñas con nostalgia, es probable que busques validación para algo que no terminaste de decir en el pasado. Si lo sueñas con conflicto, quizás sientas que esa dinámica se repite con alguien nuevo. La interpretación cambia según si la presencia del ex te trae calma o si te genera una mezcla de curiosidad e incomodidad.",
         "En una caja de cables aparece un reproductor que dabas por perdido. Te colocas los auriculares y escuchas la voz de tu exnovio anunciando la siguiente canción como si fuera el locutor de una emisora de madrugada. Detrás se oye tu propia risa. Intentas retroceder unos segundos para volver a oírla, pero el aparato se empeña en pasar a la pista siguiente. Cuando por fin consigues detenerlo descubres que has estado sonriendo en mitad de una habitación llena de cajas sin abrir."
       ],
       "general": [
@@ -8609,6 +8891,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ver a tu exnovia en un entorno actual puede expresar el deseo de que alguien que conoció tus comienzos descubra hasta dónde has llegado.",
     "sections": {
       "introduction": [
+        "Soñar con una ex-novia suele indicar que la nostalgia aún te mantiene atado a un pasado que ya no existe. Tu mente busca constantemente comparar ese recuerdo con la realidad actual, creando una distancia que no es real. Este contraste genera un conflicto interno donde no estás seguro de si deseas vivir con esa persona o si, en cambio, no quieres más que estar solo.",
+        "Si la imagen te hace sentir paz, es probable que estés buscando una curación emocional y aceptando que ese capítulo ha cerrado. Si te sientes ansioso o triste, quizás estés intentando evitar una verdad incómoda sobre tu propia capacidad para amar o perdonar.",
         "Entras a la cafetería del edificio con una bandeja y ves a tu exnovia sentada entre dos compañeros de oficina. Les está enseñando a doblar servilletas en forma de barcos. Te sorprende que conozca sus nombres porque empezaste a trabajar allí varios años después de la ruptura. Cuando te acercas, ella deja un barco junto a tu vaso y pregunta si al final aprendiste a nadar. Te habías olvidado por completo de que alguna vez te dio miedo entrar en una piscina."
       ],
       "general": [
@@ -8670,6 +8954,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El regreso de una expareja puede mostrarte la diferencia entre desear un reencuentro y estar dispuesto a compartir de nuevo tus decisiones cotidianas.",
     "sections": {
       "introduction": [
+        "Soñar que tu ex pareja regresa a tu vida suele señalar un deseo profundo de cerrar el capítulo de una relación, pero también un miedo a revivir un patrón emocional antiguo. Imaginarlo de nuevo puede significar que necesitas validación o perdón, mientras que verlo como una amenaza sugiere que no estás listo para permitir esa entrada.",
+        "Es importante distinguir entre esas dos realidades internas. Si te sentís atrapado o inseguro, el sueño indica que aún buscas respuestas en alguien que ya no puede ofrecérselas. Por el contrario, si lo ves con claridad y sin miedo, probablemente sea una invitación a dejarlo ir completamente, reconociendo que volver es un paso atrás que no avanza nada realmente.",
         "El timbre suena dos veces, con esa pausa tan particular que recuerdas bien. Tu ex aparece con una vieja maleta pequeña y una bolsa de mandarinas. El abrazo en la entrada dura tanto que tienes que encender otra vez la luz del pasillo. Todo parece sencillo hasta que abre el segundo cajón del armario. Ahora guardas allí los materiales de dibujo que utilizas cada mañana. Sin preguntarte nada, empieza a colocarlos en una caja para hacer sitio a sus cosas."
       ],
       "general": [
@@ -8731,6 +9017,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Discutir con tu ex puede recuperar una forma de defenderte que todavía utilizas cuando alguien pone en duda tu versión de lo ocurrido.",
     "sections": {
       "introduction": [
+        "Discutir con un ex suele señalar que hay emociones encerradas o tareas pendientes que te bloquean. Esa lucha constante en tu mente refleja cómo un pasado no resuelto mantiene viva una parte de tu energía que debería haberse liberado. Es como si el conflicto interno impidiera que te enfoques en el presente porque el pasado sigue reclamando tu atención.",
+        "Una lectura es que te sientes atrapado por la culpa por no haber cerrado el tema antes. Otra posibilidad es que esa discusión realice una necesidad de que tu subconsciente te ayude a confrontar lo que realmente sientes ahora. En ambos casos, el sueño no es una predicción, sino una señal de que necesitas sanar esa herida abierta para avanzar.",
         "Tienen delante la última factura pendiente de electricidad de un departamento que dejaron hace años. Tu ex ha subrayado dos cantidades con un marcador amarillo. Intentas explicar que una corresponde al mes anterior, pero cada vez que señalas la fecha el papel se dobla justo por esa línea. El empleado de la ventanilla llama al siguiente turno. Levantas la voz para que te escuchen y de pronto te das cuenta de que llevas varios minutos repitiendo las mismas cinco palabras."
       ],
       "general": [
@@ -8792,6 +9080,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una disculpa de tu ex puede poner en palabras el reconocimiento que necesitabas para dejar de preguntarte si tenías motivos para sentirte así.",
     "sections": {
       "introduction": [
+        "Soñar con que tu ex te pide perdón suele señalar una añoranza por un reconocimiento que nunca llegaste a conseguir. Imaginar cómo ese espacio vacío se llenaría al perdonarte, o bien te arriesgas a cerrar el capítulo con una reparación que solo tú pudiste ofrecer.",
+        "Si esa persona te ha herido, el sueño podría ser una forma de validar tus sentimientos al imaginar su arrepentimiento. Si en cambio te sientes feliz al ver que lo reconstruye, quizás tu mente busca ese cierre emocional que su ausencia dejó sin resolver.",
         "Abres un sobre sin remitente y encuentras una entrada de cine partida por la mitad. Al dorso, tu ex ha escrito una disculpa por aquella noche en que te dejó esperando bajo la marquesina. Lo que más te conmueve es que recuerda incluso la lluvia y el color del paraguas que te prestó la persona de la taquilla. Buscas una segunda hoja con una propuesta para verse. El sobre está vacío y descubres que eso también te produce cierto alivio."
       ],
       "general": [
@@ -8853,6 +9143,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Encontrar a tu ex con otra persona puede hacerte consciente de cuánto extrañas ocupar un lugar familiar, incluso si elegiste terminar la relación.",
     "sections": {
       "introduction": [
+        "Encuentrar a tu ex con otra persona suele activar la sensación de que algo de tu vida cotidiana ha perdido su lugar habitual. Aunque la relación terminó, ese tipo de interacción sigue marcando tu entorno, como si la ausencia de esa persona hubiera dejado un vacío que ahora se llena con otra, lo que te recuerda lo mucho que extrañas ese espacio familiar conocido.",
+        "Si sientes alivio, es posible que la nueva relación del ex te ayude a cerrar la puerta al pasado y a sentirte libre de seguir adelante. Por el contrario, si te sientes envidioso o herido, quizás el encuentro te recuerde que aún no has procesado completamente el duelo, manteniéndote emocionalmente atado a un vínculo que ya no sirve para tu presente.",
         "Desde la ventana del vagón reconoces la chaqueta de tu ex en el andén de enfrente. Lleva un auricular puesto y le ofrece el otro a alguien que nunca has visto. Los dos comienzan a mover la cabeza al mismo tiempo. Sabes qué canción están escuchando porque conoces de memoria esa pausa antes del estribillo. Intentas ver la cara de la otra persona, pero tu propio reflejo se interpone cuando el tren entra en el túnel y se encienden las luces interiores."
       ],
       "general": [
@@ -8914,6 +9206,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La familia de una expareja puede representar vínculos que tenían valor por sí mismos y que cambiaron sin que pudieras decidir cómo despedirte de cada persona.",
     "sections": {
       "introduction": [
+        "Soñar con la familia del ex suele hablar de una emoción de duelo no resuelto o de un apego residual a una etapa de la vida que ha terminado. Esa imagen evoca cómo los lazos que se rompieron dejan huellas en nuestra forma de entender el amor y la pertenencia. La presencia de sus seres queridos sugiere que aún llevas a la relación en la memoria, como si fuera un lugar donde aún esperas o vives una parte de tu identidad.",
+        "Esto depende mucho de lo que sientas al verlos. Si la visión te sientes tranquilo o incluso alegre, puede indicar que estás cerrando una herida a pesar del dolor inicial, integrando lo perdido en tu historia sin necesidad de revivirlo. Si, por el contrario, te sientes atrapado o triste, es posible que la separación aún te moleste en lo profundo, y esas personas sigan marcando tu día a día sin que te hayas dado cuenta.",
         "Al empujar la puerta de la cocina te llega el olor del arroz tostado que tanto te gustaba raspar del fondo de la olla. La abuela de tu ex ha reservado esa parte en un plato pequeño con tu nombre escrito en una servilleta. Nadie parece sorprenderse de verte allí después de tanto tiempo. Mientras buscas un tenedor descubres que falta una silla en la mesa y empiezas a contar a las personas que todavía no han llegado al almuerzo."
       ],
       "general": [
@@ -8975,6 +9269,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Los sueños de infidelidad pueden dramatizar el miedo a perder un acuerdo importante o el malestar de guardar algo que deseas compartir.",
     "sections": {
       "introduction": [
+        "Este sueño sobre la infidelidad suele reflejar una crisis de confianza interna más que una predicción real. La figura del otro en la cama representa a alguien que percibe como vital para tu seguridad emocional, y ver a un tercero implica que tu mente está proyectando inseguridades sobre la lealtad de esa persona.",
+        "Si sientes culpa, el sueño confirma que estás culpando a la pareja por una sensación de abandono o falta de comunicación que te genera ansiedades. Si, en cambio, sientes traición, la imagen de la infidelidad se manifiesta como la realidad de tu dolor, donde la imagen del otro en la cama simboliza la ruptura de la confianza que necesitas para sentirte seguro en el vínculo.",
         "Al confirmar por teléfono la reserva del restaurante te preguntan si quieres la misma mesa que la semana pasada. Llevas meses sin ir. Antes de que puedas responder oyes a tu pareja pedir desde la otra habitación que cambies la hora de la cena. El empleado vuelve a mencionar una mesa para dos junto al ventanal y de pronto conoces hasta el color del abrigo de la persona que imaginas sentada allí. Cuelgas sin haber confirmado nada y te quedas mirando el teléfono."
       ],
       "general": [
@@ -9036,6 +9332,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Imaginar que tu pareja te es infiel delante de otras personas puede revelar cuánto te inquieta quedar fuera de conversaciones que afectan a tu vida.",
     "sections": {
       "introduction": [
+        "Soñar con la infidelidad de tu pareja suele revelar más inseguridad interna que una amenaza real. Es probable que tu mente proyecte tus miedos al abandono o el sentir que tus necesidades emocionales están ignoradas. El cerebro crea ese escenario para llamar tu atención cuando la relación se siente vacía o insegura, aunque no haya motivos reales para ello.",
+        "Esta imagen no confirma una traición, sino que actúa como una señal de alerta sobre tu propio estado interno. Si sueñas con esto y sientes ansiedad, el sueño refuerza tu miedo a perderlo todo. Si, en cambio, lo sueñas con calma o incluso con ironía, podrías estar procesando una duda que ya has superado o simplemente necesitas validar que tu vínculo es sólido ante tus propios dudas.",
         "Llegas tarde a una fiesta con una bolsa de hielo que empieza a gotear sobre tus zapatos. La conversación se detiene apenas cruzas el patio. Tu pareja tiene la mano sobre el respaldo de la silla de otra persona y dos amigos intercambian una mirada rápida. Estás convencido de que todos conocen la historia desde hace semanas. Antes de preguntar nada te diriges al congelador con la bolsa y descubres que alguien ya había llevado hielo suficiente para toda la noche."
       ],
       "general": [
@@ -9097,6 +9395,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Ser infiel en un sueño puede poner en escena la tensión entre una experiencia que te atrae y el compromiso que deseas proteger.",
     "sections": {
       "introduction": [
+        "Soñar con traicionar a tu pareja suele significar un conflicto interno donde la conciencia se siente atrapada entre lo que el corazón siente y lo que el cerebro exige. Esa sensación de culpa no siempre indica un deseo real, sino que funciona como una alarma emocional por un compromiso dividido o una atención que se ha alejado sin darse cuenta. El sueño refleja cómo nos juzgamos a nosotros mismos por las sombras de nuestros propios pensamientos o por las oportunidades que hemos pasado por alto.",
+        "Si te sientes angustiado por lo que sueñas, es probable que estés reprimiendo un deseo sin atender que te lleva a buscar algo que no es compatible con tu relación actual. Si en cambio te sientes aliviado al ver la traición, quizás tu subconsciente está buscando una válvula de escape para liberar esa presión acumulada. En ambos casos, el miedo proviene de la propia imagen de uno mismo.",
         "Has quedado en volver antes de que oscurezca para sacar al perro. Sin embargo, sigues dando vueltas a la plaza con alguien que acabas de conocer y cada vez que llegan a la esquina propones caminar una calle más. Al despedirse se besan. En casa encuentras la correa colgada junto a la puerta y a tu pareja leyendo en el sofá. Solo te pregunta si disfrutaste del paseo. De pronto descubres que has preparado tres respuestas diferentes durante el camino de vuelta."
       ],
       "general": [
@@ -9158,6 +9458,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Que te descubran engañando a tu pareja puede concentrar la angustia de perder el control sobre cómo se cuenta una parte privada de tu vida.",
     "sections": {
       "introduction": [
+        "Soñar que te descubren la infidelidad suele reflejar un miedo profundo a ser expuesto por acciones que se han ocultado. Esa sensación de ser atrapado no siempre significa una traición real, sino más bien la ansiedad por perder el control de tu propia imagen ante otros. La vergüenza que sientes por esa elección oculta puede parecer más fuerte de lo que es en la realidad.",
+        "Si te sientes solo, el sueño sugiere que necesitas hablar con alguien de confianza para aliviar ese peso de la confesión. Si, por el contrario, te sientes tranquilo, indica que tu relación es sólida y no hay secretos reales que amenacen esa conexión. En ambos casos, el miedo a ser descubierto es la parte más fuerte del sueño.",
         "Intentas poner una receta en el altavoz mientras tu pareja pesa la harina. En lugar de las instrucciones para preparar la masa, se escucha una voz que te agradece la noche anterior y pregunta cuándo podrás escaparte otra vez. Tienes las manos cubiertas de mantequilla. Pulsas todos los botones y consigues que la grabación vuelva a empezar desde el principio. Tu pareja deja la taza sobre la mesa con tanto cuidado que ese sonido se queda contigo incluso después de despertar."
       ],
       "general": [
@@ -9219,6 +9521,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Enfrentarte a una persona infiel en sueños puede mostrar qué condiciones necesitas para poder preguntar algo difícil sin perder de vista tus propios límites.",
     "sections": {
       "introduction": [
+        "Soñar que enfrentas a un infiel suele simbolizar tu necesidad de recuperar el control en una relación que se siente insegura o engañosa. Esa imagen del encuentro directo representa tu valor interior, que se pone a prueba cuando algo se siente falso, y la postura que adoptas frente a él refleja si quieres demandar honestidad o prefieres evitar el conflicto para mantener la paz.",
+        "Si sueñas con esta situación sintiendo empoderamiento, es probable que estés listo para dejar el engaño y exigir claridad en tu vida. En cambio, si el pensamiento te genera miedo o ansiedad, quizás estés luchando internamente por la vergüenza de exponer una mentira y temes que esa revelación destruya lo que tienes.",
         "Has escrito en la parte de atrás de un recibo arrugado la pregunta que llevas toda la mañana ensayando. Al sentarte frente a tu pareja en la lavandería, las máquinas entran al mismo tiempo en el ciclo de centrifugado. Ves moverse sus labios y solo consigues entender tu nombre. Esperas a que termine el ruido. Entonces te das cuenta de que el recibo se ha deshecho entre tus dedos húmedos y la pregunta que querías hacer ahora te parece insuficiente."
       ],
       "general": [
@@ -9280,6 +9584,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Perdonar una infidelidad en sueños puede reflejar un deseo de descansar del conflicto mientras todavía necesitas decidir qué clase de cercanía quieres permitir.",
     "sections": {
       "introduction": [
+        "Soñar con perdonar una infidelidad suele señalar que estás en un momento de reevaluación profunda de la confianza dentro de tu relación. Al imaginar el acto de perdonar, tu subconsciente está procesando el dolor de la traición mientras intentas decidir si vale la pena volver a confiar en la otra persona. Es un espacio donde el vínculo emocional y la realidad del daño chocan.",
+        "Esta interpretación cambia según lo que sientas en el sueño: si el perdón se siente ligero y tranquilo, indica que tu apego es lo que prevalece y buscas reconstruir el puente antes de asumir el riesgo de una nueva confianza. En cambio, si el perdón se siente pesado, forzado o vacío, sugiere que aún no has procesado el daño real y que pedir una reparación genuina sería insuficiente para sanar la herida que la infidelidad dejó.",
         "Están sentados en el último escalón del edificio cuando aceptas las disculpas de tu pareja. Esperabas sentir algo parecido a la alegría y lo primero que notas es el cansancio de la espalda contra la pared. Se levantan para subir juntos. Al llegar al piso buscas en el bolsillo las dos llaves que llevas desde la separación. Una es para ti y la otra tiene grabada su inicial. Dices buenas noches y guardas las dos antes de entrar a casa."
       ],
       "general": [
@@ -9341,6 +9647,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La repetición de una escena de infidelidad puede señalar una preocupación que reaparece en circunstancias distintas y que merece atención durante el día.",
     "sections": {
       "introduction": [
+        "Sueños recurrentes de infidelidad suelen señalar una inseguridad profunda o una duda sobre la confianza que no encuentra respuesta. Aunque pueden parecer simples fantasías sobre traiciones, a menudo son el reflejo de un miedo constante a que la relación se rompa o a que los valores compartidos desaparezcan sin razón aparente. Esta repetición sugiere que el subconsciente está intentando procesar una ansiedad que la lógica consciente no ha podido resolver.",
+        "Si sientes que la duda te paraliza, es posible que busques una validación externa para confirmar tu lugar seguro. En cambio, si piensas que la relación es sólida pero sigues soñando así, podría indicar que necesitas explorar por qué esa vulnerabilidad persiste. Ambos caminos coinciden en un mismo punto: la mente necesita atención para cerrar ese ciclo de incertidumbre que se repite día a día.",
         "La primera noche encontraste dos copas en la terraza. La segunda viste una bicicleta ajena junto a la de tu pareja. Esta vez llegas a la mesa del domingo y alguien ha servido un plato de más frente a una silla vacía. Conoces tan bien la sensación que apenas te sorprendes cuando suena el teléfono y tu pareja sale al balcón para contestar. Al despertar te preguntas por qué cada noche cambia el objeto que anuncia lo que ya esperas encontrar."
       ],
       "general": [
@@ -9402,6 +9710,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una boda puede reunir la emoción de asumir un compromiso y la incertidumbre sobre cómo cambiará tu lugar entre las personas que quieres.",
     "sections": {
       "introduction": [
+        "Soñar con una boda suele indicar que estás en una fase de compromiso o que algo importante en tu vida está por consolidarse. La imagen de la unión representa un momento de tránsito donde se unen distintas partes de tu existencia, cargado de promesas públicas que buscas hacer realidad. Este ritual simboliza la integración de nuevos roles o responsabilidades que estás asumiendo conscientemente.",
+        "Una interpretación surge si sientes emoción, viendo el sueño como una celebración de tu propia capacidad para crear y sostener vínculos fuertes. La otra aparece si la escena te causa ansiedad, lo que reflejaría el miedo a perder la independencia o a ser absorbido por nuevas obligaciones. La emoción que despiertes al ver a los novios define si este sueño es un anuncio de alegría o una advertencia sobre el peso de la responsabilidad compartida.",
         "En el bolsillo del abrigo encuentras dos invitaciones con la misma fecha. Una te reserva un asiento en la tercera fila y la otra dice que debes esperar junto al altar. Levantas la vista para preguntar al fotógrafo dónde tienes que ponerte y él te entrega un ramo enorme de flores amarillas. Al otro lado del salón ves a varios amigos de distintas épocas conversando como si llevaran años reuniéndose sin ti. Todos parecen conocer perfectamente el orden de la ceremonia."
       ],
       "general": [
@@ -9463,6 +9773,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Tu propia boda en sueños puede ensayar el momento de expresar en público una elección que hasta ahora habías podido reservar para ti.",
     "sections": {
       "introduction": [
+        "Soñar con tu propia boda suele significar una fase de transición donde sientes que estás a punto de unirte a alguien importante. Es un momento de gran compromiso que puede traer tanto alegría por el futuro compartido como miedo por la responsabilidad que conlleva. La imagen de un evento tan público a menudo refleja esa tensión entre la esperanza y el temor a no estar listo para ese paso.",
+        "Si lo sueñas con ansiedad, es posible que sientas que te presionan a decidir antes de sentirlo realmente listo. Por el contrario, si la boda te parece vibrante y esperanzada, indica que tu corazón ya se inclina naturalmente hacia ese vínculo, sintiéndote atraído y seguro en la relación.",
         "Sacas del bolsillo la hoja que preparaste la noche anterior y descubres que la tinta se ha borrado. El micrófono recoge hasta el roce de tus dedos sobre el papel. Frente a ti, la persona con quien vas a casarte sonríe y te ofrece una copia de sus propios votos. Durante un segundo consideras leerlos tal cual. Después recuerdas una tarde en que ambos esperaron cuatro horas una grúa junto a la carretera y decides empezar por contar esa historia."
       ],
       "general": [
@@ -9524,6 +9836,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Asistir a una boda ajena puede mezclar la alegría por el futuro de alguien querido con la necesidad de imaginar cómo seguirán viéndose.",
     "sections": {
       "introduction": [
+        "Presenciar una boda ajenas suele marcar el momento en que nos vemos forzados a medir nuestros propios pasos contra la felicidad de los demás. Ese contraste nos empuja a preguntarnos si también estamos listos para hacer un gran cambio, o si nos sentimos atrapados en una rutina que ya no nos sirve. La imagen de una pareja unida nos obliga a mirar dentro de nosotros mismos y a ver si tenemos el valor de celebrar nuestra propia unión.",
+        "La interpretación cambia según cómo se sienta quien sueña: si se siente envidioso, el sueño puede indicar que está deseando un vínculo profundo que ahora mismo le falta en su vida. Por el contrario, si se siente triste o aterrorizado, quizás se sienta solo en su relación actual y le falta la seguridad que otra pareja ofrece. En ambos casos, el sueño actúa como un espejo que nos llama a valorar nuestras propias conexiones emocionales.",
         "Te han pedido que sostengas el ramo mientras tu amiga se ajusta un zapato. En cuanto empieza la música, ella recupera las flores y avanza hacia el centro del salón. Te quedas con un pequeño alfiler en la palma de la mano. La persona que está a tu lado te ofrece un pañuelo y descubres que es alguien con quien compartiste habitación durante el primer año de universidad. Los dos se ríen al darse cuenta de que están llorando por motivos distintos."
       ],
       "general": [
@@ -9585,6 +9899,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una boda llena de contratiempos puede expresar el temor de que un error visible eclipse todo el cuidado que dedicaste a preparar algo importante.",
     "sections": {
       "introduction": [
+        "Soñar con una boda que sale mal suele reflejar la incertidumbre que sientes sobre un compromiso importante, donde el miedo al rechazo o al error público duele más que cualquier celebración. El escenario de la boda, con sus vestiduras y musicas, simboliza el deseo de unirte a alguien, pero la disolución de la fiesta representa tu ansiedad por que esa unión no sea sólida o que el ruido externo te impida concentrarte en la decisión que estás tomando.",
+        "Esto puede significar que te sientes atrapado entre la presión familiar y tu miedo real a que el matrimonio fracase. Si en el sueño sientes lástima por la pareja, quizás evitas un conflicto porque la presión social es más fuerte que tus dudas. Si por el contrario sientes una envidia amarga hacia los demás, es probable que estés luchando interiormente contra el impulso de huir de tu propio compromiso, sintiendo que la situación es irreparable.",
         "La persona encargada de la música levanta los brazos desde el fondo del salón. El generador acaba de apagarse y en pocos minutos habrá que servir un pastel helado para cien personas. Sales a buscar al dueño del local y encuentras a los novios sentados en la escalera de servicio, comiendo dos porciones directamente del molde. Te ofrecen una cuchara. Antes de aceptar consultas por tercera vez el horario que llevas sujeto a la muñeca con una cinta de colores."
       ],
       "general": [
@@ -9646,6 +9962,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un vestido de novia puede mostrar cómo se siente por dentro una elección que muchas personas de tu entorno observan y comentan desde fuera.",
     "sections": {
       "introduction": [
+        "Soñar con un vestido de novia suele hablar de cómo se percibe uno mismo frente a un gran compromiso o cambio de vida. Esa prenda que une a dos personas refleja la necesidad de encontrar una identidad sólida en medio de un nuevo rol que exige responsabilidad y compromiso.",
+        "Si la imagen te hace sentirse radiante, probablemente sientes una alegría genuina por la elección que has hecho y la pureza de tu intención hacia el futuro. Si en cambio la tela te parece abrumadora o antigua, es señal de que te sientes atrapado por expectativas ajenas a tu verdadera identidad, cargando el peso de roles que no has elegido totalmente.",
         "Estás sobre una tarima baja mientras la modista marca el largo del vestido con tiza azul. Cada vez que giras para ver la espalda, alguien detrás de la cortina propone añadir otra capa de encaje. La modista te pide que des tres pasos grandes y te agaches como si fueras a recoger una moneda. Al hacerlo descubres dos bolsillos profundos que nadie había mencionado. Metes las manos hasta el fondo y por fin consigues imaginarte pasando un día entero con ese vestido."
       ],
       "general": [
@@ -9707,6 +10025,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Casarte con alguien desconocido puede representar el vértigo de aceptar un compromiso antes de saber cómo será convivir con todas sus consecuencias.",
     "sections": {
       "introduction": [
+        "Soñar que te casas con un desconocido suele reflejar la atracción por asumir roles o caminos nuevos que aún no comprendes del todo. Esa sensación de ir a una boda ajena a tu vida cotidiana simboliza a menudo el deseo o el miedo de entregarte a una situación, una relación o incluso a una versión de ti mismo que se siente extraña al principio.",
+        "Si en el sueño sientes emoción y curiosidad, podría significar que estás listo para explorar esa parte de tu vida o identidad que has estado evitando. Por el contrario, si experimentas miedo o confusión, apunta a que el cambio se te da difícil porque te falta seguridad. En ambos casos, el sueño invita a observar qué es lo que realmente buscas o temes al dar ese paso incierto.",
         "Al abrirse las puertas reconoces hasta la última flor del pasillo porque pasaste meses eligiendo los arreglos. Conoces al violinista, a la persona que dirige la ceremonia y a los niños encargados de llevar los pétalos. La única cara que nunca has visto es la de quien te espera al final. Al llegar a su lado descubres que también sostiene una fotografía tuya para reconocerte. Se presentan en voz baja mientras los invitados se ponen de pie para escuchar los votos."
       ],
       "general": [
@@ -9768,6 +10088,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La huida de uno de los novios puede dramatizar el momento en que continuar con un plan parece más difícil que afrontar la reacción de todos.",
     "sections": {
       "introduction": [
+        "Soñar con una pareja que huye en último momento suele reflejar miedos reprimidos o dudas no expresadas sobre un compromiso importante. La escena de la huida actúa como un espejo del propio miedo a perder el control o a perder la libertad ante una decisión que no se ha tomado con claridad.",
+        "Si sientes alivio al ver a esa pareja partir, es probable que estés intentando evitar un compromiso que te genera ansiedad. Por el contrario, si te sientes vacío o triste al verla irse, es señal de que has estado evitando un amor real por vergüenza o falta de confianza, y que ese encuentro podría ser lo que realmente necesitas.",
         "Te piden que vigiles la entrada mientras una de las personas que va a casarse se cambia de zapatos. Esperas cinco minutos y entras a buscarla. Los zapatos siguen debajo de la silla y por la ventana alcanzas a ver una figura vestida de fiesta que sube a un autobús con las zapatillas deportivas en la mano. En el salón alguien pregunta si puede comenzar la marcha nupcial. Te sorprende que tu primera preocupación sea averiguar si llevaba dinero para el pasaje."
       ],
       "general": [
@@ -9829,6 +10151,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un beso en sueños puede expresar el deseo de encontrar una respuesta compartida para una emoción que hasta ahora ha sido difícil nombrar.",
     "sections": {
       "introduction": [
+        "Soñar con besar suele indicar un deseo profundo de conexión o una necesidad de recibir aceptación en el momento presente. Es una señal de que la mente busca unir lo emocional con lo físico, a veces como forma de calmar la ansiedad por la soledad o la falta de compromiso real en la vida diaria.",
+        "Si el beso fue espontáneo y cálido, podría reflejar que tu corazón está listo para abrirse y aceptar un amor genuino. Por el contrario, si el gesto te resultó extraño o frío, tal vez sientas que te rodean personas que no ofrecen esa misma cercanía honesta, dejando que la distancia emocional se entrevea.",
         "Han terminado de recoger las sillas después de una reunión y solo quedan dos vasos sobre el alféizar. Al acercarte para despedirte, la otra persona gira la cabeza al mismo tiempo y se besan. El reloj del pasillo da las once. Durante unos segundos ambos miran hacia el sonido como si acabaran de escuchar una pregunta. Luego alguien vuelve a buscar un abrigo olvidado y encuentra a los dos limpiando con mucho cuidado una mesa que ya estaba completamente limpia."
       ],
       "general": [
@@ -9890,6 +10214,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Besar a una persona desconocida puede permitirte descubrir cómo expresas tu interés cuando todavía no hay una historia compartida que condicione tus gestos.",
     "sections": {
       "introduction": [
+        "Soñar con besar a un desconocido suele indicar un conflicto entre la curiosidad y la seguridad emocional. Esa imagen de una persona ajena contrasta con el miedo a perder el control de tu vida actual. Puede sugerir que buscas una nueva opción que rompa tu rutina estable, lo cual genera tensión interna.",
+        "Si sientes excitación, la atracción por lo nuevo es una señal de apertura a cambios positivos. Si te sentiste vulnerado, el deseo refleja una incapacidad para establecer límites claros. En ambos casos, la interpretación depende de cómo proceses esa conexión emocional sin que se sienta una amenaza real.",
         "El altavoz anuncia que la cafetería cerrará dentro de diez minutos. Llevas varias horas hablando con alguien que encontró tu libro en el asiento de al lado y quiso saber si valía la pena leerlo. Al llegar a la estación siguiente se despiden con un beso tan natural que solo después, cuando ves alejarse la maleta azul por el andén, recuerdas que nunca intercambiaron nombres. Buscas entre las páginas por si hubiera dejado una dirección escrita a lápiz en algún margen."
       ],
       "general": [
@@ -9951,6 +10277,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Besar a una expareja puede recuperar una sensación de familiaridad que tu cuerpo reconoce con rapidez aunque tus planes actuales sean muy distintos.",
     "sections": {
       "introduction": [
+        "Soñar con besar a tu ex puede señalar una nostalgia profunda o una atracción que se niega a extinguirse. Es como si la mente quisiera volver a cerrar una puerta que ya quedó cerrada, buscando un consuelo en lo que fue.",
+        "Un lado de esa imagen sugiere que sientes que algo importante en ti sigue sin arreglarse. El otro lado indica que te sientes atrapado o atrapado por recuerdos que no quieres superar. Ambas cosas son posibles sin saber cuál es la verdad real.",
         "Te agachas para atarte el cordón de un zapato y tu ex sostiene la puerta del edificio con el pie. Cuando te incorporas, se besan con la misma inclinación de cabeza que tenían antes. El portero automático empieza a sonar. Los dos miran la hilera de botones buscando el apellido que compartía espacio con el tuyo y descubren que alguien ha puesto una etiqueta nueva. Das un paso atrás para dejar pasar a una señora que llega cargada de bolsas del mercado."
       ],
       "general": [
@@ -10012,6 +10340,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Besar a una amistad puede ensayar una expresión nueva de cariño y hacer visible cuánto te importa conservar la facilidad con que se relacionan.",
     "sections": {
       "introduction": [
+        "Soñar con besar a un amigo suele indicar que algo está cambiando en la dinámica de esa relación. Puede significar que el afecto se está profundizando hasta desdibujar los límites habituales entre los dos, o bien que existe una curiosidad genuina por explorar un vínculo más íntimo.",
+        "Si sientes que esta cercanía te da energía y te hace sentir más seguro, el sueño celebra esa apertura y la valía de compartir una intimidad nueva. Por el contrario, si la idea te genera inquietud, el mismo acto puede reflejar el miedo a perder la independencia o a que la amistad se convierta en algo más que lo que ambos esperaban.",
         "Están preparando empanadas para una excursión y tu amigo insiste en que el borde se cierra mejor con un tenedor. Le enseñas cómo lo hacía tu abuela, girando la masa entre el índice y el pulgar. En mitad de la demostración se besan. Él vuelve a tomar el tenedor y pregunta si conviene guardar las empanadas en el refrigerador. Te mueres de ganas de preguntarle algo muy distinto, pero acabas calculando cuántas caben en cada bandeja del horno sin que se toquen."
       ],
       "general": [
@@ -10073,6 +10403,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un beso inesperado puede hacer visible la diferencia entre disfrutar de la cercanía de alguien y querer elegir el momento en que ocurre.",
     "sections": {
       "introduction": [
+        "Sueños donde alguien te besa de sorpresa suelen hablar de una conexión que rompe silencios y abre fronteras emocionales. Esta imagen concreta la sensación de que una fuerza externa entra en tu espacio personal sin pedir permiso, dejando atrás la rutina. El acto de besar simboliza una vulnerabilidad que surge al sentirse totalmente observado o cuidado por alguien que quizás no esperabas.",
+        "Si lo sueñas mientras buscas algo nuevo, es una señal de que tu corazón se siente más abierto y listo para recibir una alegría imprevista. En cambio, si te sientes abrumado o escandalizado, puede indicar que te has superestimado al asumir que eres una persona que podría ser tratada así sin esfuerzo. La clave está en cómo te recibes esa atención: si la ves como luz o como una presión.",
         "Tienes un paraguas abierto en una mano y una bolsa de libros en la otra. Al acercarte para devolver una bufanda, la persona que te ha acompañado hasta el portal te besa de pronto. La punta del paraguas golpea el marco y una pequeña cascada de agua cae entre los dos. Durante unos segundos solo consigues mirar la mancha oscura que se extiende por tu manga. Cuando levantas la vista, la otra persona sigue ahí esperando que digas algo sobre lo ocurrido."
       ],
       "general": [
@@ -10134,6 +10466,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Rechazar un beso puede expresar el deseo de mantener una relación cercana en términos que te permitan elegir con libertad cómo mostrar afecto.",
     "sections": {
       "introduction": [
+        "Soñar con rechazar un beso suele indicar que tu instinto de defensa personal está funcionando bien ante una presión excesiva o una intimidad que no te corresponde. Esta acción refleja tu capacidad para poner límites claros sin sentir culpa, protegiendo tu espacio emocional cuando otros intentan invadirlo de manera forzada.",
+        "Si te sentiste ligero al declinarlo, el sueño valida que tu respeto propio es sólido y necesario para tu bienestar. Por el contrario, si te sintiste triste o arrepentido al negarlo, es posible que estés luchando contra una inseguridad interna que te hace temer perder la aprobación ajena, incluso cuando esa relación no se ajusta a tu nivel de confort.",
         "En la salida del teatro hay tanta gente que avanzan de lado por el pasillo. Al llegar a la calle, quien te acompañó durante la función te toma del brazo y se inclina para besarte. Giras la cara y le ofreces la mano con una sonrisa algo torpe. El programa de la obra cae al suelo entre los dos. Mientras esperas que alguien lo recoja, descubres que te preocupa mucho más la expresión de tu acompañante que el gesto que acabas de hacer."
       ],
       "general": [
@@ -10195,6 +10529,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un beso de una celebridad puede expresar el deseo de que alguien a quien admiras reconozca una faceta tuya que rara vez muestras en público.",
     "sections": {
       "introduction": [
+        "Soñar que besas a un famoso suele reflejar un deseo profundo de reconocimiento o una admiración genuina por lo que esa persona representa. No se trata necesariamente de una historia de amor, sino de aspirar a compartir la atención y el estatus que el personaje inspira, o quizás de querer proyectar nuestras propias cualidades en alguien que ya tiene todo el mundo enfocado en sí mismo.",
+        "Si este sueño te llena de emoción, apunta a un anhelo real de ser valioso para los demás. Si, en cambio, te causa incómodo, indica que te sientes demasiado distante de tus propios logros o que deseas una conexión más cercana con la gente que admiras.",
         "En la sala de espera de un taller mecánico solo quedan dos sillas libres. La persona que se sienta junto a ti lleva meses apareciendo en los carteles de la avenida. Te pide ayuda para entender el presupuesto de una reparación y terminan dibujando piezas de motor sobre una revista. Antes de irse te besa. El mecánico llama a tu número en ese preciso instante y lo primero que piensas es que olvidaste preguntarle cómo se llama en realidad fuera del escenario."
       ],
       "general": [
@@ -10256,6 +10592,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un sueño sexual puede dar forma al deseo físico, a la curiosidad o a la necesidad de sentir que otra persona presta atención a tus preferencias.",
     "sections": {
       "introduction": [
+        "Soñar con sexo suele hablar de una necesidad de conectar profundamente con alguien, más allá de lo físico. La imagen de la intimidad refleja a menudo cómo te sientes expuesto o vulnerable frente a una relación que pide mucho esfuerzo. A veces, ese sueño indica que buscas recuperar el poder que te quitas en tu vida diaria.",
+        "Dos significados dependen de tu estado actual. Si vives una relación difícil, el sueño puede ser una búsqueda de consuelo ante la soledad o un miedo a perder el control. Si estás soltero o en una etapa nueva, la visión puede ser la proyección de un deseo ardiente de ser aceptado tal cual eres, sin máscaras.",
         "La ventana de la habitación da a una plaza donde están desmontando un mercado. Después de un encuentro íntimo, alguien te pregunta si prefieres dejar entrar el aire o cerrar la ventana para dormir. Te sorprende la paciencia con que espera tu respuesta. Escuchas caer las últimas cajas de fruta dentro de una camioneta y decides que te gusta el ruido de la calle. Cuando despiertas apenas puedes describir el rostro de tu acompañante, pero recuerdas perfectamente el tiempo que te concedió para elegir."
       ],
       "general": [
@@ -10317,6 +10655,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La intimidad soñada con un colega puede recoger la intensidad de trabajar juntos, la curiosidad por conocerlo fuera de su función o una atracción que merece perspectiva.",
     "sections": {
       "introduction": [
+        "Soñar con sexo con un compañero de trabajo suele indicar una atracción mutua fuerte y una cercanía emocional que supera los límites habituales del entorno profesional. No se trata necesariamente de un deseo físico inmediato, sino de una necesidad de conectar íntimamente con alguien que también admira tu trabajo y tu capacidad. Esta dinámica refleja cómo la confianza y el respeto compartido pueden crear una tensión eléctrica que desafía la separación entre la vida laboral y la personal.",
+        "Cuando este sueño surge, a menudo denota una tensión latente o un deseo no expresado de romper el hielo. Si sientes excitación y alivio, significa que la admiración laboral ha madurado hasta convertirse en una conexión real que merece ser explorada. Si, en cambio, te sientes incómodo o preocupado por las consecuencias, el sueño probablemente marque tu miedo a perder el equilibrio profesional o a perder el control de tu carrera, priorizando lo emocional sobre lo seguro.",
         "La presentación ha terminado y en la sala quedan varios vasos de agua con las etiquetas de los participantes. Tu compañero recoge las hojas que se cayeron al suelo y empieza a imitar el sonido que hacía el proyector cada vez que cambiaban de diapositiva. En el sueño, la risa da paso a un encuentro sexual entre los dos. A la mañana siguiente te llega su mensaje habitual preguntando quién lleva el adaptador a la reunión y tardas varios minutos en contestar una sola palabra."
       ],
       "general": [
@@ -10378,6 +10718,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un encuentro sexual con tu ex puede recuperar la memoria de una confianza física conocida mientras tu vida afectiva se encuentra en un momento distinto.",
     "sections": {
       "introduction": [
+        "Soñar con sexo con tu ex suele señalar un apego inconcluso o una nostalgia por cómo eras con esa persona. Esta imagen revela a menudo una necesidad emocional que esa relación cubría en el pasado, como la falta de seguridad o la necesidad de validación. Tu mente podría estar buscando reconfortar esa parte vacía al evocar lo que era antes de la ruptura o la mudanza.",
+        "Si sientes nostalgia, el sueño pide cerrar esa vieja herida y aceptar que la relación ha finalizado. Si te sientes atraído y el sueño es vivido como un deseo, quizás el conflicto radica en tu propia valentía para seguir adelante sin mirar atrás. En ambos casos, el sueño actúa como un recordatorio de que la necesidad actual no puede ser satisfecha por el pasado.",
         "Al despertar dentro del sueño escuchas el golpecito de una cuchara contra un frasco de mermelada. Has pasado la noche con tu ex y sabes exactamente dónde dejó la ropa, qué ventana abrirá primero y cuánto tardará en preguntarte si quieres café. Llegas a la cocina y encuentras una silla diferente en tu sitio. Es el primer detalle que te recuerda que han pasado varios años desde la última vez que desayunaron allí y que ahora vives a muchas calles de distancia."
       ],
       "general": [
@@ -10439,6 +10781,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La intimidad con alguien desconocido puede ofrecer un espacio imaginario donde expresar preferencias sin preocuparte por contradecir la imagen que otros conservan de ti.",
     "sections": {
       "introduction": [
+        "Soñar con sexo con un desconocido suele indicar una curiosidad genuina por explorar una faceta nueva o misteriosa de tu propia personalidad. No se trata necesariamente de buscar una pareja nueva, sino de sentir una atracción por ese aspecto incierto y desconocido que albergas en ti mismo.",
+        "Si sientes excitación, puede ser que estés listo para dejar de lado lo que sabes de ti y permitirte ser totalmente vulnerable en algo inexplorado. Si, por el contrario, te sientes inquieto o inseguro, quizás te sientes más cómodo defendiendo los márgenes que ya has definido para ti mismo. Ambas reacciones son válidas frente a esa sensación de estar volviéndose hacia un lado de uno mismo que no has investigado antes.",
         "En una habitación junto al mar alguien corre las cortinas para que el reflejo del agua deje de molestarte. Acaban de compartir un encuentro sexual y te sorprende la tranquilidad con que explicas que prefieres pasar el resto de la tarde a solas. La otra persona asiente y te pregunta dónde puede dejar la llave. Cuando intentas recordar su nombre descubres que apenas sabes nada de ella. En cambio, podrías describir con todo detalle el dibujo de los peces bordados en las cortinas."
       ],
       "general": [
@@ -10500,6 +10844,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La intimidad sexual soñada con una amistad puede explorar la confianza que ya existe entre ambos y la curiosidad por una forma distinta de cercanía.",
     "sections": {
       "introduction": [
+        "Soñar con sexo con un amigo suele reflejar el deseo de una conexión emocional más profunda y la necesidad de integrar esa persona en tu mundo interior. Es una imagen que captura el momento en que los muros se desvanecen, permitiendo que lo íntimo y lo social se fundan en una sola experiencia compartida.",
+        "Esta imagen puede significar una apertura total si te sientes libre y empoderado al compartir ese momento, sintiendo que la confianza se ha vuelto absoluta. Por el contrario, si te genera nerviosismo o miedo, sugiere que estás desbordando límites personales importantes, sintiendo que el control sobre la situación se ha perdido.",
         "Tu mejor amigo te llama desde el pasillo para preguntar dónde guardas las bolsas de tela. Van a comprar fruta para la semana y acaban de tener un encuentro sexual en el sueño. Tú sigues sentado en la cama, intentando averiguar si deberían hablar de lo que pasó. Él aparece en la puerta con dos bolsas y la lista de compras de siempre. De pronto te emociona descubrir que todavía recuerda cuáles son las manzanas que compras para preparar el pastel de los domingos."
       ],
       "general": [
@@ -10561,6 +10907,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un sueño sexual con tu jefe puede concentrar la intensidad de recibir atención de alguien que influye en tus oportunidades y en tu seguridad profesional.",
     "sections": {
       "introduction": [
+        "Soñar con sexo con el jefe suele reflejar una necesidad de validación más que un deseo físico real. El protagonista busca la atención y la aprobación del líder, a menudo priorizando la imagen profesional ante el verdadero afecto que merece su pareja. Esta situación puede indicar que la persona está buscando confirmar su valor a través del reconocimiento externo en lugar de una conexión íntima genuina.",
+        "Si la experiencia fue intensa y placerosa, podría significar una gran ambición y la capacidad de negociar una posición de poder sin perder la autoestima. Por el contrario, si el sueño fue angustioso o vacío, sugiere que la persona se siente manipulada por la autoridad, confundiendo el control de los demás con el propio éxito personal.",
         "Has llevado a la evaluación anual una carpeta con ejemplos de los proyectos que terminaste. Tu jefe la deja a un lado y te pregunta qué necesitas para sentirte a gusto allí. La escena cambia de pronto y tienen un encuentro íntimo. Cuando vuelves a mirar la mesa, la carpeta sigue cerrada y el reloj indica que solo quedan dos minutos de reunión. Lo único que deseas es que abra la primera página y vea por fin todo lo que hiciste durante el año."
       ],
       "general": [
@@ -10622,6 +10970,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una escena sexual con alguien que te desagrada puede intensificar el malestar de tener que compartir demasiado espacio con una persona que preferirías evitar.",
     "sections": {
       "introduction": [
+        "Soñar con sexo con alguien que te disgusta suele señalar un conflicto interno donde una parte de ti mismo rechaza cualidades que la imaginación necesita integrar para crecer.",
+        "Un rasgo rechazado que pide integrarse o un conflicto que carga más de lo que admites puede manifestarse cuando la mente intenta conectar lo imposible. Si lo sueñas con miedo, es una defensa contra la tentación de aceptar esas partes oscuras. Si lo sueñas con placer, es una invitación a abrazar el lado oscuro y que deje de ser un problema aislado.",
         "Esperas en una fila para devolver un paquete cuando alguien detrás de ti empieza a corregir la dirección que escribiste en la etiqueta. Reconoces la voz de la persona que siempre encuentra un error en todo lo que haces. En el siguiente momento del sueño han tenido intimidad y esa misma voz te pregunta dónde dejaste el comprobante. Despiertas con una mezcla de enfado y desconcierto. Lo que más te molesta es que ni siquiera durante la noche has conseguido librarte de sus instrucciones."
       ],
       "general": [
@@ -10683,6 +11033,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El sexo con tu pareja en sueños puede recuperar una forma de atención compartida que sigue siendo importante cuando la rutina ocupa casi todo el día.",
     "sections": {
       "introduction": [
+        "Soñar con el sexo con tu pareja suele indicar un profundo anhelo de reconectar emocionalmente tras semanas de rutina o distancia. Esta imagen actúa como una llamada a la reparación, sugiriendo que la cercanía física se necesita como herramienta para sanar la frialdad que ha entrado en la relación.",
+        "La interpretación cambia según lo que sientas al soñar: si sueñas con placer, es probable que busques revivir la pasión para aliviar la sensación de estar solos en casa. Si sueñas con dificultad o vergüenza, quizás te sientes atrapado en un ritual vacío donde la intimidad física ya no satisface la necesidad de verdad y complicidad en tu vida actual.",
         "Solo queda un colchón en el suelo del departamento y una lámpara que todavía funciona porque nadie ha encontrado la caja de los cables. Tu pareja cierra la puerta con el pie y deja el teléfono dentro de una taza vacía. Comparten un momento de intimidad entre las cajas. Después se quedan mirando el techo y recuerdan la primera noche que pasaron allí. Afuera suena la bocina del camión de mudanzas, pero por unos minutos ninguno de los dos intenta levantarse."
       ],
       "general": [
@@ -10744,6 +11096,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Tu madre en sueños puede representar una necesidad actual de orientación o la ocasión de revisar qué enseñanzas familiares deseas conservar a tu manera.",
     "sections": {
       "introduction": [
+        "Soñar con una madre suele indicar que tu subconsciente busca conexión con el amor y el sostén que una figura materna representa. Imagina que esta imagen activa un recordatorio de cómo aprendiste a confiar, crecer y encontrar seguridad en los primeros años, incluso si esa figura ya no está presente físicamente.",
+        "Si el sueño te trae calma, es probable que estés sintiendo una necesidad profunda de reconexión con esas raíces o de pedir apoyo a alguien que te haga sentir seguro. Por el contrario, si la madre en el sueño parece distante o indiferente, eso podría reflejar el dolor de haber sentido que esas bases de seguridad se desvanecen, dejando una sensación de vacío o abandono que aún huele a la infancia.",
         "Tu madre vacía una caja de botones sobre la mesa y te pide que busques uno azul con cuatro agujeros. Cada vez que eliges uno, ella recuerda de qué prenda salió y por qué dejaron de usarla. Encuentras el botón de un abrigo que llevabas a los siete años. Al levantar la vista descubres que ahora eres tú quien lleva los lentes de cerca y que tu madre tiene las manos jóvenes de las fotografías que guardaba en su mesa de noche."
       ],
       "general": [
@@ -10805,6 +11159,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Caminar con tu madre puede mostrar cómo negocian el ritmo de una etapa nueva y qué sucede cuando una de las dos personas necesita detenerse.",
     "sections": {
       "introduction": [
+        "Soñar que caminas con tu madre suele simbolizar la influencia duradera que tiene esa relación en tu vida actual, donde su figura actúa como una guía o un espejo de lo que has heredado. Esa imagen de compartir el mismo camino puede representar la cercanía necesaria para crecer, pero también la distancia que a veces nos impide avanzar con total libertad.",
+        "Si sientes calma y seguridad, es una señal de que encuentras valor en esa guía y patrones familiares que te sostienen. Por el contrario, si la caminata te resulta pesada o te sientes atrapado en una rutina, indica que esos mismos patrones podrían estar limitando tu progreso personal o impidiéndote tomar decisiones propias.",
         "Salen a comprar pan antes de que abra la tienda y tu madre propone dar una vuelta a la manzana. Cuando pasan por el antiguo cine señala una calle que nunca habías visto y gira sin esperar respuesta. El pavimento está lleno de pequeñas hojas amarillas que se pegan a las suelas. Caminan en silencio hasta una plaza donde ella se sienta en un banco. Al ofrecerle el brazo para ayudarla a levantarse descubres que solo quería quedarse a escuchar el ensayo de una banda."
       ],
       "general": [
@@ -10866,6 +11222,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La muerte de tu madre en sueños puede dar forma al miedo de perder una referencia cotidiana o de asumir decisiones para las que todavía buscas su compañía.",
     "sections": {
       "introduction": [
+        "Soñar que tu madre está muriendo suele indicar un profundo miedo a perder el apoyo fundamental que recibes de ella. Este vínculo representa tu base de seguridad, y su posible desaparición genera una ansiedad real sobre cómo enfrentarías la vida sin ese escudo. Además, este sueño puede reflejar la tensión emocional de ver cómo cambian tus propios roles, pasando de ser dependiente a tener la responsabilidad de cuidar a quien amas.",
+        "La interpretación depende de tu estado actual: si sientes tristeza, es probable que estés procesando el envejecimiento natural y necesites aceptar esa transición. En cambio, si sientes miedo o culpa, es señal de que te sientes abrumado por la carga de cuidado o temes ver cómo se ve afectada tu estabilidad personal a largo plazo.",
         "Acabas de sacar una bandeja del horno cuando alguien entra para decirte que tu madre ha muerto. Tienes puestos los guantes gruesos de cocina y no consigues quitártelos para tomar el teléfono. En medio de la confusión recuerdas que ibas a preguntarle cuánto tiempo debía reposar el pan antes de cortarlo. Esa pregunta tan pequeña te hace llorar. Despiertas con los dedos cerrados alrededor de la sábana y necesitas unos instantes para distinguir la habitación real de aquella cocina llena de gente."
       ],
       "general": [
@@ -10927,6 +11285,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La presencia de tu madre fallecida en sueños puede recuperar una forma de compañía que sigue influyendo en cómo cuidas de ti y de otras personas.",
     "sections": {
       "introduction": [
+        "Soñar con la madre fallecida suele indicar un proceso de duelo donde la memoria actúa como guía para encontrar calma. Este vínculo persiste porque, aunque la persona ya no está físicamente, su presencia en sueños permite procesar el vacío dejado y reconectar con lo que significaba su amor. La imagen de estar junto a ella puede significar que aún sientes una profunda necesidad de compañía o de sentir que no estás solo en tu tristeza.",
+        "Dependiendo de cómo te sientas al verla, la interpretación cambia. Si la escena te genera paz, es probable que el dolor se haya transformado en una conexión serena que te ayuda a seguir adelante. Por el contrario, si te sientes abrumado o triste, refleja que el duelo aún es muy fresco y que necesita más espacio para sanar completamente. En ambos casos, el sueño no es una predicción del futuro, sino un espejo de cómo estás viviendo la pérdida hoy.",
         "Tu madre está de espaldas a la ventana y sostiene una cuchara de madera con la que prueba la sopa. Hace el gesto de soplar dos veces antes de acercarla a la boca. Sabes que murió hace años y al mismo tiempo te parece perfectamente lógico que haya venido a comprobar si compraste las verduras adecuadas. Te pide que le acerques un plato. Caminas despacio hacia el armario porque tienes la sensación de que la escena terminará en cuanto vuelvas a mirarla."
       ],
       "general": [
@@ -10988,6 +11348,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Discutir con tu madre puede recuperar la tensión entre querer compartir una decisión con ella y necesitar que reconozca tu capacidad para elegir por tu cuenta.",
     "sections": {
       "introduction": [
+        "Discutir con tu madre en un sueño suele señalar un conflicto por la autonomía, cuando un patrón familiar viejo se choca con tus valores actuales. Aunque esa figura representa la autoridad, la discusión puede indicar que estás intentando liberarte de una presión innecesaria que te ha limitado durante la vida.",
+        "Si te sientes poderoso mientras hablas, es probable que estés en un proceso de emancipación, rompiendo viejas cadenas. Si te sientes pequeño o culpable, quizás el conflicto interno es más profundo y aún no has resuelto cómo integrar esos valores heredados con tu nueva identidad.",
         "Has terminado de cerrar las cajas de una mudanza cuando tu madre aparece con un rollo de cinta adhesiva y empieza a abrirlas una por una. Dice que pusiste los libros donde deberían ir los platos. Intentas explicarle que ya contrataste el transporte y que todo está organizado por habitaciones. Ella sigue buscando un cuaderno para hacer una lista nueva. De pronto oyes tu propia voz protestando con el mismo tono que utilizabas a los quince años cuando revisaba tu mochila."
       ],
       "general": [
@@ -11049,6 +11411,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El abrazo de tu madre puede expresar el deseo de descansar un momento en una presencia conocida antes de continuar con algo que solo tú puedes hacer.",
     "sections": {
       "introduction": [
+        "Soñar que tu madre te abraza suele indicar una profunda necesidad de consuelo o reaseguro durante un tiempo exigente. Esta imagen de un abrazo cálido puede reflejar cómo buscas reconectar con una figura que te da seguridad en medio de la incertidumbre. A veces, ese gesto nos recuerda que aún tenemos un refugio interno donde poder soltar la carga de la responsabilidad.",
+        "Si sientes amor y calma, significa que tu mente necesita recuperar la confianza en ti misma. Si el contacto te resulta incómodo o distante, tal vez el conflicto real sea no pedir ayuda o sentir que esa conexión se ha perdido. El sueño actúa como un espejo de esa tensión entre lo que deseas y lo que crees posible en ese momento.",
         "El tablero anuncia que faltan cuatro minutos para la salida y todavía estás intentando cerrar la cremallera de la maleta. Tu madre coloca una mano sobre la tapa para ayudarte. Cuando por fin consigues cerrarla, te abraza con tanta fuerza que sientes contra la mejilla el cuello áspero del abrigo que usabas de pequeño. Ninguno dice nada durante unos segundos. Luego ella se aparta, te acomoda la bufanda y señala el andén correcto justo antes de que cambien los números del tablero."
       ],
       "general": [
@@ -11110,6 +11474,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Convertirte en madre durante un sueño puede permitirte imaginar cómo cambiarían tus prioridades si alguien empezara a depender de tus cuidados diarios.",
     "sections": {
       "introduction": [
+        "Soñar que te conviertes en madre suele simbolizar la entrada en una etapa de mayor responsabilidad y cuidado personal. Este sueño apunta a un rol nuevo donde tu energía se redirige hacia la protección y el desarrollo de algo valioso, como una relación, un proyecto o incluso tu propio crecimiento interior.",
+        "La interpretación cambia según cómo te sientas en el sueño: si te sientes llena de amor y paz, refleja un deseo genuino de nutrir y crear. Si sientes presión o miedo, puede significar que te sientes abrumada por las nuevas obligaciones que la vida te impone.",
         "En la oficina del registro te preguntan el nombre del bebé que llevas en brazos. Lo dices sin vacilar, aunque hasta hace unos minutos ignorabas que eras su madre. Mientras la persona que te atiende imprime un documento, distingues entre varios llantos del pasillo uno que reconoces perfectamente. Bajas la mirada y compruebas que tu bebé sigue dormido. Entonces recuerdas que alguien te espera afuera con otro cochecito y empiezas a calcular cómo van a subir todos al autobús de regreso."
       ],
       "general": [
@@ -11171,6 +11537,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El enfado de tu madre en sueños puede recuperar el esfuerzo de interpretar señales familiares y la preocupación de haber decepcionado a alguien importante para ti.",
     "sections": {
       "introduction": [
+        "Soñar con una madre enojada suele indicar que asumes la carga de una culpa interior o tienes miedo a ser juzgado por las expectativas de tus padres. Esa figura que se enfada a menudo representa esa voz crítica dentro de ti mismo, que te advierte constantemente de que no estás haciendo lo suficiente o de que no eres lo esperado.",
+        "Si sientes que esa ira te persigue, es probable que estés intentando agradar demasiado a las personas importantes, perdiendo tu propia calma. Si en cambio te asusta que ella te ignore, podría significar que te sientes solo en tu esfuerzo, sin que nadie celebre tu progreso real.",
         "Al llegar a casa oyes cómo tu madre coloca los platos en el armario con un golpe seco al final de cada movimiento. Ni siquiera has dejado las llaves cuando empiezas a repasar mentalmente todo lo que prometiste hacer durante la semana. La bolsa de basura ya está afuera, las plantas tienen agua y el recibo de la luz sigue sujeto al refrigerador con un imán. Finalmente preguntas qué ocurre. Ella señala una pequeña grieta en la pared que ninguno de los dos había visto antes."
       ],
       "general": [
@@ -11232,6 +11600,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Tu padre puede aparecer cuando estás revisando una manera aprendida de tomar decisiones o descubriendo qué clase de orientación prefieres recibir ahora.",
     "sections": {
       "introduction": [
+        "Soñar con un padre suele hablar de la autoridad y la guía que recibimos en nuestra vida. Ese sueño puede indicar que sientes presión excesiva por cumplir expectativas rigurosas impuestas por esa figura de referencia. A veces, la mente refleja cómo intentas cumplir un rol de protección o aprobación, cargando con responsabilidades que te hacen sentir agotado o insuficiente ante los estándares exigidos.",
+        "Si te sientes apenado, quizás eches de menos ese apoyo incondicional y te sientas solo ante la carga. Si te sientes frustrado, podría ser que esa misma figura se haya convertido en una fuente de control que limita tu crecimiento personal. En ambos casos, el sueño ilumina si necesitas más aceptación o menos presión.",
         "Se han detenido en una estación de servicio para revisar la presión de las ruedas. Tu padre vuelve con dos botellas de agua y en lugar de abrir la puerta del conductor deja las llaves sobre tu palma. Dice que quiere mirar las montañas durante un rato. Conoces el camino de memoria porque lo han recorrido juntos desde que eras pequeño, pero al sentarte frente al volante descubres que el primer cruce tiene cuatro salidas y ninguna lleva el nombre que esperabas encontrar."
       ],
       "general": [
@@ -11293,6 +11663,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La muerte de tu padre en sueños puede hacer visible el lugar que ocupa en tus decisiones y el temor de afrontar ciertos cambios sin su compañía.",
     "sections": {
       "introduction": [
+        "Soñar con que tu padre está muriendo suele marcar un momento de transición profunda en tu vida, donde la seguridad que ofrecía esa figura se desvanece. Este sueño a menudo refleja el miedo a perder una guía estable o a que la autoridad paterna se rompa, dejando sentir que el mundo se vuelve precario sin ese apoyo.",
+        "Si sientes angustia real, puede indicar la tristeza de ver cómo cambia tu relación con él, tal vez al verte obligado a asumir un rol protector nuevo que antes no tenías. Por el contrario, si sientes alivio o curiosidad, quizás tu mente está procesando que, aunque él cambie, tú ya tienes herramientas internas para navegar ese futuro sin esa figura central.",
         "Tienes el teléfono apoyado entre la oreja y el hombro mientras aprietas un tornillo de la mesa del comedor. Alguien te comunica que tu padre ha muerto. Sigues girando el destornillador hasta que una de las patas queda demasiado corta y la mesa empieza a moverse. La primera persona a quien se te ocurre llamar para preguntar cómo arreglarla es precisamente él. Te sientas en el suelo con el teléfono en la mano y empiezas a recordar los números de tus hermanos."
       ],
       "general": [
@@ -11354,6 +11726,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La aparición de tu padre fallecido puede reunir un recuerdo muy preciso de su forma de actuar con una experiencia reciente que habrías querido compartir con él.",
     "sections": {
       "introduction": [
+        "Soñar al padre fallecido suele indicar que el dolor del duelo no ha terminado de sanar, permitiendo que la memoria mantenga una conexión viva. A menudo, la imagen del padre se vincula con conversaciones inconclusas o con la necesidad de sentir que su presencia sigue ofreciendo guía en momentos de incertidumbre.",
+        "Esta conexión puede reflejar que buscas reconfortar un vínculo que se siente roto por la distancia o la muerte. Por otro lado, si la visión te produce miedo o asco, podría significar que sientes que esa relación ha perdido su esencia o que el recuerdo se ha convertido en una carga difícil de manejar.",
         "Tu padre se queda un rato en la entrada limpiándose los zapatos en el tapete nuevo. Ha traído una cinta métrica porque quiere comprobar si cabe una mesa junto a la ventana. Empieza a tomar medidas antes de que puedas explicarle que compraste este apartamento tres años después de su muerte. Lo sigues de habitación en habitación anotando los números que te dicta. Cuando termina el recorrido, la hoja está cubierta de cifras y al final aparece su firma con la tinta azul de siempre."
       ],
       "general": [
@@ -11415,6 +11789,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una pelea con tu padre puede poner a prueba la diferencia entre escuchar una advertencia que aprecias y sentir que necesitas permiso para seguir adelante.",
     "sections": {
       "introduction": [
+        "Soñar que discutes con tu padre suele indicar un conflicto interno con valores o expectativas heredadas que aún te afectan. A menudo refleja una lucha inconsciente por la aprobación parental o una resistencia a aceptar decisiones de autoridad que sientes que no te respetan.",
+        "Si en el sueño te sientes vencido, podría significar que luchas por integrar una autoridad externa en tu vida diaria. Si por el contrario te sientes impotente o frustrado por la discusión, puede que estés resistiendo una autoridad que te da miedo cuestionar.",
         "Le cuentas a tu padre que has aceptado un puesto en otra ciudad. Él extiende un mapa sobre la mesa y comienza a calcular cuánto gastarás en gasolina cada mes. Intentas explicarle que vas a vivir cerca de la oficina, pero traza con un lápiz rojo la ruta desde la casa familiar una y otra vez. Cuando finalmente le muestras las llaves de tu apartamento nuevo, se queda mirando el llavero y pregunta quién te ayudó a elegir el lugar sin consultarle antes."
       ],
       "general": [
@@ -11476,6 +11852,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El abrazo de tu padre puede expresar el deseo de sentirte bienvenido antes de mostrar resultados o explicar por qué algo salió distinto de lo esperado.",
     "sections": {
       "introduction": [
+        "Soñar que tu padre te abraza suele aludir a una profunda necesidad de reconciliación o de sentirte seguro en tu entorno. Esa imagen evoca la búsqueda de un refugio ante la incertidumbre, reflejando a menudo un anhelo de validación externa o de sanar heridas emocionales antiguas.",
+        "Si sientes alivio, es señal de que has superado barreras internas o que tu confianza ha vuelto a crecer. Si por el contrario el abrazo te asusta, puede indicar que te sientes atrapado por la autoridad o que temes perder tu autonomía al depender demasiado de esa figura protectora.",
         "Sales del edificio donde acabas de presentar un examen y ves a tu padre esperando junto a un puesto de periódicos. Llevas en la mano un sobre cerrado con el resultado. Has preparado una explicación para cada una de las preguntas que dejaste sin responder. Él guarda el periódico debajo del brazo, te abraza y empieza a caminar contigo hacia la parada del autobús. Han recorrido casi dos calles cuando descubres que se te olvidó abrir el sobre y que tampoco él ha preguntado por la nota."
       ],
       "general": [
@@ -11537,6 +11915,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La aparición de un padre ausente puede reunir el deseo de compartir un logro con él y la duda sobre cuánto espacio deseas ofrecerle en tu vida.",
     "sections": {
       "introduction": [
+        "Soñar con un padre ausente suele hablar de una falta de guía en tu vida actual. Esa imagen conecta directamente con momentos donde necesitas apoyo pero no lo recibes, creando una sensación de vulnerabilidad. También puede significar que has tenido que construir tu propia seguridad desde muy joven, desarrollando una independencia que a veces se siente dura o incompleta.",
+        "Si te sentiste solo o perdido, tu mente probablemente refleja cómo te falta una figura de referencia para navegar situaciones difíciles hoy. Por el contrario, si te sentiste fuerte o responsable, el sueño podría indicar que ya has superado esa necesidad de protección externa, aceptando que ahora eres tú quien dirige tu propio camino.",
         "Estás en el escenario de la escuela con una flauta de plástico entre las manos. Antes de tocar la primera nota recorres las filas de sillas buscando a alguien que nunca solía llegar a estas actuaciones. Tu padre está de pie al fondo del salón, cerca de la salida, con un abrigo doblado sobre el brazo. Le haces una señal pequeña para que se siente. Él levanta la mano y de pronto ya eres adulto y tienes que decidir si bajas del escenario para saludarlo."
       ],
       "general": [
@@ -11598,6 +11978,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "El enojo de tu padre puede recuperar una antigua manera de reaccionar ante la autoridad o el temor de que una equivocación cambie cómo te valoran.",
     "sections": {
       "introduction": [
+        "Soñar con un padre enojado suele señalar un miedo profundo a ser juzgado o criticado por otros adultos, especialmente si ese juicio se siente como una carga interna. Esta imagen puede reflejar la presión que heredamos de figuras de autoridad en el pasado, la cual nos hace dudar constantemente de nuestros actos y temer el rechazo.",
+        "La interpretación depende mucho de cómo te sientas al soñar: si sientes pánico o miedo, es probable que cargues con una responsabilidad excesiva o que te sientas atrapado por normas rígidas. Si, en cambio, sientes rabia hacia la figura, podría significar que estás procesando una herida no cerrada o rechazando roles que no encajan contigo, buscando recuperar tu propia voz.",
         "Oyes el motor del coche y escondes una libreta dentro del cajón de los cubiertos. Tu padre entra con el ceño fruncido y pregunta quién ha dejado encendida la luz del garaje. Intentas recordar qué nota sacaste en matemáticas antes de darte cuenta de que hace años que terminaste los estudios. Cuando abres el cajón para buscar una cuchara descubres que la libreta contiene las cuentas de tu negocio actual y que falta una página justo donde anotaste los gastos del mes."
       ],
       "general": [
@@ -11659,6 +12041,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Tu hermano en sueños puede recuperar una manera de colaborar o competir que aprendiste en familia y que hoy reconoces en otros grupos.",
     "sections": {
       "introduction": [
+        "Soñar con un hermano suele hablar de la lealtad y el vínculo inquebrantable que nos une, pero también de la tensión que a veces surge entre la protección que queremos ofrecer y la rivalidad que nos hace competir. Esa imagen funciona como un espejo: si el hermano en el sueño se ve a uno mismo o se comporta como uno, indica que esa parte de tu personalidad o algún rasgo heredado está emergiendo para guiarte en una situación actual.",
+        "Si el sueño te da calma y seguridad, probablemente buscas confirmar que estás siendo apoyado por esa conexión familiar o que confías en que alguien te defenderá. Si el sueño te genera miedo o frustración, es posible que estés viviendo un conflicto interno con esa parte de tu personalidad, sintiéndote atrapado por lo que te recuerdas a ti mismo o luchando por ser tú mismo frente a una inmensa presión de pertenencia.",
         "Encuentran debajo de una cama el tablero de un juego que inventaron durante unas vacaciones de lluvia. Tu hermano recuerda cómo se avanza por las casillas azules y tú conservas en el bolsillo un dado de madera con dos caras en blanco. Se sientan en el suelo para terminar la partida que dejaron pendiente. Al discutir quién tiene el siguiente turno descubren que ambos han escrito reglas diferentes en el reverso del tablero y que las dos versiones llevan la misma fecha."
       ],
       "general": [
@@ -11720,6 +12104,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La muerte de un hermano en sueños puede expresar la inquietud de perder a alguien que conoce una parte de tu historia difícil de contar a los demás.",
     "sections": {
       "introduction": [
+        "Soñar con que un hermano se va podría señalar el miedo profundo a perder un vínculo de toda la vida. Ese miedo suele venir cuando una relación cambia o cuando alguien empieza a preocuparse por su camino vital. La imagen de verlo irse actúa como una advertencia sobre lo frágil que puede ser un apoyo que ha durado tanto tiempo.",
+        "Si esta visión te llena de tristeza, probablemente busques que esa persona entienda el valor del apego que compartiste. Si, en cambio, sientes una mezcla de alivio y tristeza, es que ya has visto la necesidad de soltar ese lazo. En ambos casos, el sueño no predice hechos futuros, sino que te invita a procesar lo que significan esos cambios reales en tu vida.",
         "En el grupo familiar todos escriben al mismo tiempo que tu hermano ha muerto. Intentas entender dónde ocurrió mientras en la parte superior de la pantalla aparece el aviso de que él está escribiendo. Esperas a que lleguen las palabras. Después de un rato recibes la fotografía de una bicicleta roja que ambos utilizaban para ir al río. Quieres preguntarle dónde la encontró y al tocar la pantalla descubres que el mensaje tiene la fecha de unas vacaciones de hace muchos años."
       ],
       "general": [
@@ -11781,6 +12167,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una discusión entre hermanos puede expresar diferencias sobre cómo se reparte el trabajo familiar y quién recibe crédito por lo que ha hecho.",
     "sections": {
       "introduction": [
+        "Soñar que discutes con tu hermano suele significar una fricción familiar antigua que resurge ante una situación actual. Esa rivalidad no siempre implica un enojo real con él, sino que a menudo refleja un conflicto interno que proyectas en una figura que ya conoces. El hermano puede ser un espejo de esas partes de tu personalidad que no te aceptas a ti mismo.",
+        "La interpretación cambia según tu emoción: si sientes ira pura, el sueño alerta sobre resentimientos no resueltos que bloquean tu paz. Si la discusión te genera culpa o arrepentimiento, entonces el conflicto interno es más fuerte que cualquier problema externo, indicando que estás luchando contra tus propios valores o limitaciones.",
         "Están sacando un escritorio por la puerta del departamento de tus padres. Tu hermano tira desde el pasillo y tú intentas explicarle que primero hay que quitar las patas. El mueble se atasca y de pronto están discutiendo sobre quién pasó más sábados acompañando a la abuela al mercado. Un cajón se abre durante el forcejeo y cae una libreta llena de listas de compras. En casi todas las páginas aparecen anotaciones de los dos, escritas con bolígrafos de colores distintos."
       ],
       "general": [
@@ -11842,6 +12230,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un hermano en peligro puede dar forma al temor de llegar tarde cuando te necesita o a la incertidumbre de intentar proteger a alguien que decide por sí mismo.",
     "sections": {
       "introduction": [
+        "Soñar que tu hermano está en peligro suele reflejar un afán intenso de protegerlo, pero también esa culpa aguda que sientes por la distancia que separa a ambos. Esa imagen tan clara de vulnerabilidad en él a menudo proviene de la ansiedad por no poder controlar una situación que ocurrele a él, mientras tú te ves limitado por tu propia realidad.",
+        "Si estás lleno de remordimientos, el sueño busca que asumas tu responsabilidad en el cuidado a pesar de no estar presente físicamente. Si, en cambio, sientes miedo o impotencia, la visión subraya tu incapacidad actual para influir en su vida, sugiriendo que la preocupación proviene más de tu propia fragilidad que de un riesgo real.",
         "Tu hermano ha cruzado el río por una fila de piedras para recuperar una mochila que quedó en la otra orilla. Cuando se dispone a volver, la corriente cubre la primera piedra y luego la segunda. Desde donde estás ves un puente de madera a pocos metros, pero cada vez que intentas señalarlo él levanta los brazos como si estuvieras saludándolo. Buscas con desesperación alguna manera de hacerle llegar el mensaje y descubres que tienes su teléfono guardado en tu propio bolsillo."
       ],
       "general": [
@@ -11903,6 +12293,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un hermano mayor puede representar una referencia que te ayudó a probar cosas nuevas y que quizá hoy quieras mirar desde una posición más igualitaria.",
     "sections": {
       "introduction": [
+        "Soñar con un hermano mayor suele representar una guía interna o un espejo de tus propios valores, más que un conflicto real con una persona real. Imagina esa figura como un recordatorio de que aún tienes que aprender a confiar en tu propia capacidad para dirigirte a ti mismo. Esa comparación constante con la figura que guía a tus pares te recuerda que tu experiencia actual es única e irrepetible.",
+        "Esta imagen puede significar que necesitas esa protección de un entorno que ya no existe, sintiendo que el mundo es demasiado caótico para navegar solo. O bien, sugiere que te sientes inválido porque no eres más fuerte que otros que parecen tenerlo todo. Ambas interpretaciones dependen de si buscas apoyo en esa figura o si esa comparación te hace sentir insuficiente.",
         "Tu hermano mayor ha dejado su bicicleta junto a la pared del colegio y te hace señas para que subas al árbol del patio. Conoces la primera rama porque durante años fue lo más alto que conseguiste llegar. Esta vez la alcanzas sin esfuerzo y descubres que él sigue sentado un poco más arriba, con las piernas colgando y una bolsa de semillas en la mano. Le preguntas qué se ve desde allí. Te responde que hace un buen rato que está esperando a que subas para comprobarlo juntos."
       ],
       "general": [
@@ -11964,6 +12356,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un hermano menor puede aparecer cuando necesitas revisar una costumbre de protección y reconocer capacidades que desarrolló sin que estuvieras presente para observarlas.",
     "sections": {
       "introduction": [
+        "Soñar con un hermano menor suele señalar una tensión entre la adultez adquirida y una necesidad profunda de atención hacia esa parte más vulnerable de uno mismo. A menudo, esa figura representa la parte infantil que ha aprendido a ser fuerte y responsable, pero que internamente anhela ser consolada o comprendida de nuevo. La presencia de esa persona puede activar una nostalgia por tiempos más simples donde la presión por asumir los roles adultos era menor.",
+        "La interpretación cambia mucho según lo que sientes: si sientes culpa, probablemente estés reprimiendo una necesidad de cuidado en tu propio yo interior que ha quedado relegada. Si, en cambio, sientes alivio o alegría, es señal de que has logrado integrar esa necesidad de vulnerabilidad sin sentir que eso debilita tu capacidad para funcionar en el mundo real.",
         "Esperas bajo la lluvia a que llegue el taxi cuando un coche gris se detiene delante de ti. Tu hermano menor baja la ventanilla y te ofrece llevarte. En el asiento trasero reconoces la mochila con dibujos de planetas que solías cargarle al volver del colegio. Te acomodas a su lado y empiezas a darle indicaciones para salir del estacionamiento. Él enciende la radio, sonríe y toma un atajo que te deja frente a la puerta de casa mucho antes de lo previsto."
       ],
       "general": [
@@ -12025,6 +12419,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Un hermano distanciado puede volver en sueños cuando algo del presente recupera una memoria compartida o una pregunta que todavía no has podido resolver.",
     "sections": {
       "introduction": [
+        "Soñar con un hermano distanciado suele indicar que hay un espacio vacío en tu historia familiar que no has podido llenar. Puede que busques inconscientemente reparar ese vínculo roto o, por el contrario, sientas un duelo profundo por algo que ya no existe. Ese sentimiento de extrañeza en medio de recuerdos compartidos refleja lo difícil que es reconciliarse con personas que se han alejado sin una explicación clara.",
+        "Si mantienes contacto, el sueño podría pedirte que abandones la expectativa de un retorno imposible y aceptes el cambio. Si la relación es corta o tensa, el sueño puede ser una forma de procesar el arrepentimiento por no haber protegido ese vínculo en el pasado.",
         "Han pasado años desde la última conversación y ahora están sentados en el suelo repartiendo los discos de la familia. Tu hermano coloca uno sobre la mesa y pregunta si recuerdas dónde está la funda. Respondes que siempre la guardaban detrás del altavoz para que la gata no la arañara. Durante unos minutos conversan con una facilidad que te parece imposible. Después suena el timbre y ninguno de los dos sabe si debería levantarse para abrir o aprovechar la interrupción para despedirse."
       ],
       "general": [
@@ -12086,6 +12482,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "Una hermana en sueños puede representar la intimidad de tener una historia compartida y el deseo de que alguien cercano reconozca cuánto has cambiado.",
     "sections": {
       "introduction": [
+        "Soñar con una hermana suele simbolizar la proyección de valores familiares hacia tu propia interioridad, actuando como un espejo de lo que eses en ti. La imagen sugiere una conexión profunda donde la empatía y la historia compartida se entrelazan, permitiendo entender tus conflictos a través de esa mirada que ya conoces.",
+        "Esto puede indicar que estás buscando validación ante un cambio personal que te genera incertidumbre, o que necesitas integrar una parte de tu personalidad que históricamente has proyectado en ella. Si sientes una conexión inquebrantable, el sueño refleja la necesidad de mantener esa calma familiar en medio del caos. Si esa relación te agota, quizás tu subconsciente está advirtiendo que cargar con el peso de ese vínculo es demasiado, y es hora de redefinir ese rol que juegas.",
         "Tu hermana te entrega una caja de zapatos que encontró al vaciar un armario. Dentro hay una carta dirigida a las dos con instrucciones de abrirla cuando alguna cumpliera treinta años. Hace mucho que pasó la fecha. Reconoces tu letra en el sobre y la de ella en la primera página. Al leer en voz alta los planes que hicieron para el futuro descubren que cada una recuerda haber querido exactamente la vida que la otra terminó llevando años después de escribir aquella carta."
       ],
       "general": [
@@ -12147,6 +12545,8 @@ export const ES_READINGS_02 = {
     "shortMeaning": "La muerte de una hermana en sueños puede expresar el miedo de perder una conversación que ha acompañado muchas etapas de tu vida o una oportunidad de recuperar cercanía.",
     "sections": {
       "introduction": [
+        "Sueñan a su hermana muriendo a menudo porque el sueño actúa como una señal de alerta sobre la precariedad de los vínculos afectivos. Este miedo a perder la cercanía refleja una ansiedad profunda ante la inevitable pérdida de contacto, donde la relación se siente frágil o insostenible ante el tiempo.",
+        "La primera interpretación surge cuando el soñante siente que el vínculo está en crisis real, sintiendo una pena inminente o la sensación de que algo se va rompiendo. La segunda opción aparece si la preocupación genuina es por el bienestar de la persona, donde el cuerpo asocia la muerte con el peligro real de enfermedad o desgracia, transformando la plática en un reflejo de amor y vulnerabilidad.",
         "Te avisan de que tu hermana ha muerto mientras preparas una ensalada para el almuerzo familiar. El teléfono empieza a sonar con la melodía que elegiste hace años para distinguir sus llamadas. Tardas unos segundos en secarte las manos y al contestar escuchas su voz preguntando si todavía hace falta comprar limones. Intentas responderle que se olvide de los limones y venga enseguida. La llamada termina antes de que encuentres las palabras y te despiertas repitiendo su nombre en voz baja."
       ],
       "general": [

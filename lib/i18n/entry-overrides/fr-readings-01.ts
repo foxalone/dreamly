@@ -8,6 +8,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une araignée noire sur un mur clair peut vous faire oublier tout ce qui se passe autour de vous, y compris une question importante.",
     "sections": {
       "introduction": [
+        "Rêver d'une araignée noire évoque souvent une anxiété que l'on cache habilement pour mieux se protéger. Ce petit être tisse son piège en silence, suggérant une menace qui nous surveille sans que nous puissions toujours la repérer ni la juguler. Cette présence discrète peut réveiller la peur d'une influence extérieure qui s'immerge dans nos secrets, bien avant qu'elle ne se manifeste.",
+        "La patience de cet animal peut aussi indiquer une stratégie de survie face à une situation complexe où la résistance directe est impossible. Vous agissez peut-être en attendant que le moment propice vienne, tout en vous sentant observé par des forces invisibles. Ainsi, le rêve reflète une vigilance constante face à des événements qui opèrent dans l'ombre, où l'action reste suspendue au poids du temps.",
         "Vous aviez pris ce point noir pour un trou de vis. Voilà qu’il se met à marcher au plafond. Il faudrait pourtant choisir la couleur de la chambre du bébé. Votre moitié tient à bout de bras deux échantillons de jaune presque identiques. Le temps que l’araignée traverse la pièce, vous avez oublié de respirer. En baissant les yeux, vous découvrez une tache de peinture noire sur votre pouce. Là-haut, le trou de vis a repris sa place au-dessus de la fenêtre."
       ],
       "general": [
@@ -69,6 +71,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Tuer une araignée en rêve peut laisser deux impressions très différentes, le soulagement d’avoir réglé un problème et le regret d’avoir agi si vite.",
     "sections": {
       "introduction": [
+        "Tuer une araignée dans un rêve marque souvent un acte de courage nécessaire pour briser une situation toxique. Cela peut signifier que vous décidez enfin d'agir contre une personne ou une influence qui vous contrôle ou vous fait se sentir pris dans une piège mental. C'est le moment où l'on choisit de se protéger en tranchant définitivement.",
+        "Si l'araignée symbolise une manipulation, cette action révèle une tension intense face à la peur d'être manipulé. Vous subissez peut-être une pression qui étouffe votre libre expression ou votre propre énergie créative. Tuer l'ennemi ici est une défense nécessaire contre une pression qui vous déforme.",
         "Le calme est revenu dans la chambre. Vous vous surprenez à regretter de ne pas avoir pris un verre. Votre nièce est toujours debout sur son tabouret, en chaussettes, les mains agrippées au grand rideau de coton. Elle vous avait appelé au secours en poussant des cris à réveiller tout l’immeuble. À présent, elle regarde le journal plié dans votre main et vous demande si la petite bête avait une famille. Vous cherchez une réponse en défroissant machinalement la page des sports."
       ],
       "general": [
@@ -130,6 +134,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un accident de voiture peut vous placer dans la position inconfortable du témoin dont tout le monde attend une réponse immédiate.",
     "sections": {
       "introduction": [
+        "Rêver d'un accident de voiture évoque souvent un choc soudain qui bouleverse les projets que vous avez construits avec soin. Ce scénario reflète une anxiété face à une interruption imprévue dans votre parcours, où les résultats escomptés semblent menacés par une force extérieure. La voiture agit ici comme un symbole de votre projet, tandis que le choc traduirait l'impatience d'un changement inévitable.",
+        "Cette image révèle une tension entre le désir de progression et la peur de l'incertitude qui suit. La sensation de perte de contrôle dans la conduite peut être liée à une incapacité à anticiper les retours de la vie, créant une vulnérabilité face aux conséquences d'une direction mal choisie.",
         "Les deux automobilistes assurent que le feu était vert. Vous voilà au coin de la rue, un filet d’oranges éventré à vos pieds, à essayer de vous rappeler de quel côté vous regardiez au moment du choc. Un homme en tablier sort de la boulangerie avec une chaise. Une dame vous tend une orange qu’elle a ramassée sous le banc. Tout le monde semble avoir trouvé quelque chose à faire. Vous seul cherchez encore à remettre les événements dans le bon ordre."
       ],
       "general": [
@@ -191,6 +197,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une voiture neuve peut donner une allure très officielle à un changement auquel vous commencez tout juste à vous habituer.",
     "sections": {
       "introduction": [
+        "Rêver d'une voiture neuve suggère un nouveau départ, une identité renouvelée qui vous permet de rouler différemment. Cette image évoque souvent la transition vers un nouveau projet ou une personne, où l'on se sent à l'aise dans cette nouvelle direction pour un moment.",
+        "Cependant, cette sensation d'excitation peut cacher une appréhension face à l'inconnu. Le moteur qui pousse tout ce qui est neuf est souvent une émotion qui se manifeste sous forme d'anxiété, car vous ne maîtrisez pas encore ce qui vous attend sur la route.",
         "Les voisins sont sortis pour admirer votre voiture neuve. Vous aimeriez leur faire un petit signe par la fenêtre. À la place, vous mettez les essuie-glaces en marche sous un soleil magnifique. Le fils de la voisine vous indique de loin le bouton à presser. Vous finissez par baisser les quatre vitres en même temps. Un courant d’air emporte le papier sur lequel le vendeur avait noté le code de la radio. Pour la première fois depuis ce matin, vous éclatez de rire."
       ],
       "general": [
@@ -252,6 +260,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une salle de classe en rêve peut vous rendre le trac de parler devant les autres et le bonheur de poser enfin votre propre question.",
     "sections": {
       "introduction": [
+        "Rêver d'une salle de classe évoque souvent le besoin de retrouver une structure qui donne du sens à votre vie actuelle. Ce lieu peut rappeler un moment où vous avez dû aligner vos actions sur des règles fixes pour réussir. L'esprit cherche parfois à organiser un chaos intérieur en recréant cet ordre extérieur familier.",
+        "La présence d'autres élèves amplifie l'insécurité face au jugement des autres. Vous pouvez sentir que votre valeur est mesurée par votre performance ici plutôt que par votre réalité intime. Cette comparaison constante peut créer une tension où vous avez l'impression d'être toujours surveillé ou jugé par les autres.",
         "Votre main se lève avant même que vous ayez trouvé la réponse. Toute la rangée se retourne. L’institutrice attend. Vous comptez six visages, dont celui de votre coiffeuse, et décidez de dire tout haut ce qui vous passait par la tête au moment de lever le bras. Pourquoi les pupitres sont-ils vissés au sol ? La maîtresse pose sa craie. À la fin du cours, chacun a un tournevis en main et les tables sont toutes orientées vers les fenêtres de la cour."
       ],
       "general": [
@@ -313,6 +323,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Dans une forêt sombre, quelques secondes séparent parfois le bruit qui vous effraie du détail qui vous permettra de sourire en le reconnaissant.",
     "sections": {
       "introduction": [
+        "Un voyage dans une forêt obscure reflète souvent une peur de l'inconnu face à des problèmes non résolus. Ce décor trouble symbolise une confusion mentale où vous ne savez plus quelle direction prendre dans votre vie. Cette image suggère que certains aspects de votre esprit restent enfouis, bloquant votre progression et créant une incertitude persistante.",
+        "La lumière tamisée de ce lieu renforce le sentiment de vulnérabilité face aux forces incontrôlables de la nature intérieure. Parfois, la profondeur de cet espace indique une partie de vous-même que vous fuyez, tandis que les ombres peuvent cacher des émotions refoulées ou des souvenirs douloureux. Ce contraste entre l'attente et la peur montre comment votre esprit tente de maîtriser des éléments qui échappent à votre contrôle.",
         "Une branche craque. Vous restez sur place jusqu’à ce qu’un second craquement accompagne votre premier pas. Trois pas de plus, trois craquements. Quelqu’un marche derrière vous, avec une enjambée exactement pareille à la vôtre et un grincement remarquablement familier au talon de sa chaussure gauche. Vous retenez votre souffle. Au-dessus de votre tête, un hibou se racle la gorge avec un petit air de reproche. Pour la première fois depuis la tombée du jour, vous avez envie de rire. Le hibou recommence."
       ],
       "general": [
@@ -374,6 +386,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Marcher en forêt peut offrir à votre attention une occupation si prenante qu’une conversation ressassée depuis des heures s’interrompt enfin.",
     "sections": {
       "introduction": [
+        "Marcher en forêt dans un rêve peut symboliser une recherche intérieure ou une avancée vers l'inconnu. Cette image évoque souvent l'espoir de découvrir de nouvelles ressources ou de prendre conscience d'aspects de soi longtemps ignorés dans la routine quotidienne.",
+        "L'incertitude du sentier suggère une tension entre le besoin de progresser et la peur de s'égarer. Si l'ambiance est calme, cela renforce la confiance en sa propre capacité à s'orienter, tandis qu'un sentier difficile révèle une angoisse face à l'imprévu dans la vie réelle.",
         "À mi-chemin, vous constatez que vous avez cessé de répéter la dispute d’hier. Depuis un bon moment déjà, vous cherchez à comprendre pourquoi une empreinte de pas sur trois est pleine d’eau alors que les deux autres sont parfaitement sèches. Vous enjambez les petites flaques en fredonnant un air appris il y a longtemps dans un cours de danse. Un kilomètre plus loin, vous avez toujours la chanson en tête, mais impossible de retrouver la réplique brillante que vous comptiez servir à votre retour."
       ],
       "general": [
@@ -435,6 +449,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Sous les feuillages d’une forêt verte, la lumière se partage de manière inégale. Le regard peut choisir une plante encore minuscule au milieu des géants.",
     "sections": {
       "introduction": [
+        "Rêver d'une forêt verte évoque souvent un besoin de retrouver une connexion avec la nature ou une source de sérénité. Cette image suggère peut-être que vous cherchez à cultiver votre propre croissance intérieure dans un environnement qui vous semble vaste et apaisant.",
+        "La lumière inégale qui traverse les feuilles peut refléter une tension entre les espérances et la réalité du moment présent. Le fait de choisir une petite plante au cœur de géants indique une volonté de valoriser les efforts personnels parfois invisibles, même face à des forces bien plus imposantes autour de vous.",
         "Sur le sentier, une petite pousse a trouvé le seul rond de soleil disponible. Elle vous arrive à peine à la deuxième phalange du pouce. Au-dessus de vous, une douzaine de branches énormes se disputent le ciel. Vous posez votre sac pour prendre une photo et remarquez que votre ombre vient précisément de recouvrir les deux feuilles toutes neuves. Vous reculez d’un pas. Le rond de lumière se déplace lui aussi, juste assez pour éclairer la pointe de votre chaussure."
       ],
       "general": [
@@ -496,6 +512,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Courir entre les arbres peut rendre le goût de la vitesse à quelqu’un qui se croyait pressé de fuir. Qu’avez-vous fait au premier virage dégagé ?",
     "sections": {
       "introduction": [
+        "Rêver de courir dans la forêt évoque souvent une urgence intérieure où l'esprit fuit une menace mal définie. Cet effort physique pour se déplacer dans un environnement inconnu suggère que vous cherchez à vous éloigner d'une situation qui vous hante, sans toujours savoir exactement d'où vient la pression.",
+        "La sensation de panique face à la nature sauvage reflète une difficulté à identifier la source de l'anxiété. Si la course est rapide mais sans direction, cela indique peut-être une fuite émotionnelle où l'on évite d'affronter un problème réel plutôt que de le résoudre avec calme.",
         "Une branche basse arrive à hauteur de votre front et vous vous baissez avant même d’y avoir pensé. Trois pas rapides entre les racines, un bond au-dessus du ruisseau et vous voilà sur la grande allée de gravier. Vous connaissez cette partie du bois. Il suffit de prendre à droite pour retrouver le parking. Pourtant, vous tournez à gauche, vers la montée la plus raide du parcours. Vous avez très envie de voir si vos jambes se souviennent encore du dernier virage."
       ],
       "general": [
@@ -557,6 +575,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Dans une forêt enchantée, un geste ordinaire peut produire un effet extraordinaire. Quel mot avez-vous eu envie de prononcer une deuxième fois ?",
     "sections": {
       "introduction": [
+        "Ce rêve évoque souvent une ouverture intérieure vers des possibilités que la raison n'a pas encore explorées. La forêt suggère un espace où l'imagination règne et où le potentiel dormant peut se réveiller sans effort conscient. Elle invite à laisser couler la pensée vers des horizons où tout est possible.",
+        "Cette beauté mystérieuse peut aussi masquer une incertitude profonde concernant l'avenir qui se dessine. L'atmosphère magique reflète parfois un espoir grandissant, mais l'obscurité cachée rappelle que ce chemin reste fragile. On se demande si cette magie sera réelle ou simplement un reflet de l'espoir face à l'inconnu.",
         "Vous dites merci à un arbre et un escalier se déploie le long du tronc. À mi-hauteur, une plaque de cuivre porte le nom de tous les gens qui ont déjà fait l’ascension. Vous reconnaissez votre dentiste, un oncle qui ne quitte jamais la ville et une fille à qui vous avez joué un mauvais tour à l’école. À côté de son prénom, quelqu’un a précisé qu’elle était redescendue exprès pour remercier l’arbre une deuxième fois. Vous vous penchez par-dessus la rampe."
       ],
       "general": [
@@ -618,6 +638,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Attraper un poisson au dernier moment peut changer votre opinion sur toute une journée. Quel souvenir en auriez-vous gardé si la ligne était restée immobile ?",
     "sections": {
       "introduction": [
+        "Réver un poisson évoque souvent un moment où votre persévérance finit par se transformer en succès tangible. Cela peut signaler l'arrivée d'une opportunité que vous avez tant cherché, ou la révélation soudaine d'une vérité que vous ignoriez jusqu'à présent.",
+        "L'effort nécessaire pour attraper cet animal rappelle que rien n'est donné sans travail personnel et engagement. Si l'image est positive, elle valide votre capacité à transformer une intention en réalité concrète par vos propres actions.",
         "Vous aviez presque fini de ranger vos affaires quand le fil s’est tendu. Votre thé est froid depuis longtemps. Le bac a fait quatre traversées et le marchand de glaces a remonté son store pour la nuit. Vous tenez enfin au bout de la ligne de quoi justifier toutes ces heures au bord de l’eau. Seulement voilà, le poisson tient dans le creux de votre main. Au fond du sac, vous aviez gardé une place pour la grande truite qu’on vous avait promise en vous indiquant ce coin."
       ],
       "general": [
@@ -679,6 +701,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Des poissons qui nagent ensemble peuvent donner à voir le plaisir de suivre un mouvement commun et le prix d’un trajet en sens inverse.",
     "sections": {
       "introduction": [
+        "Rêver de poissons qui nagent avec aisance suggère que vous traversez une phase où les choses se dénouent naturellement, sans effort conscient. L'image d'un milieu vivant où la vie circule librement reflète souvent un état d'esprit où votre intuition guide les mouvements plutôt que la logique rigide. Ce sens positif met l'accent sur la capacité à naviguer dans l'incertitude sans se bloquer.",
+        "Cette fluidité contraste avec une situation où l'eau serait trouble ou les poissons figés, ce qui signifierait un blocage émotionnel ou une perte de confiance en soi. La différence réside dans la transition entre une confiance en son équilibre intérieur et une angoisse face aux changements soudains qui déstabilisent l'entourage, créant ainsi une tension entre l'agir et le rester immobile.",
         "Des centaines de flancs deviennent argentés à la même seconde. Un seul poisson continue de remonter le courant. Du haut du pont, vous suivez son trajet entre les plaques sombres des herbes aquatiques. Il avance à peine, disparaît derrière une pierre et réapparaît là où vous auriez juré l’avoir déjà vu passer. La personne qui vous accompagne a fini de prendre ses photos. Vous lui demandez encore une minute. Vous aimeriez savoir si le petit nageur arrivera jusqu’au pilier suivant."
       ],
       "general": [
@@ -740,6 +764,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un poisson qui bondit hors de l’eau peut rappeler le plaisir très vif d’assister à une scène que personne ne sait reproduire sur commande.",
     "sections": {
       "introduction": [
+        "Rêver d'un poisson qui saute peut signifier une intuition vive qui vous brise les écluses mentales. Cette image suggère souvent une opportunité imprévue qui surgit sans avertissement, comme un courant qui vous emporte soudain vers une nouvelle direction.",
+        "Cette énergie vive peut aussi refléter une émotion intense qui remonte à la surface, parfois trop forte pour rester contenue. La surprise de ce saut indique que votre esprit rejette les limites habituelles pour embrasser un changement inattendu et potentiellement transformateur.",
         "Vous appelez un ami. Le temps qu’il se retourne, il ne reste sur l’étang qu’un cercle qui va en s’élargissant. D’un grand geste du bras, vous dessinez la courbe argentée qui s’est élevée au-dessus des roseaux. À vous entendre, le poisson aurait presque sauté par-dessus le saule. Votre ami sourit et s’installe près de vous sur le ponton. Vous passez tout le reste de l’après-midi à fixer la même trouée dans les herbes, les pieds à quelques centimètres de l’eau."
       ],
       "general": [
@@ -801,6 +827,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un aquarium réunit le plaisir de contempler une petite vie tranquille et la charge de maintenir les conditions qui la rendent possible.",
     "sections": {
       "introduction": [
+        "Rêver d'un aquarium peut signifier une relation où tout semble parfait mais est figé et déconnecté de la réalité. Les poissons nagent dans un monde artificiel, tandis que vous observez la vie sans vraiment y toucher ni ressentir l'effervescence réelle d'une connexion vivante.",
+        "Cette image reflète souvent une impuissance silencieuse face à une sécurité trop étouffante. Vous avez peut-être besoin de briser ces barres invisibles pour que les émotions puissent circuler librement, au-delà de la simple observation lointaine et froide.",
         "Le salon devient silencieux quand le filtre cesse de bourdonner. Vous aviez oublié qu’il faisait du bruit. Depuis le canapé, vous voyez trois petits poissons alignés derrière le scaphandrier en plastique, tous tournés vers vous. Le plus petit ouvre la bouche et vous demande distinctement si vous avez pensé à manger. Vous baissez les yeux sur le sandwich préparé à midi. Dehors, la nuit tombe déjà. Le poisson attend que vous ayez pris une bouchée pour reprendre sa promenade. Le bourdonnement revient à point nommé."
       ],
       "general": [
@@ -862,6 +890,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une attaque d’oiseau peut vous sembler très personnelle jusqu’au moment où vous voyez ce que votre trajet quotidien vous fait frôler de si près.",
     "sections": {
       "introduction": [
+        "Rêver d'une attaque d'oiseau suggère une anxiété vive face à une critique soudaine ou un jugement qui semble venir de nulle part. Ce sentiment peut naître d'une situation où vous avez peur d'être évalué de façon trop sévère ou d'être pris pour une victime. L'impression d'être poursuivi par ces petits créaturs indique souvent une sensibilité accrue aux regards extérieurs.",
+        "Si ces oiseaux vous blessent psychologiquement, cela reflète peut-être une tension entre votre besoin de protection et la peur d'être dévalorisé. Leur vol effréné rappelle parfois des messages reçus comme indésirables ou agressifs, même lorsqu'ils sont bienveillants. Cette image montre comment la perception de l'autre peut transformer une interaction simple en une agression intérieure.",
         "Tous les matins, à la hauteur du même platane, un oiseau plonge sur votre chapeau. Aujourd’hui vous avez laissé le chapeau à la maison. Vous avez aussi changé de manteau, emprunté un vélo et pris la route une bonne demi-heure avant l’ouverture de la boulangerie. Un battement d’ailes vous frôle tout de même l’oreille. Vous levez les yeux, franchement vexé, et découvrez dans un entrelacs de brindilles trois petits becs grands ouverts. Pour l’oiseau aussi, la matinée commence fort. Trois voix réclament leur déjeuner."
       ],
       "general": [
@@ -923,6 +953,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un oiseau mort en rêve peut révéler la place que prenait dans vos journées une présence discrète dont vous ne connaissiez même pas le nom.",
     "sections": {
       "introduction": [
+        "Rêver d'un oiseau mort peut signaler un espoir fragile qui s'est éteint, comme un projet qui ne trouve plus de souffle. Cela reflète souvent la lourdeur d'un deuil silencieux pour une liberté volée ou une chance qui a fuit. L'image d'une créature vivante figée dans la mort évoque la perte d'un potentiel non réalisé.",
+        "La présence de cet oiseau sur le sol suggère une tension entre la mémoire d'un rêve et la réalité d'un obstacle bloquant. Si cet oiseau est en vie dans le rêve, cela pourrait tourner la page vers une nouvelle perspective. Les deux émotions, tristesse et vigilance, redéfinissent alors la chute comme une fin nécessaire ou un piège à saisir.",
         "Vous avez dormi bien après le lever du soleil. Le petit chanteur du rebord de la fenêtre se tait. Dans la cuisine, vous mettez le sucre dans la mauvaise tasse et attendez devant la vitre que retentisse la première note. Il faut écarter le rideau pour apercevoir l’aile repliée sous la fenêtre. La bouilloire s’arrête avec un déclic. À l’étage, quelqu’un fait couler la douche. Le matin ressemble à tous les autres, à une voix près, celle qui lui donnait le départ."
       ],
       "general": [
@@ -984,6 +1016,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le nid d’un oiseau peut montrer ce que deviennent les petites choses que vous laissez derrière vous quand une autre vie s’en empare.",
     "sections": {
       "introduction": [
+        "Rêver d'un nid d'oiseau évoque souvent la protection d'un nouveau projet naissant ou une relation en construction. Cette image symbolise une intention soignée pour créer un repaire sûr où quelque chose d'important peut éclore et prendre racine avec le temps.",
+        "L'aspect fragile de la structure peut refléter une tension entre la volonté de construire et la peur que tout s'effondre sous le poids des responsabilités. Si le nid est parfait, cela indique un besoin de reconnaissance pour le soin apporté à la préparation de ce foyer sans avoir encore vu les résultats désirés.",
         "Un fil bleu fait le tour du nid, soigneusement pris dans la bordure. Vous reconnaîtriez ce bleu entre mille pour avoir passé un samedi entier à chercher une pelote assortie. Sur la clôture, un petit oiseau tient dans son bec un deuxième morceau de laine. Il glisse le bout qui dépasse entre deux brindilles et tasse le tout du bout de la patte. Voilà des mois que votre écharpe s’effiloche. Vous découvrez enfin où elle va, et le travail est remarquablement soigné."
       ],
       "general": [
@@ -1045,6 +1079,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le chant d’un oiseau peut vous ramener dans une pièce avant même que le décor apparaisse. Écoutez qui reprend la mélodie avec vous.",
     "sections": {
       "introduction": [
+        "Rêver d'un oiseau qui chante suggère une énergie positive et une communication de bienfaits. Cet animal porte souvent un message encourageant, rappelant qu'il y a des sources de lumière et de joie cachées dans votre quotidien. Il invite à ouvrir les oreilles aux signes heureux qui vous traversent.",
+        "La présence de ce chant transforme la vision en une invitation à l'espoir, loin de l'isolement. Si l'image est silencieuse, elle peut refléter un sentiment de solitude ou de peur de partager ses idées. Le son, lui, brise ces barrières et invite à la connexion avec la nature et les autres.",
         "Trois notes venues du jardin vous apprennent que vous êtes à la table de votre tante. Une longue, puis deux brèves qui ont l’air de poser une question. La cuisine apparaît par morceaux. Un bol jaune à l’émail fêlé, la vapeur qui monte d’un œuf à la coque, une paire de lunettes pliée sur un magazine. Vous sifflez une quatrième note et attendez. Tout au fond de la cuisine, votre tante fournit la cinquième. Dehors, le petit chanteur reprend depuis le début."
       ],
       "general": [
@@ -1106,6 +1142,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une volée d’oiseaux peut vous faire aimer la beauté d’un mouvement collectif avant de vous laisser suivre la drôle d’affaire qui retient un seul voyageur.",
     "sections": {
       "introduction": [
+        "Rêver d'une volée d'oiseaux peut signifier un désir de rejoindre un groupe harmonieux et de trouver du sens dans le mouvement commun. Vous sentez souvent l'énergie d'une foule qui avance ensemble, où l'individu disparaît dans le flux collectif. Cette image évoque la beauté d'une unité qui donne une sensation de légèreté et de liberté partagée.",
+        "Cependant, si l'image se focalise sur un seul oiseau isolé, cela peut révéler une tension face à la solitude soudaine au sein d'un groupe. Vous pouvez craindre que votre appartenance soit jugée uniquement sur votre performance ou votre silence, sans considérer votre effort intérieur. La solitude devient une charge lourde lorsqu'elle contraste avec la joie apparente du groupe.",
         "Le ciel se plisse comme une étoffe. Un oiseau s’écarte du groupe et vous oubliez tous les autres. Il traverse seul le terrain de football, passe sous les projecteurs et tourne autour du gardien qui ramasse les poteaux de corner. L’homme lève un fanion en guise de salut. Le reste de la volée a déjà traversé la ville. Vous regardez tour à tour le ciel vide et le gardien en vous demandant si ce rendez-vous a lieu chaque soir. À cet instant, l’oiseau lui rend son salut."
       ],
       "general": [
@@ -1167,6 +1205,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un cheval peut vous rendre un souvenir par le simple poids de son museau contre votre poche. Quel geste aviez-vous pris l’habitude de faire pour lui ?",
     "sections": {
       "introduction": [
+        "Rêver de cheval évoque souvent une force intérieure immense et une vitalité qui pousse vers un but significatif. Cet animal symbolise un élan naturel qui vous donne confiance dans vos capacités à avancer, même quand la tâche semble exigeante. Il suggère que vous possédez déjà l'énergie nécessaire pour surmonter les obstacles qui se dressent sur votre chemin.",
+        "Cette image peut aussi révéler une connexion avec vos instincts profonds et une envie de liberté face à vos convictions. Si le cheval semble agité ou sauvage, cela pourrait indiquer une énergie brève qui a besoin de s'exprimer. À l'inverse, s'il est calme et sûr, cela reflète une stabilité intérieure qui vous permet d'agir avec une clarté d'esprit totale.",
         "Vous tenez une photo de vos six ans à côté d’un poney dont la liste blanche part un peu de travers sur le chanfrein. Par-dessus la clôture, un grand cheval alezan étudie la même photo, le cou tendu au-dessus de votre épaule. Il porte exactement la même marque. Au dos du cliché, de la grande écriture carrée de votre grand-père, on lit les mots que vous prononciez toujours en arrivant au pré. Vous les répétez. Un museau de velours plonge aussitôt dans votre poche à la recherche d’une pomme."
       ],
       "general": [
@@ -1228,6 +1268,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un cheval blanc attire tous les regards avant de faire quelque chose de très ordinaire. Quelle part du spectacle vous a finalement donné envie de sourire ?",
     "sections": {
       "introduction": [
+        "Rêver de cheval blanc évoque une force intérieure pure, un espoir vif qui pousse sans frein vers un but clair. Cette image suggère que votre énergie actuelle est alignée sur une intention noble, propulsant des pas décisifs guidés par la confiance en vous-même.",
+        "Le blanc peut indiquer une volonté de purifier votre parcours ou une capacité à naviguer entre les doutes. L'éclat du cheval contraste avec les obstacles passés, signalant peut-être que vous transformez vos angoisses en une dynamique positive et lumineuse.",
         "Le cortège attend que le cheval ait fini de manger les roses du voisin. Le photographe baisse son appareil. Votre tante, qui patiente depuis vingt minutes pour avoir une photo de la mariée, tend sa serviette pour essuyer une tache rose sur un immense menton blanc. La mariée se met à rire. Dans la foule, une petite fille demande d’une voix très claire si le cheval aura droit lui aussi à une part de gâteau. Le photographe se remet au travail. Cette fois, personne ne pose."
       ],
       "general": [
@@ -1289,6 +1331,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un cheval noir peut vous faire éprouver sa force à travers un bruit, une chaleur, un mouvement. À quelle distance aviez-vous envie de vous tenir ?",
     "sections": {
       "introduction": [
+        "Rêver d'un cheval noir évoque souvent une force puissante dont la nature exact n'est pas encore maîtrisée par la conscience. Cet animal mystérieux représente un potentiel immense dormant en vous, prêt à agir mais dont les intentions restent floues pour le moment.",
+        "La couleur sombre suggère une tension entre ce que vous maîtrisez et ce qui échappe à votre contrôle. L'instinct qui le guide peut sembler terrifiant ou inconnu, créant un sentiment d'angoisse face à une puissance que votre esprit n'arrive pas encore à intégrer pleinement.",
         "Derrière le portail, on entend des sabots. Un souffle chaud atteint votre paume à travers les lattes. Dans la pénombre de la cour, vous distinguez à peine un trait de lumière bleue le long du dos de l’animal. Puis la tête s’abaisse et vous voyez une petite boule de bardane accrochée aux crins au-dessus d’un œil. Le cheval incline la tête pour vous laisser mieux voir. Vous qui cherchiez comment vous présenter à une bête si imposante, vous avez déjà de quoi vous occuper. Le portail s’ouvre."
       ],
       "general": [
@@ -1350,6 +1394,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Monter à cheval demande de vous accorder aux mouvements d’un autre être vivant. Rappelez-vous le moment où vous avez commencé à avancer du même pas.",
     "sections": {
       "introduction": [
+        "Rêver de monter à cheval évoque souvent une quête de contrôle sur sa propre vie et son énergie. Ce véhicule qui obéit à la volonté du cavalier symbolise la capacité à diriger son destin avec confiance.",
+        "Une posture droite suggère une maîtrise de soi et une assurance dans ses choix, tandis que se débattre dans les rênes peut révéler une tension entre désir de liberté et besoin de structure, créant un écart entre ce que l'on veut et ce qu'on fait.",
         "Vous cessez de rebondir dans la selle et soudain il vous reste assez d’attention pour regarder le paysage. Une série de petits murets de pierre dévale la colline jusqu’à la rivière. Sur l’autre rive il y a des moutons et une femme qui étend des draps dans une cour. Voilà trois fois en une heure que vous passez ici sans rien remarquer. Au prochain virage, le cheval tourne une oreille vers vous. Vous jureriez qu’il attend de savoir ce que vous pensez de la vue."
       ],
       "general": [
@@ -1411,6 +1457,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un cheval sauvage peut vous faire sentir combien on tient parfois à garder près de soi un être qu’on aime justement pour sa liberté.",
     "sections": {
       "introduction": [
+        "Rêver d'un cheval sauvage peut symboliser une ambition qui refuse d'être contenue par les règles établies. Cette créature libre représente souvent une force vitale qui court à l'encontre des cadres sociaux ou professionnels que vous avez adoptés. Elle incarne un potentiel énergétique puissant qui ne souhaite pas être domestiqué ni dirigé par les autres.",
+        "Cette image révèle une tension entre votre désir de liberté et les structures de contrôle que vous naviguez. Si ce désir est vécu comme une menace, cela montre peut-être une peur de perdre la maîtrise de votre propre vie. Inversement, si cette liberté vous attire, elle exprime un besoin urgent de briser les contraintes et d'agir selon vos propres impulsions.",
         "Vous ouvrez la barrière du pré en espérant que le cheval choisira de rester. Il passe devant vous la bouche pleine d’herbe, regarde la longue pente dégagée et revient brouter exactement au même endroit. Pendant quelques secondes, votre bonheur est presque ridicule. Puis une douzaine de têtes se dessinent sur la crête et le cheval relève la sienne pour écouter. Vous retenez votre souffle devant une décision dont vous pensiez très sincèrement pouvoir accepter toutes les issues. Le troupeau appelle de nouveau."
       ],
       "general": [
@@ -1472,6 +1520,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un changement dans le pas d’un cheval peut remettre en question un arrangement qui semblait convenir à tout le monde. Qui l’a remarqué en premier ?",
     "sections": {
       "introduction": [
+        "Rêver d'un cheval blessé peut signifier que votre énergie vitale est épuisée ou que votre motivation a soudainement faibli. Cette image reflète souvent une période où les forces nécessaires pour avancer sont ébranlées par une épreuve subie. Le destinataire peut se sentir incapable de se remettre en marche malgré ses propres ressources.",
+        "Si la blessure est visible, elle pointe vers une souffrance physique ou émotionnelle récente qui empêche toute progression rapide. Mais si l'animal est encore en mouvement alors qu'il est mal en point, cela suggère un élan puissant qui perd sa vitesse et sa force. Cette tension entre la capacité à bouger et la douleur ressentie illustre la lutte contre les limites de son propre potentiel.",
         "Les enfants font la queue à la barrière avec leurs tickets en papier pour les tours de poney. À l’autre bout du champ, on entend la fanfare qui s’échauffe. Le vieux gris fait quelques pas irréguliers et la fillette en tête de la file plie son billet en deux. Elle voudrait savoir s’il aime toujours qu’on lui fasse la lecture. Elle a un livre dans son sac et elle veut bien lui consacrer son tour pour lire un chapitre entier sur les pirates."
       ],
       "general": [
@@ -1533,6 +1583,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La mort d’un cheval en rêve peut révéler la place qu’occupait un compagnon dans votre existence. Quel trajet vous semble soudain impossible à faire seul ?",
     "sections": {
       "introduction": [
+        "Rêver d'un cheval mort peut symboliser le deuil d'une relation ou d'un projet qui vous a semblé indispensable. Cela indique souvent que vous traversez une période où vous devez apprendre à avancer seul, même si cela semble difficile.",
+        "Cette image crée une tension entre la perte du soutien et le besoin de reprendre le contrôle. Quand l'émotion est de la tristesse, le sens tourne vers la nostalgie de ce qui était. Si la peur domine, cela signifiera plutôt l'anxiété de devoir faire face à l'avenir seul.",
         "Par habitude, vous décrochez le harnais du clou. Vous restez là, les mains pleines de cuir, à regarder dans la cour les cageots déjà chargés sur la charrette. Quelqu’un a même écrit le prix des mirabelles à la craie sur une ardoise. Pour la première fois en quinze ans, vous ignorez comment vous allez rejoindre le marché. Et voilà que vous vous mettez à rire, les larmes aux yeux, en pensant à tout ce que la brave bête aurait dévoré avant le premier client."
       ],
       "general": [
@@ -1594,6 +1646,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une course de chevaux en rêve peut faire ressortir la différence entre le résultat officiel et l’exploit que vous êtes venu voir de vos propres yeux.",
     "sections": {
       "introduction": [
+        "Rêver de course de chevaux évoque une forte ambition, une urgence à atteindre un but ou une pression pour réussir devant les autres. Cela reflète souvent une période où l'on se sent pousué par le besoin de dépasser les attentes, que ce soit par soi-même ou par les attentes extérieures.",
+        "Si l'image est vive et rapide, cela peut traduire de l'enthousiasme et de la vitalité face à un défi important. À l'inverse, si la scène paraît chaotique ou stressante, cela peut signaler une anxiété face à la concurrence ou un sentiment de ne pas être à la hauteur des exigences du moment.",
         "Tout le monde regarde le tableau des résultats. Vous vous retournez pour savoir où en est le dernier cheval. Le voilà, un vieil alezan avec une balzane blanche et des idées bien à lui sur la vitesse. Vous le reconnaissez du pré derrière votre école. La moitié des spectateurs sont déjà partis à la buvette quand une fillette brandit un dessin de carotte au bord de la piste. Il termine au grand trot, pile devant elle. Elle lui remet le dessin en guise de prix."
       ],
       "general": [
@@ -1655,6 +1709,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un cheval à vos trousses peut donner un poids inattendu à une invitation. Même un élan de sympathie peut vous faire courir si vous manquez de place.",
     "sections": {
       "introduction": [
+        "Rêver d'un cheval qui vous poursuit suggère une ambition qui grandit plus vite que votre capacité à la maîtriser. Cette impression d'être chassé par votre propre potentiel révèle une tension entre ce que vous aspirez à devenir et la réalité de vos ressources actuelles.",
+        "L'élan écrasant du bétail reflète souvent une pression interne où l'ambition devient une force incontrôlable qui vous emporte sans que vous puissiez freiner. La peur de ne pas suivre ce rythme montre que votre drive actuelle vous fait sentir dépassé par vos propres rêves.",
         "Chaque fois que vous jetez un regard en arrière, le cheval ralentit aussi. Vous tentez trois pas vers la gauche. Il vous suit. Trois pas vers la droite et il est encore là, à trois bons mètres derrière vous. Vous courez dans ce chemin creux depuis une éternité et vous venez seulement de remarquer la fillette assise sur la clôture qui annonce des pas de danse. À l’évidence, le cheval les connaît mieux que vous. La petite réclame une révérence."
       ],
       "general": [
@@ -1716,6 +1772,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La rencontre avec un loup peut poser une question de voisinage. Jusqu’où souhaitez-vous accompagner un groupe dont vous commencez seulement à deviner les habitudes ?",
     "sections": {
       "introduction": [
+        "Rêver de loup évoque souvent une tension entre le besoin de sécurité collective et le désir de liberté personnelle. Cette image met en lumière une lutte intérieure où l'instinct de la meute oppose à une indépendance qui peut sembler égoïste.",
+        "La proximité du loup peut révéler une peur de l'abandon ou une frustration face à des relations trop exigeantes. L'animal représente à la fois une force protectrice et une menace potentielle, soulignant le poids d'une appartenance qui demande des sacrifices constants.",
         "Le loup regarde deux fois par-dessus son épaule. Vous remarquez enfin les empreintes tout autour de vous. Les marques de vos bottes descendent en ligne droite de la colline et s’arrêtent au milieu d’un large sentier tassé par des centaines de pattes. Un deuxième loup lance un appel derrière les arbres. Celui qui vous fait face répond si bas que vous devez observer sa gorge pour vous assurer que le son vient bien de là. La réponse suivante fait vibrer tout le sous-bois."
       ],
       "general": [
@@ -1777,6 +1835,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le regard d’un loup noir peut rendre étrangement visible une occupation que vous croyiez privée. Que faisiez-vous juste avant de découvrir votre public ?",
     "sections": {
       "introduction": [
+        "Rêver d'un loup noir évoque souvent un pouvoir intérieur puissant qui sommeille dans l'inconscient, prêt à émerger quand la situation actuelle devient trop lourde à supporter. Cette image peut aussi signaler une menace subite et terrifiante qui surgit sans avertissement, comme un instinct de survie qui se réveille face à une menace imprévue.",
+        "La couleur noire ici ajoute une dimension de mystère et d'ombre, suggérant que ce danger est caché sous une fausse sécurité ou une routine habituelle. Cette obscurité peut refléter un sentiment d'impuissance face à des forces inconnues qui déstabilisent votre sens du contrôle et créent une anxiété profonde.",
         "Dans la neige, on peut suivre chacun des pas qui l’ont mené jusqu’à vous. Maintenant, il attend. Vous avez le bras levé pour lancer une boule de neige contre le tronc d’un pin. Voilà bien une demi-heure que vous essayez de toucher deux fois le même nœud dans le bois. Curieuse occupation pour un adulte, pensez-vous soudain en découvrant ce témoin. Vous baissez le bras. Le loup noir s’assied, regarde votre main, puis le pin. Vous tentez votre chance une fois encore."
       ],
       "general": [
@@ -1838,6 +1898,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La présence discrète d’un loup blanc peut transformer votre façon de regarder un lieu familier. À quel indice avez-vous enfin reconnu sa silhouette ?",
     "sections": {
       "introduction": [
+        "Rêver de loup blanc peut évoquer une sensation de sécurité et de clarté que vous cherchez dans une période confuse. Cette créature, souvent perçue comme bienveillante, suggère que votre intuition intérieure vous offre un repère solide face à l'oubli ou au doute. Elle invite à écouter le calme profond de votre esprit pour trouver la marche à suivre sans chercher de validation extérieure.",
+        "L'image d'un animal aux yeux clairs renforce la confiance en un guide qui ne trahit jamais son instinct. Cette particularité apaise l'anxiété d'être seul dans l'obscurité, transformant l'incertitude en une exploration guidée. Le sens de la protection ici est absolu, car ce loup ne vous demande pas d'agir, mais simplement de vous laisser mener par ce sens naturel et rassurant qui veille sur vous.",
         "La prairie enneigée paraît déserte jusqu’à ce que deux oreilles pivotent vers vous. Vous vous interrompez au beau milieu d’une phrase. Vous étiez justement en train de dire à votre amie que rien n’avait traversé le pré de la matinée. Maintenant vous distinguez la pente d’un dos et une queue enroulée autour de deux pattes. Le loup se lève, découvrant toute une rangée de petits creux derrière lui. Votre amie essuie ses lunettes sur sa manche et vous demande ce qui vous fait sourire. Elle ne voit toujours que de la neige."
       ],
       "general": [
@@ -1899,6 +1961,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une attaque de loup peut mettre en scène vos attentes envers un groupe en pleine confusion. Qui s’est aperçu que vous manquiez à l’appel ?",
     "sections": {
       "introduction": [
+        "Rêver d'une attaque de loups suggère souvent une trahison subite ou un conflit social qui teste vos frontières. Cette image évoque une menace soudaine qui brise une alliance, mettant en péril une confiance jugée solide jusqu'à présent.",
+        "La violence brute des bêtes reflète l'urgence d'une violation de la fidélité, tandis que la faim des prédateurs peut symboliser une ambition agressive d'autrui. Cette tension entre la loyauté et la peur du déshonneur domine l'expérience.",
         "Vous poussez un cri. Vos camarades détalent chacun de leur côté. Pendant quelques secondes on n’entend que le fracas des boîtes à goûter qui dégringolent les marches. Le loup est si près que vous distinguez une mèche grise au-dessus de son œil. Une main se referme sur la vôtre. C’est le nouveau du bout de la rue, celui dont le prénom vous échappe toujours. Lui connaît parfaitement le vôtre. Il le répète deux fois avant que vous arriviez à lui répondre."
       ],
       "general": [
@@ -1960,6 +2024,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "En rêve, une meute de loups peut vous faire sentir les règles tacites d’un groupe. Que se passe-t-il quand l’un des membres a besoin de ralentir ?",
     "sections": {
       "introduction": [
+        "Rêver d'une meute de loups évoque souvent une pression sociale intense ou le sentiment de se sentir entouré par une menace coordonnée. Cela peut refléter une situation où vous avez l'impression d'être encerclé par des forces puissantes qui semblent unies contre vous. Cette image suggère que vous pouvez percevoir une dynamique de groupe qui vous étouffe ou vous pousse à l'adaptation.",
+        "La taille de ce groupe de prédateurs peut amplifier la peur d'être isolé, tandis que leur silence ou leur fureur révèle une tension entre la volonté de se défendre et le besoin de s'aligner. Ces éléments contrastés montrent comment la même présence peut être vécue soit comme une oppression écrasante, soit comme une nécessité de survie face à une adversité collective.",
         "À chaque fois que le plus petit reste en arrière, la meute s’arrête. Vous croyez d’abord qu’on attend un louveteau. Puis vous distinguez le museau gris et l’oreille déchirée du plus vieux loup que vous ayez jamais vu. Il descend la berge à pas comptés. Dès qu’il atteint l’eau, toute la troupe se tourne vers lui. Il semble bien que ce soit le seul à savoir où se trouve le gué. Il prend tout son temps pour choisir le bon endroit."
       ],
       "general": [
@@ -2021,6 +2087,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La douceur d’un loup en rêve permet parfois de goûter une proximité sans savoir combien de temps elle durera. Qui a choisi la distance entre vous ?",
     "sections": {
       "introduction": [
+        "Le loup amical évoque souvent une confiance profonde et une relation authentique avec votre instinct intérieur. Cet animal domestique suggère que vous avez intégré vos passions et votre force brute, transformant ce qui pouvait être sauvage en un compagnon bienveillant.",
+        "Cette image reflète une tension entre la sécurité de l'intégration et la peur de perdre votre indépendance. Si vous craignez de ne pas suffire à l'extérieur, ce loup représente l'aide que votre nature vous apporte. À l'inverse, si vous ressentez de l'ennui, il signifie que vous avez oublié d'écouter ces signaux vitaux.",
         "Il s’assied juste hors de portée. Vous baissez la main et il vient se coucher contre vous. La chaleur qui traverse votre manteau est extraordinaire. Vous comptiez prendre une photo pour les amis restés au chalet. Vous osez à peine bouger un doigt, de peur que le loup ne se rappelle soudain qu’il a rendez-vous ailleurs. Au bout de quelques minutes, il bâille, dispose soigneusement sa queue sur vos chaussures et s’endort en plein milieu de la meilleure histoire de votre répertoire."
       ],
       "general": [
@@ -2082,6 +2150,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La mort du loup peut laisser une peine imprévue. En surveillant si longtemps un animal que vous redoutiez, vous avez fini par connaître ses moindres habitudes.",
     "sections": {
       "introduction": [
+        "Rêver d'un loup mort peut marquer la fin d'une menace qui pesait sur vous depuis longtemps. Cela suggère aussi qu'une loyauté précieuse a pu être brisée, ou que vous avez dû faire taire un instinct profond pour survivre. Cette image reflète souvent une transition douloureuse où une force ancienne s'effondre face à une réalité imposée.",
+        "Un loup silencieux évoque la frustration d'un pouvoir intérieur qui a fini par s'éteindre sans qu'on l'entende. À l'inverse, sa présence absente peut porter l'espoir d'une fin de danger, libérant l'esprit d'un poids trop lourd à porter. Le sens change selon que cette disparition vous soulage ou vous laisse dans le vide d'un héritage non compris.",
         "Les brebis sont calmes. Vous tendez l’oreille dans l’espoir de percevoir le bruit qui vous empêchait autrefois de dormir. Votre frère a tiré deux chaises près de la cuisinière à bois pour fêter la première soirée depuis des mois que vous allez pouvoir passer ensemble au chaud. Vous restez pourtant devant la clôture, les mains dans les poches, à contempler une forme grise de l’autre côté. Vous auriez reconnu ce loup entre mille. Vous lui aviez même donné un nom."
       ],
       "general": [
@@ -2143,6 +2213,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le cri d’un loup peut réunir plusieurs voix à travers une grande distance. Qu’espériez-vous entendre pendant les secondes où le silence est revenu ?",
     "sections": {
       "introduction": [
+        "Rêver d'un loup qui hurle suggère souvent un appel profond à se reconnecter avec une part de soi que vous ignorez. Cette image peut signaler un avertissement intérieur : quelque chose de vital réclame votre attention immédiate, comme un signal d'alarme que l'instinct n'attend que d'entendre pour agir.",
+        "La violence du cri peut résonner avec une solitude vive et isolante qui pèse sur l'esprit. En revanche, si l'animal semble seul sur une plaine ouverte, cela peut aussi indiquer une force intérieure non maîtrisée qui attend d'être libérée par la parole ou l'action.",
         "Une voix s’élève au-delà du lac. Une autre répond de votre côté de l’eau. Votre sœur vous saisit par le poignet. Vous attendez un troisième appel. Il vient enfin du bout du ponton où un garçon d’une douzaine d’années réussit une imitation saisissante. Vous faisiez exactement la même chose toutes les deux pendant les grandes vacances. Vous prenez une longue inspiration, croisez le regard de votre sœur et partez d’un tel fou rire que vous ne tenez même pas la première note."
       ],
       "general": [
@@ -2204,6 +2276,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un loup à vos trousses peut donner à une attente de quelques secondes une durée démesurée. Qui devait savoir que vous arriviez ?",
     "sections": {
       "introduction": [
+        "Rêver d'un loup qui vous poursuit suggère une peur de la trahison ou une pression sociale qui vous étouffe. Ce prédateur symbolise souvent une menace qui vous fuit partout, comme un danger invisible qui se rapproche. Cette image peut refléter une situation où vous sentez que vos intentions sont mal interprétées ou utilisées contre vous.",
+        "La vitesse effrénée de la poursuite renforce le sentiment d'être dépassé par les circonstances. Si l'animal montre des crocs, cela peut indiquer une menace concrète et directe. Au contraire, un loup distant suggère plutôt une pression psychologique que vous n'arrivez pas à identifier clairement.",
         "La lampe du perron est allumée. Vous y parvenez à bout de souffle et vous vous rappelez que le loquet est à l’intérieur. À travers le carreau dépoli, vous reconnaissez une robe de chambre à rayures. Quelqu’un traverse le couloir avec deux tasses remplies à ras bord. Vous frappez encore. Le loup touche presque au portail du jardin. Par une étrange précision du rêve, vous savez qu’il y a exactement sept pas de la cuisine à la porte et vous les comptez depuis le bas de la côte."
       ],
       "general": [
@@ -2265,6 +2339,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "L’ours peut rendre visible la place qu’une personne occupe dans une maison. Que font les autres quand il choisit son coin pour la sieste ?",
     "sections": {
       "introduction": [
+        "Rêver d'ours peut symboliser une force intérieure immense qui protège votre intégrité face aux menaces extérieures. Cette image évoque souvent un besoin urgent de se recueillir pour se nourrir de sa propre énergie et se mettre en sécurité.",
+        "Cependant, si l'ours apparaît seul ou en fureur, cela reflète une solitude intense où l'instinct de survie devient une barrière infranchissable. La même créature peut alors signifier un danger latent, où cette puissance brute risque de tourner au cœur plutôt qu'à la défense.",
         "Vous écartez les rideaux et découvrez un ours assis dans votre fauteuil de jardin. Il a pris soin de le tourner vers le poirier, exactement comme vous aimez le faire quand il fait chaud. De votre côté de la vitre, votre fille dessine déjà la scène. Elle ajoute au tableau un journal, des pantoufles à carreaux et les petites lunettes rondes que vous persistez à dire que vous n’avez pas perdues. Vous commencez à trouver à l’animal un air de famille. Votre fille jubile."
       ],
       "general": [
@@ -2326,6 +2402,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un ours noir qui rôde autour de la tente peut réveiller le souvenir d’une tâche que vous pensiez avoir terminée avant de vous coucher.",
     "sections": {
       "introduction": [
+        "Un ours noir dans un rêve évoque souvent une force puissante qui sommeille en vous-même ou une situation qui semble paisible mais cache des effets imprévisibles. Ce grand animal représente une énergie brute et sauvage, une capacité à agir qui reste longtemps enfouie sous une apparence normale pour éclater soudainement.",
+        "Cette image met en lumière une tension entre l'innocence apparente et la réalité d'une menace réelle. La surprise vient du fait que cette force a été tolérée trop longtemps sans être comprise, créant une pression intérieure qui finit par exiger une reconnaissance de son pouvoir réel et de ses potentialités destructives ou créatrices.",
         "Quelque chose heurte la glacière. Vous reconnaissez le fermoir jaune avant de voir les pattes. À l’autre bout de la tente, votre frère dort avec un roman de poche ouvert sur la poitrine. Derrière la moustiquaire, vous devinez le contour d’un énorme derrière. Quelque part sous cet ours, il y a un paquet de sandwichs avec les prénoms des six cousins inscrits au feutre. Vous guettez le froissement caractéristique du papier sulfurisé. Le bruit vient du livre de votre frère qui se retourne dans son sommeil."
       ],
       "general": [
@@ -2387,6 +2465,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "L’immobilité d’un ours brun au bord de l’eau peut changer votre idée de l’effort. Qui aurait deviné tout ce qui se préparait sous ce calme ?",
     "sections": {
       "introduction": [
+        "Rêver d'un ours brun évoque souvent une force intérieure ancrée et une puissance que vous pouvez faire confiance. Cette image suggère un instinct protecteur qui veille sur votre équilibre, vous rappelant qu'une certaine stabilité réside en vous même.",
+        "Si cet animal apparaît calme, il indique que vous comprenez déjà votre propre capacité à réagir face au chaos. À l'inverse, s'il semble menaçant ou imprévisible, cela pourrait signaler un sentiment d'être submergé par des forces que vous ne maîtrisez pas encore totalement.",
         "Depuis dix minutes, seules ses oreilles ont bougé. Puis un éclair d’argent jaillit entre ses pattes. Vous alliez justement vous tourner vers votre père pour lui demander si les ours dorment debout. Maintenant vous voilà penchés en avant tous les deux, exactement sous le même angle. Un autre poisson passe. L’ours le laisse filer. Votre père ouvre son carnet à une page couverte de petites croix au crayon. Chacune correspond à une hypothèse sur la suite des événements. À votre tour de prendre le crayon."
       ],
       "general": [
@@ -2448,6 +2528,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une attaque d’ours en rêve peut vous laisser aux prises avec une question de responsabilité. Que pouviez-vous réellement distinguer avant que tout bascule ?",
     "sections": {
       "introduction": [
+        "Rêver d'une attaque d'ours met souvent face à soi une situation où l'on n'a plus le contrôle sur son environnement. Cela peut refléter un sentiment d'impuissance face à une force qui menace, où les repères habituels semblent soudainement effondrer. La scène suggère une perte de la capacité à anticiper ou à se protéger face à ce qui arrive.",
+        "Cette tension entre la peur de l'inconnu et la responsabilité de sa propre sécurité crée une anxiété vive. L'ours représente ici une menace brute qui réduit les choix possibles, tandis que la vulnérabilité de l'humain souligne la fragilité de ses défenses. Le rêve invite à prendre conscience de ces limites et à évaluer sa position dans un contexte imprévisible.",
         "Vous faites un pas de côté pour mieux cadrer la photo et vous voyez une deuxième paire d’oreilles dans l’herbe. Un cri derrière vous se fait entendre au moment précis où l’ours s’élance. L’image se renverse. La scène suivante se passe dans votre cuisine. Vous êtes à table avec le tirage à la main. Tout au bord de la photo, une petite forme brune que vous aviez prise pour une pierre se détache à peine du sol. Votre ami demande à voir. Vous retournez le cliché."
       ],
       "general": [
@@ -2509,6 +2591,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La douceur inattendue d’un ours peut vous donner une idée très précise de l’accueil que vous auriez aimé recevoir après une journée difficile.",
     "sections": {
       "introduction": [
+        "Rêver d'un ours amical suggère que votre inconscient vous offre un rechargement émotionnel immédiat après un jour exigeant. Cette rencontre inattendue indique un besoin de chaleur humaine, souvent absent dans votre quotidien professionnel ou social. Vous cherchez peut-être un accompagnement bienveillant sans avoir à demander explicitement cette attention.",
+        "La douceur de cet animal contraste avec les tensions habituelles que vous subissez. Ce contraste révèle une résilience intérieure : même si vous êtes fatigué, votre esprit sait qu'un soutien est à portée de main. Cette image vous rassure sur la possibilité d'une connexion affective positive qui vient combler le vide.",
         "Vous vous appuyez contre la fourrure chaude et vous posez enfin vos sacs. Depuis la gare, l’une des poignées vous a creusé un sillon rouge en travers de la paume. Vous essayez d’expliquer à l’ours que vous avez raté deux correspondances et le dîner d’anniversaire. Il émet un son de bouilloire sur le point de siffler. Curieusement, c’est exactement la réponse que vous attendiez. Vous sentez vos doigts se déplier lentement contre les poils. Le billet de train tombe en virevoltant."
       ],
       "general": [
@@ -2570,6 +2654,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "L’ourson d’un rêve peut mettre votre patience à l’épreuve. Il y a parfois plus d’inquiétude dans les yeux du spectateur que dans ceux du petit acrobate.",
     "sections": {
       "introduction": [
+        "Rêver d'un ourson rappelle souvent une nouvelle responsabilité ou une force encore en formation qui vous fait penser à lui. Cette image évoque une vulnérabilité apparente, mais aussi une capacité d'adaptation remarquable face aux défis de la croissance. Il peut symboliser un aspect de vous-même qui se construit, prêt à explorer un nouveau territoire avec prudence et curiosité.",
+        "L'innocence de l'animal contraste avec la complexité des situations réelles que vous traversez. Ce mélange de faiblesse et d'espérance permet d'appréhender les changements sans se bloquer sur la peur du délabrement. La douceur de l'image invite à voir les défis comme des occasions d'apprendre plutôt que comme des menaces immédiates pour l'intégrité.",
         "Un ourson dégringole d’un tronc couché, éternue et recommence avant même que vous ayez pu le rejoindre. Au deuxième essai, il parvient à poser une patte arrière sur le bois et passe une bonne minute à contempler les environs, comme si cette vue était le but de toute l’opération. Vous n’en pouvez plus d’attendre. Derrière les fougères, une grosse masse brune se retourne au soleil. Visiblement, quelqu’un a déjà assisté à ce numéro un certain nombre de fois. L’ourson envisage un troisième essai."
       ],
       "general": [
@@ -2631,6 +2717,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un ours mort peut rappeler le moment où disparaît une force que vous pensiez inépuisable. Quel petit changement avez-vous remarqué dans le paysage ?",
     "sections": {
       "introduction": [
+        "Rêver d'un ours mort peut signaler que la protection offerte par une force puissante ou une relation forte s'effondre soudainement. Cette image suggère aussi que l'énergie contenue dans une phase difficile s'épuise totalement, marquant ainsi la fin d'un cycle intense.",
+        "La fragilité qui émane d'un animal mort reflète souvent le sentiment d'avoir perdu son bouclier ou son repaire sécurisé. Par contraste, si cet être est encore présent mais épuisé, cela peut indiquer une force diminuée qui demande plus de sagesse que d'effort pour survivre à la poursuite.",
         "On voit enfin la vallée entière. Hier encore, l’ours occupait toute l’entrée de la grotte. Maintenant la grande forme brune repose immobile au bord même du ruisseau, en contrebas. Deux oiseaux se posent sur un rocher que vous n’aviez jamais remarqué. Un cortège de petites bêtes apparaît sur la berge et chacun entreprend de se désaltérer. Vous avez souhaité tout l’hiver pouvoir admirer ce panorama sans obstacle. La matinée est splendide. Vous aimeriez que l’ours revienne vous boucher la vue."
       ],
       "general": [
@@ -2692,6 +2780,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un ours démesuré peut vous ramener à la hauteur d’un enfant pour qui l’humeur d’un adulte remplissait parfois toute la maison.",
     "sections": {
       "introduction": [
+        "Rêver d'un ours géant peut signaler une perception d'une menace disproportionnée face à une tâche ou une situation. Cette image évoque souvent un sentiment de responsabilité écrasante qui déborde les capacités actuelles, où l'on se sent submergé par une puissance dont on ignore encore les limites réelles.",
+        "Cette impression de pouvoir trop grand peut naître d'une confiance en soi mal placée ou d'un manque de limites dans les ambitions personnelles. Si l'animal domine toute la scène, cela reflète peut-être une crainte d'être écrasé par des forces externes ; mais si vous le dominez, cela indique un besoin de contrôle sur des responsabilités que vous croyez inévitables.",
         "Vous levez les yeux bien au-dessus de la fenêtre sans arriver à voir sa tête. Une patte brune repose sur le rebord, à côté de la soucoupe où traîne la monnaie. Vous tendez le bras pour prendre une pièce qui vous servira de mesure et découvrez que vous passez sous la table sans vous baisser. Deux genoux monumentaux dans un pantalon bleu entrent dans votre champ de vision. Votre grand frère va vous expliquer quelque chose de capital sur les ours. Il a bien sept ans. Vous vous installez pour écouter."
       ],
       "general": [
@@ -2753,6 +2843,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La fuite devant un ours peut se prolonger bien au-delà de la course. À quel moment avez-vous enfin su que tout le monde était arrivé ?",
     "sections": {
       "introduction": [
+        "Fuir un ours dans un rêve exprime souvent un sentiment d'infaillible danger face à une menace réelle ou perçue comme telle. Cette fuite intense révèle une peur profonde de la confrontation directe avec une force plus puissante qui semble hors de contrôle.",
+        "La vitesse de la course montre une tension entre l'instinct de survie et la culpabilité d'éviter l'ennemi. Si la fuite est précipitée, cela indique une angoisse paralyseante face à l'inconnu. À l'inverse, une course plus maîtrisée peut signifier une résilience face à la pression, où l'on tente de s'en sortir sans se confronter directement.",
         "Vous arrivez à la voiture et comptez trois voix. Vous étiez quatre sur le sentier. Quelqu’un se met à énumérer les couleurs. Une veste bleue, une polaire verte, le ridicule bonnet violet que vous avez tous essayé à la boutique ce matin. Impossible de se rappeler la couleur du pull de votre frère. Un petit tintement métallique retentit. Il est là, sur la banquette arrière, dans son vieux gilet gris, occupé à essayer toutes les clés d’un trousseau pour ouvrir une valisette. Quatre voix s’élèvent en même temps."
       ],
       "general": [
@@ -2814,6 +2906,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un lion peut modifier toutes les habitudes d’une assemblée sans ouvrir les yeux. Quelle décision auriez-vous prise si vous aviez eu la salle pour vous ?",
     "sections": {
       "introduction": [
+        "Rêver de lion évoque souvent le besoin d'incarner une force intérieure face à des défis majeurs. Ce puissant animal représente l'autorité nécessaire pour prendre des décisions difficiles, mais aussi une énergie brute qui peut devenir agressive si elle n'est pas maîtrisée.",
+        "Cette image crée une tension entre la sécurité de sa peau et la peur de mordre. Vous pouvez vous sentir prêt à mener des charges, alors que votre propre instinct de prédation vous effraie.",
         "Le lion est couché sous la table de réunion. Personne ne se propose de le faire bouger. La directrice enjambe délicatement sa queue pour atteindre la cafetière. Vous aviez préparé un petit discours sur le nouveau plan de salle dont chaque phrase vous paraît maintenant hors de propos. À l’autre bout de la table, une jeune femme sort un mètre ruban. Pour valider le dessin, elle aura besoin de connaître la largeur exacte d’un lion endormi. Elle vous demande de tenir le bout du ruban."
       ],
       "general": [
@@ -2875,6 +2969,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une attaque de lion devant une foule peut rappeler le moment où vous vous êtes senti exposé. Quel geste attendiez-vous des gens qui voyaient la scène ?",
     "sections": {
       "introduction": [
+        "Rêver d'une attaque de lion devant un public évoque un sentiment d'exposition intense face à une multitude d'yeux. Vous vous sentez piégé au milieu d'eux, comme si chacun vous observait sans pitié ou avec curiosité froide. Cette image suggère que vous vous sentez jugé ou menacé par l'opinion collective.",
+        "Le lion agressif représente souvent une force primitive et incontrôlable qui brise la dignité de la victime. La foule témoin amplifie cette honte en transformant une erreur personnelle en spectacle public. Vous pouvez craindre que vos faiblesses soient exploitées contre vous, sans que personne ne comprenne la réalité de la situation derrière la scène.",
         "Vous entendez le déclic d’un appareil photo derrière vous au moment où le lion bondit. Puis un éclair blanc et la curieuse expérience de contempler votre propre visage sur un écran géant au-dessus des gradins. Au premier rang, une femme se lève, les mains sur la bouche. Vous reconnaissez son manteau. C’est celui que votre sœur vous a emprunté pour un entretien d’embauche l’hiver dernier. Vous vous réveillez en essayant de croiser son regard. Le déclic résonne encore à vos oreilles."
       ],
       "general": [
@@ -2936,6 +3032,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La gentillesse d’un lion en rêve peut évoquer le soulagement de trouver un accueil chaleureux auprès de quelqu’un dont la réputation vous intimidait.",
     "sections": {
       "introduction": [
+        "Rêver d'un lion amical suggère l'arrivée d'un soutien puissant et bienveillant à votre chevet. Cette image incarne souvent une confiance mutuelle solide, où une relation se transforme en véritable alliance stratégique. Vous sentez peut-être que vous avez su gagner le respect nécessaire pour que cette figure protectrice se place à vos côtés.",
+        "Cette rencontre n'est pas qu'une simple présence, mais une collaboration où la force est utilisée pour le bien commun. Elle indique une capacité rare à faire valoir votre leadership sans susciter de méfiance. L'ensemble du rêve porte sur la qualité de ce lien plutôt que sur l'autorité imposée.",
         "Il écarte une patte énorme pour vous laisser une place sur la marche. Une plaque de laiton sur la porte prie les visiteurs d’attendre qu’on les appelle. Depuis l’arrêt de bus, vous répétez la première phrase de votre présentation. Une tête lourde se pose sur votre genou et tout ce qui vous vient aux lèvres est une plainte murmurée à propos de la pierre glacée. Le lion lève le museau, examine la marche et vous tend un bout de son écharpe."
       ],
       "general": [
@@ -2997,6 +3095,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un lion qui vous suit après la sortie du bureau peut donner une forme à ce que vous aimeriez laisser au travail en rentrant chez vous.",
     "sections": {
       "introduction": [
+        "Rêver d'un lion qui vous poursuit suggère une pression d'autorité qui vous harcèle. Ce grand félin représente souvent une force puissante et incontrôlable, comme un chef exigeant ou une situation qui semble hors de votre contrôle. Son regard vous dépeuple de peur face à un défi que vous ne savez pas relever.",
+        "Cependant, si l'animal semble vous chasser avec une énergie folle, votre peur se transforme peut-être en une force de résilience. L'agressivité apparente devient alors un signal d'alarme pour se préparer à un combat nécessaire. La crainte de l'inconnu se dissipe sous la lumière de la confrontation inévitable.",
         "Vous vous engouffrez dans la boulangerie. Dans le reflet de la vitrine, une crinière dépasse du présentoir à brioches. Elle était déjà là devant le bureau, puis à l’arrêt de bus et un instant au-dessus des têtes des voyageurs dans le rétroviseur du conducteur. Vous demandez un pain de campagne coupé en tranches aussi fines que possible. Plus la machine prendra de temps, plus vous pourrez écouter le boulanger raconter la première semaine de sa fille à la fac. Jamais les nouvelles d’une autre famille ne vous ont autant intéressé."
       ],
       "general": [
@@ -3058,6 +3158,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un lion mort peut laisser derrière lui une foule de décisions en suspens. La première que l’on vous confie mérite une attention particulière.",
     "sections": {
       "introduction": [
+        "Rêver d'un lion mort suggère que certaines décisions importantes restent en attente, bloquées dans un état de suspension. Cette image évoque souvent une période où une responsabilité lourde, confiée à une personne clé, n'a pas encore trouvé de solution définitive. La présence du lion indique que ces choix ont un impact significatif sur votre avenir ou sur la dynamique d'un groupe.",
+        "La gravité du lion mort renvoie à une anxiété face à l'incertitude d'un futur incertain. Si le lion est mort, cela peut refléter une peur de voir s'effondrer une structure ou une relation qui semblait solide. En revanche, si le lion est en train de mourir, cela pourrait symboliser une libération nécessaire, marquant la fin d'une époque difficile où l'énergie était entièrement drainée par des conflits ou des pressions excessives.",
         "Le grand fauteuil reste vide. Tous les regards se tournent vers vous. Le lion gît sous les hautes fenêtres de la salle du conseil, les pattes repliées sous le menton. Par habitude, quelqu’un lui a apporté une soucoupe de lait. Depuis ce matin, les habitants défilent pour parler du pont, de la cantine et de deux livres égarés à la bibliothèque. Vous prononceriez volontiers un hommage à la magnifique bête. En revanche, comment choisir la rue où installer les nouveaux lampadaires ?"
       ],
       "general": [
@@ -3119,6 +3221,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un rugissement peut bouleverser l’ordre dans lequel les voix se font entendre. Souvenez-vous de la personne que vous écoutiez juste avant le vacarme.",
     "sections": {
       "introduction": [
+        "Rêver d'un lion qui rugit suggère souvent une énergie brute qui cherche à marquer les esprits. Cette image peut indiquer une assertion forte, une volonté de briser un silence ou un besoin d'affirmer sa place dans un contexte où l'on se sent trop faible. Le rugissement sert de signal d'alarme pour une situation qui demande une réaction immédiate et décidable.",
+        "Le choix du lion, créature purement instinctive, contraste avec la réalité souvent nuancée des enjeux humains. Cela peut refléter une tension entre l'envie d'être perçu comme une force et la peur que cette autorité soit mal interprétée comme une menace. La nature sauvage de l'animal rappelle que cette énergie, bien que nécessaire, doit être maîtrisée pour ne pas devenir destructrice.",
         "Les tasses tremblent sur les soucoupes. Pendant quelques secondes, personne ne se rappelle la question. Vous assistez au premier rang à un cours de cuisine et la pâtissière vient d’ouvrir une petite boîte de cannelle. Un deuxième rugissement monte de dessous l’estrade. Des têtes se tournent vers les issues. La pâtissière pose sa cuillère et rugit à son tour avec une telle conviction que le couvercle de la casserole glisse à terre. Quand elle reprend sa recette, la salle entière note chaque mot."
       ],
       "general": [
@@ -3180,6 +3284,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un lionceau peut faire coïncider la joie d’un début prometteur et le besoin très concret de trouver quelqu’un pour prendre le relais cet après-midi.",
     "sections": {
       "introduction": [
+        "Réveiller avec un lionceau en jeu évoque souvent un sentiment d'espoir et de promesses futures. Vous sentez probablement que votre potentiel se développe lentement mais sûrement, comme un jeune animal qui grandit sous la surveillance de ses parents.",
+        "Ce petit lion peut aussi refléter une tension entre votre jeune autorité et le besoin d'être validé par les autres. La faiblesse apparente de ce leader naissant contraste avec la force réelle qui doit émerger, créant une urgence intérieure pour prouver sa valeur à son tour.",
         "Pour l’instant, il tient sur vos genoux. Ses pattes dépassent déjà de chaque côté. Au pique-nique familial, votre oncle prédit une crinière phénoménale et votre sœur prépare son téléphone pour filmer le premier rugissement. Le lionceau s’est endormi avec un coin de votre chemise entre les dents. Voilà vingt minutes que vous êtes assis sur un caillou pointu. De toute cette assemblée de grands connaisseurs, vous aimeriez surtout obtenir que quelqu’un veuille bien glisser un coussin sous vos fesses sans réveiller la petite bête."
       ],
       "general": [
@@ -3241,6 +3347,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le lion noir peut vous faire douter de votre premier regard sur un lieu familier. Quel détail vous a permis de reconnaître l’animal dans le noir ?",
     "sections": {
       "introduction": [
+        "Rêver d'un lion noir dans un lieu connu peut signifier que vous avez perdu une intuition immédiate face à une situation habituelle. Ce changement de perception suggère que quelque chose dans votre environnement familier a muté, rendant les repères visuels habituels moins fiables pour vous guider.",
+        "Cette image révèle souvent une tension entre la sécurité que vous croyez avoir et une nouvelle incertitude qui émerge. Si l'animal est sombre, cela peut indiquer un doute profond sur la nature réelle des choses, alors que si vous l'avez vu, c'est peut-être que votre attention se porte sur un détail caché qui change la donne.",
         "Deux yeux renvoient la lumière des phares. La crinière apparaît seulement quand vous prenez le virage. Depuis que vous avez le permis, vous empruntez ce chemin chaque hiver pour aller chez votre tante. Vous auriez juré qu’à côté du vieux chêne il y avait un muret de pierres sèches. Ce soir, le muret a une queue. Sur le seuil, votre tante tient un plateau avec deux bols fumants. Elle vous annonce que vous arrivez juste à temps pour le plus beau moment de la soirée."
       ],
       "general": [
@@ -3302,6 +3410,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un lion blanc attire toute une foule devant une vitre. Quand il se détourne, quelle autre merveille avez-vous enfin le loisir de remarquer ?",
     "sections": {
       "introduction": [
+        "Rêver d'un lion blanc peut évoquer une force rare et une autorité apaisée qui calme les tensions internes. Cette image suggère souvent une noblesse d'esprit ou un courage exceptionnel capable de transformer des situations chaotiques en ordre sans violence. Elle pointe vers une capacité intérieure à dompter l'agitation par la sagesse plutôt que par la force brute.",
+        "Cette particularité, un animal de prédateur aux couleurs du ciel, renforce la tension entre la peur de l'inconnu et la confiance en son propre potentiel. Si ce lion est menaçant, cela indique une autorité réprimée qui se lève contre vous ; s'il est apaisé, cela montre comment votre sagesse va remplacer la peur par une sérénité profondément rassurante.",
         "Les visiteurs se pressent contre la vitre. Le lion tourne le dos à la foule et s’installe face à un mur nu. Vous avez traversé toute la ville avec votre nièce pour cette visite. Elle a réservé une pleine page de son carnet au célèbre museau blanc. Au bout d’une minute, elle s’assied en tailleur et se met à dessiner le dos des gens devant elle. Elle réussit à merveille votre façon de pencher la tête. Pourvu que le lion ne bouge pas avant la fin du dessin."
       ],
       "general": [
@@ -3363,6 +3473,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le tigre peut donner à un lieu traversé chaque jour le relief d’une première visite. Qu’avez-vous soudain remarqué autour de vous en suivant ses rayures ?",
     "sections": {
       "introduction": [
+        "Rêver de tigre évoque une force brute et une énergie vitale qui réclament une place dans le paysage intérieur. Cette créature sauvage incarne souvent la part la plus sauvage de soi-même, celle qui refuse d'être contenue par des règles trop rigides ou une complaisance excessive envers les autres.",
+        "L'agressivité affichée ici n'est pas une menace, mais un signal d'alarme pour poser des limites fermetes. L'indépendance de l'animal nous rappelle qu'il faut arrêter de subir les demandes extérieures et se réclamer du centre de son propre pouvoir, sans se faire écraser par la foule.",
         "Les portes coulissantes du supermarché s’écartent et une queue rayée disparaît au rayon des céréales. Vous avez exactement douze minutes pour acheter du lait et attraper le dernier bus. Le monsieur du stand de fromages vous propose de goûter un morceau de cantal. Entre deux paquets de flocons d’avoine, vous distinguez une énorme épaule rousse qui monte et descend au rythme d’une respiration tranquille. Voilà neuf ans que vous faites vos courses ici et c’est la première fois que vous regardez jusqu’au bout d’une allée."
       ],
       "general": [
@@ -3424,6 +3536,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une attaque de tigre peut laisser deux personnes avec des souvenirs très différents de la même seconde. De quelle version aviez-vous besoin en rentrant ?",
     "sections": {
       "introduction": [
+        "Rêver d'une attaque de tigre évoque souvent une peur subite face à une confrontation que vous ne savez pas mener. Ce sentiment de vulnérabilité face à une force brute et imprévisible peut résonner quand une situation professionnelle ou sociale menace d'effondrer vos repères habituels. L'imminence de ce danger crée une tension intense entre la volonté de se protéger et l'impuissance face à cette agressivité soudaine.",
+        "Cette image transforme la menace en un ennemi tangible qui teste vos limites personnelles. Si la peur domine, cela suggère une incapacité à gérer l'incertitude d'une confrontation forte. À l'inverse, si l'attaque vous surprend et vous effraie, elle indique une vulnérabilité face à une agressivité inattendue qui remet en question votre sécurité immédiate.",
         "Votre petit frère veut envoyer une photo du lac à la famille. Vous lui conseillez d’attendre que la brise tombe pour avoir le reflet des montagnes dans l’eau. Entre les roseaux, une ombre se ramasse soudain sur elle-même et bondit. L’appareil part de travers. Vous voilà tous les deux sur les marches de l’hôtel, sains et saufs, en pleine discussion sur le sort de la photographie. Il reste une grande traînée orange et le reflet étonnamment net d’un nuage blanc."
       ],
       "general": [
@@ -3485,6 +3599,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Le tigre blanc peut vous séduire au point de vous faire oublier le cadre qui l’entoure. Où pouvait-il aller une fois sorti de sa pose ?",
     "sections": {
       "introduction": [
+        "Rêver d'un tigre blanc évoque une force rare et une individualité marquée qui sortent de l'ordinaire. Ce monstre unique suggère qu'une partie de vous-même possède une intensité ou une puissance instinctive que l'on ne rencontre pas chez les autres.",
+        "Cette image rare peut révéler une tension entre votre besoin de briller par cette singularité et la peur de l'isolement. Si vous sentez cette énergie vous brûler, elle peut aussi indiquer que vous exigez plus de reconnaissance pour votre originalité face à un monde qui semble habitué aux tiges ordinaires.",
         "Les rayures se confondent si bien avec les barreaux que vous les comptez ensemble. Pour le cours de dessin, vous avez entrepris de reproduire l’enclos au fusain, en soignant les lignes verticales. Le professeur se penche sur votre épaule et vous demande où vous comptez mettre le tigre. Vous lui montrez le blanc au centre de la page. Juste à cet instant, l’animal s’étire, pivote et parcourt toute la longueur de l’enclos en quatre enjambées. Il va vous falloir une feuille bien plus large."
       ],
       "general": [
@@ -3546,6 +3662,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un tigre noir se révèle parfois par étapes. Entre deux regards sur une photo, de quelle façon votre histoire de famille a-t-elle changé ?",
     "sections": {
       "introduction": [
+        "Rêver de tigre noir suggère une énergie puissante et méconnue qui se prépare à émerger. Cette créature dévoreuse de lumière incarne souvent une force intérieure immense, capable de bouger les choses, mais dont l'apparition reste floue et imprévisible pour l'entourage.",
+        "La couleur obscurcie de son pelage révèle une agressivité contenue, une menace silencieuse qui ne se manifeste que par des changements soudains. Cette particularité visuelle crée une tension entre la peur face à l'inconnu et l'appréhension que cette énergie brute déborde un jour, transformant le calme en une alerte constante.",
         "Vous inclinez la photographie vers la lampe et des rayures apparaissent dans la pénombre. Votre père appelait toujours ce cliché « le soir où on n’a rien vu ». L’album en contient six tirages de plus en plus clairs que vous étalez sur le tapis. Sur le dernier, on distingue un tigre noir qui boit à un bassin de pierre, les deux oreilles pointées vers le photographe. Vous aimeriez tellement pouvoir demander à votre père quelle épreuve il avait tenue entre ses mains en premier."
       ],
       "general": [
@@ -3607,6 +3725,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La tendresse d’un tigre devient parfois visible dans l’effort qu’il fait pour rester doux avec vous. Quel petit geste vous a donné confiance ?",
     "sections": {
       "introduction": [
+        "Rêver d'un tigre amical suggère une capacité à concilier votre wildness intérieure avec une grande douceur. Cette image évoque souvent une confiance retrouvée envers vos instincts, transformant une force parfois intimidante en une énergie bienveillante et maîtrisée. Elle indique que vous avez intégré votre part de féroce sans avoir à cacher votre intensité.",
+        "Ce lien entre férocité et gentillesse reflète une aisance émotionnelle récente. La présence d'un animal aussi sauvage qui se montre doux montre que vous n'êtes plus paralysé par la peur de votre propre puissance. Vous avez appris à laisser votre âme farouche guider vos actions avec une sérénité qui rend l'autre plus à l'aise.",
         "D’un coup de patte, il vous envoie un coussin, puis rentre soigneusement ses griffes. Vous faites glisser le coussin sur le parquet ciré. Pendant dix bonnes minutes, vous jouez ensemble à un jeu formidable où le tigre fait semblant de manquer une passe sur trois. Puis votre grand-père entre avec le journal du soir sous le bras. L’animal remet le coussin dans le fauteuil et se couche près du radiateur. Vous découvrez avec stupeur qu’un tigre connaît mieux que vous les horaires de la maison."
       ],
       "general": [
@@ -3668,6 +3788,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La mort d’un tigre laisse parfois un grand vide dans l’emploi du temps. Qu’êtes-vous venu retrouver sur le chemin que vous partagiez avec lui ?",
     "sections": {
       "introduction": [
+        "Rêver de tigre mort évoque souvent une énergie vitale épuisée ou une passion qui s'éteint peu à peu. Cette image suggère que l'intensité dont vous étiez rempli pour un projet a maintenant faibli, comme si le feu de votre colère ou de votre ambition s'est éteint.",
+        "La présence du tigre repose sur sa capacité à faire résonner une tension intérieure forte. Si cet animal est encore présent mais inactif, cela indique que vous ne vous sentez plus capable de combattre, bien que la menace persiste.",
         "Les guides viennent de rouvrir le sentier. Personne ne se décide à franchir la grille. Sur une table, à l’entrée, un album rassemble les photos du tigre mort la semaine dernière. Vous reconnaissez le coude du chemin où les photographes attendaient parfois des journées entières. Aujourd’hui vous pourriez passer tout droit sans perdre une minute. Vous achetez pourtant un thé brûlant et reprenez votre place sur le vieux banc de bois. Au fil des ans, cette longue attente était devenue votre moment préféré de l’excursion."
       ],
       "general": [
@@ -3729,6 +3851,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Quand le tigre s’arrête, vous pouvez enfin choisir la suite. Quelle décision toute simple vous a paru soudain hors de portée au bout de la course ?",
     "sections": {
       "introduction": [
+        "Rêver d'un tigre qui vous poursuit évoque souvent une menace perçue comme inévitable et féroce. Cette image suggère une confrontation où la sécurité est menacée par une force brute que vous ne parvenez pas à contrôler. La peur d'être écrasé par cette agression reflète une angoisse face à un adversaire puissant.",
+        "La vitesse du chasseur indique une pression qui se transforme en urgence, créant une tension physique et mentale intense. Si vous sentez votre fuite, cela montre que vous tentez de vous protéger par la fuite mentale plutôt que de faire face. Ce sentiment de persécution révèle une vulnérabilité face à un conflit dont vous avez peur de pouvoir sortir.",
         "Votre téléphone vibre sur le parquet au moment précis où les pas s’arrêtent derrière la porte. Votre sœur vous demande si vous préférez des crêpes ou des œufs. Voilà une éternité que vous courez dans les couloirs de cet hôtel au bord de la mer. Le tigre vous suivait de si près que vous distinguiez ses moustaches dans le cuivre poli des portes d’ascenseur. Quelque part dans le bâtiment, des gens beurrent des tartines. Devant les deux choix du petit déjeuner, une envie folle de retrouver une matinée ordinaire vous saisit."
       ],
       "general": [
@@ -3790,6 +3914,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un bébé tigre peut avoir toute la grâce du jeu et déjà assez de force pour faire des dégâts. Qui lui montre comment s’y prendre autrement ?",
     "sections": {
       "introduction": [
+        "Rêver d'un bébé tigre évoque souvent une force en devenir qui prépare le passage à l'âge adulte. Cette image peut aussi signaler une indépendance naissante chez un enfant ou un jeune adulte qui commence à affirmer son propre point de vue. L'être jeune symbolise ici un potentiel puissant qui n'a pas encore tout à fait mûri pour assumer les responsabilités les plus lourdes.",
+        "La beauté fragile de la créature contrastant avec sa nature sauvage crée une tension entre la délicatesse de l'innocence et la violence potentielle de la nature. Si l'animal semble calme, cela suggère une confiance en soi qui grandit doucement, tandis que s'il apparaît menaçant, cela reflète une peur de ce pouvoir non encore maîtrisé. Cette dualité met en lumière la difficulté de cohabiter avec les émotions fortes qui émergent.",
         "À quatre pattes, il bondit sur une boîte en carton et paraît stupéfait de la voir s’aplatir d’un coup. Le petit s’assied à côté des décombres en attendant que vous répariez tout ça. Vous aviez mis ce carton de côté pour le déménagement et écrit « fragile » avec application sur les quatre faces. Votre fille en rapporte un autre du couloir. Pendant une heure, vous regardez le bébé tigre apprendre à se poser juste assez fort pour que le couvercle s’enfonce un peu puis reprenne sa forme."
       ],
       "general": [
@@ -3851,6 +3977,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un tigre géant peut donner à un souci intime les dimensions d’un événement public. Le plus étonnant est parfois de voir les autres poursuivre tranquillement leur journée.",
     "sections": {
       "introduction": [
+        "Rêver de tigre géant évoque souvent une menace qui semble disproportionnée par rapport à la réalité. Cette image intense reflète peut-être une angoisse face à une situation où les forces qui vous bloquent paraissent bien trop imposantes. Vous ressentez un poids écrasant qui vous empêche de sentir que vous avez les ressources pour faire face.",
+        "La peur de cette prédateur massif montre comment une menace réelle peut sembler insurmontable dans l'esprit. Pourtant, ce monstre surpuissant devient aussi un symbole d'une énergie brute que vous ignorez encore maîtriser. Il s'agit d'un pouvoir intérieur formidable qui, tant qu'il reste non reconnu, garde une part effrayante sur l'existence.",
         "Sa queue s’enroule autour du château d’eau. En bas, les gens attendent le bus. Vous remontez la file à la recherche d’un visage tourné vers l’énorme ventre rayé qui vient de plonger dans l’ombre trois rues commerçantes. Un monsieur vous demande si le 16 s’arrête ici le dimanche. Vous allez lui montrer le tigre quand il s’avance et sort son carnet de tickets. Le bus arrive à la minute près. Qu’auriez-vous aimé entendre de la bouche de cet homme avant qu’il monte ?"
       ],
       "general": [
@@ -3912,6 +4040,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un rêve de requin peut commencer par la peur des autres. Souvenez-vous de ce que vous saviez au moment précis où vous avez partagé leur inquiétude.",
     "sections": {
       "introduction": [
+        "Rêver de requin évoque souvent une menace cachée qui vous fait sentir vulnérable dans votre équilibre. L'eau trouble suggère des tensions non résolues flottant sous votre conscience, créant une pression constante et difficile à gérer.",
+        "La peur de ces prédateurs invisibles révèle une anxiété face à des situations où les dangers sont réels mais mal compris. Cette image renforce la sensation d'être observé par des forces puissantes dont on ne perçoit pas clairement la nature exacte.",
         "Un coup de sifflet retentit. Toutes les têtes se tournent du même côté de la plage. Votre voisine pose son livre de poche ouvert sur le sable et se lève. Depuis dix minutes, vous cherchez à reconnaître votre frère parmi les nageurs en bonnet bleu. Vous ne voyez plus qu’une grande tache d’argent à l’endroit où le soleil frappe l’eau. Derrière vous, quelqu’un prononce le mot « requin ». Vous passez le reste du rêve à essayer de trouver un meilleur point de vue."
       ],
       "general": [
@@ -3973,6 +4103,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une attaque de requin peut transformer une sortie entre amis en plusieurs récits de la même frayeur. De qui aviez-vous besoin d’entendre la version ?",
     "sections": {
       "introduction": [
+        "Rêver d'une attaque de requin évoque souvent un danger imprévu qui semble surgir de nulle part. Cela peut signaler une peur d'être piégé ou trahi par quelqu'un qui vous semblait sûr. Cette image intense reflète l'angoisse d'une menace invisible et violente qui vous saute à l'improviste.",
+        "La fureur du requin transforme cette peur en un sentiment d'impuissance face à une force incontrôlable. Alors que l'attaque brute laisse une impression de chaos et de violence, la présence d'une attaque de requin peut aussi révéler une frustration profonde face à des obstacles qui vous semblent insurmontables ou injustes.",
         "Vous entendez votre prénom de trois côtés à la fois. Il y a une minute, vous posiez pour une photo dans les vagues, bras dessus bras dessous pour que personne ne tombe au passage de la houle. Maintenant votre sœur agite les bras sur les marches de la jetée. Un requin aurait attaqué quelqu’un à cet endroit. Vous comptez deux fois les personnes réunies près d’elle et il en manque une. Au réveil seulement, vous comprenez que vous avez oublié de vous compter."
       ],
       "general": [
@@ -4034,6 +4166,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La vue d’un requin mort peut vous rendre sensible à l’histoire de celui dont vous vous méfiiez. Que voyez-vous maintenant que vous pouvez vous approcher ?",
     "sections": {
       "introduction": [
+        "Rêver d'un requin mort évoque la fin d'une menace sérieuse ou d'un danger enfin écarté. Cette image suggère que quelque chose de puissant qui vous menaçait n'est plus là pour agir. La présence du prédateur inerte indique que votre période de vigilance intense est désormais terminée.",
+        "L'absence de danger dans l'eau calme reflète un soulagement profond face à une pression longtemps présente. La peau froide du poisson décède marque la transition d'une alerte constante vers un sentiment de sécurité retrouvée. L'horreur initiale se transforme en gratitude pour la cessation d'une agression réelle.",
         "Des enfants se rassemblent autour d’un aileron. De près, vous remarquez une cicatrice bien plus ancienne que les événements du jour. Elle dessine une courbe pâle sur le flanc du requin et disparaît sous un pli de peau humide. Un petit garçon demande à son père si la bête avait mal de son vivant. Vous aussi, vous attendez la réponse. Depuis ce matin, vous espériez une annonce autorisant la baignade. Maintenant vous aimeriez que la marée monte et ramène ce requin chez lui."
       ],
       "general": [
@@ -4095,6 +4229,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un requin géant peut mettre en évidence la fragilité d’un projet commun et vous faire découvrir tout ce que vous arrivez encore à faire ensemble.",
     "sections": {
       "introduction": [
+        "Rêver de requin géant évoque souvent une peur face à un danger qui semble bien plus redoutable qu'il n'est en réalité. L'animal géant agit comme une image d'une menace déformée, où la taille imposante fausse l'estime de l'appareil de l'esprit face à une situation qui reste maîtrisable.",
+        "Cette disproportion entre la créature et le danger reflète une angoisse exacerbée par la propre perception de sa propre vulnérabilité. L'émotion dominante vient de l'illusion qu'un risque mineur peut devenir fatal sans préavis. Si la peur du danger réel est modérée, l'émotion d'insécurité peut la transformer en une paralysie inutile face à des obstacles normalement franchissables.",
         "L’ombre atteint déjà la proue alors que la queue dépasse encore de la poupe. Votre cousin pose une canne à pêche le long du bord et tente d’évaluer la longueur du requin en cannes. Il en est à six quand une autre portion de dos bleu sombre émerge de dessous le bateau. Depuis le petit déjeuner vous vous disputez pour savoir à qui revient le nettoyage de la glacière. Vous lui tendez la deuxième canne et commencez à compter à partir de l’autre bout."
       ],
       "general": [
@@ -4156,6 +4292,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Nager avec les requins peut vous révéler votre aisance dans un milieu exigeant. Qui a choisi le moment de vous mettre à l’eau et celui de sortir ?",
     "sections": {
       "introduction": [
+        "Nager avec les requins suggère une confiance rare dans un environnement où l'on se sent souvent menacé. Vous avez appris à lire les signes et à garder votre équilibre face à une menace constante. Cette image parle d'une capacité à vivre au milieu du danger sans être submergé par la peur.",
+        "Le contraste entre l'eau calme et les prédateurs rapides crée une tension entre sécurité et danger. D'un côté, vous vous sentez à l'aise ; de l'autre, la présence de ces bêtes vous rappelle que la situation reste fragile. Vous maîtrisez le milieu, mais l'instant suivant pourrait tout changer.",
         "Vous plongez le visage dans l’eau. Le requin à côté de vous dévie à peine de sa trajectoire. Sur le pont, les amis scandaient votre prénom et quelqu’un donnait des consignes pour la caméra. Ici vous entendez votre souffle et de temps en temps le petit bruit d’une boucle contre votre masque. Un second requin arrive. Vous tournez la tête pour le suivre et découvrez que vous avez un peu dépassé l’échelle. Pour la première fois de l’après-midi, vous avez une décision à prendre dans le calme."
       ],
       "general": [
@@ -4217,6 +4355,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un requin noir a pu commencer par une ombre indécise. Quel indice vous a permis de lever le doute avant que l’animal disparaisse au large ?",
     "sections": {
       "introduction": [
+        "Rêver d'un requin noir évoque souvent un danger réel ou une force extérieure qui menace votre espace. Cette créature, invisible dans les profondeurs, symbolise une adversité dont vous n'avez pas encore conscience ou qui se déplace dans l'ombre, bien que sa présence soit palpable.",
+        "L'aspect sombre de ce poisson renforce la peur de l'inconnu et la vulnérabilité face à une attaque subite. Si ce n'est pas un prédateur, l'image suggère une résistance interne ou une difficulté cachée qui oppose un courant difficile contre vos projets.",
         "Vous traversez le pont et la forme vous suit. Trois pas rapides vers la cabine et la voilà de nouveau à vos côtés. Vous vous dites que vous observez votre propre ombre depuis tout à l’heure. Puis la longue masse noire vire brusquement vers le large alors que vous vous tenez parfaitement immobile. Y aurait-il tout de même un danger sous le bateau ? Vous appelez votre père. Le temps qu’il trouve ses lunettes et se penche au bastingage, il ne reste que le reflet d’un nuage et quelques flocons d’écume."
       ],
       "general": [
@@ -4278,6 +4418,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une poursuite en mer peut donner à quelques brasses les dimensions d’une traversée. Est-ce le requin qui gagne du terrain ou le rivage qui s’éloigne ?",
     "sections": {
       "introduction": [
+        "Rêver d'un requin qui vous poursuit évoque souvent une peur de devenir la cible d'une menace qu'on ne peut esquiver. Cela peut refléter l'anxiété face à un rival implacable dont on sent l'approche inévitable. L'image de l'animal aquatique crée une tension palpable, symbolisant une force naturelle et sauvage qui laisse peu d'espoir de défense ou de fuite.",
+        "L'émotion dominante ici est la terreur pure, qui magnifie la menace en la rendant tangible et terrifiante. Si l'on y ajoute l'indifférence, le sens change : la poursuite devient absurde ou insignifiante, comme si l'on ne prenait pas la situation au sérieux. Parfois, une attitude de défi peut transformer cette anxiété en une motivation, mais cela reste une interprétation parmi d'autres.",
         "Vous nagez à perdre haleine et le même parasol rayé reste exactement à la même place. Toutes les trois brasses, vous levez le menton pour vérifier la distance entre sa frange rouge et le bord de l’eau. Vous devriez déjà distinguer les visages à l’ombre. Derrière vous, un aileron triangulaire fend les vaguelettes que soulèvent vos pieds. Vous passez un instant sur le dos et découvrez une longue file de bouées jaunes qui se perd au loin. Vous en avez déjà dépassé une douzaine."
       ],
       "general": [
@@ -4339,6 +4481,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Voir chaque mouvement du requin peut dissiper une crainte et en accentuer une autre. Vous savez maintenant quelle distance vous sépare de lui.",
     "sections": {
       "introduction": [
+        "Rêver d'un requin dans une eau limpide révèle souvent un danger que l'on ne peut plus ignorer. Contrairement à une menace cachée, ici le péril est entier et visible, ce qui force la conscience à faire face à une réalité que l'on ne peut plus esquiver.",
+        "Cette transparence crée une tension entre la peur de l'inconnu et l'angoisse de l'évidence. L'émotion de la surprise se transforme alors en une angoisse plus maîtrisée, mais parfois paralyse, car l'opacité a disparu. On passe de la peur de l'inconnu à celle de ce qui est immédiatement présent et inévitable.",
         "La lumière court sur son dos. Vous pouvez compter les petits poissons qui nagent à ses côtés. L’un d’eux descend examiner une pièce d’argent au fond et vous distinguez même la date frappée sur le métal. La limpidité de l’eau vous fascine tellement que vous vous penchez jusqu’à toucher du nez une surface froide. Une légère trace de main apparaît contre votre joue. Vous êtes devant la vitre d’un aquarium, le cœur battant comme si vous étiez en pleine mer."
       ],
       "general": [
@@ -4400,6 +4544,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La morsure du requin fait passer de l’attente du danger à la découverte de ce qui reste possible. Qu’avez-vous cherché à vérifier en premier ?",
     "sections": {
       "introduction": [
+        "Rêver d'une morsure de requin marque la fin d'une période d'attente anxieuse où vous attendiez une menace qui ne se vérifie jamais. Ce rêve signale souvent que vous avez dû accepter que certaines choses ne soient pas sous votre contrôle et que la survie dépend désormais de l'adaptation plutôt que de la prévention.",
+        "Cette image révèle une tension entre la peur initiale et la réalité de la survie. Si la douleur est vive, elle peut refléter un choc brut face à une vérité inévitable. L'émotion de surprise peut transformer ce traumatisme en une prise de conscience nécessaire, tandis que la douleur persistante suggère un besoin de réparer les dommages causés par cette confrontation imprévue.",
         "Il manque un croissant parfait à votre planche de surf. Vous regardez fixement vos pieds et remuez vos dix orteils. Un petit garçon s’accroupit à vos côtés sur le sable et suit du doigt le contour de la morsure en prenant soin de ne pas toucher la mousse. Il voudrait savoir si la planche flotte encore. Vous comptiez la jeter dès le retour à la voiture. Vous voilà en train de la rapporter au bord de l’eau pour connaître la réponse."
       ],
       "general": [
@@ -4461,6 +4607,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une tache de sang sur un vêtement peut révéler quelque chose de personnel avant que vous ayez choisi d’en parler. Qui l’a vue et comment a-t-on réagi ?",
     "sections": {
       "introduction": [
+        "Rêver de sang sur les vêtements évoque une rupture qui a marqué vos vêtements de votre corps. Cela suggère un conflit soudain où des émotions ou des faits cachés ont éclaté en public. La marque visible indique que quelque chose, que vous aimiez garder secret, n'a pas pu demeurer à l'abri de la vue des autres.",
+        "La peur de ce que les autres pensent de vous peut peser plus lourd que la douleur initiale. Si la marque vous dérange, cela montre peut-être que vous craignez le jugement d'autrui plutôt que l'événement lui-même. Chaque émotion change le sens : la surprise montre l'inattendu, tandis que la culpabilité révèle la responsabilité que vous portez sur cette situation.",
         "Vous tendez le bras pour prendre le sel à l’autre bout de la table. En ramenant la main vers votre assiette, vous remarquez une tache rouge sombre à l’intérieur du poignet de votre chemise blanche. Votre tante l’a vue aussi. Elle continue à raconter son voyage en train tout en vous passant discrètement une serviette pliée sous la table. Le sang vient sans doute d’une personne que vous avez aidée en début de soirée. Impossible de vous rappeler si vous lui avez promis de garder l’histoire pour vous."
       ],
       "general": [
@@ -4522,6 +4670,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La chute des cheveux en rêve peut donner à voir un changement avant que vous ayez eu le temps de vous y faire. Qui allait le remarquer le premier ?",
     "sections": {
       "introduction": [
+        "Rêver de perdre ses cheveux évoque souvent une anxiété face au vieillissement et à la fragilité du corps. Cette image peut résonner avec une insécurité profonde sur la santé ou un sentiment de perdre son attrait et sa force vitale devant les yeux de tous.",
+        "L'effroi de devenir invisible par cette perte symbolise une crainte de perdre sa confiance en soi. Si la chute se fait en silence, cela suggère que l'on fuit la vérité, tandis que si c'est public, cela indique un besoin urgent de se rassurer sur sa propre valeur.",
         "En bas, la famille vous attend pour la photo. Vous passez une dernière fois la brosse dans vos cheveux et une boucle entière reste accrochée aux poils. Elle garde encore le petit pli que l’oreiller lui a donné cette nuit. Vous la plaquez contre votre tempe et cherchez à voir le vide sous l’angle que choisit toujours votre cousin pour les portraits. Dans l’escalier, une voix demande si vous descendez bientôt. Vous vous entendez répondre que vous ne retrouvez plus vos chaussures."
       ],
       "general": [
@@ -4583,6 +4733,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Revoir la famille de votre ex en rêve peut vous rappeler une amitié qui s’est défaite presque en passant, alors que la rupture vous convient toujours.",
     "sections": {
       "introduction": [
+        "Rêver de la famille de son ex évoque souvent des attachements résiduels à un monde partagé, où l'on se souvient des souvenirs communs tout en sachant que la relation a pris fin. Ce paysage familial devient un miroir où l'on projette encore ses émotions, comme si la vie de l'ancien partenaire continuait d'influencer subtilement le sien.",
+        "Cette image révèle une tension entre la nécessité de s'attacher à une histoireClose et le besoin réel de s'en détacher pour avancer. Le deuil des liens perdus pèse lourd, transformant ce qui était une source de partage en un rappel constant d'une absence qui n'a pas encore totalement disparu de l'esprit.",
         "La porte de la cuisine coince à mi-course. D’un coup de genou, vous soulevez la poignée comme autrefois et vous entrez en plein débat du dimanche sur la quantité d’ail à mettre dans la vinaigrette. Le frère de votre ex vous tend une cuillère pour que vous tranchiez. Personne ne vous demande où vous étiez ces trois dernières années. En goûtant la sauce, vous vous rappelez que la dernière fois que vous avez franchi cette porte, vous avez seulement dit au revoir au chien."
       ],
       "general": [
@@ -4644,6 +4796,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un baiser échangé avec une célébrité vous accorde pour un instant toute l’attention d’une personne que des milliers de gens aimeraient approcher. Qui assistait à la scène ?",
     "sections": {
       "introduction": [
+        "Embrasser une célébrité dans un rêve évoque souvent un désir intense d'être admiré ou de se sentir exceptionnel parmi la foule. Ce moment d'attention exclusive contraste avec la solitude habituelle où l'on se sent souvent ignoré ou écarquillé par les regards des autres.",
+        "La présence inconnue de celui qui observe la scène ajoute une tension secrète d'insécurité face à l'audience. Si cet témoin est bienveillant, il indique que vous savez que vous n'êtes pas seul dans cette quête d'attention. À l'inverse, s'il est froid ou indifférent, cela peut signifier que vous craignez que personne ne comprenne vraiment votre besoin de reconnaissance publique.",
         "Le réalisateur crie « Coupez ! » et une femme coiffée d’un casque vient reprendre votre manteau. Derrière les projecteurs, on discute déjà du menu de la cantine. L’acteur dont vous connaissez six films par cœur vous demande si vous avez envie de finir la conversation entamée avant la prise. Vous acquiescez. Il se penche et vous embrasse très doucement. Votre première pensée va au cadreur. Quel bonheur qu’il soit déjà parti chercher son sandwich ! Vous vous souvenez même du déclic de la porte du studio derrière lui."
       ],
       "general": [
@@ -4705,6 +4859,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "L’absence de votre père en rêve peut faire ressortir un souhait très précis. Au moment de vous tourner vers lui, qu’alliez-vous lui dire ?",
     "sections": {
       "introduction": [
+        "Rêver d'un père absent suggère souvent une quête de réassurance face à des situations où l'on se sent seul. Ce sentiment de vide peut résulter d'un besoin profond de soutien qui n'a pas été rempli, laissant une trace d'insécurité durable. L'esprit cherche alors à combler cette absence par d'autres ressources ou par une autonomie forcée.",
+        "La tension ici réside dans le conflit entre la dépendance attendue et la réalité du manque de protection, créant une hantise de l'abandon. Si l'absence est récente, elle génère de l'angoisse et de la méfiance envers les nouvelles figures. Au contraire, si elle est ancienne, elle nourrit une colère silencieuse et une frustration face à l'impossibilité de retour en arrière.",
         "Vous avez gardé à votre père une place au bord de l’allée parce qu’il aime allonger la jambe gauche. Chaque fois que les portes du fond de la salle s’ouvrent, vous soulevez un peu votre veste du siège. On appelle votre nom. Dans le court trajet qui vous sépare de l’estrade, vous repensez à sa plaisanterie sur les chaussures que vous portez. Vous vous tournez vers la chaise vide avec un sourire déjà aux lèvres. Une seconde passe avant que vous retrouviez votre place dans la file."
       ],
       "general": [
@@ -4766,6 +4922,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une dispute avec votre sœur peut faire tenir des années de vie commune dans quelques mots. Qui a dit en premier « toujours » ou « jamais » ?",
     "sections": {
       "introduction": [
+        "Disputer avec sa sœur dans un rêve évoque souvent une rivalité intense, mais aussi l'arrière-plan de vieilles rancœurs non résolues. Cette image peut aussi refléter un désaccord intérieur où la sœur incarne une partie de soi-même que vous contestez activement.",
+        "La chaleur de la dispute met en lumière une tension entre la colère et la peur du jugement. Si les rancœurs dominent, la scène devient une lutte pour la réconciliation ou la défense d'une image blessée. En revanche, une compétition pure transforme ce conflit en une course contre la montre où le poids du passé sert de frein à l'action présente.",
         "Votre sœur enveloppe le plat bleu dans de vieux journaux et le range dans le carton destiné à son appartement. Vous le ressortez aussitôt. Personne ne s’en est servi depuis l’été où l’anse a cassé. Pourtant, cinq minutes plus tard, vous criez à propos de la personne qui a conduit maman à la gare en 2014. Votre sœur se rappelle une pluie battante. Vous sentez encore le courant d’air dans la voiture, toutes vitres baissées. Entre ces deux versions de la météo, les larmes vous montent aux yeux."
       ],
       "general": [
@@ -4888,6 +5046,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Il arrive qu’un rat en rêve vous inspire une admiration un peu gênante. Vous désapprouvez sa présence et vous brûlez de savoir comment il est arrivé là.",
     "sections": {
       "introduction": [
+        "Rêver de rat peut signifier une peur de trahir les valeurs morales ou une culpabilité face à une faute passée. Ce petit animal représente souvent un passé non résolu qui hante le présent, créant un sentiment de honte interne persistante.",
+        "La méfiance envers les autres peut découler de la crainte d'être piégé ou trompé. L'anxiété latente surgit de l'impression que quelque chose se joue dans l'ombre, sans que personne ne sache vraiment ce qui se passe réellement.",
         "Le rat soulève le couvercle d’une boîte à biscuits que vous n’avez jamais réussi à ouvrir d’une seule main. Il la cale d’abord contre la boîte à pain, puis pèse de tout son petit corps sur le bord cabossé. Dans l’encadrement de la porte, vous attendez en robe de chambre, une pantoufle à la main, pour voir ce qu’il va faire ensuite. Le rat choisit une moitié de spéculoos et remet très soigneusement le couvercle à sa place avant de s’en aller."
       ],
       "general": [
@@ -4949,6 +5109,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Quand des rats se montrent dans la maison, on découvre parfois que chacun avait remarqué une partie du problème sans en parler aux autres.",
     "sections": {
       "introduction": [
+        "Rêver de rats dans la maison révèle souvent un problème caché qui érode votre intimité ou un malaise dans un espace que vous croyez sécurisé. Ce symbole suggère que quelque chose de fuyant ou de dévastateur se joue derrière les portes closes, minant une tranquillité que vous n'avez même pas prise conscience d'altérer.",
+        "Ces rongeurs invisibles traduisent fréquemment une anxiété face à des mensonges que vous racontez à vous-même ou à d'autres. Ils peuvent aussi marquer une détresse intérieure où l'ennui ou le vide envahissent votre quotidien, créant une distance entre ce que vous vivez et ce que vous projetez autour de vous.",
         "Vous tirez la cuisinière vers vous. Tout le monde se rappelle soudain avoir entendu gratter la semaine dernière. Votre colocataire croyait que vous accrochiez un cadre dans le couloir. Vous pensiez qu’elle essayait encore d’ouvrir le pot de peinture. Trois rats se tiennent maintenant immobiles sous une fine pluie de plâtre, tandis que quatre adultes en chaussettes se disputent sur la date du premier bruit. Quelqu’un apporte une lampe de poche. Dans le faisceau apparaît une traînée de laine bleue qui disparaît dans le mur."
       ],
       "general": [
@@ -5010,6 +5172,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une morsure de rat peut couper court à un geste généreux. Vous cherchez peut-être à comprendre comment votre aide a été perçue de l’autre côté.",
     "sections": {
       "introduction": [
+        "Rêver d'un rat mordant suggère souvent une petite trahison subtile ou une culpabilité insidieuse qui vous fait souffrir intérieurement. Cette image de douleur physique vient d'une blessure psychologique invisible, comme une parole dite sans malaise ou un secret gardé trop longtemps. La morsure symbolise la pénétration d'une vérité dérangeante ou d'un sentiment d'infidélité envers soi-même.",
+        "L'agresseur étant une créature répugnante, la peur de la souillure domine ici : vous craignez que cette offense ne vous marque durablement et ne vous fasse perdre la confiance en votre propre intégrité. Si le blesseur est un bien-aimé, la honte amplifie la douleur et vous paralyse dans le silence.",
         "Vous soulevez un carton pour libérer le rat et vous sentez une morsure très nette à travers le gant. L’animal file derrière une pile de pots de fleurs en terre cuite. Votre voisin, qui a tout vu par-dessus la clôture, vous demande quelle idée vous avez eue de mettre la main si près. Vous tenez toujours le carton en l’air. À deux doigts du bord, une petite ouverture bien ronde attire votre attention. Le rat avait commencé à se ménager une sortie tout seul."
       ],
       "general": [
@@ -5071,6 +5235,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un rêve rempli de rats peut vous donner le sentiment de devoir répondre à dix urgences à la fois. À quel moment la foule a-t-elle pris une direction commune ?",
     "sections": {
       "introduction": [
+        "Rêver de nombreux rats évoque souvent une surcharge mentale où les tâches semblent s'entasser sans hiérarchie claire. Ce brouhaha constant reflète peut-être une période où vos responsables se heurtent à une pression qui dépasse la capacité de les organiser.",
+        "Cette foule désordonnée traduit souvent l'impuissance face à des problèmes qui semblent hors de contrôle. L'absence de mouvement commun suggère que vous vous sentez isolé dans votre lutte, coupé du soutien nécessaire pour résoudre ces crises simultanées.",
         "Vous bouchez une ouverture avec une serviette de bain. Trois museaux apparaissent aussitôt sous la porte voisine. Quand vous avez fini de vider l’armoire à linge, le couloir a des airs de bord de piscine un après-midi de grande affluence. Votre serviette bleue préférée se dirige lentement vers l’escalier. Vous la suivez au coin du mur et, pour la première fois, vous voyez les rats de dos. Ils vont tous vers un sac de graines pour oiseaux dont la couture a lâché."
       ],
       "general": [
@@ -5132,6 +5298,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un rat blanc se détache aisément d’une troupe que vous regardez d’habitude comme un tout. La surprise vient parfois du plaisir que vous éprouvez à être reconnu à votre tour.",
     "sections": {
       "introduction": [
+        "Rêver d'un rat blanc qui s'isole peut révéler un désir profond de se démarquer au sein d'un groupe habituellement perçu comme une masse uniforme. Cette image suggère souvent que vous cherchez à affirmer votre individualité, fuyant l'illusion de faire partie d'une multitude indifférente où votre propre voix reste étouffée.",
+        "Ce sentiment de liberté, bien que positif, peut aussi cacher une pointe de solitude née de la séparation. En devenant « visible » et distingué, vous risquez de perdre l'anonymat rassurant qui protégeait votre équilibre, créant une tension entre la fierté de l'individualité et la peur de l'exclusion sociale.",
         "Il remonte votre manche et se glisse sous votre col comme s’il connaissait le chemin. La femme derrière le comptoir en reste bouche bée. Elle essaie depuis ce matin de faire sortir ce rat de sa petite maison en bois. Vous sentez deux pattes fraîches dans votre cou et le léger frémissement d’un museau qui inspecte vos cheveux. Quelqu’un vous demande si vous l’emmenez chez vous. Jusqu’à cet instant, vous savouriez simplement la chance incroyable de vous faire choisir par un inconnu."
       ],
       "general": [
@@ -5193,6 +5361,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La découverte d’un rat mort peut marquer la fin d’un désagrément. Elle ouvre parfois une discussion sur la personne à qui reviendra la corvée du lendemain.",
     "sections": {
       "introduction": [
+        "Rêver d'un rat mort peut marquer la fin d'une inquiétude qui vous tourmente depuis longtemps. Ce symbole souvent effrayant indique que la chose qui vous hante n'est plus là, bien que sa présence ait pu sembler réelle et pressante jusqu'au dernier instant.",
+        "L'horreur initiale que provoque l'image de la chair morte traduit la résistance que l'on oppose à la fin d'une peur. En y réfléchissant, cette décomposition soulève une tristesse face à la perte de contrôle. Le sens change lorsque l'on réalise que cette décomposition signale aussi la libération, ce qui transforme la terreur en une grande soulagement pour l'esprit.",
         "On n’entend plus gratter. Sans un mot, votre colocataire vous tend la pelle à poussière. Vous regardez le petit corps gris derrière le lave-linge en repensant aux trois nuits que vous avez passées sur le canapé pour échapper au bruit. Vous devriez sauter de joie à l’idée de retrouver votre chambre. Pourtant vous restez dans l’espace étroit entre la machine et l’évier à penser au petit tas de coques de graines de tournesol que vous avez trouvé hier matin dans une vieille pantoufle."
       ],
       "general": [
@@ -5254,6 +5424,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un rat en fuite attire votre attention sur une issue que vous n’aviez jamais remarquée. Au fil de la poursuite, votre curiosité peut changer d’objet.",
     "sections": {
       "introduction": [
+        "Un rat qui fuit révèle souvent une menace subtile que votre esprit a jusqu'alors ignorée. Cette petite créature cache des détails inquiétants dont vous n'auriez jamais pris conscience si elle ne vous avait pas attiré l'attention. Sa fuite suggère qu'une source d'inquiétude se déplace, évitant de se fixer sur un seul point précis.",
+        "La course contre le temps crée une impression d'urgence qui transforme la curiosité en anxiété. Vous sentez peut-être que vous perdez le contrôle de la situation sans même réaliser que vous courrez après une fuite qui vous échappe. Ce mouvement rapide force à reconsidérer une situation qui semblait stable jusqu'à présent.",
         "Le rat se glisse dans une fente près du tuyau. Vous vous agenouillez pour voir d’où vient la lumière. Il y a une minute, vous faisiez le tour de la cuisine avec le tube en carton d’un rouleau de papier cadeau, bien décidé à mettre le rat dehors avant l’arrivée de vos invités. Maintenant vous entendez une radio de l’autre côté de la cloison. Parmi les voix, vous reconnaissez celle de la femme qui habitait la maison d’à côté quand vous étiez enfant."
       ],
       "general": [
@@ -5315,6 +5487,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un rêve d’alligator peut tenir à une minuscule correction du regard. Un sentier familier change d’allure dès que le paysage se met à vous observer.",
     "sections": {
       "introduction": [
+        "Rêver d'alligators évoque une menace potentielle qui se dissimule derrière un apparence rassurante. Ce reptile, souvent silencieux en eau, rappelle l'instinct de se défendre contre des dangers invisibles qui rôdent à proximité. Il suggère une vigilance nécessaire face à une situation qui semble paisible mais cache des pièges dangereux.",
+        "Cette image révèle une tension entre la confiance et la peur d'être pris au piège. L'alligator attend passivement, ce qui peut refléter un sentiment de vulnérabilité face à quelqu'un qui semble doux mais reste dangereux. La présence de ce prédateur dans le rêve indique un besoin d'alerte face à une relation ou un contexte où la méfiance est sagesse.",
         "Toute la semaine, le même arbre couché vous a servi de repère. Un virage à gauche au niveau du tronc et le sentier vous conduit tout droit à la buvette qui vend des boissons fraîches. Ce matin, le tronc ouvre un œil doré. Vous reculez d’un pas et cherchez les autres promeneurs. Le couple aux casquettes rouges a déjà disparu au tournant. Combien de fois avez-vous déplié votre carte à cet endroit précis, à deux mètres à peine d’un alligator ?"
       ],
       "general": [
@@ -5376,6 +5550,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La vue d’un éléphant dans l’eau peut vous rappeler combien une charge familière semble plus légère quand le milieu vous aide à la porter. Quand le jeu a-t-il commencé ?",
     "sections": {
       "introduction": [
+        "Rêver d'un éléphant dans l'eau évoque souvent des souvenirs ou des émotions très lourds que vous traversez avec difficulté. L'image montre une creature immense, mais désemparée par l'environnement liquide qui l'entoure, symbolisant un poids intérieur qui semble difficile à porter sans s'épuiser complètement.",
+        "La patience nécessaire pour avancer dans ce milieu visqueux suggère que vous avez la force de persévérer face à une charge émotionnelle. Si l'eau est trouble ou agitée, cela indique peut-être une tension intérieure où le sentiment de submergé cohabite avec la volonté de continuer de traverser l'obstacle lentement.",
         "L’éléphant met un temps fou à descendre la berge. À chaque pas, une petite bouffée de poussière s’élève autour de son pied. Vous regardez la manœuvre depuis un ponton de bois, vos sandales posées à côté de vous. Quand l’eau lui arrive aux épaules, le spectacle devient merveilleux. La trompe se recourbe et fait pleuvoir au-dessus de sa tête une gerbe de gouttelettes brillantes. Une minute après, vos sandales s’en vont au fil de l’eau et vous riez trop fort pour les rattraper."
       ],
       "general": [
@@ -5437,6 +5613,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Les rêves de travail peuvent faire apparaître ce que vous emportez d’une journée une fois la porte refermée. Quelle responsabilité vous paraît encore la vôtre à la maison ?",
     "sections": {
       "introduction": [
+        "Rêver de travail évoque souvent le poids des obligations et la question de qui nous sommes à travers nos rôles sociaux. Cette image reflète la tension entre l'effort nécessaire et le besoin de préserver une identité personnelle au-delà de nos fonctions professionnelles.",
+        "La sécurité offerte par l'emploi peut parfois masquer le vide d'un équilibre fragile. Si le travail domine, l'identité s'effondre sous la pression d'une performance constante. À l'inverse, l'absence de travail peut révéler une anxiété face à l'instabilité et la perte d'ancrage.",
         "La première cliente a la politesse de ne pas relever que vous êtes encore en pyjama. Elle commande comme d’habitude et attend près du réfrigérateur pendant que vous cherchez un crayon. Par la fenêtre de la cuisine vous voyez la queue descendre toute l’allée du jardin jusqu’au portail. C’est votre jour de repos, vous en avez la certitude. La personne qui vous remplace est en tête de la file et vous demande si vous avez eu le temps de regarder le planning de la semaine prochaine."
       ],
       "general": [
@@ -5498,6 +5676,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un téléphone peut réunir dans la même pièce deux relations qui comptent beaucoup pour vous. À qui aviez-vous envie de répondre et envers qui vous sentiez-vous obligé ?",
     "sections": {
       "introduction": [
+        "Rêver de téléphone évoque souvent une préoccupation constante liée à nos liens avec autrui. L'image d'un appareil sans signal peut signaler une peur du vide ou de l'isolement social. À l'inverse, un téléphone qui sonne sans cesse suggère une dépendance aux notifications et une difficulté à distinguer les appels urgents des simples courriels.",
+        "La tension dans ce rêve vient d'une connexion trop forte qui étouffe l'intimité nécessaire. Si le son est effrayant, cela reflète une pression extérieure qui prend le dessus sur vos propres besoins. En revanche, si l'appareil est silencieux, cela pourrait indiquer un désir de distance ou de solitude face au bruit social.",
         "Votre père arrive au milieu de son histoire quand l’écran posé sur la table entre vous s’allume. Il allait enfin vous expliquer comment il avait fait descendre ce piano de trois étages pendant l’hiver 1978. Sur le téléphone apparaît le nom d’une personne dont vous attendez des nouvelles depuis le début de la semaine. Votre père s’arrête et vous fait un petit signe de la main qui tient sa tasse de café pour vous inviter à décrocher. Quand vous relevez la tête, il parle déjà du temps qu’il fait."
       ],
       "general": [
@@ -5559,6 +5739,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "La perte d’un téléphone en rêve révèle parfois tout ce que vous rangez au même endroit au fil des jours. Quelle chose avez-vous cherché à retrouver en premier ?",
     "sections": {
       "introduction": [
+        "Rêver de perdre son téléphone peut révéler une anxiété face à la coupure soudaine avec le monde extérieur. Cette image illustre souvent une crainte de l'isolement total ou de la rupture du lien nécessaire pour se sentir connecté à son entourage immédiat.",
+        "La peur de laisser tomber cet objet précieux traduit la tension entre le besoin vital de se reposer et l'obsession du contact constant. Si la déconnexion vous fait peur, c'est que votre identité se construit entièrement autour de l'activité et de la validation sociale qu'elle procure.",
         "Vous empruntez le portable d’une inconnue et vous réalisez que vous ne connaissez aucun numéro par cœur. Vous voyez exactement le nom de votre meilleure amie sur votre écran, avec le petit citron ajouté après des vacances en Italie. Vous pourriez dessiner la tête de son chien sur la photo qui apparaît quand elle vous appelle. La femme qui vous prête son téléphone fait de gros efforts de patience. Son bus arrive et vous avez tout juste réussi à taper les deux premiers chiffres de votre code postal."
       ],
       "general": [
@@ -5620,6 +5802,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un téléphone cassé sépare les différentes composantes d’un échange. Il est possible de saisir le moindre mot et de manquer le regard qui en donne le sens.",
     "sections": {
       "introduction": [
+        "Rêver d'un téléphone cassé suggère une communication coupée ou un message important qui ne parvient pas à destination. Cela peut révéler un sentiment d'isolement lorsque vous sentez que votre voix ne trouve pas écho auprès de ceux qui comptent pour vous. Cette image traduit souvent la frustration face à des échanges gelés ou à l'impression de ne plus être entendu.",
+        "L'angoisse provient souvent de la peur de l'incompréhension que cette rupture engendre, comme si les mots restés dans l'air n'avaient aucune chance de traverser. Si la batterie est morte, la culpabilité peut dominer, pensant que c'est à vous de réparer les liens. Quand l'écran est simplement fissuré, la tristesse l'emporte, soulignant la fragilité d'un lien déjà fragile.",
         "Vous entendez votre sœur rire. Une fissure sur l’écran lui coupe le visage juste au-dessus de la bouche et vous ne savez plus si la plaisanterie l’amuse ou si elle retient ses larmes. Elle vous faisait visiter son nouvel appartement en ouvrant les placards, en se penchant par la fenêtre pour vous montrer la place. Il ne vous reste à présent qu’une moitié de cuisine et une bande de ciel bleu. Vous lui demandez comment elle se sent chez elle une fois la nuit tombée."
       ],
       "general": [
@@ -5681,6 +5865,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Quand un téléphone tombe en panne au moment crucial, le rêve donne parfois toute son ampleur à l’écart entre vos intentions et ce que l’autre personne a reçu.",
     "sections": {
       "introduction": [
+        "Rêver d'un téléphone défectueux signale souvent un sentiment d'ennui face aux communications qui ne parviennent pas à leur destination. Cette panne symbolise la distance qui s'installe entre ce que vous souhaitez dire et ce que l'autre perçoit vraiment.",
+        "La frustration face à cet échec technique reflète une tension entre votre désir de connexion et la réalité du silence qui suit. Si le silence est bruyant, cela montre que les mots bloqués créent une pression intérieure forte sur le lien relationnel.",
         "Chaque fois que vous écrivez « attends », le téléphone corrige votre message et envoie « pars ». Votre amie est à la porte d’embarquement avec deux billets et vous venez de retrouver le passeport que vous croyiez avoir oublié chez vous. Vous effacez le mot, changez de clavier et essayez d’envoyer une photo du passeport dans votre main. Le petit cercle à côté de l’image continue de tourner. Puis une réponse apparaît. Votre amie vous remercie de votre compréhension et vous promet des photos de l’île."
       ],
       "general": [
@@ -5742,6 +5928,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Un numéro inconnu vous laisse un instant pour découvrir de qui vous attendez des nouvelles. Quel prénom avez-vous prononcé avant de savoir qui appelait ?",
     "sections": {
       "introduction": [
+        "Rêver d'un appel inconnu suggère que quelque chose d'extérieur tente d'entrer dans votre sphère intérieure sans que vous ayez le contrôle. Ce contact vient souvent d'une part de vous-même que votre esprit ne reconnaît pas encore, comme un désir latent ou une voix intérieure ignorée.",
+        "Cette rencontre peut générer une méfiance immédiate face à l'inconnu, tandis que l'espoir naît si vous sentez que ce message porte une nouvelle perspective. Le conflit entre la curiosité et la prudence détermine si vous ouvrez les portes ou fermez-les.",
         "Vous décrochez en disant un prénom alors que l’écran est vide. Pendant une seconde on entend seulement le bruit de tasses qu’on empile et d’une chaise qu’on tire sur le carrelage. Vous connaissez ce café. Vous avez passé la moitié de vos années d’études à la table près du radiateur à essayer de faire durer une théière tout un après-midi. Une voix inconnue arrive au bout du fil et vous demande si vous avez perdu un carnet en cuir brun. Voilà vingt ans que vous n’en avez plus."
       ],
       "general": [
@@ -5803,6 +5991,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Des appels manqués peuvent vous donner l’impression d’arriver en retard dans une histoire que vous ne connaissez pas encore. Qu’avez-vous supposé avant d’entendre la moindre explication ?",
     "sections": {
       "introduction": [
+        "Ces appels manqués symbolisent souvent une culpabilité profonde et une solitude émotionnelle. Ils révèlent des liens négligés où le silence devient un poids lourd qui comprime les échanges essentiels. Cette image n'est pas anodine, mais porteur d'une lourdeur invisible qui pèse sur l'âme du rêveur, créant une distance entre les deux parties.",
+        "La frustration d'être absent crée une tension aiguë de regret. Pourtant, si l'attente devient anxiogène, la gratitude peut transformer cette situation en un signe de respect mutuel envers les contraintes de la vie. Ces émotions contradictoires modifient le sens du rêve, passant d'une perte à une réalité complexe où chaque silence possède sa propre importance.",
         "Il y a douze appels de la maison et un message qui dit « laisse tomber ». Vous venez de passer une heure au premier rang d’un petit théâtre, votre manteau soigneusement plié sur votre sac. À l’entracte, vous sortez dans le foyer et découvrez que le premier appel date du lever de rideau. Le dernier remonte à trois minutes. Vous rappelez aussitôt. Pendant que vous écoutez les sonneries se succéder, vous commencez à composer une défense d’une précision remarquable sur l’emploi de votre soirée."
       ],
       "general": [
@@ -5864,6 +6054,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Une sonnerie peut transformer une invitation privée en demande publique. Vouliez-vous entendre la voix au bout du fil ou simplement faire cesser le bruit ?",
     "sections": {
       "introduction": [
+        "Rêver d'un téléphone qui sonne signale souvent une urgence réelle ou une opportunité qui ne tient pas en place. Ce bruit insistant vous force à arrêter tout autre activité pour répondre immédiatement à l'appel. Votre esprit cherche constamment la source du son pour ne pas la manquer à nouveau.",
+        "La sensation de panique face au son aigu reflète l'anxiété de manquer une chance qui se termine. En revanche, si ce son vous fait éclater de rire, il indique une joie vive de découvrir une nouvelle perspective inattendue. Ces deux états opposés montrent comment une même situation peut se percevoir comme une menace ou un cadeau selon votre humeur du moment.",
         "Le restaurant entier se tait. Votre sac continue de sonner. Vous avez déposé un porte-monnaie, deux stylos, une paire d’écouteurs tout emmêlés et un petit sachet d’amandes sur la nappe blanche fraîchement repassée. Le serveur s’est arrêté au beau milieu d’un verre de vin qu’il était en train de remplir. Quand la mélodie arrive au refrain, une femme trois tables plus loin fouille dans son manteau et décroche son téléphone. Vous regardez les amandes en réalisant qu’il va falloir tout ranger très lentement."
       ],
       "general": [
@@ -5925,6 +6117,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Ramper peut vous ouvrir un passage ingénieux ou limiter péniblement vos mouvements. À quel moment avez-vous envisagé de vous remettre debout ?",
     "sections": {
       "introduction": [
+        "Rêver de ramper suggère souvent un sentiment d'impuissance face à un obstacle surmonté avec difficulté. Cela peut indiquer que vous vous sentez réduit à de simples gestes mécaniques pour avancer, comme si votre énergie était absorbée par la simple survie du mouvement.",
+        "Cette image de ramper peut révéler une tension entre votre désir de reprendre le contrôle et la réalité d'une situation où vous n'avez pas encore les ressources pour vous relever. La question de savoir si vous envisagez de vous redresser montre peut-être que vous sentez déjà l'arrivée d'une force intérieure capable de changer cette posture.",
         "Sous la longue table de la salle à manger, il y a une agitation surprenante. Un chien a posé une patte sur le bout d’une chaussure cirée. Deux enfants se passent un petit papier plié entre les pieds des chaises. Vous avez parcouru la moitié du trajet sur les mains et les genoux quand vous réalisez qu’un petit écart sur la gauche vous permettrait de vous tenir debout. Vous restez sur place. Le billet vient d’arriver jusqu’à vous avec un bout de crayon glissé dans le pli."
       ],
       "general": [
@@ -5986,6 +6180,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "En rampant sur le sol, vous découvrez parfois un détail que tout le monde avait négligé. La surface sous vos mains peut compter autant que ce que vous cherchez.",
     "sections": {
       "introduction": [
+        "Rêver de ramper sur le sol peut signaler une période de nouveau départ où vous devez accepter une humilité temporaire. Cette posture suggère que vous savez faire preuve de résilience, même si le chemin semble difficile et que le résultat ne soit pas immédiatement brillant.",
+        "Cependant, si cette image porte une charge de tristesse, cela peut refléter un sentiment de déception face à un effort qui n'a pas encore porté de fruit visible. À l'inverse, si elle s'accompagne d'espoir, elle montre une volonté intérieure de surmonter les obstacles en se baissant pour mieux progresser, transformant la difficulté en une étape nécessaire.",
         "Le fermoir d’une boucle d’oreille tombe par terre avec un petit bruit clair. Vous vous mettez à genoux et rampez vers le radiateur, la joue au ras des lattes pour que le métal accroche la lumière. Là, vous trouvez une bille rouge, un billet de train et une enveloppe au nom de l’ancien locataire. Vous habitez cet appartement depuis huit ans. Vous vous asseyez sur vos talons en essayant de vous souvenir de la dernière fois que vous avez vu une bille."
       ],
       "general": [
@@ -6047,6 +6243,8 @@ export const FR_READINGS_01 = {
     "shortMeaning": "Se déplacer comme un bébé en rêve peut faire revivre l’expérience d’apprendre sous les yeux des autres. Comment avez-vous accueilli les encouragements pour un trajet si court ?",
     "sections": {
       "introduction": [
+        "Rêver de ramper comme un bébé peut signaler une période où l'on a besoin de se reposer sur des forces plus anciennes. Cette image suggère souvent que l'on se replonge dans une dépendance temporaire pour surmonter un obstacle, tout en cherchant à nouveau à trouver ses repères émotionnels.",
+        "Ce mouvement vers le bas reflète une tension entre le besoin d'abandonner la charge et la volonté de reconstruire. Si l'on ressent de la tristesse, cela montre peut-être une souffrance face à une perte d'autonomie. En revanche, si l'on se sent soulagé, cela indique une reconnaissance nécessaire de ses limites avant de pouvoir avancer.",
         "Votre oncle vous tend une cuillère en bois depuis l’autre bout d’un tapis jaune. Tous les adultes de la pièce semblent retenir leur souffle. Vous savez dire cuillère en trois langues et vous êtes presque certain d’avoir conduit la voiture pour venir ici. Pourtant, avancer un genou après l’autre exige toute votre concentration. Quand vous atteignez la frange, on vous applaudit. Une bouffée de fierté vous envahit, suivie d’une envie pressante que tout le monde se retourne pour que vous puissiez recommencer tranquillement."
       ],
       "general": [

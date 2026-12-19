@@ -8,6 +8,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Schlange kann dich im Traum für einen feinen Widerspruch empfänglich machen. Was dir vertraut vorkam, verlangt plötzlich eine zweite, aufmerksamere Betrachtung.",
     "sections": {
       "introduction": [
+        "Eine Schlange im Traum steht oft für eine tiefe Verwandlung, die dich langsam verändert, auch wenn du es selbst noch nicht merkst. In deiner Mitte schlängelt sie sich durch dich hindurch und zeigt dir, dass du mehr in dich selbst schauen musst, als du denkst.",
+        "Die Schlange kann auch ein Zeichen für verborgene Ängse sein, die du nicht selbst angesprochen hast. Ihre schleichende Natur deutet auf einen inneren Zustand hin, in dem du auf eine bestimmte Weise Wachsamkeit brauchst.",
         "Im Flur des Restaurants hängen drei fast gleiche Mäntel. Du greifst in die Tasche des Mantels, den du für deinen hältst, um den Fahrradschlüssel herauszuholen, und spürst etwas Kühles, das unter deinen Fingern nachgibt. Aus dem Ärmel schiebt sich der kleine Kopf einer Schlange.",
         "Hinter dir lacht jemand. Auf einmal bist du ganz sicher, dass einer deiner Freunde dir einen Streich gespielt hat. Dann fällt dir der fremde Knopf am Kragen auf. Du stehst mit einem Mantel in der Hand da, der dir gar nicht gehört."
       ],
@@ -72,6 +74,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die schwarze Schlange lenkt deinen Blick an die Stelle, an der du nicht mehr sicher unterscheiden kannst, was du siehst und was du vermutest.",
     "sections": {
       "introduction": [
+        "Eine schwarze Schlange steht oft für eine unbeachtete Gefahr, die sich im Schmutz versteckt. Ihr dunkles Aussehen deutet auf eine verdrängte Angst hin, die du tief im Inneren bewahrst. Vielleicht schreckst du vor einer Veränderung zu, weil du nicht verstehst, wohin sie dich führt.",
+        "Der Unterschied zwischen Bedrohung und Transformation liegt in deiner Sichtweise auf das Unbekannte. Wenn du das Bild als drohend wahrnimmst, liegt der Konflikt darin, dass du dich nicht trgst, die Wahrheit zu sehen. Wenn du es als Wandel siehst, kämpfst du gegen die Angst, etwas Neues annehmen zu müssen, das du noch nicht nennst.",
         "Du hast dich schon halb ausgezogen, da löst sich ein schmales schwarzes Band vom Fußende des Bettes und gleitet über die Dielen. Es ist eine Schlange. Du ziehst beide Füße auf die Matratze und tastest nach dem Schalter der Leselampe.",
         "Unter dem Bett wird der Schatten noch dunkler, sobald du das Licht anmachst. Draußen fährt die letzte Straßenbahn vorbei. Für die paar Sekunden, in denen das Zimmer vom Schein ihrer Fenster erhellt wird, kannst du jede einzelne Schuppe auf dem Rücken sehen."
       ],
@@ -136,6 +140,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn dir eine weiße Schlange begegnet, kann sich die Freude an einer seltenen Entdeckung mit der Sorge mischen, dass dir niemand glauben wird.",
     "sections": {
       "introduction": [
+        "Eine weiße Schlange, die im Traum erscheint, lädt oft dazu ein, neue Einsichten zu finden, die von einer unerwarteten Quelle kommen. Diese Kreatut repräsentiert manchmal eine klare Wahrheit, die durch die Hemmschwelle des Alltags hindurchschlägt, und bringt damit eine Form von Heilung oder einen schützenden Rat zu dir. Solch ein Bild deutet darauf hin, dass du gerade eine Phase der Auflösung und inneren Reinigung durchlebst, die es erlaubt, über alte Muster hinwegsehen zu können.",
+        "Die genaue Bedeutung hängt davon ab, ob du diese Schlange als bedrohlich oder freundlich wahrnimmst. Wenn sie sich aggressiv verhält, könnte dies auf einen inneren Konflikt mit einer neuen Wahrheit hinweisen, die du noch nicht akzeptieren kannst. Im Gegensatz dazu signalisiert eine friedliche Begegnung oft, dass du bereit bist, diese Fremde Weisheit als Quelle der Klarheit anzunehmen. Dein eigenes Vertrauen bestimmt also, ob diese Begegnung als Quelle der Rettung oder als schreckliche Überraschung erscheint.",
         "Die Langlaufloipe macht vor dem letzten Anstieg eine enge Kurve. Dort, wo vor dir jemand mit dem Stock in den Schnee gestochen hat, hebt eine weiße Schlange ihren Kopf. Du bleibst so abrupt stehen, dass dir der Mann hinter dir fast auf die Ski fährt.",
         "Als du ihm die Stelle zeigen willst, sieht er nur die Spur im Schnee. Du ziehst die Handschuhe mit den Zähnen aus und holst das Telefon heraus. Durch die Kamera ist die Schlange wunderbar deutlich zu erkennen."
       ],
@@ -200,6 +206,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die grüne Schlange kann im Traum eine Veränderung zeigen, die du lange begleitet hast und die nun ganz eigene Ansprüche an dich stellt.",
     "sections": {
       "introduction": [
+        "Eine grüne Schlange im Traum zeigt oft einen starken inneren Wandel an, der sich wie ein neues Kapitel oder eine unerwartete Entwicklung anfühlt. Dieses Bild kann deuten auf eine phase des Wachstums hin, in der du dich neu orientieren und deine eigenen Kraftquellen entdecken musst.",
+        "Die Deutung hängt stark davon ab, ob die Schlange freundlich oder aggressiv wirkt, da dies deine aktuelle Haltung gegenüber dieser Veränderung widerspiegelt. Wenn sie freundlich erscheint, deutet das auf eine ermutigende Kraft hin, die dich durch eine schwierige Zeit führt. Im Gegensatz dazu signalisiert ein bissiger oder schlangenhafter Charakter oft Unsicherheit in der eigenen Handlungsfähigkeit.",
         "Beim Umzug soll deine Schwester die riesige Monstera bekommen. Ihr habt sie zu zweit über drei Stockwerke getragen und jetzt bleibt ihr mit dem breitesten Blatt an der Haustür hängen. Während du es vorsichtig einrollst, bewegt sich einer der grünen Stängel gegen deine Hand.",
         "Eine Schlange wickelt sich vom Spalier und legt den Kopf auf den Rand des Topfes. Deine Schwester stellt ihre Seite der Kiste ab und fragt, wie lange die beiden schon bei dir wohnen. Darauf weißt du wirklich keine Antwort."
       ],
@@ -264,6 +272,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Nach einem Schlangenbiss im Traum zeigt die erste Reaktion deiner Umgebung manchmal deutlicher als die Wunde, von wem du dir Beistand erhoffst.",
     "sections": {
       "introduction": [
+        "Ein Schlangenbiss in einem Traum steht oft für eine unerwartete, schmerzhafte Wahrheit, die plötzlich ankommt. Es kann sein, dass eine alte, unbewusste Spannung aufgesprungen ist und du dich darauf vorbereitet hast, das Bild zu sehen, ohne es vorher zu ahnen. Der Biss ist der Moment, in dem die Wahrheit zu greifbar wird und du sie nicht mehr ignorieren kannst.",
+        "Dieses Bild verbindet sich mit dem inneren Konflikt, dich gegen den Schmerz zu wehren oder ihn zu akzeptieren. Wenn du dich in dieser Situation ärgst, weil du verletzt wirst, könnte das auf eine grenzwertige Frage hindeuten, die du nicht magst zu beantworten. Doch wenn du dich dafür schämt, dass du dich verteidigst, könnte das auf eine Angst hinweisen, dass die Wahrheit dich verändern wird. Die Deutung verschieht sich je nachdem, ob du das Bild als Warnung empfindest oder als Angriff, weil deine Reaktion auf den Schmerz zeigt, wie sehr du dich auf das Ungewisse verstehst.",
         "Mitten beim Holzstapeln im Garten ruft dein Nachbar, du sollst sofort die Hand wegnehmen. Schon hängen zwei winzige Zähne an deinem Daumen. Die Schlange lässt los, als das Holzscheit auf die Erde fällt. Auf der anderen Seite des Zauns kommen die ersten Ratschläge.",
         "Einer hat bereits sein Telefon in der Hand, eine Frau bringt einen Küchenstuhl. Du setzt dich und wunderst dich, wie wenig der Biss wehtut. Dann kommt dein Bruder um die Ecke und dir laufen die Tränen übers Gesicht."
       ],
@@ -328,6 +338,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine tote Schlange kann den Augenblick festhalten, in dem eine lange Anspannung ihren Anlass verliert und dein Verhalten noch dem alten Rhythmus folgt.",
     "sections": {
       "introduction": [
+        "Eine tote Schlange deutet oft darauf hin, dass eine alte Angst oder eine bedrohliche Situation ihre Wirkung eingebüßt hat und sich nun in etwas Neues verwandelt hat. Sie steht dafür, dass ein innerer Widerstand, der lange Zeit unterdrückt wurde, endlich in Ruhe kommt und seinen Platz findet.",
+        "Dieses Bild kann sowohl Erleichterung als auch verängstigende Auflösung bedeuten, je nachdem, wie du auf die Veränderung reagierst. Wenn du die Schlange als Gefahr betrachtetest, wäre die Tote ein Zeichen, dass das Unmögliche möglich ist. Fühlst du dich dagegen bedroht, wenn du sie siehst, könnte das zeigen, dass du dich noch nicht darauf einstellen kannst, dass alte Kräfte nicht mehr existieren. Die Interpretation hängt davon ab, ob du die Wandlung als Befreiung empfindest oder ob du Angst vor dem Verlust deiner Kontrolle hast. Manchmal ist das Ende eines Konflikts nicht gut für das Gefühl, aber notwendig für das Wachstum.",
         "Seit Wochen machst du auf dem Weg zum See einen Umweg um den Brettersteg. Heute steht ein Mädchen mit einem roten Eimer davor und winkt dich heran. Zwischen den Latten liegt die Schlange, vor der du immer ausgewichen bist.",
         "Sie ist tot. Das Mädchen hüpft über sie hinweg und läuft zum Wasser. Du bleibst stehen und rechnest im Kopf aus, wie lange du auf dem anderen Weg brauchen würdest. Der Umweg hat inzwischen eine Bank, auf der du gern sitzt."
       ],
@@ -392,6 +404,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du im Traum vor lauter Schlangen den Boden kaum siehst, kann es schwerfallen, die eine Bewegung zu erkennen, auf die es wirklich ankommt.",
     "sections": {
       "introduction": [
+        "Viele Schlangen im Traum deuten oft auf eine hohe Reizüberflutung hin, die deine Sinne überfordern kann. Du könntest gerade mehrere Lebensbereiche gleichzeitig verändern, was für dich wie ein ständiger Kampf ums Überleben wirkt. Dieses Bild zeigt meist, dass du dich in einer Situation befindest, in der es unmöglich ist, zwischen den vielen drängenden Aufgaben unterscheiden zu können.",
+        "Manchmal stehen diese Tiere auch für ein tiefes Misstrauen in sozialen Kreisen, das aus Unverständnis oder Ängsten entsteht. Wenn du dich von den vielen Schlangen überwältigt fühlst, könnte es sein, dass du dich selbst für deine eigene Überforderung verantwortlich machst. Oft ist es aber einfacher, einfach zu akzeptieren, dass das Umfeld momentan nicht immer nachvollziehen kann, wie sehr du dich anstrengst.",
         "Bei der Nachmittagsvorstellung sitzen gerade mal zwölf Leute im kleinen Kino am Marktplatz. Der Vorfilm läuft noch, als jemand in der ersten Reihe beide Beine anzieht. Dann wandert ein Rascheln von Sitz zu Sitz.",
         "Unter jedem Polster kommt eine Schlange hervor, manche dünn wie Schnürsenkel, andere so dick wie dein Handgelenk. Auf der Leinwand zeigt ein Mann, wie man einen Drachen baut. Du hörst ihm zu deiner eigenen Überraschung ganz genau zu, während du die Füße auf die Lehne vor dir stellst."
       ],
@@ -456,6 +470,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine ungewöhnlich große Schlange kann den Maßstab verschieben, mit dem du eine Aufgabe, eine Begegnung oder die eigene Handlungsfreiheit bisher beurteilt hast.",
     "sections": {
       "introduction": [
+        "Eine große Schlange im Traum steht oft für eine Kraft, die in dir wach werden muss, die du bisher unterschätzt hast. Vielleicht schwebt eine große Verantwortung in der Luft, die es nicht länger zu ignorieren gilt. Diese Energie kann sich wie eine innere Führung anfühlen, die nicht mehr in der Nähe ist, sondern in deinem Sichtfeld.",
+        "Fühlst du dich überwältigt, könnte die Schlange deine eigene Macht repräsentieren, die du nicht mehr kontrollieren kannst. Fühlst du dich aber auch angespornt, könnte sie eher einen Anreiz sein, neue Wege zu gehen.",
         "Von der Fußgängerbrücke aus kannst du über die Gleise bis zur alten Güterhalle am Ende des Bahnhofs sehen. Heute liegt am Bahnsteig eine Schlange, deren Kopf unter der Bahnhofsuhr ruht. Ihr Schwanz verschwindet hinter der Halle.",
         "Der Lautsprecher kündigt die Einfahrt eines Regionalzugs an und du versuchst dir vorzustellen, wie viele Waggons neben das Tier passen würden. Erst als sich eine Frau mit Kinderwagen dicht an dem riesigen Rücken vorbeischiebt, merkst du, dass du seit einer ganzen Weile die Luft angehalten hast."
       ],
@@ -520,6 +536,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Schlangen im Wasser können die Frage aufwerfen, wie du dich in einer vertrauten Umgebung bewegst, wenn du die Wege der anderen plötzlich nicht mehr einschätzen kannst.",
     "sections": {
       "introduction": [
+        "Schlangen im Wasser deuten auf eine verborgene Gefahr, die sich in Ihren eigenen Gefühlen oder Ihrer Intuition einschleicht, oft verbunden mit einer tiefsitzenden Angst, dass ein Wandel gegen Ihren Willen eintreten wird. Das Bild der schlängelnden Schlangen im flüssigen Medium spiegelt direkt Ihren inneren Konflikt wider, zwischen dem Bewusstsein für eine drohende Bedrohung und dem Drang, sich dieser Gefahr anzupassen, obwohl Sie sich unsicher fühlen.",
+        "Diese Deutung verschieht sich je nach Begleitgefühl, das Sie im Traum spüren. Fühlen Sie sich dabei überwältigt und beängstigt, deutet dies auf eine passive Opferrolle hin, in der Sie der Umwelteinwirkung überlassen werden. Stehen Sie hingegen ruhig und beobachten, zeigt dies eine aktive Auseinandersetzung, bei der Ihre Intuition Sie trotz der Bedrohung führt und Sie den Wandel bewusst durchsetzen.",
         "Der Bootsverleih schließt in einer Viertelstunde. Du willst die letzte Bucht vor der kleinen Insel abkürzen und setzt das Paddel dicht neben einem Seerosenblatt ein. Darunter schießt eine schmale Schlange hervor, dann noch eine. Jetzt erkennst du überall kleine Wellen, die sich gegen die Windrichtung bewegen.",
         "Auf dem Steg steht dein Vater und winkt mit beiden Armen. Meint er, du sollst schneller fahren oder warten? Du legst das Paddel quer über die Knie und lässt das Boot ein Stück von allein treiben."
       ],
@@ -584,6 +602,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn deine Zähne im Traum auffällig werden, kann es um einen Moment gehen, in dem du zwischen einem spontanen Ausdruck und einem sorgfältig geübten Auftreten schwankst.",
     "sections": {
       "introduction": [
+        "Zahnen im Traum steht oft für das eigene Selbstvertrauen und wie sicher du in deiner eigenen Kraft bist. Die Zähne stehen auch für die Fähigkeit, Worte zu finden, wenn eine Situation kompliziert wird. Manchmal zeigen sie, wie stark du dein Selbstbild schützend umklammerst, selbst wenn du weißt, dass sie alternde oder schwächelnd werden könnten.",
+        "Je nachdem, ob du sie verlierst oder verlierst, spiegelt das Bild unterschiedliche Ängste wider. Wenn sie wegfallen, deutet dies oft auf Angst hin, dass dein Image oder deine sprachliche Präsenz bedroht sind, während ein Bruch meist die Befürchtung zeigt, dass du etwas kontrollieren musst, das eigentlich nicht in deiner Macht liegt. Die genaue Stimmung hängt davon ab, ob du sie als wertvoll oder als lästige Last empfindest.",
         "Für das Gruppenfoto hat jemand die ganze Belegschaft auf der breiten Treppe vor dem Rathaus aufgestellt. Die Fotografin erzählt einen so schlechten Witz, dass du laut lachen musst. Auf dem kleinen Bildschirm ihrer Kamera suchst du sofort nach deinem Gesicht.",
         "Deine beiden Schneidezähne sehen dort riesig aus. Du bittest um eine zweite Aufnahme und presst diesmal die Lippen aufeinander. Als die Abzüge auf dem Tisch liegen, greifen alle nach dem ersten Bild. Es ist das einzige, auf dem du richtig glücklich aussiehst."
       ],
@@ -648,6 +668,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ausfallende Zähne können dich im Traum ausgerechnet dann verstummen lassen, wenn du dir lange überlegt hast, wie du etwas Wichtiges zur Sprache bringen willst.",
     "sections": {
       "introduction": [
+        "Zähne im Traum stehen oft für das Ängstliche, dass man etwas Wichtiges verliert, das man als stabil und wichtig hält. Man fühlt sich vielleicht hilflos, wenn man Dinge, die man lange kontrolliert hat, plötzlich nicht mehr in Griff hat. Diese Sorge lässt sich oft mit einem inneren Konflikt verbinden, der darauf hindeutet, dass man Angst davor hat, eine wichtige Rolle einzunehmen, die dann doch nicht länger erfüllt werden kann.",
+        "Die Deutung verändert sich je nachdem, wie du dich in der Szene fühlst: Ist es eine schmerzlose Ablösung, könnte es um einen notwendigen Übergang gehen. Ist es jedoch ein chaotischer Sturz oder eine schmerzliche Erfahrung, deutet das eher auf tiefe Unsicherheit oder die Angst hin, dass andere deine Unsicherheiten sehen und dich verurteilen.",
         "Du bist bei der Elternversammlung mit dem Protokoll der letzten gemeinsamen Sitzung an der Reihe. Kaum hast du den ersten langen Namen vorgelesen, liegt etwas Hartes auf deiner Zunge. Du hustest in die Hand und siehst drei Zähne zwischen deinen Fingern.",
         "Die Frau neben dir schiebt dir ihr leeres Wasserglas hin. Du lässt die Zähne hineinfallen und hörst das helle Klirren bis in die letzte Reihe. Niemand fragt, was passiert ist. Der Schulleiter schaut auf seine Uhr und bittet dich, den Namen noch einmal zu wiederholen."
       ],
@@ -712,6 +734,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein abgebrochener Zahn kann eine kleine Beschädigung darstellen, die von außen kaum auffällt und die du selbst bei jeder Bewegung aufs Neue bemerkst.",
     "sections": {
       "introduction": [
+        "Gebrochene Zähne deuten oft darauf hin, dass du dich tief verletzt fühlst, weil deine eigenen Grenzen überschritten wurden. Das Bild verkörpert dann das plötzliche Erloschen deines Selbstvertrauens, das von Druck oder einem heftigen Streit nicht mehr geschützt war.",
+        "Die Deutung ändert sich, je nachdem, ob du dich eher schuldig oder empfindungslos fühlst. Befürchtest du nach dem Streit eine schmerzvolle Reue, sagt der Traum, dass du dich für den Schaden sorgen müsstest, den du angerichtet hast. Fühlst du dich hingegen wie ein Opfer, das aufgeben muss, um die eigene Psyche zu schützen, zeigt das aber an, dass du dich gerade nicht mehr für alles öffnen kannst.",
         "Das Sonntagsbrötchen ist noch warm und die Butter läuft dir über den Daumen. Beim ersten Bissen knackt es so laut, dass du an einen Kirschkern in der Marmelade denkst. Dann spürst du mit der Zunge die scharfe Ecke am Schneidezahn.",
         "Ein Stück fehlt. Du gehst mit dem kleinen silbernen Toaster ans Fenster und suchst dein Spiegelbild auf der blanken Seite. Am Tisch erzählt dein Besuch gerade die Pointe einer langen Geschichte. Alle lachen und du hältst den Toaster vor den Mund."
       ],
@@ -776,6 +800,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein lockerer Zahn kann dich im Traum mit einem Zustand beschäftigen, der noch eine Weile gutgehen könnte und dem du trotzdem nicht mehr ganz vertraust.",
     "sections": {
       "introduction": [
+        "Wenn Ihr Traum wacklige Zähne zeigt, deutet dies oft auf eine innere Unsicherheit hin, die durch eine ungewichtige Entscheidung ausgelöst wird. Das Bild eines Zahns, der aus dem Mund rutscht, steht metaphorisch für etwas Fundamentales, das verloren geht oder destabilisiert wird. Diese Zerbrechlichkeit spiegelt wider, dass eine Situation, die man lange nicht mehr verschieben konnte, nun zwingend in Bewegung gesetzt werden muss.",
+        "Wenn das Herausrutschen mit Panik verbunden ist, signalisiert es, dass Sie sich in einer Phase der Angst vor dem Verlassen eines sicheren Zustands befinden und nicht bereit sind, die Kontrolle abzugeben. Im Gegensatz dazu kann ein schmerzloses oder sogar befreiendes Herausrutschen zeigen, dass Sie eine lang ersehnte Veränderung anstreben, die zwar unsicher wirkt, aber notwendig ist. Die Emotion im Traum bestimmt also, ob der Traum als Warnung vor der Angst des Verlierens oder als Zeichen der Befreiung aus einer starren Situation interpretiert wird.",
         "Im Aufzug zum siebten Stock übst du leise die Zusage, die du gleich deinem neuen Vermieter geben willst. Bei dem Wort „sicher“ spürst du, wie sich ein Zahn nach vorn schiebt. Du drückst mit der Zungenspitze dagegen und er gibt ein kleines Stück nach.",
         "Vor der Wohnungstür steht schon ein ausgesprochen gut gelauntes junges Paar mit einem gelben Maßband. Du hörst den Vermieter fragen, ob es bei eurem Termin bleibt. Statt zu antworten, nickst du so heftig, dass der Schlüssel an deinem Hals klappert."
       ],
@@ -840,6 +866,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein gezogener Zahn kann eine bewusst gewählte Trennung in den Mittelpunkt rücken, bei der du die Folgen schon vor dem entscheidenden Schritt abzuschätzen versuchst.",
     "sections": {
       "introduction": [
+        "Zähne zu ziehen, ist ein sehr schmerzhafter Vorgang, der oft bedeutet, dass man eine schwierige Entscheidung trifft, um ein altes Problem zu lösen. Es geht darum, einen Wandel erzwingen zu müssen, selbst wenn dieser Schritt das eigene Selbstgefühl ernsthaft belastet. Die Angst vor dem Schmerz ist hier oft stärker als der Wunsch nach der Heilung, die durch das Entfernen des Zahnes entsteht.",
+        "Dieses Bild zeigt meist einen inneren Konflikt zwischen der Notwendigkeit der Veränderung und der Verletzlichkeit, die dabei entsteht. Man fühlt sich geschwächt, als würde man Teile seiner Identität verlieren, während gleichzeitig die Hoffnung auf eine neue, rechte Lebensphase aufkommt. Der Schmerz ist dabei nicht das Ziel, sondern nur der Preis für ein notwendiges Entsetzen, das oft übersehen wird.",
         "Auf dem Tablett neben deinem Stuhl liegt ein winziger runder Spiegel. Die Zahnärztin zeigt dir darin einen Backenzahn, den sie gleich ziehen möchte. Ihr habt verabredet, dass sie erst anfängt, wenn du die linke Hand hebst. Durch das offene Fenster kommt Musik vom Wochenmarkt.",
         "Du kennst das Lied und beschließt, noch bis zum Refrain zu warten. Als der Sänger von vorn beginnt, hältst du die Hand längst in die Höhe. Die Ärztin wartet immer noch auf ein zweites Zeichen von dir."
       ],
@@ -904,6 +932,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Faule Zähne im Traum können dir zeigen, wie viel Überwindung es kostet, eine vernachlässigte Angelegenheit zum ersten Mal einem anderen Menschen zu zeigen.",
     "sections": {
       "introduction": [
+        "Faule Zähne im Traum deuten oft auf eine vernachlässigte Sorge hin, die sich im Hintergrund ausbreitet. Dieses Bild spiegelt wider, dass du etwas wichtiges aus dem täglichen Fokus geraten lässt, obwohl es dich innerlich nagt. Vielleicht hast du es bewusst oder unbewusst zugunsten anderer Aufgaben beiseitegelegt, bis es nun unangenehm anmutet.",
+        "Weinen würde auf eine verletzende Rede oder eine tiefe Scham hindeuten, die dich zermürbt. Lachen würde stattdessen suggerieren, dass du dich über die Situation amüstierst, vielleicht sogar über deine eigene Ohnmacht. Beide Gefühle zeigen, wie du die Situation jetzt innerlich bewältigst, ohne dass du weißt, was das bedeutet.",
         "Die Kamera im Behandlungszimmer überträgt das Innere deines Mundes auf einen Bildschirm an der Decke. Dort erscheint zwischen zwei Backenzähnen ein dunkles Loch, groß wie die Öffnung eines Tunnels. Der Zahnarzt stellt die Schärfe nach.",
         "Du versuchst ihm zu erklären, dass du im vergangenen Jahr wirklich wenig Zeit hattest. Er hört dir geduldig zu und schaltet das Bild dann kleiner. In der Ecke des Bildschirms siehst du jetzt die Aufnahme von früher. Schon damals war ein kleiner brauner Punkt an derselben Stelle."
       ],
@@ -968,6 +998,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Verlust von Zähnen kann dich im Traum an eine frühere Version deiner selbst erinnern, mit der du bei einer Begegnung noch verglichen werden möchtest.",
     "sections": {
       "introduction": [
+        "Zähne im Traum stehen oft für das Gefühl, verwundbar zu sein oder langsam zu alternd zu sein. Die Angst, dass man nicht mehr wie vorher erkannt wird, kann stark sein, wenn man seinen Platz in der Gesellschaft verliert.",
+        "Verschiedene Gefühle verändern die Bedeutung ganz anders. Wenn du dich ängstlich fühlst, könnte das den Wunsch widerspiegeln, deine eigene Identität zu halten. Doch wenn du eher traurig bist, deutet es auf das Alterungsprozess hin, der unvermeidbar ist.",
         "Beim Klassentreffen hängt über dem Buffet ein großes gerahmtes Foto von eurem ersten Ausflug. Du stehst ganz links und grinst mit einer Zahnlücke in die Sonne. Jemand reicht dir ein Glas und nennt dich bei deinem alten Spitznamen.",
         "Als du antworten willst, merkst du, dass dir genau an derselben Stelle ein Zahn fehlt. In deiner Manteltasche findest du ihn zusammen mit zwei weiteren Zähnen, die du offenbar schon auf dem Weg hierher verloren hast. Das Foto an der Wand sieht dir jetzt wieder verblüffend ähnlich."
       ],
@@ -1032,6 +1064,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wasser im Traum kann dich an ein einfaches Bedürfnis erinnern, das du erst bemerkst, als du dich schon eine ganze Weile um andere gekümmert hast.",
     "sections": {
       "introduction": [
+        "Wasser im Traum steht oft für das fließende Gefühlsleben und unser inneres Wissen. Es zeigt, dass du dich auf intuitive Hinweise verlassen musst, statt alles logisch zu planen. Diese unberechenbare Natur spiegelt wider, dass du gerade unsicher bist, wo die Grenzen deines eigenen Lebens enden.",
+        "Je nachdem, ob das Wasser ruhig oder wild ist, ändert sich die Bedeutung grundlegend. In ruhigem Wasser siehst du eher eine Einladung, deine eigene Stimme zu hören, während stürmische Wellen deuten, dass du dich vor emotionaler Überflutung fürchtest. Beide Zustände sind möglich, aber sie verlangen von dir unterschiedlich mit deiner Unsicherheit umzugehen.",
         "Im Treppenhaus deiner ersten Wohnung gibt es neuerdings einen Wasserhahn aus Messing. Wenn du ihn aufdrehst, läuft ein kühler Strahl direkt und gleichmäßig in deine hohle Hand. Nach und nach kommen Nachbarn mit leeren Flaschen aus ihren Wohnungen.",
         "Du füllst eine nach der anderen und kennst bei jeder Familie noch genau die Namen der Kinder. Erst als die letzte Tür wieder ins Schloss fällt, merkst du, dass du selbst großen Durst hast. Am Hahn hängt jetzt ein winziger Tropfen, der einfach nicht fallen will."
       ],
@@ -1096,6 +1130,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Überschwemmung im Traum kann deine gewohnte Ordnung der Dinge verändern und plötzlich zeigen, was du unter Zeitdruck am wenigsten verlieren möchtest.",
     "sections": {
       "introduction": [
+        "Hochwasser im Traum zeigt oft an, dass die Anforderungen der Gegenwart deine aktuelle Energie zu übersteigen beginnen. Die Wellen, die alles wegschwemmen, können symbolisieren, wie sehr sich äußere Umstände ändern und deine gewohnte Stabilität bedrohen. Es handelt sich dabei um eine emotionale Überflutung, die du vielleicht nur schwer kontrollieren kannst.",
+        "Solche Träume deuten oft darauf hin, dass du dich überfordert fühlst, weil neue Verantwortungsbereiche oder unerwartete Veränderungen eintreten. Vielleicht hast du das Gefühl, dass die Ströme aus deinen eigenen Wünschen, den Erwartungen anderer oder dem Druck der Situation zu stark werden. Die Deutung hängt davon ab, ob du im Traum panisch fliehst oder ruhig beobachtest, ob du die Kraft verlierst, an Land zu bleiben, oder ob du es schaffst, auf einer erhöhten Stelle sicher zu bleiben.",
         "Ein Nachbar hämmert mit dem Griff eines Schraubenziehers an deine Wohnungstür. Im Keller steht das Wasser bereits bis zur zweiten Stufe und die ersten Kartons treiben aus den Abteilen. Du leuchtest von oben mit dem Handy hinunter.",
         "Auf einem umgedrehten Wäschekorb schwimmt die alte Blechdose mit den Knöpfen deiner Großmutter. Direkt daneben liegt dein neuer Akkuschrauber. Während der Nachbar die anderen Bewohner ruft, überlegst du fieberhaft, ob der kleine blaue Mantelknopf mit dem abgesplitterten Rand noch in der Dose ist."
       ],
@@ -1160,6 +1196,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Traum vom offenen Meer kann dich die Entfernung zwischen einem vertrauten Ausgangspunkt und einem Ziel spüren lassen, das noch hinter dem Horizont liegt.",
     "sections": {
       "introduction": [
+        "Wenn du im Traum auf ein weites Meer schaust, könnte das deine innere Freiheit oder auch die Angst davor darstellen, in etwas völlig Unbekanntes einzutauchen. Das Wasser fühlt sich oft groß an, weil es über deine eigenen Grenzen und deine volle Kontrolle hinausreicht. Es zeigt an, dass du gerade mit Kräften konfrontiert bist, die stärker sind als dein bewusster Wille.",
+        "Ein wichtiger Unterschied entsteht, wenn das Wasser ruhig oder wild wirkt. Ein ruhiges, blauliches Meer deutet eher auf eine tiefe, aber friedliche Verbindung hin, während wildes, welliges Wasser oft Unsicherheit signalisiert. Beide Gefühle verändern die Deutung grundlegend, weil sie zeigen, ob das größere Ganze dich anzieht oder überwältigt.",
         "Du hast deinen Platz auf dem Sonnendeck mit einer dünnen Jacke reserviert und gehst für einen Kaffee unter Deck. Als du mit dem heißen Becher zurückkommst, ist das Land verschwunden. Das Meer reicht auf allen Seiten bis an den Himmel.",
         "Ein paar Kinder werfen sich einen zerknüllten Bon für die Cafeteria zu. Du drehst dich langsam um die eigene Achse und suchst den weißen Leuchtturm, den du vor fünf Minuten noch so deutlich sehen konntest. Du hast den letzten Blick auf ihn verpasst."
       ],
@@ -1224,6 +1262,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Fluss kann im Traum ein nahes Ziel auf Abstand halten und dich überlegen lassen, welche Strecke du für eine Begegnung tatsächlich zurücklegen möchtest.",
     "sections": {
       "introduction": [
+        "Flüsse im Traum deuten oft auf einen großen inneren Fluss hin, durch den du gerade hindurchfließst. Die Menge des Wassers zeigt an, wie sehr du dich auf diese Veränderung konzentrierst, selbst wenn dir noch nicht klar ist, wohin es dich führt. Solche Träume entstehen meist, wenn du dich in einer Phase voller Veränderung befindest, die sowohl befreiend als auch erschöpfend wirken kann.",
+        "Wenn die Strömung sannt fließt, deutet dies darauf hin, dass du den inneren Wandel akzeptierst und Vertrauen in den Prozess hast. Steht das Wasser jedoch chaotisch, widerspricht dies oft einem Kampf um Kontrolle, wo du dich verlorener fühlst, als du eigentlich bist.",
         "Dein Freund steht am gegenüberliegenden Ufer und hält zwei noch warme Pizzen hoch. Er ist nur ein paar Meter entfernt, aber zwischen euch zieht ein breiter Fluss braune Blätter mit sich. Ihr habt beide die gleiche Adresse ins Handy eingegeben.",
         "Auf deiner Seite endet der Weg an einem alten Fährschild, auf seiner beginnt eine Baustelle. Ihr lauft eine Weile nebeneinander am Wasser entlang und ruft euch die Namen der Straßen zu. Als endlich eine Brücke auftaucht, seid ihr längst aus der Stadt heraus."
       ],
@@ -1288,6 +1328,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du im Traum ertrinkst, kann die verzweifelte Suche nach einem Atemzug eine Erfahrung verdichten, in der du kaum noch Zeit zum Reagieren hattest.",
     "sections": {
       "introduction": [
+        "Ertrinken im Traum zeigt oft, dass du dich in einer emotionalen Überflutung verlierst, die dich fast ganz erstickt. Es ist das Gefühl, wie du stehengeblieben stehst, während sich der Druck aus der Tiefe gegen dich drängt und jede Bewegung kaum möglich wird. Dieser Zustand spiegelt wider, dass deine inneren Ressourcen gerade an ihrer Grenze sind und du dich selbst kaum noch beherrschen kannst.",
+        "Wer wettet, dass du verzweifelt schreibst und schreiest, signalisiert, dass du dich bereits anstrengst, um aus dieser Situation herauszukommen, auch wenn es schwer fällt. Wer hingegen still sitzt und nichts tut, deutet darauf hin, dass du dich vollständig in deine eigene Hilfe verlassen und keine Chance zum Aussteigen hast.",
         "Du kannst im Schwimmbad schon die blauen Fliesen an der Stirnseite der Bahn erkennen. Zwei Züge noch, dann wirst du mit der Hand am Rand anschlagen. Stattdessen sinkt der Boden unter dir weg und du kommst trotz aller Anstrengung nicht mehr nach oben.",
         "Über dir verschwimmen die gelben Lampen zu einem einzigen hellen Streifen. Du willst der Frau auf der Nachbarbahn zurufen, dass du ertrinkst. Dann streift etwas deinen Arm und du wachst mit der ausgestreckten Hand am Bettgestell auf."
       ],
@@ -1352,6 +1394,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Schmutziges Wasser kann dich im Traum vor die Frage stellen, wie du eine vertraute Quelle neu beurteilst, wenn sich an ihr plötzlich etwas verändert.",
     "sections": {
       "introduction": [
+        "Schmutziges Wasser deutet oft auf eine Verwirrung hin, wenn du dich in einer Situation befindest, die du nicht sofort richtig deuten kannst. Es kann auch ein Zeichen für emotionale Reste sein, die nach einer schwierigen Phase noch im Unterbewusstsein liegen, obwohl du sie längst als abgeschlossen betrachtest. Dieses trübe Medium lässt unschöne Bilder überlagern und verhindert, dass du deine eigenen Gedanken ganz klar erkennen kannst.",
+        "Befürchtest du, dass sich etwas Ungewisses in der Zukunft ausbreitet, wirkt das Wasser bedrohlich und fordert Vorsicht. Fühlst du dich jedoch überwältigt von alten Gefühlen, die du nicht mehr kontrollieren kannst, wird es zu einem Symbol für emotionale Überflutung. Beide Zustände zeigen nur, dass sich etwas im Innern bewegt, was du gerade noch nicht verstanden hast.",
         "Auf dem Küchentisch liegen schon die Zitronenscheiben für die große Karaffe. Du hast den Kindern versprochen, zum Mittagessen Limonade zu machen. Seit heute Morgen ist der Handwerker aus dem Haus und der Hahn läuft endlich wieder.",
         "Doch statt des erwarteten klaren Strahls kommt eine braune Brühe heraus, in der kleine schwarze Flocken schwimmen. Du stellst ein zweites Glas daneben und wartest. Die Kinder halten beide Gläser gegen die gelbe Wand und behaupten, das erste sei inzwischen schon viel heller als das zweite."
       ],
@@ -1416,6 +1460,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Klares Wasser lässt dich im Traum bis auf den Grund sehen. Wie leicht du das Gesehene erreichen kannst, ist eine eigene und manchmal überraschende Frage.",
     "sections": {
       "introduction": [
+        "Klares Wasser in Träumen steht oft für eine unerwartete inneren Frieden, der nach langem Wirbel plötzlich einkehrt. Dieses Bild deutet darauf hin, dass du gerade eine Phase beginnst, in der deine Gedanken sich selbst wieder klar machen und Verwirrung weichen lassen. Es ist ein Zeichen dafür, dass du langsam wieder vertraust auf deine eigene Intuition und fühlst dich sicherer in der Ausrichtung deines Lebensweges.",
+        "Manchmal sagt solch klares Wasser aber auch, dass du dich selbst mit der Ehrlichkeit konfrontierst, die du lange unterdrückt hast. Dieser Konflikt entsteht oft, weil du dich vor der Unschuldlichkeit anderer fühlst, die dich hinter dem Rücken kritisieren oder dich für deinen Aufwand nicht verstehen. Die Deutung hängt davon ab, ob du dich als Sieger oder als Verletzten empfindest: Siegt dein innerer Frieden, bist du bereit, deine Verletzlichkeit zu zeigen; siegst die Scham, flüchtest du dich wieder in die Dunkelheit und vermeidest echte Verbindung.",
         "Am Badesteg ist dir beim Ausziehen ein Ring vom Finger gerutscht. Du siehst ihn zwischen zwei kleinen, fast kreisrunden hellen Steinen auf dem hellen Sand liegen und wunderst dich, dass dort unten auch so viele Münzen glänzen.",
         "Das Wasser ist so klar, dass du die Kerbe in der Ringschiene erkennst. Du kniest dich auf die warmen Bretter und streckst den Arm aus. Als der Ärmel deines Hemdes schon bis zur Schulter nass ist, fehlen dir noch immer ein paar Zentimeter bis zum ersten Stein."
       ],
@@ -1480,6 +1526,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Regen kann einen sorgfältig vorbereiteten Tag durcheinanderbringen und zugleich genau das sein, worauf ein anderer Teil von dir schon lange gewartet hat.",
     "sections": {
       "introduction": [
+        "Regen im Traum steht oft für das Bedürfnis, alte Muster aufzulösen und neue Perspektiven zu gewinnen. Wasser, das langsam fließt, deutet darauf hin, dass du dich langsam erholen musst, ohne Druck auszuüben. Die Nässe kann auch bedeuten, dass du Dinge loslassen musst, die dich belasten, während sie natürlich abfließen.",
+        "Je nach deinem aktuellen Gefühl verändert sich die Deutung merklich. Wenn du den Regen als fröhlich empfindest, zeigt er eine tiefgreifende Erneuerung an. Steht dir hingegen eine trübe Stimmung gegenüber, kann das Wasser symbolisieren, dass du traurig bist, ohne dass es sofort besser wird. Beide Gefühle sind hier möglich, da Regen sowohl schöpferische Kraft als auch melancholische Stille tragen kann.",
         "Die Papierschlangen hängen schon zwischen den Apfelbäumen und dein Onkel schneidet die erste Scheibe vom Brot ab. Auf der weißen Tischdecke erscheint ein dunkler Punkt, dann ein zweiter. Noch bevor jemand nach einem Schirm ruft, riechst du die Erde im Gemüsebeet.",
         "Seit Wochen hast du jeden Abend zwei schwere Kannen dorthin getragen. Jetzt läuft dir das Wasser vom Kinn und du fängst an zu lachen. Deine Cousine steht mit dem Geburtstagskuchen in der Terrassentür und versteht überhaupt nicht, was daran so lustig sein soll."
       ],
@@ -1544,6 +1592,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Am Wasserfall kann dich ein und dieselbe Kraft im Traum tief beeindrucken und zugleich daran hindern, eine leise persönliche Botschaft zu verstehen.",
     "sections": {
       "introduction": [
+        "Ein Wasserfall im Traum steht oft für ein Gefühl, das mit großer Kraft und Schönheit zusammenkommt, das aber nicht kontrolliert werden kann. Es ist der Fall einer Emotion, der man nicht „hinaufsteigt\", um ihn zu stoppen, sondern der nur fließend bleibt. Diese Energie prallt gegen Dinge, die man nicht mehr festhalten oder zurückhalten kann.",
+        "Manchmal zeigt sich darin der innere Konflikt zwischen dem Wunsch, eine Situation zu beherrschen, und der realen Erkenntnis, dass gewisse Kräfte einfach nur weiterfließen. Wenn du dich erschreckt fühlst, weil die Kraft zu groß wird, könnte dies den Drang widerspiegeln, Kontrolle zu behalten, wo sie nicht mehr möglich ist. Je nachdem, ob du die Quelle als bedrohlich empfindest oder als inspirierend, wechself die Deutung von Angst vor dem Verlust der Kontrolle hin zur Befreiung von alten Pflichten.",
         "Ihr seid früh aufgebrochen, um vor den Reisebussen am Wasserfall zu sein. Jetzt habt ihr die Aussichtsplattform ganz für euch und trotzdem versteht ihr kein Wort voneinander. Dein Bruder beugt sich zu dir und formt mit den Lippen einen langen Satz.",
         "Du nickst, obwohl du nur deinen Namen gehört hast. Auf dem Rückweg lässt das Rauschen mit jeder Kurve nach. Du willst endlich fragen, was er dir gesagt hat. Er sieht dich verwundert an und meint, du hättest doch schon zugestimmt."
       ],
@@ -1608,6 +1658,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Tod im Traum kann dich mit der Endlichkeit einer vertrauten Zeit in Berührung bringen, lange bevor du benennen kannst, was dir fehlen würde.",
     "sections": {
       "introduction": [
+        "Ein Traum vom Tod signalisiert oft, dass ein alter Teil von dir enden muss, damit etwas Neues entstehen kann. Es geht nicht um körperliches Vergehen, sondern um eine tiefe innere Verwandlung, bei der du alten Gewohnheiten und alten Identitäten Abschied gibst. Diese Art von Tod ist notwendig, um Platz für neue Energien zu schaffen, die sonst unsichtbar blieben.",
+        "Fühlt sich die Figur ruhig und leicht, deutet das auf ein positives Loslassen hin, das dich entlastet. Steht sie jedoch als leidend oder unglücklich da, könnte das auf Widerstand gegen den Wandel hinweisen, der dich erschöpft. Beide Gefühle sind möglich und zeigen unterschiedliche Seiten des Wandlungsprozesses.",
         "Im Treppenhaus hängt ein Blatt Papier mit einem schwarzen Rand. Du weißt sofort, dass jemand gestorben ist, aber die Stelle mit dem Namen bleibt leer. Im Erdgeschoss hat eine Nachbarin einen Stuhl vor die Tür gestellt und bietet dir an, dich zu setzen.",
         "Ihr hört eine Weile der Waschmaschine im Keller zu. Dann fragst du, wer jetzt am Donnerstag die Mülltonnen an die Straße stellen wird. Über diese Frage erschrickst du so sehr, dass du mit einem schlechten Gewissen aufwachst."
       ],
@@ -1672,6 +1724,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Das Sterben eines anderen Menschen im Traum kann den Wunsch wecken, eine Begegnung nachzuholen, für die du bisher noch mit viel Zeit gerechnet hast.",
     "sections": {
       "introduction": [
+        "Ein Traumerleben mit einem Sterbenden zeigt oft eine tiefe Angst vor der endgültigen Trennung an. Dies kann bedeuten, dass eine Beziehung sich grundlegend wandelt oder dass ihr euch emotional weitgehend voneinander entfernt habt. Solche Bilder drücken häufig die Angst aus, dass jemand, den ihr liebhaber, in seiner Persönlichkeit oder seinen Werten einen unvermeidlichen Wandel durchmacht.",
+        "Die Deutung hängt stark davon ab, ob ihr diesen Prozess als tragisch wahrnehmt oder als aktives Erkennen einer Veränderung begreift. Fühlt ihr euch überwältigt von dem Verlust, deutet das Bild eher auf eine tiefe Trauer hin, die den Verlust eines alten Bildes eurer Verbindung beschreibt. Empfindet ihr aber eher eine gewisse Akzeptanz, deutet es stattdessen auf die mühevolle, aber notwendige Arbeit hin, einen Menschen neu zu kennen.",
         "An der Information nennt man dir Zimmer zwölf im dritten Stock. Im Aufzug drückst du die richtige Taste und landest trotzdem in einem Parkhaus. Jemand am anderen Ende der Leitung sagt, du sollst dich beeilen, dein Freund liege im Sterben.",
         "Du rennst zwischen den Autos durch, findest ein grünes Treppenhaus und stehst endlich vor seinem Bett. Gerade als du die Jacke ausziehen willst, hört er auf zu atmen. In der Tasche steckt noch das Schachspiel, das du für euren langen Nachmittag mitgebracht hast."
       ],
@@ -1736,6 +1790,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Im Traum von einem verstorbenen Menschen kann ein ganz gewöhnlicher Satz für kurze Zeit eine Beziehung wieder so lebendig machen, wie du sie im Alltag kanntest.",
     "sections": {
       "introduction": [
+        "Ein Traum von einem toten Menschen bedeutet oft, dass du eine alte Erinnerung oder ein unvollendetes Gefühl aus dem Inneren herausarbeiten musst. Vielleicht suchst du nach Trost oder versuchst, Eigenschaften eines Verstorbenen in dich hineinprojizieren. Die Art, wie du diesen Menschen betrachtest, zeigt, ob du dich von ihm noch angezogen fühlst oder ihn längst loslassen möchtest.",
+        "Wenn der Verstorbene freundlich wirkt, könnte das auf eine tiefe Sehnsucht hinweisen, die du gerade brauchst. Ist er jedoch unruhig oder fremd, spiegelt das vielleicht einen inneren Konflikt wider, der noch nicht gelöst ist. Deine emotionale Reaktion entscheidet, ob dieser Trug dich tröstet oder verunsichert.",
         "„Du schneidest die Zwiebeln immer noch zu dick.“ Du kennst die Stimme sofort. Deine frühere Mitbewohnerin sitzt auf der Arbeitsplatte und schaukelt mit den Füßen, obwohl sie vor acht Jahren gestorben ist. Sie trägt das alte Konzertshirt, das ihr beide so oft gesucht habt.",
         "Du reichst ihr das Messer und sagst, dann solle sie es eben selbst machen. Erst als sie lachend nach dem Brett greift, fällt dir ein, wie lange du dieses Lachen schon nicht mehr gehört hast. Du lässt die Zwiebel los."
       ],
@@ -1800,6 +1856,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Bei einer Beerdigung im Traum kann die Suche nach dem richtigen Platz zeigen, wie schwer du die Bedeutung einer Beziehung vor anderen Menschen ausdrücken kannst.",
     "sections": {
       "introduction": [
+        "Ein Traumbild einer Beerdigung deutet oft darauf hin, dass du dich bewusst mit einem abgeschlossenen Kapitel auseinandersetzt. Es geht darum, etwas als beendet zu akzeptieren, damit du nicht mehr in alten Mustern festgefahren wirst. Diese Situation rückt oft in den Vordergrund, wenn du unbewusst nach einem neuen Beginn suchst, ohne vorher die alten Gefühle komplett zu trennen.",
+        "Sind alle Anwesenden ruhig und traurig, signalisiert das, dass du den Verlust als notwendigen Schritt begreifst, um zu wachsen. Doch wenn die Szene chaotisch wirkt oder du selbst weinend in der Mitte stehst, könnte das symbolisieren, dass du das Loslassen noch nicht vollständig meisterst. In diesem Fall kämpfst du vielleicht mit der Angst, dass du ohne die alten Erinnerungen nicht mehr sicher in deiner eigenen Haut sein kannst.",
         "Vor den ersten beiden Bankreihen in der Kapelle liegt jeweils eine einzelne weiße Rose. Diese Plätze sind für die Familie reserviert. Du hast die Frau, die heute beerdigt wird, fast jeden Morgen auf dem Weg zur Arbeit getroffen und kennst die Namen ihrer Enkel, ihrer beiden Katzen und sogar ihres Zahnarztes.",
         "Die Familie hat dich noch nie gesehen. Du setzt dich ganz nach hinten. Kurz bevor die Musik beginnt, kommt einer der Enkel auf dich zu und legt dir eine Rose in die Hand."
       ],
@@ -1864,6 +1922,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn dich jemand im Traum tötet, kann vor allem der jähe Verlust jeder eigenen Handlungsmöglichkeit nachwirken, lange nachdem du dich im Zimmer wieder sicher fühlst.",
     "sections": {
       "introduction": [
+        "Im Traum getötet zu werden kann die Angst ausdrücken, dass jemand anderes über etwas entscheidet, das für dein Leben von großer Bedeutung ist. Die Endgültigkeit des Todes verleiht dem Gefühl der Ohnmacht besonderes Gewicht. Was dich beschäftigt, könnte vor allem die Sorge sein, danach keine Gelegenheit mehr zu haben, selbst einzugreifen.",
+        "Wenn du die Person kanntest, kann die Verletzlichkeit in dieser Beziehung eine Rolle spielen. Wer dir nahesteht, hat oft besonders viel Einfluss darauf, wie du dich selbst siehst. Blieb die Person fremd, steht vielleicht eher die Erfahrung im Vordergrund, einer Veränderung ausgeliefert zu sein, deren Ursachen du kaum durchschaust. Aus dem Traum lässt sich keine Absicht eines anderen Menschen ableiten.",
         "Dein Wecker klingelt schon, aber im Traum kommt das Geräusch aus der Manteltasche eines Fremden. Du stehst mit ihm in der Tiefgarage und versuchst zu erklären, dass er dich mit jemandem verwechselt. Er lässt dich nicht ausreden und tötet dich.",
         "Einen Moment lang hörst du das Klingeln noch in der leeren Garage. Dann liegst du im Bett, die Hand auf dem Telefon, und wiederholst laut deinen eigenen Namen. Die Morgensonne steht auf der gegenüberliegenden Hauswand und ein Lieferwagen fährt rückwärts in die Einfahrt."
       ],
@@ -1928,6 +1988,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Tat im Traum kann deinen eigenen Werten zutiefst widersprechen. Gerade der Wunsch, sie rückgängig zu machen, verdient nach dem Aufwachen Aufmerksamkeit.",
     "sections": {
       "introduction": [
+        "Traum von jemandem zu töten, zeigt oft einen heftigen inneren Konflikt, bei dem ein Teil von dir selbst abgelehnt oder unterdrückt wird. Es geht nicht selten um einen begrabenen Zorn, der zu groß ist, um mehr als einen Gedanken zu bleiben. Manchmal ist der Tod jedoch nur eine metaphorische Lösung, um ein schmerzhaftes Muster zu durchbrechen, das sich im Alltag wiederholt.",
+        "Je nach deiner Haltung zur Tat ändert sich die Bedeutung grundlegend. Wenn du dich im Traum selbst verletzt, deutet das auf eine akzeptierte Verantwortung für deine eigene Entwicklung hin. Bleibst du jedoch kalt oder scheinst es als Rettung zu betrachten, könnte es einen Kampf mit deinen emotionalen Bedürfnissen zeigen. Der Unterschied liegt darin, ob du die Kraft hast, die alte Dynamik wirklich zu verlassen oder sie nur symbolisch zu vernichten.",
         "Auf dem Küchentisch liegt eine Fernbedienung mit einer großen Taste für den Rücklauf. Du drückst so fest darauf, dass sich der Rand in deinen Daumen gräbt. Vor wenigen Minuten hast du im Traum einen Mann getötet, mit dem du lange über einen Parkplatz gestritten hast.",
         "Jetzt willst du zurück zu der Stelle, an der ihr noch beide im Auto saßt. Die Uhr springt tatsächlich eine Stunde zurück. Der Mann fehlt trotzdem und du hörst dich immer wieder sagen, dass du doch nur nach Hause wolltest."
       ],
@@ -1992,6 +2054,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn verstorbene Angehörige im Traum wieder am Tisch sitzen, kann eine alte Familienrolle auftauchen, die du heute selbst übernommen hast oder gern abgeben würdest.",
     "sections": {
       "introduction": [
+        "Ein toter Verwandter erscheint oft, wenn du dich an alte familiäre Werte oder ungesagte Worte erinnerst. Vielleicht belastet dich gerade die Erinnerung an einen Abschied, der nie wirklich endete. Das Bild zeigt oft, dass du noch nach Verbindung suchst, obwohl du es vielleicht längst über dich hinweggebracht hättest.",
+        "Oft liegt der Konflikt darin, dass du gleichzeitig Trauer schmeckst und gleichzeitig die Hoffnung hegst, dass die Verbindung wiederhergestellt wird. Manche deuten es als Zeichen, dass du dich von alten Gewohnheiten lösen musst, während andere sagen, dass es sich um ein Angebot für Trost handelt. Es hängt stark davon ab, ob du dich noch stark an die Person hältst oder sie bereits als längst Vergangenes betrachtest.",
         "Beim Sonntagsessen rutscht der Tisch jedes Mal ein Stück nach links, wenn jemand das Brot schneidet. Dein verstorbener Onkel greift in die Brusttasche seines Hemdes, zieht eine gefaltete Kinokarte hervor und schiebt sie unter das kurze Tischbein.",
         "Dann verbeugt er sich wie nach einer großen Bühnennummer. Alle lachen, sogar deine Tante, die seit dem Morgen kaum gesprochen hat. Du sitzt mit einer zweiten gefalteten Karte in der Hand daneben. Seit sein Platz leer ist, hast du immer für einen geraden Tisch gesorgt."
       ],
@@ -2056,6 +2120,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du im Traum nach deinem eigenen Tod weiter zusiehst, kann dich überraschen, an welchen kleinen Spuren du deinen Platz im Leben anderer erkennst.",
     "sections": {
       "introduction": [
+        "Der eigene Tod im Traum bedeutet oft das Abschied nehmen von einer alten Identität oder einer abgeschlossenen Lebensphase. Es ist wie das Ende eines Kapitels, in dem du eine bestimmte Rolle, ein Job oder sogar deine eigene Sichtweise auf die Welt verlassen musst, um Neues zu beginnen. Das Bild kann zeigen, dass ein Teil von dir stirbt, damit ein anderer Teil wachsen kann. Manchmal bedeutet dieser Wandel, dass du dich für eine neue Person entscheiden musst, die andere Werte teilt als deine alte Seite. Oder es kann anstacheln, mit einem alten Selbst aufzuhören, das dich nicht mehr bewegt oder sogar behindert.",
+        "Die Deutung verschieht sich je nachdem, ob du Angst oder Erleichterung fühlst. Wenn dir die Angst groß ist, könnte es bedeuten, dass dich alte Gewohnheiten oder ein falsches Selbstbewusstsein zurückhält, ohne dass du es merkst. Wenn hingegen Linderung spürst, deutet es darauf hin, dass du bereit bist, eine alte Maske abzulegen, die dir eigentlich nicht mehr passt.",
         "Du bist gestorben und stehst trotzdem am Fenster deiner Küche. Dein Partner öffnet die Schublade mit den Gummibändern und sucht das Heft, in das du jedes Jahr die Zählerstände schreibst. Du sagst ihm dreimal, dass es hinter der Waage liegt.",
         "Er hört dich nicht. Dann fällt ihm ein Einkaufszettel in die Hände, auf den du unten einen kleinen Hund gemalt hast. Er setzt sich auf den Boden und streicht das Papier auf seinem Knie glatt. Auf einmal ist dir das Heft völlig gleichgültig."
       ],
@@ -2120,6 +2186,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein verstorbener Elternteil kann dir im Traum in einer vertrauten Tätigkeit begegnen, bei der du heute selbst entscheidest, was du übernehmen und was du anders machen möchtest.",
     "sections": {
       "introduction": [
+        "Ein toter Elternteil im Traum bedeutet oft, dass du dich mit der Trauer eines verstorbenen Elternteils auseinandersetzt. Vielleicht hast du noch keine Gelegenheit genommen, wichtige Themen zu klären, oder du fragst dich, ob dieser Tod einen unerfüllten Wunsch erfüllt hat.",
+        "Das Bild eines verlassenen Hauses kann zeigen, wie alte Gewohnheiten noch im Hintergrund wirken. Ein kalter Schrank könnte auf eine innere Leere hindeuten, die du nicht sofort nennst. Diese Gefühle sind oft schwer zu benennen, da sie zwischen Dankbarkeit und Schmerz hin und her schwingen. Manchmal spürst du, dass du dich von der Person getrennt fühlst, die du nicht mehr hast. Andere Male wirkt der Tod wie ein Schutzwall, der dich vor neuen Belastungen bewahrt. Beide Deutungen halten oft, je nachdem, wie du dich gerade mit der Vergangenheit oder dem Verlust konfrontierst.",
         "Dein Fahrrad steht auf dem Kopf vor dir, die Kette liegt neben dem Ritzel. Dein Vater kommt mit einem alten Geschirrtuch aus dem Schuppen und sagt, du sollst die Finger von der Bremse lassen. Du hörst dich wie früher antworten, dass du das längst allein kannst.",
         "Er lehnt sich gegen die Tür und wartet. Erst als die Kette wieder sitzt, fällt dir ein, dass er seit Jahren tot ist. Du suchst nach einem weiteren Defekt, damit er noch ein bisschen bleibt."
       ],
@@ -2184,6 +2252,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Baby kann im Traum deine Aufmerksamkeit auf etwas lenken, das einen eigenen Rhythmus hat und sich von deinen sorgfältigen Plänen wenig beeindrucken lässt.",
     "sections": {
       "introduction": [
+        "Ein Baby im Traum steht oft für einen ganz neuen Anfang, der mit großer Verletzlichkeit einhergeht. Dieses Bild zeigt einen zarten Teil des Lebens, der viel Aufmerksamkeit und Pflege benötigt, um sich zu entwickeln. Es repräsentiert oft ein Potenzial, das gerade erst schlummert und noch nicht klar ist, was daraus werden wird.",
+        "Die Deutung verändert sich stark, je nachdem, welche Gefühle du dabei vorherrst. Fühlst du dich überwältigt von den neuen Aufgaben, deutet das auf eine Überforderung und Angst hin. Würdest du dich hingegen voller Freude und Hoffnung fühlen, zeigt das, dass du bereit bist, dich auf diesen neuen Schritt einzulassen und das Potenzial zu entwickeln, das in dir wohnt.",
         "Im Nachtzug hast du das obere Bett gebucht, damit du morgens ungestört bis Hamburg schlafen kannst. Beim Betreten des Abteils findest du auf deinem Kopfkissen ein Baby in einer gestreiften Jacke. Du weißt sofort, dass ihr zusammen unterwegs seid.",
         "Auf der Fahrkarte steht allerdings nur dein Name. Während der Schaffner die Leiter zurechtrückt, versuchst du mit einer Hand ein kleines Nest aus deiner Jacke zu bauen. Das Baby schaut dir eine ganze Weile zu und fängt dann an, mit dem Reißverschluss zu spielen."
       ],
@@ -2248,6 +2318,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Neugeborenes kann dir im Traum einen Augenblick vor Augen führen, in dem etwas längst Wirklichkeit geworden ist und die passenden Worte noch fehlen.",
     "sections": {
       "introduction": [
+        "Ein Neugeborenes im Traum steht oft für ganz frisches Potenzial oder ein zerbrechliches neues Beginnen, das noch sehr empfindlich ist. Dieses Bild kann auch eine Verantwortung bezeichnen, die gerade erst angekommen ist und die ganze Aufmerksamkeit fordert.",
+        "Wenn es friedlich ist, deutet das meist auf eine hoffnungsvolle Veränderung hin, die keine Sorgen macht. Schreien hingegen wirft die Frage auf, ob du dich vor der neuen Aufgabe fürchtest oder ob du keine Kraft mehr hast, die kleine Veränderung zu tragen.",
         "Du hast den Glückwunsch auf dem Weg zur Klinik bestimmt zehnmal leise vor dich hin gesagt. Jetzt stehst du neben dem Bett deiner Freundin und bringst nur ein geflüstertes „Ach“ heraus. Auf ihrer Brust liegt ein neugeborenes Baby, dessen Ohr am oberen Rand noch ganz umgeknickt ist.",
         "Der kleine Kopf bewegt sich beim Atmen deiner Freundin auf und ab. Sie schiebt dir mit dem Fuß einen Stuhl hin und fragt, ob du ihr die Birne aus der Obstschale schneiden könntest."
       ],
@@ -2312,6 +2384,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein weinendes Baby kann dich im Traum damit beschäftigen, wie du auf ein dringendes Bedürfnis antwortest, wenn du die Sprache deines Gegenübers erst lernen musst.",
     "sections": {
       "introduction": [
+        "Ein weinendes Kind im Traum deutet oft auf ein ausgeprägtes Bedürfnis nach emotionaler Zuwendung hin. Es drückt die Dringlichkeit aus, dass eine verletliche Sache oder ein vernachlässigtes Projekt endlich Beachtung findet. Dieses Bild lässt das eigene innerliche Kind schreien, weil es sich längst genug getan fühlt und Hilfe benötigt.",
+        "Die Deutung verschieht sich je nachdem, ob das Kind ruhig weint oder wild schreit. Ein ruhiges Weinen zeigt eine stille, aber tiefe Verletzlichkeit, während wilder Schrei einen akuten inneren Konflikt signalisiert, der nicht mehr länger unterdrückt werden kann. Beide Zustände fordern jedoch dieselbe Reaktion auf, denn sie zeigen, dass etwas Wichtiges in dir Hilfe braucht, bevor es sich weiter verschlechtert.",
         "In der Stadtbibliothek ist es so still, dass man das leise Rattern des Stempelwagens aus dem Erdgeschoss hört. Dann beginnt das Baby auf deinem Schoß zu weinen. Du wechselst die Seite, holst das kleine Stofftier aus der Tasche und stehst schließlich auf.",
         "An jedem Tisch schaut jemand von seinem Buch hoch. Als du dich nach dem heruntergefallenen Schnuller bückst, siehst du, dass eine winzige Socke halb vom Fuß gerutscht ist. Das Kind zieht am losen Faden und du beginnst ganz leise mit ihm zu reden."
       ],
@@ -2376,6 +2450,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein kleiner Junge kann im Traum viele Vorstellungen darüber wecken, welche Geschichte eine Familie weitergeben möchte und wie viel Freiheit ein neuer Mensch darin bekommt.",
     "sections": {
       "introduction": [
+        "Ein Babyjunge im Traum lässt oft eine neue, frische Energie deines eigenen Lebenswagens spüren, die gerade erst in Bewegung kommt. Diese Figur steht dafür, dass du langsam mehr an dich selbst glaubst und deine eigene Kraft besser spürst, als es vielleicht zu Beginn möglich schien. Oft verkörpert sie auch eine Hoffnung, die gerade in deiner Familie oder deinem Kreis entsteht, die mit dem Beginn eines neuen Abschnitts verbunden ist.",
+        "Solch ein Kind kann auch ein Zeichen sein, dass du bereit bist, Aufgaben zu übernehmen, die traditionell mit der Rolle eines Mannes oder eines aktiven Trägers verknüpft sind. Du könntest gerade erst lernen, wie man selbstständig vorangeht, ohne sich von älteren Strukturen abhängig zu fühlen. Die Verbindung zwischen deinem wachsenden Selbstbewusstsein und dieser neuen Kraft zeigt, dass du bereit bist, dich selbst in einen größeren Kontext zu stellen.",
         "Am Bahnhof steht ein ganzer Trupp mit einem selbst gemalten Schild. „Willkommen, Paul“ hat dein Bruder in blauen Buchstaben darauf geschrieben. Du steigst mit einem kleinen Jungen im Tragetuch aus und merkst erst auf dem Bahnsteig, dass alle davon ausgehen, er werde den Namen deines Großvaters bekommen.",
         "Dabei hast du im Zug einen ganz anderen Namen für ihn gefunden. Der Junge gähnt und reibt die Wange an deinem Pullover. Du fragst dich, ob man den Schriftzug mit einem dicken Filzstift noch ändern könnte."
       ],
@@ -2440,6 +2516,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein kleines Mädchen im Traum kann eine Begegnung mit früheren Bildern deiner Familie ermöglichen und die Frage wecken, welche Freiheiten du einem Kind heute wünschen würdest.",
     "sections": {
       "introduction": [
+        "Das Bild einer Babymädchen in einem Traum steht oft für eine frische, aufkeimende Energie, die gerade erst loslegt. Diese Kraft ist wie ein junger Vogel, der noch nicht fliegen kann, aber den ersten Flügelschlag tut. Es geht hier weniger um das Alter, sondern um den Neuanfang, den du gerade erlebst. Vielleicht spürst du in deinem Inneren eine ganze neue Möglichkeit, die du bisher noch nicht als deine eigene wahrgenommen hast.",
+        "Der Ton des Traumes entscheidet oft über die Bedeutung dieser neuen Kraft. Ist die Figur ruhig und still, deutet dies auf eine innere Hoffnung hin, die sich langsam ausbildet. Wenn sie jedoch wild und unruhig wirkt, könnte dies einen inneren Widerstand signalisieren, der dich daran hindert, diese neue Energie zu nutzen. Beide Lesarten zeigen nur unterschiedliche Seiten desselben Beginns.",
         "Im Fotoladen sollst du entscheiden, welches der beiden Bilder vergrößert wird. Auf dem ersten liegt ein kleines Mädchen auf einer gelben Decke und schaut ernst in die Kamera. Auf dem zweiten hat es die Decke schon halb über den Kopf gezogen und lacht.",
         "Du willst gerade auf das lachende Kind zeigen, als die Verkäuferin die Rückseite umdreht. Dort steht in der Handschrift deiner Mutter dein eigener Geburtstag. Das Mädchen auf deinem Arm greift unterdessen mit aller Kraft nach der Kette der Verkäuferin."
       ],
@@ -2504,6 +2582,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Baby im Arm zu halten kann zeigen, wie viel Vertrauen in einer Berührung liegt und wie schwer eine kleine Aufgabe wird, wenn beide Hände gebraucht werden.",
     "sections": {
       "introduction": [
+        "Ein Traum, in dem du ein Baby trags, deutet oft darauf hin, dass du deine eigene Fähigkeit zur Verantwortung übernehmen möchtest. Vielleicht hast du dich gerade entschlossen, etwas zu übernehmen, das vorher niemandem zuteilgeworden ist. Dieses Bild zeigt, dass du das Potenzial einer neuen Aufgabe schonen und sie sorgfältig in deine eigenen Hände nehmen willst.",
+        "Wenn du es sicher hältst, bedeutet das, dass du eine neue, wichtige Bindung eingeht und sie mit großer Sorgfalt pflegen willst. Doch wenn du unsicher wirkst, könnte es bedeuten, dass du dich gerade erst darum bekämpfst, eine solche Verbindung wirklich einzugehen.",
         "Seit einer halben Stunde gehst du mit dem Baby auf dem Arm den Flur entlang. An der knarrenden Diele machst du jedes Mal einen großen Schritt nach links. Endlich spürst du, wie der Kopf an deiner Schulter schwer wird.",
         "Im Wohnzimmer stehen die anderen vom Tisch auf und ziehen die Tür hinter sich zu. Jetzt möchtest du dich hinsetzen und kommst mit dem Ellbogen gerade eben an die Klinke. Der kleine Mund an deinem Hals seufzt und du ziehst den Arm vorsichtig wieder zurück."
       ],
@@ -2568,6 +2648,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein verschwundenes Baby kann im Traum die Angst zuspitzen, bei einer kurzen Ablenkung etwas Kostbares aus dem Blick zu verlieren und dafür allein einstehen zu müssen.",
     "sections": {
       "introduction": [
+        "Ein verlorenes Baby in einem Traum drückt oft eine tiefe Angst aus, etwas Wichtiges zu verlieren, bevor es überhaupt verwurzelt ist. Dieses Bild zeigt eine Situation, in der das Potenzial noch nicht gedeiht, sondern schutzlos in der Luft schwebt. Es geht weniger um den Verlust eines Kindes, sondern um das Gefühl, dass ein Teil deiner eigenen Entwicklung oder eine wichtige Möglichkeit gerade aus dem Griff gerät.",
+        "Dieses Traumbild verbindet die Angst vor dem Versagen mit dem inneren Konflikt, ob wir bereit sind, Verantwortung für unser Potenzial zu übernehmen. Während die eine Deutung von Sorge über eine bevorstehende Trennung spricht, könnte die andere darauf verweisen, dass wir uns selbst vernachlässigen, indem wir Dinge nicht genug hüten. Beide Gefühle zeigen unterschiedliche Seiten der Unsicherheit, die uns dazu bringen, uns Sorgen zu machen, obwohl wir uns im Grunde selbst schützen könnten.",
         "An der Garderobe im Museum will die Frau hinter dem Tresen unbedingt die kleine Messingmarke zurückhaben. Du suchst in sämtlichen Taschen, kippst den Inhalt deiner Handtasche auf den Tresen und findest die Marke im Futter. Als du dich wieder umdrehst, ist der Kinderwagen leer.",
         "Du rufst nach dem Baby, obwohl es seinen Namen noch gar nicht kennt. Hinter der Glastür stehen drei fast gleiche Wagen. Du kannst dich plötzlich nicht mehr erinnern, welcher von ihnen die kleine gelbe Ente am Verdeck hatte."
       ],
@@ -2632,6 +2714,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Schwangerschaft im Traum kann dir zeigen, wie du mit einer Entwicklung umgehst, die schon viel in Bewegung setzt, obwohl ihr genauer Verlauf noch offen ist.",
     "sections": {
       "introduction": [
+        "Die Schwangerschaft als Traum deutet oft auf eine Phase der inneren Entwicklung hin, in der etwas Neues reift, bevor es sichtbar wird. Dieses Bild steht für den Schutzakt, den du unbewusst um etwas Wichtiges baust, das noch nicht geboren, aber schon stark ist. Es geht um die Akzeptanz von Verantwortung, die dich dazu bringt, deine Energie in eine Form zu kanalieren, die sich langsam entfaltet.",
+        "Manchmal spiegelt dieser Traum aber auch Unsicherheit wider, wenn du dich vor dem Wandel fürchtest. Einem Gefühl der Sicherheit gegenüber steht oft die Angst davor, die Kontrolle zu verlieren, während etwas in dir wächst. Je nachdem, ob du den Prozess als erfüllend erlebst oder als Druck empfindest, ändert sich die Deutung grundlegend. Die erste Sichtweise feiert die Kraft der Schöpfung, während die zweite die Sorge vor der Veränderung betont.",
         "Auf dem großen Wandkalender in der Küche hat jemand den ganzen September mit einem roten Stift umrandet. Deine Familie erwartet ein Baby und verhandelt beim Frühstück bereits darüber, wer in welchem Monat Urlaub nimmt.",
         "Du sitzt mit dem Stift in der Hand da und versuchst dich zu erinnern, ob überhaupt jemand einen Termin genannt hat. Als du fragst, wer eigentlich schwanger ist, schauen alle zu dir. Dein erster Gedanke gilt den beiden Konzertkarten, die du gestern für den letzten Freitag im September gekauft hast."
       ],
@@ -2696,6 +2780,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du dich im Traum schwanger erlebst, kann der Abstand zwischen einer sehr persönlichen Körpererfahrung und dem Blick der Menschen um dich herum besonders deutlich werden.",
     "sections": {
       "introduction": [
+        "Schwanger sein in einem Traum steht oft für eine tiefgreifende innere Veränderung, die sich langsam und unvermeidbar entwickelt. Es geht weniger um das physische Kind als um ein neues Bewusstsein, das gerade entsteht. Du trägst hier eine Verantwortung, die noch nicht sichtbar ist, aber bereits deinen gesamten Lebenslauf verändert.",
+        "Dieses Bild kann zwei ganz unterschiedliche Gefühle auslösen. Fühlt sich die Veränderung als frische, belebende Kraft an, symbolisiert der Traum dann eine begehrenswerte Entwicklung, die dir neue Möglichkeiten bringt. Weicht der Fokus aber auf Unsicherheit oder Angst, zeigt er eher die Sorge, dass diese neue Rolle dich überfordert oder deine alte Identität gefährdet.",
         "Du stehst mit einer Schüssel Kartoffelsalat in der Schlange am Grill und wartest darauf, dass jemand auf dem Tisch Platz macht. Da spürst du ein Klopfen von innen gegen deinen Bauch. Im Traum bist du schon lange schwanger, aber heute bewegt sich das Kind zum ersten Mal so deutlich.",
         "Du stellst die Schüssel ins Gras und legst beide Hände auf die Stelle. Neben dir beschwert sich jemand über den Senf. Du wunderst dich, dass die Unterhaltung einfach weitergeht, während für dich gerade alles stillsteht."
       ],
@@ -2760,6 +2846,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Schwangerschaftstest kann im Traum die wenigen Minuten ausdehnen, in denen mehrere mögliche Zukünfte nebeneinander bestehen und jede eine andere erste Reaktion auslöst.",
     "sections": {
       "introduction": [
+        "Der Schwangerschaftstest steht oft für eine veränderte Lebensphase, die entweder sehr schön oder sehr schwierig ausfallen kann. Die lange Wartezeit vor dem Ergebnis spiegelt oft Unsicherheit wider, die es schwer macht, die nächsten Schritte zu planen. Viele Menschen fühlen sich in dieser Zeit besonders unsicher, weil sie nicht wissen, ob sie sich auf eine neue Verantwortung einstellen müssen.",
+        "Zwei völlig andere Gefühle können die Deutung stark verschieben. Fühlst du dich überwältigend froh, wenn der Test positiv kommt, deutet dies auf eine sehr positive Zukunft hin. Wenn du hingegen Angst vor den Konsequenzen hast, zeigt das eher Unsicherheit und die Sorge vor veränderten Pflichten. Beide Emotionen sind natürlich, aber sie verändern den Sinn des Traumes grundlegend.",
         "Du hast die Küchenuhr ins Bad getragen und auf den geschlossenen Toilettendeckel gestellt. Der Schwangerschaftstest liegt mit der Anzeige nach unten auf dem Wannenrand. Während der Zeiger ruckweise vorankommt, hörst du durch die Wand jemanden mit Geschirr klappern.",
         "Du hast dir vorgenommen, erst allein nachzusehen. Eine Sekunde vor dem Klingeln rufst du dann doch deinen Partner herein. Ihr steht beide vor dem weißen Stäbchen und keiner will es umdrehen. Schließlich fragst du, wie spät es eigentlich gerade in Australien ist."
       ],
@@ -2824,6 +2912,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Geburt im Traum kann die Erfahrung in den Mittelpunkt stellen, dass der entscheidende Augenblick früher kommt als gedacht und du mitten darin eigene Entscheidungen triffst.",
     "sections": {
       "introduction": [
+        "Wenn du in einem Traum geboren wirst, deutet dies oft darauf hin, dass du dich in einem Vorhaben oder einer neuen Phase sehr stark verinnerlichst. Das Bild der Geburt steht hier für die Kraft, etwas, das bisher innerlich oder unsichtbar war, nun als eine aktive, nach außen gerichtete Rolle im Alltag zu etablieren. Es geht darum, dass ein Teil von dir das Bedürfnis hat, sich zu öffnen und in die Welt zu treten, auch wenn das Umfeld dies als eine große Leistung oder vielleicht sogar als zu viel zu ertragen erscheinen lässt.",
+        "Dieser Prozess kann mit dem inneren Konflikt zwischen der Dringlichkeit des Neuen und der Angst vor dem Verlust der eigenen Ruhe stehen. Einerseits verspürst du einen pulsierenden Drang, das neue Leben sichtbar zu machen und zu leben, andererseits wachst du vor der Verantwortung und den unerwarteten Anforderungen der neuen Situation. Während das eine Gefühl dich antriebt, den Schritt zu wagen, zögert das andere, ob das Umfeld bereit ist, diese neue Phase mitzugreifen oder ob du dich allein setzen musst.",
         "Ihr seid nur kurz in die Ferienwohnung zurückgekehrt, um die vergessenen Handtücher zu holen. Jetzt sitzt du an die grüne Balkontür gelehnt auf dem Boden und weißt, dass dein Kind hier zur Welt kommen wird.",
         "Deine Freundin hat die Hebamme am Telefon und liest ihr von der Postkarte am Kühlschrank den Namen des Ortes vor. Du hörst die Stimmen der Kinder vom Strand. Ein paar Atemzüge später liegt das Baby in deinen Armen und die grünen Fensterläden klappern noch immer im Wind."
       ],
@@ -2888,6 +2978,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Traum von einer Fehlgeburt kann einen sehr persönlichen Schmerz berühren. Was du nach dem Aufwachen brauchst, hängt auch davon ab, was du bereits erlebt hast.",
     "sections": {
       "introduction": [
+        "Ein Traum über einen Fehlgeburtsprozess deutet oft auf tiefe Trauer und Angst hin, dass wichtige Pläne plötzlich zusammenbrechen. Es geht weniger um die biologische Situation als um das Gefühl, dass eine beabsichtigte Entwicklung oder ein Projekt, das schon lange im Gange war, plötzlich gestoppt wird. Diese Unterbrechung kann ein schmerzhaftes Gefühl der verlorenen Kraft nach sich ziehen, wenn man sich fragt, ob der Weg, den man eingeschlagen hat, überhaupt weiterführte.",
+        "Zwei verschiedene Gefühle verändern die Deutung erheblich, wenn einerseits eine tiefe Trauer über ein ungeschehen gebliebenes Ziel dominiert, andererseits aber auch ein innerer Wille zur Neubeginne. Erstere Deutung deutet auf eine Phase des Abschieds von alten Hoffnungen hin, die nicht mehr realistisch sind. Zweite Deutung zeigt, dass der Traum eher eine Heilungsphase darstellt, in der eine neue Richtung gesucht wird, auch wenn der alte Plan gescheitert ist.",
         "Du sitzt im Bus und hältst einen kleinen Umschlag mit einem Termin in der Hand. Im Traum hast du gerade erfahren, dass du die Schwangerschaft verloren hast. Die Frau neben dir bittet dich, kurz aufzustehen, weil sie aussteigen möchte.",
         "Du gehst einen Schritt zur Seite, setzt dich wieder hin und schaust auf die nächste Haltestelle. Es ist kaum zu begreifen, dass die Anzeige noch genauso von einer Straße zur nächsten springt wie auf der Hinfahrt. Du möchtest jemanden anrufen und weißt nicht, wie du anfangen sollst."
       ],
@@ -2952,6 +3044,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die Begegnung mit einer schwangeren Frau kann dich im Traum vor die Aufgabe stellen, deine Fürsorge mit dem tatsächlichen Wunsch eines anderen Menschen abzustimmen.",
     "sections": {
       "introduction": [
+        "Eine schwangere Frau im Traum zeigt oft einen inneren Willen zur Veränderung, der sich langsam, aber sicher in dir ausbreitet. Dieses Bild kann bedeuten, dass du die Kraft eines neuen Beginns in dir selbst findest, der noch nicht sichtbar ist. Du spürst, wie sich deine eigene Zukunft langsam in dir entwickelt und sich mit deiner Identität verbindet.",
+        "Fühlst du dich eingeschüchtert, könnte der Traum eine Warnung sein, dass du dich vor einer Lebensänderung zu sehr zurückhältst. Fühlst du dich hingegen erfüllt, deutet das auf eine positive Transformation hin, die du bewusst erweiterst. Wichtig ist, dass du diesen Prozess nicht zu schnell erzwingst, sondern ihm Raum gibst.",
         "Die neue Nachbarin steht zwischen den Umzugskartons und versucht mit dem Fuß die Haustür offen zu halten. Du siehst ihren runden Bauch und nimmst ihr kurzerhand die Schachtel aus den Händen. Sie lacht ein wenig verlegen und bittet dich, sie ihr zurückzugeben.",
         "Drinnen liegt nur eine Feder aus dem alten Kinderzimmer. Was sie wirklich braucht, ist jemand, der auf der anderen Straßenseite den Lieferwagen einweist. Du stehst mit der federleichten Kiste im Arm da und schaust zum ersten Mal hinüber zum Fahrer."
       ],
@@ -3016,6 +3110,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Zwillingsschwangerschaft im Traum kann dich darüber nachdenken lassen, wie du zwei gleich wichtigen Bedürfnissen gerecht wirst, wenn die Voraussetzungen für beide verschieden sind.",
     "sections": {
       "introduction": [
+        "Schwanger mit Zwillingen steht oft für eine doppelte Energie, die gleichzeitig wächst und sich teilt. Du spürst vielleicht das Gewicht einer neuen Aufgabe, die sich in zwei Richtungen entwickelt und deine ganze Aufmerksamkeit fordert. Es ist ein Zustand, in dem alles schneller läuft und mehr wird, als du allein noch bewältigen kannst.",
+        "Diese doppelte Bedeutung verändert die Deutung ganz grundlegend, je nachdem, ob du dich überwältigt oder empowert fühlst. Wenn die doppelte Entwicklung dich überwältigt, deutet der Traum auf Unsicherheit hin, dass etwas mehr ist, als du bisher leisten kannst. Fühlt sich das Wachstum aber als Quelle der Kraft an, zeigt es eher ein starkes Vertrauen in deine eigene Resilienz und die Fähigkeit, neue Aufgaben zu meistern.",
         "Das Maßband reicht vom großen südlichen Fenster bis knapp hinter die Heizung. Du hast gerade erfahren, dass du Zwillinge erwartest, und schiebst zwei Schuhkartons auf einem gezeichneten Grundriss hin und her. Ein Bett hätte Morgensonne, das andere stünde neben der Tür zum Bad.",
         "Du versuchst es noch einmal quer. Inzwischen ist es draußen dunkel und dein Partner bringt zwei Teller mit Suppe herein. Während du den Plan zusammenfaltest, fragst du dich, ob ihr die Betten vielleicht jede Woche tauschen solltet."
       ],
@@ -3080,6 +3176,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Hund kann im Traum die leisen Absprachen einer Beziehung sichtbar machen, in der du dich auf jemanden verlässt und zugleich selbst eine verlässliche Rolle spielst.",
     "sections": {
       "introduction": [
+        "Ein Hund im Traum steht oft für eine tiefe, aber auch kritische Bindung in deinem Inneren. Dieses Bild zeigt, dass ein Teil von dir bereit ist zu beschützen und sich auf einander zu verlassen, doch dieser Schutz ist gerade unter Stress stark unter Druck geraten. Die Nähe zum Tier kann gleichzeitig Vertrauen und eine unüberwindbare Grenze zwischen dir und der Außenwelt widerspiegeln.",
+        "Wenn du dich von dieser Gefährtschaft überwältigt fühlst, deutet das auf eine Überforderung deiner Ressourcen hin. Im Gegensatz dazu kann ein freundlicher Hund bedeuten, dass du bereit bist, deine Wachen zu öffnen und andere Menschen einzulassen. Die Veränderung hängt davon ab, ob das Tier zappelig und bedrohlich wirkt oder ruhig und nah ist, was zeigt, ob deine Grenzen gerade widerwillig weichen oder bewusst aufrechterhalten werden.",
         "Morgens um sieben steht der Hund schon neben dem Zigarettenautomaten und wartet auf dich. Du hast ihn noch nie gefüttert und weißt nicht einmal, wie er heißt. Trotzdem läuft er jeden Tag neben dir bis zur Bäckerei und biegt dort in eine schmale Gasse ein.",
         "Heute bleibst du an der Ecke stehen. Der Hund dreht sich um und wartet, bis du ihm folgst. Hinter der Bäckerei steht eine Bank mit zwei freien Plätzen und einer Aussicht über die ganze Stadt, die du von hier aus noch nie gesehen hast."
       ],
@@ -3144,6 +3242,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Bei einem schwarzen Hund kann es im Traum darauf ankommen, wie schnell ein undeutlicher Umriss zu einem vertrauten Tier oder einer vermeintlichen Gefahr wird.",
     "sections": {
       "introduction": [
+        "Ein schwarzer Hund erscheint im Traum oft als Symbol für einen tiefen inneren Schmerz oder eine lang anhaltende Trauer, die man selbst kaum noch erkennen kann. Diese Figur steht meist für eine Art unbewusster Warnung oder für eine schwere Last, die man trug, ohne es zu wollen. Sie kann auch eine treue, aber schwer zu verstehende Begleiterin sein, die in dunklen Zeiten da bleibt, auch wenn ihre Anwesenheit verwirrend wirkt.",
+        "Dass ein Tier als dunkel erscheint, zeigt oft einen Konflikt zwischen der Furcht vor der eigenen Vergangenheit und dem Wunsch, sie hinter sich zu lassen. Wer sich von dieser Figur bedroht fühlt, kämpft vielleicht gegen die Absicherung, die ein Teil des eigenen Schicksals ist. Umgekehrt kann das Tier Zeichen geben, dass man sich endlich von einer alt gewordenen Angst löst, die eigentlich schützen sollte. Die Deutung hängt davon ab, ob man das Tier als Feind oder als stillen Beschützer wahrnimmt, was die emotionale Situation im Traum verändert.",
         "Du willst auf dem Heimweg noch Pilze aus dem Hofladen mitnehmen. Vor dem grünen Tor liegt etwas Großes, das du zunächst für einen Sack Blumenerde hältst. Als du näher kommst, richtet sich ein schwarzer Hund auf.",
         "Eine Stimme aus der Scheune ruft „Vorsicht“ und du bleibst sofort stehen. Jetzt erkennst du an seiner Brust einen hellen Fleck in Form eines schiefen Sterns. Der Mann aus der Scheune kommt heraus und zeigt auf die frisch gestrichene Bank, an die du dich gerade lehnen wolltest."
       ],
@@ -3208,6 +3308,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein weißer Hund kann im Traum die kleine Spannung zwischen einem tadellosen äußeren Eindruck und dem Vergnügen sichtbar machen, sich frei zu bewegen.",
     "sections": {
       "introduction": [
+        "Ein weißer Hund steht oft für einen zuverlässigen Beistand oder einen Frieden, den ein vertrautes Umfeld bietet. Er symbolisiert den Schutz, den man durch eine lange, sichere Beziehung erlangt hat, und deutet auf eine tiefe, beruhigende Verbindung hin.",
+        "Manchmal wird dieses Bild mit dem Wunsch verbunden, jemandem zu vertrauen, der sich als zuverlässig erweist. Wenn man sich in einer neuen Umgebung zurechtfinden muss, kann der Hund die Angst vor Unsicherheit lindern und Sicherheit signalisieren. Die Farbe Weiß unterstreicht oft den Aspekt der Unschuld oder die Hoffnung, dass eine Situation sich wieder freihält.",
         "Auf dem Weg zur standesamtlichen Trauung deiner besten Freundin hast du eine einzige Aufgabe. Du sollst ihren weißen Hund rechtzeitig zum Fototermin bringen. Die Schleife sitzt, das Fell ist frisch gebürstet und du bist sogar zehn Minuten zu früh dran.",
         "Kurz vor dem Rathaus bleibt der Hund an einer Pfütze stehen. Er schaut zu dir auf, macht einen einzigen großen Satz und landet mitten im braunen Wasser. Aus dem offenen Fenster im ersten Stock hörst du die Braut vor Vergnügen laut aufschreien."
       ],
@@ -3272,6 +3374,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Biss eines vertrauten Hundes kann dich im Traum besonders treffen, weil eine bisher selbstverständliche Berührung plötzlich eine ganz andere Antwort bekommt.",
     "sections": {
       "introduction": [
+        "Ein Hundebiss im Traum zeigt oft, dass vertrauensvolle Beziehungen durch plötzliche Verrat oder aggressive Grenzen überschritten wurden. Das Bild eines Bisses deuten kann bedeuten, dass du dich in einer Situation befindest, in der dich jemand aus innerer Angst oder aus Wut verletzt hat, obwohl du ihm zuvor vertraut hast. Es geht hier um den Verlust von Sicherheit und das Gefühl, dass ein Schutzschild plötzlich zersägt.",
+        "Wenn du nur das Opfer bist, deutet das auf eine tiefe Verletzungsbedrohung hin, die vielleicht noch als harmlos galt, bevor sie sich offenbart. Fühlst du dich hingegen selbst zum Angreifer, könnte der Biss symbolisieren, dass du durch deine eigenen ungestuften Worte oder Handlungen einen Freund oder Partner verletzt hast, ohne es zu merken. Diese unterschiedliche Perspektive verändert die Deutung von einer passiven Bedrohung zu einer aktiven eigenen Verantwortung.",
         "An jedem Dienstag holst du den Hund deiner Freundin zum Spaziergang ab. Er wartet schon neben der Garderobe und hebt gewöhnlich die linke Pfote, damit du ihm das Geschirr anlegen kannst. Heute zieht er den Kopf ein.",
         "Als du nach der Schnalle greifst, beißt er dich in den Unterarm. Du stehst mit der Leine in der Hand da und schaust auf die kleine Delle in deinem Ärmel. Hinter der Küchentür fragt deine Freundin, ob du wieder den langen Weg am Kanal nehmen willst."
       ],
@@ -3336,6 +3440,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein freundlicher Hund kann im Traum eine Art von Zugehörigkeit spürbar machen, die du dir an einem ungewohnten Ort schon länger gewünscht hast.",
     "sections": {
       "introduction": [
+        "Ein freundlicher Hund im Traum steht oft für eine tiefeninnere emotionale Sicherheit und ein Gefühl von Zuwendung, das sich unbewusst entwickelt hat. Dieses Bild kann darauf hindeuten, dass du einen verlässlichen Beistand in deiner inneren Landschaft gefunden hast, der dich in schwierigen Momenten tröstet. Es ist ein Zeichen dafür, dass dein eigenes Instinkt dich nun verlassen kann, um dich zu führen, ohne dass du Angst vor fremden Einflüssen hast.",
+        "Manchmal verkörpert der treue Hund auch eine besondere Gefährlichkeit, die nur für dich sichtbar ist. Diese Deutung ändert sich grundlegend, wenn zwischen den Gefühlen von puren Schutz und einer unausgesprochenen Warnung eine Spannung besteht. Wenn du dich stark schützt, deutet das Bild oft auf eine neue innere Stärke hin. Doch wenn du gleichzeitig unsicher bist, ob diese Verbindung echt ist, kann der Hund einen subtilen Warnhinweis an dich senden, dass du vielleicht andere Themen übersehen hast.",
         "Der erste Karton in der neuen Wohnung ist noch nicht ausgepackt, da klingelt es an der Tür. Auf der Fußmatte sitzt ein struppiger Hund mit einem Tennisball im Maul. Sein Besitzer entschuldigt sich vom Treppenabsatz aus.",
         "Hier habe früher ein Mann gewohnt, der jeden Abend eine Runde mit den beiden gedreht hat. Du gehst in die Hocke und hältst die Hand auf. Der Hund legt den nassen Ball hinein und setzt sich so dicht neben dich, dass ihr zusammen kaum noch auf die Matte passt."
       ],
@@ -3400,6 +3506,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein aggressiver Hund kann die Frage aufwerfen, wessen Einschätzung du vertraust, wenn jemand eine Situation harmlos findet und du selbst lieber Abstand halten möchtest.",
     "sections": {
       "introduction": [
+        "Ein aggressiver Hund im Traum steht oft für einen inneren Zorn, der herausgebrochen ist, ohne dass du ihn selbst kontrollieren kannst. Er drückt eine Schutzreaktion aus, die sich unbewehrt gegen eine echte oder vermeinte Gefahr wendet, obwohl du vielleicht gar nicht gewollt hast, dass andere Angst haben.",
+        "Wenn du ihn besiegst, deutet das auf einen inneren Kampf hin, bei dem du deine eigenen Ängste bewusst unterdrückst, weil du dich nicht verletzen willst. Wenn du jedoch den Hund nicht stoppen kannst, könnte das zeigen, dass du dich nicht selbst schützen möchtest, weil du Angst hast, jemanden zu verletzen, der dich eigentlich braucht.",
         "Du sollst die Post für den Nachbarn aus dem Briefkasten holen. Schon beim ersten Schritt auf den Kiesweg beginnt hinter der Hecke ein tiefes Knurren. Ein Hund springt gegen den Zaun und die Pforte ruckelt in den Angeln.",
         "Vom Balkon gegenüber ruft ein Mann, du könntest ruhig weitergehen, der mache das immer so. Du schaust auf den winzigen Haken, der die Pforte geschlossen hält. Auf einmal bist du dir nicht mehr sicher, wie dringend der Nachbar seine Fernsehzeitung wirklich braucht."
       ],
@@ -3464,6 +3572,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein toter Hund kann dich im Traum an eine Form von Nähe erinnern, die sich über Jahre in deine Wege, deine Uhrzeiten und deine kleinsten Bewegungen eingeschrieben hat.",
     "sections": {
       "introduction": [
+        "Ein toter Hund in einem Traum steht oft für tiefes Trauer oder das Ende einer wichtigen Freundschaft, die plötzlich aus dem Leben gerissen wurde. Es kann auch bedeuten, dass ein vertrautes, verlässliches Element deiner Umgebung sich grundlegend verändert hat und nun als verloren erscheint.",
+        "Wenn das Tier ruhig liegt, deutet das meist auf eine akzeptierte Trennung hin, in der du dich langsam an das neue Normal gewöhnt hast. Fühlst du dich jedoch panisch oder panisch, könnte das Signal sein, dass du unter der Last eines Verlustes leidest, den du noch nicht richtig verarbeiten kannst. Diese inneren Gefühle bestimmen, ob der Traum eine stillere Abschiedsfeier oder ein unheilvolles Vorzeichen ist.",
         "Um halb sechs stehst du schon in den Gummistiefeln, die Jacke bis oben zugezogen. Der Hund liegt auf seiner Decke neben der Heizung und hebt den Kopf nicht. Du weißt im Traum, dass er tot ist.",
         "Trotzdem nimmst du die Leine vom Haken und schüttelst sie ein wenig, damit der Karabiner gegen den Schlüsselbund schlägt. Sonst hat dieses Geräusch sogar vom anderen Ende der Wohnung ausgereicht. Jetzt hörst du zum ersten Mal, wie laut der Kühlschrank in der Küche brummt."
       ],
@@ -3528,6 +3638,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Katze kann im Traum deine Aufmerksamkeit darauf lenken, wie sich Nähe verändert, wenn du für einen Augenblick aufhörst, sie gezielt herbeiführen zu wollen.",
     "sections": {
       "introduction": [
+        "Eine Katze zeigt oft, dass du dich zu sehr auf deine eigene Strategie konzentrierst, anstatt einfach mal auf die Nähe zuzugucken. Wenn du in deinem Alltag ständig aktiv sein musst, um Beziehungen zu pflegen, kann das Bild deines inneren Drangs widerspiegeln, dass du vielleicht zu viel Energie in das Erreichen von Nähe investierst, während du selbst die Möglichkeit verlierst, sie einfach so entstehen zu lassen.",
+        "Dieses Motiv kann bedeuten, dass du unsicher bist, ob deine Anstrengungen wirklich nötig sind oder ob du dich vielleicht ein bisschen zu sehr in den Vordergrund drängst. Vielleicht fühlst du dich manchmal wie ein Jäger, der die Katze hinterdrein jagt, anstatt sie zu beobachten, wie sie sich von selbst bewegt. Diese Unsicherheit kann dazu führen, dass du dich ärgst, weil du dich selbst zu sehr in die Rolle des Verfolgers beibsommst, während du im Hintergrund merkst, wie sehr du eigentlich nur zu beobachten hast.",
         "Du hast den ganzen Nachmittag auf dem Teppich gesessen und versucht, die Katze mit einer alten Paketschnur unter dem Sofa hervorzulocken. Nichts. Um fünf gibst du auf, setzt dich an den Schreibtisch und meldest dich zur Videokonferenz an.",
         "Noch bevor du den ersten Tagesordnungspunkt vorgelesen hast, steht die Katze mit beiden Vorderpfoten auf der Tastatur. Sie läuft einmal quer durchs Bild und rollt sich auf deinem Schoß zusammen. Im kleinen Fenster oben rechts siehst du dich selbst zum ersten Mal an diesem Tag lächeln."
       ],
@@ -3592,6 +3704,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine schwarze Katze kann im Traum eine alte Vorstellung von Glück oder Pech aufrufen und dich dabei überraschen, wie ernst du sie in einem unsicheren Moment nimmst.",
     "sections": {
       "introduction": [
+        "Eine schwarze Katze im Traum steht oft für ein Thema, das im Dunkeln bleibt und schwer greifbar ist. Es könnte ein Geheimnis sein, das du selbst vor dem Vorwurf der Dummerheit schützen musst, oder ein Gefühl der Unruhe, wenn etwas in deinem Leben noch nicht richtig in den Griff kommt.",
+        "Wenn es sich auf dich zubewegt, drückt das oft den Wunsch aus, über die Kontrolle eines unklaren Moments zu gewinnen, während flügelnde Bewegungen eher auf eine tiefe Instinktivität hindeuten. Beide Szenarien zeigen nur verschiedene Seiten der gleichen menschlichen Unsicherheit.",
         "Vor der Fahrschule fällt dir auf, dass du den Personalausweis in der anderen Jacke gelassen hast. Du rennst zurück zur Wohnung und siehst auf halber Strecke eine schwarze Katze von links nach rechts über den Gehweg laufen.",
         "Sofort hörst du deinen Großvater den alten Spruch aufsagen. Du kommst aber nicht mehr darauf, welche Richtung angeblich die bessere war. An der nächsten Ecke bleibst du stehen und wartest ernsthaft darauf, dass die Katze noch einmal zurückläuft. Dabei hat die Prüfung längst begonnen."
       ],
@@ -3656,6 +3770,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine weiße Katze kann sich im Traum so unauffällig in ihre Umgebung einfügen, dass du erst an einer kleinen Bewegung erkennst, wie nah sie dir ist.",
     "sections": {
       "introduction": [
+        "Eine weiße Katze steht oft für eine sanfte Intuition, die wie Unschuld wirkt, aber tieferliegende emotionale Distanz verdeckt. Dieses scheinbar harmlose Tier kann auf eine feine Frage unter der ruhigen Oberfläche deines eigenen Herzens hindeuten, die du kaum merkst.",
+        "Solch ein Tier kann bedeuten, dass du dich selbst von deinen eigenen Gefühlen abstoßst, während du eigentlich tief drin in dir wohnst. Es zeigt, dass du versucht bist, alles ruhig zu halten, obwohl du innerlich sehr bewegt bist. Vielleicht schätzt du deine eigene Ruhe so sehr, dass du nicht merkst, wie sehr du dich einsam fühlst.",
         "Zwischen den Reihen mit frisch gewaschenen Bettlaken läuft eine weiße Katze durch den Garten. Deine Nachbarin hat dir aufgetragen, sie vor dem ersten Gewitter ins Haus zu holen. Du gehst Reihe für Reihe ab und hältst dabei eine klappernde Dose mit Futter in der Hand.",
         "Jedes Mal, wenn sich ein Laken im Wind wölbt, glaubst du die Katze darunter zu sehen. Schließlich setzt du dich erschöpft auf die Treppe. Aus dem Wäschekorb neben deinem Knie kommt ein tiefes, zufriedenes Brummen."
       ],
@@ -3720,6 +3836,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Angriff durch eine Katze kann im Traum die Unsicherheit darüber wecken, wann aus einer willkommenen Berührung ein Zuviel geworden ist und wer es zuerst bemerkt hat.",
     "sections": {
       "introduction": [
+        "Ein Katzenangriff zeigt oft, dass du dich vor einer unberechenbaren Kraft zur Wehr setzen musst, die keine festen Regeln hat. Sie zerkratzt deine Ruhe ohne großem Grund und lässt die Wunde heilen, ohne die Verletzung anzuerkennen. Dieses Bild passt gut zu Situationen, in denen Grenzen verletzt werden, ohne dass ein offener Streit stattfindet.",
+        "Manchmal steckt dahinter die Angst, dass eine fremde Energie dich überfällt, ohne dass du es selbst merken kannst. Andere Male deutet es auf ein inneres Bedürfnis hin, deine eigene Unabhängigkeit zu verteidigen, auch wenn das schmerzhaft ist. Die Deutung hängt davon ab, ob du dich überwältigt fühlst oder energisch gegen das Unbekannte stehst.",
         "Die Katze deiner Vermieterin legt sich jedes Mal auf deine Knie, wenn ihr die Nebenkosten durchgeht. Auch heute drückt sie den Kopf gegen deine Hand und schließt die Augen. Du streichst ihr gedankenverloren über den Rücken, während du nach dem Unterschied zwischen zwei Beträgen suchst.",
         "Plötzlich fährt eine Pfote hoch und die Krallen bleiben in deinem Pullover hängen. Deine Vermieterin sagt nur, du hättest doch den Schwanz sehen müssen. Du ziehst die Hand zurück und weißt auf einmal auch die Frage zur Rechnung nicht mehr."
       ],
@@ -3784,6 +3902,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Viele kleine Kätzchen können die Freude an einer unerwarteten Aufgabe mit der Sorge verbinden, bei aller Begeisterung ein leises Bedürfnis zu übersehen.",
     "sections": {
       "introduction": [
+        "Kätzchen im Traum zeigen oft eine Mischung aus spielerischer Neugier und einer tiefen, fast kindlichen Verletzlichkeit. Dieses Bild erscheint, wenn du dich gerade in einer neuen Phase befindest, die dir sowohl Spaß bereitet als auch ein scheinbar geringes Risiko birgt. Du könntest gerade die kleinen Pflichten übernehmen, die dich testen, während du gleichzeitig hoffst, dass niemand sich Sorgen macht.",
+        "Der Grund für dieses Bild ist oft, dass du dich in einer Situation befindest, die dir eine gewisse Freiheit lässt, aber trotzdem ein unsichtbares Sicherheitsbedürfnis weckt. Vielleicht fühlst du dich in einer neuen Rolle willkommen, aber gleichzeitig suchst du instinktiv nach einer „Mutterfigur\" oder einer sicheren Basis, die dich trägt. Die Deutung verschieht sich, je nachdem, ob du das Kätzchen als eigenständig oder als hilflos empfindest. Wirst du es als neugierig und unabhängig sehen, deutet das auf einen mutigen Schritt hin. Fühlst du dich aber selbst eher als das verwunderte Wesen, das sich verfangen hat, signalisiert das, dass du vielleicht zu sehr vertraust, dass andere deine Schutzbedürftigkeit nicht mehr erkennen oder nicht mehr anerkennen werden.",
         "Die alte Kommode soll heute zum Sperrmüll. Ihr habt schon die Schubladen herausgenommen und schiebt das schwere Stück ein paar Zentimeter von der Wand weg. Dahinter liegt ein ganzer Haufen winziger Katzen auf einer verstaubten Einkaufstasche.",
         "Du zählst fünf Köpfe und zehn kleine Ohren. Dein Nachbar macht ein Foto für die Hausgemeinschaft. Erst auf dem Bildschirm entdeckst du ganz links noch einen grauen Rücken, der sich kaum von der Tasche abhebt. Du bittest alle, einen Moment ganz still zu sein."
       ],
@@ -3848,6 +3968,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine tote Katze kann im Traum die Erinnerung an ein eigenständiges Wesen wecken, dessen Kommen und Gehen deinem Alltag lange einen vertrauten Takt gegeben hat.",
     "sections": {
       "introduction": [
+        "Eine tote Katze im Traum deutet oft auf eine verzögerte oder übersehene Intuition hin. Vielleicht hast du eine wichtige Warnung oder einen Rat von dir selbst, doch er hat sich in der Hektik des Alltags verloren. Du fragst dich vielleicht, warum du diesen inneren Puls nicht früher gehört hast.",
+        "Wenn das Tier noch atmet, könnte es bedeuten, dass dein innerer Frieden noch nicht vollständig verloren ist. Falls es aber vollständig totes Erscheinung hat, zeigt dies eher die Wucht einer abrupten Einsicht. Vielleicht hast du dich zu lange in deiner eigenen Schutzschale gefangen gehalten, ohne zu erkennen, dass du jetzt eine neue Form der Verbindung zu anderen brauchst.",
         "Wenn du abends die Rollläden herunterlässt, klopft die Katze für gewöhnlich von außen gegen die Scheibe. Heute bleibt es still. Du machst das Licht auf der Terrasse an und siehst sie neben dem Topf mit dem Rosmarin liegen.",
         "Im Traum weißt du sofort, dass sie tot ist. Du öffnest die Tür, setzt dich auf die kalte Stufe und hältst eine Weile die Hand neben ihre Pfote. Im Haus läuft die Kaffeemaschine durch und schaltet sich mit einem kurzen Piepen von selbst aus."
       ],
@@ -3912,6 +4034,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Fliegen kann dir im Traum eine Freiheit geben, deren Bedeutung du erst in dem Moment erkennst, in dem du deine Richtung selbst bestimmen darfst.",
     "sections": {
       "introduction": [
+        "Fliegen im Traum zeigt oft, dass du dich fühlen musst, als wärst du frei von Lasten und Schwerkraft. Dieses Bild kann bedeuten, dass dein Ehrgeiz dich treibt, Grenzen zu überschreiten, oder dass du gerade eine Situation suchst, in der du dich nicht mehr festhalten musst. Vielleicht spürst du bereits ein starkes Selbstvertrauen, das dich dazu bringt, Aufgaben anzupacken, die sonst zu schwer wirken würden.",
+        "Jedoch deutet der Kontext unterschiedliche Seiten der Realität heraus. Wenn du dich dabei wohl fühlst, signalisiert das Fliegen, dass du bereit bist, neue Horizonte zu erkunden und Verantwortung zu übernehmen. Im Gegensatz dazu kann das Gleiten auf der Nase oder das Gefühl, unkontrolliert zu fallen, zeigen, dass du Angst vor dem Verlassen des sicheren Bodens hast. In diesem Fall steht der Traum weniger über der Freiheit, sondern eher über der Angst, dass andere deine Entscheidungen nicht nachvollziehen oder deine Risiken für zu groß halten.",
         "An der roten Fußgängerampel wippst du von den Fersen auf die Zehenspitzen. Beim dritten Mal kommst du mit den Schuhen nicht mehr auf dem Boden an. Du steigst langsam über die wartenden Autos, siehst das grüne Dach des Zeitungskiosks und riechst im Vorbeifliegen den Duft der frischen Waffeln vom Markt.",
         "Als die Ampel umspringt, gehen alle Menschen unten geradeaus weiter. Du willst schon hinterher, da entdeckst du zwischen zwei Häusern einen Innenhof mit einem gelben Klavier und biegst nach rechts ab."
       ],
@@ -3976,6 +4100,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein sehr hoher Flug kann im Traum einen Überblick ermöglichen, bei dem du allmählich die Einzelheiten verlierst, die dir unten auf der Erde Orientierung geben.",
     "sections": {
       "introduction": [
+        "Der Traum, hoch zu fliegen, deutet oft auf einen überwältigenden Ehrgeiz hin, der den Träumer dazu bewegt, den Horizont seiner aktuellen Möglichkeiten weit zu verschieben. Dieses Bild der Erhebung spiegelt nicht nur Selbstvertrauen wider, sondern zeigt auch eine bewusste Distanzierung von den greifbaren Sorgen, die uns am Boden halten.",
+        "Ein zentrales Merkmal dieses Fluges ist die absolute Freiheit von Erdanziehung, was direkt mit einem inneren Konflikt zwischen dem Wunsch nach transcendenter Freiheit und der Angst vor dem Absturz verbunden ist. Zwei unterschiedliche Gefühle können diese Deutung fundamental verschieben: während das Gefühl des Triumphs den Traum als bewusste Befreiung aus engen Rahmen interpretiert, deutet das Gefühl der Schwere oder des Kontrollverlusts darauf hin, dass der Ehrgeiz geradezu überdrüssig und isolierend wirkt. Die Deutung hängt also davon ab, ob der Flug als befreiende Handlung oder als schwebende Gefahr erlebt wird.",
         "Erst siehst du auf dem Dach eures Hauses noch die beiden schiefen Antennen. Dann kannst du den ganzen Straßenzug mit einem Blick erfassen und entdeckst, dass der Bus zur Arbeit einen gewaltigen Bogen fährt. Du steigst weiter auf, bis der Fluss wie ein heller Faden zwischen den Feldern liegt.",
         "Es ist herrlich still hier oben. Als du deiner Tochter zuwinken willst, findest du zwischen den roten Dächern den Schulhof nicht mehr. Du hattest ihr versprochen, um zehn Uhr von oben nach ihr zu schauen."
       ],
@@ -4040,6 +4166,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Flug über Wasser kann dich im Traum mit der Frage beschäftigen, wie nah du einer bewegten Erfahrung kommen möchtest, ohne schon ganz in sie einzutauchen.",
     "sections": {
       "introduction": [
+        "Das Fliegen über Wasser zeigt oft, wie du dich zwischen der Lust auf eine befreite Haltung und der Angst vor der Tiefe einer Situation bewegst. Die glatte Oberfläche suggeriert einen besseren Überblick, als wenn du im normalen Alltag stehst, doch die Wassertiefe deutet gleichzeitig auf starke, vielleicht überwältigende Emotionen hin.",
+        "In diesem Bild hast du die Kontrolle, die Gefühle sind aber immer noch tief verwurzelt. Das Erstaunliche an diesem Traum ist, dass du nicht auf den Boden triffst, sondern die Oberfläche durchquerst. Das bedeutet, dass du die Möglichkeit hast, deine emotionale Last leicht zu machen, ohne dass sie dich komplett erdrückt.",
         "Beim Anlauf ins Meer hast du dich kräftig vom nassen Sand abgestoßen. Jetzt fliegst du in Badehose über die erste Welle hinweg und kommst auch hinter der zweiten noch nicht ins Wasser. Die Zehen werden kühl vom Sprühnebel.",
         "Unter dir schwimmt ein Mann mit einer gelben Badekappe in aller Ruhe auf eine Boje zu. Du versuchst, genau über seinem Kopf zu bleiben. Als er sich auf den Rücken dreht, entdeckt er dich und fragt, ob du eigentlich noch ins Wasser kommen willst."
       ],
@@ -4104,6 +4232,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ohne Flügel zu fliegen kann im Traum ein Können erlebbar machen, das dir ganz selbstverständlich erscheint, bis jemand fragt, wie du es eigentlich machst.",
     "sections": {
       "introduction": [
+        "Fliegen ohne Flügel im Traum zeigt oft eine unerwartete Handlungsfähigkeit, die über deine gewohnten Fähigkeiten hinausgeht. Vielleicht fühlst du dich gerade stark genug, um Hindernisse zu meistern, ohne dass du dafür die üblichen Begriffe brauchst. Diese Erfahrung kann eine Art geistliche Möglichkeit sein, die dir hilft, alte Grenzen zu überwinden.",
+        "Solch ein Traum kann auch Einbildungskraft oder inneres Vertrauen ohne vertrauten Halt bedeuten. Wenn du dich plötzlich wohl fühlst, obwohl du keine sichtbare Unterstützung hast, könnte das ein Zeichen für eine neue innere Stärke sein. Die Deutung hängt davon ab, ob du dich dabei sicher oder überrascht fühlst. Ein Gefühl der Kontrolle deutet auf Wachstum hin, während Unsicherheit auf die Notwendigkeit zeigt, deine eigene Basis zu finden.",
         "Beim ersten Versuch hältst du noch die Einkaufstüten in beiden Händen. Du willst über eine breite Pfütze springen und bleibst mit angewinkelten Knien in der Luft. Als du die schweren Tüten auf einer Gartenmauer abstellst und die Finger ausstreckst, steigst du höher.",
         "Ein paar Kinder vom Spielplatz beobachten dich und wollen sofort wissen, wie das geht. Du landest neben der Rutsche, stellst dich noch einmal genauso hin und beginnst eine ausführliche Erklärung. Ausgerechnet jetzt bleiben beide Füße fest im Kies stehen."
       ],
@@ -4168,6 +4298,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Absturz mitten im Flug kann deinen Blick auf die kurze Sekunde lenken, in der eine vertraute Fähigkeit plötzlich nicht mehr selbstverständlich für dich war.",
     "sections": {
       "introduction": [
+        "Wenn du beim Fliegen fällst, könnte das bedeuten, dass du eine aufsteigende Situation gerade noch beherrschst, aber unsicher bist, dass du den Schwung wirklich halten kannst. Es ist oft das Gefühl, auf einer Wolke zu sein, doch plötzlich kommt das Erdreich näher, als erwartet. Dieses Bild spiegelt eine innere Spannung wider, in der dein Glaube an deine Fähigkeiten auf ein Wackeln gerät, während der Erfolg noch greifbar scheint. Vielleicht hast du gerade einen Impuls, der dich höher heben sollte, doch du hast gerade keine volle Kontrolle über die Situation.",
+        "Zwei Gefühle lenken die Deutung in völlig verschiedene Richtungen. Wenn das Fallen mit Scham und Angst verbunden ist, zeigt es oft eine tiefe Unsicherheit, ob du die Verantwortung für einen Erfolg tragen kannst, der noch nicht vollständig realisiert ist. Das Gefühl wäre hier wie ein schwerer Fall in die Selbstdoubt. Gefühle von Erleichterung oder Erstaunen hingegen deuten darauf hin, dass das Fallen eigentlich eine Begegnung mit der Realität war. Vielleicht war die Flugphase nur eine Illusion, die nun endet, weil du endlich realistisch werden musst. Das bedeutet nicht, dass du gescheitert bist, sondern dass du eine neue Perspektive gefunden hast, die ehrlicher ist als das Fliegen.",
         "Du hast auf dem Weg zum Büro schon drei Häuserblocks in der Luft zurückgelegt. Für die Kurve am Sportplatz reicht eine kleine Drehung der Hüfte und vor der Bahnbrücke ziehst du wie jeden Morgen die Knie an. Dann ruft von unten ein Kollege deinen Namen.",
         "Du drehst dich um, willst ihm lässig zuwinken und verlierst dabei den ganzen Schwung. Die Dächer kommen erschreckend schnell näher. Im letzten Augenblick siehst du die gestreifte Markise des Cafés, in dem ihr euch sonst vor der Arbeit trefft."
       ],
@@ -4232,6 +4364,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Beim Fallen kann im Traum für einen Augenblick jede Gewissheit darüber verschwinden, was dich beim nächsten Schritt trägt und woran du dich festhalten kannst.",
     "sections": {
       "introduction": [
+        "Falls im Traum zeigen oft, dass du dich in einer Situation verfangen fühlst, in der du den Griff zur Kontrolle verlierst. Das Bild des Absturzens spiegelt wider, wie stark du dich verletzter und unsicher fühlst, wenn der Boden unter deinen Füßen wegschwindet. Es deutet darauf hin, dass du gerade vor einer unerwarteten Veränderung schutzlos stehst und nicht weißt, wie du dich wieder stabilisieren sollst.",
+        "Die Deutung wandelt sich je nachdem, ob du dich während des Falls panisch wehrst oder entspannt ausgleitest. Wenn dich pure Angst treibt, die Situation nicht mehr zu beeinflussen, signalisiert das eine tiefe innere Unsicherheit, die dich lähmt. Träumst du jedoch, dass du kontrolliert landest, zeigt das, dass du die Kraft hast, auch in chaotischen Momenten das Gleichgewicht zu halten. Die Gefühle im Traum bestimmen also, ob das Erlebnis als Warnung vor Paralyse oder als Hinweis auf geistige Flexibilität erscheint.",
         "Du trägst einen vollen Wäschekorb in die Küche und kannst über den Rand gerade noch die Uhr an der Wand sehen. Zwischen Flur und Küche ist eine niedrige Schwelle, über die du schon tausendmal gestiegen bist. Heute geht dein Fuß dahinter ins Leere.",
         "Du fällst und fällst, während ein einzelner roter Strumpf neben dir in der Luft bleibt. Du hast erstaunlich viel Zeit, über den zweiten Strumpf nachzudenken. Erst als du die Hände vom Korb löst, merkst du, wie schnell du eigentlich unterwegs bist."
       ],
@@ -4296,6 +4430,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein langer Sturz aus großer Höhe kann die Zeit zwischen einer folgenreichen Entscheidung und dem Moment spürbar machen, in dem du endlich das Ergebnis erfährst.",
     "sections": {
       "introduction": [
+        "Wenn du aus großer Höhe fälltst, deutet dies oft auf eine tiefe Sorge hin, dass dein bisheriger Erfolg plötzlich schwinden kann. Dieses Bild spiegelt wider, wie sehr du Angst hast, das Vertrauen der anderen zu verlieren, sobald du einen Schritt zu weit machst. Die Höhe symbolisiert deine Sicherheit, während das Fallen die Angst vor einem plötzlichen Absturz zeigt.",
+        "Dass du dich nicht nur für den Fall, sondern auch für das Wanken sorgst, erklärt, wie stark deine eigene Unsicherheit wirkt. Einerseits schämst du dich, weil andere deinen Rückzug bemerken; andererseits ärgert es dich, dass du selbst nicht sicher sein kannst. Diese innere Zerrissenheit kann dazu führen, dass du lieber scheiterst, als dass jemand anderes dein Scheitern beobachtet.",
         "Vom Riesenrad aus erkennst du sogar die Farbe der Mütze, die dein Bruder unten am Kassenhäuschen trägt. Du beugst dich ein wenig vor, um ihm zu winken. Plötzlich sitzt du auf nichts mehr.",
         "Die Gondel fährt ohne dich weiter und du fällst so langsam, dass du in aller Ruhe die einzelnen Buchstaben auf dem Dach der Geisterbahn lesen kannst. Es reicht sogar noch für den Gedanken, dass dein Bruder gleich erschrecken wird. Warum schaut er eigentlich immer noch auf sein Handy?"
       ],
@@ -4360,6 +4496,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wer im Traum von einem Gebäude fällt, erlebt vielleicht einen überraschenden Wechsel der eigenen Stellung in einer Gemeinschaft, die bisher ganz selbstverständlich schien.",
     "sections": {
       "introduction": [
+        "Vom Gebäude zu fallen deutet oft auf eine unerwartete Verschiebung hin, die deine bisher gewohnte Rolle in einem Team oder einer Gruppe verändert. Vielleicht schien deine Stelle fest und sicher, doch plötzlich musst du neu aufstellen, ohne dass du vorher gewusst hast, dass das Fundament unsicher ist.",
+        "Diese Angst vor dem Absturz kann mit der Sorge zusammenhängen, dass eine lange Vertrautheit bald in Unsicherheit mündet. Ein Gefühl der Sicherheit wird durch das Angstgefühl vor dem Fallen ersetzt, was die Deutung von einer einfachen Warnung in eine tiefere Reflexion über die eigene Abhängigkeit verwandelt.",
         "Auf dem Flachdach eures Mietshauses soll heute das erste gemeinsame Frühstück stattfinden. Du hast zwei Klappstühle hochgetragen und versuchst gerade, die karierte Tischdecke an einer Ecke festzuklemmen. Ein kräftiger Windstoß und schon kippst du über die niedrige Mauer.",
         "Im dritten Stock streicht ein Mädchen sein Pausenbrot, im zweiten läuft der Fernseher. Vor dem Fenster im ersten Stock hängst du plötzlich in der Luft. Hinter der Gardine steht ein Mann, der dir seit Jahren im Treppenhaus begegnet. Er zieht die Gardine zu."
       ],
@@ -4424,6 +4562,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du unvermittelt ins Wasser fällst, kann die erste Bewegung nach dem Eintauchen zeigen, wie du mit einer ungeplanten Aufgabe zurechtkommst.",
     "sections": {
       "introduction": [
+        "Das plötzliche Eintauchen ins Wasser in einem Traum deutet oft auf ein unerwartetes Gefühl von Verwundbarkeit hin, als würde man plötzlich in einen Zustand voller Unsicherheit geraten. Es ist, als würde man einen festen Anker verlieren und sich in eine unberechenbare Strömung begeben, ohne vorher wissen zu können, ob das Wasser tief genug ist, um zu ertrinken oder ob es sanft genug ist, um zu schwimmen.",
+        "Dieses Bild zeigt meist einen inneren Konflikt zwischen dem Drang nach Sicherheit und dem ungewollten Verlust der Kontrolle über die eigene emotionale Distanz. Wenn das Wasser in diesem Traum ruhig ist, kann es bedeuten, dass du dich freiwillig einer neuen, intensiven Beziehungsgeschichte überliehst, ohne alle vorherigen Abschnitte zu kennen. Wenn es jedoch wild und dunkel wirkt, spiegelt es vielleicht eine Angst wider, dass eine scheinbar kleine Entscheidung plötzlich alles aus dem Gleichgewicht bringt, weil du keine Möglichkeit mehr hast, dich zurückzuziehen oder die Situation zu steuern.",
         "Du möchtest vom Steg aus ein Foto von den Enten machen. Auf dem Bildschirm sind gerade alle sechs Küken zu sehen, da gibt unter deinem linken Schuh ein Brett nach. Der See ist erstaunlich warm.",
         "Deine Jacke bläht sich auf, aus der Tasche steigt ein Kassenbon an die Oberfläche und du greifst ihm hinterher. Am Ufer ruft jemand deinen Namen. Erst als du dich nach der Stimme umdrehst, merkst du, dass deine Knie den Sand berühren. Du könntest hier bequem stehen."
       ],
@@ -4488,6 +4628,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Das plötzliche Erwachen beim Fallen kann zwei Erinnerungen eng miteinander verbinden, den letzten unsicheren Schritt im Traum und den ersten sicheren Kontakt mit der Matratze.",
     "sections": {
       "introduction": [
+        "Das Fallen und sofortiges Aufwachen deutet oft auf eine akute, fast greifbare Anspannung hin, die den Schlaf unterbricht. Dieses plötzliche Aufschrecken entsteht meist durch ein innerer Druck, der sich kaum noch in Worte fassen lässt, bis er den Schlafzustand destabilisiert. Der Körper reagiert, als wäre er bereits bereit, sich zu bewegen, während das Bewusstsein erst noch im Übergang steckt.",
+        "Die Deutung verschieht sich, wenn du dich dabei besonders panisch fühlst, statt nur erschöpft. Panik zeigt oft, dass die Angst vor dem Verlassen des Sicherheitsraums stärker ist als die Erschöpfung selbst. Du ängstigst dich vielleicht davor, dass etwas Unkontrollierbares aus dem Schlaf herausbrechen könnte. Diese Schreckreaktion ist meist ein Warnzeichen für eine drohende Überlastung, die nicht mehr ruhig ausgehalten werden kann.",
         "Der Zug steht schon am Bahnsteig. Du trägst einen Pappbecher Kaffee in der rechten Hand und willst mit dem linken Fuß einsteigen. Zwischen Waggon und Bahnsteig öffnet sich ein Spalt, breit genug für deinen ganzen Körper. Du sackst weg.",
         "Noch bevor der Deckel vom Becher fliegt, sitzt du im Bett und hältst eine Ecke der Bettdecke so fest, dass deine Finger wehtun. Neben dir schläft jemand friedlich weiter. Auf der roten Leuchtanzeige des Weckers ist seit deinem letzten Blick kaum eine Minute vergangen."
       ],
@@ -4552,6 +4694,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Höhenangst im Traum kann einen Unterschied zwischen dem zeigen, was du dir selbst zutraust, und dem Tempo, das deine Begleitung für selbstverständlich hält.",
     "sections": {
       "introduction": [
+        "Höhenfurcht im Traum zeigt oft, dass du dich in einer Situation befindest, in der es aussieht, als stünde alles auf dem Karussell. Der Eindruck, an der Spitze zu stehen, wenn man eigentlich noch nicht so weit vorgerückt ist, ist ein sehr häufiges Gefühl. Es wirkt, als wärst du gerade erst dabei, das Fundament zu legen, während andere schon das Dach betrachtet.",
+        "Der innere Kampf zeigt sich oft darin, dass du dich fürchtest, den Boden zu verlieren, obwohl du eigentlich gut unterwegs bist. Dieser Konflikt entsteht, wenn du die eigene Leistung unterbewertet, während andere ihre Fortschritte sofort sehen. Ein großer Unterschied ergibt sich dabei zwischen der Angst, herunterzufallen, und dem Befinden, dass man den Boden schon verlassen hat. Je nachdem, ob du in Angst vor dem Nichts oder in Freude am Aufstieg betrachtest, kannst du das Bild ganz anders deuten.",
         "Der Aufzug braucht nur acht Sekunden bis zur Aussichtsplattform. Oben angekommen, läuft deine kleine Nichte schnurstracks auf den gläsernen Boden zu und legt sich bäuchlings darauf. Sie möchte dir zeigen, wie winzig die Busse unten aussehen. Schon beim Gedanken an den nächsten Schritt beginnen deine Knie zu zittern.",
         "Hinter dir fragt jemand ziemlich ungeduldig, ob du bitte den Ausgang freimachen könntest. Du drückst dich an die Wand und überlegst ernsthaft, wie lange du hier oben bleiben müsstest, damit sich der Eintrittspreis für euch beide wenigstens gelohnt hat."
       ],
@@ -4616,6 +4760,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Verfolgung ohne erkennbares Gesicht kann die Anstrengung sichtbar machen, sich dauernd einen kleinen Vorsprung vor etwas Drängendem sichern zu müssen.",
     "sections": {
       "introduction": [
+        "Wenn du in einem Traum verfolgt wirst, deutet das oft auf eine Situation hin, die du unbewusst oder doch nur zu spät erkennst. Die Verfolgung zeigt meist, dass ein innerer Druck entsteht, weil ein Problem, das eigentlich bereits gelöst ist, plötzlich wieder auftaucht und deine Sicherheit in Frage stellt. Dieses Bild steht für ein Gefühl der Ohnmacht, wenn es dir scheint, als könntest du dem Geschehen nicht entkommen.",
+        "Wenn du lieber fliehst, deutet das auf eine Flucht vor Verantwortung oder Schuldgefühlen hin, die du lieber unterdrücken willst. Wenn du dagegen stehst, zeigt das oft, dass du dich aktiv gegen eine unerwartete Herausforderung wendest, die du nicht vermeiden kannst. Beide Reaktionen sind menschlich, aber sie verändern völlig, wie du den Konflikt im Alltag bewältigen wirst.",
         "Du kennst die Abkürzung durch den Hinterhof der Apotheke. Am Fahrradständer links, an den Mülltonnen vorbei und durch das schmale Tor zum Markt. Hinter dir klappern Absätze auf dem Pflaster. Sobald du langsamer wirst, verstummen sie auch.",
         "Du läufst jetzt so schnell, dass die Einkaufstasche gegen dein Knie schlägt. Am Ende der Gasse erkennst du erleichtert das grüne Kreuz der Apotheke. Dann fällt dir ein, dass du genau an dieser Stelle eben schon einmal losgelaufen bist. Diesmal ist das Tor zum Hinterhof offen geblieben."
       ],
@@ -4680,6 +4826,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Mann, der dir im Traum folgt, kann dich mit der Frage beschäftigen, wann du deiner eigenen Wahrnehmung genug vertraust, um Unterstützung zu suchen.",
     "sections": {
       "introduction": [
+        "Der Mann, der dich im Traum verfolgt, zeigt oft einen inneren Konflikt zwischen der Angst vor Hilfe und dem Wunsch, diese selbst zu finden. Diese Verfolgung bedeutet nicht, dass du allein sein musst, sondern dass du dich vielleicht zu sehr auf deine eigene Stärke verlassen hast.",
+        "Wenn du fliehst, verdeckst du damit deine eigene Fähigkeit, andere zu bitten. Wenn du ihm zulässt, dich zu berühren, öffnest du die Tür für eine echte Verbindung. Beide Wege sind möglich, und nur du weißt, was für dich besser ist.",
         "An der Haltestelle hat er noch Zeitung gelesen. Jetzt siehst du den Mann mit der hellen Jacke zum dritten Mal im Spiegel eines geparkten Autos. Du wechselst die Straßenseite und hörst wenige Augenblicke später hinter dir das Knirschen des gleichen losen Pflastersteins.",
         "Vor deinem Hauseingang holst du den Schlüssel heraus. Drüben brennt noch Licht im Kiosk. Du willst hinübergehen und die Verkäuferin bitten, kurz bei dir zu bleiben. Während du schon die Hand an der Ladentür hast, suchst du nach einer möglichst unauffälligen Erklärung."
       ],
@@ -4744,6 +4892,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Tier auf deinen Fersen kann dir zeigen, wie fein du auf Signale reagierst, für die du noch keine passenden Worte gefunden hast.",
     "sections": {
       "introduction": [
+        "Ein Tier, das dich jagt, zeigt oft, wie stark ein instinktiver Gedanke oder eine emotionale Welle dein bewusstes Denken verdrängt. Du fühlst dich vielleicht in einer Situation überwältigt, in der du keine Zeit mehr hast, die Situation zu analysieren, sondern nur noch flüchten musst. Der Drang, die Verfolgung zu enden, steht stellvertretend für den inneren Kampf gegen einen impulsiven Trieb, der dich außer Kontrolle bringt.",
+        "Diese Verfolgung ändert die Deutung je nachdem, ob das Tier furchterregend oder gewalttätig wirkt. Fällt dir der Drang, es zu fangen, ist es ein Zeichen von Selbstbehauptung und dem Wunsch, einen impulsiven Neigung zu beherrschen. Fühlst du dich hingegen hilflos gefesselt, deutet das auf einen inneren Konflikt hin, bei dem du dich nicht mehr gegen den Impuls wehren kannst, sondern von ihm überwältigt wirst.",
         "Zwischen den Bäumen knackt es im Takt deiner Laufschuhe. Du ziehst einen Kopfhörer aus dem Ohr und bleibst stehen. Etwas Großes schnaubt im Gebüsch. Als du wieder anläufst, setzt sich der dunkle Rücken neben dem Waldweg ebenfalls in Bewegung.",
         "Du schlägst einen Haken um eine Bank und siehst jetzt vier kräftige Beine, die mühelos mit dir Schritt halten. Kurz vor der Schranke am Parkplatz überholt dich das Tier. Es stellt sich quer über den Weg und wartet, bis du endlich bei ihm angekommen bist."
       ],
@@ -4808,6 +4958,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Monster kann im Traum mehrere schwer vereinbare Eindrücke zu einer einzigen Gestalt verbinden, vor der du dich plötzlich mit aller Kraft in Sicherheit bringen willst.",
     "sections": {
       "introduction": [
+        "Ein Monster im Traum steht oft für ein Problem, das durch Vermeidung größer geworden ist und nun übersteigerte Angst oder Scham auslöst. Es kann ein unsichtbarer Konflikt sein, der sich durch das Ignorieren verschlimmert hat, bis er sich wie eine bedrohliche Präsenz anfühlt. Dieses Bild zeigt, dass die eigentliche Gefahr nicht in der äußeren Bedrohung liegt, sondern in der Haltung des Vermeidendens.",
+        "Jeder kann sich anders damit auseinandersetzen: Wer die Flucht wählt, deutet dies auf eine tiefe Scheu vor der Konfrontation mit den eigenen Ängsten hin. Ein anderer könnte den Kampf annehmen, was auf einen inneren Willen zur Wahrheit deutet. Beide Deutungen bleiben möglich, da die Bedeutung davon abhängt, wie du mit der Situation umgehst.",
         "Zuerst sieht es aus wie ein großer Haufen Mäntel auf der Rolltreppe. Dann schiebt sich eine Hand aus einem der Ärmel und greift nach deinem Rucksack. Du rennst durch die leere Spielwarenabteilung, biegst bei den Puzzles ab und hörst aus dem Lautsprecher die Stimme deiner früheren Musiklehrerin.",
         "Sie sagt, du sollst auf sie warten. Im Spiegel an der nächsten Säule siehst du, dass die Mäntel inzwischen bis an die Decke reichen. Aus jedem einzelnen Kragen kommt jetzt genau dieselbe ruhige Stimme."
       ],
@@ -4872,6 +5024,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du dich im Traum vor jemandem verbirgst, kann der Wunsch nach einer ungestörten Pause mit der Hoffnung zusammenfallen, dass jemand dein Fehlen bemerkt.",
     "sections": {
       "introduction": [
+        "Das Versteckspiel deutet oft auf einen inneren Wunsch nach mehr Privatsphäre hin, ohne dass du es als Konflikt bezeichnen willst. Vielleicht fühlst du dich gerade überfordert, weil die Erwartungen anderer zu groß sind, und suchst unbewusst einen Rückzugsort. In diesem Moment ist das Verstecken nicht unbedingt Angst, sondern eher eine bewusste Entscheidung, um deine eigene Energie zu schonen.",
+        "Doch je nachdem, wer dich sieht, ändert sich die Bedeutung ganz anders. Steht ein vertrauter Mensch hinter dem Versteck, könnte das deine Hoffnung sein, dass er dich versteht, ohne dass du ihn warnen musst. Ist es aber ein Fremder oder jemand, der dich verletzen könnte, dann zeigt das Bild eher Unsicherheit und die Angst, dass du nicht gefunden wirst, falls du dich zu sehr zurückziehst. Die Gefühle bestimmen also, ob das Verstecken Schutz bedeutet oder Verlassenheit.",
         "Im Vereinsheim wird dein Name gerufen. Eigentlich sollst du nur kurz nachsehen, ob die zweite Kanne Kaffee schon fertig ist. Stattdessen sitzt du hinter dem schweren Bühnenvorhang auf einer Kiste mit vergessenen Kostümen und hältst den Atem an.",
         "Jemand schiebt die Kaffeetassen auf dem Servierwagen zusammen. Dein Handy leuchtet durch die dünne Hosentasche hindurch auf und wirft einen blassen Fleck auf den roten Samt. Du legst beide Hände darüber. Dann hörst du deine beste Freundin sagen, dass sie längst weiß, wo du steckst."
       ],
@@ -4936,6 +5090,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Haus kann im Traum zeigen, woran du Zugehörigkeit erkennst, wie viel Raum verschiedene Menschen bei dir einnehmen und wo du selbst zur Ruhe kommst.",
     "sections": {
       "introduction": [
+        "Ein Haus in einem Traum steht oft für deine innere Welt, dein Gefühl der Sicherheit und die Verbindung zu deinen Familienwurzeln. Es symbolisiert auch deine eigene Identität und den Raum, in dem deine Erinnerungen sowie deine tiefsten Gefühle leben und sich formen.",
+        "Die Art, wie du mit dem Haus umgehst, verrät mehr über deinen inneren Zustand als die bloße Anwesenheit des Gebäudes selbst. Wenn das Haus leer ist, könnte das auf eine Phase hinweisen, in der du dich selbst neu erfinden musst. Ist es jedoch zerstört oder eingegangen, deutet das oft auf Unsicherheiten hin, die deine persönliche Stabilität berühren.",
         "Die Klingelschilder sind aus Messing und auf keinem steht dein Name. Trotzdem gehst du durch die Haustür, streifst die Schuhe ab und stellst sie wie immer unter die Heizung. Erst beim Blick auf die geblümte Tapete fällt dir auf, dass du dieses Haus noch nie betreten hast.",
         "Aus der Küche ruft eine Frau, ob du auch einen Teller Suppe möchtest. Du kennst ihre Stimme gut genug, um an der Art ihrer Frage zu hören, dass sie längst einen zweiten Teller auf den Tisch gestellt hat."
       ],
@@ -5000,6 +5156,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein altes Haus kann dich vor die Frage stellen, welche übernommenen Gewohnheiten dich heute noch tragen und welche du inzwischen gern auf deine Weise gestalten würdest.",
     "sections": {
       "introduction": [
+        "Ein altes Haus in einem Traum steht oft für eine Identität, die noch nicht vollständig ausgemacht ist. Es kann eine Geschichte aus der Vergangenheit sein, die du jetzt wiederentdeckst, oder ein Fundament, das dringend Aufmerksamkeit braucht. Vielleicht schätzt du deine Wurzeln, weil sie dir Sicherheit geben, oder du spürst, dass Teile deiner Persönlichkeit verstaubten.",
+        "Je nach deiner Beziehung zu dieser Vergangenheit ändert sich die Bedeutung entscheidend. Wenn das Haus schief steht oder bröckelt, deutet das oft auf Unsicherheit hin, die dich dazu bringt, dich auf deine alten Gewohnheiten zu verlassen. Umgekehrt kann ein gut erhaltenes Haus symbolisieren, dass du diese Vergangenheit als stabile Basis für neue Entscheidungen nutzen willst. Es kommt also darauf an, ob das Gebäude dir Trost bietet oder ob es dich daran hindert, eine andere Zukunft zu bauen.",
         "Unter der ersten Lage Tapete kommt eine zweite mit braunen Segelbooten zum Vorschein. Du setzt den Spachtel etwas tiefer an und entdeckst neben dem Türrahmen eine Reihe kleiner Bleistiftstriche. Neben jedem steht ein Datum und der Name Hanna.",
         "Der oberste Strich reicht dir gerade bis zur Schulter. Von draußen ruft der Maler, dass er jetzt mit der weißen Farbe anfangen möchte. Du hast keine Ahnung, wer Hanna ist. Trotzdem stellst du den Eimer vor die Tür und bittest ihn um eine weitere halbe Stunde."
       ],
@@ -5064,6 +5222,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein neues Haus im Traum kann dir Gelegenheit geben, eine kommende Lebensphase schon einmal zu bewohnen und dabei die Grenzen deiner bisherigen Pläne zu entdecken.",
     "sections": {
       "introduction": [
+        "Ein neues Haus in einem Traum steht oft für den Wunsch nach einer frischen Identität oder veränderten Lebensumstände. Es symbolisiert einen seelischen Raum, der noch fremd und unbekannt ist, in dem du dich gerade neu zu Hause fühlen musst. Dieses Gefühl der Neuheit zeigt, dass dein Inneres eine Transformation durchläuft, die noch nicht vollständig sichtbar ist.",
+        "Oft verbirgt sich hinter diesem Bild ein innerer Konflikt zwischen Sicherheit und Veränderung. Einerseits möchtest du dich in diesem neuen Raum wohlfühlen, andererseits hast du Angst, dass die alten Gewohnheiten verloren gehen. Diese Spannung zwischen dem bekannten selbst und der ungewissen Zukunft bestimmt, ob das Haus als Quelle der Hoffnung oder als Ort der Verunsicherung erscheint.",
         "Die erste Pizza im neuen Haus esst ihr auf der breiten Fensterbank. Im Wohnzimmer riecht es nach frischem Holz und draußen fährt zum ersten Mal die Straßenbahn vorbei, die dich künftig zur Arbeit bringen soll. Du klappst den Zollstock aus und misst die Wand zwischen den beiden Fenstern.",
         "Für euren langen Esstisch fehlen genau elf Zentimeter. Beim zweiten Messen sind es sogar zwölf. Auf einmal kannst du an nichts anderes mehr denken als an die acht Leute, die jeden zweiten Freitag mit dir an diesem Tisch Karten spielen."
       ],
@@ -5128,6 +5288,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein brennendes Haus kann die Sorge um einen vertrauten Lebensbereich verdichten und dich überraschend genau daran erinnern, für wen du dich verantwortlich fühlst.",
     "sections": {
       "introduction": [
+        "Ein brennendes Haus zeigt oft, wie sehr du dich selbst in deiner eigenen Situation verschleiert hast und die Gefahr, die um dich herum lauert, kaum bemerkst. Diese brennende Umgebung steht für eine emotionale Überlastung, die dich dazu bringt, deine eigene Sicherheit zu opfern, wenn du glaubst, sie zu verlieren. Der Wille, aus der Flammenfängerrolle herauszutreten, deutet auf einen inneren Konflikt hin, der dich zwingt, zwischen dem Erhalten deines Status quo und der Notwendigkeit einer heftigen Veränderung zu wählen. Ein Gefühl der Panik kann bedeuten, dass du dich vor der Unvorhersehbarkeit der Zukunft fürchtest, während ein Gefühl der Enttäuschung darauf hindeutet, dass du dich selbst überlastet hast.",
+        "Beide Gefühle ändern die Deutung grundlegend, denn ein brennendes Haus bedeutet nicht immer Zerstörung, sondern oft auch eine notwendige Läuterung. Die Angst vor dem Aufgehen des Hauses zeigt, wie sehr du dich selbst verschleierst, wenn du die Gefahr um dich herum kaum bemerkst. Ein Gefühl der Enttäuschung deutet darauf hin, dass du dich selbst überlastet hast.",
         "Barfuß stehst du auf dem Gehweg gegenüber und zählst die Köpfe unter den silbernen Decken. Drei Erwachsene, zwei Kinder und die Nachbarin mit ihrem kleinen Hund. Aus einem Fenster im Obergeschoss schlagen orangefarbene Flammen. Plötzlich fällt dir ein, dass du den alten Herrn aus dem Erdgeschoss noch gar nicht gesehen hast.",
         "Du rufst seinen Namen so laut, dass sich alle nach dir umdrehen. Von hinten legt dir jemand eine schwere Jacke um die Schultern. Es ist der alte Herr selbst, der dir seine Jacke gebracht hat."
       ],
@@ -5192,6 +5354,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein leeres Haus kann dir zeigen, wie deutlich sich die Anwesenheit vertrauter Menschen noch in den Spuren ihrer täglichen Gewohnheiten abzeichnet.",
     "sections": {
       "introduction": [
+        "Ein leeres Haus im Traum deutet oft auf einen Zustand hin, in dem du dich selbst noch nicht als jemanden vollends erfahren hast. Es ist ein Platz, der zwar bereitsteht, aber noch keine eigene Wohnkultur entwickelt hat. Viele fühlen sich darin nicht als Eigentümer, sondern eher als Besucher in einem eigenen Zuhause, das noch wassertrinken muss.",
+        "Manchmal spiegelt diese Leere eine tiefe Einsamkeit wider, als wären die Wände zu still, um die eigenen Gedanken widerhallen zu lassen. In anderen Momenten kann sie ein Signal sein, dass ein wichtiger Teil deiner Persönlichkeit noch nicht gefunden wurde, der einfach nur eine Wohnung sucht. Die Deutung verschiebt sich je nachdem, ob du in diesem Haus allein stehst oder jemanden erwartet, der es endlich füllen könnte.",
         "Du bist nur noch einmal zurückgekommen, um den Zählerstand abzulesen. Der Kühlschrank ist weg und auf den Küchenfliesen siehst du vier kleine Rostflecken. An der Wand im Flur zeichnet sich ein heller Kreis ab, wo früher die große Uhr hing.",
         "Du liest die Zahlen auf dem Stromzähler laut vor, damit du sie dir bis zum Auto merken kannst. Deine eigene Stimme kommt so deutlich aus dem Wohnzimmer zurück, dass du mitten in der Zahlenfolge eine Pause machst. Zum ersten Mal hörst du, wie hoch die Decken hier eigentlich sind."
       ],
@@ -5256,6 +5420,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Besuch im Elternhaus kann im Traum die Erinnerung an eine früh übernommene Rolle mit deinen heutigen Möglichkeiten verbinden, selbst über Nähe und Abstand zu entscheiden.",
     "sections": {
       "introduction": [
+        "Das Elternhaus im Traum fungiert oft als Spiegelbild für die tief verwurzelten Muster, die du seit Kindertagen unbewusst nachbildest. Es steht stellvertretend für den Kern deiner Identität und zeigt, wie stark dein inneres Kompass noch von diesen frühen Erfahrungen geleitet wird.",
+        "Je nachdem, ob das Haus als sicherer Platz oder als grelles Gefängnis erscheint, verrät die Deutung etwas anderes. Befindet du dich dort, ohne dass etwas stört, deutet das auf eine echte, tiefenpsychologische Geborgenheit hin, die dich stabil hält. Fühlt sich das Zimmer hingegen wie eine Falle an, wo du dich verstecken musst, signalisiert das oft einen inneren Widerstand gegen deine eigene Entwicklung. Vielleicht suchst du unbewusst nach einer Entladung aus der Rolle, die du als Kind spielen musstest, und träumst davon, diese Last endlich zu werfen.",
         "Du hast den Nachtisch mitgebracht und parkst deinen Wagen in der Einfahrt des Elternhauses. Drinnen duftet es nach Bratensoße. Deine Mutter zeigt auf den kleinen Tisch vor der Heizung, an dem du früher mit deinen Cousins essen durftest. Dort steht schon dein Teller mit den blauen Fischen.",
         "Du setzt dich gehorsam auf den niedrigen Stuhl und stößt mit beiden Knien gegen die Tischplatte. Am großen Tisch wird gerade darüber gesprochen, wer im kommenden Winter die Heizung erneuern lassen soll. Du bist die einzige Person im Raum, die beruflich damit zu tun hat."
       ],
@@ -5320,6 +5486,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Spukhaus kann einem schwer greifbaren Eindruck eine räumliche Form geben, etwa dem Gefühl, dass in einer vertrauten Umgebung eine Geschichte unausgesprochen geblieben ist.",
     "sections": {
       "introduction": [
+        "Ein Spukhaus in einem Traum steht oft für alte, ungelöste Ängste, die sich wie ein Gewächshaus über dein Bewusstsein legen. Es kann symbolisieren, dass du dich von einer Familiengeschichte oder einem eigenen Teil deines Wesens, den du lange Zeit unterdrückst, noch nicht losgemacht hast. Diese Gebäude wirken manchmal als eine Wirtshalle, in der alte Geschichten lebendig bleiben, weil du sie nicht bewusstlos gemacht hast.",
+        "Verschiedene Gefühle ändern hier die Deutung grundlegend. Wirst du im Haus selbst verurteilt, könnte das deuten, dass eine alte Trauma noch immer deine Entscheidungen diktiert und du dich nicht in der Lage siehlst, sie zu verlassen. Fühlst du dich hingegen als Besucher, der sich eingeschlossen fühlt, ohne zu wissen, warum, deutet das oft auf eine tiefe Einsamkeit hin, die sich aus der Trennung von deiner inneren Geschichte ergibt.",
         "Um Viertel nach neun beginnen die Schritte. Du stellst den Fernseher leiser und zählst bis sieben. Genau so viele Schritte braucht man oben von der Tür bis zum Fenster. Dann wird ein Stuhl gerückt und für den Rest des Abends ist Ruhe.",
         "Beim Frühstück fragst du die anderen Bewohner, wer eigentlich das obere Zimmer nutzt. Dein Vermieter legt das Messer auf den Tisch und erzählt, dass es dort oben seit dem Umbau vor zwanzig Jahren überhaupt keinen Fußboden mehr gibt. Die Frau neben ihm zählt leise bis sieben."
       ],
@@ -5384,6 +5552,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Dachboden im Traum kann ein Ort für frühere Entwürfe deines Lebens sein, die du sorgfältig aufgehoben und seit Jahren kaum noch angesehen hast.",
     "sections": {
       "introduction": [
+        "Ein Dachboden im Traum steht oft für alte Erinnerungen, die längst vergessen sind, oder für ungenutzte Ideen, die noch immer in deinem Kopf liegen. Diese Orte sind meist hoch und leer, was sich wie ein innerer Raum vorstellt, der noch nicht erkundet oder befreit wurde.",
+        "Wenn es dunkel und unangenehm wirkt, könnte das bedeuten, dass du eine alte Erfahrung für schmerzhaft hältst und sie lieber verschließen willst. Im Gegensatz dazu kann ein helles, ruhiges Dachbodenraumaufklappung symbolisieren, dass du bereit bist, alte Gedanken neu zu bewerten und neue Möglichkeiten daraus zu schaffen.",
         "Die Schnur der Bodentreppe ist so kurz, dass du einen Küchenstuhl holen musst. Oben riecht es nach Staub und getrockneten Äpfeln. In der schmalen Lücke zwischen zwei Dachbalken steht ein Karton mit der Aufschrift „Für später“. Die Buchstaben sehen aus wie deine eigene Handschrift auf den alten Schulheften.",
         "Du erwartest Spielsachen oder Fotos und findest stattdessen ein fast fertiges Modell eines Schwimmbads aus Pappe. Sogar die Stufen am Sprungturm sind einzeln ausgeschnitten. Dir fällt wieder ein, wie gern du früher an langen verregneten Nachmittagen mit deiner besten Freundin Gebäude entworfen hast."
       ],
@@ -5448,6 +5618,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Gang in den Keller kann dich im Traum zu einer Sorge führen, die du im laufenden Betrieb des Alltags nur gelegentlich im Hintergrund wahrnimmst.",
     "sections": {
       "introduction": [
+        "Ein Keller im Traum zeigt oft ein Gefühl an, das tief in dir verwahrt liegt und kaum noch in deinen Blick fällt. Es kann sich um alte Erinnerungen handeln, die du bewusste oder unbewusste Weise unterdrückt hast, bis du nun wieder Kontakt zu ihnen suchst. Der Abstieg in diesen Raum deutet darauf hin, dass du dich auf das zugewandt hast, was oft als zu tief oder zu schwer empfunden wird.",
+        "Je nachdem, wie sich dieser Raum anfühlt, verändert sich die Bedeutung ganz grundlegend. Wenn der Keller dunkel, feucht und undurchdringlich wirkt, drückt dies oft einen inneren Widerstand aus, der dich davon abhält, alte Themen aufzurollen. In diesem Fall fragst du dich vielleicht selbst, ob die Zeit reif ist für eine ehrliche Auseinandersetzung mit der Vergangenheit. Ein heller, sauberer oder sogar sehr geräumiger Keller hingegen kann ein Signal sein, dass diese verdeckten Gefühle nun endlich an ihre Zeit gekommen sind und du bereit bist, sie wieder in den Fokus zu rücken. Die Farbe und Atmosphäre des Raumes geben dir hier die Antwort auf die Frage, ob du den Prozess der Aufarbeitung bereits begonnen hast.",
         "Eigentlich wolltest du nur ein Glas Kirschen für den Kuchen holen. Unten im Keller hörst du ein regelmäßiges Tropfen. Du drehst den Lichtschalter noch einmal ganz nach rechts, aber die Birne bleibt so schwach wie vorher.",
         "Hinter den Gläsern mit den handgeschriebenen Etiketten glänzt etwas an der Wand. Um die Stelle zu erreichen, musst du ein ganzes Regal ausräumen. Beim dritten Glas erkennst du auf dem Deckel die Schrift deines Vaters. Er hat sogar das genaue Gewicht der entsteinten Früchte darauf vermerkt."
       ],
@@ -5512,6 +5684,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Das Badezimmer kann im Traum eine Grenze markieren, an der du die Erwartungen anderer kurz ablegen und dich deinen ganz eigenen körperlichen Bedürfnissen zuwenden möchtest.",
     "sections": {
       "introduction": [
+        "Ein Traum, in dem Sie sich in einem Badezimmer befinden, deutet oft auf eine innere Notwendigkeit hin, die sich nicht einfach stilllegen lässt. Das Bild einer privaten Raum, der von anderen nicht beobachtet wird, spiegelt häufig einen Konflikt wider, bei dem Sie versuchen, sich vor dem Urteil der Welt zu schützen, während ein dringendes Bedürfnis nach Veränderung oder Reinigung drängt.",
+        "Dass das Badezimmer leer steht, kann auf eine tiefe, unbewusste Notwendigkeit deuten, die Sie nicht unterdrücken können. Doch wenn andere Personen im Raum sind, ändert sich die Bedeutung grundlegend: Das Bedürfnis wird zur Last, die Sie nicht teilen können. Diese Veränderung zeigt, dass die Angst davor, dass andere Ihre privaten Sorgen kennen, stärker ist als der Wunsch nach Entlastung. Die Spannung zwischen dem Bedürfnis nach Reinigung und der Angst vor dem Zeugen führt zu einem inneren Zustand, in dem Sie sich gefangen fühlen, weil Ihre innere Reinigung von außen nicht gewollt wird.",
         "Endlich ist das Wasser warm genug. Du nimmst die Brille ab, legst sie neben das Waschbecken und hörst im selben Moment ein Klopfen. Jemand braucht dringend die Nagelschere. Du reichst sie durch den Türspalt und willst gerade unter die Dusche steigen, als die nächste Person nach einem frischen Handtuch fragt.",
         "Beim dritten Klopfen weißt du schon genau, in welcher Schublade der gesuchte Gegenstand liegt. Du bist seit einer halben Stunde im Bad und deine Haare sind noch immer trocken. Der Spiegel ist längst vollständig beschlagen."
       ],
@@ -5576,6 +5750,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wer im Traum vergeblich nach einer Toilette sucht, erlebt möglicherweise einen ganz körperlichen Reiz zusammen mit der Sorge, durch ein eigenes Bedürfnis den Ablauf aufzuhalten.",
     "sections": {
       "introduction": [
+        "Ein Traum, in dem du eine Toilette nicht findest, drückt oft das Gefühl aus, dass ein wichtiger, aber sehr persönlicher Bedarf in deinem Alltag unangemeldet bleibt. Es kann sein, dass du auf etwas entscheidendes warten musst, aber keine Möglichkeit hast, diese Erleichterung zu bewerkstelligen. Diese Situation erzeugt oft ein starkes Gefühl von Hilflosigkeit, weil du weißt, dass dein inneres Bedürfnis besteht, aber kein Zugang dazu hast.",
+        "Dieses Bild kann auch mit Scham verbunden sein, wenn du dich für die Situation selbst schäme st. Du könntest befürchten, dass andere erkennen, dass du viel Zeit auf deine eigenen Bedürfnisse verschwendest, ohne dass du es sofort brauchst. Vielleicht fühlst du dich wie jemand, der sich unnötig lang weilt, obwohl du eigentlich eilig sein müsstest.",
         "In der Pause des Theaterstücks gehst du gleich los. Das Schild mit dem Pfeil nach links führt zu einer Garderobe und hinter dem schweren Vorhang stehen nur zusammengeklappte Tische. Du fragst eine Frau mit Programmheften unter dem Arm.",
         "Sie beschreibt dir einen Weg über zwei Treppen bis in das obere Foyer. Dort angekommen, findest du endlich eine freie Kabine. Ausgerechnet an dieser Tür fehlt der Riegel. Im ganzen Haus ertönt schon der Gong für den zweiten Akt und unten hat jemand deinen Mantel über den freien Sitz gelegt."
       ],
@@ -5640,6 +5816,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die Küche kann dir im Traum zeigen, wie du die Wünsche verschiedener Menschen miteinander vereinbarst und wann du dir selbst eine Portion Aufmerksamkeit gönnst.",
     "sections": {
       "introduction": [
+        "Die Küche steht oft für eine Zeit, in der du dich intensiv um das Wohlbefinden anderer kümmerst, vielleicht sogar auf Kosten eigener Energie. Diese Räume sind normalerweise Orte der Sicherheit, doch wenn sie verwüstet oder staubig wirken, könnte es sein, dass du dich allein entscheidest, alle Aufgaben zu übernehmen, während andere nur passiv zuschauen. Dein innerer Konflikt könnte dann darin liegen, dass du dich dafür belastest, etwas aufzubauen, das eigentlich schon existiert.",
+        "Zwei unterschiedliche Gefühle verändern die Deutung grundlegend. Ein Gefühl der Sicherheit und Wärme deutet darauf hin, dass du im Alltag gerne für andere da bist und diese Verbindung bewahrst. Im Gegensatz dazu signalisiert ein Gefühl der Kälte oder des Drucks, dass du dich in einer Situation wiederfindest, in der du überlastet wirst, ohne dass andere sehen, wie sehr du dich anstrengst.",
         "Auf der Arbeitsplatte stehen vier Schüsseln mit geschnittenen Zwiebeln. Jeder hat gelesen, dass zum gemeinsamen Kochen noch Zwiebeln fehlen, und niemand hat in die Gruppe geschrieben, dass er welche mitbringt. Jetzt sitzen alle lachend am Küchentisch und du versuchst herauszufinden, wie du auf einer einzigen funktionierenden Herdplatte daraus ein Abendessen machen sollst.",
         "Dein Onkel schlägt eine Suppe vor und schiebt dir einen winzigen Topf hin. Erst als du ihn auf die Platte stellst, bemerkst du, dass am Tisch kein Stuhl für dich übrig ist."
       ],
@@ -5704,6 +5882,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein lange übersehenes Zimmer kann im Traum eine Möglichkeit verkörpern, die dir viel näher liegt, als du bei deiner bisherigen Planung angenommen hast.",
     "sections": {
       "introduction": [
+        "Ein unbenutztes Zimmer in deinem Traum kann als verdecktes Potenzial erscheinen, das wie eine unsichtbare Ressource in deinem eigenen Haus liegt. Es steht oft für eine inneren Teil oder eine Kraft, die du bisher noch gar nicht kennst und die noch nie aktiv wurde. Diese Räume sind leer, weil sie noch nie ihre eigentliche Funktion erfüllt haben, obwohl sie bereit sind, etwas Neues zu tragen.",
+        "Wenn es dunkel ist, könnte das auf eine Angst hinweisen, diese neue Kraft nie zu entdecken oder zu nutzen, bis sie zu spät kommt. Ist es hingegen hell und offen, zeigt es oft, dass du bereits den Mut hast, diese verdeckten Teile deines Selbst zu entdecken und sie in dein Leben zu integrieren.",
         "Du willst den großen Kleiderschrank ein Stück von der Wand abrücken, weil dahinter ein Ohrring verschwunden ist. Dabei kommt ein weiß lackierter Türgriff zum Vorschein. Du drückst ihn herunter und stehst in einem hellen Zimmer mit zwei Fenstern zum Hof.",
         "Auf der Fensterbank liegt die aktuelle Nebenkostenabrechnung. Die zusätzliche Fläche ist dort seit Jahren aufgeführt. Du gehst einmal quer durch das Zimmer, klatschst in die Hände und denkst an das Schlagzeug, das du mit siebzehn verkaufen musstest, weil sich die Nachbarn ständig beschwerten."
       ],
@@ -5768,6 +5948,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Schlafzimmer kann dir im Traum vor Augen führen, welche Bedingungen du brauchst, um dich auszuruhen und dich in der Nähe anderer Menschen sicher zu fühlen.",
     "sections": {
       "introduction": [
+        "Schlafzimmer in einem Traum steht oft für das tiefe Innere, das wir in der Öffentlichkeit verbergen, um uns zu schützen. Es ist der Raum, in dem wir uns von den Erwartungen der Welt zurückziehen und wirklich zu uns selbst kommen, auch wenn die Augen auf uns gerichtet sind. Diese Stille bedeutet manchmal, dass wir gerade die Energie versammeln, um uns wieder zu bewegen, ohne dass es laut wird.",
+        "Je mehr wir uns in dieser Privatsphäre wohlfühlen, desto sicherer können wir uns anstrengen, ohne gesehen zu werden. Doch wenn das Schlafzimmer in diesem Traum bedroht oder unordentlich wirkt, deutet das auf Angst hin, dass unsere persönliche Kraft und unser inneres Wohlbefinden in der Öffentlichkeit nicht akzeptiert werden. Der Konflikt liegt hier zwischen dem Bedürfnis, sich zu verstecken, und dem Drang, gesehen zu werden.",
         "Im Halbschlaf hörst du den Milchaufschäumer und wunderst dich, dass er so laut ist. Als du im Traum die Augen öffnest, steht dein Bett zwischen Küche und Balkon. Deine Mitbewohnerin steigt vorsichtig über das Ladekabel und fragt, ob du auch einen Kaffee möchtest.",
         "Das Bettzeug riecht nach deinem Waschmittel, die Matratze hat die vertraute Kuhle und sogar das Buch liegt aufgeschlagen neben dir. Nur die vier Wände des Schlafzimmers fehlen. Du ziehst die Decke bis unters Kinn und versuchst, ganz unauffällig weiterzuschlafen."
       ],
@@ -5832,6 +6014,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Geld kann im Traum eine Frage messbar machen, über die sich sonst nur schwer sprechen lässt, etwa wie viel jeder zu einer gemeinsamen Sache beiträgt.",
     "sections": {
       "introduction": [
+        "Geld im Traum steht oft für die Dringlichkeit, dass du etwas in deinem Leben ändern oder festigen willst. Es kann sein, dass du dich um eine unsichtbare Sicherheit kümmerst, die dir erst im Notfall hilft, aber du fühlst dich dabei oft unruhig und einsam. Vielleicht suchst du nach einer Lösung für ein Problem, das du bisher nicht offen angesprochen hast.",
+        "Je mehr Energie du in diese Suche investierst, desto intensiver wirkt das Gefühl der Unsicherheit oder sogar der Überforderung. Wenn du dich dabei jedoch als stark und kompetent fühlst, deutet es darauf hin, dass du die Situation aktiv steuern willst. Die emotionale Wirkung hängt also davon ab, ob du dich bedroht oder empowernt fühlst.",
         "Der Kellner legt die Rechnung unter einen kleinen Teller mit Pfefferminzbonbons. Ihr seid zu sechst und schon nach wenigen Sekunden liegen Scheine und Münzen zwischen den leeren Gläsern. Einer schlägt vor, alles durch sechs zu teilen.",
         "Du hattest nur eine Suppe und hast den ganzen Abend Fotos von den anderen gemacht. Während du überlegst, ob du etwas sagen sollst, schiebt dir deine Freundin unter dem Tisch einen gefalteten Schein in die Hand. Du bist gleichzeitig dankbar und ein bisschen wütend darüber, dass sie es bemerkt hat."
       ],
@@ -5896,6 +6080,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein unerwarteter Geldfund kann dich im Traum daran erinnern, dass dir eine Möglichkeit noch offensteht, die du innerlich schon längst abgeschrieben hattest.",
     "sections": {
       "introduction": [
+        "Geld im Traum steht oft für unerwartete Möglichkeiten oder das Wiederentdecken von Fähigkeiten, die du eigentlich bereits besitzt. Es deutet darauf hin, dass du Wertes in dir findest, das bisher vielleicht nicht sichtbar war, und dass dich ein neues Glückslächchen treffen könnte.",
+        "Wenn du es sorgfältig in der Tasche trägst, deutet das auf inneren Stolz und die Sorge hin, nichts zu verlieren. Triffst du es jedoch unbesorgt, zeigt sich eher eine gelockerte Haltung, die darauf abzielt, den Druck zu nehmen, der dich bisher belastete.",
         "Beim Annähen eines Knopfes spürst du etwas Hartes zwischen Oberstoff und Futter deiner Winterjacke. Du greifst durch das Loch in der Tasche und ziehst einen zusammengefalteten Umschlag heraus. Darin stecken dreißig Euro und ein alter Fahrplan mit einem eingekreisten Bahnhof.",
         "Sofort weißt du wieder, wie du an einem Sonntag früh losfahren und am Meer frühstücken wolltest. Du gehst mit der offenen Jacke in die Küche und legst das Geld neben die Kaffeedose. Im Traum ist heute Sonntag und der erste Zug fährt in einer Stunde."
       ],
@@ -5960,6 +6146,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn dir im Traum Geld abhandenkommt, kann die Sorge um einen vereinbarten Plan und das Vertrauen anderer schwerer wiegen als der Betrag selbst.",
     "sections": {
       "introduction": [
+        "Geld im Traum zu verlieren, deutet oft auf tief sitzende Unsicherheit hin, die den Verlust eines Vertrauens oder einer sicheren Perspektive befürchtet. Es könnte auch bedeuten, dass eine wichtige Chance, die du gerade hast, aus deiner Sicht verschwindet oder dass du dich erschöpft fühlst, weil du zu viele Ressourcen dafür investierst, die du eigentlich schon verloren hättest.",
+        "Fühlst du dich enttäuscht, weil du eine Entscheidung getroffen hast, die dich nun zurücklässt, dann zeigt der Traum eine Angst vor der Zukunft an. Spürst du jedoch eine leichte Erleichterung, weil du dich von einer ungerechten Last befreilt fühlst, bedeutet das, dass du endlich bereit bist, die falschen Pfad zu verlassen, auch wenn es zunächst wie ein Verlust wirkt.",
         "Vor dem Eingang zum Freibad zählt der Bademeister die Kinder und du greifst in die Bauchtasche. Das Kleingeld für die Schließfächer ist da, der große Schein für die Gruppenkarten fehlt. Du kippst den ganzen Inhalt auf die schmale Ablage am Kassenfenster.",
         "Ein Pflaster, zwei Büroklammern und ein Stück Kreide fallen heraus. Schon laufen die ersten Kinder zum Zaun, um durch die Gitterstäbe das Wellenbecken zu sehen. Du tastest zum dritten Mal die leere Innentasche ab und versuchst dich zu erinnern, wer heute Morgen neben dir im Bus saß."
       ],
@@ -6024,6 +6212,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Münzen im Traum können deine Aufmerksamkeit auf kleine einzelne Beiträge lenken und auf die Frage, wann viele davon zusammen für etwas Bestimmtes ausreichen.",
     "sections": {
       "introduction": [
+        "Münzen im Traum stehen oft für kleine, aber messbare Erfolge, die du durch deine tägliche Mühe gewonnen hast. Diese kleinen Metalle können symbolisieren, dass du Dinge kontrollierst, die vorher unsichtbar oder wertlos erschienen sind. Ein solcher Traum deutet auf eine innere Wertschätzung deiner eigenen Arbeit hin, selbst wenn sie nicht spektakulär wirkt.",
+        "Das Bild kann auch zwischen zwei unterschiedlichen Gefühlen schwanken: einerseits das Glück über den gesammelten Anstieg deines kleinen Vermögens, andererseits die Sorge, dass diese kleinen Werte nicht ausreichen, um größere Probleme zu lösen. Diese Unsicherheit entsteht, weil du dich fragst, ob deine bescheidenen Mittel wirklich genügen, um deine Wünsche zu erfüllen.",
         "Im Waschsalon dreht sich hinter einer runden Scheibe deine ganze Bettwäsche. Nur der Trockner springt nicht an. Immer wieder fällt dieselbe Münze unten in das kleine Metallfach zurück. Du reibst sie am Ärmel, drehst sie um und wirfst sie noch einmal ein.",
         "Neben dir sortiert ein Mädchen die bunten Socken seiner Familie nach Farben. Als das vertraute Klirren zum fünften Mal ertönt, hält sie dir wortlos die Hand hin. Auf ihrer Handfläche liegt ein alter Einkaufswagenchip mit einer ausgestanzten Blume. Du siehst auf dein eigenes Geldstück und entdeckst genau dieselbe Blume."
       ],
@@ -6088,6 +6278,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Gold kann im Traum die Spannung zwischen einem Preis, den andere festlegen, und einer persönlichen Geschichte ausdrücken, die für dich an einem Gegenstand hängt.",
     "sections": {
       "introduction": [
+        "Gold in Träumen steht oft für etwas, das du wirklich wertvoll findest, aber das herausfinden muss, bevor es wirklich wertvoll wird. Es ist nicht nur eine bloße Sache, sondern ein Ziel, das du aktiv suchen musst, um zu verstehen, ob es dich wirklich anzieht. Manchmal steht es für ein Gefühl, das du in dich selbst investiert hast, aber das noch nicht vollständig verwurzelt ist.",
+        "Zeigst du es anderen vor, ohne es selbst zu nutzen, könnte das bedeuten, dass du andere auf deine Leistung warten lässt, anstatt selbst das volle Gewicht zu tragen. Wenn du es aber mit Mühe herausfindest, sagt das oft aus, dass du lernen musst, deine eigenen Ressourcen zu verteidigen, auch wenn es schwerfällt.",
         "Der Goldschmied stellt eine kleine Schale auf die Waage und wartet, bis die Anzeige wieder auf null steht. Du legst das Armband deiner Tante hinein. Beim Schließen der Ladentür fällt ein schmaler Streifen Sonne auf den Verschluss und zum ersten Mal siehst du auf der Innenseite zwei winzige Buchstaben.",
         "Der Mann nennt dir einen Betrag, von dem du bequem ein paar Wochen verreisen könntest. Du bittest um seine Lupe. Auf einmal ist dir der Name hinter den beiden Buchstaben viel wichtiger als der Preis auf seinem Zettel."
       ],
@@ -6152,6 +6344,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Geldbörse kann die verschiedenen Seiten deiner öffentlichen Identität ganz nah an persönliche Erinnerungen rücken, die du gewöhnlich nur wenigen Menschen zeigst.",
     "sections": {
       "introduction": [
+        "Eine Geldbörse im Traum steht oft für deine persönliche Identität und die Dinge, die dir wirklich wichtig sind. Sie ist der sichere Ort, an dem du deine Ressourcen, deine Geschichte und dein Privatleben verwahrt. Wenn sie dir fehlt, kann das signalisieren, dass du deine eigene Geschichte oder deinen Wert verloren hast.",
+        "Ob du dich verängstigt fühlst oder traurig bist, ändert die Deutung komplett. Angst zeigt oft, dass du befürchtest, deine Werte zu verlieren oder ohne Schutz zu leben. Traurigkeit deutet hingegen darauf hin, dass du vielleicht die Kraft verlierst, deine Ressourcen selbst zu bewahren. Ein Traum mit Geldbörse lädt ein, über das Verhältnis zwischen dem, was du besitzt, und dem, was du bewahren musst, nachzudenken.",
         "Im Bus verlangt der Kontrolleur zu deiner Monatskarte einen Lichtbildausweis. Du klappst das braune Portemonnaie auf und ziehst eine Karte mit einem völlig fremden Namen heraus. Das Foto zeigt einen Mann mit einem schmalen Schnurrbart. Auch die zweite Karte gehört ihm.",
         "Hinter der kleinen durchsichtigen Folie steckt aber immer noch das Bild von deinem ersten Hund und an der Ecke fehlt genau das Stück Leder, an dem du seit Jahren mit dem Daumen reibst. Du bittest den Kontrolleur, sich kurz neben dich zu setzen."
       ],
@@ -6216,6 +6410,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Griff in eine fremde Kasse kann im Traum eine Auseinandersetzung darüber auslösen, was dir für deine Arbeit zusteht und wer darüber entscheiden darf.",
     "sections": {
       "introduction": [
+        "Geld stehlen zu träumen, zeigt oft einen Kampf zwischen dem Drang nach mehr und dem Gefühl, nicht genug zu verdienen. Es kann ein innerer Konflikt über die eigene Würde sein, wie man sich mit einer ungerechten Situation arrangieren will, um ein tieferes Unbehagen zu lindern.",
+        "Zwei verschiedene Gefühle führen hier zu ganz unterschiedlichen Deutungen. Fühlt sich der Traumende selbst unsicher und verzweifelt, deutet das Handeln auf eine Notwendigkeit hin, die eigene Sicherheit zu maximieren, auch wenn es ethisch fragwürdig wirkt. Empfindet man jedoch reines Neid, ohne die eigene Unsicherheit, zeigt das, dass das eigentliche Problem nicht im Diebstahl liegt, sondern in der Wertschätzung fremcher Leistung, während man sich selbst wertlos fühlt.",
         "Nach dem Sommerfest bleibst du als Letzter im Vereinsraum und stapelst die klebrigen Limonadenkästen. Auf dem Fensterbrett steht die offene Blechdose mit den Einnahmen. Du nimmst zwei Scheine heraus und denkst an die vielen Fahrten, die du für das Fest mit deinem eigenen Wagen gemacht hast.",
         "Draußen auf dem Parkplatz kommt dir der Betrag plötzlich viel zu hoch vor. Du kehrst um. Durch das Fenster siehst du, wie die neue Kassenwartin die Scheine einzeln auf den Tisch legt und in ein kariertes Heft schreibt."
       ],
@@ -6280,6 +6476,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Spinne kann deine Aufmerksamkeit im Traum auf etwas Kleines und Eigenständiges lenken, dessen nächste Bewegung du trotz genauer Beobachtung kaum vorhersehen kannst.",
     "sections": {
       "introduction": [
+        "Eine Spinne im Traum steht oft für eine Situation, in der du dich mit einem komplexen Netz aus Fäden verstrickst, das langsam, aber sicher um dich herum entsteht. Dieses Bild kann auch auf deine eigene Fähigkeit zur Lösung von Problemen hinweisen, wenn du geduldig wartest, bis die Situation sich selbst klärt. Es zeigt, dass du oft mit behutsamen Strategien arbeitest, selbst wenn du dich manchmal von den Verwicklungen überwältigt fühlst.",
+        "Wenn du die Spinne als Bedrohung siehst, könnte sie deine Angst vor unberechenbaren Umständen widerspiegeln, die du nicht kontrollieren kannst. Im Gegensatz dazu kann ein freundliches Tiergefühl auf eine vertrauensvolle Beziehung hindeuten, die dich unterstützt, auch wenn du nicht sofort merkst, wie nützlich sie ist. Das Bild bleibt dabei immer eine Möglichkeit, keine Gewissheit.",
         "Du hast dir einen Platz am Fenster des Lesesaals ausgesucht und bist gerade bei der spannendsten Stelle angekommen. Eine winzige Spinne läuft über den Rand der Seite, bleibt auf einem Komma stehen und verschwindet in der Mitte des Buches.",
         "Du hebst das nächste Blatt ganz vorsichtig an. Hinter dir räuspert sich jemand. Inzwischen halten drei Leute den Atem an und schauen dir über die Schulter. Als die Spinne wieder auftaucht, spürst du zu deiner Überraschung mehr Freude als Ekel und rückst das Buch näher ans Licht."
       ],
@@ -6344,6 +6542,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine ungewöhnlich große Spinne kann im Traum die ganze Umgebung nach sich ausrichten, sodass du selbst für eine kleine alltägliche Bewegung einen neuen Weg planen musst.",
     "sections": {
       "introduction": [
+        "Eine große Spinne im Traum steht oft für eine spezifische, sich verschlingende Situation, die schwer zu durchschauen ist. Sie kann eine konkrete Bedrohung sein, die du kaum kontrollieren kannst, oder aber auch einen neuen Auftrag, der dich dazu auffordert, Dinge neu zu organisieren.",
+        "Ob diese Kreatur bedrohlich wirkt oder eine Chance bietet, hängt stark von deiner eigenen Haltung ab. Fühlst du dich überwältigt und gefangen, deutet das Bild auf eine tiefe Angst vor Machtlosigkeit hin. Doch wenn du sie als etwas Neues wahrnimmst, könnte sie vielmehr eine verdeckte Kraft oder einen kreativen Impuls symbolisieren, den du erst aktiv werden lässt.",
         "Mit nassen Haaren stehst du im Badezimmer einer Ferienwohnung und siehst eine Spinne, deren Beine über drei Fliesen reichen. Du rufst deinen Bruder. Er erscheint mit einem leeren Senfglas und einer Ansichtskarte, bleibt an der Tür stehen und holt wortlos eine Salatschüssel.",
         "Genau in diesem Augenblick lässt die Spannung in deinen Schultern ein wenig nach. Bisher hast du jedes Mal eine lange Diskussion führen müssen, wenn du jemanden wegen einer Spinne gerufen hast. Heute reicht ein einziger Blick auf die Größe des Glases."
       ],
@@ -6408,6 +6608,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine schwarze Spinne auf hellem Grund kann im Traum etwas sichtbar machen, das dir unter anderen Lichtverhältnissen vermutlich gar nicht aufgefallen wäre.",
     "sections": {
       "introduction": [
+        "Die schwarze Spinne in deinem Traum steht oft für eine Situation, die sich still und unauffällig entwickelt, obwohl sie bereits verborgene Unruhe in deiner Umgebung weckt. Dieses Bild könnte bedeuten, dass du eine geduldige Strategie verfolgst, um ein Problem zu lösen, das auf den ersten Blick als harmlos wirkt, sich aber langsam verschlechtert.",
+        "Solch ein Wesen, das sich im Dunkeln bewegt, deutet manchmal auf einen Einfluss hin, den du noch nicht vollständig verstehst oder der dich hinter den Rücken greift. Vielleicht fühlst du unsicher, weil etwas, das du kontrollieren solltest, sich in eine komplexere Verwicklung einwickelt, ohne dass man es sofort merkt. Es ist wichtig, dass du nicht panisch reagierst, sondern die Entwicklung der Sache beobachtest.",
         "Am Morgen ziehst du das weiße Laken glatt und bemerkst einen schwarzen Punkt am Kopfende. Du hältst ihn für einen Rest Wimperntusche und reibst mit dem feuchten Finger darüber. Der Punkt klappt acht dünne Beine auseinander und läuft auf den Rand des Bettes zu.",
         "Auf dem dunklen Teppich verschwindet die Spinne sofort. Du kniest dich hin, schaltest die Taschenlampe am Telefon ein und leuchtest unter das Bett. Dort findest du einen schwarzen Knopf, zwei Haarnadeln und eine ganze Reihe kleiner Dinge, die sich alle gleich im nächsten Moment bewegen könnten."
       ],
@@ -6472,6 +6674,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein geträumter Spinnenbiss kann die Aufmerksamkeit auf eine kleine schmerzhafte Begegnung richten, deren Wirkung sich einem anderen Menschen nur schwer erklären lässt.",
     "sections": {
       "introduction": [
+        "Ein Spinnenbiss im Traum zeigt oft eine scharfe Warnung vor einem kleinen, aber wichtigen Verrat oder Streit an. Das Stichbild wirkt oft wie ein plötzlicher Schmerz, der durch eine dunkle Ecke oder ein verstricktes Netz kommt, das du nicht sofort siehst. Es bedeutet, dass eine feine Fadenarbeit, die du als sicher meinst, plötzlich unterbrochen wird, bevor du merkst, wo der Biss entstand.",
+        "Dieses merkwürdige Bild ist wie eine innere Warnung, die dich auffordert, die Wahrheit zu erkennen, bevor der Schmerz zu groß wird. Ein Gefühl der Verwirrung kann dazu führen, dass du den Biss als harmloses Gackern interpretierst, während das tiefe Bedauern oder die Angst davor, dass du dich selbst verstrickst, ihn als gefährlichen Vorfall deutet. Es ist wichtig, die Feine Details zu erkennen, bevor der Biss zu tief geht.",
         "Beim Ausschütteln der Picknickdecke spürst du einen scharfen Stich am Handgelenk. Eine braune Spinne läuft über den Saum deiner Jacke und verschwindet im Gras. Du schiebst den Ärmel hoch und siehst zwei winzige Punkte. Als deine Freundin endlich die Sonnenbrille abnimmt und sich zu dir herüberbeugt, ist die Stelle schon wieder glatt.",
         "Sie fragt freundlich, ob sie dir etwas zu trinken holen soll. Du nickst und drückst heimlich den Daumen an die Stelle, damit du genau weißt, wo du ihr den Biss später noch einmal zeigen kannst."
       ],
@@ -6536,6 +6740,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du im Traum eine Spinne tötest, können sich der Wunsch nach sofortiger Ruhe und das Unbehagen über eine sehr schnelle Entscheidung dicht berühren.",
     "sections": {
       "introduction": [
+        "Eine Spinne in einem Traum steht oft für eine unvorhersehbare Situation, die sich in deinem Leben ausbreitet. Das Bild, sie zu töten, deutet darauf hin, dass du eine schleichende Bedrohung endgültig beenden musst, die dich lange Zeit in Angst gehalten hat. Es geht darum, eine instabile Struktur zu zerstören, die eigentlich keine echte Gefahr darstellt, aber dich unnötig belastet.",
+        "Wenn das Morden aus Angst heraus motiviert ist, signalisiert es oft, dass du einen ungesunden Druck nicht mehr ertragen kannst. Im Gegensatz dazu drückt das gleiche Bild aus, wenn es aus einem Gefühl der Entlastung oder der Neugier resultiert, dass du eine langwierige, aber sinnlose Aufgabe loslassen musst. Beide Gefühle zeigen an, dass du eine Entscheidung treffen musst, die das Gleichgewicht in deiner aktuellen Lebenslage verändert.",
         "Im Treppenhaus wartet der Paketbote und drinnen ruft dein Sohn, dass sich eine Spinne über seinem Schreibtisch abseilt. Du klemmst das Paket unter den Arm, rollst die Zeitung zusammen und schlägst zu. Als du dich umdrehst, steht dein Sohn mit einem Glas und einem Stück Karton in der Tür.",
         "Er wollte dir eigentlich zeigen, wie er das Tier inzwischen ganz allein nach draußen bringen kann. Der Paketbote klingelt noch einmal, weil du den Stift zum Unterschreiben mit in die Wohnung genommen hast."
       ],
@@ -6600,6 +6806,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Spinnennetz kann dich im Traum darauf aufmerksam machen, wie viele einzelne Verbindungen an einer scheinbar kleinen Bewegung beteiligt sind und welche davon du erhalten möchtest.",
     "sections": {
       "introduction": [
+        "Ein Spinnennetz im Traum zeigt oft, wie komplex deine aktuellen Verbindungen oder Pläne für die Zukunft sind. Du hast vielleicht sorgfältig gearbeitet, um diese Struktur aufzubauen, wobei du dabei oft versuchst, alles zu kontrollieren. Dieses Gefühl der feinen, aber zähen Kontrolle kann gleichzeitig eine Quelle großer Stolz sein, aber auch Angst vor dem Zerfall hervorrufen.",
+        "Je nachdem, ob das Netz als sicherer Ort oder als einsames Gefängnis erscheint, hängt die Bedeutung davon ab, wie du mit diesem Zustand umgehst. Wenn es dir gut geht, spiegelt das Bild deine Fähigkeit wider, alles ordentlich zu gestalten. Fühlt es sich aber wie ein Gitter an, das dich von anderen trennt, deutet es auf eine Angst hin, dass deine übermäßige Planungsintensität die spontane Lebensfreude einschränkt.",
         "Auf dem Weg zum Briefkasten streift etwas Kaltes deine Wange. Du wischst mit dem Handrücken darüber und bleibst mit einem Finger an einem hauchdünnen Faden hängen. In diesem Moment kommt die Sonne über das Nachbarhaus. Zwischen den beiden Johannisbeersträuchern leuchtet ein ganzes Netz aus Tautropfen auf.",
         "Du ziehst den Finger einen Zentimeter zurück und am anderen Ende des Strauchs bewegt sich ein Blatt. Die Zeitung steckt schon halb aus dem Briefkasten heraus. Zum ersten Mal seit Wochen hast du es am Morgen überhaupt nicht mehr eilig."
       ],
@@ -6664,6 +6872,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Auto kann im Traum ein beweglicher privater Raum sein, in dem frühere Verpflichtungen, spontane Pläne und die Wünsche deiner Mitreisenden zusammenkommen.",
     "sections": {
       "introduction": [
+        "Ein Auto im Traum steht oft für deine persönliche Handlungsfähigkeit und die Art, wie du durchs tägliche Leben fährst. Es symbolisiert nicht nur den Fortschritt, sondern auch dein Ansehen sowie die Möglichkeit, selbst die Richtung zu bestimmen. Wenn das Fahrzeug gut läuft, deutet das auf ein Gefühl von Kontrolle und Selbstsicherheit hin.",
+        "Fühlt sich das Lenken an wie eine natürliche Bewegung, so bestätigt das dein Vertrauen in deine Fähigkeiten. Dagegen zeigt ein chaotisches Fahrverhalten oder ein Ausfall des Motors oft innere Unsicherheit an. Diese Angst, die Kontrolle zu verlieren, kann den Weg blockieren, selbst wenn du eigentlich gut fahren könntest.",
         "Am Samstagmorgen willst du nur schnell zwei Säcke Blumenerde aus dem Baumarkt holen. Als du die Heckklappe öffnest, liegt dort die komplette Ausrüstung deiner früheren Handballmannschaft. Auf dem Rücksitz stehen die Lautsprecher aus deiner ersten Wohnung und zwischen den Vordersitzen steckt noch der Stadtplan von Dresden, den du bei deiner letzten Fahrt dorthin vergeblich gesucht hast.",
         "Der Motor läuft schon. Du setzt dich auf die Ladekante und ziehst ein rotes Trikot aus der obersten Tasche. Auf dem Rücken steht dein alter Spitzname in großen weißen Buchstaben."
       ],
@@ -6728,6 +6938,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wer im Traum einen Autounfall beobachtet, kann sich mit der Frage beschäftigen, welchen Beitrag er in einer unübersichtlichen Lage tatsächlich leisten kann.",
     "sections": {
       "introduction": [
+        "Ein Autounfall im Traum zeigt oft einen Moment an, in dem deine Pläne plötzlich kollidieren oder eine unerwartete Störung deine Bahnkreuzung verlegt. Du fühlst dich vielleicht wie ein Fahrzeug, das aus der Spur gerät, ohne sofort zu wissen, ob du dich selbst verletzt hast oder nur die Fahrbahn unruhig machst. Diese Vision deutet auf eine innere Unruhe hin, die durch Druck oder plötzliche Entscheidungen entsteht, während du versuchen musst, das Gleichgewicht zu halten.",
+        "Dass du dich ängstlich zurückziehen willst, bedeutet, dass du die Kontrolle über deine Zukunft verlierst und die Angst hast, dass du nicht mehr so steuern kannst, wie du es gewohnt warst. Ist das Bild jedoch dynamisch und voller Bewegung ohne bleibende Schäden, könnte es auch eine Veränderung signalisieren, die du als notwendig erkannt, um dich an die neue Realität anzupassen. Die Stärke deiner Reaktion auf das Ereignis zeigt, ob du dich auf die Suche nach neuen Wegen begeben willst oder lieber das Chaos bewältigen möchtest.",
         "Hinter der letzten Kurve vor dem Ortseingang steht ein Kleinwagen schräg auf dem Grünstreifen. Das linke Vorderrad dreht sich noch langsam. Neben der Fahrertür sitzt eine Frau auf einem zusammengefalteten Mantel und fragt dich, ob du hier aus der Gegend kommst.",
         "Du hast das Telefon schon am Ohr und sollst sagen, auf welcher Straße ihr euch befindet. Seit vierzehn Jahren fährst du diese Strecke zur Arbeit. Du weißt, an welchem Haus im Mai der Flieder blüht, doch der Straßenname fällt dir beim besten Willen nicht ein."
       ],
@@ -6792,6 +7004,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du im Traum selbst fährst, kann dich die Frage beschäftigen, wie viel Orientierung du von anderen brauchst und an welcher Stelle du deiner eigenen Ortskenntnis folgst.",
     "sections": {
       "introduction": [
+        "Auto im Traum bedeutet oft, dass du gerade selbst das Steuer in deine Hände nimmst und die Verantwortung für deinen Lebensweg übernimmst. Es zeigt, wie stark du dich vertraust auf deine eigene Entscheidungsträglichkeit verlassen kannst.",
+        "Manchmal fühlt es sich aber an wie ein Spielzeug, das man nicht richtig lenken kann, oder du hast Angst, dass du den Fehler machst. Das zeigt oft, dass dich innerlich zweierlei widerstreitende Gefühle belasten. Einerseits siehst du dich stark und kompetent, andererseits fröstelt dich das Gefühl der Kontrolle zu verlieren. Diese Spannung verändert die Deutung, weil sie zeigt, dass dein Erfolg nicht nur von deiner Fähigkeit, sondern von deiner Angst abhängt, die Fäden zu raffen.",
         "Dein Vater hat dir den Weg auf die Rückseite eines Briefumschlags gezeichnet. Hinter der Mühle rechts, beim Gasthof links und dann immer am Bach entlang. Du legst den Zettel neben den Schalthebel und fährst los. Schon nach ein paar Kilometern stehst du vor einem nagelneuen Kreisverkehr.",
         "Auf der Fläche in der Mitte dreht sich das alte Mühlrad als Schmuckstück und vom Gasthof fehlt jede Spur. Im Rückspiegel siehst du deinen Vater auf der Rückbank. Er lächelt und fragt dich, wo du eigentlich hinwillst."
       ],
@@ -6856,6 +7070,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein verlegter Parkplatz kann im Traum zeigen, wie schwierig es wird, nach vielen Erledigungen den Anschluss an deinen ursprünglichen Plan wiederzufinden.",
     "sections": {
       "introduction": [
+        "Das Auto im Traum steht oft für deine persönliche Freiheit und den Weg, den du selbst gewählst. Wenn du es verlierst, signalisiert das, dass du dich unsicher fühlst, ob deine aktuellen Bemühungen wirklich dorthin führen, wo du hinwollen möchtest. Die Verwirrung darüber, ob du schon weit genug gekommen bist, spiegelt eine innere Unsicherheit wider, die dich dazu bringt, den Überblick über deine eigenen Entscheidungen zu verlieren.",
+        "Diese Deutung schrägt sich, wenn du dich nicht mehr so sicher fühlst, wie es in deiner gewohnten Umgebung ist. Ein neues Vorhaben könnte dich aus der Komfortzone bringen und dich dazu zwingen, neu zu starten, als ob du den Schlüssel verloren hättest. Das Gefühl, nicht mehr selbst lenken zu können, zeigt oft, dass du dich verletzst, weil du keine andere Möglichkeit siehst, als das alte Rad zu wechseln.",
         "Du hast dir extra die Nummer der Säule fotografiert. Jetzt stehst du vor der blauen Siebzehn und auf dem Platz daneben parkt ein Anhänger voller Gartenstühle. Du vergrößerst das Foto auf dem Handy.",
         "Im Hintergrund trägt eine Frau einen roten Schal und genau diese Frau kommt gerade mit einer Einkaufstasche auf dich zu. Sie behauptet, du hättest neben ihr geparkt, und nimmt dich mit zum Fahrstuhl. Als die Türen aufgehen, steht ihr beide wieder vor der blauen Siebzehn. Die Gartenstühle sind inzwischen abgeladen und ordentlich aufgereiht."
       ],
@@ -6920,6 +7136,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein gestohlenes Auto kann im Traum den Ärger darüber ausdrücken, dass jemand ohne Rücksprache über deine Zeit, deine Möglichkeiten oder deinen persönlichen Besitz verfügt.",
     "sections": {
       "introduction": [
+        "Ein gestohlenes Auto im Traum steht oft für das Gefühl, dass andere ohne deine Erlaubnis über deine Ressourcen verfügen. Es kann den Ärger darüber ausdrücken, dass jemand ohne Rücksprache über deine Zeit, deine Möglichkeiten oder deinen persönlichen Besitz verfügt. Dieses Bild zeigt, wie sich die Grenzen zu deiner Kontrolle verwischen und du dich hilflos fühlt, als ob dein Leben von Dritten gesteuert wird.",
+        "Die genaue Deutung hängt davon ab, ob du dich eher ärgst oder erleichtert. Ärgert sich der Träumende über den Diebstahl, deutet das auf einen inneren Konflikt hin, der die Grenzen zwischen Eigenem und Fremdem verwischt hat. Er könnte sich übermessen fühlen, wenn andere Entscheidungen treffen, ohne dass er seine Rolle als Mitgestalter anerkannt bekommt. Fühlt sich der Träumende jedoch erleichtert, wenn das Fahrzeug weg ist, deutet das auf eine Verwirrung hin, die durch die Ablösung alter Bindungen entstanden ist. Vielleicht hat sich eine Situation verändert, die ihn lange gequält hat, und er hofft nun, dass andere ihn nicht mehr so intensiv belasten. Die emotionale Reaktion bestimmt also, ob das Bild eine Warnung vor Übergriffen oder eine Befreiung von Lasten darstellt.",
         "Du kommst mit einem Sack Kartoffeln aus dem Hofladen und siehst deinen Wagen gerade um die Ecke biegen. Durch das Seitenfenster erkennst du einen fremden Mann am Steuer. Am Heck klebt noch der schiefe Aufkleber vom Schwimmverein deiner Tochter.",
         "Instinktiv greifst du in die Jackentasche und findest dort den Schlüssel mit dem kleinen Filzanhänger. Die Verkäuferin fragt, welche Farbe das Auto hatte. Statt ihr zu antworten, erzählst du ihr von dem selbst gebauten Drachen im Kofferraum, den du heute zum ersten Mal mit deiner Tochter steigen lassen wolltest."
       ],
@@ -6984,6 +7202,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Zusammenstoß kann dir im Traum vor Augen führen, wie zwei vernünftige Vorhaben miteinander in Konflikt geraten, wenn beide Seiten denselben Raum voraussetzen.",
     "sections": {
       "introduction": [
+        "Ein Autounfall deutet oft auf einen inneren Kampf hin, bei dem du gleichzeitig gegensätzliche Ziele verfolgst. Vielleicht bist du gerade in einer Situation gefangen, in der du auf der einen Seite weitermachen willst, auf der anderen aber eine andere Richtung einschlagen musst. Dieses Zögern erzeugt einen enormen Druck, der sich wie eine gespannte Feder anfühlt, die jederzeit platzen könnte.",
+        "Erstere Haltung zeigt eine tiefe Angst vor dem Scheitern und dem Verlust des bisherigen Selbstbildes. Letzteres signalisiert hingegen einen mutigen, wenn auch riskanten Willen, die falsche Richtung zu korrigieren, um einen neuen Weg zu finden.",
         "Du möchtest nur eine Parklücke weiter nach hinten, damit die Lieferwagen besser durchkommen. Im selben Moment setzt auf der anderen Seite des Hofes ein gelber Kombi zurück. Es knirscht kurz und beide Motoren gehen aus.",
         "Als du aussteigst, steht deine Schwester zwischen den beiden Stoßstangen und hält eine Schüssel Kartoffelsalat mit beiden Händen fest. Sie war gerade auf dem Weg zu dir und wollte eigentlich nur Platz für die Kinderwagen schaffen. Durch das offene Küchenfenster schaut eure gesamte Verwandtschaft auf den Hof herunter."
       ],
@@ -7048,6 +7268,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein wirkungsloses Bremspedal kann im Traum die Erfahrung aufnehmen, dass deine gewohnten Mittel zum Unterbrechen eines Ablaufs plötzlich kaum noch etwas bewirken.",
     "sections": {
       "introduction": [
+        "Bremsversagen im Traum zeigt oft eine Situation, in der du dich nicht mehr aufhalten kannst, obwohl du es mühtest. Das Bild der ausfallenden Sicherheit spiegelt wider, dass du dich in einer Situation befindest, die schneller zu schnell wird, als du kontrollieren kannst. Dieses Gefühl kann mit innerem Druck oder der Angst davor verbunden sein, dass du deine Grenzen überschreitest, ohne den Preis dafür zu zahlen. Vielleicht bist du gezwungen, Entscheidungen zu treffen, die dich überfordern, und du hast Angst, dass nichts mehr hält.",
+        "Wenn das Verlassen wirkt, deute es auf Überlastung und den Wunsch nach Pausen. Wenn es kontrolliert aussieht, könnte es bedeuten, dass du Grenzen aufrechterhältst, aber sie rutschen weg, weil du sie selbst nicht festhalten kannst.",
         "Die Straße vor deiner alten Wohnung hat nur ein leichtes Gefälle. Du lässt den Wagen im Schritttempo auf die Einfahrt zurollen und trittst auf die Bremse. Das Pedal sinkt bis zum Bodenblech. Die Einfahrt zieht langsam am Seitenfenster vorbei, dann der Briefkasten und schließlich die Bank vor dem Bäcker.",
         "Du könntest jedem einzelnen Menschen auf dem Gehweg in Ruhe zuwinken. Gerade das macht dir Angst. Niemand sieht, wie fest du dich am Lenkrad abstützt und wie viel Kraft du schon mit dem rechten Fuß aufbringst."
       ],
@@ -7112,6 +7334,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Autokauf im Traum kann dir Gelegenheit geben, den Reiz einer neuen Möglichkeit mit den sehr konkreten Anforderungen deines bisherigen Lebens zu vergleichen.",
     "sections": {
       "introduction": [
+        "Ein Traum, in dem du ein Auto kaufst, deutet oft darauf hin, dass du gerade eine wichtige Lebensentscheidung triffst. Dieses Fahrzeug steht für den Weg, den du im Leben gehst, und zeigt, dass du bereit bist, für diese neue Reise eigene Ressourcen einzusetzen. Es bedeutet, dass du aktiv wählest, welche Art von Fahrt du in deine Zukunft einplanen möchtest.",
+        "Ein glänzendes Auto lässt vermuten, dass du mit optimalem Vertrauen und Energie gehst, während ein kaputtes Modell darauf hindeutet, dass du vielleicht verunsichert bist oder nicht sicher bist, ob dein Kapital die richtige Wahl ist. Diese kleine visuelle Differenz zeigt, wie unterschiedlich deine innere Haltung zu der neuen Entscheidung ist.",
         "Der Verkäufer hat den Füller schon auf den Vertrag gelegt. Du drehst ihn zwischen den Fingern und fragst plötzlich, ob ihr noch einmal in die Ausstellung gehen könnt. Draußen wartet dein Sohn mit seinem Cello auf einer Bank.",
         "Seit drei Jahren fährst du ihn jeden Mittwoch zur Orchesterprobe und während der ganzen Probefahrt hast du kein einziges Mal an das große Instrument gedacht. Jetzt steht ihr zu dritt vor der geöffneten Heckklappe. Der Verkäufer nimmt das Maßband aus seiner Jackentasche und dein Sohn beginnt leise zu lachen."
       ],
@@ -7176,6 +7400,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Beifahrersitz kann im Traum zum Ort einer stillen Verhandlung darüber werden, welche Verantwortung du abgeben möchtest und wann deine Stimme gebraucht wird.",
     "sections": {
       "introduction": [
+        "Als Beifahrer in einem Auto zu erscheinen, symbolisiert oft das Gefühl, dass du dich einer Situation überlässt, die nicht ganz zu dir passt. Du sitzt ruhig im Beifahrersitz, während ein anderer die Lenkung behält und den Weg bestimmt. Vielleicht hast du heute wieder das Gefühl, dass andere Entscheidungen für dich treffen und du nur noch passiv mitfahren musst.",
+        "Dieses Bild kann zwei ganz unterschiedliche Gefühle widerspiegeln. Wenn dir das Fühlen wie ein Passagier eine Quelle der Sicherheit gibt, könnte der Traum bedeuten, dass du dich bewusst einer Führung vertraust, die dir mehr Energie spart. Im Gegensatz dazu, wenn dir diese Abhängigkeit Angst einjagt, deutet der Traum auf einen inneren Konflikt hin, bei dem du dich verängstigt fühlst, deine eigene Stimme zu verlieren und komplett auf die Entscheidungen anderer angewiesen zu sein.",
         "Du hältst eine Papiertüte mit zwei warmen Brezeln auf dem Schoß. Am Steuer sitzt deine beste Freundin, die heute zum ersten Mal die Strecke zu eurer gemeinsamen Chorprobe fährt. Schon von Weitem siehst du, dass sie den Blinker für die falsche Ausfahrt setzt.",
         "Gestern erst hat sie dich gebeten, ihr wenigstens einmal zuzutrauen, dass sie allein zurechtkommt. Du holst Luft, beißt in die Brezel und schaust auf das große blaue Schild. Kurz bevor sich die Spuren trennen, fragt sie dich, warum du eigentlich so still bist."
       ],
@@ -7240,6 +7466,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein neues Auto kann im Traum die Vorfreude auf einen erweiterten Spielraum mit der Sorge verbinden, schon beim ersten Versuch etwas Kostbares zu beschädigen.",
     "sections": {
       "introduction": [
+        "Ein neues Auto steht oft für die Suche nach mehr Freiheit und einen willkommenden Wechsel in deinem Leben. Es symbolisiert einen Schritt in eine Phase, die sich noch fremd anfühlt, aber voller neuen Möglichkeiten ist. Dieser Übergang zeigt oft, dass du bereit bist, dein Leben auf ein höheres Niveau zu heben und dich neu zu definieren.",
+        "Das Gefühl der frischen Fahrt deutet darauf hin, dass du dich energisch und optimistisch auf die Zukunft begehst. Gleichzeitig kann die Fremdartigkeit des Fahrzeugs zeigen, dass du unsicher bist, ob diese Veränderung wirklich zu dir passt. Diese Mischung aus Hoffnung und Unsicherheit zeigt, dass du dich in einem spannenden Prozess der Selbstfindung befindest.",
         "Das blaue Auto glänzt so sehr, dass du auf der Motorhaube die Wolken zählen kannst. Deine Freunde haben einen Picknickkorb gepackt und stehen mit einem tropfenden Sonnenschirm vor der Beifahrertür. Du bittest sie, noch einen Augenblick zu warten, und holst aus der Wohnung drei alte Handtücher für die Sitze.",
         "Als du zurückkommst, fährt gerade ein Kind auf einem Roller vorbei. Am rechten Außenspiegel siehst du einen feinen weißen Strich. Zu deinem eigenen Erstaunen musst du lachen. Jetzt könnt ihr offenbar endlich losfahren."
       ],
@@ -7304,6 +7532,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Autoschlüssel kann im Traum die kurze Bewegung hervorheben, mit der du einem anderen Menschen Vertrauen schenkst und eine eigene Möglichkeit zeitweise abgibst.",
     "sections": {
       "introduction": [
+        "Ein Traum über Autoschlüssel zeigt oft, dass du dich in einer Situation bewegungsunfähig fühlst, obwohl die Möglichkeit dorthin zu gelangen besteht. Der Schlüssel selbst steht für den kleinen, oft übersehenen Handlungsschritt, der entscheidet, ob du überhaupt in Gang kommst.",
+        "Dieses Bild verknüpft eine tiefe Unsicherheit mit dem inneren Konflikt zwischen dem Wunsch nach Veränderung und der Angst, nicht mehr kontrollieren zu können. Wenn im Traum das Gefühl vorherrscht, den Schlüssel zu finden, deuten zwei gegensätzliche Emotionen auf ganz unterschiedliche Wege hin. Ein Gefühl der Erleichterung deutet darauf hin, dass du bereits die innere Kraft sammlst, um Hindernisse zu überwinden. Ein Gefühl der Verwirrung oder des Zitterns beim Greifen zeigt an, dass die äußere Situation noch überwältigend wirkt und du die Kontrolle über dein eigenes Leben noch nicht wiedererlangt hast.",
         "Auf dem Küchentisch liegen zwei gleich aussehende Schlüssel. Deine Tochter hält die Hand auf und fragt, welchen sie nehmen soll. Am Abend fährt sie zum ersten Mal allein mit dem Wagen zum Bahnhof. Du wählst den Schlüssel mit der frisch gewechselten Batterie und gehst mit ihr bis zur Haustür.",
         "Als der Motor anspringt, willst du ihr noch etwas über die Baustelle zurufen. Das Auto ist schon weg. Du kehrst zum Küchentisch zurück und bemerkst, dass du den zweiten Schlüssel so fest umklammerst, dass sich das Firmenzeichen in deiner Handfläche abzeichnet."
       ],
@@ -7368,6 +7598,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Auto im Wasser bringt zwei Arten der Fortbewegung zusammen und kann dich fragen lassen, wann deine gewohnte Art zu steuern an ihre Grenzen kommt.",
     "sections": {
       "introduction": [
+        "Wenn du im Traum ein Auto im Wasser fahrst, zeigt das oft an, dass deine logische Planung von starken Gefühlen oder unberechenbaren Umständen überflutet wird. Das Bild macht deutlich, dass dein Fahrzeug, das normalerweise auf solidem Boden steht, plötzlich in eine Flüssigkeit gerät, die das Lenken unmöglich macht.",
+        "Dieser Zustand spiegelt meist einen inneren Konflikt wider, bei dem Intuition oder emotionale Wellen den rationalen Kurs so stark verstellen, dass man kaum noch kontrolliert. Je nachdem, ob du im Traum ruhig oder panisch reagierst, ändert sich die Deutung: Ein ruhiges Fahren deutet darauf hin, dass du trotz Unsicherheit noch Vertrauen in deine Instinkte hast, während Panik zeigt, dass du dich in deiner eigenen Unwirklichkeit verlaufen hast. Es ist also mehr eine Frage der Balance zwischen deinem Kopf und deinem Herzen, als eine endgültige Warnung.",
         "Du sitzt auf den Steinstufen an der Uferpromenade und isst eine Waffel. Vor dir treiben ein paar gelbe Blätter und ein abgebrochener Ast vorbei. Dahinter folgt in genau demselben Tempo dein silberner Kombi. Die Scheiben sind geschlossen, auf dem Armaturenbrett liegt die blaue Parkscheibe und am Spiegel baumelt noch die Sonnenbrille.",
         "Du kannst deutlich sehen, dass niemand im Wagen sitzt. Während du am Ufer nebenherläufst, drückst du auf die Fernbedienung. Die Blinker leuchten zweimal auf und das Auto dreht sich langsam mit dem Heck voraus."
       ],
@@ -7432,6 +7664,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du als erwachsene Person wieder in der Schule sitzt, kann dich eine heutige Situation an frühere Erfahrungen mit Regeln, Zugehörigkeit und gemeinsamen Aufgaben erinnern.",
     "sections": {
       "introduction": [
+        "Eine Schule im Traum steht oft für einen inneren Druck, der dich zwingt, jeden Versuch, etwas zu lernen, sofort zu messen und zu bewerten. Du fühlst dich vielleicht wie in einer Klasse, in der jeder Fehler sofort registriert wird und kein Platz für Fehler gibt. Dieses Bild zeigt, wie sehr du dich selbst kritisch befragst, ob dein aktueller Fortschritt wirklich wertvoll ist oder nur oberflächliches Wissen bedeutet.",
+        "Der Konflikt entsteht zwischen dem Wunsch nach Wachstum und der Angst vor der Bewertung. Ein Maler könnte die Schule als Ort sehen, an dem er seine eigene Kreativität verlernen muss, um professionell zu werden. Ein Künstler fühlt sich vielleicht gezwungen, seine eigene Farbe zu ignorieren, um an die Regeln eines anderen zu glauben.",
         "Du trägst noch das Namensschild von der Arbeit, als du durch das Schultor gehst. Auf dem Hof stehen alle in kleinen Gruppen zusammen und warten auf die erste Stunde. Ein Lehrer verteilt farbige Karten für eine Projektwoche.",
         "Du bekommst eine grüne und siehst dich nach den anderen grünen Karten um. Ausgerechnet der Mann, dem du gestern im Büro die neue Software erklärt hast, hält eine davon in der Hand. Er winkt dich zu sich und zeigt dir geduldig, wo du deinen Schulranzen abstellen darfst."
       ],
@@ -7496,6 +7730,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Besuch der alten Schule kann zwei Versionen deiner eigenen Geschichte zusammenführen, die damalige Erwartung an deine Zukunft und das Leben, das heute daraus geworden ist.",
     "sections": {
       "introduction": [
+        "Der Traum von der alten Schule deutet oft auf eine tiefe Wehmut hin, wenn man sich unvermeidbar an Vergangenes erinnert. Diese Träumerei manifestiert sich meist, wenn man im Alltag das scheinbare Versagen der eigenen Entwicklung konfrontiert wird. Der Konflikt zwischen dem idealisierten, vergangenen Selbst und der Realität des heutigen Alters sorgt für ein inneres Zögern.",
+        "Die Deutung verschieht sich entscheidend, ob das Gefühl im Traum eher traurig oder neugierig ist. Ein schmerzhaft trauriges Klima bestätigt oft ein tieferes Bedürfnis nach Zurücknahme und Schutz, während ein neugieriges, sogar aufgereites Gefühl die Verknüpfung mit aktuellem Wachstum nahelegt. Diese emotionale Nuance unterscheidet zwischen einer passiven Nostalgie als Flucht vor der Verantwortung und einer aktiven Reflexion als Motor für neue Perspektiven.",
         "Am Tag der offenen Tür führt eine Schülerin dich durch den frisch gestrichenen Flur deiner alten Schule. Die schweren Garderobenhaken sind verschwunden und an der Stelle des Sekretariats steht jetzt ein Kaffeeautomat. Nur der Heizkörper neben der Aula hat noch dieselbe Delle.",
         "Du gehst in die Hocke und ziehst einen gefalteten Zettel hervor. Auf der Vorderseite steht dein Name. Innen liest du in deiner eigenen ungelenken Schrift eine Liste von fünf Dingen, die du mit dreißig unbedingt können wolltest. Ganz oben steht „vor Leuten singen“."
       ],
@@ -7560,6 +7796,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein verspäteter Schulbeginn kann im Traum die Frage zuspitzen, wie du deine eigene Zeit schützt, wenn du unterwegs immer wieder für andere einspringst.",
     "sections": {
       "introduction": [
+        "Der Traum von der Verspätung zur Schule deutet oft auf eine tiefe Angst vor dem Versagen und dem Gefühl hin, hinterherzuhinken, obwohl du bereits alles getan hast. Dieses Bild greift die inneren Spannungen zwischen der Angst vor der Strafe und dem Drang, trotzdem aufzutreten, hervor. Es ist ein Zeichen für Menschen, die sich unter dem Druck der Erwartungen quälen, selbst wenn sie keine Schuld fühlen.",
+        "Die Deutung ändert sich, je nachdem, ob du in Panik rennst oder ruhig wartest. Wenn du panisch wirkt, signalisiert dies oft ein Gefühl der Unzulänglichkeit, dass du die Rolle eines perfekten Kindes nicht erfüllen kannst. Wenn du hingegen ruhig wartest, zeigt das eher eine bewusste Vermeidung von Verantwortung, wo du eigentlich aufpassen solltest. Beide Gefühle spiegeln die gleiche innere Unruhe nur aus unterschiedlichen Perspektiven wider.",
         "Als du morgens das Haus verlässt, sind es noch vierzig Minuten bis zum Unterricht. Gleich an der Ecke bittet dich ein kleiner Junge, seinen Turnbeutel aus dem Baum zu holen. Vor der Bäckerei ist einer Frau die Einkaufstüte gerissen und du sammelst die Äpfel aus der Gosse.",
         "Auf dem letzten Stück trägst du für den Musiklehrer einen Notenständer. Als du endlich die Klassentür öffnest, sitzt genau dieser Lehrer am Pult. Er schaut auf seine Armbanduhr und fragt, ob du eine Entschuldigung für deine Verspätung hast."
       ],
@@ -7624,6 +7862,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Schulprüfung kann im Traum zeigen, wie du dein Können einschätzt, sobald jemand anders festlegt, in welcher Form du es unter Beweis stellen sollst.",
     "sections": {
       "introduction": [
+        "Ein Schultest im Traum zeigt oft einen inneren Kampf zwischen dem Wunsch, sich selbst zu beweisen, und der Angst, dieses Bestehen nicht zu schaffen. Du fühlst dich vielleicht wie ein Schüler, der weiß, dass die Noten im realen Leben oft mehr über das Selbstwertgefühl entscheiden als über die eigentliche Fähigkeit, etwas zu lernen oder zu schaffen.",
+        "Wenn die Prüfung stressig erscheint, deutet dies darauf hin, dass du dich selbst für deine Leistungen schämen kannst, während du gleichzeitig die Hoffnung bewahrst, dass deine Anstrengungen doch noch gerechtbilligt werden.",
         "Auf jedem Tisch liegt ein umgedrehter Bogen und neben der Tafel tickt eine große Küchenuhr. Du hast die ganze Nacht französische Vokabeln gelernt. Als du das Papier wenden darfst, siehst du den Grundriss der Werkstatt, in der du heute arbeitest.",
         "Die erste Aufgabe lautet, einem neuen Kollegen die Bedienung einer bestimmten Maschine zu erklären. Du könntest das mit geschlossenen Augen vormachen. Für die Antwort sind allerdings genau drei Zeilen vorgesehen und jedes Wort soll auf Französisch dastehen. Hinter dir kratzt schon der erste Füller über das Papier."
       ],
@@ -7688,6 +7928,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine leere Schule kann den Unterschied zwischen einem vertrauten Tagesablauf und der Gemeinschaft spürbar machen, die ihm sonst Leben und Richtung gibt.",
     "sections": {
       "introduction": [
+        "Die leere Schule spiegelt oft eine Phase wider, in der du dich selbstständig machst, weil du keine äußere Struktur mehr brauchst. Vielleicht fühlst du dich einsam, weil du die gewohnten Abläufe verloren hast, ohne sofort eine neue zu finden. Diese Stille kann auch bedeuten, dass du gerade stillstehst, um neue Wurzeln zu schlagen, die du noch nicht siehst.",
+        "Dass du allein in diesem Platz bist, kann zeigen, dass du dich jetzt stärker als je zuvor fühlst. Doch wenn das Gefühl der Einsamkeit überwältigt, könnte es sein, dass du den Verlust deiner früheren Sicherheit als etwas Schreckliches empfindest. Während eine solche Einsamkeit manchmal als leer empfundene Energie wirkt, kann sie auch als tiefe Ruhe erscheinen, die dich wieder in deine eigene Mitte bringt.",
         "Du hörst die Schulglocke schon auf dem Hof. Eigentlich sollten jetzt Hunderte von Kindern durch die Glastüren strömen. Im Flur steht ein einzelner Ranzen und auf dem Tresen der Pausenhalle liegt eine Brotscheibe mit frischer Kresse. Du rufst den Namen der Schulsekretärin.",
         "Aus der Sporthalle kommt ein dumpfer Schlag, noch einer und dann das schnelle leise Hüpfen eines Balls, der langsam zur Ruhe kommt. Du bist offensichtlich erst vor wenigen Sekunden angekommen und trotzdem fühlt es sich an, als hättest du eine wichtige Verabredung um Jahre verpasst."
       ],
@@ -7752,6 +7994,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Verwirrende Schulflure können im Traum die Erfahrung aufnehmen, dass alle anderen eine stillschweigende Regel kennen und du mit den offiziellen Hinweisen allein kaum weiterkommst.",
     "sections": {
       "introduction": [
+        "In der Schule sich verirren zu können, zeigt oft Unsicherheit über den eigenen Platz und den Weg dorthin. Es deutet auf eine Verwirrung hin, die entsteht, weil du dich in neuen Anforderungen nicht mehr sicher fühlst. Vielleicht hast du das Gefühl, dass du die falschen Schritte tust oder dass niemand mehr weiß, wohin es geht.",
+        "Dieses Bild kann den inneren Konflikt zwischen dem Wunsch, selbstständig zu werden, und der Angst, nicht mehr die richtigen Wege zu finden, widerspiegeln. Je nachdem, ob du dich vor dem Weg verirren schämen oder froh sein solltest, dass du es nicht geschafft hast, ändern sich die Deutungen. Manchmal bedeutet es, dass du dich nicht mehr an die alten Regeln hältst, was neue Wege erfordert.",
         "Auf deinem Stundenplan steht Raum 204 im zweiten Stock. Du gehst die Türen der Reihe nach ab und landest nach der 203 gleich bei der 205. Dazwischen hängt ein großes Porträt des Schulleiters. Du läufst die Treppe hinunter und auf der anderen Seite des Hofs wieder hinauf.",
         "Dasselbe Porträt wartet schon auf dich. Ein Junge mit einem Kasten Wasserfarben bleibt stehen und fragt, ob du zum Zeichnen möchtest. Dann schiebt er das Bild zur Seite und geht durch eine kleine Tür, auf der nur ein roter Punkt klebt."
       ],
@@ -7816,6 +8060,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die Schule deiner Kindheit kann dir im Traum zeigen, welche kleinen Zeichen von Verlässlichkeit du schon früh lesen gelernt hast und heute noch bei anderen suchst.",
     "sections": {
       "introduction": [
+        "Schule aus der Kindheit erscheint oft, wenn du dich fragst, ob deine aktuelle Lebensleistung von diesen frühen Lernmustern bestimmt wird. Das Bild der vertrauten Schulräume ruft alte Gewohnheiten oder unbewusste Erwartungen hervor, die du vielleicht noch nicht bewusst wahrgenommst. Diese Erinnerung kann mit einem inneren Konflikt zwischen dem Wunsch nach Veränderung und der Angst vor dem Verlust der Sicherheit stehen. Ein Traum darüber deutet oft auf eine Spannung hin, in der du dich als Kind geschult hast, aber jetzt erwachsen bist und diese Gewohnheiten hinterfragen möchtest.",
+        "Manchmal drückt der Traum auch aus, dass du dich nicht mehr so entwickeln kannst, wie es erwartet wird, obwohl du es versuchst. Dieser Konflikt entsteht, wenn neue Wege gehen wollen, aber das alte Programm aus der Schulzeit noch immer wirkt. Du fühlst dich vielleicht wie jemand, der in fremdem Terrain steht, obwohl er eigentlich dort zu Hause sein sollte.",
         "Nach der letzten Stunde sitzt du auf der niedrigen Mauer neben dem Tor deiner Grundschule. Der Ranzen drückt gegen deinen Rücken und in der Brotdose klappert ein einzelner Haselnusskern. Zwischen den wartenden Eltern suchst du nach der grünen Regenjacke, an der du deinen Vater schon von Weitem erkennst.",
         "Dann siehst du sie am anderen Ende des Schulhofs. Ein kleines Mädchen läuft auf dich zu und streckt die Arme aus. Erst als du sie hochhebst, merkst du, dass du selbst die grüne Jacke trägst."
       ],
@@ -7880,6 +8126,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Klassenzimmer kann im Traum die Frage räumlich darstellen, wie gut du in einer Gruppe zu Wort kommst und wie sichtbar du dabei sein möchtest.",
     "sections": {
       "introduction": [
+        "Ein Klassenzimmer im Traum steht oft für einen Ort, an dem du dich ständig vergleicht und bewertest, als ob deine Leistung ständig im Fokus steht. Dieses Gefühl, von anderen beobachtet zu werden, kann mit der Angst davor verbunden sein, dass deine innere Stimme der eigenen Meinung widerspricht. Du könntest dich fragen, ob du wirklich selbsttätig lernst oder nur in einem System gefangen bist, das deine Leistung misst, ohne zu verstehen, warum sie wichtig ist.",
+        "Zwei verschiedene Gefühle ändern die Deutung grundlegend. Wenn du dich sicher fühlst, wird das Klassenzimmer ein Ort der Wertschätzung und des Wachstums, der zeigt, dass du bereit bist, neue Fähigkeiten zu erlernen. Doch wenn du dich einsam oder überfordert fühlst, kann derselbe Raum ein Symbol für Druck sein, der dich dazu zwingt, deine eigenen Bedürfnisse zu vernachlässigen. In diesem Fall deutet der Ort darauf hin, dass du vielleicht zu sehr in fremde Erwartungen hineingezogen wirst, anstatt wirklich dazuzulernen.",
         "Die Tische stehen in einem großen Hufeisen und auf jeder Platte klebt ein gefaltetes Namensschild. Du gehst die Reihe zweimal ab. Schließlich zeigt ein Schüler auf einen einzelnen Stuhl direkt neben der Tafel. Dort steht dein Name in dicken blauen Buchstaben.",
         "Als du dich setzt, schauen dich zwanzig Gesichter erwartungsvoll an. Du drehst dich um und entdeckst hinter deinem Rücken den Anfang einer Aufgabe. Um die erste Zeile lesen zu können, musst du aufstehen und mitten durch das Hufeisen zur letzten Reihe gehen."
       ],
@@ -7944,6 +8192,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du im Traum in der Schule durchfällst, kann ein einzelnes Urteil plötzlich deine ganze bisherige Anstrengung überschatten und die Frage nach einer zweiten Chance wecken.",
     "sections": {
       "introduction": [
+        "Das Versagen in der Schule deutet oft auf eine tiefe Angst vor der Enttäuschung anderer hin. Vielleicht sticht der Druck, deine Eltern oder Lehrer nicht zu enttäuschen, stärker hervor als der reine Lerndrang. Dieser Konflikt zeigt, dass deine eigene Bewertung der Leistung hinter der Erwartung anderer zu verstecken scheint.",
+        "Wenn die Schuld primär bei dir liegt, kann das Versagen eine scharfe Selbstkritik signalisieren, die dich verunsichert. Doch ändert sich das Bild, falls die Sorge eher um die Wirkung auf andere geht. Dann offenbart sich der Traum als Reflexion auf das Verhältnis zwischen deinem eigenen Wertgefühl und dem Urteil der Gemeinschaft.",
         "Der Direktor blättert langsam durch einen dicken Ordner. Auf jeder Seite steht eine gute Note und neben deinem Namen klebt sogar ein goldener Stern. Dann zieht er ein loses Blatt aus der hinteren Klappe. Du hast in der siebten Klasse den Schwimmnachweis vergessen.",
         "Deshalb sollst du jetzt das ganze letzte Schuljahr wiederholen. Du erzählst ihm, dass du seit Jahren zweimal pro Woche deine Bahnen im Hallenbad ziehst. Er reicht dir einen Bleistift und bittet dich, auf der Rückseite des Blattes eine Begründung für dein Versäumnis zu schreiben."
       ],
@@ -8008,6 +8258,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Krankenhaus kann im Traum unterschiedliche Formen von Fürsorge zusammenbringen und die Frage aufwerfen, wer gerade Hilfe braucht und wer sie organisieren soll.",
     "sections": {
       "introduction": [
+        "Ein Traum über ein Krankenhaus deutet oft auf eine akute Phase der Verletzlichkeit hin, in der das Selbstgefühl stark unter Druck steht. Das Bild der Klinik spiegelt meist einen inneren Konflikt wider, bei dem die eigene Fähigkeit zur Selbstregulation vorübergehend aussieht, während ein dringender Bedarf an externer Unterstützung und Pflege auftritt.",
+        "Zwei unterschiedliche Gefühle können diese Deutung grundverschieden färben: Fühlt sich der Träumer in dieser Situation unterstützungssuchend, offen und hoffnungsvoll, so steht die Heilung im Vordergrund. Weicht jedoch das Gefühl der Angst, der Scham oder der Ohnmacht, zeigt der Traum eine tiefe Resignation oder ein Verdrängen der eigenen Kräfte. Die emotionale Nuance entscheidet somit, ob das Krankheitsgefühl als notwendiger Schutz vor einer Überforderung verstanden wird oder als Warnung vor einem verlorenen Selbstbewusstsein.",
         "An der Information im Krankenhaus fragt dich ein Mann mit runder Brille, auf welche Station du möchtest. Du stellst die schwere Reisetasche auf den Tresen und öffnest den Reißverschluss. Darin liegen ein gebügelter Schlafanzug, dein Lieblingskrimi und die Hausschuhe deiner Mutter.",
         "Ganz unten findest du einen Zettel mit einer Zimmernummer. Auf die Frage nach dem Namen fällt dir plötzlich keine Antwort mehr ein. Der Mann rückt einen Stuhl für dich zurecht und schlägt vor, dass ihr den Inhalt der Tasche gemeinsam noch einmal in Ruhe durchgeht."
       ],
@@ -8072,6 +8324,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Selbst im Krankenhaus zu sein kann im Traum die ungewohnte Erfahrung hervorrufen, dass andere den Tagesablauf bestimmen und du dich versorgen lassen darfst.",
     "sections": {
       "introduction": [
+        "Es ist eine häufige Erfahrung, sich im Traum im Krankenhaus zu befinden, wobei dies oft symbolisch für eine Phase ist, in der man sich besonders verletzlich fühlt. Diese Situation spiegelt wider, dass man sich in der Zeit von anderen abhängig fühlt, die nicht aufhören werden, die nötige Aufmerksamkeit und Pflege zu erhalten.",
+        "Solch ein Zustand kann dazu führen, dass man sich nicht mehr als starke oder unabhängige Person fühlt, sondern eher wie ein Kind, das Hilfe braucht. Es ist ein Zustand, der oft entsteht, wenn man sich selbst nicht mehr als unabhängig oder stark genug fühlt.",
         "Auf dem kleinen Tisch über deinem Bett stehen ein Becher Tee und der aufgeklappte Laptop. Du hast gerade den Dienstplan bis Freitag fertig geschrieben, als eine Pflegekraft hereinkommt und nach deinem Frühstück fragt. Du bittest sie, kurz die Tabelle anzusehen.",
         "Für die Frühschicht fehlt noch eine Person. Sie dreht den Bildschirm zu sich, tippt auf deinen Namen und fragt, ob du eigentlich weißt, dass du selbst in diesem Bett liegst. Erst jetzt siehst du das schmale Kunststoffband mit deinem Geburtsdatum am Handgelenk."
       ],
@@ -8136,6 +8390,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Krankenbett kann im Traum die Entfernung zwischen einem einfachen Wunsch und der Möglichkeit, ihn selbst zu erfüllen, besonders deutlich spürbar machen.",
     "sections": {
       "introduction": [
+        "Im Traum ein Krankenbett zu sehen, zeigt oft, wie sehr du dich in eine Situation eingeknechtet fühlst, die dich fast stilllegt. Das Bett wirkt hier wie eine Grenze, die zwischen deinem Wunsch nach Bewegung und der realen Möglichkeit, diese Bewegung selbst zu tun, eine große Lücke lässt. Es deutet auf eine Phase hin, in der du dich von außen betrachtet so festgelegt hast, als würdest du nur noch auf eine fremde Hilfe warten müssen.",
+        "Diese Deutung ändert sich jedoch, wenn du das Bett nicht als einsam, sondern als sicher empfindest. Wenn du dich dort wohlfühlst, kann das Bett ein Zeichen dafür sein, dass du dich bewusst zurückgezogen hast, um zu heilen. Die Angst, etwas zu verlieren, wird durch die Gewissheit ersetzt, dass du gerade die nötige Zeit für eine innere Reinigung brauchst, bevor du wieder aktiv wirst.",
         "Du siehst die Wasserperlen an der Außenseite des Glases. Der kleine Tisch steht am Fußende und die Räder haben sich im Kabel des Fernsehers verfangen. Mit den Fingerspitzen erreichst du gerade noch die Ecke der Serviette.",
         "Du suchst nach der Klingel und hörst sie hinter dem Kopfteil gegen die Wand schlagen. Im Nachbarbett legt eine Frau ihre Zeitschrift beiseite und fragt, ob sie für dich klingeln soll. Du antwortest ganz automatisch, dass es schon geht. Dabei hast du seit Beginn des Traums Durst."
       ],
@@ -8200,6 +8456,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein geträumter Krankenbesuch kann die Frage aufwerfen, wie du einem nahestehenden Menschen deine Zuneigung zeigst, wenn du selbst kaum etwas an seiner Lage ändern kannst.",
     "sections": {
       "introduction": [
+        "Der Besuch im Krankenhaus zeigt oft, wie sehr du dich um eine nahe Person kümmerst, die gerade eine schwere Zeit durchmacht. Dieses Bild kann auch einen inneren Wunsch verdeutlichen, den anderen durch die Schenke zu tragen, selbst wenn die Kraft dafür begrenzt ist.",
+        "Manchmal steckt hinter dem Besuch auch ein Gefühl der Schuld, dass man nicht vorher mehr getan hätte, um das Geschehen zu verhindern. Andere Male drückt es aber einen tieferen Schutzbedürfnis aus, der den Schmerz der Trennung oder des Verlustes aushalten will. Die Deutung hängt davon ab, ob die Handlung aus Liebe motiviert ist oder von Angst vor einer Verantwortung getrieben wird, die man nicht meistern kann.",
         "Die Blumen sind in so viel Papier gewickelt, dass du den Türgriff nur mit dem Ellenbogen erreichst. Aus dem Krankenzimmer hörst du deinen früheren Nachbarn lachen. Du hast ihn seit dem Umzug vor acht Jahren kaum gesprochen und auf der ganzen Fahrt überlegt, was du ihm zur Begrüßung sagen willst.",
         "Jetzt steht die Tür einen Spalt offen. Er erzählt gerade die Geschichte von dem tropfenden Gartenschlauch, mit dem du einmal seine frisch gestrichene Hauswand ruiniert hast. Du erkennst schon am ersten Satz, dass er die Pointe noch genau weiß."
       ],
@@ -8264,6 +8522,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die leere Klinik kann die Spannung zwischen einer sorgfältig vorbereiteten Umgebung und dem Fehlen eines Menschen ausdrücken, der sich deiner Frage persönlich annimmt.",
     "sections": {
       "introduction": [
+        "Ein leeres Krankenhaus deutet oft auf eine tief sitzende Einsamkeit hin, bei der es um mehr geht als nur um fehlende Betten. Es zeigt ein inneres Bedürfnis nach Hilfe, das sich nicht erfüllt fühlt, weil niemand da ist, der genau weiß, wie man in dieser speziellen Situation helfen kann.",
+        "Hierbei spielen zwei Gefühle eine große Rolle: einerseits die Angst, dass eine persönliche Krise völlig unbehandelt bleibt, andererseits die Hoffnung, dass die leere Halle einfach nur leer ist, weil noch keine Ärzte da sind. Wenn du dich allein in diesem Gefühl bewegst, kann es bedeuten, dass du die Situation vielleicht doch noch selbst schaffst, obwohl es schwer erscheint.",
         "Neben dem Empfang steht ein Automat mit nummerierten Zetteln. Du ziehst die Nummer eins und freust dich, heute so schnell an die Reihe zu kommen. Über der Tür leuchtet bereits dieselbe Zahl. Du gehst hinein und findest einen frisch gewischten Gang mit offenen Zimmern, in denen die Decken ordentlich zusammengefaltet am Fußende liegen.",
         "Ein Radio spielt leise die Verkehrsnachrichten. Auf dem Tresen dampft eine Tasse Pfefferminztee. Du sagst erst leise und dann immer lauter guten Morgen, bis du deine eigene Stimme aus dem Treppenhaus zurückkommen hörst."
       ],
@@ -8328,6 +8588,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die Notaufnahme kann im Traum die Frage verdichten, wie du deine eigenen Bedürfnisse wahrnimmst, wenn um dich herum viele Menschen gleichzeitig Aufmerksamkeit brauchen.",
     "sections": {
       "introduction": [
+        "Ein Traum über eine Notaufnahme zeigt oft, dass du dich gerade in einer Situation befindest, die unkontrollierbar wirkt. Es fühlt sich an, als könnte die Situation jederzeit kippen und du hast keine Zeit mehr zum Umdenken. Dieser innere Druck entsteht meist dadurch, dass du etwas wichtiges verspätet hast, obwohl du dich bemüht hast, alles aufrechtzuerhalten.",
+        "Wirst du in der Szene ruhig und konzentriert, deutet das darauf hin, dass du die Krise beherrschst und Lösungen findest. Fühlst du dich hingegen panisch oder hilflos, signalisiert das oft, dass du dich von der Situation überwältigt fühlst und keine Kontrolle mehr hast. Beides sind normale Reaktionen auf Stress, die nur zeigen, wie sehr die Situation dich belastet.",
         "An der Anmeldung der Notaufnahme reicht dir eine Frau einen Stift mit einer viel zu kurzen Schnur. Du ziehst das Formular näher an den Tresen und willst gerade deinen Namen eintragen, als hinter dir ein Mann um Auskunft bittet. Du trittst zur Seite.",
         "Danach kommt ein Mädchen mit einer tropfenden Eistüte und fragt nach seiner Oma. Als du endlich wieder vor dem Formular stehst, hat die Frau auf der anderen Seite schon Feierabend. Ihr Kollege fragt dich, seit wann du eigentlich hier bist. Du siehst auf den Stift in deiner Hand."
       ],
@@ -8392,6 +8654,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Operation im Traum kann zeigen, wie sich eine weitreichende Veränderung anfühlt, wenn du ihr zugestimmt hast und für die Durchführung auf andere angewiesen bist.",
     "sections": {
       "introduction": [
+        "Ein Krankenhausaufenthalt zu operieren, lässt oft nach einem tiefen Wandel aussprechen, bei dem alte Gewohnheiten herausgerissen werden müssen. Dieser Prozess macht uns verletzlich, da er Unsicherheit weckt, doch er birgt auch die Chance auf eine echte Neugestaltung. Die Operation steht dabei für einen notwendigen Schritt, den wir oft als beängstigend empfinden, obwohl er langfristig das Wohlergehen fördert.",
+        "Vertrauen in andere spielt dabei eine entscheidende Rolle für die Deutung. Wenn du dich sicher fühlst, dass Ärzte und Angehörige dich tragen, wirkt der Eingriff eher als ermutigende Veränderung. Steckt deine Sorge aber darin, dass du allein gelassen wirst oder keine Kontrolle behältst, deutet das Bild auf eine beängstigende Entäußerung hin. Das Gefühl, ob man sich verlassen kann oder nicht, bestimmt letztlich, ob man die Verletzlichkeit als Stärke oder als Gefahr erlebt.",
         "Die Deckenlampen ziehen in regelmäßigen Abständen über dir vorbei. Ein Pfleger schiebt dein Bett durch den langen Flur und erzählt, dass er am Wochenende zum ersten Mal selbst Brot gebacken hat. Vor einer Doppeltür bleibt er stehen und fragt, ob du noch etwas brauchst.",
         "Dir fällt ein, dass du zwar den Namen der Ärztin kennst und schon weißt, wer dich morgen abholen soll. Was bei der Operation genau verändert wird, hat dir aber bis jetzt niemand in deinen eigenen Worten erklärt. Der Pfleger dreht das Bett wieder ein Stück zur Seite."
       ],
@@ -8456,6 +8720,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Das Verirren in einer Klinik kann dich im Traum mit einer unübersichtlichen Aufgabe beschäftigen, für die du mehrere richtige Hinweise und trotzdem noch keinen zusammenhängenden Weg hast.",
     "sections": {
       "introduction": [
+        "Im Krankenhaus zu sein, obwohl man sich nicht dort befindet, deutet oft auf eine tiefe Verwirrung hin, die man in einer schwierigen Lebensphase erlebt. Man fühlt sich vielleicht wie ein Fremder in einer vertrauten Umgebung, wo alles bekannt wirken sollte, doch plötzlich alles Unsichtbar und unklar erscheint. Diese Situation spiegelt wider, dass man sich in einem Zustand befindet, in dem man sich nicht sicher ist, ob man die richtigen Schritte für seine Gesundheit oder das Wohlbefinden wählt.",
+        "Ein besonders wichtiges Merkmal ist das Gefühl, festgefahren zu sein, obwohl man sich eigentlich bewegen könnte. Wenn das Bild mit einer leeren Klinik oder einem sauberen Raum verbunden ist, deutet dies auf eine tiefe Einsamkeit hin, die durch die Illusion von Kontrolle verstärkt wird. Im Gegensatz dazu kann das Vorhandensein von medizinischem Personal oder anderen Patienten zeigen, dass man sich nicht wirklich verlassen kann, sondern eher auf das Gefühl verlassen, dass andere wissen, was zu tun ist. Diese Deutung hängt davon ab, ob man sich allein fühlt oder auf Unterstützung hofft, während die Verwirrung über eine Gesundheitsfrage oder Orientierungslosigkeit im Hintergrund bleibt.",
         "Die Frau am Empfang hat dir einen blauen Strich auf den Lageplan gezeichnet. Bis zum Aufzug klappt alles wunderbar. Im vierten Stock endet die blaue Linie auf dem Fußboden vor einem Getränkeautomaten. Daneben steht ein Mann im Bademantel und liest die Zeitung von gestern.",
         "Er schickt dich über einen verglasten Gang zum nächsten Aufzug. Als dessen Türen aufgehen, blickst du wieder auf den Empfang im Erdgeschoss. Die Frau erkennt dich sofort und winkt dir freundlich zu. Diesmal gibst du ihr den zerknitterten Plan und fragst, ob sie ein Stück mitkommen kann."
       ],
@@ -8520,6 +8786,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein geteiltes Krankenzimmer kann im Traum die feine Grenze zwischen wohltuender Gesellschaft und dem Wunsch zeigen, in einem verletzlichen Moment selbst über Nähe zu entscheiden.",
     "sections": {
       "introduction": [
+        "Ein Krankenzimmer im Traum zeigt oft einen inneren Konflikt an, in dem du dich selbst isoliert fühlst und dich nicht mehr zu den anderen durchdringen kannst. Dieses Bild steht für eine Situation, in der du dich als einzelen gegen eine herausfordernde Lage wappnen musst, während du gleichzeitig auf eine unerwartete Besserung hoffst.",
+        "Ob es sich um einen Kampf gegen eine emotionale Schwäche oder um einfaches Warten handelt, hängt davon ab, ob du gerade aktiv gegen einen Stress ankämpfen oder geduldig auf eine Lösung warten musst. Manchmal deutet es auf eine Phase hin, in der du dich selbst nicht mehr als Teil der Gruppe empfindest, sondern als jemand, der nur noch auf eine Lösung wartet, die vielleicht nie kommt.",
         "Das Zimmer hat zwei Betten und ein einziges Fenster. Du liegst an der Tür und siehst vom Himmel nur einen hellen Streifen, der sich in der Glastür des Schranks spiegelt. Hinter dem grünen Vorhang summt jemand ein Lied, das deine Großmutter früher beim Kartoffelschälen gesungen hat.",
         "Nach der zweiten Strophe bricht die Stimme ab. Du kennst die nächste Zeile genau. Schon hast du den Mund geöffnet, da schiebt sich eine Hand durch den Spalt im Vorhang und reicht dir wortlos eine kleine Schale mit geschälten Apfelstücken."
       ],
@@ -8584,6 +8852,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Kirche im Traum kann dir zeigen, wo du dich zugehörig fühlst und unter welchen Bedingungen du bereit bist, dich einer Gemeinschaft anzuschließen.",
     "sections": {
       "introduction": [
+        "Eine Kirche in einem Traum steht oft für den inneren Raum, in dem du nach Sinn oder Vergebung suchst, auch wenn du dich aktuell nicht aktiv betätigst. Dieses Bild spiegelt wider, wie stark deine eigene Gewissensfrage dich beschäftigt, vielleicht weil du dich auf deine persönlichen Werte konzentrierst, während andere den Glauben oder die Traditionen weniger wichtig finden.",
+        "Der Unterschied zwischen diesen Gefühlen zeigt sich in der Haltung gegenüber der Umgebung. Fühlst du dich von der Kirche umgeben, als würdest du eine Verbindung zu etwas Größeresem suchen, das dir Halt gibt, wenn du es allein nicht schaffen könntest. Steht du aber alleine in einem leeren Gebäude, deutet das oft darauf hin, dass du dich selbst in die Verantwortung nimmst, ohne dass eine externe Gruppe diese Last mitträgt.",
         "Die rechte Bank in der dritten Reihe hat an der Lehne eine Kerbe, in die dein Daumen genau hineinpasst. Du hast sie als Kind mit dem Rand einer Münze ins Holz geritzt. Jetzt sitzt dort eine junge Frau und gibt ihrem kleinen Sohn einen Keks aus der Handtasche.",
         "Du bleibst mitten im Gang stehen und wartest darauf, dass sie aufrückt. Erst als sich jemand hinter dir räuspert, fällt dir auf, dass du seit zwanzig Jahren zum ersten Mal wieder in dieser Kirche bist."
       ],
@@ -8648,6 +8918,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du in einer Kirche betest, kann darin die Sehnsucht liegen, eine Sorge auszusprechen, die du bisher sorgfältig vor anderen verborgen hast.",
     "sections": {
       "introduction": [
+        "Das Bild einer ehrlichen Einkehr in der Kirche deutet oft auf einen inneren Bedarf an Führung hin, wenn du dich in einer Situation wendest, die du noch nicht ganz verstehst. Hier suchst du vielleicht nach einem Platz, in dem du deine Zweifel auf der Hand legen kannst, ohne sie selbst tragen zu müssen.",
+        "Die Deutung verschieht sich, wenn das Beten nicht als Suche, sondern als Last erscheint. Dann kann es sein, dass du dich selbst für deine eigene Führung verantwortlich fühlst und das Schweigen in der Kirche als eine Art Einsamkeit deuten lässt. Vielleicht trägst du eine Last, die du nicht einfach ablegen kannst, sondern die du gerade erst lernen musst, zu teilen.",
         "Eigentlich wolltest du nur kurz aus dem Regen. Im Vorraum der Kirche steht ein Tisch mit kleinen Zetteln für Gebetsanliegen. Die Kugelschreiber sind mit Schnüren festgebunden, an einem klebt noch ein Stück Pflaster. Du setzt dich hin und schreibst den Namen deiner Schwester auf das Papier.",
         "Darunter möchtest du um etwas bitten. Was auch immer dir einfällt, klingt plötzlich so, als würdest du deiner Schwester vorschreiben wollen, was sie zu tun hat. Schließlich faltest du den Zettel einmal in der Mitte und nimmst ihn mit zur Bank."
       ],
@@ -8712,6 +8984,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "In einer leeren Kirche kannst du erleben, wie sich Ruhe anfühlt, wenn niemand etwas von dir will und auch niemand auf dich wartet.",
     "sections": {
       "introduction": [
+        "Eine leere Kirche im Traum steht oft für eine Situation, in der dir die spirituelle Verbindung fehlt, obwohl du sie schaffst. Vielleicht fühlst du dich einsam in deiner eigenen Überzeugung oder hast gerade Zweifel an der Bedeutung deines Glaubens. Dieser Ort kann auch einen inneren Raum symbolisieren, den du gerade neu erschaffen willst, aber noch nicht voll besetzt hast.",
+        "Fühlst du dich dort allein und leer, deutet das auf eine tiefere innere Verwirrung oder einen Verlust des Vertrauens hin. Fühlst du dich jedoch friedvoll in dieser Stille, zeigt es eher, dass du bereit bist, den Platz durch neue, ehrliche Überzeugungen zu füllen. Beide Möglichkeiten beschreiben unterschiedliche Wege, wie du mit deinem inneren Gla umgehst.",
         "Die Chorprobe sollte vor zehn Minuten anfangen. Du stellst die Tasche mit den Noten ab und rufst den Namen der Chorleiterin. Die letzte Silbe kommt von der Empore zurück und klingt fast wie eine Antwort.",
         "Auf dem alten schwarzen Klavier steht ein Glas mit Wasser, der Deckel ist offen. Auf einmal hast du Lust, die schwierige Stelle aus dem neuen Stück allein zu singen. Du holst Luft, schaust sicherheitshalber noch einmal zur Tür und triffst den hohen Ton beim ersten Versuch."
       ],
@@ -8776,6 +9050,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine alte Kirche kann im Traum die Frage aufwerfen, welche Überlieferungen aus deiner Familie du gern bewahren und welche du genauer untersuchen möchtest.",
     "sections": {
       "introduction": [
+        "Die alte Kirche im Traum steht oft für ererbte Werte oder Glaubenssätze, die wir von der Familie übernommen haben. Sie kann als stabiler Ort wirken, an dem man sich sicher fühlt, oder als fahles Gebäude, das man nicht mehr richtig verstehen kann. Vielleicht stehen dir diese Traditionen manchmal im Weg, wenn du dich auf einen eigenen Weg begeben möchtest.",
+        "Manchmal empfindest du diese Traditionen als wertschätzende Anker, die dich in unsicheren Zeiten trösten. Andere Male wirken sie wie eine Last, die dich daran hindert, neue Möglichkeiten zu entdecken. Der Unterschied liegt oft darin, ob du diese Geschichte als Teil deiner Identität akzeptierst oder sie als fremde Geschichte betrachtest, die du tragen musst. Es geht nicht darum, ob etwas gut oder schlecht ist, sondern ob es dich wirklich unterstützt.",
         "Unter der weißen Farbe kommt ein schmaler Streifen blauer Blüten zum Vorschein. Die Restauratorin sitzt oben auf dem Gerüst und leuchtet mit einer kleinen Lampe über die Wand der alten Dorfkirche. Du kennst das Muster von der Zuckerdose deiner Großmutter.",
         "Als du der Frau davon erzählst, klettert sie zu dir herunter und bittet dich um ein Foto von der Dose. Du greifst in die Jackentasche und hältst plötzlich den Deckel in der Hand. An einer Stelle fehlt noch immer das kleine Stück Porzellan."
       ],
@@ -8840,6 +9116,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine kirchliche Hochzeit kann dich im Traum spüren lassen, wie sich ein privates Versprechen verändert, sobald Freunde und Angehörige es mit anhören.",
     "sections": {
       "introduction": [
+        "Eine Kirchhochzeit im Traum zeigt oft eine tiefe Bindung oder ein offizielles Versprechen an die Welt, das du gerade vollziehen möchtest. Es kann sein, dass du dich bereit fühlst, ein wichtiges Kapitel deines Lebens zu eröffnen, das nun allen sichtbar wird. Das Bild der zeremoniellen Zusammenkunft unterstreicht, wie stark du diesen Schritt als festlich und unverwechselbar empfindest. Der Grund, warum dieses Ereignis dich berührt, hängt davon ab, ob du dich überwältigt oder erleichtert fühlst. Wenn dir die Zeremonie Angst macht, weil sie zu viel von dir verlangt, deutet sie vielleicht auf eine innere Widerwilligkeit gegen die neuen Verpflichtungen hin. Wenn du dich hingegen freudig und sicher fühlst, signalisiert der Traum eher eine innere Bereitschaft, dich dem neuen Status als Teil einer größeren Gemeinschaft zu übergeben.",
+        "Ein Gefühl der Überforderung deutet auf einen Konflikt hin, bei dem du dich unsicher fühlst, ob du den Übergang wirklich gehen kannst. Ein Gefühl der Erlösung zeigt hingegen, dass du den Schritt als notwendig und befreiend empfindest. Beide Zustände können gleichzeitig vorhanden sein, je nachdem, wie gut du dich selbst akzeptierst und ob du dich wirklich bereit fühlst, deine alte Identität abzulegen.",
         "Beim Einzug hast du noch gezählt, wie viele Schleifen an den Bänken hängen. Jetzt stehst du vor dem Altar und willst gerade das Versprechen nachsprechen, das ihr gestern Abend auf dem Sofa geübt habt. Dir fällt ein Satz ein, den du unbedingt noch sagen möchtest.",
         "Er handelt davon, dass ihr auch künftig sonntags getrennt frühstücken dürft, wenn einer von euch lange schlafen will. Aus der ersten Reihe hörst du ein unterdrücktes Kichern. Dein Gegenüber streckt die Hand aus und wartet, bis du fertig bist."
       ],
@@ -8904,6 +9182,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Kirchenglocken können deine Aufmerksamkeit im Traum auf einen gemeinsamen Zeitpunkt lenken, an dem du etwas ganz anderes vorhast als die Menschen um dich herum.",
     "sections": {
       "introduction": [
+        "Der Traum von Kirchenglocken deutet oft auf einen inneren Ruf zur Aufmerksamkeit hin, der wie eine ständige Ankündigung in Ihrem Bewusstsein ertönt. Dieses Bild verbindet sich besonders gut mit dem inneren Konflikt zwischen der Dringlichkeit, sich einer bestimmten Aufgabe oder einer gesellschaftlichen Norm zu unterwerfen, und dem Wunsch, sich dieser Fesselung zu widersetzen oder einfach nur Zeit zu gewinnen.",
+        "Die Deutung wechselt je nach emotionaler Grundstimmung: Wenn Sie im Traum die Glocken mit Angst oder Panik erleben, signalisiert dies, dass Sie sich in einer Situation gefangen fühlen, die Sie als bedrohlich empfinden und die Sie lähmen könnte. Im Gegensatz dazu wandeln dieselben Klänge in Freude oder Erleichterung um, wenn Sie sie hören, was darauf hindeutet, dass Sie eine lang erwartete Veränderung oder ein neues Ritual in Ihrem Leben begrüßen und sich endlich frei fühlen, sich der Situation anzupassen.",
         "Du sitzt mit nassen Haaren auf einem wackeligen Drehstuhl beim Friseur und siehst durch das Schaufenster den Marktplatz. Beim ersten Glockenschlag hält der Mann mit der Schere inne. Die Frau am Obststand legt eine Birne zurück in die Kiste und ein Radfahrer steigt ab.",
         "Du zählst bis zwölf, dann kommt noch ein Schlag. Niemand draußen scheint sich darüber zu wundern. Nur du versuchst, unter dem schwarzen Umhang dein Handy hervorzuziehen, weil du unbedingt nachsehen möchtest, wie spät es in diesem Ort eigentlich ist."
       ],
@@ -8968,6 +9248,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine brennende Kirche kann dir im Traum zeigen, welcher unscheinbare Teil einer vertrauten Gemeinschaft dir bei einer großen Veränderung am meisten fehlen würde.",
     "sections": {
       "introduction": [
+        "Eine brennende Kirche deutet oft auf eine tiefe Glaubenskrise hin, wenn dir alte Überzeugungen plötzlich wie eine brennende Struktur vor Augen stehen. Dieses Bild kann den Verlust eines inneren moralischen Rückgrunds symbolisieren, das dich in einer Phase radikalen Umbruchs vor sich selbst gestellt hat. Es drückt aus, dass dein bisher festes Fundament, das dich durch schwierige Zeiten getragen hat, nun unter dem Druck von neuen Erkenntnissen oder Erfahrungen zu schwinden droht.",
+        "Solch ein Traumszenario wird durch zwei unterschiedliche Gefühle völlig anders gedeutet. Wenn du dich vor dem Flammenglanz erschreckt fühlst, signalisiert das oft ein Bewusstsein für einen bedrohlichen inneren Zerfall, der keine Rettung mehr zu versprechen scheint. Stehst du jedoch mitten im Feuer mit einem Gefühl der Aufregung, kann das auch eine aktive Transformation bedeuten, die altewerte Überzeugungen durchbricht, um Platz für etwas Neues zu schaffen. Beide Gefühle zeigen, dass der Konflikt zwischen Bewahren und Wandeln gerade in deinem Bewusstsein zu einer sichtbaren, oft überwältigenden Kraft wird.",
         "Vor der Absperrung stehen Menschen in Hausschuhen und Wintermänteln. Aus dem Dach der Kirche schlagen Flammen und neben dir zählt eine Nachbarin die Fenster, die noch heil sind. Du musst die ganze Zeit an eine Schublade im Gemeindezimmer denken.",
         "Darin liegen die handgeschriebenen Rezepte für den Kuchenbasar, jedes auf einer anderen Karte. Als ein Reporter dich fragt, ob du die Geschichte des Gebäudes kennst, fängst du an, ihm von dem Mohnstrudel einer Frau zu erzählen, deren Nachnamen du vergessen hast."
       ],
@@ -9032,6 +9314,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Gottesdienst im Traum kann dir bewusst machen, wie viel Orientierung du aus gemeinsamen Abläufen gewinnst und wo du eine persönliche Entscheidung treffen möchtest.",
     "sections": {
       "introduction": [
+        "Ein Gottesdienst im Traum zeigt oft den Wunsch nach Verbindung mit etwas Größeres oder nach der Ordnung, die unser chaotisches Leben strukturiert. Es geht dabei weniger um die religiöse Praxis selbst als um das Bedürfnis, sich in eine Gruppe einzufügen, deren Regeln man akzeptiert. Dieses Bild kann auch bedeuten, dass man sich bewusst oder unbewusst einem System unterwirft, das ihm Sinn zu geben scheint, obwohl man vielleicht nicht alle Schritte danachvollziehen kann.",
+        "Das Gefühl, dabei gefangen zu sein, deutet auf eine innere Zementierung hin, wo man selbstbestimmt handeln sollte, sich aber von externen Erwartungen einschränken lässt. Vielleicht spürst du den Konflikt, dass die Gemeinschaft, die du suchst, zu starr ist und deine individuellen Bedürfnisse nicht wahrnimmt. Gleichzeitig könnte der Wunsch nach Teilhabe zeigen, dass du dich einsam fühlst und ein Signal suchst, das dich mit anderen verbindet. Zwei Gefühle können diese Deutung komplett wandeln: Wenn du dich dabei wohlfühlst, signalisierst das eine echte Bedürfnis nach Struktur und Einsicht. Fühlst du dich aber unterdrückt oder ohnmächtig, zeigt das, dass die „Große Ordnung\" deine Autonomie einschränkt. Du bist vielleicht bereit, dein Selbst zu opfern, oder du suchst gerade nach einer neuen Sinnhaftigkeit, die du noch nicht findest.",
         "Das Gesangbuch ist auf der richtigen Seite aufgeschlagen. Neben der dritten Strophe hat jemand mit Bleistift einen Stern gemalt. Du fragst dich gerade, warum ausgerechnet diese Strophe so wichtig war, als um dich herum alle aufstehen.",
         "Du bleibst sitzen, weil dein Mantel unter dem Knie der Frau hinter dir eingeklemmt ist. Während du noch vorsichtig am Stoff ziehst, setzt die Orgel ein. Der Mann neben dir hält dir sein Buch hin und zeigt mit dem Fingernagel auf die Zeile, bei der ihr inzwischen angekommen seid."
       ],
@@ -9096,6 +9380,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine verlassene Kirche kann dir vor Augen führen, wie eine einst wichtige Verbindung allmählich abgerissen ist und was du davon zurückholen möchtest.",
     "sections": {
       "introduction": [
+        "Ein verlassener Kirchengebäude im Traum deutet oft darauf hin, dass eine alte Überzeugung oder ein früher Glaube nicht mehr in deinem Leben spürbar ist. Dieses Bild zeigt eine Stelle, die einst voller Bedeutung war, heute aber leer und still steht, als wäre das Fundament des Vertrauens ins Ungeklärte oder in etwas Höheres einfach aufgegeben worden. Es steht für eine Phase, in der du dich vielleicht fragst, ob dir diese Werte noch etwas bedeuten oder ob sie sich im Alltag einfach verloren haben.",
+        "Das Gefühl, das dieses Bild ausfüllt, entscheidet maßgeblich darüber, wie es dich betrifft. Fühlst du dich leer und verloren, wenn du diese Räume betrittst, kann es bedeuten, dass du dich selbst für den Verlust dieses Rückgrats schuldig fühlst oder dass du unsicher bist, ohne diese Ankerpunkte weitermachen zu können. Stehst du hingegen fest und ruhig dort, kann es auch ein Zeichen sein, dass du bewusste Schritte unternimmst, um alte Strukturen abzulegen, um sie durch etwas Neues und realistischeres zu ersetzen.",
         "Hinter dem blinden Glas des Schaukastens hängt ein vergilbter Zettel. Für nächsten Donnerstag werden kräftige Hände zum Aufstellen der Tische gesucht. Du rechnest nach, in welchem Jahr der angegebene Tag zuletzt auf einen Donnerstag gefallen ist.",
         "Zwischen den Steinplatten vor dem Eingang wächst das Gras bis an deine Knie. Am Zaun der verlassenen Kirche befestigt ein Mann gerade ein Schild mit einer Telefonnummer für Kaufinteressenten. Du fragst ihn, ob er zufällig weiß, was aus den Leuten geworden ist, die damals die Tische aufgestellt haben."
       ],
@@ -9160,6 +9446,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Friedhof kann im Traum ein Ort sein, an dem die Erinnerung an einen Menschen und dein heutiges Leben für einen Moment nebeneinander Platz haben.",
     "sections": {
       "introduction": [
+        "Ein Traum über einen Friedhof deutet oft auf einen tiefen inneren Prozess hin, bei dem alte Gewohnheiten oder verlorene Teile der Identität langsam in eine neue Phase übergehen. Es ist wie ein Ort der Ruhe, an dem man sich selbst trifft, wenn man den Alltag und die Hektik vorerst beiseitelegt. Dieser Ort repräsentiert nicht nur das Verstorbenen, sondern auch alles, was in dir gestorben ist, um Platz für Neues zu schaffen.",
+        "Wenn du dich ruhig fühlst, signalisiert das eine gesunde Akzeptanz von Abschieden, die dich nicht mehr belastet. Steht der Friedhof jedoch vor deiner Tür oder fühlst du dich dort eingeschlossen, könnte es um einen Kampf gehen, den du vermeintlich mit der Vergangenheit schließt, obwohl er noch immer leise in dir herrscht.",
         "Die grünen Gießkannen hängen an kurzen Ketten und du hast ausgerechnet heute keine passende Münze dabei. Eine Frau im gestreiften Pullover reicht dir ihre Kanne über den Rand des steinernen Beckens. Während das Wasser einläuft, erzählt sie dir, wo es gerade die besten Erdbeeren gibt.",
         "An ihrer Art, die letzte Silbe von Erdbeeren so lang zu ziehen, erkennst du die Nachbarin deiner verstorbenen Mutter. Du willst sie sofort fragen, ob sie sich noch an die beiden Balkonkästen über eurem Küchenfenster erinnert."
       ],
@@ -9224,6 +9512,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Gang über den Friedhof kann dir zeigen, wie viel Zeit du einem Abschied geben möchtest, obwohl dein Alltag schon wieder ein anderes Tempo verlangt.",
     "sections": {
       "introduction": [
+        "Gehen durch einen Friedhof im Traum zeigt oft, dass du gerade mit schweren Erinnerungen umgehen musst, die du lange nicht ansprechen wolltest. Das Bild der Toten lässt dich spüren, wie schwer es sein kann, das eigene Leben weiterzuführen, wenn alte Kriege noch nicht beendigt sind.",
+        "Der Umstand, dass du selbst gehst, unterscheidet diese Deutung von der einer passiven Beobachtung. Wenn du nicht auf dem Weg stehst, sondern schaffst es, weiterzugehen, deutet das auf eine aktive Auseinandersetzung mit dem Verlust hin. Vielleicht hast du den Mut gefunden, die Trauer nicht mehr zu verstecken, sondern sie als Teil deines Lebens zu tragen.",
         "Von der Straßenbahn bis zur Arbeit brauchst du durch den Park zwölf Minuten, über den Friedhof nur acht. Heute nimmst du den kürzeren Weg. Nach wenigen Schritten löst du den Fahrradhelm vom Rucksack, weil er beim Gehen so laut gegen die Brotdose schlägt.",
         "Dann bleibst du an einer Bank stehen, um einen kleinen Stein aus dem Schuh zu schütteln. Als du wieder aufblickst, siehst du durch das gegenüberliegende Tor den Bus mit den Kollegen vorbeifahren. Es überrascht dich, wie wenig dir das ausmacht."
       ],
@@ -9288,6 +9578,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Kirchhof kann dich im Traum daran erinnern, wie eng die Geschichte deiner Familie mit einem Ort und den Geschichten seiner Bewohner verflochten ist.",
     "sections": {
       "introduction": [
+        "Ein Kirchhof im Traum steht oft für den Abschied von alten Gewohnheiten oder Menschen, die nicht mehr da sind. Dieses Bild drückt eine tiefe Ehrfurcht vor dem Vergangenen aus, da es uns daran erinnert, dass alles einmal enden wird. Oft deutet es darauf hin, dass du dich gerade damit auseinandersetzt, wie du mit Erinnerungen umgehen willst, die leise nachhallen, ohne dich einzudämmen.",
+        "Je nachdem, wie der Platz aussieht, ändern sich die Gefühle, die du in diesem Ort triffst. Liegt alles in friedlicher Ruhe, kann das eine sanfte Akzeptanz des Verlustes signalisieren, die dich tröstet. Steht dort jedoch Chaos oder übermäßige Trübsal, zeigt das oft, dass du dich noch nicht losgesagt hast und den Schmerz zu sehr noch in dir trägst. In diesem Fall ist es wichtig, nicht zu zwingen, sondern dem Prozess der Zeit zu vertrauen, um neue Kraft zu finden.",
         "Die kleine Kirche liegt so dicht an der Mauer, dass du dich seitlich an einem Grabstein vorbeischieben musst. Auf der anderen Seite des Turms öffnet sich ein sonniger Hof. Dort stehen die Namen der alten Handwerkerfamilien des Dorfes auf dunklen Kreuzen.",
         "Du entdeckst deinen Nachnamen auf dem Schild einer Bank, die vor ein paar Jahren gestiftet wurde. Aus dem offenen Fenster des Gemeindesaals fragt jemand, ob du auch zum Treffen gehörst. Du möchtest erst wissen, wer die Bank bezahlt hat, und nickst deshalb einfach."
       ],
@@ -9352,6 +9644,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Grabbesuch im Traum kann Ausdruck deines Wunsches sein, einen wichtigen Augenblick mit jemandem zu teilen, dessen Reaktion du dir noch lebhaft vorstellen kannst.",
     "sections": {
       "introduction": [
+        "Das Besuchen eines Grabes zeigt oft, dass eine Trauer noch nicht ganz abgeschlossen ist, weil der Abschied sich noch zu schwer anfühlt. Es kann auch bedeuten, dass du dich tröstest, indem du an einen vergessenen Teil deiner Geschichte erinnerst oder hoffst, dass du jemanden wiedersehen kannst, der längst gegangen ist.",
+        "Manchmal verbirgt sich hinter dieser Geste ein starker Konflikt zwischen dem Wunsch, das Leben so weiterzumachen, und dem Drang, die Verluste ernst zu nehmen. Wenn du dich dabei ärgst, dass die Trauer zu lang dauert, könnte sie eine Art Selbstschutz sein, um nicht wieder verletzt zu werden. Umgekehrt kann die Zärtlichkeit, mit der du das Grab betrittst, zeigen, dass du dich eigentlich wieder auf das tägliche Leben konzentrieren möchtest, ohne den Verlust wirklich zu verarbeiten.",
         "Der Brief mit der Zusage steckt in einem Umschlag, den du schon so oft geöffnet hast, dass die Lasche nur noch an einer Ecke hängt. Am Grab deines Vaters liest du die ersten Zeilen laut vor. Dann machst du eine Pause an der Stelle, an der er bestimmt nach der Bezahlung gefragt hätte.",
         "Du musst grinsen, weil du die genaue Summe extra mit einem Textmarker angestrichen hast. Hinter dir stellt jemand eine Schaufel an den Zaun und für einen Sekundenbruchteil glaubst du, dein Vater sei endlich von der Gartenarbeit zurück."
       ],
@@ -9416,6 +9710,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein offenes Grab kann der Ungewissheit vor einem endgültig wirkenden Schritt eine sichtbare Form geben, ohne etwas über den Tod eines Menschen vorherzusagen.",
     "sections": {
       "introduction": [
+        "Ein offenes Grab deutet oft auf eine konkrete Angst hin, dass etwas, das du lange als sicher glaubtest, nun endgültig verloren geht. Es lässt sich, als ob eine Tür aufgestellt ist, die nicht verschlossen wird, weil man weiß, dass dahinter kein sicherer Raum liegt. Diese Unruhe entsteht meist durch den Konflikt zwischen der Hoffnung auf eine neue Gestaltung und der Angst, dass das Vertraute einfach wegfällt, ohne dass man es wirklich verloren hat. Je nachdem, ob du dich auf die Zukunft konzentrierst oder auf das Verschwinden des Alten fixierst, wandelt sich die Bedeutung von einem mutigen Schritt in eine lähmende Paralyse.",
+        "Fokussierst du dich auf den Wandel, erscheint das Bild als Aufruf zur Veränderung, auch wenn es bedrohlich wirkt. Fokussierst du dich auf das Verschwinden, wird aus der Situation eine lähmende Angst, die keine Handlungsmöglichkeit lässt.",
         "Ein Spaten steckt in einem Haufen Erde, über dem schmalen Weg liegt eine blaue Plane. Du gehst außen herum und entdeckst dahinter ein frisch ausgehobenes Grab. Es ist so tief, dass du von deiner Seite aus den Boden nicht sehen kannst.",
         "Auf dem kleinen Schild am Rand steht nur eine Nummer. Du kramst in deiner Tasche nach dem Zettel, auf dem du dir vor Jahren die Nummer des Familiengrabes notiert hast. Je länger du suchst, desto größer wird deine Sorge, du könntest ihn tatsächlich finden."
       ],
@@ -9480,6 +9776,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein alter Friedhof kann dir im Traum zeigen, welche Spuren eines Menschen du gern erhalten würdest, selbst wenn seine Lebensdaten irgendwann kaum noch lesbar sind.",
     "sections": {
       "introduction": [
+        "Ein alter Friedhof steht oft für Erinnerungen, die so tief verwurzelt sind, dass sie kaum noch schmerzhaft wirken, obwohl sie dort liegen. Diese Stille könnte eine langsame Annahme sein, wie man mit der Zeit lernt, Trauer nicht mehr aktiv zu leben, sondern sie in sich aufzunehmen. Es ist der Ort, an dem das Bescheide und die Gewohnheit die ersten Krämpfe der Leiden überlagern.",
+        "In diesem Bild kann sich ein innerer Konflikt zeigen, wenn das Bewusstsein will, die Vergangenheit zu akzeptieren, aber der Unterbewusste noch immer versucht, sie lebendig zu halten. Zwei Gefühle lenken die Deutung in unterschiedliche Richtungen: Eine tiefe, ruhende Akzeptanz deutet auf eine gesunde Verarbeitung hin, während eine ungewollte Flucht davor, diese Stille zu teilen, als Zeichen von Verdrängung und unausgesprochenem Schmerz gelesen wird.",
         "Du hast einen weichen Bleistift und einen Block dabei, weil du die Inschrift eines verwitterten Grabsteins abzeichnen möchtest. Im Schatten der Kastanien verschmelzen die Buchstaben mit dem grauen Stein. Dann zieht der Wind einen Ast zur Seite und du erkennst unter den Jahreszahlen eine kleine Schere.",
         "Sie sieht genauso aus wie die Schere, die bei deinem Großvater immer auf dem Arbeitstisch lag. Noch bevor du den ersten Buchstaben auf das Papier gebracht hast, weißt du wieder, wie er den Stoff vor dem Zuschneiden glatt gestrichen hat."
       ],
@@ -9544,6 +9842,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein nächtlicher Friedhof kann deine Aufmerksamkeit darauf lenken, wie du mit lückenhaften Eindrücken umgehst und woran du auch in ungewohnter Umgebung Sicherheit erkennst.",
     "sections": {
       "introduction": [
+        "Ein Friedhof bei Nacht deutet oft auf tiefgehende Ängste hin, die sich aus der Unordnung der eigenen inneren Landschaft ergeben. Die dunkle Umgebung symbolisiert ein Gefühl der Ohnmacht, wenn die gegenwartbewahrten Schutzmechanismen schwächer werden und die tiefer liegenden Unruhen unbehelligt bleiben können.",
+        "Solch ein Ort kann auch Ausdruck unerledigter Trauer sein, die sich gerade in einer Phase des Rückzugs zeigt, weil man sich in die eigenen Gefühle vertieft. Diese Stimmung ändert sich je nachdem, ob du das Unbekannte als bedrohlich empfindest oder es als Einladung zur Auseinandersetzung mit deiner Vergangenheit verstehst. In beiden Fällen bleibt die Gefahr bestehen, dass alte Muster neu werden, wenn man nicht bewusst mit ihnen umgeht.",
         "Hinter den Hecken knirscht Kies und ein heller Fleck wandert halbhoch über die Grabsteine. Du umklammerst den Schlüsselbund in deiner Manteltasche. Der Friedhof war beim Betreten noch hell genug, um die Schilder an den Wegkreuzungen zu lesen.",
         "Jetzt entdeckst du zwischen den Zweigen den Lenker eines Fahrrads und hörst eine vertraute Melodie. Der Mann, der die Wege fegt, schiebt sein Rad zum Ausgang und summt dabei. Du möchtest ihn bitten, einen Augenblick auf dich zu warten. Stattdessen fängst du leise an, die zweite Stimme zu summen."
       ],
@@ -9608,6 +9908,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Der Anblick des eigenen Grabes kann einen ungewohnten Blick auf dein heutiges Leben eröffnen und dich fragen lassen, wie andere dich eigentlich kennen.",
     "sections": {
       "introduction": [
+        "Dein eigenes Grab zu sehen, bedeutet oft, dass eine lange Phase in deinem Leben nun wirklich zu ende ist. Es geht nicht um eine endgültige Trennung, sondern um den notwendigen Abschied von einer alten Version von dir selbst, die du nicht mehr erkennen kannst. Vielleicht hast du dich selbst so sehr verändert, dass du dich plötzlich fremd anblickst, als würde das alte Ich einfach tot liegen.",
+        "Dieses Bild kann eine tiefe Angst auslösen, wenn du befürchtest, dass du den Verlust dieser vertrauten Seite nicht mehr ertragen kannst. Doch manchmal zeigt es auch Stärke, wenn es den Mut bedeutet, das Gewachsene zu beenden, damit Neues wachsen kann. Die Deutung hängt davon ab, ob du dich überwältigt fühlst oder bereit bist, diesen Wandel zu akzeptieren. In beiden Fällen ist das Grab kein Zeichen des Scheiterns, sondern ein Hinweis auf eine notwendige Reinigung, bevor etwas Neues entstehen kann.",
         "Der Steinmetz hat deinen Nachnamen richtig geschrieben, sogar den seltenen zweiten Vornamen kennt er. Auf dem Stein steht darunter in goldenen Buchstaben, dass du immer pünktlich warst. Du liest die Zeile dreimal. Dann siehst du dich nach jemandem um, bei dem du dich beschweren kannst.",
         "Was ist mit den Fahrrädern, die du für alle Kinder aus der Nachbarschaft repariert hast? Beim Aufwachen bist du noch richtig wütend auf die unbekannte Person, die ausgerechnet deine Pünktlichkeit für das Wichtigste an dir gehalten hat."
       ],
@@ -9672,6 +9974,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Blumen auf einem Grab können zeigen, wie du Zuneigung ausdrückst und wie es sich anfühlt, dort die Spuren eines anderen trauernden Menschen zu finden.",
     "sections": {
       "introduction": [
+        "Blumen auf einem Grab stehen oft für eine anhaltende Liebe oder eine persönliche Ehrung, die auch nach dem Gehen eines geliebten Menschen weiterlebt. Das Bild zeigt, dass du das Vergangene nicht aus dem Kopf wischen, sondern es mit Respekt und Gedächtnis bewahrst. Es ist eine stille Geste, die besagt, dass du das Verlorene nicht vergessen, sondern es in deiner Seele als Teil deines Lebenslebens festhalten möchtest.",
+        "Dieser Traum deutet sich oft mit einem tiefen Wunsch nach Abschluss oder friedlicher Beileidigung an. Während manche diesen Traum als Zeichen sehen, dass du bereit bist, eine alte Bindung endgültig zu kühlen, deuten andere ihn als Trost, der dich daran erinnert, dass Liebe nicht durch den Tod endet. Die Deutung verändert sich je nachdem, ob du in diesem Moment mehr Freude oder trübes Nachklingen empfindest, und ob du eigentlich den Abschied suchst oder nur eine Geste der Liebe gibst.",
         "Die gelben Tulpen waren die letzten im Laden. Du hast die angeschnittenen Stiele in ein feuchtes Küchentuch gewickelt und den Strauß auf der Busfahrt vorsichtig zwischen den Knien gehalten. Auf dem Grab steht eine große Vase mit gelben Tulpen.",
         "Sogar die schmalen roten Streifen an den Spitzen sehen genauso aus wie bei deinen. Du blickst den Weg entlang und entdeckst am Ausgang deinen Bruder. Ihr habt seit dem Streit um die Wohnung kaum ein Wort gewechselt. Jetzt möchtest du ihm unbedingt deine Blumen zeigen."
       ],
@@ -9736,6 +10040,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Hotel kann eine Übergangszeit darstellen, in der du dich versorgt fühlst und zugleich noch herausfinden möchtest, wo du auf Dauer hingehörst.",
     "sections": {
       "introduction": [
+        "Ein Hotel im Traum zeigt oft den Wunsch nach einer Pause von der normalen Routine und dem Alltag. Es steht für eine Zeit, in der du dich vorerst als Fremde empfindest, aber trotzdem ein sicherer Rückzugsort suchst. Dieser Ort außerhalb deiner gewohnten Ordnung bietet eine vorübergehende Identität, die es dir erlaubt, kurzzeitig die Erwartungen anderer beiseitezuziehen.",
+        "Manchmal sagt dieses Bild aus, dass du dich gerade in einer Phase der Anpassung befindest, in der du noch nicht weißt, wer du wirklich bist. Andere Deutungen deuten darauf hin, dass du dich verstecken willst oder fühlst, als wäre deine persönliche Welt von anderen eingenommen. Die genaue Bedeutung hängt davon ab, ob du im Traum entspannt oder angespannt bist.",
         "Auf dem kleinen Schreibtisch im Hotel liegen drei Postkarten mit demselben Foto vom Frühstücksraum. Du schreibst deiner Mutter, dass du gut angekommen bist und die neue Wohnung am Freitag besichtigen kannst. Bei der Absenderadresse hältst du inne.",
         "In der alten Wohnung wohnt inzwischen ein Paar mit zwei Katzen, am künftigen Briefkasten fehlt noch dein Name. Du drehst die Karte um und siehst auf dem Bild deinen blauen Pullover über einem Stuhl hängen. Dabei hast du ihn heute Morgen zum ersten Mal dort liegen lassen."
       ],
@@ -9800,6 +10106,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Übernachtung im Hotel kann dir vor Augen führen, was du für eine erholsame Nacht brauchst und wie du deinen persönlichen Bereich für dich beanspruchst.",
     "sections": {
       "introduction": [
+        "Ein Hotel im Traum steht oft für eine Phase, die sich sicher und komfortabel anfühlt, aber keine feste Heimat ist. Du wohnst dort, weil du dich gerade im Wandel befindest und nicht weißt, wo dein echtes Zuhause wirklich liegt. Diese Unterkunft wirkt wie ein Schutzraum, in dem man sich vor dem harten Leben verbergen kann, obwohl man dort eigentlich nicht zuhause ist.",
+        "Fühlt sich der Aufenthalt wie eine wohltätige Pause an, deutet dies auf ein Bedürfnis hin, in einer neutralen Zone zu pausieren, bevor es wieder ernst wird. Wechselt das Gefühl jedoch in Unsicherheit oder Fremde, zeigt der Traum, dass du dich vielleicht zu sehr an die künstliche Umgebung gewöhnt hast und Angst hast, nicht mehr in die echte Welt zu passen.",
         "Vor dem Einschlafen machst du noch ein Foto von der Zimmernummer, damit du morgen nach dem Frühstück zurückfindest. Dann schiebst du einen Stuhl unter die Türklinke. Es ist derselbe grüne Küchenstuhl, auf dem du früher zu Hause die Schultasche abgestellt hast.",
         "Draußen klappert ein Wagen über die Fugen im Fußboden und bleibt direkt vor deinem Zimmer stehen. Du wartest auf ein Klopfen. Als es ruhig bleibt, stellst du den Stuhl ans Bett und legst das aufgeschlagene Buch darauf, das du eigentlich noch zu Ende lesen wolltest."
       ],
@@ -9864,6 +10172,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Luxushotel kann die Freude an besonderer Aufmerksamkeit mit deiner Frage verbinden, wie viel du dir gönnen darfst und wem du darüber Rechenschaft schuldest.",
     "sections": {
       "introduction": [
+        "Ein Traum von einem Luxushotel lässt oft darauf schließen, dass dein inneres Streben nach Erfolg und einem wohlfühlenden Leben in dir wächst. Es drückt den Wunsch aus, in einer Situation zu sein, die deine Anstrengungen würdigt und dir Sicherheit und Ruhe bietet. Dieser Ort steht symbolisch für einen Moment, in dem du deine Taten endlich als wertvoll anerkannt hast.",
+        "Ein besonders wichtiges Merkmal ist die weite, offene Treppe, die in das Haus führt. Dieses Bild verbindet sich mit dem Konflikt zwischen der Angst, nicht anzureichen, und dem tiefen Glauben, dass deine Leistung es wert sein sollte. Wenn du dich vor dem Aufstieg ärgst, liegt der Konflikt darin, dass du dich für deine eigene Leistung schämst, obwohl du weißt, dass sie berechtigt ist. Ein anderer Deutungsweg betrachtet jedoch die entspannte Atmosphäre im Zimmer. Hier verschiebt sich der Fokus von der Angst zur Freude; die Deutung wird dann zu einer Bestätigung deiner eigenen Würde und eines Wunsches, endlich Ruhe in einer Welt voller Chaos zu finden.",
         "Der Kellner hebt eine silberne Haube und darunter liegt ein einziges gekochtes Ei in einem goldenen Becher. Du fragst nach der Karte mit den Preisen. Er erklärt freundlich, dass das Frühstück zum Zimmer gehört, und schenkt dir Kaffee nach.",
         "Am Nebentisch stapelt ein Mädchen drei kleine Pfannkuchen aufeinander und gießt so lange Sirup darüber, bis der Teller fast überläuft. Du beneidest sie um die Selbstverständlichkeit, mit der sie sich bedient. Dann fällt dir ein, dass du das Wochenende in diesem Luxushotel bei einer Tombola gewonnen hast."
       ],
@@ -9928,6 +10238,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein schmutziges Hotelzimmer kann dir zeigen, wie du auf ein gebrochenes Versprechen reagierst und wie leicht du für deine persönlichen Bedürfnisse eintrittst.",
     "sections": {
       "introduction": [
+        "Ein schmutziges Hotelzimmer im Traum deutet oft auf Enttäuschung hin, wenn du in einer Situation bist, die von ferne gut aussieht, aber aus der Nähe zu unsicher wirkt. Dieses Bild zeigt, dass du dich selbst vernachlässigst, obwohl es vielleicht nötig wäre, die Verhältnisse neu zu bewerten.",
+        "Ärger sagt aus, dass du das eigene Unwohlsein verschleierst, während Entsetzen zeigt, dass du die Wahrheit zu spät erkennst und dich jetzt zurückziehen musst. Das Gefühl entscheidet also, ob es um einen inneren Widerwillen oder um eine unerwartete Erkenntnis geht.",
         "Mit dem Koffer in der Hand stehst du vor dem Bett und betrachtest ein langes rotes Haar auf dem weißen Kopfkissen. Im Badezimmer liegt eine halb aufgebrauchte Zahnpastatube und am Waschbecken klebt ein Pflaster. Du gehst wieder nach unten und stellst dich an der Rezeption an.",
         "Als du an die Reihe kommst, fragt die junge Frau hinter dem Tresen zuerst, wie dir der Blick auf die Berge gefällt. Du erzählst ihr ausführlich vom Schnee auf den Gipfeln. Das Haar erwähnst du erst auf dem Rückweg zum Aufzug."
       ],
@@ -9992,6 +10304,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du dich im Hotel verläufst, kann dich die Erfahrung beschäftigen, dass genaue Anweisungen wenig helfen, sobald sich die Umgebung unbemerkt verändert.",
     "sections": {
       "introduction": [
+        "Ein solches Erlebnis zeigt oft Unsicherheit an, wenn du dich in einer neuen Situation oder einem Lebensteil verirrst. Das Hotel steht dabei für den Zustand vor dir, wo du dich noch nicht sicher auf einem festen Grund befindest. Du fühlst dich hier wie jemand, der den Weg verloren hat, weil er sich noch nicht wirklich an das neue Umfeld angepasst hat.",
+        "Bewege dich in der Szene vielleicht ruhig weiter, obwohl dir der Weg fehlt, was auf eine bewusste Entscheidung hinweist, trotz Unklarheit voranzuschreiten. Fühlst du dich dagegen verwirrt oder gefangen, könnte dies auf einen inneren Konflikt deuten, bei dem du dich vor einer Veränderung fürchten musst. Das Hotel steht dann weniger für die Umgebung, sondern für die eigene Angst, sich in fremden Gewässern orientieren zu müssen.",
         "Das Schild am Ende des Ganges weist für die Zimmer ab Nummer vierhundert nach links. Du biegst ab und kommst an einer brummenden Eismaschine vorbei, auf der ein einzelner schwarzer Handschuh liegt. Zwei Gänge später liegt er wieder da.",
         "Du drehst ihn um, damit du beim nächsten Mal sicher sein kannst, dass es derselbe ist. Hinter der nächsten Ecke siehst du schon von Weitem die hellere Handfläche aus Leder. In deinem eigenen Zimmer läuft inzwischen das Badewasser und der Stöpsel steckt in der Wanne."
       ],
@@ -10056,6 +10370,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Fahrt im Hotelaufzug kann zeigen, wie du deine eigene Richtung beibehältst, während viele andere Menschen auf engem Raum ebenfalls ans Ziel kommen möchten.",
     "sections": {
       "introduction": [
+        "Ein Hotelaufzug deutet oft auf schnelle Wechsel deiner eigenen Stimmung oder deinem Lebensstand hin. Der ruckartige Aufstieg wiegt dich auf, während der schnelle Abstieg wieder ins tiefe Loch stürzen lässt. Diese ständige Pendelung zwischen zwei Ebenen kann auch Unsicherheit über deine eigene Kontrolle signalisieren.",
+        "Manchmal wird der Aufzug dabei als Ort der Entlastung gesehen, wo man zwischen dem stressigen Alltag und der Ruhe pause findet. Andere deuten das schnelle Hineinstürzen in einen dunklen Schacht als Angst vor dem Verlassen der sicheren Umgebung. Die Deutung hängt davon ab, ob du das System als Hilfe oder als Gefängnis empfindest, das dich ohne Warnung in eine neue Situation wirft.",
         "Die Türen schließen sich gerade, als eine Hand zwischen den beiden Metallflächen erscheint. Ein Mann mit einem großen Koffer bittet dich, noch auf seine Familie zu warten. Nach und nach schieben sich zwei Kinder, ein Kinderwagen und drei weitere Koffer in den Aufzug.",
         "Du stehst jetzt so weit hinten, dass du an die Knöpfe nicht mehr herankommst. Als die ältere Tochter freundlich fragt, wo du rausmusst, ist deine Etage gerade an euch vorbeigezogen. Du überlegst, ob du bis ganz nach oben mitfahren sollst."
       ],
@@ -10120,6 +10436,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein leeres Hotel kann die seltene Freiheit zeigen, alles für dich zu haben, und gleichzeitig die Sehnsucht nach beiläufigen Begegnungen mit fremden Menschen wecken.",
     "sections": {
       "introduction": [
+        "Ein leeres Hotel steht oft für eine Phase, in der du dich plötzlich allein fühlst, obwohl du gerade wichtige Veränderungen durchlebst. Die Wände scheinen plötzlich zu dicht, und das Gefühl, dass niemand hier ist, kann wie eine unerwartete Kälte wirken. Dieses Bild drückt dann aus, dass du dich in einer Übergangszeit befindest, die so isoliert erscheint, als wäre sie ewig anhalten werden.",
+        "Je nach deiner inneren Haltung ändert sich die Bedeutung stark. Fühlst du dich wirklich verlassen, kann der Traum auf eine tiefe Einsamkeit hindeuten, die sich mit dem Gefühl verbindet, dass du nicht mehr dazugehören. Doch wenn du es eigentlich gut weißt, dass dies nur eine vorübergehende Situation ist, deutet das leere Gebäude eher auf einen bewussten Schritt hin, um alte Muster zu hinterlassen. Der Unterschied liegt dabei darin, ob du dich auf die Leere fixierst oder sie als notwendigen Raum für neue Wege nutzt.",
         "Am ersten Morgen stellst du dich noch ganz hinten an das lange Buffet und wartest mit dem Teller in der Hand. Der Korb mit den warmen Brötchen steht am anderen Ende. Nach einer Weile merkst du, dass die Schlange vor dir nur aus deinem eigenen Spiegelbild in den blank geputzten Säulen besteht.",
         "Im ganzen Saal ist ein einziger Tisch gedeckt. Aus dem kleinen Radio hinter der Theke läuft eine Verkehrsmeldung über einen kilometerlangen Stau auf der Autobahn. Du fragst dich, ob die anderen Gäste alle dort feststecken."
       ],
@@ -10184,6 +10502,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Beim Einchecken im Hotel kann es darum gehen, ob du dich an einem neuen Ort erwartet fühlst und wie du eine getroffene Vereinbarung belegst.",
     "sections": {
       "introduction": [
+        "Die Hotelanmeldung deutet oft darauf hin, dass du dich in eine neue Phase begeben willst und dich vor anderen offen zeigen möchtest. Es ist, als würdest du einen neuen Pass beantragen, um rechtlich an eine fremde Gesellschaft anzuknüpfen. Dieser Akt kann bedeuten, dass du bereit bist, eine Identität zu übernehmen, die bisher noch nicht Teil deiner Vorstellung war.",
+        "Der Grund, warum du dies tust, kann aber unterschiedlich sein. Entweder suchst du nach einem sicheren Anker, um in einer unsicheren Zeit Halt zu finden, oder du willst bewusst alte Muster hinterlassen, um neu zu beginnen. Die Deutung hängt davon ab, ob du das Gefühl der Freiheit empfindest oder ob dir die fremden Regeln zunächst unangenehm wirken. Das erste Gefühl zeigt einen mutigen Schritt, das zweite eine innere Unsicherheit, die erst durch Gewöhnung nachlässt.",
         "An der Rezeption liegen die Zimmerschlüssel schon in kleinen weißen Umschlägen. Der Busfahrer hat die Liste der Reisegruppe vorgelesen und du weißt, dass du gleich nach dem Ehepaar aus Kassel dran bist. Doch der Mann am Empfang ruft den nächsten Namen auf.",
         "Du trittst näher und hältst ihm den Ausdruck deiner Buchung hin. Er dreht das Blatt um und sagt, die Rückseite sei leer. Alle anderen Gäste sind inzwischen oben. Neben deinem Koffer steht noch ein Pappbecher mit dem kalten Rest deines Kaffees."
       ],
@@ -10248,6 +10568,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein ungewohntes Hotelzimmer kann zeigen, wie du dich an neue Regeln herantastest, wenn die Grenzen zwischen deinem Raum und dem anderer Menschen verschwimmen.",
     "sections": {
       "introduction": [
+        "Ein fremdes Hotelzimmer zeigt oft an, dass du dich in einer Situation befindest, die dir nicht ganz vertraut ist und sich dir teilweise entzieht. Du fühlst dich da wie ein Gast, der nur kurzweilig zu sein scheint, während die Wände dieses Raumes eine gewisse Kontrolle über dich ausüben.",
+        "Dieses Gefühl der Verletzlichkeit kann entstehen, wenn du dich in einer neuen Beziehung oder einem neuen Job unsicher fühlst, als würdest du die Schlüssel für deine Zukunft nicht in der Hand halten. Je mehr du dich darauf konzentrierst, dass du dort nicht zu Hause bist, desto stärker wirkt die Abwesenheit von Kontrolle auf dich.",
         "Der Schlüssel passt und auf dem Bett liegt ein Handtuch in Form eines Schwans. Hinter der Tür, die du für die Badezimmertür gehalten hast, sitzt eine Familie beim Fernsehquiz. Ein älterer Herr auf dem Sofa nennt die Hauptstadt von Kanada und winkt dich herein.",
         "Du entschuldigst dich und ziehst die Tür zu. Beim zweiten Versuch findest du an derselben Stelle einen schmalen Balkon mit einem Wäscheständer. Zwischen den trockenen Hemden hängt die Bluse, die du eigentlich erst morgen aus der Reinigung abholen wolltest."
       ],
@@ -10312,6 +10634,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Flughafen kann dir im Traum zeigen, wie sehr sich deine Vorstellung von einem Neuanfang danach richtet, wer dich verabschiedet oder bei der Rückkehr erwartet.",
     "sections": {
       "introduction": [
+        "Ein Flughafen im Traum steht oft für eine große Veränderung, die du gerade erstest oder plane. Er symbolisiert den Übergang von einem alten Leben zu einem neuen, wobei die Reise noch nicht ganz begonnen hat. Dieser Ort wirkt oft chaotisch und schnell, weil viele Menschen dort auf einander treffen und gleichzeitig ihre eigenen Wege planen. Dieses Bild kann deinen inneren Drang widerspiehlen, endlich in Bewegung zu kommen, obwohl du dich vielleicht noch unsicher fühlst. Die vielen Züge und der laute Treiber deuten darauf hin, dass du viele Entscheidungen treffen musst, die dein ganzes Leben verändern werden. Du spürst wahrscheinlich, wie stark die Zeit drängt, aber gleichzeitig hast du Angst, etwas falsch zu machen oder dich nicht mehr zurückziehen zu können.",
+        "Wenn du fröhlich und ruhig wirkst, könnte der Traum über einen positiven Start nach einer schweren Zeit sprechen. Wenn du jedoch panisch oder verloren aussiehst, zeigt er vielleicht eine tiefe Unsicherheit darüber, wohin du wirklich willst. Diese Gefühle entscheiden, ob der Ausflug eher eine Entdeckung oder eine Flucht vor etwas ist.",
         "Der Blumenstrauß ist in Zeitungspapier gewickelt und hinterlässt einen nassen Fleck auf deiner Jacke. Jedes Mal, wenn sich die Glastüren öffnen, richtest du dich ein wenig auf. Erst kommen die Familien mit Kinderwagen, dann die Leute mit den langen Taschen für ihre Skier.",
         "Du erkennst niemanden. Auf deinem eigenen Ärmel klebt ein gelber Aufkleber mit dem Namen einer Fluggesellschaft. Plötzlich erinnerst du dich daran, dass du gerade erst gelandet bist und die Blumen eigentlich der Person mitbringen wolltest, die dich hier abholt."
       ],
@@ -10376,6 +10700,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein verpasster Flug kann zeigen, unter welchem Druck du eine Gelegenheit wahrnehmen willst und welchen Preis du dafür vielleicht ungern zahlen würdest.",
     "sections": {
       "introduction": [
+        "Ein verpasster Flug steht oft für die befürchtete Situation, in der man eine wichtige Chance verpasst, weil man sich unzureichend vorbereitet hat. Es kann sein, dass du dich ständig unter Druck setzst, weil du Angst hast, den falschen Moment zu erfassen, obwohl du eigentlich bereit bist.",
+        "Dieses Bild zeigt oft eine innere Unruhe, die durch die Sorge über den verstreichenen Zeitdruck entsteht. Man fühlt sich manchmal unsicher, ob man wirklich die richtigen Worte oder Handlungen im richtigen Moment findet. Diese Unsicherheit kann dazu führen, dass man sich selbst blockiert, obwohl eine Chance eigentlich da wäre.",
         "Am Fenster steht eine Frau mit einem gelben Schal und fotografiert das Flugzeug, das sich gerade von der Brücke löst. Du erkennst das kleine rote Tier auf dem Heck und weißt sofort, dass es deine Maschine ist.",
         "Die Mitarbeiterin am Schalter fängt schon an, nach einem Platz am Abend zu suchen. Du schaust auf die Uhr und rechnest im Kopf, ob du es jetzt noch zum ersten Auftritt deiner Tochter in der Musikschule schaffst. Zum ersten Mal an diesem Morgen kannst du wieder richtig durchatmen."
       ],
@@ -10440,6 +10766,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Langes Warten am Flughafen kann spürbar machen, wie schwer es dir fällt, über die eigene Zeit zu verfügen, solange eine wichtige Auskunft aussteht.",
     "sections": {
       "introduction": [
+        "Warten am Flughafen steht oft für eine Situation, in der du dich in der Zwischenzeit bewegst, ohne dass das eigentliche Ziel erreicht ist. Du fühlst dich vielleicht wie ein Gepäckstück, das auf der Band liegt, während die wichtigsten Dinge noch nicht ankommen. Dieses Gefühl der Ausgesetztheit kann bedeuten, dass du auf eine Entscheidung oder ein Ergebnis wartest, das du nicht selbst steuern kannst.",
+        "Die Unruhe in dieser Wartezeit hängt stark davon ab, ob du mehr auf die Uhr oder auf die Person schaust. Wenn du den Stopp in den Stundenplan legst, deuten die Träume eher auf Frustration hin, weil du das Gefühl hast, deine Zeit vergeht. Wechselt der Fokus in die Person, die auf dich wartet, lässt sich die Deutung oft als innere Verunsicherung deuten. Die Angst, die Situation zu verpassen, wird dabei zur Hauptbotschaft, während das Warten selbst zur Stagnation wird.",
         "Die Zeitung ist schon zweimal von vorn bis hinten gelesen, sogar die Ergebnisse der Handballspiele in der Kreisliga kennst du inzwischen. Auf der Anzeigetafel neben dem Café steht noch immer, dass in zwanzig Minuten eine neue Auskunft kommt.",
         "Du überlegst, ob es sich lohnt, den Mantel auszuziehen. An der Scheibe zieht ein kleines Mädchen mit dem Finger jedes startende Flugzeug nach. Als du dich zu ihr drehst, zeigt sie auf die vielen Striche im beschlagenen Glas und fragt, welches davon eigentlich deins ist."
       ],
@@ -10504,6 +10832,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Lauf durch den Flughafen kann dir zeigen, wessen Tempo du gerade übernimmst und welche eigenen Bedürfnisse du dabei erst im letzten Augenblick bemerkst.",
     "sections": {
       "introduction": [
+        "Der Traum, durch einen Flughafen zu rennen, deutet auf eine tief sitzende innere Dringlichkeit hin, in der du dich oft wie in einem Wettlauf gegen die Zeit bewegst. Dieses Bild spiegelt wider, dass du dich in einer Situation befindest, in der du einen Plan oder eine Verantwortung vor dessen Zerfall retten musst, während du von außen beobachtet wirst. Das besondere Merkmal, dass du dich nicht durch die Luft hindurchbewegst, sondern auf dem Boden rennst, zeigt einen konkreten inneren Konflikt zwischen der Notwendigkeit der Flucht und der Unmöglichkeit der Flucht. Wenn du dich im Traum durch die Luft bewegst, deutet dies auf eine Befreiung von Ängsten und eine spirituelle Transformation hin, während das Laufen auf dem Boden die Verhaftung an irdischen Verpflichtungen und die Angst davor, die Kontrolle zu verlieren, verdeutlicht.",
+        "Zwei unterschiedliche Gefühle können diese Deutung fundamental verändern: Wenn das Laufen mit Panik und Panik verbunden ist, zeigt dies eine tiefe Angst vor Kontrollverlust und eine Überforderung durch externe Erwartungen. Im Gegensatz dazu, wenn das Laufen mit einem Gefühl der Dringlichkeit und des Zwecks verbunden ist, verrät es, dass du eine aktive Rolle in der Bewältigung von Herausforderungen spielst und keine passive Flucht vor der Realität suchst. Die Kraft des Fluges im Traum liegt in der Fähigkeit, die Schwere des Daseins zu verlieren, während das Laufen auf dem Boden die Last der Realität und die Notwendigkeit, sich an den Bedingungen zu halten, unterstreicht.",
         "Am Ende der Rolltreppe wirft dein Koffer eine Rolle ab. Sie hüpft dreimal auf dem glatten Boden und verschwindet unter einem Automaten für gekühlte Getränke. Du packst den Koffer am kurzen Griff und rennst weiter.",
         "Auf dem Laufband neben dir geht ein älterer Mann mit einem Strauß Möhren unterm Arm in aller Ruhe in dieselbe Richtung. Er ist schneller als du. Als die beiden Wege wieder zusammenkommen, streckt er dir die Hand entgegen und für ein paar Meter tragt ihr den Koffer gemeinsam."
       ],
@@ -10568,6 +10898,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein leerer Flughafen kann die Frage aufwerfen, wie du eine eigene Richtung findest, wenn gerade niemand vorangeht und jede Entscheidung ungewöhnlich viel Raum bekommt.",
     "sections": {
       "introduction": [
+        "Ein leerer Flughafen steht oft für Isolation in einer Phase, in der sich große Veränderungen abspielen, ohne dass du jemanden dabei hast, der dich versteht. Es ist das Gefühl, als stündest du mitten im Bahnhof und niemand fragt nach dem Zugplan oder bietet dir einen Kaffee an. In der Regel bedeutet dies, dass du dich überlastet fühlst, weil du alle Entscheidungen selbst tragen musst, während du wartest, bis die nächsten Schritte klar werden.",
+        "Diese Szene kann zwei ganz andere Gefühle wecken, je nachdem, wie du dich darin fühlst. Wenn du nur einsam schwebst, deutet das oft auf Unsicherheit hin, dass du nicht sicher bist, ob du die Reise überhaupt gehen solltest oder ob du es allein schaffen wirst. Dagegen signalisiert ein leerer Flughafen, den du aktiv durchquerst, eher den Wunsch nach Unabhängigkeit, obwohl du dich vielleicht unsicher fühlst, weil du keinen Begleiter hast, der dir den Weg zeigt.",
         "Die Schiebetüren öffnen sich mit einem lauten Rattern und hinter dir schalten sich die ersten Lampen ein. Alle Schalter sind beleuchtet, die Bildschirme zeigen dieselbe blaue Fläche. Du schiebst einen Gepäckwagen quer durch die Halle und hörst an jeder Fuge das Klappern einer losen Strebe.",
         "Auf der anderen Seite des Terminals ruft eine Stimme deinen Namen aus. Du bleibst stehen und wartest auf die Nummer des Schalters, an dem du dich melden sollst. Aus den Lautsprechern kommt nur noch ein kurzer aufsteigender Dreiklang."
       ],
@@ -10632,6 +10964,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Bei einer Sicherheitskontrolle im Traum kann spürbar werden, welche persönlichen Einzelheiten du nur ungern vor anderen erklären möchtest, obwohl du dazu durchaus bereit bist.",
     "sections": {
       "introduction": [
+        "Der Flughafen als Ort der Kontrolle steht oft für den Druck, sich vor einer wichtigen Veränderung zu rechtfertigen. Die Angst, dass du als zu unzulänglich oder übertrieben eifrig beurteilt wirst, kann diese Szene erklären. Du fürchtest dich vielleicht vor der Unvorhersehbaren, die dich plötzlich in eine neue, vielleicht beängstigende Situation hineinzwängt.",
+        "Dass andere deine Absichten hinterfragen, kann mit der Notwendigkeit zusammenhängen, das eigene Handeln zu hinterfragen. Ein innerer Konflikt entsteht zwischen der Bereitschaft, sich zu öffnen, und der Angst, dass das Vertrauen schwindet. Diese Unsicherheit zeigt sich oft als Widerstand, der in der Realität zu Verzögerungen führt. Die Deutung hängt davon ab, ob dir das Gefühl von Kontrolle wichtig ist oder ob du lieber akzeptieren musst, dass du nicht vollständig kontrollieren kannst, wie andere dich sehen.",
         "In der grauen Wanne liegen dein Gürtel, das Handy und eine kleine Schachtel mit einer Schleife. Der Mitarbeiter fragt dich, ob du das Geschenk selbst eingepackt hast. Du nickst und löst vorsichtig das Band, das deine Tochter gestern Abend mit so viel Mühe um die Ecken gelegt hat.",
         "In der Schachtel steckt ein schiefer kleiner Vogel aus Ton. Die Leute hinter dir strecken die Hälse. Du möchtest sagen, dass der Schnabel ursprünglich länger war und auf dem Weg aus der Schule abgebrochen ist."
       ],
@@ -10696,6 +11030,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Verlorenes Gepäck kann dir zeigen, worauf du dich bei einem Ortswechsel verlassen hast und welche persönlichen Dinge du für einen guten Anfang brauchst.",
     "sections": {
       "introduction": [
+        "Verlorene Koffer im Flugzeug deuten auf Ängste hin, dass wesentliche Teile deiner Identität in einer aktuellen Lebensphase unkontrolliert verloren gehen könnten. Es zeigt oft, dass du dich unsicher fühlst, ob du dich in einer neuen Situation noch vollständig als deine eigene Person erkennst oder ob etwas wichtiges für deine Zukunft verloren geht.",
+        "Diese Unsicherheit kann sich entweder als tiefe Angst vor dem Verlust deines Selbstgefühls oder als aktiven Drang manifestieren, das Verlorene schnell wiederzufinden. Je nachdem, wie du dich in der Träumerei fühlst, wird die Bedeutung klarer: Wenn du verzweifelt suchst, kämpfst du gegen die Angst an, dass du ohne deine alten Bestanden nicht mehr existieren kannst. Wenn du es hingegen schnell wiederfindest, deutet das darauf hin, dass du deine Fähigkeit hast, auch in chaotischen Übergangsphasen wieder Halt und Klarheit zu finden.",
         "Der letzte Koffer zieht zum dritten Mal an dir vorbei. Er ist dunkelblau und hat fast die gleiche Delle wie deiner, aber am Griff hängt ein rosa Anhänger mit einem fremden Namen. Das Band bleibt stehen.",
         "Am Schalter für verlorenes Gepäck sollst du den Inhalt deines Koffers auflisten. Du kannst die Zahl deiner Hemden angeben und weißt sogar, wie viele Paar Socken du eingepackt hast. Bei der Frage nach besonderen Kennzeichen fällt dir nur das leise Klappern der alten Kaffeemühle deiner Eltern ein."
       ],
@@ -10760,6 +11096,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Beim Einsteigen ins Flugzeug kann dir auffallen, wie sich eine lange vorbereitete Entscheidung in dem Moment anfühlt, in dem du sie tatsächlich umsetzt.",
     "sections": {
       "introduction": [
+        "Wenn du ins Flugzeug steigst, deutet das oft auf einen großen inneren Schritt hin, bei dem du dich bewusst von einem alten Leben löst. Dieses Bild zeigt eine willentliche Entscheidung, sich neuen Regeln zu unterwerfen, auch wenn du unsicher bist, ob du wirklich bereit bist, zu starten. Es bedeutet nicht, dass du sofort fliegen kannst, sondern dass du den Moment der Abreise selbst in deine Hand nimmst.",
+        "Fühlst du dich bereits im Cockpit, voller Energie und Kontrolle, dann signalisiert der Traum eine positive Bereitschaft, aktiv in die Zukunft zu steuern. Stehst du hingegen im Turm und siehst nur das Startfenster, ohne den Schlüssel zu haben, drückt das Unsicherheit über die Handlung aus. Die emotionale Lage im Traum sagt mehr über deine innere Bereitschaft zur Veränderung als das Bild allein.",
         "Der Boden im Verbindungsgang wackelt unter den Rollen der Koffer. Durch den schmalen Spalt vor der Flugzeugtür siehst du weit unten eine orangefarbene Jacke und den weißen Streifen auf dem Asphalt. Du hebst den Fuß ein bisschen höher als nötig und trittst auf den grauen Teppich in der Kabine.",
         "Die Flugbegleiterin sagt deinen Vornamen, als kenntet ihr euch seit Jahren. Im selben Moment fällt dir ein, dass du den Abschiedsbrief für deine Mitbewohnerin noch in der Hosentasche hast. Du hattest ihn auf den Küchentisch legen wollen."
       ],
@@ -10824,6 +11162,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein gestrichener Flug kann dir vor Augen führen, wie viel an einem einzigen Termin hängt und welche Teile deiner Planung du noch selbst gestalten kannst.",
     "sections": {
       "introduction": [
+        "Ein annullierter Flug signalisiert oft, dass du dich gezwungen fühlst, deine eigenen Pläne abrupt aufzugeben. Dieser Zustand lässt die frischen Hoffnung und Begeisterung, die du vor der Reise verspürt hast, plötzlich erstarren. Es fühlt sich an, als würde ein Türstor die Tür zu deinem geplanten Abenteuer zuschlagen.",
+        "Dabei ist das Bild der Blockade ein Spiegelbild für einen inneren Konflikt zwischen dem Drang, die Kontrolle über das eigene Leben zu behalten, und der realen Gefahr, dass Dinge nicht so verlaufen wie erwartet. Wenn du dich überwältigt fühlst, weil du nicht mehr alles selbst steuern kannst, deutet dies auf Unsicherheit und Verunsicherung hin. Wenn du jedoch die Annulierung als eine unerwartete Entscheidung begreift, die du selbst getroffen hast, könnte sie stattdessen eine Veränderung ankündigen, die notwendig ist, um das Wesentliche zu bewahren.",
         "Auf dem Bildschirm erscheint neben deinem Flug ein rotes Wort. Noch während die Lautsprecherdurchsage läuft, bildet sich am Schalter eine Schlange bis zur Bäckerei. Du gehst zum Fenster und wählst die Nummer deines Bruders, der schon mit einem geliehenen Transporter am Ziel wartet.",
         "Heute solltet ihr gemeinsam den großen Schrank eurer Eltern abbauen. Er geht sofort ran und fragt, ob du einen Kreuzschraubenzieher dabeihast. Als du ihm von der Absage erzählst, hörst du ihn eine ganze Weile mit dem Schlüsselbund spielen."
       ],
@@ -10888,6 +11228,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Gefängnis kann im Traum deinen Blick auf Regeln und Grenzen lenken, die das Leben verschiedener Menschen auf sehr unterschiedliche Weise bestimmen.",
     "sections": {
       "introduction": [
+        "Gefängnis im Traum zeigt oft, wie stark dich aktuelle Regeln oder eigene Erwartungen einschränken. Das Bild einer Zelle spiegelt wider, dass du dich in einer Situation fühlst, die dich als unfrei oder schuldig erscheinen lässt, obwohl du vielleicht nur an den falschen Regeln festhangelst. Du möchtest diesen Ort verlassen, weil du das Gefühl hast, in einer Lage zu stecken, die sich nicht selbst auflöst.",
+        "Je nach deiner inneren Haltung kann sich die Bedeutung jedoch komplett drehen. Wenn du dich überwältigt fühlst, deutet das Gefängnis auf eine erstickende Situation hin, die du nicht ändern kannst. Doch wenn du dich aktiv weigern willst, unterzupassen, zeigt es stattdessen deine Widerstandskraft und den Mut, gegen die Umstände zu rebellieren. Die Deutung hängt also davon ab, ob das Gefängnis als Gefangenschaft oder als Schutzraum für deine Freiheit empfunden wird.",
         "Der Bus hält an einer Haltestelle, die es gestern noch gar nicht gab. Durch die Scheibe erkennst du hinter einer hohen Gefängnismauer das Dach eurer alten Turnhalle. Von drinnen dringt das vertraute Quietschen der Schuhe auf dem Hallenboden zu dir herüber.",
         "Jemand pfeift ein Spiel ab. Der Fahrer öffnet die Türen und fragt, ob du hier rauswillst. Du hast die Sporttasche schon auf dem Schoß, weißt aber beim besten Willen nicht, auf welcher Seite der Mauer deine Mannschaft heute trainiert."
       ],
@@ -10952,6 +11294,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Selbst im Gefängnis zu sein kann fühlbar machen, wie wenig Einfluss du gerade auf deinen Tagesablauf hast und welche Freiheit dir besonders fehlt.",
     "sections": {
       "introduction": [
+        "Der Traum vom Aufenthalt in einem Gefängnis deutet oft auf eine tief verwurzelte Gefühlslage der Einschließung hin, die weniger durch echte Haft als vielmehr durch innere Hürden entsteht. Dieses Bild verkörpert dabei häufig einen inneren Konflikt zwischen dem Drang zur Freiheit und der überwältigenden Schuldgefühls, das das Handeln lähmt.",
+        "Die Deutung verschiebt sich entscheidend, je ob man sich als unfrei oder als ungerecht behandelt fühlt. Ein Gefühl der Ohnmacht legt nahe, dass man sich selbst ins Gefängnis gesperrt hat, während ein Gefühl der Unrechtlichkeit darauf hindeutet, dass äußere Umstände oder andere Menschen die Freiheit einklagen. Es ist wichtig zu erkennen, dass diese Gefühle oft nicht real sind, sondern Projektionen einer eigenen inneren Wand, die man selbst errichtet hat.",
         "Auf dem Blatt neben deiner Pritsche sind alle Zeiten mit Lineal unterstrichen. Um sieben gibt es Frühstück, um acht geht es in die Werkstatt und um halb fünf darfst du telefonieren. Du kennst die Reihenfolge im Schlaf.",
         "Heute möchtest du nur fünf Minuten später anrufen, weil dein Sohn erst dann von der Schule zurückkommt. Der Mann am Ende des Ganges blättert durch einen dicken Ordner und sucht nach einem Formular für deinen Antrag. Als er es gefunden hat, ist es schon fast sechs."
       ],
@@ -11016,6 +11360,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Die Flucht aus dem Gefängnis kann dir im Traum zeigen, welche Vorstellung du von Freiheit hast, sobald du eine drückende Verpflichtung hinter dir lässt.",
     "sections": {
       "introduction": [
+        "Ein Traum davon, aus dem Gefängnis zu fliehen, zeigt oft einen tiefen Wunsch nach Freiheit und ein starkes Bedürfnis, sich von engen Rahmenbedingungen zu lösen. Du könntest dich in einer Situation fühlen, die dich festhält, obwohl du das Gefühl hast, das Schloß nur selbst zu drehen. Vielleicht suchst du innerlich nach dem Schlüssel zu einer Lebensphase, in der du die volle Kontrolle über dein Leben erlangst.",
+        "Ein entscheidender Unterschied entsteht, wenn du im Traum erfolgreich auskommst, wenn du verhaftet wirst oder dich nur erschreckend vor dem Tor siehst. Ein Erfolg deutet darauf hin, dass deine inneren Kräfte stark genug sind, um die äußeren Hürden zu überwinden, die dich bisher einsperrten. Eine Verhaftung oder ein erschreckendes Erscheinen am Ausgang hingegen kann bedeuten, dass du, trotz deiner Bestrebungen, noch keine innere Sicherheit gefunden hast und die Kontrolle verloren hast, bevor du sie wiedererlangst.",
         "Auf einmal stehst du in Socken mitten auf einer noch vom Tau feuchten Wiese. Wie du aus dem Gefängnis gekommen bist, weißt du schon jetzt nicht mehr. Die Mauer liegt hinter dir, vor dir fährt eine Straßenbahn durch die ersten Sonnenstrahlen.",
         "Du könntest überallhin fahren. Stattdessen gehst du auf den beleuchteten Kiosk an der Ecke zu und bestellst ein Käsebrötchen. Erst als der Verkäufer fragt, ob du Gurke oder Tomate möchtest, fängst du an zu weinen. So lange hat dich niemand mehr nach deinem Geschmack gefragt."
       ],
@@ -11080,6 +11426,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Besuch im Gefängnis kann zeigen, wie du eine Beziehung unter schwierigen Bedingungen pflegst und wie sorgfältig du auswählst, was du dem anderen zumuten möchtest.",
     "sections": {
       "introduction": [
+        "Jemanden im Gefängnis zu besuchen, zeigt oft eine tiefe Sorge um die Sicherheit oder das Wohlergehen eines anderen. Es könnte bedeuten, dass du dich über die eingeschränkten Freiheiten eines geliebten Menschen ärgst und gleichzeitig eine tiefe Verbundenheit spürst, die dich daran hindert, ihn selbstständig zu lassen. Ein solches Bild tragt die Last einer unerfüllten Schuld auf dich ab, wenn du dich dafür schuldig fühlst, dass jemand in dieser Situation gerät. Die Nähe zu diesem Leid kann dich aber auch dazu bringen, eine Art Schutzschild aus Angst vor der Trennung zu bauen, obwohl es nur eine Abgrenzung ist. Diese innere Spannung zwischen Fürsorge und Zurückhaltung verändert die Bedeutung grundlegend.",
+        "Die Deutung wandelt sich, je nachdem, ob die dominante Emotion eher Sorge oder Angst ist. Wenn es sich um echte Zärtlichkeit handelt, deutet das auf eine tiefe Bindung hin, die du nicht aufgeben willst. Wenn aber eher Angst vorherrscht, könnte es sich um eine Flucht vor der Verantwortung handeln. Beide Gefühle zeigen, wie stark das Bild für deine aktuelle Lebenslage steht.",
         "Du hast dir auf der Rückseite einer Einkaufsquittung drei Fragen notiert. Jetzt sitzt du deinem Bruder an einem Tisch gegenüber und erzählst ihm, dass die Nachbarn den morschen Apfelbaum endlich gefällt haben. Er fragt nach dem Vogelnest ganz oben in der Krone.",
         "Ihr überlegt gemeinsam, ob die Jungen damals schon fliegen konnten. Eine Frau kommt an euren Tisch und sagt, es blieben noch fünf Minuten. Du faltest die Quittung so klein zusammen, dass du die Kanten deutlich in der Handfläche spürst."
       ],
@@ -11144,6 +11492,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Gefängniszelle kann deine Aufmerksamkeit auf den engen Bereich lenken, in dem du selbst unter strengen Bedingungen noch etwas gestalten kannst.",
     "sections": {
       "introduction": [
+        "Ein Gefängnis in einem Traum deutet oft auf ein Gefühl der Isolation hin, als ob du dich gerade in einer Situation einsperrst, die du nicht selbst gewählt hast. Es steht für einen engen Raum voller Möglichkeiten, der sich wie ein drückendes Netz über dir legt und jeden Ausweg unnatürlich verengt.",
+        "Dieses Bild spiegelt häufig einen inneren Konflikt wider, bei dem du dich zwischen zwei sehr unterschiedlichen Gefühlen zerrissen fühlst. Einerseits hast du vielleicht Angst vor der Enge und dem Druck, der dich eingesperrt fühlen lässt, andererseits könntest du gleichzeitig die Freiheit dieser Einschränkung schätzen, weil sie dich von überfordernden Anforderungen schützt. Diese Spannung zwischen dem Wunsch nach Schutz und dem Bedürfnis nach Freiheit macht das Bild so komplex und persönlich.",
         "Am Morgen liegt der helle Streifen genau auf deinem Kopfkissen. Mittags erreicht er die Wand neben dem Waschbecken und gegen Abend hängt er knapp unter der Decke. Du schiebst den einzigen Hocker in der Zelle an die Wand und zeichnest mit einem Stück Kreide die Umrisse nach.",
         "Vom Vortag ist noch ein dünner weißer Strich zu sehen, eine Fingerbreite weiter links. Du freust dich so sehr über den kleinen Unterschied, dass du sofort nach jemandem rufst, der ihn sich mit dir anschauen soll."
       ],
@@ -11208,6 +11558,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine ungerechte Haft kann im Traum den Wunsch ausdrücken, dass jemand die Einzelheiten deiner Geschichte anhört und einen vorschnellen Eindruck offen korrigiert.",
     "sections": {
       "introduction": [
+        "In einem Traum, in dem du unschuldig im Gefängnis sitzt, spiegelt sich oft ein tiefes Gefühl der Ungerechtigkeit wider. Du fühlst dich vielleicht beschuldigt, obwohl du weißt, dass du keine Rolle in der Verwirrung gespielt hast. Dieses Bild drückt das Erstaunen aus, dass du unter Umständen oder unter Umständen von Mängeln gelitten hast, die du nicht selbst verursacht hast, obwohl du sie nicht selbst verursacht hast.",
+        "Wenn Angst vorherrscht, deuten viele auf eine tiefe Unsicherheit hin, die dich daran hindert, das volle Potenzial deiner eigenen Kraft zu entfalten. Wut hingegen deutet auf eine innere Forderung nach Gerechtigkeit und dem Wunsch nach einer klärenden Lösung hin, die deine Freiheit wiederherstellt.",
         "Auf dem Kassenzettel stehen die Uhrzeit und der Name der Bäckerei. In genau der Minute, in der du am anderen Ende der Stadt etwas gestohlen haben sollst, hast du dort sechs Brötchen und ein Stück Streuselkuchen gekauft.",
         "Du streichst den dünnen Zettel auf dem Tisch deiner Zelle glatt. Der Mann vor der Tür sagt, du dürftest jetzt gehen. Als du ihn bittest, den Beleg wenigstens einmal anzusehen, schüttelt er den Kopf und reicht dir durch den Spalt deine Jacke und den Hausschlüssel."
       ],
@@ -11272,6 +11624,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Gefängniswärter kann dich im Traum daran erinnern, wie viel von der Person abhängt, die eine Regel erklärt und über deine Bitte entscheidet.",
     "sections": {
       "introduction": [
+        "Gefängniswärter im Traum treten oft als ständige Überwachung auf, die deine freie Entscheidung einschränkt. Sie repräsentieren eine Autorität, die dir die Kontrolle über deine Pfad nimmt und dich in eine Situation zwingt, in der du keine echte Wahl hast. Dieses Bild spiegelt häufig einen inneren Konflikt wider, bei dem du dich von einem äußeren Druck überwältigt fühlst, der deine eigene Meinung auslöscht.",
+        "Die Deutung ändert sich, je nachdem, ob das Gefühl in diesem Moment mehr Angst oder Wut auslöst. Ist die überwältigende Angst vorherrschend, deutet dies auf eine lähmende Angst vor einem System hin, das dich behindert, ohne dass du es selbst wahrnimmst. Wenn hingegen Wut oder Zorn die Hauptemotion ist, zeigt dies, dass du den Druck bereits innerlich ablehnst, obwohl er noch immer auf dich wirkt.",
         "Die Frau im blauen Pullover hat dir gestern noch erlaubt, das Foto deiner Familie an die Wand zu hängen. Heute ist ein anderer Wärter im Dienst und verlangt, dass du es abnimmst. Du zeigst ihm die vier kleinen Stücke Klebeband, die du extra von der Frau bekommen hast.",
         "Er schaut sich das Bild an und fragt, wo dieser schöne See liegt. Für ein paar Minuten redet ihr über die besten Stellen zum Baden. Dann hält er dir die offene Hand für das Foto hin."
       ],
@@ -11336,6 +11690,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Gefängnisausbruch kann zeigen, wie viel Kraft dich eine mühsam errungene Veränderung kostet und mit wem du diesen entscheidenden Schritt unbedingt gemeinsam gehen möchtest.",
     "sections": {
       "introduction": [
+        "Ein Traum, aus dem Gefängnis zu entkommen, deutet oft auf einen inneren Widerwillen gegen ein Gefühl der Einengung hin. Du fühlst dich vielleicht in einer Situation gefangen, die deine Freiheit einschränkt, sei es durch feste Regeln, feste Routinen oder eigene Überzeugungen, die dich zurückhalten. Der act des Ausbrechens zeigt, dass du den Drang hast, diese Begrenzung zu durchbrechen, um wieder in deine eigene Freiheit zu kommen.",
+        "Wenn du ruhig und entschlossen fliehst, signalisiert das eine starke innere Kraft, die alte Muster zu verändern. Dagegen deutet ein chaotisches oder beängstigtes Ausbrechen auf eine tiefe Angst hin, dass die neue Freiheit ohne Struktur oder Rückhalt nicht auskommt. In beiden Fällen geht es darum, dass du bereit bist, den Rahmen deines Lebens neu zu definieren, ob als mutige Veränderung oder als bedingungslose Angst.",
         "Fünf Paar Schuhe stehen dicht an dicht auf einer Wiese hinter dem Gefängnis. Du hast sie vorhin selbst gezählt. Jetzt stehen nur noch die ausgelatschten Turnschuhe deines besten Freundes da. Alle reden gleichzeitig auf dich ein, weil der Bus auf der anderen Seite des Feldes schon zum zweiten Mal hupt.",
         "Du bückst dich und nimmst die Schuhe auf. Sie sind noch warm. Als du dich wieder aufrichtest, fragst du dich, ob dein Freund überhaupt mitkommen wollte oder ob du das immer nur angenommen hast."
       ],
@@ -11400,6 +11756,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Im Gefängnis eingeschlossen zu sein kann das Gefühl verdichten, dass eine andere Person das Ende eines Gesprächs bestimmt hat, obwohl dir noch etwas Wichtiges fehlt.",
     "sections": {
       "introduction": [
+        "Einschlafen in einer festen Zelle ohne Schlüssel bedeutet oft, dass man sich im Alltag gefangen fühlt, obwohl man sich nicht bewusst wähnt. Dieses Bild spiegelt wider, dass ein innerer Konflikt wie das Gefühl der Ohnmacht wirkt, als wäre man von eigenen Gedanken oder einer Situation eingeengt, die keine direkte Lösung bietet. Der Traum zeigt oft, dass man sich in einer Situation befindet, in der man sich nicht aktiv bewegen kann, obwohl man es theoretisch könnte.",
+        "Wenn man ruhig bleibt, deutet dies auf eine bewusste Akzeptanz hin, dass man den Druck kurz aushält, ohne sofort zu handeln. Schreitet man jedoch laut und verzweifelt, zeigt das, dass die emotionale Last zu groß ist und die Situation als unüberwindbar empfunden wird. Beide Gefühle verändern die Bedeutung grundlegend, da sie zeigen, ob man die Situation noch aktiv gestalten will oder sich bereits aufgeben muss.",
         "Der Schlüssel dreht sich zweimal und dann schiebt jemand von außen einen schweren Riegel vor. Du stehst noch mit dem Mund an dem kleinen Gitter in der Tür. Den letzten Teil deiner Frage hat der Mann auf dem Gang bestimmt nicht mehr gehört.",
         "Du gehst drei Schritte zurück und setzt dich auf die Kante der Pritsche. Nach einer Weile antwortet aus der Zelle gegenüber eine Frauenstimme. Sie hat deine Frage verstanden und möchte wissen, ob sie am Morgen für dich noch einmal nachfragen soll."
       ],
@@ -11464,6 +11822,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Schloss kann deine Vorstellung von einem außergewöhnlichen Leben sichtbar machen und dir zeigen, welche Form von Geborgenheit du selbst in großer Pracht suchen würdest.",
     "sections": {
       "introduction": [
+        "Ein Schloss zu sehen, steht oft für einen starken Ehrgeiz, der sich in der Vorstellung einer perfekten Festung oder eines sicheren Rückzugsortes verwirklicht. Diese architektonische Form symbolisiert den Wunsch nach einem Ort, an dem man sich vollständig schützen kann, fernab von äußeren Angriffen oder störenden Einflüssen. Solch ein Ort kann aber auch eine starke Isolation bedeuten, die darauf abzielt, Distanz zu allen Menschen zu schaffen, um die eigene Macht oder den erreichten Erfolg zu bewahren. Die Wände des Schlusses repräsentieren hier oft eine Barriere, die den Einzug fremder Gedanken oder Gefühle verhindert.",
+        "Manche deuten dieses Bild auf den Wunsch nach absoluter Sicherheit hin, während andere den Verdacht einer zu starken Abschottung sehen. Ein erster Ansatz könnte sein, dass du dich sicher fühlen willst, ohne dass andere dich beeinflussen. Ein anderer Ansatz könnte sein, dass du dich zu sehr in deine eigene Welt zurückziehen musst, um nicht zu scheitern. Die Bedeutung hängt davon ab, ob die Tür offen steht oder abgeschlossen ist. Wenn sie offen ist, signalisiert das oft, dass du bereit bist, andere in deine Festung aufzunehmen, obwohl du dich vorher noch zurückgezogen hast. Wenn sie verschlossen ist, zeigt das, dass du gerade in einer Phase bist, in der du dich komplett von der Außenwelt absondern musst, um die eigene Stärke zu erhalten.",
         "Vom Ruderboot aus zählst du die Fenster des Schlosses. Bei siebenundvierzig verlierst du den Überblick, weil auf der Terrasse ein Mann eine riesige weiße Tischdecke ausschüttelt. Eine Etage tiefer ist zwischen den Sträuchern ein kleines offenes Fenster zu sehen.",
         "Jemand stellt ein Blech mit Apfelkuchen zum Abkühlen auf das äußere Fensterbrett. Du legst die Ruder ins Boot und lässt dich ein Stück treiben. Als dein Begleiter dich fragt, ob du gern einmal den berühmten Spiegelsaal sehen möchtest, erzählst du ihm von der Küche."
       ],
@@ -11528,6 +11888,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein altes Schloss kann die Neugier auf überlieferte Geschichten wecken und die Frage, wessen Alltag darin bisher nur am Rand vorkam.",
     "sections": {
       "introduction": [
+        "Ein altes Schloss steht oft für ein starkes Erbe, das deine Identität noch prägt, sei es durch Familie, Tradition oder eine lange Geschichte, die du geerbt hast. Dieses Bild zeigt meist einen Ort, an dem du dich gefühlt hast, als hättest du keine Wahl, dich in seine Wände und Regeln einzufügen.",
+        "Je nach deinem Umgang mit diesem Erbe kann das Gefühl anders ausfallen. Wenn du dich wohl fühlst, wird der Traum eine Quelle deiner Stärke und Kontinuität sein, die dir Halt gibt. Wendest du dich aber ab oder fühlst dich eingeengt, zeigt es, dass du dich vielleicht in alten Strukturen gefangen fühlst, die du längst verlassen möchtest. Es geht darum, ob du das Erbe aktiv tragest oder es als Last betrachtest.",
         "Die Filzpantoffeln sind dir drei Nummern zu groß. Während die Gruppe über das Parkett schlurft, verlierst du einen davon und bleibst vor einer schmalen Tür zurück. In den Rahmen sind waagerechte Striche mit Jahreszahlen geritzt.",
         "Der unterste reicht dir kaum bis zum Knie und neben dem obersten steht in krakeliger Schrift der Name Emil. Die Schlossführerin spricht im Nebenzimmer über eine Schlacht. Du gehst in die Hocke und suchst nach dem Jahr, in dem Emil wohl am meisten gewachsen ist."
       ],
@@ -11592,6 +11954,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Spukschloss kann eine alte Geschichte wieder in deine Nähe bringen, die du bisher vor allem aus den Erzählungen anderer Menschen kennst.",
     "sections": {
       "introduction": [
+        "Ein Spukschloss steht oft für alte, aus dem Leben gerissene Geschichten, die noch immer auf dich wirken. Die düsteren Ecken und Hallwege deines eigenen Geistes sind oft Spiegelbilder von Familienkrisen, die selbstredend noch nicht geklärt sind.",
+        "Das Gefühl der Entrüstung über eine unerledigte Aufgabe kann sich mit der Scham verknüpfen, die du für deine eigene Rolle fühlst. Wenn dir die Größe des Gebäudes imponiert, deutet das auf die Bewunderung hin, die du für diese alte Familie hast, die du nicht ändern kannst.",
         "Der Fremdenführer hat euch gewarnt, dass man in diesem Flügel des Schlosses nach Mitternacht eine Frau in einem grauen Kleid hören kann. Jetzt liegst du wach im Gästezimmer und hörst drei kurze Schläge, eine Pause und zwei weitere.",
         "Genau so hat deine Schwester früher durch die Wand geklopft, wenn du nach dem Zubettgehen noch wach bleiben solltest. Du streckst den Arm aus und klopfst zweimal zurück. Im Flur geht das Licht an. Vor deinem Bett stehen plötzlich die Hausschuhe deiner Schwester, mit den kleinen aufgestickten Kirschen."
       ],
@@ -11656,6 +12020,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "In einem Schloss zu wohnen kann den Wunsch nach viel Freiraum mit der Frage verbinden, wie viel davon du im Alltag wirklich nutzen und pflegen möchtest.",
     "sections": {
       "introduction": [
+        "Ein Traum, dass du im Schloss wohnst, deutet oft auf eine Phase voller Ruhe und Selbstgenugthuung hin, in der deine Ziele bereits erreicht sind. Dieses Bild steht dafür, dass du dich in eine neue Rolle gelehrt hast, die sicher sein lässt, dass du deine Erfolge bewahren kannst. Es ist ein Zeichen dafür, dass du dich endlich wohlfühlst, weil dein Ehrgeiz nun erfüllt ist und dir die Freiheit gibt, das zu genießen, was du erreicht hast.",
+        "In diesem Zustand kann der Traum auch bedeuten, dass du dich jetzt mit neuen Aufgaben auseinandersetzen musst, die aus deiner bisherigen Ruhe entstehen. Vielleicht fühlst du dich gedrängt, die Verantwortung für das neue Leben zu übernehmen, während du gleichzeitig noch genießt, wie weit du gekommen bist. Diese Spannung zwischen Freude am Erfolg und der Angst vor der nächsten Aufgabe ist typisch für diese Phase. Dein Herz muss lernen, zwischen dem Bewahren des Gewonnenen und dem Aufnehmen des Neuen zu balancieren.",
         "Der Weg von deinem Schlafzimmer bis zum Frühstück dauert acht Minuten. Du hast ihn einmal mit der Stoppuhr gemessen, als dein Bruder wissen wollte, wie es sich in einem richtigen Schloss lebt.",
         "Inzwischen steht der Wasserkocher auf der breiten Fensterbank im Treppenhaus und die Butter liegt in einer Dose auf dem kühlen Stein. Dort trinkst du jeden Morgen deinen Tee und schaust dem Gärtner beim Öffnen der Gewächshäuser zu. Nur wenn Besuch kommt, lässt du im großen Saal für zwölf Personen decken."
       ],
@@ -11720,6 +12086,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Eine Schlossruine kann dir vor Augen führen, was von einer großen gemeinsamen Idee übrig ist und welche Teile davon dir noch heute etwas bedeuten.",
     "sections": {
       "introduction": [
+        "Eine Schlossruine deutet oft auf einen tiefen Abschied hin von etwas, das du einst als sicher und mächtig ansahst. Vielleicht hast du selbst den Gipfel erreicht, um dann festzustellen, dass die Strukturen, die du bautest, nicht widerstandsfähig genug waren. Es ist ein Bild der Stille nach einem großen Scheitern, wo die Erinnerung an den Glanz schwerer wird als der aktuelle Zustand.",
+        "Die Trauer über das Verfall eines eigenen Werkes kann sich in dem Gefühl verknäupen, dass du jetzt leerer herausstehst als zuvor. Doch manchmal steht die Ruine auch für den Schmerz darüber, dass jemand anderes das Fundament untergraben hat, während du noch glaubtest, es zu halten. Dieser Konflikt lässt dich oft zwischen der Akzeptanz des Niedergangs und dem inneren Drang zur Wiedererstehung zittern.",
         "Aus dem Boden wachsen Brennnesseln bis an die Fensterbänke. Vom Dach sind nur ein paar schwarze Balken übrig und durch die ehemalige Eingangshalle führt ein schmaler Wanderweg. Mitten in dem Raum, den du für den Speisesaal hältst, steht ein grüner Kachelofen.",
         "Auf einer Kachel ist ein kleines Schiff gemalt, aus dessen Schornstein blaue Kringel steigen. Du fotografierst die Kachel und schickst das Bild an die Leute, mit denen du vor Jahren ein Café eröffnen wolltest. Nach wenigen Sekunden kommen schon die ersten Antworten."
       ],
@@ -11784,6 +12152,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Schloss auf einem Hügel kann für ein klar erkennbares Ziel stehen, dessen Weg dich unterwegs ganz andere Dinge entdecken lässt als vom Tal aus.",
     "sections": {
       "introduction": [
+        "Das Schloss auf dem Hügel steht oft für ein sehr begehrenswertes Ziel, das man sich vor Augen hält. Es deutet auf einen großen Wunsch hin, der sich in der Ferne befindet, wie eine Festung, die man noch nicht bauen kann. Doch dieser Ort ist auch immer etwas entfernt, was die Verbindung zwischen dem wahren Selbst und diesem idealisierten Bild erschwert. Das Bild zeigt oft, wie man sich vor einem hohen Berg zurückzieht, um nicht zu fallen. Ein solcher Abstand kann bedeuten, dass man sich bewusst von anderen Menschen oder Gruppen abgrenzt, weil man sich anders fühlt. Vielleicht trägst du eine Wertschätzung für deine eigene Art, die du nicht sofort teilen möchtest.",
+        "Je nach Stimmung im Traum kann das Schloss entweder eine feste Sicherheit oder eine verlockende, aber unzugängliche Illusion sein. Ein Gefühl von Stärke und Ruhe deutet darauf hin, dass du dieses Ziel selbst als sicher empfindest und bereit bist, es zu erreichen. Doch wenn das Schloss aus der Ferne wirkt und du Angst vor dem Absturz hast, kann das zeigen, dass du dir selbst nicht traust, das Risiko einzugehen. Die Angst, das Ziel zu verlieren, sobald du dich näher heranzustehen, oder die Freude, endlich an den Gipfel zu kommen, bestimmen hier die Bedeutung.",
         "Vom Bahnsteig aus hast du das Schloss sofort gesehen. Sogar auf den Papiertüten beim Bäcker ist der weiße Turm mit der kleinen Aussichtsterrasse abgebildet. Jetzt läufst du seit einer halben Stunde bergauf und siehst auf beiden Seiten des Weges nur hohe Hecken.",
         "An einer Bank fragt dich ein Mädchen mit einem roten Roller, ob du schon den Brunnen entdeckt hast. Sie führt dich durch einen Spalt im Grün. Von hier siehst du den ganzen Bahnhof und deinen Zug, der gerade wieder in die Gegenrichtung abfährt."
       ],
@@ -11848,6 +12218,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Beim Betreten eines Schlosses kann dich die Frage beschäftigen, wie du einen neuen Kreis kennenlernst und welche Art der Begrüßung dir den ersten Schritt erleichtert.",
     "sections": {
       "introduction": [
+        "Das Betreten eines neuen Schlosses zeigt oft, dass du dich einer höheren Stufe oder einem größeren Anrecht öffnest. Dieses Bild steht meist für den Beginn einer Phase, in der du wieder mehr Rechte und Einfluss im Leben suchst. Die neue Rolle, die du antrittst, kann dich zunächst einschüchtern, weil du unsicher bist, ob das neue Terrain dich tragen wird. Vielleicht trägst du die Rolle eines Vorgesetzten, während ein innerer Zweifel verlangt, dass du deine eigene Identität bewahrst.",
+        "Der Unterschied zwischen diesen Gefühlen entscheidet über die Richtung deiner Entwicklung. Wenn du dich überwältigt fühlst, könnte das Symbol auf Unsicherheit und Angst hinweisen, dass du dein altes Selbst verlierst. Wenn du dich jedoch aufgeht, deutet das auf einen mutigen Schritt hin, der neuen Möglichkeiten Tür und Tor öffnet.",
         "Auf der Einladung steht nur der Name des Schlosses in einer so verschnörkelten Schrift, dass du ihn dem Taxifahrer buchstabieren musstest. Jetzt stehst du vor der großen Freitreppe. Oben wird ein roter Teppich ausgerollt, daneben lehnt ein Staubsauger an der Säule.",
         "Aus einer kleinen Tür neben der Treppe kommt der Duft von gebratenen Zwiebeln. Du fragst den Mann mit dem Teppich, wo die Gäste hineingehen sollen. Er überlegt kurz und fragt dann, wen du denn am liebsten zuerst treffen würdest."
       ],
@@ -11912,6 +12284,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "In einem Schloss gefangen zu sein kann dir helfen, den Wert einer sicheren Umgebung gegen den Wunsch nach eigenen Wegen und freier Zeiteinteilung abzuwägen.",
     "sections": {
       "introduction": [
+        "Wenn du dich in einem Schloss gefangen fühlst, könnte es darum gehen, dass du dich in eine sehr sichere, aber einsame Ecke zurückgezogen hast. Diese Festung wirkt oft wie ein Schutz, der dich vor Verletzungen bewahrt, doch sie kann auch eine Grenze sein, die den Austausch mit der Außenwelt ausschließt. Vielleicht suchst du unbewusst eine Isolation, um deine inneren Werte zu bewahren, während du gleichzeitig einsam wirst, weil du dich von anderen abgrenzt.",
+        "Ein starkes Gefühl der Sicherheit deutet darauf hin, dass du bewusst Grenzen ziehst, um deine Energie zu schonen und deine Privatsphäre zu wahren. Wer hingegen panisch wirkt, weil er sich in der Festung einsperrt, könnte eigentlich den Druck der Außenwelt nicht mehr bewältigen und sich daher in eine scheinbar sichere Hülle zurückziehen. Beide Zustände zeigen unterschiedliche Reaktionen auf denselben inneren Zwiespalt zwischen Schutz und Rückzug.",
         "Das Frühstück wird auf einem kleinen Wagen bis ans Bett gebracht. Du kannst aus zwölf Sorten Tee wählen und auf einem Zettel dein Lieblingsessen für den Abend ankreuzen. Als du nach einem Spaziergang zum Zeitungsladen im Dorf fragst, legt der Mann mit dem Wagen wortlos die Tageszeitung neben deine Tasse.",
         "Du erklärst ihm, dass du eigentlich nur ein paar Minuten durch die Straßen gehen wolltest. Er zeigt dir eine große Karte der Schlossanlage. Überall am Rand endet der eingezeichnete Weg vor einer geschlossenen Pforte."
       ],
@@ -11976,6 +12350,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Königsschloss kann deine Vorstellung davon sichtbar machen, wer in einer Gruppe gehört wird und wie du selbst mit einer besonderen Stellung umgehen möchtest.",
     "sections": {
       "introduction": [
+        "Ein Königsschloss im Traum steht oft für Autorität, die man entweder ausübt oder erleiden muss. Dieses Bild verkörpert das Gefühl, in einem hohen Amt gefangen zu sein, das starr ist und wenig Raum für persönliche Wünsche lässt. Es drückt den Druck aus, der mit einer Führungsrolle oder einer vererbten Verantwortung einhergeht, die oft als überwältigend empfunden wird.",
+        "Dass dieses Schloss hoch auf einer Anhöhe liegt, zeigt, wie es sich anfühlt, als wäre man auf der falschen Ebene, fernab des Alltags. Gleichzeitig kann es symbolisieren, dass das Erbe, das man trägt, schwer auf dem Rücken liegt, ohne dass man erkennt, wie es wirkt. Die Wände und Tore dieses Ortes wirken oft wie eine Barriere, die den Zugang zu echter Freiheit blockiert. Die Interpretation hängt davon ab, ob du dich in diesem Ort wohlfühlst oder als Gefangener empfindest. Fühlst du dich mächtig und sicher, spiegelt das Schloss deine eigene Kraft und dein Vertrauen in die Struktur wider. Wenn du dich hingegen eingeschlossen oder bedrängt fühlst, zeigt es deine Angst, dass die Erwartungen an dich zu groß sind, die du erfüllen musst.",
         "An der Stirnseite der Tafel steht ein Sessel mit einem gestickten Löwen auf der Lehne. Du bleibst dahinter stehen und suchst nach deinem Namensschild. Der Mann mit der weißen Schärpe räuspert sich und zieht den Sessel für dich zurück.",
         "Erst als du sitzt, nehmen auch alle anderen Platz. Jemand schiebt dir eine Mappe mit einem Bauplan zu. Durch die hohen Fenster siehst du im Hof eine Gruppe von Menschen, die im Regen auf deine Entscheidung über den neuen Spielplatz warten."
       ],
@@ -12040,6 +12416,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Am Strand kannst du im Traum ausprobieren, wie viel Nähe zu anderen dir guttut und wann du dich lieber für eine Weile ans Wasser zurückziehst.",
     "sections": {
       "introduction": [
+        "Der Strand im Traum zeigt oft den Wunsch nach einer tiefen Erholung und einem Rückzug von den Hektik des Alltags. Er steht dafür, dass dein Inneres eine bewusste Pause braucht, um wieder Kraft zu schöpfen. Die weite, klare Fläche lässt uns merken, wie wichtig es ist, sich selbst Zeit zu nehmen, ohne dass es jemandem auffällt.",
+        "Manchmal bedeutet das Bild aber auch eine emotionale Offenheit, in der wir uns als verletzlich spüren, weil wir uns dem eigenen Inneren öffnen. Je nachdem, ob du dich da wohlfühlst oder ängstlich fühlst, ist die Deutung unterschiedlich. Wenn du Ruhe findest, ist es ein Signal zur Heilung; wenn du unsicher wirst, könnte es eine Warnung sein, dass es zu tief geht.",
         "Du hast das Handtuch schon dreimal ausgeschüttelt und immer wieder an einer anderen Stelle ausgebreitet. Oben am Strand ruft deine Familie, dass die Melone jetzt aufgeschnitten wird. Weiter unten ist der Sand so fest, dass du die Abdrücke der kleinen Vogelzehen zählen kannst.",
         "Du legst dich genau in die Mitte. Kaum hast du die Augen geschlossen, kommt dein Neffe mit einem gelben Eimer und bittet dich, den Henkel festzuhalten. Eine winzige Krabbe dreht darin unermüdlich ihre Runden und sucht unter einer Muschel Schutz."
       ],
@@ -12104,6 +12482,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Spaziergang am Strand kann zeigen, wie du dein Tempo auf einen anderen Menschen abstimmst und wie viel Eigenständigkeit du dir dabei wünschst.",
     "sections": {
       "introduction": [
+        "Am Strand zu gehen bedeutet oft, dass du auf der Suche nach einer Pause bist, um deine geistige und körperliche Kraft zu erholen. Die sanfte Bewegung über das Sande lässt dich das Tempo verringen, ohne dabei die Reise zu unterbrechen. Diese Veränderung zeigt, dass du bereit bist, den Druck abzulegen und eine neue Perspektive zu gewinnen.",
+        "Die Art, wie du dich auf dem Wasser bewegst, kann deine innere Haltung reflektieren. Wenn du hast, als ob du das Wasser streichst, deutet dies auf eine gewisse Unentschlossenheit oder Angst vor neuen Veränderungen hin. Im Gegensatz dazu signalisiert, dass du sicher dich fortbewegst, eine größere Akzeptanz der Veränderung und ein Vertrauen in deinen eigenen Weg.",
         "Die Schuhe hängen an den zusammengeknoteten Schnürsenkeln über deiner Schulter. Dein Vater geht wie immer ein paar Schritte voraus und bleibt an jedem größeren Stein stehen, bis du aufgeholt hast. Erst auf dem Rückweg fällt dir auf, dass seine Fußspuren im nassen Sand viel kürzer geworden sind als deine.",
         "Jetzt bist du es, der bei den Steinen wartet. Du suchst einen besonders flachen aus, damit ihr ausprobieren könnt, wie oft er über die Wasseroberfläche springt. Dein Vater gewinnt mit fünf Sprüngen."
       ],
@@ -12168,6 +12548,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein leerer Strand kann im Traum die Freude an ungeteilter Zeit spürbar machen und zugleich zeigen, mit wem du einen besonderen Moment teilen möchtest.",
     "sections": {
       "introduction": [
+        "Ein leerer Strand deutet oft auf einen Moment der tiefen Ruhe und des Bedarfs nach Abgeschiedenheit hin. Vielleicht suchst du gerade bewusste Distanz von den harten Anforderungen des Alltags, um wieder zu erholen. Die weite, fast stille Landschaft lädt dazu ein, die eigene inneren Gedanken ohne störenden Lärm zu sortieren.",
+        "Solche Bilder können aber auch Einsamkeit signalisieren, wenn dir das Gefühl fehlt, wirklich gesehen zu werden. Manchmal zeigt sich dieses Motiv, wenn du dich zurückziehen musstest, um Grenzen zu setzen, die du nicht gewagt hast. Die Deutung hängt davon ab, ob du dich in dieser Stille wohlfühlst oder leer und unbestimmt fühlst, ob du die Stille bewohnst oder sie beobachtest.",
         "Die Bretter des Strandzugangs sind noch kühl vom Nachtnebel. Auf der letzten Stufe bleibst du stehen und schaust in beide Richtungen. Weder ein Sonnenschirm noch eine einzige Fußspur ist zu sehen.",
         "Du rennst mit ausgebreiteten Armen bis zur Wasserkante und singst den Refrain eines alten Schlagers so laut, wie du kannst. Beim zweiten Durchgang drehst du dich zu den Dünen um. Normalerweise würde deine Freundin jetzt mit der falschen Textzeile einsetzen und ihr müsstet beide vor Lachen mitten im Lied aufhören."
       ],
@@ -12232,6 +12614,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wellen am Strand können dir zeigen, wie du auf wiederkehrende Anforderungen reagierst und wann du lieber die Ausgangslage veränderst, als immer wieder auszubessern.",
     "sections": {
       "introduction": [
+        "Meereswellen deuten oft auf einen inneren Rhythmus hin, der sich unabhängig von deiner Willenskraft bewegt. Dieses ständige Auf und Ab kann zeigen, dass du dich in Situationen befindest, die kaum vorhersehbar sind und dich oft wieder zurückwerfen lassen.",
+        "Manchmal steht dieses Bild für das Bedürfnis, diese Unkontrollierbarkeit endlich zu akzeptieren, anstatt sie als persönliches Versagen zu interpretieren. Andere deuten dasselbe Bild auf eine Angst hin, dass das nächste große Aufrollen alles, was bisher aufgebaut wurde, sofort wieder wegspülen wird.",
         "Die erste Welle füllt nur den Graben um eure Sandburg. Bei der zweiten rutscht die kleine Zugbrücke aus Treibholz ins Wasser. Du drückst mit der flachen Hand die Mauern fest und rufst deinem Neffen zu, er solle noch einen Eimer Sand holen.",
         "Stattdessen setzt er sich neben dich und zählt die Sekunden, bis wieder Schaum über den Graben läuft. Auf einmal hörst du auf zu bauen. Ihr hockt nebeneinander im nassen Sand und wartet gespannt, ob diesmal die Muschel ganz oben auf dem Turm liegen bleibt."
       ],
@@ -12296,6 +12680,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein stürmischer Strand kann zeigen, wie du auf frühe Warnzeichen reagierst, besonders wenn andere Menschen in deiner Nähe die Lage ganz anders einschätzen.",
     "sections": {
       "introduction": [
+        "Ein stürmischer Strand zeigt oft, dass eine scheinbar ruhige Lebenslage von unerwarteten Emotionen verwirbelt wird. Die Wellen, die an den Küstenrand schlagen, symbolisieren ein inneres Wirbellicht, das gerade noch zur Ruhe kommen sollte, nun aber stark aufbraust. Es wirkt als wenn die Sicherheit des Hafens durch einen plötzlichen Sturm bedroht wird, ohne dass man die Quelle der Unruhe genau kennt.",
+        "Dieses Bild kann zwischen zwei sehr unterschiedlichen Gefühlen entstehen. Wenn das Gefühl überwältigend und chaotisch ist, deutet es auf eine direkte Konfrontation mit starken Verdrängungen hin, die sich nicht mehr unterdrücken lassen. Steht der Fokus jedoch mehr auf der Verwirrung als auf der Zerstörung, kann es auch bedeuten, dass eine alte Gewohnheit plötzlich in Frage gestellt wird, ohne dass das Leben damit ins Chaos gerät. Beide Deutungen sind möglich, je nachdem, ob die Person gerade überwältigt ist oder nur verunsichert.",
         "Beim ersten Windstoß kippt der leere Kaffeebecher um und rollt über die Decke. Du siehst draußen auf dem Wasser einen dunklen Streifen und fängst an, die Sachen der Kinder einzupacken. Deine Freunde wollen noch die letzte Runde Karten zu Ende spielen.",
         "Dann hebt sich die Decke an zwei Ecken gleichzeitig und das ganze Spiel fliegt über den Strand. Auf dem Rückweg zum Ferienhaus findest du in der Kapuze deiner Jacke das Herzass. Du hältst es fest und überlegst, ob du über die Sache schon lachen kannst."
       ],
@@ -12360,6 +12746,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein sonniger Strand kann dir zeigen, welche Bedingungen du zum Genießen brauchst, wenn um dich herum schon alle von einem vollkommenen Urlaubstag sprechen.",
     "sections": {
       "introduction": [
+        "Ein sonniger Strand deutet oft auf einen Wunsch nach Erholung hin, der sich nach einer anstrengenden Phase bildet. Die leichten Sandkiesel unter den Füßen lassen die Lasten fallen, die man sich in der harten Arbeit auferlegt hat. Solche Bilder zeigen meist den Wunsch, endlich einmal pausieren zu dürfen und sich zu erholen. Doch manchmal steht dieser Ort auch für eine tiefe innere Sicherheit, die sich langsam aufbaut. Du möchtest vielleicht nicht nur ruhen, sondern auch sehen, wie deine Bemühungen sich in Ruhe und Klarheit verwandeln.",
+        "Je nachdem, wie du dich in dem Bild fühlst, kann das Bild sowohl eine befreiende Wirkung als auch eine gewisse Langeweile haben. Wenn du dich sehr wohl fühlst, bedeutet es, dass du dich selbst sicher bist. Wenn du dich aber unruhig ansehst, könnte es sein, dass du dich vor einer solchen Ruhe fürchtetest.",
         "Schon vor dem Frühstück hat deine Freundin die Vorhänge aufgerissen und dir den wolkenlosen Himmel gezeigt. Am Strand steht ein gelber Sonnenschirm mit weißen Fransen, dessen Schatten genau für deine Beine reicht.",
         "Du rückst das Handtuch weiter nach hinten und merkst erst nach einer Weile, dass du inzwischen fast unter dem hölzernen Steg liegst. Hier ist der Sand kühl und zwischen den Brettern fällt Licht auf deine Buchseiten. Deine Freundin kommt mit zwei Pfirsichen vorbei und fragt, wie du diesen herrlichen Platz gefunden hast."
       ],
@@ -12424,6 +12812,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Strand bei Nacht kann dir einen geschützten Rahmen für Gedanken geben, die du im Hellen unter den Blicken anderer Menschen schwer aussprechen kannst.",
     "sections": {
       "introduction": [
+        "Der Strand bei Nacht steht oft für Momente, in denen du dich traust, deine tiefsten Geheimnisse zu teilen. Die Dunkelheit ist hier kein Feind, sondern ein sicherer Raum, in dem du endlich zulassen kannst, dass deine emotionalen Wände vor dir fallen. Dieser Zustand zeigt an, dass du bereit bist, über die Oberfläche hinaus zu gehen, anstatt dich in Schutzhüllen zu verkriechen.",
+        "Ist es dunkel und ruhig, deutet dies auf eine innere Ruhe hin, die sich erst nach langem Kampf bildet. Steht es jedoch in hellem, fast grellem Licht, könnte das auf eine unangenehme Aufdeckung deines inneren Schattens hindeuten, den du bisher verdrängt hast. Beide Farben zeigen nur unterschiedliche Seiten derselben Wahrheit: entweder bist du endlich ganz angekommen, oder du hast gerade erst eingesehen, dass es viel mehr in dir gibt, als du denken konntest.",
         "Ihr seid nach dem Abendessen noch einmal zum Strand hinuntergegangen. Auf der niedrigen Mauer vor dem geschlossenen Kiosk sitzt deine beste Freundin und versucht, mit der Taschenlampe ein Wort in den Sand zu schreiben. Draußen blinkt ein grünes Licht im Abstand von wenigen Sekunden.",
         "Du nimmst dir vor, beim nächsten Blinken endlich von der Nachricht zu erzählen, die du heute Mittag bekommen hast. Dann fragt deine Freundin ganz leise, ob du auch schon einmal darüber nachgedacht hast, nach diesem Sommer für immer hierzubleiben."
       ],
@@ -12488,6 +12878,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Fund am Strand kann dich im Traum vor die Frage stellen, welchen Wert du einem Gegenstand gibst, sobald du etwas über seine Geschichte erfährst.",
     "sections": {
       "introduction": [
+        "Etwas am Strand zu finden, deutet oft auf eine unerwartete Entdeckung hin, die aus dem Unterbewusstsein auftaucht. Vielleicht liegt ein Gedanke oder eine Kraft dort, die du längst vergessen hast, aber die jetzt wieder relevant wird. Dieser Fund kann ein Signal sein, dass alte Ideen neue Leben erhalten oder dass du plötzlich neue Perspektive auf eine Situation bekommst.",
+        "Das Gefühl, die Funde zu besitzen, ändert die Deutung grundlegend. Wenn du das Gefühl hast, es gehört dir, deutet es auf eine innere Stärke hin, die du selbst erschaffen hast. Wenn du es aber als fremd empfindest, das du nicht wissen willst, was es ist, zeigt es eher einen inneren Widerstand gegen eine wichtige Erkenntnis. Die Angst, nichts mehr selbst zu schaffen, lässt den Fund oft als etwas Unkontrollierbares erscheinen, das dich überraschen könnte.",
         "Du ziehst mit dem großen Zeh eine Linie in den feuchten Sand und stößt auf einen harten Rand. Zwischen zwei kleinen Muscheln steckt ein schmaler silberner Ring. Auf der Innenseite steht in winzigen Buchstaben der Name deines ersten Hundes.",
         "Du spülst den Sand ab und gehst zur Strandaufsicht, um den Fund abzugeben. Unterwegs ertappst du dich bei dem Gedanken, dass du eigentlich gern dabei wärst, wenn die Person den Ring abholt. Du möchtest wissen, wer sich außer dir noch an einen Hund namens Kasimir erinnert."
       ],
@@ -12552,6 +12944,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Wenn du dich am Strand verirrst, kann dir auffallen, wie sehr du dich auf einzelne Merkmale verlässt und wann du eine neue Wegbeschreibung brauchst.",
     "sections": {
       "introduction": [
+        "Strand in der Träumerei oft auf ungesättigte Ruhebedürfnisse hinweist, doch gleichzeitig zeigt das Verlohungsmotiv, dass man innerlich nach einem neuen Antrieb sucht, der noch fehlt. Das Gefühl, zwischen den Wellen schweben zu müssen, ohne einen festen Anker, spiegelt wider, wie schwer es ist, in einer Phase des Abschlusses eine klare eigene Linie zu ziehen, ohne dabei völlig aus dem Tritt zu geraten.",
+        "Zwei unterschiedliche Gefühle lenken die Deutung in völlig entgegengesetzte Richtungen, je nachdem, ob das Warten als erhellendes Erwarten oder als ängstliches Zerstören empfunden wird. Ein Gefühl der Leichtigkeit deutet auf eine notwendige Pause hin, die das Bewusstsein schärfen soll, während ein starkes Gefühl der Angst darauf hindeutet, dass man den inneren Kompass verloren hat und jetzt dringend Hilfe sucht, um nicht völlig aus dem Ruder zu laufen.",
         "Beim Losgehen hast du dir den großen rot gestreiften Windschutz neben der Holztreppe eingeprägt. Jetzt ist die Familie mit dem Windschutz längst nach Hause gegangen. Hinter dir liegen die letzten Buden der Strandpromenade und vor dir erstreckt sich eine Reihe fast gleicher Dünen.",
         "Du hältst eine Muschel ans Ohr, weil du darin das Läuten der kleinen Glocke am Eingang eurer Pension hören kannst. Sobald du die Muschel wieder in die Tasche steckst, weißt du nicht mehr, ob der Ton von rechts oder links kam."
       ],
@@ -12616,6 +13010,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Wald kann im Traum einen eigenen Raum für deine Entdeckungen bieten und dir zeigen, wann du den Austausch mit vertrauten Menschen suchst.",
     "sections": {
       "introduction": [
+        "Wald im Traum steht oft für ein unbekannte Gebiet, das du jenseits deiner gewohnten Ordnung betrittst. Das Gefühl, in einen dichten Raum zu treten, wo du nicht genau weißt, wohin du schaffst, spiegelt die Angst vor dem Unbekannten wider. Hier tauchen alte Instinkte auf, die du vielleicht schon lange unterdrückt hast, weil sie nicht zu deiner bewussten Ordnung passten.",
+        "Manchmal deutet der dichte Baumreihen darauf hin, dass du dich bewusst vor unvorhersehbaren Ereignissen schützte. Andere Male zeigt das Bild, dass du dich gerade in eine neue Phase des Wachstums begebenst, in der du noch nicht sicher bist, wie es dir ergehen wird. Je nachdem, ob du dich im Wald wohlfühlst oder verängstigt vorfindest, verrät das Bild mehr über deine innere Bereitschaft, neue Wege zu gehen. Es geht weniger um das Wetter, sondern darum, ob du bereit bist, aus dem bekannten Bereich herauszutreten.",
         "Das erste Geräusch, das du im Wald hörst, ist ein Teelöffel auf Porzellan. Zwischen den Buchen steht ein langer Tisch mit einer karierten Decke und zwölf verschiedenen Tassen. Um den Tisch herum wächst hohes Farnkraut.",
         "Du erkennst deine alte Tasse aus der Büroküche an dem grünen Rand und setzt dich auf einen Baumstumpf. Dann hörst du aus einer ganz anderen Richtung die Stimmen deiner Kollegen. Sie suchen schon seit einer Weile nach dem richtigen Weg und streiten darüber, wer eigentlich die Milch mitbringen sollte."
       ],
@@ -12680,6 +13076,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein dunkler Wald kann zeigen, wie du mit wenigen verlässlichen Hinweisen umgehst und welche vertraute Wahrnehmung dir in einer unsicheren Situation weiterhilft.",
     "sections": {
       "introduction": [
+        "Ein dunkler Wald steht oft für das Gefühl, in einer Situation gefangen zu sein, in der du nicht mehr weißt, wo du hin sollst oder was du tun kannst. Die dichten Äste und das dunkle Licht symbolisieren eher Unsicherheit als eine reale Bedrohung, die dich sofort bedroht. Es handelt sich meist um innere Verwirrung, die vor einer großen Entscheidung oder einer Veränderung entsteht.",
+        "Diese Verwirrung kann sich als Angst manifestieren, wenn du dich scheust, die Kontrolle zu verlieren, oder als Neugier, wenn du verängstigt bist, etwas Neues zu entdecken. Je nachdem, ob du im Wald verloren bist oder nur spürst, dass alles dunkel aussieht, liegt die Deutung bei der eigenen Haltung gegenüber dem Unbekannten.",
         "Sobald du stehen bleibst, ist auch das Knacken hinter dir weg. Du wartest, bis du wieder das Wasser im Graben neben dem Weg hörst. Dann setzt du vorsichtig einen Fuß vor den anderen. Jetzt knackt es zweimal ganz dicht an deinem Ohr.",
         "Du greifst an den Riemen des Rucksacks und fühlst ein trockenes Blatt, das sich zwischen die Schnalle und den Stoff geklemmt hat. Es zerbröselt in deiner Hand. Erst jetzt fällt dir auf, wie viele verschiedene Geräusche in dem dunklen Wald noch übrig sind."
       ],
@@ -12744,6 +13142,8 @@ export const DE_READINGS_01 = {
     "shortMeaning": "Ein Spaziergang durch den Wald kann dir im Traum zeigen, wie viel sich an einem vertrauten Weg entdecken lässt, wenn jemand anders die Führung übernimmt.",
     "sections": {
       "introduction": [
+        "Wenn du im Wald gehst, geht es oft um die Entdeckung einer neuen Lebensphase, die noch nicht ganz verstanden ist. Der Wald steht für das Unbekannte, das du gerade durchlebst, wobei du nicht weißt, was dich erwartet oder ob der Weg noch sinnvoll ist. Diese Reise nach vorne bedeutet, dass du bereit bist, Dinge herauszufinden, die du bisher nicht kanntest.",
+        "Wenn dir der Wald vertraut wirkt und du dich wohl fühlst, deutet das auf eine positive Anpassung und ein neues Gefühl der Sicherheit hin. Steht hingegen die Angst vor dem Dunklen oder der Angst, das Gelände nicht mehr zu finden, zeigt das ein inneres Zögern, das neue Möglichkeiten zu erkennen.",
         "Du hast deiner Nichte versprochen, ihr auf dem Spaziergang die große Buche mit den drei Stämmen zu zeigen. Schon am ersten Wegweiser zieht sie dich am Ärmel und deutet auf eine Reihe heller Kiesel, die quer über den Waldweg führt.",
         "Du willst gerade erklären, dass es zur Buche immer geradeaus geht. Da siehst du zwischen den Haselsträuchern eine kleine Holzbrücke, die du auf deinen vielen Runden noch nie bemerkt hast. Deine Nichte wartet schon am anderen Ufer und hält einen der hellen Steine in der Hand."
       ],

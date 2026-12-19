@@ -7,6 +7,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about someone dying can make a particular part of your relationship feel precious, including one you had barely noticed until you imagined losing it.",
     "sections": {
       "introduction": [
+        "Someone dying in a dream often signals a deep fear of separation or the inevitable changes within a close relationship. This feeling can stem from realizing that a person you care about is shifting or fading away. The dream acts as a warning or a mirror for your anxiety about losing that bond.",
+        "If the death feels sudden, it may highlight an urgent fear of a relationship ending abruptly without warning. Conversely, a slow or natural passing suggests you are trying to prepare yourself for a gradual decline. Both feelings point to the same core conflict: the tension between holding on and accepting that things will change.",
         "The nurse says you may have a few minutes with your oldest friend. On the way down the corridor you prepare a beautiful speech about everything you have been through together. Then he opens one eye and asks whether you remembered to feed the parking meter. You spend your entire visit arguing happily about who paid last time. On the way out you realize you completely forgot the speech. You want to go back in, even if all you talk about is parking."
       ],
       "general": [
@@ -68,6 +70,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead person can return in a dream with the habits you knew by heart. What did you recognize before you had even seen their face?",
     "sections": {
       "introduction": [
+        "A dead person in a dream often signals a longing for a loved one who has passed away. This image usually represents a memory that feels vividly present even though the person is gone. It suggests you are still carrying their influence or spirit within you. The figure may appear to offer comfort or to remind you of an unfinished emotional bond.",
+        "This feeling can shift depending on how the figure looks. If they seem peaceful, the dream likely offers a sense of peace and acceptance. However, if they appear distressed or cold, it might indicate unresolved grief or a fear that some part of them is missing. The dream does not predict the future, but rather reflects the current weight of your memories.",
         "A spoon goes around the cup three times and taps the rim twice. You know that sound so well you start talking before you turn around. Your aunt is back at her end of the table, stirring sugar into coffee she always insisted she took black. You tell her about the new people downstairs and she gives you a wonderfully rude opinion of their curtains. Only when she gets up to go do you remember that her apartment has belonged to those people for eleven years."
       ],
       "general": [
@@ -129,6 +133,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A funeral brings many versions of one life into the same room. Your place among the mourners can say a great deal about the part of that life you knew.",
     "sections": {
       "introduction": [
+        "A funeral in a dream often signals the need to acknowledge an ending, whether that involves a person, a relationship, or a significant chapter of life. It represents the formal ritual of honoring what has passed while simultaneously beginning the internal process of letting go. This scene suggests you are standing at a threshold, preparing to accept a loss that was perhaps inevitable.",
+        "The specific feeling of being overwhelmed by the ceremony highlights a conflict between grief and the desire to move forward. If the event feels too heavy, it may mean you are struggling to accept that a part of you has died alongside the departed person. Conversely, if the atmosphere feels strangely calm or even peaceful, it suggests your mind is finally ready to release the attachment, allowing the new reality to start forming in the background.",
         "The first three rows have cards marked Family. You take a seat near the back with the other people from the garage. The man giving the eulogy describes a devoted fisherman who spent every spare minute on the lake. You worked beside him for twenty years and never heard him mention a fish. In your pocket is the little notebook where he kept his best jokes. By the end of the service you are wondering whether anybody would like to hear one."
       ],
       "general": [
@@ -190,6 +196,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being killed in a dream can leave you with the terrible sense that somebody else decided when your part was over. What did you still need time to do?",
     "sections": {
       "introduction": [
+        "Being killed in a dream often points to a deep sense of feeling overpowered or abruptly changed in a way that leaves you feeling silenced. This symbol rarely means physical danger but rather a sudden shift where you lose control over how a significant chapter in your life ends. It suggests you may feel your voice is being drowned out by forces or decisions beyond your direct influence.",
+        "This feeling of powerlessness can clash with a hidden desire for dramatic transformation, creating a confusing internal conflict. On one hand, the end might be scary because it feels final and unchangeable. On the other, the death of an old version of yourself might be necessary for a new beginning, yet the process feels too violent or rushed.",
         "You are halfway through leaving a voice message when somebody enters the room. The dream skips a beat and you know you have been killed. From somewhere near the ceiling you can hear your own cheerful voice playing back through the little speaker. You were telling your brother which bus to take from the airport. The message cuts off just before you give him the number. It seems desperately important that he should know you had every intention of meeting him there."
       ],
       "general": [
@@ -251,6 +259,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream can assign you responsibility for a terrible event without showing you how it happened. Feeling horrified afterward is quite compatible with caring deeply about the person involved.",
     "sections": {
       "introduction": [
+        "Killing someone in a dream often signals a powerful internal conflict where you are suppressing a part of yourself that feels too dangerous or unwanted. This act might represent a rejected trait, like anger or aggression, that you struggle to acknowledge. It can also reflect a deep-seated desire to end a recurring cycle of pain or a relationship dynamic that has become impossible to maintain.",
+        "The intensity of the feeling during the dream changes how this action is understood. If the killing feels cold and detached, it suggests a clean break needed to stop a destructive pattern from continuing. However, if the dreamer feels guilt or horror afterward, it reveals that the \"killed\" part of the self still holds vital energy that cannot simply be discarded.",
         "There is a birthday card on the mantelpiece signed by everyone in your department. You know with complete dream certainty that you killed the man whose name is on the envelope. You have no memory of doing it. The office is filling up and people keep asking whether you think he will like the cake. You spend the morning looking for somebody you can tell. When you wake you are almost in tears at the sight of an ordinary message from him about a meeting."
       ],
       "general": [
@@ -312,6 +322,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A relative who died may appear just when the family is deciding how to do something they always organized. Watch who takes the seat beside them.",
     "sections": {
       "introduction": [
+        "A dead relative often signals a lingering emotional connection or a memory that still holds power over your daily thoughts. This image can represent a struggle with how you process loss, whether you are still healing or trying to move forward. It might also highlight values passed down from a family member who had a significant impact on your life.",
+        "The specific feeling surrounding the relative changes the meaning. If you feel calm, the dream may simply be your mind organizing memories. However, if you feel overwhelmed or see them clearly, it often points to unresolved words or a deep desire for comfort. This suggests your subconscious is asking you to revisit a relationship or moment to find closure.",
         "Your uncle arrives with six folding chairs tied to the roof of his tiny car. He has been dead for nine years and the car was sold long before that. Still, you are mostly relieved about the chairs. Two cousins have brought unexpected guests and nobody has worked out where the new partners will sit. Your uncle takes one look at the dining room and suggests moving the entire party outside. You had forgotten how quickly he could make a complicated afternoon feel easy."
       ],
       "general": [
@@ -373,6 +385,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of your own death can give you a peculiar view of what other people know about your life. Which part would you insist on adding?",
     "sections": {
       "introduction": [
+        "Seeing your own death in a dream often signals that an old identity, chapter, or role is simply ending. This is rarely about physical danger but rather a necessary transition where a part of you is passing away to make room for something new. The dream highlights a moment of significant change rather than an actual threat to life.",
+        "This imagery frequently reflects feelings of loss or grief mixed with a hidden sense of relief. While the fear of disappearing can feel overwhelming, there is also the relief of shedding a heavy burden or a person who no longer serves you. The emotional conflict lies in balancing the sadness of losing a familiar self with the excitement of becoming someone entirely different.",
         "The obituary gets your age right and your occupation almost right. There are three paragraphs about a committee you sat on for a single winter and no mention of the Saturday mornings you spent teaching adults to ride bicycles. You know you have died because you can see the paper folded beside your picture at the service. Even so, you find yourself hunting for a pencil. There is plenty of space in the margin to write down the names of your first four students."
       ],
       "general": [
@@ -434,6 +448,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead parent may return in a moment when you miss the chance to argue your way toward a decision with somebody who remembers where you started.",
     "sections": {
       "introduction": [
+        "A dead parent in a dream often points to unresolved grief or lingering conversations that feel unfinished. This image frequently reflects how a loss continues to shape your daily life long after the event happened. It suggests that some memories or habits learned from that person still guide your choices without you realizing it.",
+        "The feeling of emptiness might mean you are waiting for a closure that never came. Conversely, finding comfort in the image could show how deeply that bond supported you during tough times. Both emotions highlight the complex mix of missing someone and drawing strength from their legacy.",
         "You have narrowed the choice down to two apartments. Your late father walks through the first one, opens a window and listens to the traffic. In the second he stands in the doorway for ten seconds before asking where you plan to put the piano. You sold the piano after he died. You have been telling yourself for years that you were glad to see it go. Now you are measuring a wall with the length of your shoe and he is looking pleased with himself."
       ],
       "general": [
@@ -495,6 +511,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A newborn can make every ordinary arrangement feel open to revision. Which part of your day did you immediately begin reorganizing around this little person?",
     "sections": {
       "introduction": [
+        "A newborn baby in a dream often represents a fresh, fragile opportunity or a sudden responsibility that has just arrived. This young life symbolizes potential that is incredibly delicate and requires careful attention. The image suggests that this new beginning is vulnerable, making you feel both excited and overwhelmed by the task ahead.",
+        "This feeling can shift depending on whether the baby appears asleep or crying. If the child is sleeping peacefully, it might indicate that you are finding a quiet strength in this new role. However, if the baby cries loudly, it could signal anxiety about not being ready for the demands. These contrasting emotions help clarify whether you are embracing the potential or fearing the burden.",
         "Somebody has left a handwritten note on the lift asking everyone to close the gate quietly because there is a new baby upstairs. You read it with a little smile before realizing that upstairs means your apartment. The door opens on a room full of relatives speaking in whispers. A tiny pair of socks is drying on the radiator. You have yet to meet the baby and already you are imagining the years it will take those feet to grow into the shoes lined up beside yours."
       ],
       "general": [
@@ -556,6 +574,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The sound of a crying baby can turn a room full of adults into a committee with a hundred suggestions. Whose voice helped you hear what the child needed?",
     "sections": {
       "introduction": [
+        "A crying baby in a dream often signals an unmet emotional need or a neglected project that is quietly demanding your attention. It represents a vulnerable part of yourself or someone close to you that feels overlooked or unsupported. The sound of the cry acts as a direct call for help, suggesting something important is being ignored while others are preoccupied.",
+        "This image highlights a specific emotional conflict between what you need and what you are currently doing. The feeling of guilt might arise if you realize you are not providing enough care or if you have been too busy to listen. Conversely, the feeling of anxiety could stem from fear that ignoring this signal will lead to a larger problem later. Both emotions point to a situation where a small, ignored issue is now demanding to be addressed immediately.",
         "On the overnight train the baby begins crying just as the lights go out. A curtain opens and a woman offers a little knitted rabbit. Another passenger remembers a song his children liked. From the top bunk somebody suggests that everybody try being quiet for a minute. In the hush you hear a squeak at the end of every cry. Your baby is trying to imitate the whistle of the train. You make the sound together and the whole carriage starts laughing."
       ],
       "general": [
@@ -617,6 +637,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of a baby boy can bring old family expectations into a new room. Which hopes for him seemed to have been waiting for years?",
     "sections": {
       "introduction": [
+        "A baby boy in a dream often symbolizes a surge of new energy or the dawning of confidence that is ready to take action. This image frequently represents the hope that a family holds for a future generation, marking the beginning of something significant shaped by traditional masculine traits. It can signal a period where you feel particularly capable and ready to lead or protect.",
+        "This positive outlook, however, might shift if the baby appears small or fragile. If the vision feels heavy or distant, it could suggest a fear that this new strength will not be fully realized. The dreamer might be wrestling with whether to trust this emerging power or worry that the potential is too young to handle the responsibilities ahead.",
         "The baby has been home for twenty minutes and your brothers have already enrolled him in three imaginary football teams. Your father produces a tiny shirt with his own name stitched across the back. Everybody wants a photograph. In the middle of the excitement the boy becomes completely absorbed in the moving shadow of a leaf on the wall. You sit beside him watching the shadow until somebody asks whether the two of you intend to join the family at all."
       ],
       "general": [
@@ -678,6 +700,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A baby girl in a dream can introduce you to several generations at once. Listen for the person whose childhood story comes out when the photographs begin to circulate.",
     "sections": {
       "introduction": [
+        "A baby girl in a dream often represents new energy entering your life with a focus on family hopes or gentle beginnings. This image suggests a phase where you are becoming more receptive, perhaps to a situation or relationship that feels soft and nurturing. The presence of this specific figure usually points to a desire for care or a need to protect something fragile.",
+        "This interpretation shifts if the baby appears distressed or if you feel overwhelmed by the responsibility. If the feeling is one of warmth and anticipation, the dream reinforces a positive shift in your outlook toward new connections. However, if the emotion is heavy, it might indicate you are struggling to balance your own needs with the demands of something new. The core meaning remains about this specific type of tender beginning.",
         "Somebody has brought out the yellow dress with the little embroidered lemons. There is a picture of your grandmother wearing it, another of your mother and a very cross photograph of you trying to pull it over your head. The baby girl in your lap takes one look at the dress and starts laughing. Your mother turns it inside out to show you the tiny initials sewn beneath the collar. Three generations of women have added their names. She hands you a needle and waits."
       ],
       "general": [
@@ -739,6 +763,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Holding a baby can give you an unusually physical sense of being needed. What happened to the other things you were carrying when somebody handed you the child?",
     "sections": {
       "introduction": [
+        "Holding a baby in a dream often points to accepting responsibility for something new that has just entered your life. This act suggests you are actively protecting a fragile potential, treating a developing situation with careful attention and a gentle touch. It can also indicate the formation of a deep emotional bond with a person or project that requires your full care and support.",
+        "This imagery carries different weights depending on the context. If the baby feels secure, it usually reflects confidence in your ability to nurture a fresh beginning successfully. However, if the baby seems small or delicate, it may highlight anxiety about whether you are truly ready to handle the heavy burden of protection. Both feelings coexist to show how you balance duty with worry.",
         "The orchestra has taken its seats and you are still standing in the foyer with a baby asleep against your collarbone. Your cousin said she would be back before the first bell. The opening notes reach you through the doors and you remember how much you paid for the ticket. Then the little fist that has been gripping your collar slowly opens. You are torn between wanting your cousin to hurry and hoping she gives you another five minutes exactly like this."
       ],
       "general": [
@@ -800,6 +826,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lost baby can fill a dream with the need to reconstruct the last few minutes. Listen for the difference between what you remember and what you fear you forgot.",
     "sections": {
       "introduction": [
+        "A lost baby in a dream often signals deep anxiety about failing to protect something precious or important. This image suggests you feel neglected within your own capacity to nurture growth, leading to a fear that you are not doing enough to care for what truly matters. The feeling of losing such a small, vulnerable life can mirror a panic over unfinished responsibilities or potential that seems to slip away unnoticed.",
+        "These emotions shift the meaning when mixed with guilt versus relief. If the baby disappears, it might highlight a harsh reality where protecting those things feels impossible right now. However, if the baby is found, it could show a desire to reclaim that potential and finally take the necessary steps to nurture it again. Both feelings point to the same core conflict of caring for what is most vulnerable.",
         "There are five identical green strollers outside the library story room. You know yours by the little wooden whale tied to the handle. Today the whale is there and the seat is empty. Everyone starts asking what the baby was wearing. You can tell them every word of the book you just read aloud and absolutely nothing about the color of the socks. A librarian kneels beside you and asks a different question. Who came to the library with you this morning?"
       ],
       "general": [
@@ -861,6 +889,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being pregnant in a dream can give you a future that feels intensely present while you are still deciding how much of it to share with other people.",
     "sections": {
       "introduction": [
+        "Being pregnant in a dream often symbolizes the intense pressure you feel while carrying a new responsibility or a major life change that is still forming. This image captures the physical weight of holding something fragile, suggesting you feel overwhelmed by the energy required to nurture an idea that has not yet taken shape. The sensation of expansion can mirror how your identity is stretching to fit a new role you did not choose.",
+        "Holding something so heavy often reveals a conflict between wanting to give birth to the project and fearing you cannot protect it. If the dream feels light, it might point to a desire to share a hidden truth with the world. Conversely, feeling trapped suggests you are struggling to decide whether to let the new thing out or keep it safe inside yourself. These contrasting feelings highlight whether you are ready to embrace the change or still in denial about its size.",
         "The tailor has pinned the hem of your dress for a ceremony in June. You ask if she can leave a little extra room through the middle. She looks at you in the long mirror and smiles without asking a single question. For the first time in the dream you realize that you are pregnant. You have no idea how far along you are, yet somehow you already know that by June you will be glad of that extra inch of blue silk."
       ],
       "general": [
@@ -922,6 +952,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A pregnancy test puts several possible futures into a very small space. Sometimes the most revealing moment comes just before you turn it over.",
     "sections": {
       "introduction": [
+        "A pregnancy test in a dream often represents the intense need for clarity in a situation where the outcome matters deeply. The act of waiting for results highlights a heavy reliance on external validation to determine your path forward. This reliance can create a sense of powerlessness, as you feel the weight of a life-altering choice resting on a simple piece of paper.",
+        "The fear of a positive result might mirror a reluctance to face the responsibilities that come with a new beginning, while the dread of a negative outcome can reveal a hidden anxiety about being left behind. Both possibilities suggest that the dreamer is currently in a state of suspense, where the uncertainty itself feels more paralyzing than any potential answer.",
         "There is a woman on the radio explaining how to make marmalade. You have been listening to her for what feels like an hour while the pregnancy test lies face down beside the basin. She gets to the bit about sterilizing jars and you realize you have been waiting for her to finish before looking. On the other side of the door your partner asks if you want company. You ask for a minute. You would like to have your first reaction entirely to yourself."
       ],
       "general": [
@@ -983,6 +1015,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Giving birth in a dream can bring a sharp change of pace. Something you have spent the entire story anticipating is suddenly here and ready for your attention.",
     "sections": {
       "introduction": [
+        "Giving birth in a dream often signals a major, necessary shift in your life path. It represents the moment when a long-held anticipation finally becomes a reality that demands your full attention. This image captures the intense energy of creation, where something new is brought into existence.",
+        "The act of labor itself can mirror the emotional weight of surrendering control. There is a profound vulnerability involved, even if the outcome is a positive one. This feeling of exposure might highlight a fear that you are no longer in charge of your own story. Yet, the birth also carries a sense of powerful renewal.",
         "You have given birth on a train that is still twenty minutes from the station. The dream passes over the delivery itself. What you remember is a passenger folding up his newspaper very slowly and asking whether he should tell the people waiting on the platform that there will be one more person getting off. You start laughing because you have spent the whole journey worrying that you brought too many bags. Now you are looking down at a small face that seems completely untroubled by the timetable."
       ],
       "general": [
@@ -1044,6 +1078,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "In a dream about miscarriage, the loss can include a whole imagined future. Notice who understood how much you had already pictured.",
     "sections": {
       "introduction": [
+        "A miscarriage in a dream often signals a deep sense of grief or a terrifying fear of lost potential. This image can also represent how painful it feels when a cherished plan suddenly falls apart. Sometimes, it simply reflects the raw processing of a deeply personal experience that left you feeling empty.",
+        "The feeling of sorrow might mean you are still healing from a real loss. However, if fear dominates, you could be worried about your future capabilities. If the dream feels neutral, it might just be your mind clearing out old memories without strong emotion.",
         "Somewhere in the dream you learned that the pregnancy had ended. The part you remember clearly is the walk back to the car. You had parked beside a blue van and counted the spaces to the entrance, and now you are standing with the keys in your hand wondering how the van can still be there. Someone asks whether you want to go straight home. You have no idea how to answer. Even the idea of home has changed since this morning."
       ],
       "general": [
@@ -1105,6 +1141,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Seeing a pregnant woman in a dream can put you on the edge of someone else's changing life, wondering where you will fit.",
     "sections": {
       "introduction": [
+        "A pregnant woman in a dream often symbolizes witnessing potential or sensing significant change in another person. Seeing this figure suggests you are noticing growth happening around you that may not be immediately obvious yet. It points to your ability to recognize new beginnings in others without needing to create them yourself.",
+        "This image highlights the emotional weight of empathy, as you feel the hope and energy carried by someone else's journey. It reflects a deep respect for the process of transformation, even when the outcome seems uncertain. The dream emphasizes your role as an observer of life's unfolding cycles rather than a passive bystander.",
         "You meet her in the produce aisle holding a lemon in each hand. It takes a moment to realize why her coat is open in December. She catches you looking, laughs, and says she thought you knew. All the way through the store you keep remembering the last few months of conversations, trying to work out when she might have mentioned it. By the time you get to the register, the question that hurts is how many other people heard before you did."
       ],
       "general": [
@@ -1166,6 +1204,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being pregnant with twins in a dream can turn a single hope into two distinct commitments, each asking for its own share of your attention.",
     "sections": {
       "introduction": [
+        "Pregnant with twins often signals a period where you are carrying two distinct life tasks that demand equal energy. This image highlights the challenge of dividing your focus between two developing projects, each requiring significant nurturing and resources. The sheer physical reality of carrying two lives at once can feel overwhelming when you are already stretched thin by external pressures.",
+        "The feeling of being overextended suggests you might be neglecting one area because it demands more immediate attention. Conversely, the sense of abundant potential invites you to view these dual developments as a powerful expansion of your capacity rather than a burden. You may feel torn between guiding one path while hoping the other will naturally flourish without your full involvement.",
         "The nurse draws two circles on a piece of paper. You were ready to ask a dozen questions about one baby and now you can only point at the smaller circle and ask if she is sure. On the bus home you start making pairs out of everything you see. Two yellow bicycles outside the library. Two men in matching hats. Then you picture the narrow stairs to your apartment and wonder how on earth you will get everybody up there at once."
       ],
       "general": [
@@ -1227,6 +1267,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Smoke from a fire often carries the news of trouble before you know its source. Your dream may linger in that uncomfortable interval.",
     "sections": {
       "introduction": [
+        "Fire and smoke in a dream often signal a hidden danger that is hard to see clearly. The haze obscures the true situation, creating confusion about whether a serious threat is actually brewing. This mixture suggests you might be reacting too quickly to a scary scenario before all the facts are known.",
+        "One feeling might be the urge to act fast to stop the blaze, driven by a need for control. Another feeling could be the overwhelming sense of being trapped in a chaotic environment. These emotions shift the meaning from simple panic to a deeper struggle with decision-making under pressure. It shows the tension between fearing the worst and trying to make sense of a rapidly changing reality.",
         "There is a thin gray line along the ceiling above the restaurant tables. From your seat you can see it thicken each time the kitchen doors swing open. The waiter comes over to describe a pear tart in loving detail. You interrupt him halfway through to ask if he can smell something burning. He looks around as though you have asked about a guest who left hours ago. By the time he answers, the couple across the room have disappeared behind the haze."
       ],
       "general": [
@@ -1288,6 +1330,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "When your clothes catch fire in a dream, a role you usually wear with confidence may suddenly feel uncomfortable, exposed or impossible to maintain.",
     "sections": {
       "introduction": [
+        "Clothes-on-fire in a dream suggests a situation where a public image you once wore proudly now feels painfully hot and difficult to maintain. This burning sensation often signals that the expectations placed on you have become too intense, making the role feel like it is consuming your energy rather than supporting you.",
+        "The intense heat indicates a deep discomfort with being fully exposed or scrutinized. While the fire might seem overwhelming, it can also represent a necessary transformation, forcing you to shed an old identity. This burning urge to change often arises when staying in a familiar role becomes impossible without causing significant personal pain.",
         "Halfway through your speech you notice a bright orange line running up the cuff of your best jacket. You keep reading for another sentence, which seems extraordinary when you think about it later. Someone in the front row starts pointing. Your first clear thought is that the jacket was borrowed and you promised to bring it back in perfect condition. The applause comes in a great wave just as you lose your place on the page and forget every word you had prepared."
       ],
       "general": [
@@ -1349,6 +1393,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Fire in the sky can make a change feel too big for ordinary language. Awe, dread and the urge to call someone each offer a different clue.",
     "sections": {
       "introduction": [
+        "Fire in the sky often signals dramatic upheaval or a stark warning about events that dwarf personal control. This vivid image suggests something powerful and sudden is approaching, likely shifting the balance of power beyond what you can easily manage. The sheer scale of the flames highlights forces that are too big for an individual to stop or fully understand.",
+        "A sense of awe might indicate that you are overwhelmed by the magnitude of a change coming your way. Conversely, fear could suggest you feel threatened by these larger forces and worry about your ability to stay safe. These contrasting feelings shape the message: one points toward necessary preparation, while the other warns of potential vulnerability.",
         "At first it looks like a particularly good sunset. People get out of their cars on the bridge to take pictures and a little boy climbs onto his father's shoulders. Then a long bright seam opens from one end of the sky to the other. Fire pours sideways across the blue. Your pictures keep coming out perfectly ordinary, a few pink clouds over a river. You turn to the nearest person and ask them to describe exactly what they can see."
       ],
       "general": [
@@ -1410,6 +1456,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An approaching tornado can express the tension of seeing a major disruption take shape while its timing and its effect on you remain uncertain.",
     "sections": {
       "introduction": [
+        "A tornado represents an overwhelming, sudden crisis that feels inevitable yet terrifyingly distant. This image captures the precise conflict of witnessing an approaching change you cannot control, creating a sense of powerless dread. The swirling chaos mirrors internal anxiety where reality shifts faster than one can prepare or defend against.",
+        "Two distinct feelings alter this meaning significantly. First, the feeling of helplessness shifts the interpretation from external threat to internal collapse, suggesting the crisis originates from within the self rather than the outside world. Second, the sense of approaching motion transforms the static fear into urgent, active dread, implying that while the event is fixed, your reaction determines the outcome. These nuances reveal the dream is not just predicting danger but highlighting a deep struggle against uncontrollable life shifts.",
         "It takes you a while to understand why the crowd at the ball game has gone quiet. Beyond the outfield a dark funnel is sweeping across a patch of farmland. You know the road out there. You could drive it in seven minutes, maybe five without traffic. In your dream you start doing sums about how fast the tornado is moving. Somewhere behind you a vendor is still calling out the price of lemonade, and the ordinary sound of his voice feels almost unbearable."
       ],
       "general": [
@@ -1471,6 +1519,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Hiding from a tornado can express a wish to step away from turmoil while some part of you keeps listening for every change outside.",
     "sections": {
       "introduction": [
+        "Hiding from a tornado in a dream often signals a deep, instinctive need to protect yourself from an overwhelming force you cannot control. The dreamer feels small against a terrifying power, scrambling for a safe place while chaos rages around them. This act of seeking shelter highlights a desire to shield oneself from external threats that feel too large to face directly.",
+        "The specific act of hiding rather than running suggests a fear of the unknown intensity of the storm. While running might imply a fight-or-flight response, hiding points to a preference for defense over confrontation. This distinction reveals an inner conflict between the courage to stand firm and the anxiety of being completely exposed to danger.",
         "In the dark you can tell who is beside you by the little noises they make. Your aunt clicks her tongue against her teeth. Your brother taps his foot until somebody puts a hand on his knee. Above the roar of the tornado there is an occasional sharp crash, and each time it happens the tapping starts up again. You would give almost anything for a tiny window. A minute ago all you wanted was a place where you couldn't see the sky."
       ],
       "general": [
@@ -1532,6 +1582,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Surviving a tornado in a dream can bring relief into sharp contact with the strange work of finding your bearings after a major upheaval.",
     "sections": {
       "introduction": [
+        "Surviving a tornado in a dream suggests you have already weathered a chaotic time and are now holding your ground against the wind. This image often points to a deep inner resilience that kept you safe when things looked completely impossible to control. You are likely standing firm after a period where everything was spinning out of order.",
+        "The feeling of relief after the storm passes highlights a specific emotional victory. Recognizing that you survived the destruction helps you realize your own strength during a difficult period. This shift from fear to safety often marks a turning point where you have rebuilt a sense of stability.",
         "A little red wagon is sitting upright in the middle of the intersection. You know exactly which yard it belongs in, three streets over. For some reason returning it seems like the most important thing you could possibly do now that you have lived through the tornado. You pull it along behind you, calling out names as you go. When somebody finally answers from a porch, the sound of an ordinary greeting brings you to tears in the middle of the road."
       ],
       "general": [
@@ -1593,6 +1645,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Multiple tornadoes can dramatize the effort of keeping track of several moving problems when each seems to require your full attention at once.",
     "sections": {
       "introduction": [
+        "Multiple tornadoes in a dream often signal that you are overwhelmed by several volatile situations happening simultaneously. Instead of facing one storm, you are swept by a series of violent winds that strike different areas of your life at once. This imagery captures the feeling of being buffeted by conflicting forces that seem impossible to control or stop.",
+        "The sheer number of storms suggests a fear that your capacity to cope is being tested beyond its limits. While one tornado might feel isolating, having many at once creates a sense of being trapped in a chaotic cycle. You may worry that no matter which direction you turn, another violent situation will catch up to you. This multiplication of threats can amplify the anxiety that your current energy is not enough to handle all the moving parts.",
         "You have nearly convinced yourself the first tornado will miss the town when your passenger leans forward and points through the windshield. There are two more on the other side of the road. In the rearview mirror a fourth is coming down out of the clouds. Every time you turn your head you lose track of one of them. You wake up still trying to remember which of the four was closest to the school where your family had gathered that afternoon."
       ],
       "general": [
@@ -1654,6 +1708,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "When a tornado destroys your house in a dream, the room or object you keep thinking about can reveal what makes a place feel like home.",
     "sections": {
       "introduction": [
+        "A tornado destroying a house often signals a deep sense of loss when your sense of safety or family life suddenly feels threatened or shattered. This violent image captures the shock of watching something you built and relied upon crumble around you in an instant. It represents a moment where your foundation is struck by forces you cannot control or predict.",
+        "The overwhelming power of the storm reflects a fear that your life has become unstable because of external changes or internal crises. Yet, the destruction also forces a necessary clearing out of old patterns that no longer serve you. This chaotic event can paradoxically pave the way for rebuilding something stronger, even if the process feels terrifyingly abrupt at first.",
         "The roof lifts in a single piece, almost neatly. Then the upstairs walls fold outward and you can see the little lamp beside your bed from the sidewalk. For a second it looks like a dollhouse. As the tornado tears through the ground floor you remember the kitchen drawer full of recipes in your grandmother's handwriting. You had meant to copy them for years. Long after you wake up you can still picture the oily thumbprint on the card for her lemon cake."
       ],
       "general": [
@@ -1715,6 +1771,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A tornado far away can capture the uneasy privilege of observing turmoil from a place where your own afternoon continues almost exactly as planned.",
     "sections": {
       "introduction": [
+        "Seeing a tornado far away often means you sense a powerful storm coming toward you, even though you feel safe for now. You are witnessing the chaos of a situation that is building up just beyond your reach. This perspective highlights the difference between being caught in the eye of the storm versus watching it approach.",
+        "That distant view creates a specific emotional split between fear and helplessness. The knowledge that the storm is real causes anxiety, yet the distance offers a strange sense of safety. This tension suggests you might be holding back your own emotions because you feel unready to face the full force of the change.",
         "You can see it between the two grain silos from the back steps. At this distance the tornado looks delicate, a dark thread tying a cloud to a field. The air around you is so still that a paper napkin stays balanced on the arm of your chair. Someone brings out a bowl of cherries. You reach for one and suddenly remember that your best friend moved to the other side of those silos at the beginning of the summer."
       ],
       "general": [
@@ -1776,6 +1834,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An earthquake in a dream can bring a hidden assumption to the surface by making something you have always counted on suddenly feel unreliable.",
     "sections": {
       "introduction": [
+        "An earthquake in a dream often points to a sudden sense of instability shaking the ground beneath your feet. It suggests that things you believed were solid and permanent are now cracking or sliding away without warning. This feeling of things falling apart right in front of you creates a deep undercurrent of fear.",
+        "The sudden nature of the shaking highlights a specific conflict between wanting control and feeling completely powerless. If the ground feels like it might collapse entirely, it signals a crisis of trust in your environment or relationships. Yet, the aftershocks can also represent a necessary break in old patterns, forcing you to rebuild your life on new, firmer footing.",
         "Every spoon in the café begins to ring against the edge of its saucer. For a moment the sound is lovely. Then your chair slides sideways, the pavement outside ripples and you realize the entire street is moving underneath you. Across the table your friend is still holding the envelope you handed her a second earlier. When you remember the dream over breakfast, you can't decide whether the earthquake started before she read the letter or just after she reached the last line."
       ],
       "general": [
@@ -1837,6 +1897,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Shaking ground can put your sense of balance in question, especially when the people beside you seem able to go on walking without difficulty.",
     "sections": {
       "introduction": [
+        "Ground-shaking in a dream often signals a sudden loss of trust in something you believed was completely stable, like a job, relationship, or long-term plan. This sensation forces you to confront the hidden cracks beneath the surface that you previously ignored.",
+        "The feeling of shaking can mirror deep anxiety about whether your foundation will hold or if you will be uprooted. If the shaking feels uncontrollable, it might suggest a fear of losing your sense of security entirely. Conversely, if you feel steady despite the tremors, it could mean you are learning to trust your own ability to adapt and rebuild.",
         "You are standing in line at the post office with a parcel tucked under one arm. The floor begins to roll gently from heel to toe. You widen your stance and glance at the woman ahead of you, who is filling out a form in perfectly even handwriting. The pens on their little chains hang straight down. Only the soles of your feet seem to know what is happening, and the clerk has just called your number for the second time."
       ],
       "general": [
@@ -1898,6 +1960,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A collapsing building may embody a structure you counted on to organize your days, from a workplace with clear rules to a household with familiar roles.",
     "sections": {
       "introduction": [
+        "A building collapsing in a dream often signals a deep fear that something you rely on is becoming unstable or about to fail. It suggests you are worried your efforts might not be strong enough to hold up against pressure. The sudden loss of support makes you feel helpless and unsure of where to turn next.",
+        "This image can also reflect a painful realization that a specific plan has become impossible to maintain. The feeling of watching the roof fall on you highlights how vulnerable you feel when your safety net disappears. While one part of you wants to fix what is broken, another part worries that the damage might be permanent.",
         "On Monday mornings you used to count the lit windows on the way in. In the dream you stand across the street with a cardboard cup of coffee and watch the top row of windows sink into the row below it. Floor by floor the office tower folds in on itself. Through the dust you can still hear the little chime that announces the elevator. You keep thinking of the new receptionist who only learned everybody's extension numbers last Friday."
       ],
       "general": [
@@ -1959,6 +2023,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Surviving an earthquake can shift your attention from getting through a frightening moment to discovering which parts of your life still fit together afterward.",
     "sections": {
       "introduction": [
+        "Surviving an earthquake in a dream often reflects how you are coping with sudden, life-shattering changes in your waking life. The shaking ground symbolizes a world that feels unstable beneath your feet, where nothing is secure or predictable. This imagery captures the intense physical and mental strain required to stay standing when everything around you is collapsing.",
+        "Beyond the initial shock, the dream highlights the powerful need to rebuild your sense of safety after such a disaster. It represents the exhausting but necessary work of reorganizing your life into something new and more resilient. The dream suggests you are currently in a phase of recovery, testing your limits while slowly reconstructing a foundation that can withstand future storms.",
         "Around the fountain you count six people in blue shirts. There should be seven. You go through the names of everyone on the school trip twice before a girl at the back points out that you forgot to count yourself. The pavement has stopped moving and the fountain is running again. For the first time since the earthquake began, you look down at your own blue shirt and notice that the buttons are done up wrong all the way to the collar."
       ],
       "general": [
@@ -2020,6 +2086,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Cracks left by an earthquake can make a separation visible. Follow the line through the dream to see what it joins, divides or unexpectedly reveals.",
     "sections": {
       "introduction": [
+        "Cracks appearing in the ground often signal a growing division or a rift forming within a close relationship. These fissures suggest that deep-seated instability is finally breaking through the surface, making hidden tensions visible to everyone around you. The ground itself represents the foundation of your shared reality or the bond you hold together.",
+        "This imagery usually reflects a fear that a foundation built on trust is now too weak to support the weight of daily life. You may feel a profound sense of isolation as the connection between you and the other person begins to fracture under pressure. This feeling of inevitable separation can make it difficult to find common ground or repair the damage.",
         "A thin line runs through the painted stripe down the middle of your street. You follow it past the bakery and around the corner, where it widens enough to swallow a bicycle wheel. By the time you reach your sister's house, she is standing on the other side of a gap as wide as a river. You can hear her perfectly well. She asks whether you still have the spare key and you both start laughing at how little use it will be."
       ],
       "general": [
@@ -2081,6 +2149,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An earthquake at home can make private arrangements suddenly visible, including who takes charge, what feels precious and where you usually go to rest.",
     "sections": {
       "introduction": [
+        "An earthquake at home can signal deep shaking beneath the surface of your family life, suggesting that trusted foundations feel unstable or threatened by sudden conflict. This dream often mirrors a fear that the core of your household might crumble under pressure or that hidden tensions will suddenly erupt.",
+        "The violent shaking reflects a profound anxiety about losing safety. However, if the quake causes only minor cracks instead of total collapse, it may suggest a period of necessary adjustment rather than permanent ruin. This distinction highlights whether the core remains intact despite the chaos.",
         "The cupboard doors open one after another as though somebody were looking for a particular plate. Then the refrigerator walks a few inches into the middle of the kitchen and your father announces that the house is shaking. You have lived in this apartment for six years and he has only visited twice. Yet here he is in his slippers, telling everybody where things belong while you try to remember whether the neighbors downstairs have a key to your front door."
       ],
       "general": [
@@ -2142,6 +2212,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreams of aftershocks can capture how hard it is to settle back into a routine when a recent disruption has made every quiet interval feel provisional.",
     "sections": {
       "introduction": [
+        "Aftershocks in a dream often represent the lingering anxiety that a major life change or crisis has not truly ended yet. They suggest a deep worry that despite the passage of time, the original disturbance is still shaking the foundation beneath you. This feeling creates a sense of instability where safety feels temporary and fragile.",
+        "The repetitive nature of these shocks highlights a fear that the ground may shift again unexpectedly. While the initial quake feels overwhelming, the aftershocks feel personal and immediate. This distinction shifts the meaning from a one-time event to a continuous drain on your emotional energy. It reflects a need for reassurance that the shaking will finally stop.",
         "You have just lined up the spice jars on the shelf for the third time. The cinnamon goes next to the cumin and the little bottle of vanilla belongs at the end. You step back to admire your work. A truck changes gear outside and for a second you think that explains the noise. Then the vanilla tips over again. The aftershock is so small that nobody else even comes into the room, yet you find yourself furious enough to cry."
       ],
       "general": [
@@ -2203,6 +2275,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A storm in a dream often changes what people are free to do together. Your reaction to that interruption can be as revealing as the weather.",
     "sections": {
       "introduction": [
+        "A storm in a dream often signals an emotional turbulence or a season where feelings are too heavy to manage alone. The chaotic winds and dark clouds represent internal conflict that has built up over time, pressing against your sense of control until you feel overwhelmed by the accumulated pressure. It is a time when things feel uncontrollable and unpredictable.",
+        "The shift from fear to relief marks the storm's eventual passing. While the turbulence feels dangerous, it also clears the air, suggesting that the conflict was necessary to release old tensions. This transition implies that the difficult season, though exhausting, will end, leaving behind a calmer state. The weather pattern itself is temporary, even when the sky feels endless.",
         "For weeks you have been looking forward to a picnic in the park. Now the paper plates are sailing across the grass and a curtain of rain is coming down over the bandstand. Your cousin grabs the cake and everybody runs. The strange part is how much happier you feel in the laughing crowd under the awning than you did ten minutes ago at the perfectly arranged table, trying to remember which relatives were still on speaking terms with each other."
       ],
       "general": [
@@ -2264,6 +2338,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Lightning gives you a moment of startling visibility. Thunder makes you feel the force of what just happened, sometimes several long seconds later.",
     "sections": {
       "introduction": [
+        "Thunder and lightning in a dream often signal a sudden, powerful shift in your emotional state. This imagery captures a moment when suppressed anger finally breaks free, or perhaps a surprising realization strikes you with overwhelming force. It represents the raw energy of a storm rolling over your inner world.",
+        "The brightness of the flash suggests hope or clarity emerging from chaos, while the booming sound indicates a need to be heard. These contrasting elements show that the event might bring relief even if it feels violent. The scene reflects an internal balance being restored after long pent-up tension.",
         "For one white second you can see the entire backyard as clearly as you could at noon. There is the tilted birdbath, the washing on the line and a man in a green coat standing beside the gate. Then everything goes black. You count to five the way your older sister taught you as a child. By the time the thunder rattles the glass you have recognized the coat and changed your mind twice about whether you wanted another flash."
       ],
       "general": [
@@ -2325,6 +2401,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Getting caught in a storm can express the experience of leaving well prepared for one set of circumstances and meeting a completely different set halfway there.",
     "sections": {
       "introduction": [
+        "Being caught in a storm often symbolizes feeling completely exposed and vulnerable during a period of intense conflict or life-changing turmoil. The sudden shift from safety to chaos reflects a moment when one lacks the resources or protection needed to weather the emotional weather. This image captures the sharp sting of realizing you are standing alone in a hurricane you did not invite.",
+        "The specific feeling of being caught in the middle highlights a deep sense of powerlessness. While the storm itself might feel terrifying, the act of being caught there suggests a failure to prepare or escape. This distinction shifts the focus from fear to helplessness. It points to a struggle with the inability to find shelter when the emotional pressure becomes overwhelming and unavoidable.",
         "You can feel the water running down the back of your collar. Ten minutes ago you left the house in sunshine with a folder of drawings under your arm, ready to show them to somebody who might actually buy one. Now the traffic lights swing wildly above the crossing and blue ink is beginning to seep through the cardboard. A woman beside you offers half of a tiny umbrella. You have to decide which shoulder you are willing to leave in the rain."
       ],
       "general": [
@@ -2386,6 +2464,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An approaching storm can turn an ordinary afternoon into a countdown. The plans you keep making under a darkening sky may reveal what you hope to preserve.",
     "sections": {
       "introduction": [
+        "A storm approaching in a dream often signals a growing sense of tension regarding an upcoming conflict or difficult conversation. The dark clouds gathering above suggest that a situation is becoming unstable and that you are on edge, feeling the pressure before the actual event happens. This feeling of impending doom can make everyday interactions feel heavy and suffocating.",
+        "The specific image of the storm moving closer rather than happening yet highlights a conflict between wanting to prepare and fearing the inevitable. Anxiety drives the feeling that you are powerless against the coming chaos, while relief might come if the dreamer feels ready to face the storm head-on. These shifting emotions reveal whether the dreamer is bracing for impact or actively seeking a way through the coming trouble.",
         "The bride is due in twenty minutes and the white ribbons tied to the chairs have all turned in the same direction. Across the vineyard the hills are disappearing one by one. You ask the pianist how quickly he can move indoors. He plays the opening bars of the wedding march and says he likes the light better this way. You look around at a hundred empty chairs and try to decide whether you are the only person worried about the sky."
       ],
       "general": [
@@ -2447,6 +2527,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Taking shelter from a storm may reveal what you need from company during a hard time, including the freedom to arrive wet and say very little.",
     "sections": {
       "introduction": [
+        "Sheltering from a storm in a dream suggests a moment of needed pause where you cannot fight the coming trouble head-on. You are choosing safety over confrontation, using patience to wait out a period that feels out of your control. This act signals a desire to protect yourself rather than confront the chaos directly.",
+        "The image of finding a safe place highlights your instinct to prioritize survival over immediate action. It reflects a conscious decision to rest before you are ready to face the storm. This feeling of waiting can be both a shield against harm and a source of anxiety about how long you will remain hidden.",
         "The bell above the bookshop entrance gives a tiny apologetic ring. Water is dripping from your sleeves onto a pile of secondhand maps and you begin to explain that you only need somewhere to wait for a few minutes. The owner brings a chair from behind the counter and goes back to pricing books. Half an hour later you are still sitting there, reading a travel guide to a country you have never visited while hail rattles against the windows."
       ],
       "general": [
@@ -2508,6 +2590,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "When a storm passes in a dream, the gradual return of ordinary life can show how ready you feel to trust a quieter stretch of time.",
     "sections": {
       "introduction": [
+        "A storm passing in a dream often signals a deep sense of relief, marking the moment when intense conflict finally breaks down. The sudden shift from chaos to clear air suggests that your internal turmoil is beginning to settle, allowing you to breathe again. This imagery captures the quiet confidence of knowing the worst is over.",
+        "This feeling of resolution contrasts sharply with the lingering anxiety of the storm itself. While the chaos feels overwhelming in the present, the passing wind offers a crucial perspective on the storm's temporary nature. Recognizing that the weather changes helps shift the focus from surviving the gale to appreciating the sunshine that follows.",
         "The first sound you notice is a basketball hitting pavement. There is a pause, then two quick bounces and the familiar metallic rattle of the hoop next door. All evening the wind has pressed rain against your windows so loudly that you had forgotten anybody else lived on the street. Now a strip of yellow sky has appeared behind the rooftops. You open the window a few inches and discover that the quiet feels much bigger than you expected it to."
       ],
       "general": [
@@ -2569,6 +2653,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A storm at sea can express how vulnerable a shared undertaking feels when familiar points of reference disappear and everyone depends on the same decisions.",
     "sections": {
       "introduction": [
+        "A storm at sea in a dream often symbolizes a deep emotional crisis where the most basic parts of life feel completely out of control. This powerful image captures the terrifying sense of being tossed by waves that no amount of rowing or steering can stop, leaving the dreamer helpless against the chaos. The sheer scale of the turbulence suggests that the situation has moved far beyond daily annoyances into something that threatens the foundation of one's stability.",
+        "The feeling of drowning versus the feeling of being soaked reveals different emotional angles. If the dreamer feels drowning, it might point to a fear of losing their identity or sanity under the pressure. Conversely, if they feel merely wet but afloat, it could indicate a struggle to stay functional while emotions are raging around them. Both sensations highlight the intense internal conflict of trying to maintain balance when the external world seems violently unstable.",
         "The horizon keeps vanishing behind a towering wall of green water. Each time the ferry rises you catch a fleeting glimpse of a white light somewhere ahead and try to decide whether it belongs to land or to another boat. Across the cabin a man in a neatly pressed suit is holding a birthday cake level on his knees. You become absurdly invested in the fate of the pink icing as the entire sea seems to climb past the windows."
       ],
       "general": [
@@ -2630,6 +2716,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Blood can make a dream feel intensely personal in an instant. Your first guess about its source often reveals the relationship or responsibility at stake.",
     "sections": {
       "introduction": [
+        "Blood in a dream often signals a deep connection to your vitality or a fear of losing your life force. Seeing it fresh can suggest you feel drained by demands that leave you with little energy left for your own needs. It might also reflect a moment where you had to give something precious to protect something else. This shared resource binds you tightly to those around you.",
+        "If the blood is bright and active, it could mean your strength is flowing freely toward a cause you care about deeply. However, if it looks dark or clotted, the feeling shifts toward exhaustion or a sense that you are bleeding out emotionally. You might be tired of giving so much and worry that others cannot see how much it costs you just to stay alive.",
         "Somebody has left a white handkerchief folded neatly on your desk. When you pick it up, there is a dark mark in the middle about the size of a coin. You know it is blood with the absolute certainty that belongs to dreams. A moment later you recognize the initials embroidered in one corner. Until then you were curious about the person who had been in your office. Now you can think of only one person and how long it has been since you called."
       ],
       "general": [
@@ -2691,6 +2779,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Bleeding in a dream can give a visible shape to a personal cost you have been carrying quietly, especially when you keep trying to finish a task.",
     "sections": {
       "introduction": [
+        "Bleeding in a dream often signals a deep sense of vulnerability where your inner strength feels constantly drained away by unseen pressures. It represents an emotional wound that remains open, suggesting you are still in pain from a past hurt that has not been fully healed or acknowledged. This imagery highlights a state where your vital reserves are slipping away without a clear path to recovery, leaving you feeling exposed and fragile.",
+        "A feeling of fear might indicate a need to finally confront the source of the pain to stop the flow. Conversely, a sense of calm acceptance could suggest the wound is simply a reminder of what you have survived. If the blood feels warm or fresh, it may point to a need to process the raw intensity of the event. However, if the bleeding stops in the dream, it often marks a shift toward internal healing and the beginning of true restorative peace.",
         "You are wrapping the last of a dozen presents when a little red crescent appears on the white paper. You look down at your finger. There is no pain at all, just a persistent bead of blood that marks every bow you tie. From the next room somebody calls out that the guests are arriving early. You turn the parcel over so the clean side faces up and start wondering how many of the other packages you will have to wrap again."
       ],
       "general": [
@@ -2752,6 +2842,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Blood on your hands can evoke responsibility, yet the same image might follow an effort to help. Remember what your hands were doing a moment earlier.",
     "sections": {
       "introduction": [
+        "Blood on your hands in a dream often signals a deep sense of guilt regarding harm caused or the responsibility felt for a difficult outcome. This vivid imagery usually represents a heavy burden where the dreamer feels they are the direct cause of pain or loss for someone else. The stark contrast between the act and the result creates a powerful emotional weight.",
+        "Conflicting feelings about whether the action was necessary change how this feeling is understood. If the bleeding feels uncontrollable, the focus shifts to anxiety over the consequences rather than personal fault. Conversely, if the blood seems intentional, the interpretation leans toward a difficult moral choice where the dreamer believes they must carry the blame for a necessary tragedy.",
         "At the sink you turn your palms up and down under the fluorescent light. There is blood in the creases of both thumbs. Behind you a stranger asks what happened, and for a terrible second you have no idea. Then you remember helping a cyclist sit up on the curb outside. You start explaining, but the stranger has already left. The feeling that you needed to give a complete account of yourself stays with you for hours after you wake."
       ],
       "general": [
@@ -2813,6 +2905,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Seeing someone else bleed in a dream can bring your concern for them close to the surface, especially when they seem determined to carry on alone.",
     "sections": {
       "introduction": [
+        "The image of someone else bleeding often signals a deep concern for another person's well-being, highlighting your empathy for their pain. You might feel overwhelmed by witnessing their struggle while knowing you cannot physically stop the bleeding or fix the situation. This emotional burden suggests you are carrying another person's burden on your own shoulders.",
+        "This feeling of powerlessness can shift the meaning depending on the specific emotion felt. If the focus is on self-blame, it may reflect guilt over failing to act when others were in need. Conversely, if the feeling is pure compassion, it indicates a desire to protect the vulnerable, even when you lack the ability to help directly. Both interpretations reveal a heart that cares deeply but feels limited in its capacity to intervene.",
         "Your friend has just told the funniest story of the evening. Everybody is still laughing when you notice a thin line of blood running down her wrist toward the bracelet you gave her last summer. You catch her eye across the table and she shakes her head almost imperceptibly. You spend the next few minutes trying to decide whether she means that everything is fine or that she would give anything for you to change the subject and follow her outside."
       ],
       "general": [
@@ -2874,6 +2968,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Blood on a floor can suggest the visible aftermath of something you missed, especially when everyone else in the room seems to know what happened.",
     "sections": {
       "introduction": [
+        "Blood on the floor often signals a situation where a conflict has already left visible evidence of deep damage or significant sacrifice. The spilled substance acts as a stark reminder that an event has moved past the moment of action into a phase of unavoidable consequence. This imagery suggests that the cost of the struggle is now physically present in the environment, leaving nothing to hide.",
+        "This specific detail highlights a tension between the need to move forward and the weight of that scarred reality. While the blood might represent a tragedy, the floor beneath it can also symbolize a foundation that has been compromised. Whether the feeling is one of shock or a cold, hard realization changes how the scene is understood, shifting the focus from the act of violence to the lingering burden of its aftermath.",
         "The apartment is empty except for a roll of tape and the outline of a sofa on the dusty floorboards. You are here to collect the last box before handing over the keys. Where the rug used to be there is a dark patch of dried blood. You have walked over that spot every day for years. In the dream you start counting backward through all the people who have lived here, trying to remember who bought the rug in the first place."
       ],
       "general": [
@@ -2935,6 +3031,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of coughing up blood can turn the effort of speaking into a vivid physical scene, particularly when an important sentence remains unfinished.",
     "sections": {
       "introduction": [
+        "Coughing up blood in a dream often signals a deep worry about your health or a fear that something vital inside you is running out. This image acts as a stark warning, suggesting that holding onto words or secrets for too long has taken a heavy toll on your inner energy. It feels as though the body is forced to expel the pressure that has built up within, turning silent suffering into a visible and frightening release.",
+        "One interpretation frames this as a warning about health anxiety, where the dreamer fears an unseen illness taking its toll. Another possibility views it as a sacrifice of life force, where the act of speaking or staying silent has drained vitality. The emotion shifts depending on whether the dream feels like a sudden shock or a slow realization. If the fear is overwhelming, it highlights a need for rest. If the feeling is more detached, it suggests a need to let go of burdened thoughts.",
         "The microphone is set a little too low. You bend toward it and begin the short, carefully rehearsed thank-you speech you wrote on the train, but a cough interrupts the first name on your list. When you take the handkerchief away from your mouth there is blood on it. Somewhere near the back of the hall your sister stands up. You remember thinking that she is the only person in the room who knows how the speech was supposed to end."
       ],
       "general": [
@@ -2996,6 +3094,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Hair in a dream can tell a story about how you recognize yourself, which family resemblances you treasure and who gets a say in your appearance.",
     "sections": {
       "introduction": [
+        "Hair in a dream often reflects your relationship with how you present yourself to the world. It connects deeply to feelings of identity and the strength needed to maintain a specific self-image. Often, the texture and look of hair symbolize the power you feel when deciding how to control your personal presentation.",
+        "If the hair feels wild or untamed, it might show a struggle between wanting freedom and needing to appear put-together. Conversely, if the hair looks clean or perfectly styled, it could suggest a desire for total control over one's public persona. These contrasting sensations highlight the tension between being authentic and managing how others perceive you.",
         "You wake up in the dream with the curls you had at nine years old. A thick one falls over your left eyebrow and springs back every time you try to smooth it down. On the way to the station you catch your reflection in shop windows just for the pleasure of seeing it again. Then a stranger calls you by your mother's name and you realize exactly whose photograph you have been carrying around on your own head all morning."
       ],
       "general": [
@@ -3057,6 +3157,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Cutting your own hair in a dream can turn a private decision into a visible change, with very little time between the impulse and the result.",
     "sections": {
       "introduction": [
+        "Cutting hair often signals a conscious decision to shift your identity or release old habits that no longer fit. It represents taking agency over how you present yourself to the world, perhaps after a period of significant life change. The act of using scissors suggests a need to trim away parts of the past to make room for a new version of yourself.",
+        "The sharpness of the blades can mirror a desire for precision and boundaries. Some may feel relief at finally ending a cycle that felt stuck, while others might feel anxiety about losing the protection of their previous appearance. This contrast highlights whether the change feels like liberation or like an unnecessary risk. The outcome depends on whether the cut feels empowering or like an act of self-punishment.",
         "You lay a sheet of newspaper across the bathroom sink the way your father used to do. All you intend to take off is the little bit that catches in your coat zipper. A few minutes later there is a whole braid on the sports page and you are looking at the back of your neck in a hand mirror. The new cut is uneven. You have never liked your ears so much in your life, and you are late for dinner."
       ],
       "general": [
@@ -3118,6 +3220,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Long hair can give years of growth a shape you can touch. Its weight and movement may reveal how you feel about the effort behind something beautiful.",
     "sections": {
       "introduction": [
+        "Long hair in a dream often signals a sense of freedom or a deep, personal identity that has taken time to develop. It can represent patience, showing that you are willing to let things unfold naturally without rushing the process. This growth suggests a strength that comes from enduring and nurturing something important over the years.",
+        "Sometimes, the length points to sensuality, highlighting a connection to your body or a need for more self-assurance. In other cases, it might reflect a struggle with letting go of a protective shell. The image invites you to consider whether this growth is a source of power or a burden you are carrying. It asks if you feel ready to share your story with the world.",
         "Halfway down the stairs you feel a gentle tug at the back of your head. Your hair has caught on the banister two floors up. Looking over the rail you can see it spilling through the stairwell like a length of dark silk, and for a minute you simply admire the way it catches the light. Then somebody opens the front door to ask if you are coming. Getting out of the building is going to take a little planning."
       ],
       "general": [
@@ -3179,6 +3283,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "White or gray hair in a dream can bring the passage of time into focus, sometimes with tenderness, sometimes with an unexpected sense of authority.",
     "sections": {
       "introduction": [
+        "White or gray hair in a dream often signals a shift toward deeper understanding after years of navigating life's complex challenges. Seeing these strands can suggest you are finally viewing your journey with a clearer, more balanced perspective that younger experiences lack.",
+        "However, if the hair looks strikingly prominent, it might reveal a specific fear that time is running out before you feel truly ready. This contrast between the wisdom you hold and the anxiety about losing that time creates a tension. The feeling of being respected versus the fear of being seen as old changes whether the image feels like a blessing or a warning.",
         "The hairdresser turns the chair around and lifts a section of hair behind your ear. Underneath the familiar brown there is a streak of brilliant white as wide as a ribbon. You have no idea how long it has been there. In the mirror you see your aunt at the age she was when you first considered her a very old woman. Doing the arithmetic on the walk home, you realize she was three years younger then than you are today."
       ],
       "general": [
@@ -3240,6 +3346,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Letting someone cut your hair places a visible part of your identity in their hands. The most telling moment may be how they respond to your wishes.",
     "sections": {
       "introduction": [
+        "Someone cutting your hair can signal a fear that another person is making decisions about who you are without your full consent. This image often represents a loss of personal agency, where an external force shapes your appearance or behavior in ways you did not choose. It highlights a conflict between wanting to define yourself and feeling powerless to stop others from doing so.",
+        "This dynamic might also reflect anxiety about changing roles in a relationship or new environment. The sharp blade symbolizes a sudden, perhaps painful, shift in how you present yourself to the world. While some might see this as an unwanted loss of control, others might interpret it as a necessary, even if difficult, transformation imposed by circumstance or social pressure.",
         "You hold two fingers an inch apart so there can be no misunderstanding. The hairdresser nods, turns your chair away from the mirror and begins talking about a wonderful holiday in Lisbon. The first lock lands in your lap. It is long enough to tie in a bow. You find yourself politely asking about the hotel while you try to decide whether there is any point in saying something about the length now that one side is already so short."
       ],
       "general": [
@@ -3301,6 +3409,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Washing your hair in a dream can mark the transition between one part of life and another, especially when a particular scent brings a memory back.",
     "sections": {
       "introduction": [
+        "Washing hair often symbolizes a deep desire to clear your mind and start fresh. It represents an active effort to wash away old worries and let go of thoughts that feel heavy or outdated. This act suggests you are ready for renewal, hoping to feel lighter and more focused in your daily life.",
+        "The specific act of using water here connects to the need for emotional purification. You might feel overwhelmed by a clutter of memories or anxieties that no longer serve you. While some find this process calming, others may feel a loss of identity when shedding these layers, highlighting the tension between letting go and holding onto the past.",
         "The first handful of shampoo smells exactly like the little hotel where you spent a week by the sea with your closest friends at seventeen. You close your eyes and for a moment you can hear your friends arguing over whose turn it is to buy bread. When you open them again, you are standing in your own shower with a Monday morning meeting in forty minutes. Sand keeps appearing in the foam no matter how many times you rinse your hair."
       ],
       "general": [
@@ -3362,6 +3472,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An ex-boyfriend in a dream can bring back a whole period of your life, including familiar habits and ambitions that had little to do with him.",
     "sections": {
       "introduction": [
+        "An ex-boyfriend appearing in a dream often signals that unresolved feelings or habits from that past relationship are still influencing your present life. This figure might represent a specific pattern where you unconsciously repeat old dynamics instead of moving forward with clarity. The dream suggests that some emotional residue from that connection has not yet fully settled.",
+        "The specific image of an unfinished emotion highlights how the past continues to shape current choices without your conscious awareness. This lingering feeling can create confusion, making it hard to see new opportunities clearly. Recognizing this echo allows you to distinguish between old ghosts and present realities, offering a path toward healing.",
         "You are standing in line for concert tickets when a voice behind you asks if you still insist on sitting where you can see the drummer. It has been eight years since you heard that voice. Your ex-boyfriend looks exactly as he did the summer you spent every spare evening at live shows. You talk easily until he asks whether you ever finished recording your own songs. On waking, that question bothers you considerably more than seeing his face again."
       ],
       "general": [
@@ -3423,6 +3535,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An ex-girlfriend may return to a dream through the smallest shared habit, especially when you have news that an earlier version of you would have told her first.",
     "sections": {
       "introduction": [
+        "An ex-girlfriend appearing in a dream often signals that you are struggling with a lingering attachment or an unresolved question from a past relationship. This figure usually represents a version of yourself that is still connected to that person, rather than the person themselves. The dreamer might be trying to reconcile the gap between who they were then and who they are now.",
+        "Nostalgia for happier times can mask a deeper need to process what went wrong. Comparing the current situation to the past highlights how much the landscape has changed. If the dream feels warm, it suggests you are missing the connection more than the specific events. If it feels tense, the focus is likely on how the past still shapes your decisions today.",
         "The waiter sets down a little dish of olives. Without looking up from the menu you slide it across the table and she pushes the bread toward you. It takes a moment to realize that you are having lunch with your ex-girlfriend in a restaurant that opened three years after you broke up. You start telling her about your promotion. Halfway through the story you stop because you have forgotten how much you would need to explain about the years in between."
       ],
       "general": [
@@ -3484,6 +3598,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An ex coming back can offer a chance to hear words you once waited for and discover how differently you might answer them today.",
     "sections": {
       "introduction": [
+        "An ex returning often signals a deep desire for a specific kind of closure or a chance to reunite with someone important. This feeling might stem from unresolved emotions that feel heavier than they should be. Alternatively, the reappearance could represent an old, familiar pattern trying to slip back into your current life, perhaps without you even realizing it.",
+        "The tension lies in whether you truly want this reunion or if it just feels inevitable. On one hand, the hope suggests you still crave the connection or the certainty it might bring. On the other hand, recognizing the pattern means you might fear repeating past mistakes. These conflicting desires create a complex mix of longing and caution, making the return of the ex feel like a gamble.",
         "The suitcase is the first thing you see through the peephole. It still has the orange tag from your last trip together. Your ex is standing in the hall with a speech prepared about starting over, and you find yourself listening very carefully for one particular sentence. When it finally comes, you feel an enormous rush of relief. You also realize there is absolutely nowhere in your apartment you would like to put that suitcase again. Both feelings are equally clear."
       ],
       "general": [
@@ -3545,6 +3661,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An argument with an ex can revive a familiar way of fighting even when the subject is new. Listen for the point where the conversation goes wrong.",
     "sections": {
       "introduction": [
+        "Arguing with an ex often signals that some deep anger or unresolved issues from the past are still active inside you. This internal debate suggests the relationship left a heavy mark that hasn't quite faded away. The conflict isn't always about the other person anymore, but about a part of yourself that refuses to let go.",
+        "This recurring argument can also show you are holding onto a feeling of unfairness or regret. You might be waiting for a final answer that never came, keeping the door slightly open while you try to move on. The conversation often highlights how much energy you still spend mentally rehearsing what could have been.",
         "Somehow the two of you are back in the hardware store arguing over a very particular shade of paint. You have never shared a home with this person and the apartment you are painting belongs to a stranger. Still, you recognize the exact moment the conversation turns. You say you prefer the green. Your ex asks why everything always has to be so difficult. Five minutes later you are defending your entire character beside a display of tiny sample pots."
       ],
       "general": [
@@ -3606,6 +3724,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream apology can give a name to an injury that went unacknowledged. The sentence that brings relief may reveal exactly what you needed someone to understand.",
     "sections": {
       "introduction": [
+        "An ex apologizing in a dream often signals a deep, lingering need for validation that you have long sought. The act of them reaching out suggests you still crave a moment where someone finally admits they were wrong or acknowledges the pain they caused. This feeling of being understood by someone who mattered is what you are likely chasing right now.",
+        "The specific image of an apology highlights a tension between hope and disappointment. On one hand, it offers the comfort of closure, allowing you to heal by letting go of resentment. On the other, it can feel hollow because the words come too late. This mix of relief and emptiness shows you are trying to fix your own sense of worth rather than waiting for their true feelings.",
         "The letter arrives on a Tuesday with no return address and a stamp from a city you have never visited. Three paragraphs in, your ex describes the evening you spent waiting outside a theater in the rain. For years you heard that there had been a misunderstanding about the time. Now the letter says they knew perfectly well when the show started. You read that sentence so many times that the rest of the page begins to look like a collection of meaningless shapes."
       ],
       "general": [
@@ -3667,6 +3787,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An ex with someone else can make a private ritual look suddenly transferable. The ache may concern your place in a shared history as much as romance.",
     "sections": {
       "introduction": [
+        "An ex-partner dating someone else often signals deep-seated jealousy or a painful comparison of your worth against a new couple. You might feel a sharp sting of insecurity when imagining how they could be happier without you. This image frequently surfaces when you are still holding onto the door of a past relationship that is officially closed.",
+        "Alternatively, this scenario can reveal a complex need to accept that the connection has truly ended. Instead of clinging to the past, you may be struggling to let go of the hope of a rebound. The anxiety of being replaced suggests you are testing the waters of moving on while still watching from the sidelines.",
         "Across the platform you see your ex peeling an orange. They make a little boat out of the rind and pass it to the person beside them, who laughs and tucks it into a coat pocket. You had forgotten all about the boats. For a few seconds you are back on a long train ride with sticky fingers and a row of orange peels along the windowsill. Then the new couple board together and you are left holding a ticket for the opposite direction."
       ],
       "general": [
@@ -3728,6 +3850,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A partner cheating in a dream can make the fear of being left out feel painfully real. The dream gives you no evidence of an affair.",
     "sections": {
       "introduction": [
+        "Your partner cheating in a dream often signals deep insecurity and a fear of being abandoned, rather than reflecting actual betrayal. This feeling can surface when trust feels fragile or when you worry your needs in the relationship are not fully met. The dream acts as a warning light, highlighting how vulnerable you feel about the future of the bond.",
+        "The specific emotion of fear drives this meaning forward. When the dream feels cold or distant, it suggests you are struggling with the possibility of losing the connection. However, if the dream feels angry or frantic, it shows you are actively fighting to hold on because of unresolved needs. Both feelings point to internal doubts, not external facts.",
         "At a crowded birthday party on Saturday you see your partner lean toward someone on the sofa and whisper a few words. They both laugh. You know instantly, in the peculiar way you know things in dreams, that they have been seeing each other for months. The part that hurts most comes a minute later when you ask a mutual friend about it and she looks down at her drink. Apparently you were the last person in the room to know."
       ],
       "general": [
@@ -3789,6 +3913,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about cheating on your partner can bring a desire for attention or freedom into conflict with a commitment you value deeply.",
     "sections": {
       "introduction": [
+        "A dream about cheating on your partner often signals a tension between your need for personal freedom and your deep commitment to the relationship. It might not predict an actual affair, but rather reveal a feeling that your current bond is too restrictive. This could mean you feel trapped or unheard, craving a bit of space or excitement that feels impossible within the daily routine.",
+        "This inner conflict usually highlights a desire for validation or a fresh perspective that feels missing. The dream might suggest you are longing for a new connection or simply need more individuality within the marriage. It points to a struggle where the pull of independence clashes with the safety of your vows.",
         "The elevator doors close and you kiss the person who has been making you laugh all evening. In the dream you are away at a conference, wearing a name badge with the wrong job title. It feels wonderful to be taken for somebody else until you reach your floor and see a photograph your partner has sent of the dog asleep across your pillow. By morning the entire conference has faded except for that little warm patch of light on the bed."
       ],
       "general": [
@@ -3850,6 +3976,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Getting caught cheating in a dream can put the spotlight on exposure, especially when you remember more about the audience than the supposed affair.",
     "sections": {
       "introduction": [
+        "Being caught cheating in a dream often signals a deep fear of exposure and the intense shame that comes from hiding a hidden choice. It can also represent a profound anxiety about disappointing someone you love by breaking their trust. This scenario highlights a person grappling with the secret weight of their own actions.",
+        "The feeling of being trapped under someone's gaze changes the meaning significantly. If the focus is on the secret itself, it might mean you are struggling with guilt over a decision you did not fully understand at the time. However, if the dream centers on the judgment of another person, it often reveals a fear that your actions will ruin a relationship. The dreamer may feel they have no choice but to confess.",
         "The restaurant is halfway through singing happy birthday when your phone lights up beside the cake. A message fills the screen and the person sitting next to you reads it aloud. In the dream you know immediately that your partner has just discovered an affair. You cannot remember a single detail about the person who sent the message. You can describe every face around that table, right down to the way your uncle kept smiling for a photograph nobody took."
       ],
       "general": [
@@ -3911,6 +4039,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Confronting a cheater in a dream can give you a chance to ask a direct question and discover which part of an uncertain story matters most.",
     "sections": {
       "introduction": [
+        "Confronting a cheater often means you are stepping out of fear to demand honesty in a relationship or friendship. This act of facing the person who broke trust is a powerful assertion of your own worth. You are refusing to let your dignity be eroded by their dishonesty.",
+        "The decision to speak up signals a shift from passive suffering to active self-respect. It suggests you are tired of pretending everything is fine when nothing is. This struggle highlights the tension between wanting to hold onto hope for the relationship and needing to protect your integrity.",
         "You have written five questions on the back of a crumpled grocery receipt. At the kitchen table your partner answers the first four with extraordinary precision, including the number of a hotel room and the date of a Tuesday in March. When you get to the last question they begin folding the receipt into smaller and smaller squares. You wake up with the question still in your mouth. Why did you let me keep making plans for both of us?"
       ],
       "general": [
@@ -3972,6 +4102,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Forgiving cheating in a dream can offer a moment of release while leaving the practical questions of closeness, trust and a future together wide open.",
     "sections": {
       "introduction": [
+        "Dreams about forgiving cheating often signal a deep internal struggle between letting go of pain and the fear that trust is truly gone. You might be trying to decide if holding onto the memory of the betrayal is healthier than risking the relationship again. This heavy mental weighing act shows how much you still care despite the hurt.",
+        "The specific feeling of relief suggests you are ready to move forward, even if the wound hasn't fully healed. Conversely, lingering anger indicates you still feel unsafe without the partner's full honesty. Both emotions shape the reality of whether you can truly forgive or if the betrayal will always come back to haunt you.",
         "You are walking around a small lake with your partner, taking the same path you have taken a hundred times before. At the wooden bench you stop and say you forgive them for the affair. They reach for your hand. You keep both hands in your pockets, and the two of you finish the walk in a silence that feels surprisingly comfortable. At the gate they turn left and you turn right, each carrying a paper cup of cold coffee."
       ],
       "general": [
@@ -4033,6 +4165,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Recurring cheating dreams may change the cast and setting each night while returning you to the same emotional moment, such as being the last to know.",
     "sections": {
       "introduction": [
+        "Recurring dreams about cheating often mirror a deep, persistent insecurity that keeps questioning whether you truly deserve trust or if you are unlovable. This cycle suggests a specific fear that every connection you build is built on a fragile foundation, leading you to constantly scan for hidden signs of betrayal.",
+        "This pattern usually stems from a past wound that refuses to fully heal. When you feel safe, the dream might shift to show you are capable of loving securely. However, if the feeling of being betrayed remains, it signals an internal conflict where you cannot fully commit without first demanding absolute proof of loyalty from others.",
         "On Monday the affair comes to light at a little beach hotel in Spain. On Thursday it happens in a supermarket where your partner seems to know the cashier remarkably well. By Sunday you are sitting through an entire dinner with someone who introduces themselves as your partner's other great love. The places and faces have almost nothing in common. What you remember each morning is that nobody would move over to make a space for you at the table."
       ],
       "general": [
@@ -4094,6 +4228,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Your own wedding in a dream can make a commitment feel public and concrete. The moment you felt most present may reveal what you are ready to promise.",
     "sections": {
       "introduction": [
+        "Your own wedding in a dream often signals a major life commitment that is moving closer or a feeling of readiness to fully unite with another person. It can also represent the sharp, sometimes frightening, anxiety of making a binding choice that will define your future path. This imagery captures the intense mix of excitement and fear that often accompanies such a significant step toward partnership.",
+        "The specific feeling of the ceremony itself changes how this meaning is understood. If the wedding feels joyful and smooth, it suggests you are ready to embrace your new role without hesitation. However, if the scene feels chaotic or overwhelming, it highlights a deep internal conflict where the weight of responsibility feels too heavy to carry alone. The dream simply mirrors your current state regarding this pivotal transition.",
         "The officiant hands you a card with your vows printed in a typeface so small you can barely read them. Beyond the flowers you can see three generations of your family leaning forward. You put the card down and tell the person opposite you that you will keep buying the coffee they like even though it means crossing town every other Saturday. Everybody laughs. You find yourself crying because it is the first promise of the afternoon that sounds entirely like you."
       ],
       "general": [
@@ -4155,6 +4291,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Someone else's wedding can show you your own place in a changing relationship, from a front-row seat beside the family to a distant table near the door.",
     "sections": {
       "introduction": [
+        "Watching another person get married often signals that you are feeling left behind or questioned about your own future. Seeing the happiness of others can make you wonder if your own path is equally valid, even if you are not the one exchanging vows. It highlights the sharp contrast between the public joy surrounding others and your personal uncertainty.",
+        "This feeling of comparison drives the deeper meaning. If the wedding feels distant, it may suggest you are holding onto the hope that you will eventually be the one to celebrate in that same way. Conversely, if the ceremony feels intrusive or forced, it might mean you are struggling with the pressure to commit before you are truly ready, fearing that waiting means missing out on a shared moment.",
         "Your best friend has asked you to keep the wedding rings safe, so you have checked your pocket about thirty times since breakfast. At the reception you finally relax and look for your name on the seating plan. It is at a table with people from a hiking club you left years ago. For the rest of the dream you can see your friend laughing at the head table and keep wondering which version of you she thought she invited."
       ],
       "general": [
@@ -4216,6 +4354,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wedding going wrong can reveal which expectations feel negotiable and which part of an important occasion you desperately want somebody to get right.",
     "sections": {
       "introduction": [
+        "A wedding going wrong in a dream often signals deep doubts about a major commitment or a fear of public failure. You might feel overwhelmed by the pressure to make the perfect decision even though you are unsure. The scene suggests that your internal uncertainty is clashing with the expectation that everything should go smoothly.",
+        "This image reflects a conflict between wanting to move forward and fearing the consequences of public judgment. If the wedding is ruined, it highlights a worry that saying \"yes\" to a life change could lead to humiliation. Conversely, if the wedding is disrupted before the ceremony, it may show anxiety about the future stability of the partnership itself. These feelings reveal how much you care about the outcome rather than just the process.",
         "The florist has delivered six enormous wreaths meant for a retirement party. Nobody can find the rings and the string quartet seems to know only one song. You are taking all of this remarkably well until the photographer asks the family to gather on the steps and you notice an empty space beside your father. You had imagined your grandmother standing there. Suddenly the wrong flowers feel unbearable and you are crying into a napkin embroidered with somebody else's initials."
       ],
       "general": [
@@ -4277,6 +4417,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wedding dress can hold several people's ideas of a beautiful future. The way it fits and moves may tell you how comfortably those hopes sit with you.",
     "sections": {
       "introduction": [
+        "A wedding dress in a dream often speaks to how you feel about stepping into a new role or formalizing a deep personal commitment. It represents the careful preparation you make to present your best self to the world when facing a significant life change.",
+        "The white fabric can symbolize a desire to remain pure in your intentions, hoping your actions will be seen as honest and unblemished. However, if the dress feels too stiff or new, it might reveal a fear that this major choice will feel unnatural or restrictive to your true identity. This tension between appearing perfect and feeling trapped highlights the inner struggle of balancing public image with private truth.",
         "There is a little pocket sewn into the skirt that nobody mentioned at the fitting. You slip your hand inside and find a folded bus ticket from the year your parents married. Until then you have been trying hard to look dignified in your mother's wedding dress. Now you picture her running for a bus with the skirt gathered over one arm and begin to laugh. The sleeves are still too long, but you suddenly want to wear the dress all day."
       ],
       "general": [
@@ -4338,6 +4480,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Marrying a stranger can put a familiar promise beside a completely unfamiliar future. Notice whether you wanted time, an introduction or the chance to say no.",
     "sections": {
       "introduction": [
+        "Marrying a stranger often signals a commitment to something entirely unknown, like a new role or path you have not yet understood. This act suggests you are willingly stepping into a life where the rules and expectations are still vague. You are choosing to build a future without a clear map, trusting that the journey will reveal the details over time.",
+        "This choice might reflect a deep desire for growth, even if it feels risky. You could be trying to merge with a part of yourself that feels unfamiliar or hidden. Alternatively, it might show anxiety about losing your identity in a new partnership. The dream highlights the tension between needing change and fearing the unknown aspects of that change.",
         "Your cousins greet the person at the altar with the enthusiasm usually reserved for a favorite uncle. The wedding photographer knows which side they prefer and the caterer has remembered their allergy to walnuts. You are apparently the only person at your own wedding who has never met them. As the music stops, the stranger leans toward you and asks very quietly whether you have any idea how the two of you got here. You like them immediately for asking."
       ],
       "general": [
@@ -4399,6 +4543,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bride or groom running away can turn a public promise into a private question about choice, timing and who feels responsible for everyone else's disappointment.",
     "sections": {
       "introduction": [
+        "A runaway bride or groom often signals deep-seated fear of making a permanent commitment, even when the relationship feels right on the surface. This dream highlights a moment where the heart wants to move forward, but the mind instinctively pulls back to avoid potential pain or loss of freedom. The sudden departure suggests that the mind is protecting the emotional self from an outcome that feels too risky or uncertain.",
+        "These feelings reveal a conflict between the desire for connection and the need for control. One part of the mind craves the stability a partner provides, while another part worries that losing oneself is the price of entry. The act of running away is not always about hatred; it can be a silent plea for space before things truly begin. This internal tug-of-war explains why the choice is made without a clear plan.",
         "The wedding car is still waiting outside with the ribbons on its hood. Through the open doors of the church you can see a figure in formal clothes sprinting across the square toward a city bus. The driver kindly waits. Inside, the organist begins the same piece for the fourth time and a small child in the front row asks whether anybody is going to tell the guests. In the dream you suddenly realize that you are the person sitting on the bus."
       ],
       "general": [
@@ -4460,6 +4606,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Kissing a stranger can let you experience a kind of attention without the history of a familiar relationship. Remember what felt easy between you.",
     "sections": {
       "introduction": [
+        "Kissing a stranger in a dream often signals a sudden pull toward something completely new or unknown in your life. This act suggests you are being drawn to a fresh possibility or a part of yourself you have never noticed before. It usually marks a moment where old habits feel too limiting, inviting a small step into the uncertain.",
+        "This feeling can shift the meaning depending on whether the sensation feels exciting or scary. If the connection sparks joy, it may mean you are ready to embrace a bold change in your path. However, if it feels cold or uneasy, it could suggest you are testing waters without knowing the full consequences. The core message remains a gentle invitation to explore the unknown with an open heart.",
         "The last train is delayed and the two of you have spent forty minutes guessing the destinations of passengers on the opposite platform. Somewhere between a ridiculous story about a double bass and the announcement that the café is closing, you kiss. In the dream it seems natural to let the stranger board without asking their name. The next morning you can still hear the particular way they laughed before they leaned closer, and you feel oddly homesick for a railway station."
       ],
       "general": [
@@ -4521,6 +4669,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Kissing an ex can revive the physical familiarity of a past relationship in seconds. How you felt when you pulled away may tell a different story.",
     "sections": {
       "introduction": [
+        "Kissing an ex can revive the physical familiarity of a past relationship in seconds. This action often signals a lingering attachment or a desire to reconnect with someone who already holds a significant place in your heart. It might suggest that you are still looking for validation or closure from this person.",
+        "The specific feeling you experience during the kiss reveals the true intent behind the gesture. If you feel a sudden rush of warmth, it may indicate a genuine hope for reconciliation. However, if the moment brings up sharp regret or fear, it suggests you are revisiting a closed chapter rather than moving toward a new one. The outcome depends on whether this contact heals old wounds or just stirs up unnecessary confusion.",
         "You meet outside a neighborhood cinema that closed years ago. Your ex has the same tiny scar beside one eyebrow and the same habit of taking off their glasses a second before a kiss. For a moment you know exactly how close to stand. Then the lights above the entrance go out and you begin walking toward different cars without saying a word. The kiss felt so familiar that the ease of saying goodbye comes as a much bigger surprise."
       ],
       "general": [
@@ -4582,6 +4732,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Kissing a friend in a dream can put a question mark over a familiar closeness. The answer may involve attraction, gratitude or delight in being understood.",
     "sections": {
       "introduction": [
+        "Kissing a friend in a dream often signals a shift where emotional closeness grows while the clear lines between platonic and romantic connections begin to blur. This specific act suggests a moment of curiosity where feelings are deepening beyond a simple friendship, perhaps hinting at a new potential for a deeper bond. The gesture itself represents a crossing of boundaries that was previously unexamined.",
+        "This confusion can stem from a mix of excitement and fear. The thrill of exploring new territory contrasts with the anxiety of losing the safety of a safe, non-romantic connection. These competing emotions show whether the dreamer is ready to redefine their role or is holding back from a change that feels too unpredictable. The dream captures that delicate tension of wanting more while fearing the loss of what is known.",
         "It happens while you are carrying a bookcase up three flights of stairs. Your friend is at the top end making terrible jokes, you are trying to get around a corner and at the landing you both dissolve into helpless laughter. Then you kiss. The next morning a message arrives asking whether you still want help with the move on Saturday. You stare at the little thumbs-up icon for a surprisingly long time before you can bring yourself to press it."
       ],
       "general": [
@@ -4643,6 +4795,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being kissed unexpectedly can put you in the brief interval between surprise and choice. Your own comfort deserves more attention than the identity of the other person.",
     "sections": {
       "introduction": [
+        "Being kissed unexpectedly in a dream often signals a sudden shift in how you perceive a relationship or a surprise feeling of affection you did not foresee. This image usually points to a moment where emotional boundaries are crossed or where someone's attention reaches you without your full consent or expectation. It captures the delicate balance between feeling honored and feeling vulnerable.",
+        "This specific feeling of surprise highlights the tension between desire for connection and fear of losing control. On one hand, it might reflect a joyful awakening to a new dynamic. On the other, it can reveal a worry that you are reacting to emotions you cannot yet understand or regulate. The interpretation changes depending on whether you feel empowered or threatened by the gesture.",
         "You are saying goodbye outside the elevator, balancing a paper bag of pastries on one arm and searching for your keys with the other hand. In the middle of a sentence the person beside you leans in and kisses you. The elevator arrives with a bright little bell. For several seconds all you can think about is the bag slowly tipping sideways. By the time you know how you feel about the kiss, the doors have opened and closed again."
       ],
       "general": [
@@ -4704,6 +4858,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Refusing a kiss in a dream can bring a personal preference into clear focus. The response you receive may be the part you remember longest.",
     "sections": {
       "introduction": [
+        "Refusing a kiss often signals a strong need to protect your own boundaries and self-respect. It shows that something about the situation simply does not feel right, even if others might see it differently. You are prioritizing your comfort over the pressure to connect.",
+        "This refusal might also stem from a fear of getting too close to someone who isn't fully on the same page. It is a way of saying no without guilt, protecting your heart from potential pain. Ultimately, it reflects a clear sense of self-worth that refuses to be crossed.",
         "The taxi is already waiting when the person who walked you home asks for a kiss. You have enjoyed the evening enormously, right down to the argument over which street has the best bakery. You hear yourself say that you would rather shake hands. There is a brief pause, then a solemn handshake so exaggerated that you both start laughing. In the taxi you realize how completely you expected the last five seconds to spoil the rest of the night."
       ],
       "general": [
@@ -4765,6 +4921,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of sex with an ex can bring an old form of intimacy startlingly close, even when your reasons for ending the relationship remain clear.",
     "sections": {
       "introduction": [
+        "Having sex with an ex in a dream often points to an unfinished attachment or lingering nostalgia for who you were when you were together. It suggests the current relationship hasn't fully filled the emotional space once occupied by that past connection. The act itself usually signals a yearning for the comfort or understanding you received from them.",
+        "This feeling can shift if the dreamer feels guilt, indicating a fear of reopening old wounds or a desire to stay in that comfortable but stagnant place. Alternatively, if the dreamer feels relief, it might mean they finally feel ready to move on and stop carrying the weight of the past. These contrasting emotions reveal whether the subconscious is inviting you back or pushing you forward.",
         "It is Sunday morning in the little apartment you shared as adults above a bakery. You and your ex have just had sex and now you are lying together listening to the metal shutters go up downstairs. You know from the order of the sounds exactly how long it will be before the smell of bread reaches the room. When you wake in your present home the silence feels strange. You had forgotten how much you loved that half hour before the neighborhood got busy."
       ],
       "general": [
@@ -4826,6 +4984,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Sex with a stranger in a dream can let you experience closeness outside your usual roles, where no one has a settled idea of who you are.",
     "sections": {
       "introduction": [
+        "Sex with a stranger often signals a deep, unspoken curiosity about parts of yourself that feel new or unfamiliar. This act of meeting someone completely unknown can mirror a yearning for a specific kind of novelty that your current life does not yet offer. It suggests you are actively seeking to explore a side of your personality that remains unnamed and untouched by your daily routine.",
+        "This feeling might also point to a desire for a fresh perspective on intimacy that isn't bound by old habits or past relationships. The stranger represents a blank canvas, allowing the dreamer to test the waters of a connection without the weight of history. It is less about the physical act and more about the internal excitement of discovering what lies just beyond the familiar edges of your own experience.",
         "By morning you have forgotten the name and face of the adult stranger you spent the night with in your dream. You remember the blue tiles in the hotel bathroom, a pair of novels on the bedside table and an astonishing feeling of being able to say exactly what you wanted. After sex you sat by an open window together and talked about moving to the coast. You are fairly sure you have never admitted that wish to anyone who knows you."
       ],
       "general": [
@@ -4887,6 +5047,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of sex with a friend can bring affection, curiosity and attraction into the same scene. You have time to decide which feelings still fit when awake.",
     "sections": {
       "introduction": [
+        "Sex with a friend often signals a desire to deepen intimacy by removing the usual walls between self and other. The dreamer might crave a connection that feels more genuine and less guarded than typical relationships. This scenario highlights a wish to share parts of oneself openly without the usual defenses.",
+        "Blurred boundaries suggest an urge to merge identities or let go of the need for control. The quality sought in the friend represents something specific about the self that feels hidden or untouched. The dream invites a look at what exactly is missing in the current emotional landscape.",
         "Every Friday afternoon you and a friend meet at a tiny place near the office to split a bowl of noodles and complain about your respective weeks. In the dream you arrive together after spending the night as lovers. The owner brings two spoons without asking. Your friend starts the usual story about the broken printer, and you realize how desperately you want this completely ordinary lunch to go on feeling the way it has for the last five years."
       ],
       "general": [
@@ -4948,6 +5110,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Sex with a boss in a dream can bring professional approval into an unexpectedly personal setting. Your feelings about the power difference deserve a close look.",
     "sections": {
       "introduction": [
+        "Sex with your boss in a dream often signals a desire for recognition that overrides genuine loyalty. This scenario reveals a preference for the power an authority figure represents over the actual person holding that power. It suggests you value the influence and status gained from their approval more than the relationship itself.",
+        "This dynamic highlights a specific emotional conflict between ambition and integrity. On one side lies the satisfaction of gaining immediate status or resources. On the other lies the potential for deep betrayal if the favor turns out to be hollow. The dream explores whether your drive is fueled by genuine opportunity or a fear of working outside the system.",
         "The first meeting of a rather ordinary Monday morning is about paper supplies. Your manager is explaining a discount on envelopes and you are trying very hard to forget the intimate dream that ended when your alarm went off. In it the two of you were lovers staying at a hotel after a conference. The sentence you keep hearing over the rustle of stationery is the one your boss said afterward about how much the department depends on your judgment."
       ],
       "general": [
@@ -5009,6 +5173,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of sex with someone you dislike can be unsettling precisely because it crosses a distance you normally choose to keep between you.",
     "sections": {
       "introduction": [
+        "Having sex with someone you dislike often signals a rejected part of yourself that demands to be integrated into your identity. This scenario creates a conflict that carries more emotional weight than you are willing to admit, forcing you to face a truth you have been avoiding. The act becomes a metaphor for trying to reconcile opposing forces within your own psyche rather than merely seeking a partner.",
+        "This specific dynamic suggests that your subconscious is highlighting an unacknowledged tension inside you. You might be suppressing a trait that naturally attracts you to this particular person, and your mind is mirroring that attraction. The dream is likely asking you to own that hidden aspect, even if it feels uncomfortable or contradictory to your conscious preferences. Ignoring it only keeps the internal friction active and unresolved.",
         "You have spent half the evening telling a friend about the infuriating person who took credit for your idea at a meeting. In the night you dream of the two of you as lovers in a rented apartment, calmly deciding whose turn it is to make coffee after sex. The domestic ease of the scene is so outrageous that you wake up offended. By breakfast you have begun to wonder whether you misunderstood every feeling you had at the meeting."
       ],
       "general": [
@@ -5070,6 +5236,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of sex with your partner can bring the texture of your relationship into focus, especially the little conditions that make closeness feel easy.",
     "sections": {
       "introduction": [
+        "Sex with your partner in a dream often signals a deep need for connection that daily routines have accidentally pushed to the background. This image suggests a desire to repair the emotional bond, seeking warmth and reassurance even when things feel distant or busy. It points to a wish for intimacy to return where it might have slipped away unnoticed.",
+        "The act itself represents a repair effort rather than just pleasure. It highlights how ordinary life can crowd out moments of true closeness. You may be hoping for a renewed sense of security within the relationship. This feeling suggests a longing to mend gaps that stress has created. The dream encourages taking time to reconnect.",
         "The two of you have somehow rented your own apartment for a weekend away. Everything is exactly where you left it except that the clocks have vanished and somebody else has taken care of the laundry. You spend an unhurried afternoon together, have sex and fall asleep halfway through a conversation about what to order for dinner. In the morning you tell your partner about the missing clocks before you remember to mention anything else that happened in the dream."
       ],
       "general": [
@@ -5131,6 +5299,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Your mother in a dream can bring several relationships into one room, including the one you have today and the one you knew as a child.",
     "sections": {
       "introduction": [
+        "Seeing a mother in a dream often points to how you view your own foundation of safety and the early lessons you learned about love and care. This figure can represent your internal need for protection or the specific way you relate to authority and guidance from those closest to you. It may also reveal patterns you have unconsciously copied from your upbringing regarding how to handle life's challenges.",
+        "Sometimes the mother appears as a powerful, nurturing force, suggesting you feel supported by your inner world. Other times, she might seem distant or unapproachable, highlighting a deep sense of isolation or a fear that you never truly received the warmth you needed. These shifting feelings show whether you are currently feeling secure enough to rely on that support or if you are struggling to find a stable place within yourself.",
         "You find your mother in the back row of a language class, chewing the end of a pencil and struggling to pronounce a word in Italian. She looks about thirty. You sit down beside her to help and discover that she has filled the margins of her notebook with tiny sketches of houses she hopes to live in someday. You know exactly which one she will end up choosing. For some reason you decide to keep that information to yourself."
       ],
       "general": [
@@ -5192,6 +5362,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming that your mother is dying can bring your dependence on a particular voice or habit into focus. It cannot predict what will happen to her.",
     "sections": {
       "introduction": [
+        "Seeing your mother die in a dream often signals a deep fear of losing a primary source of emotional support. This image frequently reflects an unconscious awareness that a long-standing bond is shifting or ending in a significant way. It may also indicate that you are ready to take on more responsibility for your own emotional well-being.",
+        "The specific feeling of loss or relief attached to this vision changes the meaning entirely. If you feel sadness, it suggests you crave the safety that her presence provided. However, if you feel relief, it might mean you are finally learning to function independently and stop relying on others for validation. The dream acts as a mirror for how you view this necessary transition in your life.",
         "You are halfway through making a grocery list by your mother's bedside when she asks you to add a jar of apricot jam. In the dream you know she is dying. You also know that nobody else in the family likes that particular kind of jam. You stand in the supermarket later looking at a whole shelf of it and realize you have forgotten the brand. The thought of choosing the wrong one makes it impossible to move on to the next aisle."
       ],
       "general": [
@@ -5253,6 +5425,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A deceased mother can feel present in a dream through a gesture so familiar you had forgotten it. Waking may bring comfort and fresh grief together.",
     "sections": {
       "introduction": [
+        "A deceased mother in a dream often symbolizes a continued bond where memories still offer comfort or guidance. This image suggests that the spirit of the mother remains present in a subtle, comforting way. She might be serving as a quiet voice of wisdom or a source of deep emotional reassurance during difficult times.",
+        "However, the specific feeling attached to her appearance changes the meaning significantly. If she looks peaceful, it points to a healthy, lingering sense of love and support. Conversely, if she appears distant or sorrowful, it may highlight the sharp pain of losing a primary source of security. The dream reflects how the mind balances grief with the enduring connection we feel.",
         "She is standing on the little stool she always used to reach the top cupboard, searching for the good plates. You tell her twice that the people coming for dinner will be perfectly happy with the everyday ones. She gives you a look you haven't seen in eleven years. That is when you remember she died. For the rest of the dream you keep finding reasons to ask her questions about plates because you are afraid she will leave when the cupboard is closed."
       ],
       "general": [
@@ -5314,6 +5488,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An argument with your mother can bring adult independence and an old wish for her approval into the same conversation, sometimes over a surprisingly small decision.",
     "sections": {
       "introduction": [
+        "Arguing with your mother often signals a deep internal struggle between your desire for independence and the old family patterns you still follow. This conflict isn't just about a specific disagreement but reflects a clash between who you want to be and the values you inherited from her. It can feel like an endless loop where you keep trying to break free while simultaneously clinging to the safety of those roots.",
+        "The intensity of the argument might show how much you value your own judgment versus your need for her approval. If the feeling is mostly relief, it suggests you are finally accepting your new identity. Conversely, if the anxiety is overwhelming, it means you are still afraid of losing that sense of security, even if the connection feels restrictive.",
         "You have painted the front door of your new apartment yellow. Your mother arrives with a tin of dark green paint and a brush wrapped in newspaper. You explain that you spent three weekends choosing the yellow. She replies that the neighbors will talk. By the time you have finished making tea, you are standing in the kitchen of your childhood home asking whether you can please be allowed to choose one thing for yourself before the summer is over."
       ],
       "general": [
@@ -5375,6 +5551,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A mother hugging you in a dream can recall the feeling of being held before you had to explain anything, or the longing for that experience.",
     "sections": {
       "introduction": [
+        "Your mother hugging you often signals a deep, lingering need for comfort and reconciliation during a demanding season. This gesture suggests your subconscious is reaching out for reassurance that you are not alone in facing your challenges. It reflects a desire to feel safe again, perhaps because recent pressures have made you feel isolated or vulnerable.",
+        "The warmth of the embrace indicates that your heart still holds space for love even when logic says to move on. Yet, the very act of needing this hug might also highlight a fear of dependency or a reluctance to rely on that bond. These shifting emotions show that while you crave that connection, you may simultaneously struggle with the weight of accepting it.",
         "You come through the crowded station gates dragging a suitcase with one broken wheel. Your mother is waiting beside the timetable in a coat you remember from childhood. She opens her arms and, although you are both adults now, your face fits exactly against the second button the way it did when you were little. You can hear a train leaving and a woman announcing a delay. For the length of the hug nobody asks why you came home early."
       ],
       "general": [
@@ -5436,6 +5614,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Becoming a mother in a dream can center on the moment you realize somebody is counting on you, whether or not parenthood is part of your plans.",
     "sections": {
       "introduction": [
+        "Becoming a mother in a dream often mirrors a shift toward greater creative responsibility or a deepening connection to your nurturing side. This imagery suggests you are stepping into a significant new role that requires balancing self-care with the needs of others. It can feel overwhelming because the weight of this identity changes how you see your own needs.",
+        "The feeling of excitement might highlight a genuine desire to grow or expand your capacity for love. Conversely, anxiety could reveal a fear of losing your independence or becoming drained by this new demand. These contrasting emotions show whether the dream reflects an opening to a beautiful challenge or a concern about getting lost in the process.",
         "A small voice calls Mom from the far end of a shoe shop. You keep studying a row of sandals until the sales assistant smiles and points out that the child is talking to you. There is no memory of a pregnancy or a birth. You are simply the mother of a very determined little person who wants purple boots and knows you will remember which foot is slightly bigger. Somehow you do remember, and the knowledge gives you an unexpected thrill."
       ],
       "general": [
@@ -5497,6 +5677,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An angry mother in a dream can revive the effort of reading a room before you know what went wrong, especially when her words are missing.",
     "sections": {
       "introduction": [
+        "An angry mother in a dream often mirrors an internalized critical voice that feels harsh or unforgiving. This feeling can stem from deep-seated guilt regarding past actions or choices that felt like betrayals of parental expectations. The fear of disapproval may make the dreamer feel perpetually watched by an inner judge who never accepts mistakes.",
+        "This specific dynamic suggests the conflict lies between needing to prove oneself and fearing rejection. One feeling might highlight a desire for acceptance, while another exposes the pain of feeling permanently misunderstood. Together, these emotions show how early authority figures can shape a lasting sense of self-doubt that is hard to shake.",
         "You know she is angry from the way she puts the cups away. Each one lands a little too firmly on the shelf. You go through a mental list of everything you were supposed to do that afternoon and realize you haven't lived in this house for twenty years. Your mother keeps her back to you. The silence lasts so long that by the time she finally turns around you have prepared apologies for three different things, none of which you remember doing."
       ],
       "general": [
@@ -5558,6 +5740,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A father in a dream can call up the way you learned a skill, sought approval or became independent. His particular habits are the best place to begin.",
     "sections": {
       "introduction": [
+        "A dream featuring a father often points to internalizing the values or standards you absorbed from that early figure. This image might represent the pressure to measure your own life against the high expectations someone once held for you. It can also highlight a longing for the safety and guidance that person used to provide during formative years.",
+        "When this figure appears as a source of strict rules, it might signal anxiety about failing those specific duties. Conversely, seeing the father as a comforting protector suggests you crave a stable foundation in uncertain times. The dream likely reflects your current struggle to balance respecting those early lessons while finding your own independent path.",
         "Your father is waiting in the passenger seat of a car you sold ten years ago. He has brought a paper map of the city, folded so precisely that only the neighborhood you need is showing. You were expecting him to tell you which streets to take. Instead he puts the map in the glove compartment and asks if you know a good place for breakfast. You drive past three perfectly good cafés just to keep the morning going a little longer."
       ],
       "general": [
@@ -5619,6 +5803,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A father dying in a dream can bring an unfinished question or a change in family responsibilities close to the surface. It cannot predict his death.",
     "sections": {
       "introduction": [
+        "A father dying in a dream often signals a shift in your sense of responsibility or an unresolved feeling about your relationship with him. This imagery usually mirrors an internal change rather than a literal event. It suggests you are preparing for a new role or facing the reality of his absence.",
+        "The emotion you feel while watching this scene defines the meaning. If you feel peace, you may be ready to let go and move forward. If you feel grief or anger, it points to an active need to process a loss or a responsibility you have not yet fully accepted.",
         "There is a pencil behind your father's ear and a half-finished crossword on his lap. In the dream the family has gathered because he is dying. You have made a list of things to ask him, but now that you are sitting together you can only think of a seven-letter word for a bird that visits the lake in winter. He starts giving you clues the way he always does, and you wish you could keep getting the answer wrong for another hour."
       ],
       "general": [
@@ -5680,6 +5866,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A deceased father in a dream can bring back a form of companionship you miss, especially when he turns up for an ordinary task you once shared.",
     "sections": {
       "introduction": [
+        "A deceased father in a dream often signals a mix of grief and an ongoing emotional connection that persists despite death. This image frequently highlights unresolved conversations or lingering feelings that the dreamer has not yet fully expressed. It suggests that memories of him still hold significant power over current thoughts and actions.",
+        "The feeling of loss might coexist with a sense of peace found in his memory. If the dream brings sadness, it reflects the pain of separation. Conversely, finding guidance or comfort implies that his influence continues to support the dreamer's inner life. These contrasting emotions show how the relationship evolves from active presence to a spiritual bond.",
         "The new shelves are nearly straight when your father arrives with two cups of tea. He sets one down on the windowsill and studies your work with the expression that always meant he was trying to think of something diplomatic to say. You start laughing before he opens his mouth. He died four years before you bought this apartment. You have often wondered what he would make of it, but until this moment you had forgotten how much you enjoyed making him laugh."
       ],
       "general": [
@@ -5741,6 +5929,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Arguing with your father can bring a wish for independent judgment into conflict with an equally strong wish to have his confidence in your decisions.",
     "sections": {
       "introduction": [
+        "Arguing with your father often highlights a deep internal struggle between needing to prove your own worth and fearing his disappointment. This conflict usually arises when you feel your unique perspective is being dismissed or overridden by his authority. You might feel torn between asserting your autonomy and maintaining the safety of his approval.",
+        "This tension can make you hesitate to trust your instincts even when they make sense. The argument may feel less like a real disagreement and more like a test of whether you are allowed to think for yourself. You might worry that standing alone means losing his love or respect.",
         "Your father has drawn two columns on the back of an envelope and is adding up the cost of taking a job in another town. You point out that the salary is almost beside the point. He draws a line under the total and asks you to look at the figures again. In the dream you have already been doing the job for seven years. You are trying to tell him how happy you are there and he is still working out whether you should go."
       ],
       "general": [
@@ -5802,6 +5992,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A father hugging you in a dream can offer recognition without an explanation, especially if you expected a handshake, advice or a question about your plans.",
     "sections": {
       "introduction": [
+        "Seeing your father hug you in a dream often signals a deep need for approval, reconciliation, or reassurance from a source of structure and protection. This gesture usually represents a yearning to feel safe again after a period of feeling unsupported or abandoned. It suggests you are looking for stability from a figure who once provided that foundation for you.",
+        "The hug itself acts as a bridge between your current vulnerability and past security. If the feeling is warm, it might indicate a successful move toward healing old wounds. However, if the moment feels forced or distant, it could highlight an ongoing struggle to reconnect with that inner sense of order. Ultimately, this image asks if you are ready to accept that help from a familiar place.",
         "You have just stepped off the stage with your graduation certificate when your father stands up so quickly that his folding chair snaps shut behind him. You put out a hand and he pulls you into a hug. The corner of the certificate bends between you. For months you have been imagining the frame you would buy for it, but in the dream you are delighted by the crease because it means you will remember exactly where his hand was."
       ],
       "general": [
@@ -5863,6 +6055,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An angry father in a dream can bring back a particular kind of authority. Find out who he was angry with before assuming the anger belonged to you.",
     "sections": {
       "introduction": [
+        "An angry father in a dream often signals deep-seated fear regarding how you will be judged by others, reflecting internalized criticism from your past. This image serves as a internal echo of authority figures who have previously been harsh or demanding. It can represent the lingering pressure you feel when trying to please those in positions of power.",
+        "The specific emotion of anger toward this figure suggests a struggle between your desire to please and the need for self-respect. If the father appears calm but stern, it might indicate suppressed expectations that you feel pressured to meet. Conversely, a violently aggressive version of him often reveals unresolved resentment or a fear that your mistakes will lead to harsh consequences. The interpretation shifts based on whether you feel overwhelmed or simply guarded.",
         "The report card is on the breakfast table beside your father's newspaper. He reads it once, puts down his glasses and asks for the name of the teacher who wrote the last comment. You feel the familiar drop in your stomach. Then you realize he is angry about the way the teacher described you. In the dream you are forty years old and the relief of hearing somebody object to that sentence is so great you have to sit down."
       ],
       "general": [
@@ -5924,6 +6118,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A brother in a dream can bring back the person who knew your earliest world from a slightly different angle and may remember it quite differently.",
     "sections": {
       "introduction": [
+        "A dream featuring a brother often reflects the complex mix of deep loyalty and fierce rivalry that defines your shared history. This figure acts as a familiar mirror, showing you your own hidden traits or unresolved conflicts through the lens of that special bond. You might feel a protective urge toward him while simultaneously feeling the sharp edge of competition for his attention or approval.",
+        "This tension creates a specific emotional conflict where love and jealousy collide. One feeling emphasizes a need for safety, suggesting the dream highlights a desire for that protective shield to remain strong. The other feeling points to insecurity, implying you worry you are not enough without his support. Together, these emotions show how you navigate the balance of relying on him while fearing you will never truly match him.",
         "You and your brother are standing in front of a photograph in a museum. It shows the street where you grew up before the corner shop became a bank. He points to a shape in an upstairs window and says it is the cat you had when you were eight. You are absolutely certain it is a folded sweater. Within minutes you are laughing so loudly that an attendant comes over to ask what is funny about a photograph of a street."
       ],
       "general": [
@@ -5985,6 +6181,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A brother dying in a dream can bring up the fear of losing a lifelong witness, including the person who remembers your family before you do.",
     "sections": {
       "introduction": [
+        "A dream about a brother dying often signals a deep fear of losing a lifelong bond that has been unbreakable until now. This image can represent a sudden shift in how you view your relationship with him, or perhaps a worry that he is taking a dangerous path that could sever the connection forever. The feeling here is usually heavy with uncertainty about the future.",
+        "The specific emotion of fear suggests the dream is warning you to pay attention to subtle changes in his behavior or your own role. If the feeling is more protective, it might mean you are trying to hold the relationship together against a force you cannot control. The interpretation changes depending on whether you feel helpless or determined, as both emotions shape how you process this potential loss.",
         "Your brother is on the other end of the phone asking for the score of a game neither of you has followed since you were teenagers. In the dream he is dying in a city several hours away. You search through every channel in the house because you know he will recognize the voice of the old commentator. When you finally find it, the two of you listen together without speaking, exactly as you did under a blanket on school nights."
       ],
       "general": [
@@ -6046,6 +6244,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An argument with a brother can bring different ideas of fairness into the open, especially when the two of you remember the same family history differently.",
     "sections": {
       "introduction": [
+        "Arguing with a brother often symbolizes deep-seated rivalry or old family friction that resurfaces unexpectedly. This image frequently represents an inner conflict where two competing parts of your personality clash over values, choices, or responsibilities. It may feel like an external battle, but the core issue is often internal.",
+        "The presence of the brother suggests you are projecting your own struggles onto a familiar opponent. One feeling is the anger of the fight, while another is the lingering guilt of past hurts. The mix of these emotions shifts the meaning from simple conflict to a struggle for identity. It shows how old wounds can trigger current emotional turbulence.",
         "There is one blue mug left in the box and you both reach for it. Your brother says he bought it for your father on a school trip. You say you used it every morning for fifteen years. The mug has a chip in the handle and neither of you would pay a dollar for it at a yard sale. Yet here you are on the floor of an empty apartment arguing about who has the better claim to a piece of crockery."
       ],
       "general": [
@@ -6107,6 +6307,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Seeing a brother in danger can bring an old protective role back in seconds, even when the person you are trying to reach is fully grown.",
     "sections": {
       "introduction": [
+        "The image of a brother in danger often points to deep protectiveness and a sense of guilt over the physical distance separating you from him. This feeling can stem from knowing you are powerless to stop a threat from reaching him, leaving you feeling helpless and responsible.",
+        "When the dream shifts to show you reacting, it suggests you are carrying the weight of his safety on your shoulders, even from afar. If the brother appears calm, your anxiety might be masking a genuine fear that something is truly wrong, while his distress could reveal your own inability to accept that he is struggling alone.",
         "You are watching your brother from a wooded path on the opposite bank of a river. The path ahead of him has washed away around a bend and from where he is walking he cannot possibly see it. You call his name until he turns and waves cheerfully. For a moment he looks exactly as he did at six, when he used to wave from the top of a slide before checking whether you were ready to catch him at the bottom."
       ],
       "general": [
@@ -6168,6 +6370,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An older brother in a dream can recall the experience of following someone into unfamiliar territory and the moment you discover you want a different route.",
     "sections": {
       "introduction": [
+        "An older brother in a dream often represents a source of guidance, comparison, or protection from within your own generation. This figure might reflect how you relate to someone slightly ahead of you who shapes your sense of identity or responsibility. The presence of this sibling can highlight areas where you feel you are being led or measured against a familiar standard.",
+        "Depending on the interaction, the dream might explore feelings of rivalry or a desire to be understood. If the brother appears protective, it could suggest you feel supported by peers. Conversely, if he seems authoritative, it might reveal a tension between seeking independence and needing approval from those you know well.",
         "Your older brother is halfway up the hill on his red three-speed bicycle again when you realize he has left a little space beside him on the road. As a child you spent whole afternoons pedaling furiously to keep his back wheel in sight. Today you catch him without trying. You ride together for a while and discover he has been taking the long way home for years because he likes the smell of the pine trees after the turn."
       ],
       "general": [
@@ -6229,6 +6433,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A younger brother in a dream can reveal how quickly an old instinct to take charge returns and how much pleasure there can be in letting him lead.",
     "sections": {
       "introduction": [
+        "A younger brother in a dream often represents a specific responsibility you feel obligated to carry, or perhaps a nostalgic longing for a simpler time when you were younger and less burdened. It can also signify a vulnerable part of yourself that needs your care and attention, much like a sibling who feels overlooked.",
+        "The weight of this figure might highlight how much energy you currently expend on obligations that drain your spirit. Conversely, if the dream feels lighter, it could suggest you are finally ready to let that younger version of you take the lead. The emotion shifts from heavy duty to gentle protection, depending on whether you feel trapped by the role or supported by it.",
         "You are halfway through explaining how to get across town when your younger brother picks up the car keys and tells you he will drive. You reach automatically for the handle above the passenger window. He adjusts the radio to your favorite station, takes a shortcut you have never heard of and parks neatly in front of the restaurant. Only then do you notice the gray in his beard. You had been picturing the boy who needed help tying his shoes."
       ],
       "general": [
@@ -6290,6 +6496,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An estranged brother can appear in a dream with the old ease of a shared childhood. Enjoying that moment leaves your reasons for distance intact.",
     "sections": {
       "introduction": [
+        "An estranged brother in a dream often signals deep, unresolved family history that lingers beneath the surface. This figure can represent a wish for repair or simply the lingering grief over a bond that has cooled over time. The relationship is no longer active, yet its absence shapes how you view your own present life.",
+        "The specific emotional weight shifts depending on whether the dream feels heavy with regret or light with relief. If the feeling is heaviness, it suggests you are still carrying the burden of that lost connection, hoping to fix what was broken. If the tone feels lighter, it may mean you have finally accepted the distance, finding peace in letting go rather than forcing a reunion that isn't needed.",
         "You are both sitting on the warm curb outside the house where you grew up, dividing a bag of cherries and dropping the stones into a paper cup. Your brother starts telling you a story about his neighbor's dog. It takes half the bag before you remember that you haven't spoken in six years. You are trying to decide whether to mention the last phone call when he offers you the only pair of cherries still joined at the stem."
       ],
       "general": [
@@ -6351,6 +6559,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A sister dying in a dream may bring forward the fear of losing someone who knows the unspoken parts of your story. It cannot predict her death.",
     "sections": {
       "introduction": [
+        "A dream of your sister dying often signals a fear of losing a deep bond or worrying about her health. This image rarely means the end of life is imminent. Instead, it highlights how fragile the connection between you feels during times of change. You might sense the relationship shifting as circumstances alter, making you afraid of permanent distance.",
+        "The intense fear of separation suggests you value this closeness more than anything else right now. Conversely, a sense of calm acceptance might show you are ready to let go of control. These shifting emotions reveal that the dream reflects your current anxiety or relief regarding how dependent you feel on her well-being.",
         "You and your sister have a rule about calling each other from family gatherings. One ring means you need an excuse to leave, two mean you have news that cannot wait until tomorrow. In the dream she is dying and your phone rings once. You are halfway out of your chair before you realize that you are already sitting beside her. She gives you a tiny smile and for a second you understand exactly what she is asking, the way you always have."
       ],
       "general": [
@@ -6412,6 +6622,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A sister crying in a dream can bring you close to a feeling she rarely shows or to a sadness you find easier to recognize in someone else.",
     "sections": {
       "introduction": [
+        "Seeing your sister cry often signals a deep sense of empathy, where you feel her pain as if it were your own. It can also reveal a lingering guilt that you witnessed her struggle but perhaps failed to offer enough support or validation. This emotional weight suggests an internal conflict where caring for her is mixed with the burden of feeling responsible for her emotional state.",
+        "The sadness you feel for her may actually be a reflection of your own unresolved feelings about family loyalty and abandonment. If you feel torn between protecting her from the outside world while knowing she needs to grow, that tension creates a complex mix of hope and sorrow. These shifting emotions show that the dream is less about the event itself and more about your relationship with her and the family dynamic you share.",
         "The party is going beautifully and your sister has disappeared. You find her sitting on the closed lid of the washing machine in the laundry room, crying carefully so her mascara will stay in place. When you ask what happened she points at a basket of little socks and starts laughing through the tears. In the dream you both know whose socks they are and why the sight of them would make anybody need a few minutes away from the music."
       ],
       "general": [
@@ -6473,6 +6685,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An older sister in a dream can bring back the first person whose choices you studied closely while deciding which parts of growing up you wanted for yourself.",
     "sections": {
       "introduction": [
+        "An older sister in a dream often represents the internal voice of guidance or the lessons learned from a role model you admired. You might be revisiting those early lessons about what qualities you want to embody in your own life. It can feel like watching someone else's path while you try to carve out your own.",
+        "This figure can also symbolize the pressure to follow a specific family tradition or expectation. There is often a mix of respect for their wisdom and a desire to break free from their shadow. The dream likely highlights a tension between honoring that history and forging a unique identity.",
         "At the bottom of a garment bag you find the green coat your older sister wore on the evening of her first big interview. For years you thought it was the most sophisticated thing you had ever seen. In the dream she is lending it to you for a meeting of your own. You put it on, turn sideways in the mirror and discover the shoulders are enormous. Your sister starts laughing and admits she borrowed it from a neighbor."
       ],
       "general": [
@@ -6534,6 +6748,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A younger sister in a dream can reveal how much of your bond has depended on being the first person she tells when something important happens.",
     "sections": {
       "introduction": [
+        "A younger sister often represents a tender, inexperienced part of yourself that needs care or guidance. This inner child or aspect requires safety, which can manifest as a protective urge within the dream. The dreamer may feel responsible for someone else's well-being or struggle to balance their own needs with the demands of caring for this younger energy.",
+        "This protective stance might hide a deep desire to be seen as capable and reliable rather than just helpful. Sometimes, however, the feeling shifts from warmth to irritation. If the dreamer feels overwhelmed by this responsibility, it could suggest they are suppressing their own needs to keep the younger part safe. The tension between giving and receiving becomes the core conflict here.",
         "The postcard is addressed to you in your younger sister's unmistakable handwriting. It shows a little harbor with blue fishing boats and a line of washing strung between two balconies. On the back she says the new job is going well and she has finally learned to make soup the way you both like it. You turn the card over twice. You knew she wanted to move abroad someday. You had expected to spend at least a month helping her pack."
       ],
       "general": [
@@ -6595,6 +6811,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Protecting your sister can express fierce loyalty and an old family responsibility. Her reaction may show you what kind of support you imagine she wants.",
     "sections": {
       "introduction": [
+        "Protecting your sister in a dream often signals a deep sense of loyalty under threat, where you feel compelled to defend a vulnerable part of your own life. This image of shielding someone else can mirror a heavy family duty that demands constant vigilance and sacrifice. It suggests you are standing between harm and a loved one, perhaps holding back a fear of causing them pain.",
+        "However, the specific action of guarding changes the meaning. If the protection feels effortless, it may point to a strong, secure bond where you truly feel safe. Yet, if the act feels exhausting or defensive, it could reveal an internal conflict about whether you are overprotecting yourself or simply doing your part. The feeling shifts from a clear moral obligation to a potential burden of guilt.",
         "Somebody at the far end of the table has started telling a story about your little sister's first day at primary school. You know the ending and you know how much she hates it. Before the punch line you stand up and announce that the oven is smoking. Every head turns toward the kitchen. Your sister catches your sleeve and whispers that she had a much better ending ready this year and would quite like the chance to tell it."
       ],
       "general": [
@@ -6656,6 +6874,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of God can make an ordinary place feel charged with meaning. The first change you noticed may reveal what it meant to feel completely known.",
     "sections": {
       "introduction": [
+        "God appearing in a dream often signals a deep internal struggle between personal responsibility and the need for divine guidance. Seeing the divine figure can reflect a moment of surrender, where the ego feels too small to handle the weight of its own actions. It suggests a point where you are leaning heavily on a higher power for clarity or strength when your own resources feel depleted.",
+        "This image frequently highlights a conflict between wanting to take full accountability and fearing the burden of that judgment. The feeling of being watched by a higher power can bring both relief and fear. On one hand, surrendering to a larger force may ease the pressure of self-imposed perfectionism. On the other, it can trigger anxiety about losing autonomy, making the dreamer question whether they are truly acting freely or simply following a script they did not write.",
         "You are alone in a laundromat late on a Thursday evening, watching a red sock go round and round behind the glass. Nothing about the room changes. The lights still hum and there is a little puddle under the last machine. Yet you know with complete certainty inside the dream that God is there and understands the question you have been carrying around all week. The strangest part is how long you sit quietly before it occurs to you to ask for an answer."
       ],
       "general": [
@@ -6717,6 +6937,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Talking to God in a dream can give you a listener for questions you have edited out of other conversations, including doubts you rarely admit aloud.",
     "sections": {
       "introduction": [
+        "Talking to God in a dream often signals a deep internal search for guidance when life feels too heavy to face alone. This image suggests you are engaging in an important conversation with your conscience, trying to find moral clarity or spiritual answers to overwhelming questions. It represents a moment where you feel isolated and need a higher perspective to navigate a difficult path.",
+        "This dialogue usually emerges when you are struggling with a decision that has no clear right or wrong answer. The act of speaking to a higher power may indicate you are testing your own beliefs against a larger sense of purpose. It can also show a desire for comfort, hoping that a divine presence will offer words of wisdom when you cannot find them within yourself.",
         "You had planned to ask about the distant future. Instead you find yourself telling God about a small incident on a crowded bus when you were twelve, the day you laughed along with a joke that hurt somebody you liked. In the dream you have all the time in the world to explain why it happened. Halfway through your careful account you hear yourself say that you still wish you could have sat beside that person on the journey home."
       ],
       "general": [
@@ -6778,6 +7000,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Seeing God in a dream can involve a striking image and an equally striking sense of recognition. The way you knew may matter more than the details you saw.",
     "sections": {
       "introduction": [
+        "Seeing God in a dream often signals a deep need for reassurance or a search for the ultimate source of meaning in life. This vision usually arises when you feel small against life's vastness, prompting a yearning for connection with something greater than yourself. It suggests your mind is reaching out to the deepest part of your own spirit or the universe to find stability.",
+        "This encounter can bring overwhelming awe, shaking your current understanding of reality and forcing a pause in daily busyness. Yet, if the presence feels distant or cold, it might indicate a longing for a source of comfort that feels unreachable. These contrasting feelings highlight whether you feel spiritually grounded or if you are simply seeking the validation of a higher power to soothe inner doubts.",
         "Across a field of tall grass there is a figure standing in the late afternoon light. You can make out the shape of a shoulder and the edge of a sleeve. In the dream you understand that you are seeing God. The more carefully you try to look, the less you can say about the face. By morning you could draw every blade of grass around that figure, yet the center of the picture would have to stay almost entirely blank."
       ],
       "general": [
@@ -6839,6 +7063,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Praying to God in a dream can show you what you reach for when your own efforts feel limited, even if the prayer contains only a name.",
     "sections": {
       "introduction": [
+        "Praying to God in a dream often signals a deep desire to surrender a heavy burden that feels too difficult to carry alone. This act represents a moment of sincere reflection where you are quietly asking for help you might not have voiced aloud in real life. It suggests you are reaching out for a source of strength beyond your own immediate control.",
+        "The specific feeling of relief found in prayer can point to a need for letting go of self-imposed pressure. Conversely, if the prayer feels unanswered or heavy, it may reflect anxiety about whether that help will actually arrive. Both emotions highlight a tension between needing support and fearing the vulnerability required to ask for it.",
         "You have known the words since you were old enough to repeat them after your grandmother. In the dream you get as far as the second line and then every familiar phrase disappears. You start over twice. At last you say the name of the friend you came to pray for and sit there with your hands folded loosely in your lap. When you wake, the thing you remember most clearly is the relief of giving up the search for the next line."
       ],
       "general": [
@@ -6900,6 +7126,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Hearing God's voice in a dream can feel intensely personal. The sound of being addressed may stay with you long after the exact words have faded.",
     "sections": {
       "introduction": [
+        "Hearing a voice from a higher power often signals a moment when your conscience demands your full attention. This experience can feel like a sudden, clear direction emerging from the chaos of daily life, urging you to align your actions with your deepest values. It represents an internal compass that cuts through confusion, offering a sense of purpose that feels both necessary and inevitable.",
+        "This specific insight might also reveal a struggle between fearing judgment and needing courage. You may feel torn between the safety of staying silent and the terrifying pull of finally acting on this urgent inner guidance. The feeling of being watched or judged can make the voice seem overwhelming, yet its clarity suggests you are ready to move forward with a renewed sense of responsibility.",
         "The announcement comes through the little speaker above the old railway station clock. First you hear the names of three towns and a platform number. Then a voice says your name with the exact pronunciation your grandfather used, including the vowel that everybody else gets wrong. You know within the dream that the voice belongs to God. When you look around, people are still checking their tickets. You have missed the rest of the announcement and the clock has stopped."
       ],
       "general": [
@@ -6961,6 +7189,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being judged by God in a dream can make an ordinary decision feel immense. Notice whether a specific memory or a general fear of falling short came first.",
     "sections": {
       "introduction": [
+        "Being judged by God in a dream often signals a deep internal conversation where you are weighing your actions against your highest moral principles. This feeling of watching yourself from above can highlight moments where your conscience feels particularly sharp or where you feel you have stumbled against your own values. It suggests you are doing a rigorous audit of your character in private.",
+        "This specific sense of divine scrutiny shifts the dream from simple fear to active self-reflection. While anxiety might suggest you are afraid of punishment, the guilt aspect points toward a desire to align your life with your soul's expectations. The moral self-examination implies you are not just avoiding mistakes, but striving to understand if your intentions were truly pure. It is a call to reconcile what you know you are capable of with what you fear you have failed to achieve.",
         "There is a long table with a stack of notebooks at one end. You have been expecting a list of the worst things you have ever done. Instead the first page contains an exact account of a winter afternoon when an elderly neighbor asked if you had time for a cup of tea. You said you were busy. In the dream you are waiting for God to pronounce judgment while you try to remember what was so important about that afternoon."
       ],
       "general": [
@@ -7022,6 +7252,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Receiving a blessing in a dream can feel like being sent forward with goodwill, especially when an important decision has made you wonder who stands behind you.",
     "sections": {
       "introduction": [
+        "Receiving a blessing in a dream often signals a moment of deep reassurance and gratitude for a new sense of permission to move forward. This image suggests that uncertainty is being replaced by a feeling of hope, as if an unseen force is gently lifting the weight of doubt. It marks a turning point where you feel supported enough to take the next step.",
+        "This specific imagery highlights a shift from fear to trust. The blessing acts as a shield against anxiety, allowing you to feel safer in the unknown. While some might see only comfort, others interpret it as a sign that you are finally ready to embrace your future.",
         "The driver has already put your suitcase in the luggage compartment when your aunt taps on the bus window. You hurry down the steps expecting to receive a neatly wrapped paper bag of sandwiches. Instead she places a warm hand on your head and says a few words in the language she used with your grandparents. You understand only the word for road. By the time the bus leaves the station you are sitting a little taller in your seat."
       ],
       "general": [
@@ -7083,6 +7315,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Illness in a dream can bring attention to the arrangements you depend on when plans change and somebody needs more time or care than usual.",
     "sections": {
       "introduction": [
+        "Illness in a dream often points to a part of you that feels weak or forgotten. It signals that something essential is currently neglected, perhaps because you have been pushing too hard without stopping. This feeling of vulnerability can feel overwhelming, especially when you worry that your body or mind is not getting the rest it desperately needs.",
+        "Sometimes, the dream is not about physical sickness but about emotional exhaustion. You might feel unsafe exposing your fragility to others, fearing judgment or misunderstanding. Conversely, the need for rest could be a gentle reminder to slow down. The dream asks you to acknowledge these needs, whether they come from a place of genuine pain or a deep, quiet call for healing.",
         "On the calendar in the hallway somebody has drawn a line through every appointment for the next two weeks. There is an illness in the family, though nobody will tell you exactly who is ill. A neighbor drops off a pot of soup and asks where you keep the spare sheets. You spend most of the dream trying to work out which bedroom to make ready while the soup grows cold on the table and the calendar hangs open to a suddenly empty month."
       ],
       "general": [
@@ -7144,6 +7378,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being sick in a dream can put you on the receiving end of care, sometimes just when you were counting on being useful to somebody else.",
     "sections": {
       "introduction": [
+        "Being sick in a dream often signals that your body or mind is running on empty, perhaps due to long-term neglect or overwhelming stress. It can also reveal a deep anxiety about your own capacity to keep going as things demand more from you.",
+        "This feeling of depletion might mean you are simply too tired to handle current responsibilities right now. Alternatively, the sickness could point to a hidden need for rest that you have been ignoring, forcing your subconscious to make a visible complaint.",
         "You have promised to bake a hundred rolls for a large neighborhood breakfast and in the dream you wake up too sick to get out of bed. You call the organizer with a detailed plan for distributing the work among six different kitchens. Halfway through your explanation she interrupts to ask whether you would like someone to bring you breakfast. The question is so unexpected that you forget how many rolls you have already accounted for and begin to cry."
       ],
       "general": [
@@ -7205,6 +7441,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A terminal illness dream can make the limits of time feel immediate. The future you pictured losing may reveal which ordinary moments you value most.",
     "sections": {
       "introduction": [
+        "A terminal illness in a dream often signals a deep fear that something important in your life is coming to a sudden and dramatic close. This feeling can make time feel incredibly urgent, as if every moment is lost before you can truly understand its value. The dream might feel unfixable because the situation seems too big to control, leaving you feeling powerless against an inevitable change.",
+        "This overwhelming sense of loss can clash with a desperate need to preserve the present. While one part of you worries about the future, another might feel a strange calm or acceptance that the end is coming. These conflicting emotions create a complex picture where grief mixes with relief, making the dream feel both heavy and strangely peaceful.",
         "The first thing you think of after hearing the diagnosis is a row of tomato plants on the balcony. You started them from seed in February and have been promising the little boy next door that he can pick the first red one. In the dream you are trying to work out how long that will take. Somebody is still talking on the other side of the desk, but all you can see is the tiny green fruit turning slowly in your hand."
       ],
       "general": [
@@ -7266,6 +7504,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Recovery in a dream can become real through one ordinary pleasure returning. Notice what you wanted to do before anyone else decided you were well.",
     "sections": {
       "introduction": [
+        "Recovering from illness in a dream often signals a deep sense of relief and the slow return of personal strength after a difficult time. It captures the quiet victory of feeling better again, even if the journey back to full health has been long and exhausting. This imagery suggests you are shedding the weight of sickness and moving toward a restored state of well-being.",
+        "The dream might also reflect the subtle struggle to regain energy after a draining period that left you feeling depleted. It acknowledges the patience required to rebuild reserves rather than rushing forward. This transition highlights a positive shift where resilience is growing stronger with each passing day of rest and recovery.",
         "The first sign that you are getting better is an argument about the crossword. You have spent most of the dream in bed while your partner reads the clues aloud and fills in the answers. This morning you reach for the pencil and insist that the name of an Italian river has four letters. Your partner looks at you for a moment and starts to smile. You know you are recovering because you care enough about the answer to look it up yourself."
       ],
       "general": [
@@ -7327,6 +7567,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A worm can reveal how much has been going on inside an apparently finished thing. What did you want to open and inspect next?",
     "sections": {
       "introduction": [
+        "A worm in a dream often signals a period of slow, hidden transformation where things are breaking down to make way for something new. This small creature works quietly beneath the surface, representing changes that happen without public attention or immediate recognition. You might feel these shifts are beneath your notice, or perhaps even beneath your dignity, leading to a sense of low self-worth.",
+        "The feeling of insignificance can clash with the appreciation of this unseen labor. On one hand, the worm's persistence suggests resilience and the power of renewal, even when progress seems invisible. On the other, the focus on decay might highlight a fear of losing control over one's own life trajectory. These conflicting emotions—pride in hidden strength versus shame about perceived rot—shape whether the symbol feels hopeful or draining.",
         "Your aunt has sent a box of prize apples for the school fair. Each one sits in a little paper collar with its name printed in green. You are arranging the last row when a small brown worm emerges from the most beautiful apple in the box. It seems to be having trouble getting over the paper. You offer it the end of a pencil. Then you look at the other forty apples and realize the judges will be here in ten minutes."
       ],
       "general": [
@@ -7388,6 +7630,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Worms in food can make you reconsider a pleasure you were already enjoying. Did you worry first about your own plate or the person who had just asked for seconds?",
     "sections": {
       "introduction": [
+        "Finding worms in food often signals deep suspicion about something you thought was a genuine gift or blessing. It suggests a moment of doubt where you question the purity of a source meant to nourish you. This image captures a sudden shift from trust to a visceral sense of betrayal, highlighting how easily one can feel deceived by well-meaning intentions.",
+        "The primary feeling here is usually a mix of confusion and anger. While confusion questions whether the mistake was ever made, anger focuses on the betrayal of trust. These two emotions drive the interpretation toward a warning about hidden risks rather than simple spoilage. The result is often a protective withdrawal from the source of the \"gift,\" even if it feels unfair to the giver.",
         "Everyone has been praising the blackberry pie. Your cousin wants the recipe and your grandfather has gone unusually quiet over his second helping. You lift the serving spoon and see a cluster of thin worms moving between two berries. Across the room your little sister is telling somebody how early the two of you got up to pick the fruit. You put the spoon down very carefully. In the long second before you speak you remember how good the first mouthful tasted."
       ],
       "general": [
@@ -7449,6 +7693,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Worms emerging from your body can make a private sensation visible to other people. Who did you most want to see it, and who did you hope would leave?",
     "sections": {
       "introduction": [
+        "Worms coming out of your body in a dream often signal the release of something toxic or deeply annoying that has been hidden for a long time. This image represents a specific anxiety about your health or a fear that a hidden problem has finally found its way to the surface. It suggests a moment of forced clarity where the body or mind is physically expelling what was previously buried.",
+        "While some might interpret this purely as a medical fear, the feeling of relief can also be a powerful counterpoint. If the experience brings a sense of lightness, it means the nightmare was a false alarm, and the body is simply clearing itself. Conversely, if the fear dominates, it indicates a lingering worry that the damage might be permanent or that the struggle to remove the issue will take too long.",
         "Halfway through an interview you open your palm to take a business card. A little thread moves out from beneath your skin and curls on the white paper. Another follows. You know they are worms. The interviewer continues explaining the holiday allowance while you try to decide whether to put the card in your pocket. A woman at the other end of the table slides her chair closer and quietly asks how long this has been happening. The sound of that question is almost unbearably welcome."
       ],
       "general": [
@@ -7510,6 +7756,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Finding an earthworm can feel like receiving news from a place you have been tending without much evidence that your efforts are making a difference.",
     "sections": {
       "introduction": [
+        "An earthworm in a dream can symbolize the quiet, dedicated labor that grows things from within, often unnoticed by others. It represents a patient force working the soil beneath the surface, turning darkness into fertile ground for future life. This image speaks to a phase of preparation where visible results are hidden, yet essential work is happening deep below.",
+        "Feeling small or insignificant might shift the meaning toward the struggle of staying hidden while waiting for the right moment. Conversely, feeling a sense of purpose or hidden strength suggests the dreamer trusts the unseen progress they are making. The interpretation changes based on whether the worm feels like a nuisance or a vital part of a healthy cycle.",
         "You inherited a strip of ground behind the flats where people used to leave broken chairs. For months you have been carrying buckets of leaves down three flights of stairs. Nothing much has changed on the surface. Then one Saturday your neighbor's daughter turns over a clod with a teaspoon and lets out a yell. A fat pink earthworm stretches between two crumbs of soil. By lunchtime she has made a sign for the gate announcing that the garden has its first permanent resident."
       ],
       "general": [
@@ -7571,6 +7819,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "White worms can be almost impossible to see against a matching surface. The surprise may lie in how long something was visible before you recognized it.",
     "sections": {
       "introduction": [
+        "White worms in a dream often signal small, persistent worries that seem to gnaw away at you quietly over time. These tiny, pale creatures suggest problems that are eating at your peace of mind without making a loud fuss. They represent a burden that feels light to the outside world but heavy enough to cause constant distraction in your daily life.",
+        "The stark color of the worms highlights a conflict between internal anxiety and external calm. One feeling might be the irritation of realizing these issues are growing, while another is the dread of finally confronting them. This shift changes the meaning from simple stress to a urgent need for a cleanup that has been overdue for too long.",
         "The hotel has sent up a stack of fresh towels tied with a wide ribbon. You are congratulating yourself on booking such a lovely room when a short white thread near the top begins to curl. A dozen others follow. They are little white worms, almost exactly the color of the cotton. Your traveling companion has already unpacked and gone downstairs to order supper. You stand by the telephone trying to work out how to explain what you have found without sounding ridiculous."
       ],
       "general": [
@@ -7632,6 +7882,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The lizard may seem wonderfully decisive after spending most of the dream completely still. What could it see from that warm patch of wall?",
     "sections": {
       "introduction": [
+        "A lizard in your dream often signals a deep-seated survival instinct kicking in when you feel threatened or overwhelmed. It represents a part of your mind that reacts quickly to danger before logic can fully engage. This creature operates from an ancient place, prioritizing getting out of harm's way over understanding the full situation. Its presence suggests you are operating on autopilot during a stressful time.",
+        "This cold calculation might reflect a fear that you are becoming too guarded or detached from others. While the lizard reminds you to protect your core, it can also make you feel like you are acting out of fear rather than genuine intent. You might be wondering if your defensive behaviors are actually keeping you safe or just isolating you further. These shifting feelings highlight the tension between staying alive and staying human.",
         "Lunch is taking forever. The waiter keeps bringing another little dish of olives and promising that the fish will be ready soon. Across the terrace a green lizard lies so still that you take it for a piece of painted decoration. A fly passes over the table. Suddenly the lizard is three feet to the left, balanced on the edge of a flowerpot. You look at your watch and discover that you have spent twenty minutes happily waiting for it to move again."
       ],
       "general": [
@@ -7693,6 +7945,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lizard indoors can start a surprisingly serious conversation about who gets to decide what belongs in a shared home.",
     "sections": {
       "introduction": [
+        "A lizard in a house often signals an unexpected visitor that brings mixed feelings about hidden troubles or sudden opportunities. The creature is small and often overlooked, yet its presence in private space suggests a worry that keeps returning despite your best efforts to ignore it.",
+        "This tiny animal might represent a nagging worry that refuses to leave, forcing you to confront small, persistent issues in your daily life. Conversely, the lizard can symbolize luck sneaking in, offering a sense of relief or a new perspective. The exact meaning depends on whether the feeling is one of annoyance or welcome surprise.",
         "On the first night in your new apartment a little striped head appears over the kitchen clock. Your partner laughs and says the previous tenant mentioned a resident lizard. You are astonished that this detail never came up during the viewing. By Friday the animal has acquired a name and a little portrait on the fridge. You are still eating dinner on packing cases. When your sister calls to ask whether you feel settled, you tell her that at least one member of the household does."
       ],
       "general": [
@@ -7754,6 +8008,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The dream gives you two subjects to follow. One is getting away and the other is still moving in front of you. Which did you keep watching?",
     "sections": {
       "introduction": [
+        "A lizard losing its tail suggests a moment where you let go of something that once defined you. The tail represents a part of your identity that is no longer useful or even necessary for survival. This biological reflex often mirrors how you detach from old habits or beliefs that no longer serve your growth.",
+        "You likely feel a mix of relief and confusion about this change. Relief comes from knowing the loss was automatic and protective, while confusion arises because the missing piece still feels significant. The fact that you watched both subjects highlights a struggle between appreciating the escape and mourning the loss of the familiar self.",
         "A small lizard darts across the tiles while you are stacking chairs after a party. There is a moment of confusion around a table leg. Then the lizard disappears beneath a planter and its tail continues moving in the middle of the floor. Your cousin rushes over to see the tail. You keep looking for the animal. Hours later you are still arguing about whether the evening ended well for it, each of you describing a completely different piece of the same event."
       ],
       "general": [
@@ -7815,6 +8071,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An enormous lizard can test how much space you are willing to give a thing you once welcomed quite easily.",
     "sections": {
       "introduction": [
+        "A giant lizard in a dream often signals a fear that a deep, primitive instinct is taking control of your decisions. This creature represents an ancient force that feels too large to ignore, making you feel like your choices are being dictated by something much older and wilder than your own conscious mind.",
+        "This image might mean you are overwhelmed by a basic survival urge that has grown out of proportion. The sheer size suggests this internal force is no longer just a background feeling but a dominant presence that shapes your daily reality without your full awareness or consent.",
         "The neighbors have gathered on the upstairs landing to get a better look. The little lizard that used to sleep beneath the flowerpot has grown so large that its nose rests against the front step and its tail reaches the far end of the lane. It looks perfectly content. Your immediate concern is the laundry. There are thirty sheets on the line and nobody can reach them without asking the creature to move. A child suggests waiting until the sun reaches the other side of the street."
       ],
       "general": [
@@ -7876,6 +8134,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lizard bite in a dream can mark the instant you discover that a gesture you meant kindly was received quite differently.",
     "sections": {
       "introduction": [
+        "A lizard bite in a dream often symbolizes a sudden, unprovoked sense of betrayal or feeling attacked by someone you trust. It captures the shock of realizing you were vulnerable to a small, sneaky action that stung without warning. The imagery of a cold, unexpected attack highlights how easily trust can be broken by something tiny and hidden.",
+        "This specific feeling of shock can shift the meaning depending on whether the dreamer feels powerless or surprisingly resilient. If the bite feels sharp and cold, it may point to a fear of being manipulated or hurt by someone beneath your notice. Conversely, if the wound quickly heals or the feeling fades, it suggests you possess an inner ability to bounce back from petty slights that others might take too seriously.",
         "It is the first day of the school holidays. You have organized a tour of the courtyard for your young cousins and saved the lizard for last. You know exactly where it will be at this hour. You reach toward it as you have done a dozen times in your imagination. It catches your finger briefly and disappears. Your cousins are wildly impressed. You feel an unexpected sting of embarrassment because ten minutes ago you told them the lizard was your friend."
       ],
       "general": [
@@ -7937,6 +8197,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An octopus can make extraordinary coordination look easy. Did you want to learn how it managed everything or ask the people around it to take a turn?",
     "sections": {
       "introduction": [
+        "An octopus often represents a hidden, highly adaptable mind capable of handling many tasks simultaneously. Its ability to reach control in every direction suggests a deep, intuitive intelligence that operates behind the scenes. This creature thrives in chaos, turning confusion into a manageable web of actions.",
+        "The ink cloud serves as a protective shield, indicating a need to guard your secrets or ideas from judgment. While the intelligence signals confidence in your problem-solving skills, the hidden nature may reveal a fear of being misunderstood or overwhelmed by the complexity of the situation. This contrast highlights the tension between your inner resources and your desire to be seen clearly.",
         "At the waterfront cafe the octopus is working the entire busy breakfast shift all alone. One arm pours coffee, another takes payment and a third holds a newspaper open at the crossword. It even remembers that you prefer the end piece of the loaf. You settle into your usual seat and ask whether you can borrow the pencil. All eight arms go still. For the first time you notice the queue stretching out of the cafe and halfway down the pier."
       ],
       "general": [
@@ -7998,6 +8260,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A giant octopus can turn several apparently separate mysteries into parts of one living thing. How did your understanding of the whole harbor change?",
     "sections": {
       "introduction": [
+        "A giant octopus in a dream often symbolizes an overwhelming force that feels like it is strangling you with too many demands. Its multiple arms represent situations that stretch in every direction, making it impossible to focus on just one task. This creature suggests a situation where you feel trapped by complexity and lack control.",
+        "The deep fear rising from below can point to hidden anxieties that threaten your foundation. While the overwhelming hold might show external pressure, the fear from beneath often reveals internal insecurity about your stability. These two distinct feelings together suggest a struggle between facing visible chaos and addressing a deeper, unsettling sense of danger that lurks underneath your current circumstances.",
         "The ferry is running late, the fishing boats have drifted into a circle and somebody has moved the floating restaurant to the opposite bank. You are halfway through explaining the morning's troubles to a tourist when an enormous eye appears beside the ticket office. The harbor floor starts to rise. What everyone took for separate ropes are the arms of a single octopus stretching after a long sleep. The tourist asks if this happens every morning. You have worked here for twenty years."
       ],
       "general": [
@@ -8059,6 +8323,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "In a dream about octopus tentacles you may feel the reach of a relationship long before you can see who is asking for your attention.",
     "sections": {
       "introduction": [
+        "Octopus tentacles in a dream often symbolize feeling overwhelmed by obligations that grip you from all directions. These writhing appendages represent relationships that seem to wrap around you, making it hard to breathe or move freely. The imagery suggests a situation where your energy is drained by too many demands reaching out simultaneously.",
+        "This sense of being pulled from many sides can highlight a fear of losing personal autonomy. The clinging nature of the tentacles may point to guilt about prioritizing duty over self-care. While some might see this as being trapped, others could interpret it as a sign of needing more boundaries. The feeling changes depending on whether the struggle feels like a safety net or a heavy noose.",
         "The train has left the station and the countryside is sliding past when a smooth arm curls around your wrist. It comes all the way from the office you left an hour ago. At the tip is a sticky note asking where you keep the spare stationery. A second arm arrives carrying your forgotten lunch. You are genuinely grateful for the sandwiches. You would also like to know whether it is possible to shut the window for the rest of the journey."
       ],
       "general": [
@@ -8120,6 +8386,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Octopus ink can bring a close encounter to a very definite pause. What were you hoping to find out just before the creature disappeared?",
     "sections": {
       "introduction": [
+        "An octopus releasing ink often signals a moment of protecting yourself from overwhelming pressure or chaos. The creature uses its ink as a defensive weapon, creating a sudden cloud that lets it vanish into the dark water. This act suggests you might feel trapped by a situation and are choosing to create confusion to get away. You are likely prioritizing your safety over maintaining clear communication.",
+        "This defense can also mean you are hiding a truth that feels too dangerous to reveal. If the ink looks messy, it might show you are overwhelmed by the emotional weight of the secret. If it looks controlled, it suggests you are managing a crisis calmly. The ink is not always an attack, but a necessary shield when reality becomes too heavy to face alone.",
         "You are looking through the glass bottom of a little excursion boat. An octopus has arranged three shells in a row and appears to be choosing a fourth. You lean closer, certain you are about to witness something nobody has ever filmed. A dark cloud blooms across the glass. The guide starts talking about the weather. By the time you can see the shells again there are four of them and the animal has gone. Nobody else seems particularly concerned about the missing minute."
       ],
       "general": [
@@ -8181,6 +8449,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A plate of octopus can carry an entire holiday or a family's history to the table. How much freedom did you feel to decide whether you liked it?",
     "sections": {
       "introduction": [
+        "Eating an octopus in a dream often suggests you are trying to consume a situation that feels messy, tangled, or overly complicated. This act represents the effort to master something strange or unfamiliar by absorbing all its parts, even when the texture is slippery and difficult to handle. It implies a desire to understand a complex problem by fully engaging with every detail, no matter how unsettling it may seem.",
+        "The specific texture of the octopus can shift the meaning. If you feel overwhelmed by the tentacles, it might highlight a fear of losing control or being dragged down by emotional demands. Conversely, if the eating happens without resistance, it could point to a growing confidence in your ability to digest complex information and integrate it into your life, turning confusion into clarity.",
         "Your uncle has reserved the table beside the harbor especially for you. He tells the waiter you have been dreaming about this octopus for twenty years. There is a photograph in his wallet of you at six, grinning over a plate nearly as big as your head. Everybody waits while you take a bite. The lemon tastes exactly right. The rest is completely unfamiliar. What you suddenly remember loving about the restaurant is the aquarium beside the stairs and the little stool they kept there for children."
       ],
       "general": [
@@ -8242,6 +8512,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A peacock can attract a whole audience without seeming interested in it. You might recognize the pleasure of being seen or the frustration of losing the room.",
     "sections": {
       "introduction": [
+        "A peacock often represents a powerful desire to showcase your true potential and confidence to others. Its bright, intricate feathers symbolize a deep need to stand out and be admired for your unique strengths. This dream can suggest you are currently pouring energy into building a strong sense of self-worth or preparing to share something significant with the world.",
+        "The bird's constant movement and glowing colors might highlight a struggle with balancing pride and humility. If the feathers seem too flashy, you may feel pressured to impress others while neglecting your own inner peace. Conversely, if the peacock looks regal, it could mean you are finally comfortable enough in your own skin to embrace your full glory without fear.",
         "It took six weeks to get the family together for this photograph. Your grandmother is sitting in the middle in her best green dress and all the babies are looking in roughly the right direction. A peacock wanders out of the shrubbery and stands beside her chair. Every face turns toward it. The photographer takes the picture anyway. When the prints arrive, your grandmother orders twelve copies of the one with the bird and puts the carefully arranged portrait back in its envelope."
       ],
       "general": [
@@ -8303,6 +8575,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The moment a peacock opens its fan can change the whole atmosphere of a dream. What had to happen before the display began?",
     "sections": {
       "introduction": [
+        "The peacock spreading its feathers represents a powerful moment of showing yourself fully to the world. This grand display often signals a deep desire for recognition and pride, yet it can simultaneously mask underlying feelings of fragility. When someone radiates this confidence, they are often trying to prove their worth through sheer presence rather than relying on hidden strengths.",
+        "This specific image highlights a conflict between wanting to be admired and fearing that the audience will not truly see the effort behind the display. One feeling might be the thrill of finally being understood, while another is the anxiety that the moment will pass too quickly. The interpretation shifts depending on whether the viewer sees the bird as majestic or as someone desperately needing validation. Ultimately, the scene suggests a balance between proud expression and the quiet fear of being exposed.",
         "The visitors have waited an hour with their cameras ready. The peacock takes three steps, pecks at the grass and goes back to standing beside a wheelbarrow. Eventually the tour bus leaves. You are folding the last canvas chair when you hear a soft rattling sound. The bird has opened its whole magnificent fan for an elderly gardener eating a sandwich. She moves her cup to give it more room and continues reading the racing results as though this happens every afternoon."
       ],
       "general": [
@@ -8364,6 +8638,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white peacock can make the smallest stain feel like a public event. Notice whose job it was to keep everything immaculate.",
     "sections": {
       "introduction": [
+        "A white peacock in a dream often signals a moment of pure beauty or a spiritual awakening that transcends ordinary concerns. This majestic bird is typically seen as a symbol of grace, suggesting that a person has reached a state of deep inner peace. Its pristine color implies a level of purity that feels almost otherworldly, marking a time when the soul feels especially light and unburdened by the noise of daily life.",
+        "However, this image can also point toward a quiet form of pride or self-assurance that has become serene rather than arrogant. Unlike the common peacock, which displays bright, loud feathers to attract attention, the white variant radiates a calm confidence. This shift suggests the dreamer may be navigating a period where their worth is felt deeply, yet without the need for external validation or dramatic boasting.",
         "You have just finished pinning the hem of your sister's wedding dress when a white peacock wanders into the sewing room. The tips of its feathers make a sound like tissue paper sliding off a table. It turns around once on the train and leaves a row of little brown footprints. You are reaching for a clean cloth when your sister bends down for a closer look. She wants you to embroider the tracks in silver before the ceremony begins."
       ],
       "general": [
@@ -8425,6 +8701,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A single peacock feather travels easily between people and can carry a story long after the person who gave it to you has forgotten the occasion.",
     "sections": {
       "introduction": [
+        "A peacock feather in a dream often signals a moment where you recognize your own worth or sense a need for personal protection. It acts as a tangible reminder that you possess inherent beauty and strength, even if you feel overlooked or overlooked by others. This image suggests you are holding onto a small piece of your own value to keep safe during uncertain times.",
+        "The bright, iridescent colors might indicate a desire to share your light with the world, yet the fragility of a single feather warns against taking on too much. If the feather looks damaged or lost, it could point to a worry that your unique gifts are being misunderstood or ignored. Ultimately, this symbol asks you to trust the small things that remind you of your own resilience.",
         "The library is selling its old books for a dollar each. You open a heavy atlas at the map of a town where you once spent a summer and find a peacock feather pressed perfectly flat along the coast. The blue eye sits directly over the street where you lived. When you lift the feather there is a faint impression of it on the paper, as though somebody has been shutting the book on this particular place for a very long time."
       ],
       "general": [
@@ -8486,6 +8764,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "When a peacock takes flight, your own surprise may reveal how little room you had allowed for a familiar figure to change direction.",
     "sections": {
       "introduction": [
+        "A peacock flying often symbolizes beauty that is capable of rising above the ordinary to reach a higher state. This image suggests a moment where vanity is overcome, allowing genuine confidence to lift you into a new, more powerful role. The bird's expansive wings represent an inner strength that is finally breaking free from the limitations of a small, grounded perspective.",
+        "While the scene feels triumphant, the specific emotion felt during the flight shifts the meaning entirely. If you feel awe or inspiration, the dream points to a natural expansion of your potential and a release of old burdens. However, if the feeling is manic or detached, it might indicate a confidence that has become disconnected from reality, turning into an empty display.",
         "You are halfway through telling a little boy that the peacock will never get over a wall that high. There is a great flurry of wings and suddenly the bird is standing on the chimney of the house next door. The boy waits politely for you to finish your explanation. From somewhere on the other side of the wall a woman calls up to the roof as casually as if she were asking a cat to come down for dinner."
       ],
       "general": [
@@ -8547,6 +8827,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A swan can seem perfectly still from one angle and fiercely busy from another. Your vantage point matters as much as the bird's elegant outline.",
     "sections": {
       "introduction": [
+        "A swan often represents inner beauty that shines through calm waters, hiding the deep effort needed to stay afloat. This graceful bird suggests a state of faithful love or transformation where the surface looks peaceful, yet the wings are working hard beneath the skin. The image highlights a tension between how we appear to others and the genuine struggle required to maintain that dignity.",
+        "This duality can create a conflict between pride and humility. On one hand, the dreamer may feel a surge of pride in their ability to remain composed while others do not understand the cost. On the other, the awareness of that hidden labor can bring a quiet sense of vulnerability. These contrasting feelings shift the meaning from pure perfection to a realistic appreciation of the strength that keeps inner beauty alive.",
         "Every morning on your way to the station you pass a swan beside the same blue post. Today the river has risen almost to the top of the post and the bird is still there. You lean over the railing to investigate. Suddenly your head is underwater and you can see two enormous black feet working furiously against the current. A commuter behind you remarks on how peaceful the scene looks. You have a mouthful of river and cannot answer."
       ],
       "general": [
@@ -8608,6 +8890,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white swan may come into focus only when something behind it changes. Consider what has recently made a familiar presence easier to recognize.",
     "sections": {
       "introduction": [
+        "A white swan often symbolizes purity, a gentle new love, or grace arriving in a difficult time. This beautiful creature represents something rare and precious that has just entered your life, perhaps bringing a sense of calm after a period of chaos or uncertainty.",
+        "The imagery might also suggest that you are finding a way to be gentle and kind when things are tough. It can point to a hope that a special connection is forming, offering protection and beauty during a season that feels hard. The swan's presence invites a shift from fear to trust in new beginnings.",
         "Your skating teacher sends you back to the edge of the pond for a scarf. Halfway there you spot a curved line in the snow, quite like the figure you have spent all winter trying to trace with one skate. A white swan lifts its head. As the ice opens into a dark oval around it you realize you have been passing this bird for weeks. With considerable dignity it fishes your red scarf out of the water and drops it at your feet."
       ],
       "general": [
@@ -8669,6 +8953,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black swan may challenge a rule you learned early. Start with the person who looked most surprised to see it.",
     "sections": {
       "introduction": [
+        "A black swan represents an unpredictable event that upends your entire plan or worldview. This rare bird, known for being impossible to see in normal habitats, symbolizes a shock that arrives without warning and alters the course of your life. Its presence suggests that your current assumptions about safety or control are suddenly challenged by something entirely new and unfamiliar.",
+        "The feeling of surprise often clashes with a deep-seated fear of losing everything that has been built up. Yet, this same event can also reveal a hidden strength or beauty that was invisible during calm, ordinary times. One emotion drives the narrative toward chaos and loss, while the other points to resilience and unexpected renewal.",
         "There are thirty children on the bank with clipboards and exactly one box on the worksheet marked Swan. The teacher has handed everybody a white pencil to use on dark green paper. A black swan comes sailing around the bend. You can hear the whole class rummaging in their bags for something suitable to draw with. A girl beside you quietly turns her worksheet over and begins a beautiful sketch in ordinary pencil on the plain white back of the page."
       ],
       "general": [
@@ -8730,6 +9016,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Two swans can give you a moving picture of companionship. Follow the small adjustments each makes when the other changes speed.",
     "sections": {
       "introduction": [
+        "A pair of swans often symbolizes a deep, unwavering devotion between two people who are committed to each other for life. This image suggests a partnership built on mutual respect and a shared vision that remains steady even when storms arise. The visual of two birds moving in perfect unison highlights how the dreamer values connection over individual action.",
+        "The feeling of longing might indicate a desire to find that rare stability in the current relationship. Conversely, if the swans are separated or struggling, it could reflect anxiety about the fragility of the bond. These contrasting emotions help clarify whether the dream speaks to a thriving union or a fear of drifting apart.",
         "From the window of your rented cottage you can see two swans making their way toward a little island. One turns left at the reeds and the other turns right. You leave your toast to burn while you wait for them to realize what has happened. Your partner comes in carrying two fresh cups of coffee just in time to see the birds emerge side by side at the far end. Apparently they have been doing this every morning since you arrived."
       ],
       "general": [
@@ -8791,6 +9079,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An attacking swan may make you reconsider who crossed whose path. Notice the first warning you heard and what you could see from your seat.",
     "sections": {
       "introduction": [
+        "A swan attacking you suggests a sudden shift in how someone treats you, moving from gentleness to fierce protection. This image often mirrors a conflict where you feel hurt by a sudden, unexpected defensive reaction from someone you expected to be safe with.",
+        "The swan's natural beauty clashes with its violent act, creating a deep sense of confusion about the person's true nature. You might feel torn between feeling grateful for their care and terrified that their kindness has a hidden, aggressive side. This tension often points to worrying that a trusted relationship could turn into something that feels threatening or overpowering.",
         "The canoe rental clerk has drawn a red circle around the prettiest inlet on the map. You paddle straight toward it with your lunch between your knees. A swan comes out of the reeds at extraordinary speed, wings raised, and strikes the bow hard enough to send an apple rolling down the boat. You back out in a panic. Only when you turn the map around do you see a line connecting the circle to a warning printed upside down in the corner."
       ],
       "general": [
@@ -8852,6 +9142,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A panda may bring out an affectionate side of you that wants to get closer. The animal's response can tell you how that attention felt to receive.",
     "sections": {
       "introduction": [
+        "A panda in a dream often signals a need to balance your intense drive with a softer, more gentle approach to life. This image suggests that your current strength might be too rigid or overwhelming for the situation at hand. The dream invites you to let go of the need to conquer everything immediately.",
+        "This gentle creature offers a path toward finding inner calm and avoiding burnout. It highlights the wisdom of resting without guilt, showing that true power includes knowing when to pause. You may be carrying a heavy load but should consider sharing the burden or simply enjoying the peace the moment brings.",
         "The long queue for the panda stretches all the way to the ticket office. You have promised your niece a photograph and she has spent the entire bus ride practicing her smile. Just as you reach the front the panda picks up its cushion and carries it behind a screen. A handwritten sign appears in the little viewing window. It says that anyone who wants to see the panda now will have to show it a picture of themselves asleep."
       ],
       "general": [
@@ -8913,6 +9205,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A baby panda can make a very small responsibility feel precious and unexpectedly public. Notice how you learned to handle the cub and who offered help.",
     "sections": {
       "introduction": [
+        "A baby panda in a dream often represents a tender, new aspect of yourself that requires gentle protection. This image suggests a deep sense of fragility, where a fresh joy or hope has just arrived and is easily shaken by the outside world. The creature's soft, round form highlights a part of your life that is currently very sensitive and open to care.",
+        "The overwhelming feeling of tenderness might mean you are protecting something in your own life that feels too young or vulnerable to handle on its own. Conversely, if the dream feels more anxious, it could signal a fear that this precious new thing will be lost or misunderstood. The dream asks you to balance the desire to nurture with the reality that some things cannot be held forever.",
         "A faint squeak comes from the pocket of your winter coat. You undo the snap and a baby panda peers up at you through a tangle of old receipts. Everyone in the elevator has a suggestion. One person offers a biscuit, another produces a doll's blanket and a third insists the cub needs a name immediately. By the time the doors open you are standing completely still because the little creature has fallen asleep with one paw wrapped around the end of your scarf."
       ],
       "general": [
@@ -8974,6 +9268,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A giant panda can be both delightful company and a serious obstacle. How much space did everyone expect you to surrender for it?",
     "sections": {
       "introduction": [
+        "A giant panda often symbolizes calm authority or a powerful force that requires no defense. Its gentle appearance can mirror situations where a massive challenge turns out to be surprisingly harmless. The animal's relaxed posture suggests you hold strength without needing to constantly prove it to others.",
+        "This image might point to inner confidence where you feel safe being vulnerable. Sometimes, the giant size reflects a feeling of being overwhelmed by something that seems too large to handle. Yet, the panda's natural calm invites a shift, suggesting that the pressure is less dangerous than it feels. This blend of power and peace encourages trusting your ability to navigate big things without panic.",
         "The movers have taken careful measurements of the piano and the narrow turn at the bottom of the stairs. Nobody thought to measure the giant panda asleep on the landing. You can see the rise and fall of its enormous back through the banisters. Every time it breathes out there is just enough space for a person carrying a small box to squeeze past. The piano player has already pulled up a stool on the pavement and started taking requests."
       ],
       "general": [
@@ -9035,6 +9331,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A red panda may invite you to look past an easy identification. Which small detail made you certain of what you had seen?",
     "sections": {
       "introduction": [
+        "A red panda in a dream often symbolizes a hidden playful side that feels too precious to share with the world. This small, rare creature suggests a spirit of gentle curiosity that exists safely within your own boundaries. It represents a unique charm that you have learned to keep close to your heart.",
+        "The creature's shy nature highlights a conflict between your inner joy and your need for safety. While the playfulness invites others in, the instinct to stay hidden protects you from potential overwhelm. This tension reflects a desire to be seen without risking emotional exposure, balancing vulnerability with a natural defense mechanism.",
         "Your brother has been calling from the orchard for ten minutes about a fox in the pear tree. You hurry out with one shoe untied. A rust-colored tail with pale rings hangs over a branch just above the ladder. As you move around the trunk a small face with brilliant white cheeks appears between two pears. You tell your brother it is a red panda and he grins. For once in your lives you have spotted something before he could tell you its name."
       ],
       "general": [
@@ -9096,6 +9394,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A panda eating bamboo can set a pace all its own. Listen to the crunch and notice what everyone else was trying to finish before lunch.",
     "sections": {
       "introduction": [
+        "A panda eating bamboo can symbolize finding peace in a simple, steady routine that quietly sustains you through difficult times. This image often reflects a period where you are drawing energy from something familiar rather than chasing ambitious goals. The act of eating suggests a need for basic care and a return to essentials, rather than complex or flashy achievements.",
+        "This finding suggests you are currently in a phase of contentment, though not perhaps the kind of joy that feels loud or exciting. You may be prioritizing stability over rapid growth, which is a valid choice when resources are tight. The dream indicates that your current path, however ordinary it seems, is providing the necessary fuel for your well-being and inner stability.",
         "The conference room microphone picks up a tremendous crack. Every face on the video call turns toward the corner where a panda has settled down with a bundle of bamboo. The chair of the meeting asks everyone to mute themselves. You reach for the button and discover that the noise is coming through your own microphone. The panda is sitting under your own desk at home, peeling a stalk with great concentration beside the untouched sandwich you brought in at nine."
       ],
       "general": [
@@ -9157,6 +9457,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A penguin in unfamiliar company may make you conscious of how you walk into a room. Who made the first move to help you feel at home?",
     "sections": {
       "introduction": [
+        "A penguin in a dream often represents finding your place in a world that was never designed for you. These birds survive by sticking together in tight groups, suggesting that your sense of loyalty to others is a vital source of strength. Their ability to endure freezing temperatures shows that you possess a quiet resilience that keeps you warm even when everything else around you feels frozen and hostile.",
+        "This image might highlight a deep tension between needing to belong and wanting to stand out. While the group offers safety, the fact that they live in an unnatural environment can make you feel like a permanent outsider. You may be holding onto old loyalties or friendships that protect you but also trap you in a situation that feels increasingly uncomfortable and cold.",
         "The invitation said black tie and the penguin has come exactly as it is. You find it studying the seating chart outside a ballroom with one flipper resting on the name of a distant aunt. Inside, the floor has been polished to such a shine that your new shoes slide out from under you. The penguin takes a short experimental step and slides too. By the time the photographer arrives the two of you have worked out a very respectable dance."
       ],
       "general": [
@@ -9218,6 +9520,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A baby penguin dream may turn on a tiny sound you can pick out among hundreds. Whose call would you know in a crowd?",
     "sections": {
       "introduction": [
+        "A baby penguin often signals a deep need for safety or a feeling of being overwhelmed by the weight of others' expectations. These young birds rely entirely on parents, so dreaming of them might highlight your current reliance on a loved one or your own fear of becoming dependent. It suggests a new beginning where you feel small and unprotected.",
+        "This image also reflects the protective instincts of a family unit, perhaps showing how much you value those who guard your well-being. However, the vulnerability of the chick can flip this into anxiety about your own fragility. You might worry that others are too critical or unaware of the danger you face. These contrasting feelings determine whether the dream feels like a comfort or a warning about your growing isolation.",
         "The last train of the evening has emptied and a gray penguin chick is standing beside a red suitcase. You announce a lost baby over the station loudspeaker and half a dozen adult penguins appear on the opposite platform. The chick ignores them. Then a faint two-note whistle comes from the far end of the train. The little bird shoots past your ankles and you recognize the tune your father used to whistle when he came to collect you from school."
       ],
       "general": [
@@ -9279,6 +9583,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A group of penguins may let you feel the difference between shelter and confinement through the space available for a single step.",
     "sections": {
       "introduction": [
+        "A group of penguins in a dream often symbolizes a deep sense of belonging and the comfort found in shared warmth with others. Seeing them together suggests you are blending into a crowd or community to get through a difficult time, relying on collective support rather than standing alone. This imagery highlights how unity provides a necessary shelter against harsh external conditions.",
+        "However, the specific feeling attached to the scene changes the meaning significantly. If the birds appear cold, stiff, or far apart, it might indicate a fear that this necessary closeness is actually keeping you trapped or preventing you from growing. Conversely, if they seem playful and close, it usually reflects a genuine, healing connection where you feel safe and protected by those around you.",
         "The wind has taken the roof off the bus shelter. You are trying to fold a newspaper around your ears when a crowd of penguins shuffles up the road and settles in a circle around you. For the first time in an hour your fingers feel warm. Then your bus arrives. You can see the driver looking straight through the little crowd for a passenger and you discover that there is absolutely no room to lift an arm and wave."
       ],
       "general": [
@@ -9340,6 +9646,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A swimming penguin can transform your impression of an awkward traveler in seconds. Think about the setting in which your own abilities become easiest to see.",
     "sections": {
       "introduction": [
+        "A penguin swimming often suggests a conflict between feeling out of place in daily life and finding your natural rhythm elsewhere. This creature looks clumsy on land, yet glides effortlessly underwater. That contrast highlights a deep internal struggle about where your true strength actually lies. You might feel stuck trying to perform in an environment that does not suit your nature.",
+        "This image shifts the meaning when you consider the penguin's unique adaptation. Its awkwardness is not a flaw but a necessary part of its survival strategy. The grace underwater reveals that your current discomfort is simply a temporary mismatch, not a lack of ability. Recognizing this allows you to stop forcing yourself into roles that drain your energy.",
         "The penguin takes so long to cross the shiny blue deck on foot that the ferry captain brings out a folding chair for you. You are still figuring out how to open it when the bird drops over the side. A streak of white passes the observation window below your feet. By the time you reach the bow the penguin has already overtaken the ferry and is swimming backward in front of it, apparently interested in what is keeping you."
       ],
       "general": [
@@ -9401,6 +9709,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An emperor penguin can make authority look like standing in one spot for a very long time. What depended on the bird keeping its feet still?",
     "sections": {
       "introduction": [
+        "Seeing an emperor penguin in a dream often points to a period of deep commitment where you might be enduring significant hardship for the sake of others or a cause. These birds are famous for standing in freezing cold together, so the image suggests you are holding your ground even when conditions seem impossible to survive. You may feel a strong sense of duty that requires you to stay present despite the physical or emotional toll.",
+        "This specific breed of penguin highlights how your actions are being tested by extreme adversity. While your sacrifice might seem like a burden, the collective warmth of the group shows that your loyalty is strengthening the whole. Your focus is less on the cold itself and more on the responsibility of leading or protecting those who cannot do it alone.",
         "The museum has announced a royal visit. Schoolchildren stand along a strip of red carpet waving paper flags while a local brass band makes a heroic attempt to stay in tune. An emperor penguin appears at the far end of the gallery with a single egg balanced on its feet. Everybody waits for it to start down the carpet. Finally a little boy walks up to the conductor and asks whether the band could go down to the penguin instead."
       ],
       "general": [
@@ -9462,6 +9772,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A chicken may draw your eye to the little things that escape notice in the rush to get a household moving every morning.",
     "sections": {
       "introduction": [
+        "A chicken often represents the simple, steady progress of everyday life, much like the small earnings or comforts we gather day by day. This domestic bird also signals a need for nurturing and protection, suggesting you feel vulnerable or wish to return to a safe, sheltered place.",
+        "However, the bird's behavior can also hint at social anxiety or the pressure to keep up with others' chatter. If the chicken is restless or loud, it might reflect a fear of being judged or a sense of unease in a crowded environment. This duality highlights the tension between needing quiet rest and the constant need to belong to a group.",
         "You sweep the kitchen after breakfast and a brown hen taps three times on the glass of the back door. As soon as you let her in she goes straight to the gap between the stove and the cupboard. Out come a few grains of rice, a shirt button and the tiny brass key to a box you gave up trying to open years ago. The hen eats the rice and goes back outside without so much as a glance at the key."
       ],
       "general": [
@@ -9523,6 +9835,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Chicken eggs can make you choose between a meal today and a possibility you would like to give time to develop.",
     "sections": {
       "introduction": [
+        "Seeing chicken eggs in a dream often suggests potential plans waiting to come to life, much like small savings accumulating slowly over time. These delicate containers hold the promise of growth, but they require warmth and patience to transform into something tangible. The image reminds you that even quiet beginnings hold significant power if given the right care and time.",
+        "The feeling of waiting can feel heavy when you crave immediate results, yet it also reflects the necessary patience needed for real success. One might feel anxious about the eggs staying hard and unbroken, fearing that external pressure will crush the potential before it can grow. Conversely, another feeling might be a sense of gentle hope, recognizing that nothing happens overnight and that the waiting period is simply part of the natural cycle.",
         "The recipe calls for six eggs. You collect exactly six from the henhouse and set them in a blue bowl beside the flour. As you pick up the first egg you hear a tap from inside another. You wait a moment and tap back with the handle of a spoon. The reply comes immediately. By the time your guests ring the bell you have five eggs left for the cake and a sixth sitting on a folded dish towel in the warmest corner of the room."
       ],
       "general": [
@@ -9584,6 +9898,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A rooster gives the whole neighborhood a signal. Its timing may matter especially when you are the only person awake to hear it.",
     "sections": {
       "introduction": [
+        "A rooster crowing in a dream often signals a sudden demand for accountability or a moment where you feel unusually exposed to judgment. It can represent a situation where your actions are being closely scrutinized by others, or perhaps even by yourself, even if you feel the scrutiny is unfair. The sound acts as a loud reminder that your behavior or decisions are not hidden from view.",
+        "This feeling of being singled out might clash with a deep desire for privacy or the need to make a choice without external pressure. The sharpness of the crow can feel intrusive, highlighting a conflict between doing what is necessary and maintaining your personal space. Conversely, the crow might also reflect a strong sense of responsibility or a need to announce a truth that has been suppressed, turning the noise into a necessary wake-up call rather than an attack.",
         "At twelve minutes past midnight a rooster crows on the roof of the house opposite. Every light on the street comes on at once. Men in dressing gowns bring out their rubbish bins, the baker rolls up his shutters and a small girl skips toward the bus stop carrying a violin. You stand at the window holding a clock against the glass. Only the girl looks up. She checks her watch, shrugs and begins to practice her scales under a streetlamp."
       ],
       "general": [
@@ -9645,6 +9961,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Chicks can make the smallest obstacles on a familiar route suddenly important. Look back at the little traveler who had trouble keeping up.",
     "sections": {
       "introduction": [
+        "Chicks often symbolize new beginnings, cherished projects, or innocent things you are nurturing with great care. Their fragility highlights a deep fear that something precious is vulnerable to harm or neglect. This image suggests you feel responsible for guarding something delicate while knowing it cannot survive much trauma.",
+        "The small size of the chicks emphasizes how easily this new chapter could be crushed by external pressures. Their chirping might represent your own voice being unheard or your efforts misunderstood by others. The feeling of protectiveness can shift if the chicks are injured, suggesting you fear your efforts will fail because you lacked the resources to defend them properly.",
         "You set out across the yard with a bright green watering can full of water and discover a line of yellow chicks marching along in your shadow. When you stop they stop. When you turn around they squeeze together behind your heels until you turn back again. At the garden gate the entire procession comes to a halt. One chick has fallen asleep in the shallow impression your boot left in the soft earth and the others appear perfectly willing to wait."
       ],
       "general": [
@@ -9706,6 +10024,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead chicken in a dream may leave a very specific gap in an ordinary day. What did you still expect to hear the following morning?",
     "sections": {
       "introduction": [
+        "A dead chicken in a dream often represents a small plan that has quietly failed or a source of comfort that is now gone. It suggests holding onto something that no longer serves you, perhaps a routine or a person who used to make you feel safe. This symbol can point to the moment you realize a strategy you relied on simply does not work anymore.",
+        "The feeling of loss might stem from grieving that specific support is gone, while the fear of failure could come from realizing a goal was missed. These emotions shift the meaning depending on whether you feel relief, knowing the burden is gone, or shame, thinking you wasted time on something that died. Understanding this helps you see that letting go of the dead thing is necessary to move forward.",
         "You arrive at your grandmother's house with a large brown bag of vegetable peelings. The red hen who used to come running at the sound of the gate lies dead beneath the bench. Your grandmother sits down beside you and begins telling a very funny story about the time that hen rode to town on the back seat of a delivery van. You laugh until the paper bag splits. Neither of you can think what to do with the peelings."
       ],
       "general": [
@@ -9767,6 +10087,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A sheep can draw you into a slower kind of decision. Watch the path it chooses when there is no one ahead to follow.",
     "sections": {
       "introduction": [
+        "A sheep in a dream often represents a desire to follow the group while questioning who is truly guiding you. The animal's natural instinct to stay close to the flock highlights how safety can come from simply joining others rather than leading alone. This gentle nature suggests you might be holding onto a sense of purity or trust, perhaps without realizing how easily that trust can be tested by the crowd.",
+        "The gentle tone of the image might soften the interpretation of blind conformity. If the sheep looks lost, it could signal an inner conflict about being led by someone who does not deserve your loyalty. Conversely, seeing a calm, docile sheep might suggest you are choosing gentleness over standing up for yourself, accepting the herd's direction even when it feels uncertain.",
         "A thick fog has come down over the hillside and you can just make out a sheep a few paces ahead. It walks toward a gap in the stone wall, stops to have a mouthful of grass and carries on along the wall instead. You follow for what feels like an hour. Eventually the two of you arrive at a wooden gate with your initials carved into the top rail. Your hand remembers how to open it before you recognize the field beyond."
       ],
       "general": [
@@ -9828,6 +10150,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lamb may put you close enough to feel the difference between a need for support and an impatient wish to get down.",
     "sections": {
       "introduction": [
+        "The dream of a lamb symbolizes a part of your soul that holds deep innocence yet remains vulnerable to harm. This image reflects an internal conflict where your purest qualities clash with the harshness of your daily reality. You may feel that your tender nature is constantly at risk of being exploited or misunderstood by a world that demands toughness.",
+        "Two distinct feelings reshape this meaning significantly. If the lamb appears calm and peaceful, it suggests your innocence is a source of strength and resilience rather than weakness. Conversely, if the lamb looks distressed or frightened, it indicates that your purity is currently under severe threat from external pressures. These emotional shifts reveal whether your vulnerability is a protective layer or a source of genuine pain, guiding your understanding of your own fragility.",
         "The lamb is all knees and warm breath inside your jacket. You have carried it from the far end of a field and your arms are beginning to ache. At the barn entrance it gives an astonishing sideways kick and lands on four shaky legs in the straw. You reach to scoop it up again. Before your fingers touch the wool it has crossed half the barn with a series of crooked leaps that make the farmer laugh out loud."
       ],
       "general": [
@@ -9889,6 +10213,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A flock of sheep can make a hundred separate decisions look like a single movement. Where were you when the first animal turned?",
     "sections": {
       "introduction": [
+        "A flock of sheep often represents a feeling of drifting into a community where you did not actively choose to join. This image suggests you are moving with the crowd, finding comfort in safety while perhaps losing sight of your own individual path. It highlights the tension between fitting in and staying true to your unique nature.",
+        "The sense of belonging might mask a deeper fear of standing alone or making a mistake by being different. Conversely, the lack of personal direction could signal an internal resistance to blindly following a group that feels too uniform. This contradiction shows how easily we accept safety over authenticity, sometimes without realizing it.",
         "You switch off the engine as the first few sheep come down the narrow lane. Five minutes later the car is an island in a moving sea of wool. A whistle sounds somewhere behind the hedge. The animals nearest the windshield turn sharply to the left while those farther down the lane keep coming straight ahead. For a moment you have a perfect view of a wave of understanding traveling backward through the flock, one pair of ears at a time."
       ],
       "general": [
@@ -9950,6 +10276,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black sheep may draw attention simply by standing among lighter animals. Pay close attention to who decides that this difference needs explaining.",
     "sections": {
       "introduction": [
+        "A black sheep in a dream often represents the pain of feeling fundamentally different from your family or the quiet loneliness of standing apart from the group. It captures the specific sting of being the one who does not follow the same rules or share the same values as those you love. This symbol can highlight a deep internal struggle between the desire to belong and the fear of losing your true self.",
+        "One feeling might be the sharp sting of rejection or the guilt of being the \"problem\" in the household. Another feeling could be a strong sense of relief, where finally having your own path is seen as a victory rather than a failure. The dream uses this image to show that being different can bring both isolation and a necessary, albeit difficult, independence.",
         "Your aunt unfolds a quilt at a family reunion. Every square contains a little white sheep stitched in wool except the one with your name under it. That animal is black, with a crooked silver bell around its neck. You wait for the usual joke from the far end of the table. Before anyone can speak your youngest cousin asks if she can have a black sheep too because it is the only one she can see clearly from her chair."
       ],
       "general": [
@@ -10011,6 +10339,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Counting sheep in a dream can turn a familiar bedtime ritual into a puzzle about when you have done enough to stop.",
     "sections": {
       "introduction": [
+        "Counting sheep before sleep often signals a mind that refuses to shut down, even when your body demands rest. This repetitive act usually stems from restlessness, where thoughts race ahead or loop endlessly, preventing you from actually sleeping. Instead of drifting off, you stay mentally awake, trapped in a cycle of distraction that feels both necessary and pointless.",
+        "The sheer number of sheep can highlight a specific conflict: the tension between needing sleep and an inability to stop thinking. This creates a feeling of weariness, as the effort to count becomes a barrier to relaxation. It suggests you are trying to calm yourself, yet the very act of counting keeps you in a state of gentle alertness rather than true stillness.",
         "At sheep number ninety-three you recognize the pink ribbon. The same animal jumped the fence at seventeen and again somewhere in the forties. You climb over the fence yourself and discover a neat little circular track leading back to the start. A woman in a striped green waistcoat with brass buttons is handing out ribbons to a dozen very energetic sheep. She looks delighted to see you and asks if you could take over the late shift while she gets some sleep."
       ],
       "general": [
@@ -10072,6 +10402,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A ladybug can draw your eye to one square inch of a much larger scene. What did you notice while you waited for it to move?",
     "sections": {
       "introduction": [
+        "A ladybug in a dream often signals that small, unexpected blessings are arriving to protect you from unseen troubles. These tiny, spotted creatures are known for bringing news that feels gentle and harmless rather than dramatic or loud. Their presence suggests that even the smallest positive events can help clear your path when things seem heavy.",
+        "This image might reflect a desire for safety in a chaotic world where you feel vulnerable. You may be waiting for a quiet moment of relief that does not require a big speech or a grand event. The feeling is one of gentle reassurance, where the world is working quietly in your corner. It implies that good fortune is likely to find you in ways that are subtle and comforting.",
         "You are reading a long letter written in blue ink from an old friend when the period at the end of a sentence begins to walk. It turns red in the light from the window. A ladybug climbs back along the line of handwriting and stops above the word visit. You read the sentence again. In your hurry to reach the news at the bottom of the page you had missed an invitation to spend a week by the sea."
       ],
       "general": [
@@ -10133,6 +10465,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A ladybug on your hand can interrupt a movement halfway through. The unfinished gesture may hold as much interest as the visitor itself.",
     "sections": {
       "introduction": [
+        "A ladybug on your hand often signals that a small good thing is about to happen or that you are following a helpful path. This tiny creature represents luck landing gently on you, suggesting a positive shift is imminent. It implies a protective energy or a quiet blessing guiding your current situation.",
+        "The feeling of surprise might show you are unprepared for a sudden kindness. Conversely, the feeling of calm indicates you are ready to receive this gift. These emotions help clarify whether the symbol means you are waiting for luck or if you have finally allowed yourself to welcome it.",
         "Your finger is poised above the last black key in a piano recital when a ladybug lands on the nail. You hold the note beneath your other hand and wait. The hall is so quiet that you can hear the soft creak of the bench as your teacher leans forward. The ladybug walks to the very tip of your finger, tests the polished key with two front feet and steps down. Somewhere in the back row a man lets out an enormous breath."
       ],
       "general": [
@@ -10194,6 +10528,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Many ladybugs can change the scale of a welcome. Remember how many you had seen when you first began looking for an exit.",
     "sections": {
       "introduction": [
+        "Many ladybugs in a dream often signal a period where small, pleasant events pile up faster than expected. Their bright red color and gentle movement suggest a season filled with unexpected kindness or hidden opportunities blooming around you. This abundance might feel overwhelming, yet it usually carries a protective energy that shields the dreamer from harm.",
+        "The sheer number of bugs can create a sense of being watched or followed, which might mirror a need to share good news with others. Conversely, their tiny size contrasts with the dreamer's own size, reflecting how one small act of kindness can ripple outward. This dynamic balance highlights the difference between feeling overwhelmed by a sudden influx of luck versus feeling blessed by a gentle, persistent flow of positive energy.",
         "The estate agent is particularly proud of the scarlet red wallpaper in the breakfast room. You lean closer to admire the fine black dots and a strip of red lifts away from the wall in a flurry of wings. Underneath is a perfectly ordinary coat of yellow paint. By the time you turn around the agent is holding out a pen and asking if you would like to make an offer on the house with all the current occupants included."
       ],
       "general": [
@@ -10255,6 +10591,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A ladybug flying away can give you just enough time to realize what you wanted to ask for. Which words were still waiting when it left?",
     "sections": {
       "introduction": [
+        "A flying ladybug often signals a missed opportunity or a wish that drifted away without your effort. The insect's sudden departure represents letting go of something hopeful because you felt powerless to stop it. This feeling of helplessness can make you question whether you truly chose to release it or if circumstances just took it away.",
+        "The insect's small size highlights how easily small hopes get lost in the wind. If the bug looks happy, you might feel relief that you finally let go of a burden. However, if it looks distressed, the dream suggests you are grieving the loss of a chance that never fully materialized. Both interpretations depend on whether the departure felt like an act of freedom or an accident.",
         "You have always known exactly what to wish for when a ladybug lands on you. Today there are two possibilities and you are still trying to phrase them as a single request when the red covers on its back spring open. A pair of astonishingly large wings unfolds. You watch the little insect sail over the balcony rail and disappear among the geraniums below. The sentence you had been looking for arrives in your head, beautifully complete, a second too late."
       ],
       "general": [
@@ -10316,6 +10654,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead ladybug can bring an unexpectedly tender pause to the business of clearing a room. Which part of the place became hard to leave?",
     "sections": {
       "introduction": [
+        "A dead ladybug often signals a small, sudden letdown or the realization that a specific hope is no longer viable. This tiny creature represents a minor joy that has unexpectedly faded, leaving you feeling a sharp sense of loss. The image of its fragility suggests that even small expectations can vanish quickly without much warning.",
+        "This feeling can mix with a fear that your overall luck has finally run dry. You might worry that this single small failure means nothing else matters or that you are losing your edge. However, if the bug feels still or lifeless, it may also reflect a need to let go of something that no longer serves you, turning a loss into a necessary release.",
         "The last heavy cardboard box is in the van and you have come back upstairs to make sure the windows are closed. A dead ladybug lies on the sill beside a tiny pencil mark. Years ago your daughter drew that line to show how tall a ladybug would have to grow to see the street. You had forgotten all about it. Downstairs somebody taps the horn twice and you are still standing there with a damp cloth in your hand."
       ],
       "general": [
@@ -10377,6 +10717,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A snail can give you two very different impressions of progress depending on whether you watch the next inch or look back at the whole trail.",
     "sections": {
       "introduction": [
+        "A snail often represents the tension between needing to move forward and feeling too slow for the demands around you. While its ability to carry its own shell suggests self-reliance, its pace can make others feel impatient or impatient with your journey.",
+        "This image highlights a conflict between internal patience and external pressure. One feeling might be pride in your steady, careful approach, while another is anxiety about being left behind. These opposing emotions shape whether the snail symbolizes resilience or a fear of falling behind others.",
         "The calendar on the crumbling white greenhouse wall has a snail on Monday. You go out to refill a leaky watering can and come back to find it halfway across Thursday. A thin silver line runs through the appointment you canceled on Tuesday and curls around your birthday twice. You pull up a crate to watch the rest of the journey. In the next hour the snail barely manages to get one horn past the edge of a printed sunflower."
       ],
       "general": [
@@ -10438,6 +10780,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A snail shell can turn an old home into something small enough to carry. Look inside before deciding what the emptiness means to you.",
     "sections": {
       "introduction": [
+        "A snail shell often signals a need for safety or a desire to retreat inward when the outside world feels overwhelming. It represents a protective barrier where you can rest, heal, or simply exist without pressure to move or perform. The spiral shape itself suggests that progress is possible, even if it happens at a very gentle, deliberate pace.",
+        "This imagery can also highlight a tension between wanting to grow and fearing the vulnerability required to expand. If the shell feels too small, it may point to feeling trapped by your own defenses or unable to share your inner world. Conversely, if it feels like a perfect, beautiful spiral, it suggests that your current isolation is a necessary part of building strength for future growth.",
         "You find a striped snail shell in the pocket of a coat you have kept since college. When you hold it up to the light there is a little staircase winding around the inside. A bicycle leans against the wall on the second landing and a familiar pair of boots stands outside the top door. You know immediately which apartment this is. The rent was absurdly cheap and you could hear the upstairs neighbor sneeze through two layers of plaster."
       ],
       "general": [
@@ -10499,6 +10843,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Many snails can make a change that took place overnight look as though it came from nowhere. Follow a few trails back to their beginnings.",
     "sections": {
       "introduction": [
+        "Many snails in a dream often point to a growing sense of impatience when things move too slowly, or a frustration with others who seem to lack urgency. Seeing their shells stacked together suggests that small, necessary steps are piling up, creating a burden that feels overwhelming to manage all at once. The sheer number of creatures emphasizes how time seems to drag while you wait for movement.",
+        "This image can also highlight a conflict between your need for speed and the reality of gradual progress. You might feel angry at processes that drag or at people who are too cautious, yet your own actions may still be limited by the same slow rhythm. The feeling of being stuck while others rush, or the exhaustion of watching delays accumulate, drives the meaning. Your anger might coexist with a hidden desire to force change, even if the situation remains stagnant.",
         "You promised the neighbors they could use your lettuce for the street picnic. At six in the morning you pull on a sweater and go outside with a colander big enough to bathe a cat in. Every lettuce has a small brown passenger. So does every stone along the path and every rung of the ladder against the shed. When you lean down to inspect the nearest snail you discover it is wearing a little paper number pinned to its shell."
       ],
       "general": [
@@ -10560,6 +10906,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Stepping on a snail may bring a small accident into painfully sharp focus. Start with what you knew before you looked down.",
     "sections": {
       "introduction": [
+        "Stepping on a snail often highlights a moment where a small mistake suddenly feels huge because you caught it. You might have known the object was there, yet your eyes missed it just before your foot landed. The sharp pain acts as a sudden alarm, freezing the action and making the error impossible to ignore. This focus turns a trivial slip into something that demands immediate attention.",
+        "The guilt of hurting the tiny creature can clash with a desire to move forward without getting stuck. You may feel torn between the need to apologize for the accidental injury and the urge to keep going. This tension creates a heavy burden where every step feels like a risk. The dream suggests you are learning to see the small things in your path that could cause a sudden, painful stop.",
         "It is dark on the path from the cinema and your friends are walking backward in front of you acting out the last scene. You are laughing so hard you have to stop for breath. A tiny crunch comes from under your left shoe. You lift your heel and see pieces of a snail shell shining on the pavement. Your friends have reached the corner by now. One of them comes back with a light and kneels down beside you."
       ],
       "general": [
@@ -10621,6 +10969,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A snail on your body can turn a few inches of skin into a long journey. Where did curiosity give way to a wish for distance?",
     "sections": {
       "introduction": [
+        "A snail on your body often signals a tension between needing to move slowly and the pressure to keep pace with others. The creature's sticky attachment represents a feeling that progress is being held back by your own careful, deliberate approach. This can feel like being weighed down by a constant, gentle reminder to be patient, even when the world moves faster.",
+        "This specific image creates a conflict between internal calm and external urgency. On one side, you might feel the grounding comfort of a steady, unhurried rhythm. On the other, you may sense the sting of appearing sluggish or unproductive. These shifting feelings highlight whether you are truly choosing this pace or resisting the urge to just keep going.",
         "You are posing for a portrait in a sunlit studio with your left arm resting along the back of a wooden chair. A snail emerges from the flowers on the windowsill and starts a slow journey toward your elbow. The painter is delighted with the effect of the light on its shell. You agree to keep still until she finishes the sleeve. Twenty minutes later she is still mixing a particular shade of green and the snail has reached your collar."
       ],
       "general": [
@@ -10682,6 +11032,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A parrot can carry a recognizable part of someone across a great distance. You might identify the owner of a laugh before the bird says a word.",
     "sections": {
       "introduction": [
+        "A parrot in a dream often points to how you feel you are repeating others' words without truly owning your own voice. It can suggest you are stuck in a cycle of gossip or simply echoing the opinions of friends and family rather than speaking from your heart. This bright, noisy bird with its mimicry highlights a disconnect between your inner thoughts and the words that finally leave your mouth.",
+        "The feeling of being trapped in someone else's script may hide a desire to finally break free from those expectations. Conversely, the bird's lack of original thought might point to a sense of powerlessness when you feel unable to express your true feelings. You might worry that others will judge your uniqueness because you seem too predictable or easily influenced by the crowd around you.",
         "The new barber keeps a green parrot on a stand beside the coat hooks. As he unfolds the cape the bird gives a short wheezing laugh followed by two sharp coughs. Your eyes fill with tears. It is the laugh of an uncle who lived above a bakery in the town where you grew up. The barber says the bird came with the shop. For the rest of the haircut you are thinking about how to make a parrot find something funny."
       ],
       "general": [
@@ -10743,6 +11095,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A talking parrot can make an ordinary sentence sound startling by moving it into a room where you would never have chosen to say it.",
     "sections": {
       "introduction": [
+        "A talking parrot often signals that you are caught in a loop of repeating thoughts or words that hold no personal meaning for you. It represents feeling like an echo, carrying on a message that others have already said rather than speaking from your own voice. This dynamic highlights a conflict between your desire to be heard and the reality of sounding like someone else.",
+        "While the bird might seem like a harmless source of distraction, the repetition can feel draining and exhausting over time. The lack of independent thought suggests a struggle with authenticity, where you feel forced to mimic others instead of expressing your true self. This disconnect creates a sense of emptiness, as the sounds come from outside you.",
         "You are holding a tray of empty glasses at your own retirement party when the parrot beside the microphone announces that you will be leaving as soon as you can afford it. Everybody laughs. You remember saying those exact words in the little office behind the photocopier on your third day in the job. That was thirty years ago. The bird cocks its head, looks directly at you and asks a perfectly reasonable question about what took you so long."
       ],
       "general": [
@@ -10804,6 +11158,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A parrot in a cage may direct your attention to the arrangements outside the bars. What would the bird find if it stepped through the door?",
     "sections": {
       "introduction": [
+        "A parrot in a cage often symbolizes a voice that feels trapped or unheard, where true freedom of expression seems impossible. The bird's vibrant color suggests that the person holds deep beauty or talent, yet the bars imply these gifts are restricted by someone else's rules. This image captures the pain of knowing what to say while lacking the power to speak it freely.",
+        "One feeling might be a sense of powerlessness, where the speaker feels they are merely repeating lines they did not write. Another feeling could be a hidden anger or resentment toward the situation that forces them to stay silent. These emotions shift the meaning from simple restriction to a deeper conflict about autonomy versus compliance. The dream asks whether the speaker wishes to break free or simply accept the current limits.",
         "Every Sunday you visit a conservatory where a blue parrot lives in an ornate brass cage. For months you have been trying to find the key. Today you notice that the little door swings freely at the touch of your finger. The parrot climbs to the threshold, looks out at a room full of marble statues and glass walls and returns to its perch. You spend the rest of the afternoon carrying a lemon tree across the tiles toward the cage."
       ],
       "general": [
@@ -10865,6 +11221,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A colorful parrot can make a room feel suddenly dull or reveal colors you had forgotten were there. Notice what changed when the bird moved.",
     "sections": {
       "introduction": [
+        "A colorful parrot often signals a burst of joy and a desire to express yourself freely. These bright, talking birds suggest a lively social season where new ideas or exciting news are arriving unexpectedly. The vivid colors represent a vibrant spirit that refuses to stay quiet or hidden.",
+        "However, this image can also reflect a nervous energy about sharing those thoughts with others. There might be a conflict between wanting to show off and fearing that the audience won't understand the message. The bird's lively nature contrasts with the worry that such bold expression could backfire or seem too wild for the current situation.",
         "The paint shop has a parrot instead of a color chart. You ask for a quiet blue for the long narrow hallway at home and the bird lifts one wing to reveal a deep turquoise stripe. The assistant mixes a sample while you look away. When you take the tin home and paint a square above the skirting board, an identical stripe appears on the old wall beneath it, right where your father once measured your height in bare feet."
       ],
       "general": [
@@ -10926,6 +11284,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A parrot flying away can leave you listening for a voice in places you have never thought to look. Who taught the bird its parting words?",
     "sections": {
       "introduction": [
+        "A parrot flying away often signals a secret finally escaping your control or a lost ability to speak freely. This bird represents a voice you once kept hidden, perhaps because you feared judgment or felt unsafe expressing true thoughts. The sudden departure suggests that what was once suppressed is now moving beyond your reach.",
+        "This image can also mean you have reclaimed the freedom to speak your mind without fear. If the bird leaves quietly, it might indicate that holding such a secret no longer serves your peace. The act of flight shows how the weight of silence is finally lifted, leaving behind a space for honesty or simply the loss of a specific, perhaps toxic, way of communicating.",
         "The kitchen window is open just wide enough for a green parrot to slip through while you are rinsing a cup. From the clothesline it calls out the phrase everyone in your family uses before a journey. Then it flies across the rooftops. At each chimney the voice becomes a little fainter until you can hear only the sound of running water behind you. You turn off the tap. Somewhere across the street a neighbor is calling the same words back."
       ],
       "general": [
@@ -10987,6 +11347,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A crab can make a determined journey look indirect. Keep an eye on where it ends up as well as the curious way it gets there.",
     "sections": {
       "introduction": [
+        "A crab in a dream often signals a defensive posture, where a person wraps themselves in a hard shell to protect a vulnerable inner self. It suggests that while outwardly someone may seem impenetrable or unapproachable, the underlying feelings are actually very sensitive and easily hurt. This sideways movement indicates that the individual is struggling to move forward or address problems directly.",
+        "The act of pinching reveals a specific conflict between wanting to connect and fearing rejection. There is a tension between the desire to reach out and the overwhelming need to keep others at a safe distance. This creates a cycle where closeness feels dangerous, so the person holds on tightly, often unintentionally hurting those around them. This behavior highlights a deep insecurity rather than true aggression.",
         "The harbor master has spread a paper map on a table in the sun. You are trying to show him the shortest way to your hotel when a crab climbs out of a bait bucket carrying the brass key to your room. It moves sideways across the map, pauses at a little square beside the church and disappears under the sugar bowl. On the other side of the harbor a bell begins to ring. You have been looking for that square since the first day of your holiday."
       ],
       "general": [
@@ -11048,6 +11410,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A crab pinch can concentrate a whole conversation into a few seconds of urgent negotiation. Notice what both of you were holding when the trouble began.",
     "sections": {
       "introduction": [
+        "A dream where a crab pinches you often mirrors a situation where someone latches onto a sharp remark or holds onto a grievance too tightly, turning a simple disagreement into a painful pinch. This image captures the frustration of feeling trapped by someone's refusal to let go of a specific wound or accusation. The dreamer feels their defenses are being exploited while they have no control over the pinch.",
+        "This feeling of being trapped highlights the emotional conflict between wanting to move forward and being held back by past grievances. If the dreamer feels helpless, it suggests they are currently overwhelmed by a person who refuses to forgive or move past an argument. Conversely, if the dreamer can easily pull away or ignore the pinch, it points to a growing ability to detach from painful interactions and stop letting others control their emotional state.",
         "You have promised to show your nephew how to persuade a crab to leave a blue bucket. You lower a piece of string and the crab takes hold of your thumb instead. The boy is fascinated. He wants to know how you will persuade it to let go of you. There is a painful little silence while you consider the question and the child produces a detailed pencil drawing of your predicament in the margins of his summer reading list."
       ],
       "general": [
@@ -11109,6 +11473,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A crab on the beach may introduce you to the next occupant of a place you thought you had all to yourself.",
     "sections": {
       "introduction": [
+        "A crab on the beach often points to a deep internal conflict between the need to move forward and the fear that doing so will cause you to get stuck or get hurt. Its sideways movement suggests a cautious approach, where every step requires significant effort and careful calculation. This creature naturally hesitates at the water's edge, mirroring how parts of us can feel hesitant to truly engage with the world.",
+        "The crab's sideways gait highlights a struggle against feeling trapped in a limited way of seeing things. The sandy shore represents a boundary where the safety of the deep water meets the vulnerability of the open air. This tension often means you are trying to assert yourself but are holding back because you are unsure if you are ready. It suggests a part of you is just beginning to emerge, testing the waters before fully stepping into the light.",
         "On the last evening of your holiday you walk down to see how much of the sandcastle has survived. The sea has carried off the drawbridge and left the tallest tower standing. A little crab comes out through a window you carved with the handle of a spoon. It carries a lump of wet sand down the front steps and drops it precisely where you spent the morning planting a row of flags made from old blue paper bus tickets."
       ],
       "general": [
@@ -11170,6 +11536,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A crab dinner can make the effort behind a pleasure unusually visible. Notice who was still working on the first claw when the plates were cleared.",
     "sections": {
       "introduction": [
+        "Eating a crab often symbolizes breaking through someone's tough defenses to reach a hidden truth or value inside them. It represents the effort required to pierce through layers of avoidance or resistance that protect a person from connection. This action suggests you are willing to do the hard work necessary to understand or heal that relationship.",
+        "The act of sharing the meal shows that the reward is mutual and worth the struggle. You may be seeking the joy that comes after overcoming a difficult obstacle together. The act of pulling out the \"tears\" highlights the need to remove the sharp, painful parts of a situation. This process turns a potentially damaging experience into something nourishing and shared.",
         "The waiter ties an enormous paper bib printed with anchors around your neck and sets down a crab the color of a ripe tomato. At the other end of the table your grandmother has already produced a perfect piece of white meat with a single twist of her fingers. You have managed to launch a fragment of shell into a stranger's wine. Without interrupting her conversation your grandmother slides her plate toward you and takes your unopened claw in exchange."
       ],
       "general": [
@@ -11231,6 +11599,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Many crabs may turn a short crossing into an exercise in timing. Where did the first clear path appear and who noticed it?",
     "sections": {
       "introduction": [
+        "Many crabs in a dream often symbolize a feeling of being held back by a crowded group where everyone pulls in different directions. Imagine a pot where each animal tugs at its neighbor, making it impossible for any single one to climb out. This image reflects an emotional struggle where collective pressure overrides individual potential, creating a sense of helplessness against the crowd.",
+        "The primary feeling here is frustration at losing personal agency to others' actions. However, if the scene feels chaotic rather than controlled, it might signal overwhelm from too many small defenses. Conversely, seeing the crabs struggle alone could mean you are isolating yourself from the group to avoid being dragged down. The interpretation shifts based on whether the crowd appears hostile or indifferent.",
         "You have ten minutes to get the morning newspapers from the ferry to the kiosk at the top of the steep harbor steps. Every step is covered in crabs. From the deck they look like a patchwork of brown tiles until the ferry whistle sounds and the whole staircase starts moving in several directions. The woman who sells coffee halfway up the hill lifts a hand to tell you to wait. She has seen an opening coming from the left."
       ],
       "general": [
@@ -11292,6 +11662,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A unicorn may give you the pleasure of seeing something extraordinary before you have to decide how to explain it to anybody else.",
     "sections": {
       "introduction": [
+        "A unicorn often stands for a rare, pure hope that seems too magical to exist in the real world. This creature represents a deep sense of innocence or a wish for something absolutely clean and perfect to appear in a life that is often messy. The dream suggests you are holding onto a feeling of wonder that might be fading, or perhaps you are secretly believing in a magic that others cannot see.",
+        "The sense of impossibility creates a tension between wanting to believe and knowing the truth. This conflict can feel heavy because the feeling is so strong it almost hurts to let go. The dream asks you to decide whether to protect that fragile light or let it fade into the ordinary reality around you.",
         "The grocer is weighing a bag of onions when a unicorn pushes its head through the open half of the shop door. The grocer reaches under the counter for an apple, adds it to your bill and carries on discussing the weather. You follow the animal out to the pavement with your receipt in your hand. It says one apple for the unicorn in perfectly ordinary blue ink. You fold the paper carefully and put it in the safest pocket you have."
       ],
       "general": [
@@ -11353,6 +11725,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white unicorn may tempt you to preserve a perfect scene. Notice which of you was willing to make the first mark on it.",
     "sections": {
       "introduction": [
+        "A white unicorn often represents a pure intention or a spiritual blessing you deeply wish to protect. This mythical creature embodies an idealized state of innocence that feels fragile and precious in your waking life. It suggests a part of yourself or someone you care about that remains untainted by the complexities of the world.",
+        "However, the image also highlights a fierce emotional conflict between protecting this purity and the fear that it will inevitably be lost. You might feel torn between holding onto this hope and the reality that such things can easily be broken. This tension creates a sense of anxious guardianship, where every action feels like a necessary defense against a potential collapse of that innocence.",
         "The valley outside the cabin has filled with snow overnight. A white unicorn stands between two pines with a long streak of red paint down its side. You hurry out to see what happened and find an open tin beside the little wooden sled you had planned to restore in the spring. The unicorn has been rubbing its shoulder against a freshly painted runner. It gives the sled a hopeful push in your direction and waits for you to climb aboard."
       ],
       "general": [
@@ -11414,6 +11788,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A ride on a unicorn may give you a wonderful view and very little say in where you are going. Which mattered more once you were underway?",
     "sections": {
       "introduction": [
+        "Riding a unicorn often signals a moment of pure, unguarded joy or a deep trust in something seemingly impossible. This dream suggests you are currently floating on a wave of optimism, perhaps ignoring the messy reality of daily life to enjoy a beautiful illusion for a brief time. It feels like being carried by a gentle current that lifts you above the usual burdens.",
+        "This feeling of weightlessness can sometimes mask a hidden fear of losing that magical connection. You might wonder if the ride will end soon, leaving you stranded on solid ground again. The dream reflects a delicate balance between embracing this rare gift of hope and worrying that it will inevitably fade, forcing you to confront the harder truths underneath.",
         "The riding instructor tells you to keep your heels down and look between the ears. There is a small problem with the second instruction. A long spiral horn fills your entire view of the obstacle course. You lean to one side and the unicorn turns neatly in that direction, steps through a gap in the rails and carries you down a lane lined with cherry trees. Behind you the instructor blows a whistle that grows steadily fainter until you can hear the bees."
       ],
       "general": [
@@ -11475,6 +11851,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black unicorn can challenge a story you thought you knew by heart. Listen to what the audience expects just before the creature appears.",
     "sections": {
       "introduction": [
+        "A black unicorn often represents a powerful, hidden strength that only appears when you are tired or feeling overwhelmed. It suggests you possess a unique magic that stays hidden because it comes from a place of deep sadness or difficult experiences. This rare creature embodies a resilience that is both beautiful and heavy to carry.",
+        "This image can mean you are afraid to admit that your greatest power is rooted in your pain. The shadow around the magic shows a fear that others might not understand or respect such a dark source of light. You might feel torn between embracing this inner force and fearing the vulnerability it requires to reveal it.",
         "The children in the theater have been practicing their boos all afternoon. On cue a black unicorn steps out of the familiar painted pine forest and walks to the very edge of the stage. Before anyone can make a sound it lowers its head and carefully lifts a little girl's dropped mitten on the tip of its horn. She thanks it in a loud clear voice. The actor playing the prince looks helplessly toward the wings for a new line."
       ],
       "general": [
@@ -11536,6 +11914,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A flying unicorn may introduce a second way to travel just when your own route seems settled. Remember what passed between you in the air.",
     "sections": {
       "introduction": [
+        "A flying unicorn often symbolizes a powerful, almost impossible dream or wish that you are currently trying to make come true. It represents an imagination that feels limitless, suggesting you possess a deep, magical faith in your ability to rise above everyday constraints. This image suggests that your inner spirit is capable of soaring higher than logic alone can explain.",
+        "However, the very impossibility of the creature can reflect a struggle with self-doubt or a feeling of being disconnected from reality. The sheer fantasy might indicate that you are pushing against boundaries that feel too rigid, perhaps because you fear failure or lack external support. This tension between soaring and the absurd nature of the beast shows how high hopes can sometimes feel dangerously fragile.",
         "The plane is cruising above a solid bank of clouds when a winged unicorn draws level with your window. It has a little leather mailbag strapped across its chest. You hold up the postcard you forgot to send from the airport and the animal nods solemnly. There is a slot beneath the window just wide enough for a card. In the space where the address should go you have written only the nickname your sister gave herself when she was six."
       ],
       "general": [
@@ -11597,6 +11977,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A phoenix can make a fresh start look magnificent and still have a few questions about where it used to live.",
     "sections": {
       "introduction": [
+        "A phoenix in a dream often signals a powerful internal renewal following a significant ending. This mythical bird represents the unique ability to rise again after something is destroyed or lost. The imagery of flames surrounding the creature suggests that the pain of the past is necessary for this transformation to happen.",
+        "The specific act of rising from the ashes connects to a deep desire for restoration. However, the feeling of heat can also bring anxiety about the intensity of the change. While some feel a renewed sense of hope and strength, others might feel overwhelmed by the speed of this new beginning. Both emotions shape how the symbol is experienced.",
         "Your town library has a phoenix at the dimly lit returns desk. The bird has brought back a book borrowed a hundred years ago and wants another by the same author. The librarian has found the original card in a drawer of forgotten readers. Everything matches except the photograph. In the picture the bird is a rather solemn blue with a long beak and today it has a crown of red feathers and a laugh that makes the shelves shake."
       ],
       "general": [
@@ -11658,6 +12040,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A rising phoenix may hold your attention longest in the awkward interval between the first stirring of ash and a confident lift into the air.",
     "sections": {
       "introduction": [
+        "A phoenix rising from the ashes often signals deep hope surviving a major crisis or a powerful recovery after a painful ending. This image suggests that what seemed like total destruction was actually a necessary reset for a new self to emerge. It frames the current situation not as a failure, but as a transformative moment that clears the way for something stronger.",
+        "The core feeling here is resilience rather than fear. While the fire might look destructive, the act of rising transforms that pain into fuel for growth. This shifts the meaning from simple survival to active renewal. The dreamer likely carries a quiet confidence that they can rebuild something meaningful from the ruins, even when the road ahead feels uncertain and the past weighs heavily.",
         "You have come back to the old theater to collect the brass numbers from the seats. In the middle of the blackened stage a shallow drift of ash begins to rise and fall as though somebody underneath it is breathing. A beak appears. Then a long red neck and two enormous folded wings. The phoenix gets halfway to its feet, sits down again and looks around for a minute with the dazed expression of a passenger who has slept past the last stop."
       ],
       "general": [
@@ -11719,6 +12103,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A phoenix on fire may keep you in the middle of an experience that everybody else is already describing as a wonderful new beginning.",
     "sections": {
       "introduction": [
+        "A phoenix on fire often signals a painful but necessary ending where the old self is burning away to make way for something new. This image captures the intense heat of transformation, where destruction feels like a forced sacrifice rather than a natural process. The fire represents the urgency of change, demanding that you embrace the pain of letting go.",
+        "This burning can feel overwhelming, yet it also holds the promise of rebirth. The contrast between the destruction and the future hope creates a complex emotional state of being torn between the comfort of the past and the necessity of the future. It suggests that while the current moment feels agonizingly hot, it is the only path forward.",
         "The night watchman at the observatory hands you a pair of dark glasses in a case. Through the great telescope you can see a phoenix on fire at the very edge of the roof. It has been burning since Tuesday. Visitors come up in small groups to hear the watchman's beautiful account of what will happen when the flames die down. You are the only person who seems interested in asking the bird how it feels about the present arrangement."
       ],
       "general": [
@@ -11780,6 +12166,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A phoenix feather may be the only visible trace of an extraordinary event. Who would know what it cost to bring that little piece home?",
     "sections": {
       "introduction": [
+        "A phoenix feather in a dream often signals a small but powerful reminder that recovery is already possible. It acts as tangible proof that past struggles have not destroyed your ability to rise again. This image suggests that even a single fragment holds the potential to restart your healing process without needing the whole thing to return to life.",
+        "The feeling of hope attached to this object shifts the meaning from one of loss to one of renewal. While some might see only a tiny, fragile piece, others feel a deep sense of gratitude for the gift of survival. This contrast highlights how the same object can feel either overwhelming or deeply comforting depending on whether the dreamer is currently in the midst of rebuilding or looking back.",
         "The lost property office has finally found your umbrella. When the clerk opens it to check for damage a long red feather floats down onto the counter. It is warm enough to leave a clear patch on the misted glass. You remember standing in the rain below a burning bird years ago and wondering whether any part of the evening would follow you home. The clerk asks if the feather belongs to you too. You take a surprisingly long time to answer."
       ],
       "general": [
@@ -11841,6 +12229,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A flying phoenix can shift your attention from what a traveler has survived to what they would like to do with an ordinary day of freedom.",
     "sections": {
       "introduction": [
+        "A flying phoenix in a dream often signals a powerful sense of freedom following a major rebirth or the regaining of inner strength. This mythical bird rising from ashes represents a fresh start that comes with immediate momentum and renewed energy. The imagery suggests that past struggles have transformed into a source of resilience rather than a burden.",
+        "This vision can also reflect a deep need to reclaim personal power after a period of loss or change. The act of flying implies a desire to rise above limiting circumstances and embrace a new chapter with confidence. Such a dream may indicate that you are ready to shed old identities and move forward with a renewed sense of purpose and vitality.",
         "You have spent weeks helping a phoenix exercise its wings in a disused brick railway shed downtown. Today the doors are open all the way and a crowd has gathered to watch the first flight. The bird clears the roof in one easy movement. Everybody looks up toward the mountains where the sun is turning the snow pink. The phoenix banks sharply in the opposite direction and follows the little train that takes children to the seaside for the summer."
       ],
       "general": [
@@ -11902,6 +12292,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A mermaid can bring two very different accounts of the same place into conversation. What seemed completely ordinary to her and extraordinary to you?",
     "sections": {
       "introduction": [
+        "A mermaid often represents a powerful pull toward emotions that live beneath the surface of everyday life. This creature embodies a longing for a deeper, more fluid connection that defies the rigid boundaries of the ordinary world. It suggests a part of you feels completely at home in the oceanic depths of feeling, yet stands apart from the surface reality.",
+        "The image of the mermaid highlights a tension between the land and the water, symbolizing how you might feel torn between social expectations and your true nature. You may feel drawn in by a sense of seduction or allure that challenges you to explore hidden depths. This duality creates an emotional conflict where you simultaneously crave immersion and fear the loss of grounding.",
         "You are sitting on the end of a newly repaired wooden pier trying to draw the town for a postcard. A mermaid surfaces beside your dangling feet and studies the sketch for a long time. Eventually she asks where you have put all the gardens. You point to the little park behind the post office. She laughs, borrows your pencil and fills the entire lower half of the page with a magnificent forest growing from the underside of the pier."
       ],
       "general": [
@@ -11963,6 +12355,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being a mermaid can make one part of your world astonishingly easy to navigate while turning a familiar doorway into a difficult destination.",
     "sections": {
       "introduction": [
+        "Being a mermaid often symbolizes a desire to live between two distinct worlds, where the water represents your emotional freedom while the land holds your responsibilities. This hybrid identity suggests you feel stuck trying to force yourself into a role that feels unnatural or too rigid for your true self. You might long to escape the constraints of social norms that ignore your deeper, more fluid nature.",
+        "The sense of freedom usually highlights a need to express feelings that feel trapped or suppressed in daily life. However, if the water feels shallow or dangerous, it may indicate anxiety about losing stability or grounding yourself completely. This tension shows you fear that embracing your unique spirit could leave you without a solid place to stand or be understood.",
         "Your first thought on waking as a mermaid is that you are going to be late for choir practice. You can see the church clock through six feet of dark green harbor water. One movement of your tail takes you across the entire bay and you arrive beneath the church steps with twenty minutes to spare. There are fourteen steps. You have climbed them every Wednesday for years and you have absolutely no idea how to manage the first one."
       ],
       "general": [
@@ -12024,6 +12418,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A singing mermaid may catch your attention with a beautiful voice and keep it with a tune you thought nobody else remembered.",
     "sections": {
       "introduction": [
+        "A mermaid singing in a dream often signals a powerful lure, something beautiful and alluring that pulls you toward a choice or desire you might not be ready for. This enchanting voice represents a temptation where the cost of following it remains unknown, tempting you to ignore the risks involved.",
+        "The melody itself acts as a trap, promising a reward that might actually lead you into trouble or away from your goals. While the allure suggests a hidden beauty, the underlying warning highlights a deep fear of being misled by things that seem perfect at first glance. This contrast creates a tension between your attraction and your need for caution.",
         "At the end of the night shift you step outside the harbor café to empty the tip jar into your pocket. A woman is singing beneath the landing stage. The melody is the one your mother used to hum while waiting for the kettle, complete with a little hesitation before the high note. You lean over the rail and see a bright green tail turning in the dark. For the first time in your life you hear the second verse."
       ],
       "general": [
@@ -12085,6 +12481,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A mermaid tail may attract admiration long before anyone asks how it feels to move in it. Where did you first have enough space to try?",
     "sections": {
       "introduction": [
+        "A mermaid tail often symbolizes a powerful transformation where a part of you feels it must change to belong to the deeper waters of emotion. This imagery suggests you are integrating feelings that once seemed impossible to carry on land, allowing you to move through life with a new, fluid sense of belonging.",
+        "However, the idea of not being able to walk away highlights a specific conflict. It may represent the fear that accepting these deep emotions means losing the ability to function normally or connect with others as you did before. The tail forces a choice between staying dry and grounded or diving into a state where you can no longer simply stand up and leave.",
         "The costume maker has stitched hundreds of blue sequins onto a long mermaid tail for the school pageant. You sit on the edge of the swimming pool while a row of parents take pictures. A sequin comes loose and you reach to press it back into place. To your astonishment you can feel the tip of your finger through the scale. The tail makes a small movement of its own and sends a sheet of water over the front row."
       ],
       "general": [
@@ -12146,6 +12544,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Talking to a mermaid can make an ordinary word sound strange enough to deserve an explanation. Which of you asked the more difficult question?",
     "sections": {
       "introduction": [
+        "Talking to a mermaid often symbolizes a deep connection to your inner wisdom or hidden instincts. This imagery suggests a dialogue with the part of you that holds secrets, intuitive insights, or feelings that feel too vast for ordinary daily language. It represents a bridge between conscious thought and a more fluid, subconscious understanding.",
+        "The act of speaking implies you feel capable of hearing this guidance, yet the setting remains mysterious and untamed. You might be wrestling with whether to trust these strange whispers or dismiss them as fantasy. The water's nature can shift whether you feel the message brings clarity or a sense of being lost without a solid footing.",
         "A mermaid leans against the harbor wall and asks you to explain an umbrella. You tell her it is a little roof you can carry around when water falls from the sky. She wants to know why people who travel hundreds of miles to spend an afternoon in the sea are so anxious to stay dry on the walk home. You sit down on a coil of rope. You had intended to ask her the secret of breathing underwater and now you have a great deal to think about."
       ],
       "general": [
@@ -12207,6 +12607,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fairy may reveal a hidden use for something you were just about to throw away. Watch what she chooses from the objects within reach.",
     "sections": {
       "introduction": [
+        "A fairy in a dream often points to a desire for simple, effortless magic or a hidden helper to solve a difficult problem. These tiny beings represent a wish that life's heavy burdens could be carried by something small and invisible, turning a hard struggle into a playful game. They embody the lingering belief that wonder still exists outside of daily routine.",
+        "However, the presence of mischief or hidden tricks within that beauty introduces a different tension. This suggests you might be struggling with whether a seemingly positive force is actually playing a cruel joke on your situation. The conflict lies in trusting a magical savior while simultaneously fearing that the same magic could lead to unexpected chaos or disappointment.",
         "The bathroom fitter has been trying to work out why a row of tiles beside the bath glows faintly after dark. He lifts the loose one at the end and discovers a fairy sitting at a table made from an old plastic toothpaste cap. She has been using the light from the hallway to mend a pair of stockings. Before you have time to introduce yourself she asks if the two of you could move a little to the left."
       ],
       "general": [
@@ -12268,6 +12670,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fairy godmother can put an extravagant offer beside an ordinary obstacle. What did you need before you could say yes to the evening?",
     "sections": {
       "introduction": [
+        "A fairy godmother appearing when you are most in need usually signals a deep reliance on the belief that an external force will rescue you from your current struggle. This feeling often masks a significant internal conflict between wanting to be saved and secretly fearing that you will never actually receive that help.",
+        "If you feel grateful, it suggests you are simply ready for a break from a heavy burden. However, if you feel resentful or distant, it indicates you may be resisting the change because it threatens your current sense of control. The dream reflects your complex relationship with hope versus the fear of losing your own agency.",
         "The fairy godmother has filled your hallway with dresses and is explaining the difference between two kinds of silk when you finally manage to interrupt. The invitation to the opera has been on the fridge for three weeks. You have a perfectly good dress. What you need is someone to cover the last two hours of your shift at the bakery. She puts away her wand, rolls up her sleeves and asks where you keep the little bags for the almond biscuits."
       ],
       "general": [
@@ -12329,6 +12733,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Fairy dust invites an experiment with quantity. The first few grains may give you a better idea of what you wanted than the whole jar.",
     "sections": {
       "introduction": [
+        "Fairy dust often represents a fragile hope or a belief that keeps things moving despite difficult odds. This shimmering substance suggests a spark of magic or luck that allows you to see possibilities where others see only obstacles. It acts as a gentle reminder that small acts of faith can turn a boring day into something extraordinary.",
+        "The feeling of this dust fading might signal a fear that your current optimism is too thin to last. You could worry that once the spell breaks, the hard work you did earlier will feel completely wasted. The conflict lies between trusting the magic and fearing the moment the enchantment disappears and reality sets in again.",
         "The instructions on the jar recommend one pinch for a particularly stubborn desk drawer. You sprinkle a little fairy dust over the desk where your father kept his maps. The drawer slides out beautifully and continues across the room at the height of your waist. Behind it come the other five drawers, a folding ruler and a small gray cat who appears to have been sleeping on the blotter. You check the label for instructions about getting things down again."
       ],
       "general": [
@@ -12390,6 +12796,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being a fairy may let you discover how much ordinary work goes into another person's experience of magic. Which job did you choose for yourself?",
     "sections": {
       "introduction": [
+        "Being a fairy in a dream often symbolizes a deep desire for a sense of lightness and freedom from the crushing weight of daily obligations. It suggests the mind is yearning to escape the heavy responsibilities that feel like lead chains dragging down every step of the way. This image points toward a need to reclaim a sense of wonder and unburdened creativity that feels lost in the grind of ordinary life.",
+        "This feeling of weightlessness can also reveal a conflict between wanting to play and needing to work. The shift from pure joy to a more serious, grounded state might show the tension between needing to stay in the moment versus having to face harsh realities. Both emotions coexist, creating a complex inner struggle where the dreamer hopes to keep a piece of magic while still navigating the practical world.",
         "Your wings fit through the letter slot with half an inch to spare. Inside the apartment a little boy has left a note asking you to fix the broken wheel on his wooden truck. Underneath it his parents have added a list of things that need doing around the house. You sit on a spool of thread and read all the way down to the part about the bathroom ceiling. Your shift as a fairy is supposed to end at sunrise."
       ],
       "general": [
@@ -12451,6 +12859,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An evil fairy can make a generous offer sound just a little wrong. Pay attention to the exact wording of the condition and who found it funny.",
     "sections": {
       "introduction": [
+        "An evil fairy represents a situation where something charmingly attractive masks a dangerous underlying reality. This enchantment often acts as a trap, luring you closer before a hidden bite reveals its true intent. The beauty is deceptive, hiding a curse or a past wound that still affects your present safety.",
+        "This imagery suggests you might feel enticed by a person or opportunity that looks perfect but feels wrong on a deeper level. The charm creates a conflict between your desire to accept the offer and your intuition warning you of the cost. You are likely torn between the sweet promise and the fear that accepting it will trap you in a situation you cannot escape.",
         "At your birthday dinner a fairy offers you the gift of always knowing the right thing to say. Everybody applauds until your brother asks if you like the cake. You hear yourself deliver a graceful speech about the skill of the baker and the thoughtfulness of the guests. Your brother cuts another slice. You spend the rest of the evening trying to find a way to tell him that you have always hated coconut and the fairy keeps laughing into her napkin."
       ],
       "general": [
@@ -12512,6 +12922,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A genie can give you the rare experience of being asked what you want before anybody explains what is possible. How long did it take to answer?",
     "sections": {
       "introduction": [
+        "A genie in a dream often speaks to wishes that sit deep inside but remain unspoken. This hidden power waiting to be released suggests a desire for control or a magical solution to a difficult situation. The dreamer may feel stuck, longing for a sudden shift in circumstances that feels too large for normal effort.",
+        "Getting exactly what you asked for brings a distinct emotional price. A feeling of entitlement can mix with anxiety about losing one's own agency once the wish is granted. The dreamer might fear that solving a problem too easily will make them feel powerless or guilty. The genie represents both the hope of a miracle and the worry of unintended consequences.",
         "You find a genie in the customer service department of a large furniture store. He has a numbered ticket just like yours and is trying to get a refund on a folding bed. The queue hardly moves. By the time the number on the board changes you have told him about the spare room, the long argument over wall colors and the reason you have been putting off buying anything to go in it. He offers you a wish and asks whether you would like a minute."
       ],
       "general": [
@@ -12573,6 +12985,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wish granted in a dream gives you a chance to experience the consequences of your own wording. What did you want to change once it worked?",
     "sections": {
       "introduction": [
+        "A dream about a genie granting wishes suggests you are standing at a crossroads where a powerful force is ready to fulfill a deep desire. This scenario often reflects an internal decision about what you truly want versus what society expects you to want. The genie represents a latent power you already possess within yourself, waiting to be unlocked.",
+        "The moment of granting the wish highlights the tension between immediate relief and long-term consequences. Some feel the excitement of having control, while others fear the responsibility of choosing a path that might not be sustainable. This conflict shows whether you are looking for magical shortcuts or embracing your own ability to create change through your own will.",
         "Your first wish is for an extra hour every morning. The genie hands you a clock with a thirteenth number and the next day you enjoy a wonderful leisurely breakfast. By Wednesday somebody has discovered the extra hour and booked you a meeting. On Friday it is full of errands. You summon the genie to discuss your second wish and find him waiting in the hall with a little hand-painted sign hanging from his neck that says the office opens at thirteen."
       ],
       "general": [
@@ -12634,6 +13048,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A genie in a lamp can turn the modest job of cleaning an old possession into a negotiation with its previous occupant.",
     "sections": {
       "introduction": [
+        "A genie in a lamp often symbolizes untapped potential or a hidden resource waiting to be activated. This image suggests that something powerful exists within you, sleeping just beneath the surface, ready to be brought to life through a deliberate action like rubbing the container. It frames current limitations not as permanent barriers, but as the natural state of a force that requires a spark to function.",
+        "The feeling of being trapped might clash with the excitement of freedom. If you feel stuck, the lamp acts as a reminder that your circumstances are temporary, holding only until you choose to reach out. Conversely, fearing the unknown power could make you hesitate to break the seal. One feeling pushes you toward release, while the other keeps you safe from the responsibility of unleashing such energy.",
         "You are polishing a lamp for a neighborhood sale when a small voice asks you to go easy around the handle. A genie emerges in a cloud of lavender smoke carrying a stack of rent receipts. According to the top one he has been living in the lamp since your grandmother was a girl. He is perfectly happy with the accommodation. What concerns him is the cardboard price tag you have tied around the spout with a piece of red wool."
       ],
       "general": [
@@ -12695,6 +13111,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An angry genie may have a very particular grievance. Listen for the word that changed the conversation before you try to make sense of the thunder.",
     "sections": {
       "introduction": [
+        "An angry genie in a dream often symbolizes power you have released that you now find impossible to control. This feeling can arise when a desire or action you took backfired, creating consequences you did not plan or foresee. The genie represents that energy, while its anger shows the gap between your intent and the result.",
+        "This image highlights a conflict between your desire to act and the reality of losing control. You might feel trapped by your own choices, wondering how you ever let such a force loose. The emotion suggests a need to find a way to regain authority over the situation, even if the genie remains wild and unpredictable.",
         "All you have done is ask the genie to move the sofa six inches to the left. The windows rattle, the curtains stand straight out from the wall and a tremendous voice announces that this is the last time. You look down. On the carpet are dozens of little dents tracing the journey of the sofa around the room. The genie takes a pencil from behind his ear and asks you to draw a circle around the position you liked best."
       ],
       "general": [
@@ -12756,6 +13174,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Becoming a genie can put you in charge of everybody's good fortune while leaving one surprisingly difficult question about your own time.",
     "sections": {
       "introduction": [
+        "Becoming a genie in a dream often highlights the pain of having immense power while feeling trapped by other people's demands. This transformation suggests you are currently serving others' needs so thoroughly that your own desires have been completely overlooked. The image of granting infinite wishes while your own go unfulfilled creates a deep sense of powerlessness.",
+        "This conflict reveals a struggle between being useful and being free. While your ability to help others feels rewarding, the lack of personal choice becomes a heavy burden. You may be longing to break free from this cycle, where your strength is a tool for others rather than a source of your own liberation.",
         "Your first customer wants a bicycle and you produce a beautiful green one with a bell shaped like a strawberry. Word gets around quickly. By lunchtime the line outside your lamp stretches past the post office and somebody has set up a stall selling refreshments. A young woman at the front takes one look at you and uses her only wish to give you the afternoon off. You find yourself standing in the middle of town with an empty shopping bag and no plans."
       ],
       "general": [
@@ -12817,6 +13237,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wizard may offer a shortcut to understanding something difficult. Notice whether you wanted the answer itself or a chance to learn how it was found.",
     "sections": {
       "introduction": [
+        "A wizard in a dream often represents your inner wisdom or a guiding force that holds secrets you have yet to share. This figure might symbolize a mentor figure in your life, someone who teaches you how to change difficult situations into something meaningful. It can also reflect the part of you that possesses deep knowledge but feels hesitant to speak it aloud.",
+        "The power to transform suggests you are currently in a phase where old habits must shift to make room for new growth. This feeling of holding hidden knowledge often creates tension between wanting to reveal your full potential and fearing the consequences of being misunderstood. The wizard may simply be a reminder that your true strength lies in the quiet understanding that guides your actions.",
         "The wizard works out of a small office above a laundromat. You have climbed three flights of stairs to ask where you left the ring your father gave you. The wizard unrolls a complicated chart of the heavens, checks the position of several stars and asks you to describe the last time you washed a sweater by hand. Five minutes later you are downstairs looking between two machines with the help of a woman who has worked there for twenty years."
       ],
       "general": [
@@ -12878,6 +13300,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being a wizard can make a difficult skill feel as natural as turning a page. Who expected you to explain the part you usually do without thinking?",
     "sections": {
       "introduction": [
+        "Being a wizard in a dream often signals a moment of realizing your own potential to shape your reality. It suggests you are finding a sense of mastery over a chaotic situation or taking full responsibility for positive changes you can create. This feeling represents a shift from feeling powerless to trusting your unique abilities.",
+        "The imagery of casting spells or transforming objects highlights a desire for control rather than fear. However, the weight of such power can feel overwhelming if you lack the confidence to wield it. This creates an internal tension between your growing capability and your hesitation to use it. You might be ready to lead but still unsure if you are truly prepared for the burden of that authority.",
         "You can make a waterfall run uphill with a small movement of your wrist. It is your favorite thing to do before breakfast at the castle and you rarely bother to put on shoes for the occasion. Today there are twelve students waiting on the bank with notebooks open. One has brought a ruler to measure the angle of your hand. You demonstrate the movement slowly and a single drop of water rolls about an inch up a mossy stone."
       ],
       "general": [
@@ -12939,6 +13363,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An evil wizard may have the power to change the rules just as you learn them. Find the first thing in the dream that stayed where you put it.",
     "sections": {
       "introduction": [
+        "An evil wizard in a dream often signals a fear that someone with deep knowledge is using their power against you. This figure represents a manipulator who understands your weaknesses but chooses to exploit them rather than protect you. It feels like being trapped by someone whose mind is far too sharp for your own to understand.",
+        "The feeling of powerlessness might mean you sense a hidden agenda at work in your life. Conversely, seeing the wizard as a threat could simply mean you feel you are losing your own moral compass. You might worry that your actions are being twisted by others, leaving you feeling powerless to stop a planned betrayal.",
         "You have to climb a hundred steps to leave the wizard's tower. Every time you reach ninety he adds a fresh marble landing complete with a portrait of himself in a different hat. On the seventh landing there is a small boy drawing mustaches on the portraits with a piece of chalk. He shows you the back of the frame. Somebody has been keeping a careful tally of the steps there and you have already climbed more than six hundred."
       ],
       "general": [
@@ -13000,6 +13426,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An old wizard may bring you back to the pleasure of having someone to ask. What happens when the person with all the answers wants yours?",
     "sections": {
       "introduction": [
+        "Seeing an old wizard suggests your mind is seeking guidance from someone who has faced life's challenges long before you. This figure often represents the calm, steady voice inside you that knows how to navigate difficult times without panic. Their presence usually signals that you are ready to listen to a perspective you haven't fully explored yet.",
+        "The specific quality of their age points to a conflict between your youthful impatience and the need for deeper understanding. While you might feel a strong urge to solve problems quickly, their wisdom invites you to slow down and trust that answers often arrive only after much waiting. This shift from urgency to patience is the core of why this dream feels so significant.",
         "The old wizard has finally agreed to show you the trick with the moon. You travel all day to his cottage with the same yellow notebook you used as a child. Two cups of tea later he is still looking for his glasses. At last he pushes a heavy brass instrument across the table and asks whether you can remember what he did with it last time. Outside the window a silver crescent is beginning to rise above the hedge."
       ],
       "general": [
@@ -13061,6 +13489,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wizard casting a spell can give you a clear before and after. Which part of the room changed first and who noticed it?",
     "sections": {
       "introduction": [
+        "A wizard casting a spell often signals a major turning point where unseen forces begin to reshape your life. The act of shaping invisible energy suggests you are taking powerful, perhaps mysterious, action to alter your current situation. This could mean you are actively influencing your reality in ways that feel profound but not yet obvious to others.",
+        "This power might also represent an internal shift where you finally feel capable of changing your own destiny. However, if the spell feels distant or cold, it could reflect a fear that your influence will be misused or misunderstood. You might worry that your efforts are too abstract for people to truly understand or value. The core tension lies between feeling empowered by this power and fearing the consequences of its hidden nature.",
         "The town council has been arguing about the route of a new road for so long that the caretaker has stacked chairs around everybody still speaking. A wizard in a raincoat stands up at the back and murmurs three words into his sleeve. A tree grows through the middle of the map. Its branches fill the room with the smell of apples and the council members discover that they are sitting in the orchard they have spent the evening discussing."
       ],
       "general": [
@@ -13122,6 +13552,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about a snake and a baby can make you acutely aware of your responsibility for someone small. It cannot tell you that a child is in danger.",
     "sections": {
       "introduction": [
+        "Snakes in dreams often symbolize hidden fears or sudden changes that feel threatening to a new beginning. Seeing one near a baby can highlight a deep anxiety that something precious is unsafe. This image creates a tension between wanting to protect a fragile life and feeling trapped by instinctual warnings. The snake acts as both a guardian and a potential danger.",
+        "This conflict shifts depending on whether the creature appears calm or aggressive. If the snake watches closely, it might represent a need for cautious observation. However, if it coils tightly around the infant, the dreamer may feel overwhelmed by responsibility. The presence of the baby suggests the fear stems from a recent change, making the warning feel immediate and personal.",
         "The baby monitor shows a quiet room with a striped blanket folded over the end of the crib. You are halfway through washing a bottle when one of the stripes moves. On the little screen a snake seems to be traveling toward the baby's foot. You call your sister into the kitchen. She looks through the window behind you and points to a reflection on the glass of the monitor. The snake is on the television in the next room."
       ],
       "general": [
@@ -13183,6 +13615,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A snake in your house may draw a surprisingly precise map of where you feel comfortable and where you would prefer to have company.",
     "sections": {
       "introduction": [
+        "A snake coiled near a house often signals a hidden danger or a necessary shift within your inner circle. The creature represents a threat that might be lurking inside a trusted relationship, while the house symbolizes the safety and stability of your personal life. Seeing the snake suggests that a familiar dynamic has suddenly felt threatening or that a transformation is occurring beneath the surface of your daily routine.",
+        "The specific image of the snake suggests a need for vigilance regarding someone you love or respect. This feeling of unease often means you are sensing a subtle change in how people treat you or within your own home. Yet, the presence of the house also offers a sense of protection, implying that even if things feel risky, your foundation remains strong enough to withstand the situation. The dream invites you to observe these changes without rushing to judgment.",
         "The removal van has gone and you are unpacking the last box of plates. A snake slides out of a gap beneath the dishwasher, crosses the floor and disappears through a door you had taken for a cupboard. Beyond it is a narrow passage running the full length of the house. Every room has a second entrance along this corridor. You can see a thin strip of light beneath the door to the bedroom where your partner is assembling a wardrobe."
       ],
       "general": [
@@ -13244,6 +13678,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of a snake during pregnancy can be unsettling. The image cannot tell you whether you are pregnant or how a pregnancy will unfold.",
     "sections": {
       "introduction": [
+        "A snake and pregnancy in a dream often signal a deep protective instinct over something vital that is currently growing within you. The creature represents a potent, sometimes frightening, force of nature you are closely guarding. Your anxiety stems from fearing that this new development might be threatened or damaged by outside forces. You feel compelled to shield the vulnerable life inside, even if the danger feels overwhelming.",
+        "This mix of fear and care highlights a conflict between trusting the process and worrying about harm. The snake's movement suggests an internal change you cannot control, while the pregnancy symbolizes the value you are trying to preserve. One feeling drives you to hide the situation, while the other urges you to face the reality of the growing threat. Both emotions are valid responses to guarding something precious while it is fragile.",
         "You are expecting a baby in the dream and have decided to tell your family at lunch on Sunday. A green snake is curled around the little square marked Sunday on the kitchen calendar. Every time a relative comes in for a cup of tea the snake uncoils and moves forward by a week. By the time your sister goes home the kitchen calendar is showing December and you have told absolutely nobody. You feel an enormous rush of relief."
       ],
       "general": [
@@ -13305,6 +13741,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about a baby dying can feel devastating. It cannot predict a death, and the presence of a frightening image says nothing about your wishes for a child.",
     "sections": {
       "introduction": [
+        "A baby and death side by side often signal a painful but necessary transition where an old identity or life phase is ending just as a new, vulnerable chapter begins. This pairing suggests that the end of something significant creates the space for something new to emerge, even if the contrast feels stark or unsettling. It highlights how closure and creation can happen simultaneously in the human experience.",
+        "The delicate nature of the new life contrasts sharply with the finality of the end, creating a tension between hope and fear. One might feel a surge of relief that a difficult era is finally over, while simultaneously fearing that the arrival of a new responsibility or change will be overwhelming. These opposing emotions reflect the inner struggle of letting go while trying to hold onto the past.",
         "You wake inside the dream to a house full of people speaking very softly. Someone tells you the baby has died. You try to ask which baby and nobody seems to understand the question. Then you hear a little hiccup from the next room, the familiar sound that used to follow a long feed. You are halfway down the hall when you wake for real. For a few moments the first thing you want is to hear that sound again."
       ],
       "general": [
@@ -13366,6 +13804,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of death and fire can be deeply unsettling. Start with whether the fire caused the loss, marked a farewell or simply lit the room where you heard the news.",
     "sections": {
       "introduction": [
+        "Death and fire together often signal a necessary end where destruction clears the way for a fresh start. Imagining something burning up is a powerful metaphor for letting go of an old life or belief system. The heat represents a cleansing force that rids you of pain, while the death aspect highlights the loss of identity or past habits.",
+        "This combination suggests that the change feels intense, almost violent, yet it is also deeply transformative. The fear of the fire mirrors the anxiety of losing who you were, while the hope in the ashes shows confidence that a better version of yourself will emerge. It is a narrative of total reset, where the pain of the ash is required to make the new bloom possible.",
         "You have returned to the village for the funeral of a man who used to mend everybody's clocks. At dusk the neighbors begin lighting candles in the windows. From the bridge it looks as though the entire street is on fire. You run back toward the houses and find a woman cupping her hands around a single flame to keep it alive in the wind. She offers you a match and asks if you remember the sound of his shop."
       ],
       "general": [
@@ -13427,6 +13867,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Teeth and blood in a dream can make an ordinary conversation feel suddenly exposed. Notice whether you first wanted privacy, reassurance or a chance to keep speaking.",
     "sections": {
       "introduction": [
+        "Teeth and blood appearing together in a dream often signal a deep fear that letting go of something essential will cause real harm. This image suggests a painful loss where vital parts like confidence, health, or one's voice are sacrificed to achieve a goal. The dreamer worries that speaking out or acting decisively will leave them physically or emotionally drained.",
+        "One feeling here is the terror of losing control over one's own power and vitality. The dream reflects a concern that necessary actions will drain what makes life meaningful. A second feeling is a lingering sense of guilt for the damage caused by those actions. These emotions shift the meaning from pure aggression to a complex fear of the consequences of necessary sacrifice.",
         "The toast at your brother's wedding is going well until you reach the line that took you three nights to write. A front tooth shifts against your tongue. You raise a white napkin to your mouth and find a bright spot of blood on it. Across the table your brother mouths the next three words. He has heard you practice so many times he knows the whole speech by heart. For a moment you wonder if you can finish it together."
       ],
       "general": [
@@ -13488,6 +13930,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about fire and water can turn on a small adjustment. Did you want the flame to go out or the water to get hot enough?",
     "sections": {
       "introduction": [
+        "Fire-and-water in a dream often symbolizes the inner struggle between opposing drives, like passion clashing with emotion or destruction fighting for balance with renewal. This mixture suggests you are currently navigating a situation where two powerful, contradictory energies are colliding within you. It is not necessarily a sign of chaos, but rather a moment of tension where these forces cannot easily be separated.",
+        "The specific combination creates a feeling of being pulled in opposite directions, leaving you unsure which path to follow. One element might represent the need for change or heat, while the other offers cooling calm or stability. The dream asks you to notice how these contrasting feelings coexist without immediately cancelling each other out. It highlights the complexity of holding both extremes while trying to find a stable ground in the middle.",
         "You are preparing tea for a long table of guests on the bank of a river. The kettle hangs over a small fire and the water inside it is almost singing. Every time a boat goes by a little wave comes ashore and puts out half the flames. The guests are beginning to look at their watches. A woman at the end of the table takes off her shoes and moves the whole arrangement three feet farther up the bank."
       ],
       "general": [
@@ -13549,6 +13993,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Water inside a house may give you a surprisingly quick answer about which belongings matter most. Remember the first object you lifted out of its path.",
     "sections": {
       "introduction": [
+        "A house in a dream often represents your personal life and the foundations that hold your memories together. When this home is flooded with water, it suggests that deep emotions are rising within your private world, potentially overwhelming the sense of stability you once built. This image captures feelings that are gathering strength beneath the surface, ready to spill into your daily reality.",
+        "The water acts as a powerful metaphor for emotions that feel too strong to contain. If the flood feels dangerous, you might be struggling with a sudden wave of grief or anxiety that threatens to disrupt your sense of security. However, if the water flows gently, the same scene can point to healing, where hidden emotions are finally being acknowledged and allowed to clear the air.",
         "A wooden spoon floats through the sitting room on its way to the hall. You follow it and discover that the entire ground floor is under three inches of perfectly clear water. There is time to carry one box upstairs before the water reaches the bottom shelf of the bookcase. You walk straight past the expensive camera equipment and pick up a battered carton of recipe cards in your mother's handwriting. Upstairs the neighbors have already started making a space for it."
       ],
       "general": [
@@ -13610,6 +14056,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The sun and moon in one sky may give you a rare view of two parts of life that usually take turns. Who was awake to see both of them?",
     "sections": {
       "introduction": [
+        "The sun and moon together in a dream often suggest a powerful balance between your logical mind and your intuitive spirit. Seeing both celestial bodies share the same sky means your clarity and your inner knowing are currently aligned in a way that feels harmonious. This imagery can indicate a time when you are using reason to support your instincts, or vice versa, creating a complete picture of reality.",
+        "This combination usually reflects a need to accept that both light and dark are essential parts of a whole cycle. If you feel overwhelmed by logic, this dream reminds you that your intuition holds deep wisdom. Conversely, if you feel lost in feeling, the sun offers a grounding force. The dream highlights that your mental and emotional sides are not fighting each other, but rather working together under one unified sky.",
         "You are setting the table for breakfast when your partner comes home from a night shift carrying a loaf of bread. A huge yellow sun fills the window above the sink. On the opposite wall the moon shines through the curtains with such brilliance that every spoon on the table casts two shadows. You sit down facing each other for the first time in a week. Neither of you can decide whether to make coffee or open the bottle you saved for Friday evening."
       ],
       "general": [
@@ -13671,6 +14119,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bunch of keys can keep you busy for a long time before you stop to ask whose door you are trying to open.",
     "sections": {
       "introduction": [
+        "Having a door and keys in a dream often points to a specific feeling of being stuck because you lack the right access or permission to move forward. The image of a locked barrier highlights the gap between where you are and where you want to go, emphasizing that without the small key, the massive door remains useless. This creates a sense of helplessness, where you possess the intention to enter but are physically unable to turn the lock.",
+        "This combination usually signals a conflict between your desire for a new opportunity and the reality of missing the required credentials or approval. One feeling might be the relief of finally holding the key, suggesting that you realize you have the power to open what is closed. Another feeling could be the anxiety of losing that key, which makes the dreamer fear that the necessary permission is slipping away or that they will be left behind without the tools needed to cross the threshold.",
         "On the last day at your old job the caretaker gives you a heavy ring of keys and asks you to lock up. You remember which one closes the supply cupboard and which one sticks in the kitchen door. There is a small brass key you have never seen before. On your way out you notice a narrow green door behind the noticeboard. The brass key fits perfectly and you hear the unmistakable sound of a piano being tuned on the other side."
       ],
       "general": [
@@ -13732,6 +14182,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of death and heaven may give you a few minutes in the company of someone you have longed to see. You can value the experience without deciding what it proves.",
     "sections": {
       "introduction": [
+        "Heaven and death together often signal a deep longing for a final reunion with a loved one, framing the end as a peaceful resting place rather than a permanent loss. This pairing suggests the mind is trying to reconcile the terrifying finality of death with the comforting promise of an afterlife where separation ends.",
+        "When this dream feels like an open doorway to rest, it usually reflects a genuine desire for closure and emotional healing after a tragedy. Conversely, if the vision feels like a dark void or a cold judgment, it may point to unresolved grief where the person feels abandoned rather than welcomed. The same imagery can feel like a warm embrace or a terrifying cliff depending on whether the dreamer currently feels peace or panic about the separation.",
         "The entrance to heaven looks exactly like the arrivals hall at the little airport where your father used to meet you. You know in the dream that you have died and are surprised to find yourself worrying about whether he remembered which flight you were on. Then you see the cardboard sign. He has spelled your name wrong in the same ridiculous way he always did to make you laugh after a long journey. You wake up smiling and begin to cry."
       ],
       "general": [
@@ -13793,6 +14245,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream that brings divorce and a wedding together may give you a chance to notice which promises changed and which relationships continued.",
     "sections": {
       "introduction": [
+        "A dream combining a divorce and a wedding usually signals internal conflict between letting go of an old way of being and stepping into a new one. Seeing a broken bond right next to a fresh promise suggests the mind is trying to resolve a deep contradiction. It feels like trying to carry two heavy, opposing truths at once.",
+        "This juxtaposition often mirrors the anxiety of feeling torn between what is safe and what is necessary. The pain of ending a familiar chapter clashes with the excitement of beginning a fresh one. You might feel scared that the old relationship isn't over while simultaneously feeling drawn to a new kind of connection.",
         "The envelope contains an invitation to your sister's wedding and a copy of your own divorce agreement. Somebody has used the blank side of the last page to draw the seating plan. Your former partner has a place beside the uncle who taught you both to play cards. You have been seated at the other end of the room beside a woman you have never met. Her name is written in your handwriting and the little drawing beside it is unmistakably you."
       ],
       "general": [
@@ -13854,6 +14308,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of fighting and blood may bring a sudden change in what matters to you. What became of the original disagreement once you saw someone was hurt?",
     "sections": {
       "introduction": [
+        "Fighting and blood in a dream often signal a conflict that has already drained your energy, leaving you feeling empty. The image of fresh blood suggests a struggle that went beyond simple words or heated arguments. It marks a moment where an argument left a lasting physical or emotional scar. This feeling of loss can make the past conflict feel heavier than the current one.",
+        "The mix of violence and blood might also point to a deep sense of exhaustion. You may be tired because the fight drained your reserves long before it ended. Alternatively, the blood could represent a need to finally stop the struggle. The lingering marks remind you that some battles change the person on both sides, making the end feel inevitable.",
         "You and your brother are carrying a table out of the apartment where you grew up. Halfway down the stairs the familiar argument begins about who promised to keep it. There is a scuffle at the turn and suddenly a bright drop of blood lands on the polished wood. Both of you put down your end at exactly the same moment. For the first time all afternoon you are asking each other the same question and waiting to hear the answer."
       ],
       "general": [
@@ -13915,6 +14371,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A tree and a house can share one patch of ground for generations. The dream may begin on the day one of them needs a little more room.",
     "sections": {
       "introduction": [
+        "A tree growing inside a house often symbolizes when personal ambitions and family history begin to merge with your inner life. This image suggests that your sense of self is no longer separate from your lineage or the values passed down to you. It marks a moment where the boundaries between who you are and where you come from start to blur completely.",
+        "This blending can feel overwhelming if it leads to a loss of individual identity. You might feel trapped by expectations that demand you live exactly as your ancestors did. Conversely, this growth could represent a healthy embrace of heritage, where your roots provide deep stability and meaning. The shift depends on whether the tree feels rooted and supporting or if it seems to be consuming the entire structure.",
         "The carpenter has come to measure the dining room for a bigger table. He stretches his tape from the fireplace to the trunk of the pear tree growing through the middle of the floor and shakes his head. You had forgotten about the tree. Everybody in the family knows which branch to duck under on the way to the kitchen. The carpenter opens a window upstairs and shows you a pear growing inside the little bedroom where your daughter used to sleep."
       ],
       "general": [
@@ -13976,6 +14434,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black snake can be the clearest shape in a dream or the hardest one to follow. What did you know about it before somebody told you to be afraid?",
     "sections": {
       "introduction": [
+        "A black snake in a dream often signals a deep, hidden fear or a threat that feels completely out of your control. This hidden enemy represents something that has been pushed down, perhaps because it was too frightening to face directly. The creature moves silently, suggesting you are unaware of how the situation is shifting beneath your feet.",
+        "This sudden appearance usually means you are sensing a change that is hard to interpret, like a secret that could reveal itself. Your instinct might be to run, yet the snake remains calm, which can make you feel trapped in a confusing situation. This contrast between your panic and its stillness shows that the threat is real, but perhaps not as dangerous as your mind makes it seem. You are likely carrying a burden of unknown danger that you have not yet acknowledged.",
         "You are helping set up an outdoor cinema in the park. Just as the first line of film credits reaches the white sheet, a huge black snake glides across the names. People in the front row scatter. You turn toward the projector and see a tiny snake making its way along a low wall in front of the lens. Its shadow reaches from one side of the screen to the other. The animal itself would fit quite comfortably inside the envelope holding your ticket."
       ],
       "general": [
@@ -14037,6 +14497,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white snake may let you follow a movement you would normally miss. Did the brightness make you feel safer or give you one more thing to watch?",
     "sections": {
       "introduction": [
+        "A white snake in a dream often signals a hidden opportunity or a sudden shift in perspective that you might otherwise overlook. Its bright color suggests this change feels distinct and noticeable, perhaps even comforting as a sign of clarity or protection. You might sense this movement is meant to guide you toward something positive you were missing.",
+        "However, if the snake's presence made you feel uneasy, the meaning shifts toward a fear of the unknown. The brightness could highlight a specific trait you are worried about, making you feel scrutinized. This tension shows whether you welcome the new direction or feel trapped by it, creating a conflict between hope for change and anxiety about the consequences.",
         "The power goes out halfway through a tour of an old castle. In the dark passage a thin white line appears along the bottom of the wall and begins to move toward a flight of stairs. Somebody behind you says to follow the emergency lighting. You look more closely and recognize the graceful movement of a white snake. At the foot of the stairs it turns into a room full of daylight where the guide is sitting down to lunch."
       ],
       "general": [
@@ -14098,6 +14560,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A green snake can look perfectly at home among leaves and remarkably conspicuous on a white counter. Where did you first realize it could move?",
     "sections": {
       "introduction": [
+        "A green snake in a dream often points to a new opportunity or a sudden growth in your life. This creature can represent a fresh start, a renewal of energy, or perhaps the instinctual drive to embrace change. Sometimes, however, the same image hints at a hidden threat or a sense of jealousy emerging from a situation you feel is unfair.",
+        "The color green specifically adds a layer of vitality to the feeling, suggesting that whatever is happening is alive and potent. If the snake feels friendly, the dream likely highlights how a new chance requires your active participation. If it feels dangerous or cold, the interpretation shifts toward the fear that an opportunity might bring unwanted competition or a loss of control.",
         "You have ordered a bouquet for a friend opening her first shop. The florist lays out the stems on a white counter and asks you to choose the greenery. One long green stem curls around the pencil she uses for the order book. A little head lifts above the rubber band. The florist looks delighted and says she has been trying to find that snake since Monday. You look down at the bouquet you have been carrying around the shop for twenty minutes."
       ],
       "general": [
@@ -14159,6 +14623,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A snake bite can interrupt the most ordinary movement in a dream. Remember what you were reaching for and whether you ever got to finish the gesture.",
     "sections": {
       "introduction": [
+        "A snake bite in a dream often signals a painful truth that has finally broken through your defenses. This sudden physical pain represents a moment where you can no longer ignore a boundary that has been crossed or a conflict that has been ignored too long. The venomous nature of the encounter highlights how quickly a small insult or hidden action can spiral into something dangerous if left unaddressed.",
+        "The sharp, immediate agony contrasts with the lingering sting of a slow betrayal. While one feeling suggests you needed this warning now to protect yourself, the other implies regret that you took the bait. This tension between the urgent need for action and the lingering shame of getting bitten changes the message. You may be realizing that your own hesitation allowed the situation to reach a breaking point.",
         "You reach into the piano bench for a piece of sheet music and feel two sharp points against your wrist. A small snake slips out between the pages. You call to the people rehearsing in the next room. They finish the last four slow bars before anyone comes through the door. You can still hear every note of that ending when you wake up, especially the long pause before the final chord and the little scrape of a chair afterward."
       ],
       "general": [
@@ -14220,6 +14686,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead snake can leave you wondering whether to take a route you have avoided for a long time. How did your feet answer before you decided?",
     "sections": {
       "introduction": [
+        "A dead snake in a dream often signals that a dangerous threat is finally gone, having lost its power to bite or strike. This image represents a completed transformation where a feared instinct that was once suppressed has been fully resolved. The creature is no longer alive to cause harm, suggesting a deep sense of relief that a long-standing danger has passed.",
+        "This feeling of safety can shift depending on how the snake appears. If it looks still and lifeless, the relief is clear, but if it looks twisted or bloated, the lingering fear of the threat returning may take over. Sometimes the death of the snake brings a strange emptiness, hinting that while the danger is gone, something vital has died with it. The interpretation changes based on whether the focus is on the threat ending or the loss of what the snake represented.",
         "For weeks you have walked the long way around the allotments because a large snake has taken to basking beside the little wooden gate. Today the snake lies dead in the gravel. Somebody has propped the gate wide open with a broken brick. You look straight down the path to the greenhouse where your friends are already having tea. Ten minutes later you arrive at the other entrance with mud on your boots from the familiar detour through the field."
       ],
       "general": [
@@ -14281,6 +14749,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of many snakes can feel completely different once you realize where the animals are going. Watch one long enough to see whether its path crosses yours.",
     "sections": {
       "introduction": [
+        "Many snakes in a dream often signal feeling overwhelmed by several stressors piling up at once. This image suggests a situation where multiple pressures are squeezing you from different angles simultaneously, leaving you unable to focus on just one. The sheer number of creatures creates a sense of being constantly watched or judged by others.",
+        "This crowded scene can also point to deep-seated social mistrust or a fear of betrayal by those around you. If the snakes feel numerous and unmanageable, it might indicate a period of rapid, confusing change that disrupts your sense of safety. The sheer volume of these animals can make simple tasks feel impossible, suggesting you are currently fighting too many battles at once.",
         "You stop at the top of a hill to photograph the river below. The grass is moving in long ripples although the air is perfectly still. Through the camera you can see dozens of snakes traveling down the slope in parallel lines. From a few feet away a man calls out that they are coming straight for him. You look up from the screen. He is standing beside the only gap in the stone wall between the hill and the river."
       ],
       "general": [
@@ -14342,6 +14812,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An enormous snake can show how much space one concern occupies, particularly when the rest of life has to bend around it.",
     "sections": {
       "introduction": [
+        "A huge snake in a dream often points to a single worry that feels too large to ignore. It suggests one issue is dominating your thoughts, forcing everything else to move aside or become secondary. This massive presence can make everyday tasks feel impossible because the fear or anxiety seems inescapable.",
+        "The sheer size of the creature highlights how overwhelming this specific fear feels compared to other problems. It might mean you are struggling to find your own path because this one thing has taken up all the room. This interpretation suggests the dream is highlighting the power of that one dominant concern in your current life.",
         "Its head rests on the sofa. Its tail is still coming through the front door. Your father is on the telephone trying to describe the length of it to your aunt. He gets as far as the bus stop before he runs out of cord. You step over a coil the width of a mattress to put a bookmark in the novel you were reading. Somehow you know it's going to be a long time before you get your seat back."
       ],
       "general": [
@@ -14403,6 +14875,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Several snakes in the water can turn a familiar swimming place into a puzzle about where to put your feet. Did the other swimmers see what you saw?",
     "sections": {
       "introduction": [
+        "Snakes swimming in water often represent a hidden threat that feels dangerous because it is hidden within your deepest emotions or intuitive sense. The image mixes a sense of fear with a powerful, shifting current, suggesting a change is moving through a deep feeling you are currently processing. This combination suggests the danger is not external but internal, woven into the very fabric of your inner world.",
+        "The water adds a layer of fluidity, implying the situation is not static but evolving rapidly beneath the surface. This movement contrasts with the snake's potential threat, creating a tension between safety and danger. This dynamic shift suggests you might be navigating a period where old fears are being reshaped by new, perhaps more complex, emotional realities.",
         "The first dark line crossing the blue tiles looks like a crack in the bottom of the pool. A second line passes over it at an angle. Then both turn neatly at the shallow end and head back toward the diving board. You draw your feet up onto the bench and look across at the man in the next lane. He's counting lengths out loud. You're beginning to wonder whether the number is for him or for the snakes. He reaches twenty."
       ],
       "general": [
@@ -14464,6 +14938,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black dog walking beside you may feel like company long before you can make out its features.",
     "sections": {
       "introduction": [
+        "A black dog in a dream often points to a deep, lingering sadness that feels heavy and invisible to others. This mysterious creature can represent a shadow of grief or a specific unknown instinct that guides you through dark times. It may signify a protective force that keeps you safe even when you cannot name its source.",
+        "This feeling shifts when the dog appears calm versus terrified. A peaceful presence suggests you are finding a quiet strength inside yourself to endure the pain. A fearful or aggressive image often means the weight of your sorrow feels overwhelming and heavy. Both interpretations offer a way to understand the complex mix of loneliness and resilience you might be feeling right now.",
         "You hear claws on the pavement. At the next streetlight a tail starts wagging. Then a patch of silver around the muzzle comes into view and you know exactly which dog this is. Before you can say the name, the old fellow has stopped outside a green door on the corner. There used to be a butcher's shop here. Both of you stand looking at a window full of secondhand books, remembering the man who saved the best bits for his favorite customers."
       ],
       "general": [
@@ -14525,6 +15001,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white dog can turn one muddy puddle into a choice between keeping things immaculate and letting someone play.",
     "sections": {
       "introduction": [
+        "Seeing a white dog in a dream often signals a deep sense of trust from a trusted bond. This pure animal represents a source of peace and protection, suggesting you feel safe and understood by someone reliable in your life. Its presence usually indicates that you are no longer walking alone through difficult times.",
+        "The dog's calm demeanor can offer reassurance that things will settle down eventually. However, if the animal looks distressed or small, it might hint at feeling isolated even when surrounded by support. Sometimes, a white dog simply reflects your own inner innocence or a desire to return to a simpler, safer state of being.",
         "The dog shakes itself beside your freshly washed sheets. You start laughing. It's such a spectacular pattern. Five brown fans spread across the white cotton and one small perfect paw print on the pillowcase. Your mother comes around the corner with a basket on her hip. She looks at the washing, the dog and the expression on your face. Then she takes a pair of wooden pegs out of her mouth and asks whether you'd call the picture finished. The dog adds a signature."
       ],
       "general": [
@@ -14586,6 +15064,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dog bite may leave you questioning a routine you thought was welcome. Think back to the gesture just before it happened.",
     "sections": {
       "introduction": [
+        "A dog bite often signals a sudden, painful breach of trust or violated boundaries. It suggests that a relationship previously safe has been attacked by something hidden or aggressive, forcing you to confront a harsh reality where affection turned into hostility. This image captures the shock of realizing a companion has become a threat.",
+        "The specific wound implies your own defenses were weak enough to be pierced, highlighting a conflict between your need for safety and the sudden loss of that protection. If the bite feels sharp, it may point to anger you did not see coming. If it hurts deeply, the feeling is likely one of betrayal where loyalty was broken by someone you trusted.",
         "You reach down for the usual scratch behind the ears and get a shock. The dog catches your cuff between its teeth and lets go almost at once. Your cousin says something about a new rule. Apparently everybody in the house knows about it except you. As a child you spent every afternoon in this kitchen and knew exactly which cupboard held the biscuits. Now even the dog seems to have received a letter about your visit that nobody thought to send you."
       ],
       "general": [
@@ -14647,6 +15127,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dog greeting you enthusiastically can bring home how much you've missed being wanted simply for arriving.",
     "sections": {
       "introduction": [
+        "A friendly dog often represents a strong sense of companionship and emotional safety within your waking life. This image suggests you feel grounded by dependable support that makes you feel comfortable trusting your own instincts. The presence of such a guide implies a stable environment where you can move forward without fear of the unknown.",
+        "However, the specific feeling of the encounter changes the deeper message. If the dog approaches you with a warm, open body, it signals a desire to build trust or reconnect with your inner wisdom. Conversely, if the dog seems overly eager or clingy, it might indicate a need for more personal boundaries. The interaction reveals whether you feel truly supported or simply overwhelmed by others' expectations.",
         "You get off at the wrong stop. A dog acts as though it's been expecting you for years. Its whole back end swings from side to side. The next bus is due in forty minutes and the interview you spent all morning rehearsing begins in twenty. Somewhere between the first enthusiastic greeting and the second trip around the little square you decide to sit down on the low wall. The dog rests its chin on your knee. You have forgotten the opening line of your presentation and remember exactly how to scratch behind an ear."
       ],
       "general": [
@@ -14708,6 +15190,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An aggressive dog often makes the boundary of a place suddenly clear. Notice where it stopped following you.",
     "sections": {
       "introduction": [
+        "An aggressive dog often represents a defensive anger or social conflict where you feel your boundaries are being crossed. It can signal a fear of betrayal or a protective response that feels overwhelming and uncontrolled. This imagery suggests you are confronting a threat that you cannot simply ignore or walk past without consequences.",
+        "Sometimes, this feeling of anger is a necessary shield against real harm, but the intensity might make it hard to communicate. Other times, it reveals a part of yourself that feels threatened by vulnerability or loss of power. The specific tone of the encounter matters; if the dog lunges, it implies an active attack on your sense of safety, whereas a growling dog might suggest a warning you are ignoring. Both feelings shift whether the aggression feels like a reasonable defense or an internal rage.",
         "One step back from the gate and the barking stops. One step forward and it starts again. There are balloons tied to the handle and a note in your sister's handwriting telling everyone to come straight through to the party. You recognize the dog from a hundred family pictures. In every one it is wearing a silly hat or asleep under a high chair. A child looks out of the window, waves cheerfully and disappears. You are still holding a large chocolate cake with both hands."
       ],
       "general": [
@@ -14769,6 +15253,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of a dog who died can briefly restore the rhythm of a shared day, down to the pauses at familiar corners.",
     "sections": {
       "introduction": [
+        "A dead dog in a dream often signals deep grief over the end of a friendship or a relationship where trust was broken. The animal represents a dependable part of life that has suddenly changed or disappeared, leaving a void where loyalty used to exist. This image captures the shock of realizing that something you relied on is no longer there.",
+        "The feeling of loss might coexist with confusion about why the bond broke. Some might feel angry that the pet was dead while alive, mirroring resentment toward a friend who acted cruelly. Others may feel a heavy, quiet sadness, wondering if they could have prevented the situation. These contrasting emotions shape whether the dream feels like a warning or a final goodbye.",
         "You reach the lamppost and stop automatically. Your old dog always needed a minute here. There is a new bakery on the opposite corner and the man who used to give you the football scores has moved away. Your companion looks a little puzzled by the changes but heads straight for the gap between two garden walls. You have a bag of treats in your pocket. You spent the whole first winter after the funeral discovering those treats in coats you rarely wore."
       ],
       "general": [
@@ -14830,6 +15316,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black cat crossing your path can bring a family superstition to life. You might be surprised whose voice you hear.",
     "sections": {
       "introduction": [
+        "A black cat often signals a sense of mystery or hidden intuition that guides you when logic falls short. This image suggests an independent spirit that prefers moving forward without needing constant permission or approval from others. It represents a powerful inner voice that speaks truths you might not yet fully understand or articulate.",
+        "However, if the feeling is fear, the same animal can highlight deep anxiety about an unpredictable future. You might be worried that something unseen will catch you off guard and leave you powerless. This shift shows how the cat reflects either your trust in your own instincts or your dread of the unknown.",
         "The cat strolls past. Your grandmother's exact words come back in an accent you haven't heard for years. She would always turn her shopping bag inside out on these occasions. You look down at the leeks and potatoes in yours and wonder where you are supposed to put them in the meantime. The cat has settled on a low step and is watching with considerable interest. You begin to laugh. For an instant it feels as though the two of you have the same grandmother."
       ],
       "general": [
@@ -14891,6 +15379,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white cat can make a tiny trace of an encounter impossible to miss, especially on clothes you've chosen with care.",
     "sections": {
       "introduction": [
+        "A white cat often represents a gentle intuition or a feeling of innocent clarity. Its presence might suggest you are sensing something subtle that others miss, perhaps a quiet truth beneath a calm surface. This animal usually acts as a harmless guide rather than a source of fear.",
+        "However, if the cat seems distant or unresponsive, it can signal emotional separation or a disconnect between your inner feelings and how you appear to others. This contrast between its pure color and its aloof behavior might show you are trying to hide a deeper issue while maintaining a peaceful exterior.",
         "A single white hair clings to your black interview jacket. You pick it off between two fingers and another appears almost immediately. Behind you the white cat sits on the hall table wearing the little black bow tie you spent twenty minutes looking for. A taxi is waiting just outside the front door. You have just enough time to take a photograph of the two of you in the mirror, dressed for an occasion that only one of you is expected to attend."
       ],
       "general": [
@@ -14952,6 +15442,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A cat scratching you mid-cuddle can capture the bewilderment of discovering that a shared moment ended earlier for someone else.",
     "sections": {
       "introduction": [
+        "A sudden cat attack during intimacy often symbolizes a feeling of betrayal when a trusted bond is broken by a third party. The animal represents a secret threat that ruins a moment of safety and trust. This image suggests that something hidden elsewhere has caused a rift in your relationship.",
+        "The pain comes from realizing someone you relied on chose another person over you. It highlights the confusion of finding out a shared space was taken over without your consent. The fear reflects a deep worry that your connection is fragile and easily destroyed by outside interference.",
         "It was purring a second ago. Now you're holding your hand against your chest. Your nephew announces that the cat has had enough of being photographed. You were only trying to get a picture of the two of them for his birthday card. The cat walks off with great dignity and sits down beside the boy. He makes no attempt to pick it up. When you finally look at the picture on your phone, all three of you are looking in different directions."
       ],
       "general": [
@@ -15013,6 +15505,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Kittens can make delight and responsibility arrive together. How many could you comfortably carry?",
     "sections": {
       "introduction": [
+        "Seeing kittens in a dream often points to a situation where you are dealing with someone who appears innocent or harmless but requires careful attention. These small, fuzzy creatures remind you of a need to nurture a fresh beginning or a dependent part of yourself that is still learning how to navigate the world. They invite you to soften your approach and look for hidden possibilities in places that seem ordinary.",
+        "The core emotion here is usually a mix of affection and responsibility. You might feel drawn in by their cuteness, yet simultaneously burdened by the weight of protecting them from harm. This tension between wanting to help and fearing you cannot do it well creates a specific anxiety. The dream suggests you are currently balancing the joy of caring for something new with the fear of causing accidental damage or neglect.",
         "You tuck three kittens inside your coat. A fourth squeaks from under the porch. The bus will be here in a minute. Your phone keeps lighting up with messages from people who have seen the picture you sent to the family group. Everyone has a suggestion for names. You type a different question with your one free thumb. Who can meet me at the station? The little dots that usually mean someone is typing appear for a second and then disappear."
       ],
       "general": [
@@ -15074,6 +15568,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of a lost cat can bring back the physical details of companionship, including the way you made space for it in bed.",
     "sections": {
       "introduction": [
+        "A dead cat in a dream often signals a sense of lost independence or the quiet end of a private, self-protective phase you once valued. It suggests your intuition may have been ignored or silenced, leaving you feeling disconnected from your inner guidance. This imagery frequently appears when a protective shell you built around yourself finally crumbles, marking a significant shift in how you relate to your own safety.",
+        "The feeling of loss might stem from realizing you had to abandon a safe, familiar rhythm to move forward. Conversely, if the scene feels peaceful, it could indicate a healthy release from old defenses that no longer serve you. This shift allows energy to flow into new connections rather than stagnating in isolation. The dream highlights the tension between clinging to a past safety and the necessary act of letting go.",
         "You wake with your knees tucked up to leave a warm patch at your feet. There is a slow turn, a little scratch against the blanket and the particular sigh that always meant the position was finally right. You need a drink of water. For the next half hour you debate whether you can possibly get to the kitchen and back without disturbing the cat. You are so happy to have this ridiculous problem again that you start laughing into the pillow."
       ],
       "general": [
@@ -15135,6 +15631,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being afraid of a height you worked hard to reach can bring two sincere wishes into view. You wanted to get here and you would like a little time to adjust.",
     "sections": {
       "introduction": [
+        "Fear of heights often signals a deep anxiety about taking a major step forward in life that feels too risky. This specific dread isn't just about falling, but about the terrifying feeling of standing dangerously close to a cliff edge. It captures the moment when you have finally built enough progress to reach that edge, yet the physical sensation of vertigo makes you question if the climb was worth it.",
+        "This conflict arises because the excitement of moving up clashes with a sudden, primal terror of losing your grip. One feeling drives you toward the view, while the other pulls you back into safety, creating a stalemate. The interpretation shifts depending on whether the dreamer is currently climbing or standing still, revealing if they are overwhelmed by the responsibility of moving forward or paralyzed by the risk of failure.",
         "The brochure promised an uninterrupted view of the entire city. It showed a couple drinking coffee on the terrace and a line of little trees far below them. What you see when you step out of the lift is the school bus you put your daughter on this morning, no bigger than a grain of rice. You had a whole speech planned about how exciting it was to be moving into your new office. You ask whether the windows have curtains."
       ],
       "general": [
@@ -15196,6 +15694,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An old house can leave you wondering which parts of a family legacy you want to keep and which you can afford to let go.",
     "sections": {
       "introduction": [
+        "An old house often represents your past identity or deep family history that lives on within you. It can feel like a foundation that has settled and needs careful attention before you can build anything new on the ground. The very walls and roof are not just structures, but reminders of roots you cannot easily cut away.",
+        "This image can mean a longing to return to a safe, familiar past while simultaneously feeling the weight of outdated habits. Sometimes it signals that old methods no longer serve your current needs and require repair. The feeling of living in a home that is too large or too small reflects a mismatch between who you are and the life you have built.",
         "Under three layers of wallpaper you find the yellow flowers you thought you'd invented. You have been drawing them on envelopes ever since you could hold a pen. A cousin comes through the doorway carrying a folder full of estimates and asks whether you want to keep the dining room as it is. You cannot explain why you would like to keep exactly six square inches of the paper and very little else in the entire room. Your cousin puts the folder down."
       ],
       "general": [
@@ -15257,6 +15757,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A new house gives you a chance to picture daily life under rules of your own choosing. See who gets a key and where you put your things.",
     "sections": {
       "introduction": [
+        "A new house in a dream often signals a desire for a fresh start or a shift in how you view yourself. It represents a space where you feel a bit lost because everything feels so different and uncharted. You might be navigating a new phase in life where old rules no longer apply.",
+        "This unfamiliar setting can highlight the tension between excitement for the future and fear of the unknown. You may crave a clean slate but feel anxious about stepping into an identity that isn't fully yours yet. The house holds both hope for what could be and worry about what might be lost along the way.",
         "The first thing you do is set a mug on the windowsill. Suddenly the place belongs to you. The movers are coming up the path behind you with the large blue sofa that blocked the entrance to the last flat for three years. For once you can choose where to put it. Your sister is already upstairs measuring the smaller bedroom for a double bed. When you tell her you had planned to use it for painting she seems genuinely puzzled. Where will she sleep on Fridays?"
       ],
       "general": [
@@ -15318,6 +15820,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A house fire can compress a lifetime of attachments into one urgent choice. The person or object you looked for may explain why the dream stayed with you.",
     "sections": {
       "introduction": [
+        "A burning house dream often signals a period of intense, necessary change where old structures are being destroyed to make room for something new. The fire represents a cleansing force that strips away the unsafe or outdated parts of your life, including relationships or habits that no longer serve you. This imagery frequently mirrors deep emotional overload, where the chaos of a crisis feels overwhelming and uncontrollable.",
+        "The specific feeling of fear highlights a conflict between the desire for safety and the inevitability of loss. While the fire suggests purification, the same flames can trigger a profound anxiety about the future stability of your family and home. This tension means the dream is less about the event itself and more about your internal struggle to accept that some things must end for the bigger picture to improve.",
         "Everyone is outside, but you keep counting heads. You count again just to hear the names. A neighbor brings a blanket with a familiar pattern and you remember giving it to her for a camping trip years ago. Your youngest brother is sitting on the pavement holding the recipe box your grandmother kept beside the stove. He looks at you and asks whether you think the little pencil marks on the inside of the lid will still be legible in the morning."
       ],
       "general": [
@@ -15379,6 +15883,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An unfurnished house can feel like a fresh start or the moment a goodbye catches up with you. Listen to the sound of your own footsteps.",
     "sections": {
       "introduction": [
+        "An empty house often symbolizes a sense of loneliness or feeling disconnected from your own inner life. It can represent unused potential where parts of who you are have not yet been explored or expressed. This feeling of a vacant home suggests an emotional absence, as if a significant piece of your soul is waiting to be filled or understood.",
+        "The silence inside this space might reflect deep isolation, yet the emptiness could also hint at a fresh beginning. Sometimes, the house feels too large and cold because life has moved on too quickly, leaving gaps that remain unspoken. This emptiness invites the dreamer to consider whether they are ready to welcome new emotions or simply need space to heal before filling the void.",
         "You clap once in the hallway. The sound comes back from a room that used to swallow every noise. Your sister tries two lines of a song you both learned at school. The notes hang in the air so beautifully that you decide to record them before the new owners arrive. You have spent a week carrying furniture into a van and wondering what you would miss. It never occurred to you that the best thing about the house might appear only after everything else was gone."
       ],
       "general": [
@@ -15440,6 +15946,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Returning to the house where you grew up can bring back an old family role in seconds, even when the rooms look completely different.",
     "sections": {
       "introduction": [
+        "A childhood house in a dream often points to how you view your deepest roots and the patterns you carried into adulthood. This specific structure serves as a mental container for those early years, holding your sense of safety alongside the family rules you absorbed from a young age.",
+        "The feeling of standing in that familiar home can shift the meaning entirely depending on whether it feels welcoming or trapping. If the house feels warm, it suggests you still draw strength from your origins. However, if it feels rigid or closed off, it implies you are now comparing your current life to a past that no longer fits your reality.",
         "You're old enough to have children of your own, yet you're waiting on the stairs for permission to come down. Below you a roomful of adults is discussing whether you should be allowed to take the train on your own. Your daughter arrives at the top of the stairs with a timetable on her phone and asks whether she should buy the tickets for both of you. Nobody downstairs seems surprised that the little girl with the pigtails has a teenage daughter."
       ],
       "general": [
@@ -15501,6 +16009,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A haunting can give a persistent memory an address. Pay attention to the room everyone avoids and what happens when somebody finally enters.",
     "sections": {
       "introduction": [
+        "A haunted house in a dream often represents a memory that refuses to leave, where past events loom large over your present life. The setting itself, with its creaking corridors and dark corners, mirrors the way you carry the weight of unresolved fears or a family history that feels too heavy to bear alone. This image suggests a part of your inner world that has been locked away, perhaps to avoid the pain or confusion it brings.",
+        "You might feel trapped in a cycle of trying to convince yourself the place is no longer dangerous, yet the shadows still whisper. This conflict arises from the tension between your desire to move forward and the instinct to return to a familiar, if frightening, safety. The feeling of being watched or followed highlights how those past influences continue to shape your current decisions, making it difficult to feel truly free or secure in your own life.",
         "Every evening the piano plays four notes. Everyone at dinner carries on eating as though nothing happened. Tonight you put down your fork and hum the next two. The floorboards overhead creak, then a whole verse comes tumbling out. Your aunt, halfway through a story about her garden, goes very quiet. For the first time since moving into this haunted house you're sure somebody else hears the tune. What woke you with a start was the look she gave you across the potatoes."
       ],
       "general": [
@@ -15562,6 +16072,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An attic often puts you in charge of deciding what deserves another look. The handwriting on a box may matter more than its contents.",
     "sections": {
       "introduction": [
+        "An attic in a dream often represents hidden potential or memories that are currently out of reach. These high spaces hold things that feel distant, perhaps because they are not ready to be used yet. They serve as a quiet corner where ideas can rest without the pressure of immediate action.",
+        "This setting suggests that you are holding onto something valuable but have not yet found the right moment to bring it forward. The feeling of being up high can feel isolating, yet it also offers a clear view. You might be waiting for the right time or the right perspective to access these stored thoughts again.",
         "The label says Christmas decorations. Inside are letters addressed to your mother before you knew her. The top envelope has a train ticket tucked beneath the flap. You know the destination because every summer she used to point it out on a road map, promising you'd go there one day. You sit back on your heels and call down through the hatch. She wants to know whether you've found the lights. For a moment you can't remember how to answer her."
       ],
       "general": [
@@ -15623,6 +16135,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A basement can be the place where unnoticed work becomes visible. A steady hum, a leak or a crowded workbench may point to what needs attention.",
     "sections": {
       "introduction": [
+        "Burying things in a basement often symbolizes holding onto old feelings or resources you have pushed out of your daily view. Walking down into this hidden space suggests you are finally confronting the stored items you had decided to ignore for a long time. It acts as a reminder that these deep layers still exist beneath your current life, waiting to be acknowledged.",
+        "This underground setting can feel overwhelming because it represents a loss of control or a fear of being overwhelmed by the past. Yet, it also offers a necessary pause to organize what has been forgotten. The act of descending shows a willingness to face these buried truths, though it might bring up emotions you are not ready to handle yet.",
         "The boiler falls silent. Only then do you realize you've been listening to it all night. From the kitchen you call your father's name out of habit. He hasn't lived here for years. By the time your bare feet touch the cold basement floor you've remembered where he kept a little red book with the number of the repair shop. It's open on the workbench. On the page opposite the number there's a list of dates in your own handwriting."
       ],
       "general": [
@@ -15684,6 +16198,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bathroom dream can turn a simple need for privacy into a negotiation with everyone around you.",
     "sections": {
       "introduction": [
+        "A bathroom in a dream often points to a deep need for privacy or a safe space to release tension without judgment. It can signal that you feel constantly watched or exposed, making it hard to let go of stress or express true emotions. This setting highlights the conflict between needing solitude and the pressure to perform or be seen.",
+        "When others are present, the dream may reflect feelings of shame or helplessness, as if your internal needs are being ignored. The fear of being unprepared or \"unwashed\" adds a layer of anxiety about lacking control. Conversely, imagining a clean, open bathroom might suggest a desire for freedom from suppression or the need to finally share something that has been hidden for a long time.",
         "Someone keeps asking where the towels are. You answer twice before realizing the door has no latch. A small hand appears around the frame with a sock on it. Could you find the other one? The water is just the right temperature. Steam curls up around a bottle of expensive shampoo you've been saving for a special occasion. You pull the curtain tight and think of a solution so elegant you wake up smiling. In the dream you put the whole family on hold, complete with music."
       ],
       "general": [
@@ -15745,6 +16261,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An endless bathroom search can capture the frustration of having a straightforward need that every place you visit seems designed to ignore.",
     "sections": {
       "introduction": [
+        "Not finding a bathroom often mirrors a deep sense of shame or anxiety when personal needs are ignored. This dream highlights the painful feeling of being forced to wait too long, sacrificing your own well-being to avoid bothering others. It can also represent a fear of losing control over something essential in your daily life, creating a sense of helplessness.",
+        "The inability to reach a restroom specifically underscores the conflict between needing privacy and finding none. This situation forces you to delay relief, which can feel humiliating and exhausting. The dream suggests that you might be prioritizing others over yourself, leading to a buildup of stress that feels unavoidable.",
         "The arrows point upstairs. Upstairs a handwritten sign sends you straight back down. At the information desk, two people are having a leisurely debate about which bus goes closest to the museum. You wait for a pause. On the wall behind them a clock jumps forward half an hour. By the time you get a chance to ask where the bathroom is, you have a bus timetable in your hand and no idea how it got there. Your bus leaves in a minute."
       ],
       "general": [
@@ -15806,6 +16324,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A kitchen dream can reveal how care gets shared in a household. Count the places at the table and see whether the cook has one.",
     "sections": {
       "introduction": [
+        "A kitchen in a dream often symbolizes a place where you feel responsible for creating something new or caring for others. It represents the space where nourishment comes, or perhaps the emotional warmth of a family setting. The room holds the energy of preparation, suggesting you are currently in a phase of building or sustaining something important.",
+        "If the kitchen feels cold or empty, it might signal a deep sense of isolation, as if the work you do goes unnoticed. A chaotic or messy kitchen could point to feeling overwhelmed by the many roles you play in maintaining daily life. Conversely, a clean and warm kitchen suggests you feel secure and supported in your efforts to nurture others. The specific atmosphere usually reveals whether you feel like a provider or if you are emotionally drained by the constant work.",
         "You turn around with the last plate and discover everyone else has already finished. There's a small mound of peas on your son's plate and a perfectly clean circle where your brother wiped up the gravy with his bread. Then you hear a chair scrape. Your brother has gone into the kitchen for another loaf. He cuts two thick slices, sits down beside you and asks how the interview went. You'd forgotten that today you applied for a job. He remembered the time as well."
       ],
       "general": [
@@ -15867,6 +16387,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An extra room can feel like discovering time you didn't know you had. Your first idea for furnishing it may reveal a neglected interest.",
     "sections": {
       "introduction": [
+        "An unused or hidden room in a dream often represents unclaimed capacity, a part of the self you did not know you had, or potential sitting empty in your own house. This space might hold talents, skills, or desires you have never explored because you lacked the courage or resources to pursue them. It signals a gap between who you are and who you could become.",
+        "Discovering such a room can feel thrilling yet daunting. The excitement comes from realizing you have been building a foundation you never knew existed. However, the fear arises from wondering if you are truly ready to unlock it or if it is merely a fantasy. This tension between discovery and hesitation shapes the dream's deeper message.",
         "You've paid rent here for years. How could you have missed a whole sunlit room behind the coats? You take three steps inside and clap your hands. The echo is fantastic. Before you can even think about rent or the oddly placed windows, you're dragging an old drum kit out of storage. Then you spot the pale circles on the carpet, exactly where the legs of the stool should go. Apparently you've played here before. You sit down and count yourself in."
       ],
       "general": [
@@ -15928,6 +16450,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Who feels free to enter your bedroom can tell you a great deal about the kind of closeness you welcome right now.",
     "sections": {
       "introduction": [
+        "A bedroom in a dream often represents the need for total privacy where the public self can finally rest. It is a sanctuary where the daily demands of social performance fade into the background, leaving only the quiet, vulnerable core of your inner life exposed. This space invites a deep sense of intimacy, offering a temporary escape from the scrutiny of others.",
+        "The feeling of safety might suggest a healthy boundary between who you are to the world and who you are within yourself. Conversely, a sense of claustrophobia could indicate an overwhelming fear of solitude or a fear that your private moments are being invaded. Both emotions shape the message: one confirms a genuine need for retreat, while the other hints at an inability to separate the personal from the professional life.",
         "The bed is freshly made, but somebody has moved your books to the wrong side. The reading lamp has moved too. You reach for the switch and brush the sleeve of a nightshirt hanging on a hook you could swear was never there. From the hall a familiar voice calls out, asking how you like the surprise. You know it took all afternoon to arrange. How do you explain that the best part of coming home was reaching for that switch in the dark?"
       ],
       "general": [
@@ -15989,6 +16513,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An oversized spider can show how a small area of concern ends up deciding which parts of a room you use.",
     "sections": {
       "introduction": [
+        "A large spider in a dream often represents a complex situation that has grown too big to ignore, perhaps weighing heavily on your mind. This imagery suggests a specific problem or influence that feels inescapable, like a persistent shadow following you around. The sheer size implies the issue demands attention but may also feel overwhelming or intimidating to face directly.",
+        "The feeling of being watched can highlight a struggle with how you perceive your own agency in the face of this pressure. While the threat might seem paralyzing, the spider's nature can also symbolize a creative force or intricate web of connections you are currently untangling. This duality means the encounter might be less about pure fear and more about navigating a delicate, evolving dynamic that requires careful handling rather than immediate escape.",
         "You've given the spider the whole kitchen. You're eating toast on the stairs. At first it seems a reasonable arrangement. The spider likes the warm spot behind the kettle and you can live without tea for one night. Then a leg curls around the fridge. You begin drawing a floor plan on the back of an envelope to work out how to get to the sink. By morning you've redesigned half the house and the spider has barely moved. The kettle clicks off again."
       ],
       "general": [
@@ -16050,6 +16576,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dark spider against a bright wall can capture the moment a background detail claims your full attention.",
     "sections": {
       "introduction": [
+        "A black spider in a dream often signals a hidden anxiety or a complicated issue that is operating quietly in your life. This creature represents a patient strategy, suggesting that something unseen is actively working behind the scenes to shape your reality. It feels like an unknown influence that is gathering strength, waiting for the right moment to reveal itself.",
+        "This subtle presence can make you feel overwhelmed by a problem you cannot yet see clearly. The feeling of helplessness might stem from worrying that the situation will eventually catch up with you. Conversely, the spider's quiet patience could offer a sense of calm, reminding you that complex issues often resolve themselves over time without immediate action.",
         "You think it's a screw hole until it starts walking across the ceiling. You're supposed to be choosing a color for the nursery. Your partner holds up two nearly identical squares of yellow and waits. The spider makes it all the way across the room before you realize you've been holding your breath. When you look down again, there's a dab of black paint on your thumb. You check the ceiling. The screw hole is back exactly where it started."
       ],
       "general": [
@@ -16111,6 +16639,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A spider bite you discover late can mirror the urge to explain a discomfort by reconstructing everything that happened earlier.",
     "sections": {
       "introduction": [
+        "A spider bite in a dream often signals a conflict or betrayal from a situation where things seem closely connected. It represents a small but potent consequence that arrives unexpectedly, leaving the dreamer feeling vulnerable and exposed. The image suggests that trust was misplaced or that a hidden danger has finally bitten the hand that reached out.",
+        "This bite can indicate a need to protect oneself from those who pretend to be harmless. It also serves as a warning to recognize when someone's actions are entangled with deception. Whether the feeling is fear of hidden malice or relief at a delayed warning, the bite marks the moment reality shifts. The dream invites the dreamer to understand that small betrayals often carry big emotional weight.",
         "You find a mark on your wrist and start shaking out yesterday's sleeves. Out fall a crumpled receipt, two sunflower seeds and a strand of silver thread. You line them up on the bathroom sink as though you're about to solve a case. Then a friend calls from the garden to say she knows exactly which spider did it. She has a photograph. By the time you get outside, it's your own wrist in the picture. She's circled the mark in red."
       ],
       "general": [
@@ -16172,6 +16702,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The moment after killing a spider can reveal a conflict between an instinctive reaction and the way you prefer to treat small creatures.",
     "sections": {
       "introduction": [
+        "Killing a spider in a dream often signals a powerful moment where you finally confront a hidden fear or cut off someone who was draining your energy. This act represents breaking an old pattern that no longer serves you, even if the spider was small and unnoticed. It suggests you are ready to end a manipulation that has been quietly controlling your life.",
+        "The choice to kill points toward a need for self-protection rather than fear. However, if the feeling is mixed with guilt, it might show you are rejecting a creative process that feels too painful to finish. You may be deciding whether to destroy something small or let it go to save your peace. Both interpretations highlight a significant shift in how you handle difficult situations.",
         "The room is quiet again. You're surprised to find yourself wishing you had used a glass. Your niece is still standing on a stool in her socks. You reach up to help her down, expecting thanks, and she asks what will happen to the eggs. Now you can see the tiny white bundle under the shelf. She's been checking it every morning before breakfast for a week. All that commotion when you came in was her trying to get a better view."
       ],
       "general": [
@@ -16233,6 +16765,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A spiderweb can feel completely different depending on whether you're caught in it or watching someone build it.",
     "sections": {
       "introduction": [
+        "A spider web in a dream often speaks to the delicate balance between connecting ideas and feeling trapped by them. Seeing a fine, intricate pattern suggests that your creativity is weaving things together with great care and precision. However, if the web appears to catch something or hang heavily, it might signal that you feel stuck by your own careful planning or past consequences.",
+        "This distinction changes the meaning entirely. Feeling the web's fragility highlights a desire for new connections and artistic freedom, while noticing its stiffness or weightiness points to anxiety about being bound by rules or old mistakes. The emotion you feel toward the structure tells you whether you are building something or being held back by it.",
         "At sunrise the dew reveals a whole bridge between two chairs you used yesterday. Your coffee goes cold while you count the spokes. Halfway across, a tiny brown spider stops at a gap and heads straight back the way it came. You've been planning to put the chairs in the sun. Instead you sit on the step with your knees up around your ears, waiting to see how a builder no bigger than a raisin is going to get across."
       ],
       "general": [
@@ -16294,6 +16828,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A car accident dream can leave you sorting out who knew what and when. Follow the part of the story you keep wanting to explain.",
     "sections": {
       "introduction": [
+        "A car accident in a dream often mirrors a sudden clash between your personal plans and external realities, creating a fear of serious consequences or a life direction that feels lost. This imagery captures the shock of a collision, where careful navigation is replaced by a sudden, uncontrollable event that disrupts your sense of control. It suggests you may feel ready to move forward, only to be stopped abruptly by circumstances or people you did not anticipate.",
+        "The fear of the crash itself can highlight a desire for safety amidst a journey that feels too unpredictable. Conversely, the sudden motion might represent a necessary break from a routine that has become stagnant. This shift suggests that while the event feels traumatic, it could also clear the path for a new, albeit messy, way of moving forward. The dream balances the pain of disruption with the potential for a fresh start.",
         "Both drivers remember a green light. You stand on the corner with a bag of oranges split open at your feet, trying to remember which way you were facing when the cars touched. A woman leans out of a bakery window to ask if everyone is all right. Yes, you call back. Then one of the drivers hands you a pen and asks you to draw what happened. You look down at the paper. All you can draw is the oranges."
       ],
       "general": [
@@ -16355,6 +16891,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A crash can divide a dream into a before and an after. Which side of that divide keeps drawing you back?",
     "sections": {
       "introduction": [
+        "A car crash often signals a situation where opposing goals collide, forcing an abrupt shift in direction. This image can represent the sudden collapse of a plan that was built on too much pressure or unrealistic expectations. It suggests that the weight of accumulated stress has reached a breaking point, leaving no room for gradual adjustment.",
+        "This collision might also highlight a deep fear that a single mistake will derail everything. The sudden impact often reflects an internal struggle where you feel unable to meet competing demands simultaneously. Such a dream may indicate a need to pause and realign priorities before the situation becomes truly uncontrollable.",
         "A song has been playing on the radio for the last twenty miles. The singer takes a breath, a wall appears across the road and time slows to the length of a summer afternoon. You have plenty of time to read the little label on your sister's suitcase as it rises off the back seat. When the car finally comes to rest, the singer finishes the line. You turn around to tell your sister what just happened. She's already gone."
       ],
       "general": [
@@ -16416,6 +16954,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about buying a car can bring several possible futures into the same showroom. The one you choose may surprise you.",
     "sections": {
       "introduction": [
+        "Buying a car in a dream often mirrors the anxiety of making a major life choice where the future feels uncertain. The showroom setting suggests you are standing at a crossroads, weighing different paths ahead. Each vehicle represents a potential lifestyle or direction, yet the act of purchasing it feels final and irreversible.",
+        "The pressure to make a quick decision can create a deep fear of regret. You might worry that choosing the wrong model will lock you into a path you no longer want to follow. There is also a subtle sense of wanting to feel more stable or independent, even if the dream itself highlights how heavy that responsibility can feel. Ultimately, the dream reflects the tension between ambition and the fear of making a permanent mistake.",
         "You're about to sign for a little red convertible when the salesman asks where you'll put the cello. You've never played a cello in your life. Still, it seems a sensible question. An hour later you're driving home in a used station wagon with enough room for an entire string quartet. You pull into the drive feeling absurdly pleased with yourself. The first thing you do when you wake up is check whether the local music school takes adult beginners."
       ],
       "general": [
@@ -16477,6 +17017,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "How much say did you have from the passenger seat? A detour can feel like a gift when someone asks first.",
     "sections": {
       "introduction": [
+        "Being a passenger in a car often symbolizes letting someone else hold the reins while you navigate your life. You feel safe in the seat, yet lack a clear sense of direction as the driver decides every turn. This dynamic highlights a deep tension between trusting the driver's judgment and needing to feel personally responsible for the journey ahead.",
+        "The feeling of being a passenger can create a conflict between reliance and autonomy. On one hand, relying on another person offers a sense of security and reduces the burden of decision-making. On the other hand, lacking control can lead to anxiety about where the car might go if the driver makes a mistake. The interpretation shifts from safety to vulnerability depending on whether you feel empowered or trapped in the role.",
         "You know the shortcut. Your daughter knows you know the shortcut. At the intersection she puts a hand up before you can say a word and takes the long way around the lake. From the passenger seat you watch the reeds open onto a stretch of blue you haven't seen in years. By the time she parks, you've stopped rehearsing your complaint. She has brought the two folding chairs you used to pack for her when she was little. She even remembered your favorite biscuits."
       ],
       "general": [
@@ -16538,6 +17080,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A new car in a dream can put you in charge of something beautiful before you've worked out how anything works.",
     "sections": {
       "introduction": [
+        "A new car often symbolizes a sudden shift in how you see yourself or handle your life. This fresh vehicle represents an upgraded identity that feels surprisingly unfamiliar even after only a short time. The excitement of a clean, shiny exterior can mask the deeper, more complex reality of taking control.",
+        "This transition can create a specific emotional conflict between feeling ready and feeling unprepared. One feeling might be the thrill of a new start, while another is the anxiety of driving without knowing every road. These conflicting emotions suggest that the change is not just about the vehicle, but about the growing responsibility of navigating a life that has just been refreshed.",
         "The neighbors have come outside to admire your new car. You'd love to give them a little wave through the open window. Instead you turn on the rear wiper, fold in both mirrors and send the driver's seat gliding slowly away from the wheel. Everybody applauds. You laugh so hard that you forget to be embarrassed. A week later, still in the dream, you find yourself taking the long way home just to get another ten minutes in that seat."
       ],
       "general": [
@@ -16599,6 +17143,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Car keys can put an entire afternoon in one person's pocket. Who was ready to leave and who wanted five more minutes?",
     "sections": {
       "introduction": [
+        "Car keys in a dream often highlight a conflict between the urge to move forward and the desire to linger in a safe, familiar space. Holding the keys while standing still suggests a hesitation to take responsibility for a new path or a change in routine. This physical possession of power contrasts with a lack of action, creating a sense of being stuck even though the means to escape are right in hand.",
+        "The feeling of being ready to leave but unwilling to do so can reveal deep-seated anxiety about losing control over one's life. Conversely, wanting five more minutes might indicate a fear that leaving a current situation will mean facing something unknown or frightening. Both emotions coexist, showing that the dreamer is torn between the freedom the keys represent and the comfort of the place they currently occupy, fearing the loss of that stability.",
         "Every coat at the party has the same set of car keys in its pocket. You line them up on the piano, twelve identical black fobs on twelve identical silver rings. Outside, your friends are scraping snow from the windshield with a library card. Then a little girl asks which keys have the blue bead on them. You'd completely forgotten the bracelet that broke on your last trip and the one piece you kept. She points straight to the right pair."
       ],
       "general": [
@@ -16660,6 +17206,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "When a familiar car begins to drift, the question of where you're going may give way to a more immediate one about what you want to keep close.",
     "sections": {
       "introduction": [
+        "A car driving through water often symbolizes a journey where logic is drowned by overwhelming emotion, or progress that has slipped away from solid, dry ground. This image suggests you are moving forward while feeling deeply submerged, perhaps letting your feelings carry you rather than your own deliberate control. The water acts as a fluid medium that masks the car's struggle, making the situation seem smoother than it truly is.",
+        "This vivid sensation highlights a conflict between your need for stability and the reality of being swept along by intense feelings. Sometimes, this feeling of floating too easily means you are avoiding the harder, grounded work of the road. Other times, the flood represents a necessary emotional release that makes steady travel impossible, forcing you to pause until the water recedes.",
         "On your usual route to work there's a small dip where rain collects. Today it holds an entire river. By the time you notice the change, the car is moving sideways past the bakery and a trout is keeping pace with your wing mirror. Your phone lights up with a reminder about the morning meeting. You watch a line of poplars glide by and wonder how to explain that you're going to be late because the office is on the opposite bank."
       ],
       "general": [
@@ -16721,6 +17269,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "School can bring back the feeling of being measured against your peers, especially when you're learning something new in public.",
     "sections": {
       "introduction": [
+        "School in a dream often points to intense pressure from outside forces regarding how you measure up to others. The setting feels less like a place of learning and more like a high-stakes exam where every mistake is magnified. You might feel trapped by the expectation to constantly prove your worth while trying to belong to a group.",
+        "This weight can clash with a deep desire for genuine growth and understanding. The fear of being judged might overshadow the joy of truly learning something new. It suggests that past disappointments are still shaping your current confidence. You may feel stuck between the need to perform perfectly and the need to simply be yourself.",
         "The bell rings and your coworkers file into a classroom carrying lunch boxes. Someone from accounting has brought a spare pencil for you. On the board, in the careful handwriting of your favorite teacher, is the name of a piece of software your office installed last week. You take a seat beside the fastest typist in the building. Under the desk he slips you a note asking if you know how to turn the computer on. Suddenly the morning looks a lot more promising."
       ],
       "general": [
@@ -16782,6 +17332,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Walking through a former school can show how your opinion of your younger self has changed since you left.",
     "sections": {
       "introduction": [
+        "Old school references often signal a deep sense of nostalgia for a time when things felt simpler or more certain. This feeling can coexist with the anxiety of realizing how much the world has shifted since those days. The contrast between then and now creates a tension where the past feels both comforting and slightly out of place.",
+        "The emotional weight here isn't just about missing bygone years, but also about how you view your own growth. You might feel a mix of pride for what you've become and regret for the paths not taken. This duality suggests the dream is asking you to honor your history while acknowledging the reality of your current life.",
         "Your name is still scratched into the desk. You run a finger over the letters. Beside them is a much smaller set of initials belonging to a boy who sat there in the afternoons. For a whole year you exchanged drawings of increasingly elaborate spaceships without ever meeting. In the dream you lift the lid of the desk to look for his latest design. There's an envelope inside, addressed to you at the house where you live now. The stamp shows two astronauts."
       ],
       "general": [
@@ -16843,6 +17395,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being late to school can put the spotlight on a few seconds of walking past people who are already settled. What did you expect them to say?",
     "sections": {
       "introduction": [
+        "Being late to school often signals a deep fear of falling behind or missing a crucial responsibility. This recurring image highlights the pressure to meet an important expectation, turning a simple mistake into a symbol of falling behind. The dream reflects a nervous tension where time feels slippery and impossible to catch.",
+        "The feeling of panic suggests a fear of judgment from others. If the dreamer wakes with embarrassment, the dream emphasizes the shame of being seen as unreliable. However, if the dream feels more anxious than shameful, it points to a deeper internal worry about personal capability. This shift suggests the fear is more about failing oneself than disappointing others.",
         "The front gate is still open when you get there. You can see your classroom through the windows and count eight children who haven't even taken off their coats. It should take thirty seconds to get up the stairs. But every time you turn the corner, a younger child needs help tying a shoelace. By the time you reach the landing the head teacher is waiting with a clipboard. You look down at your own feet. You're wearing two left shoes."
       ],
       "general": [
@@ -16904,6 +17458,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An exam dream can make a vague fear of judgment wonderfully specific. Even the instructions may reveal what feels unfair.",
     "sections": {
       "introduction": [
+        "A school exam often mirrors a deep fear of being judged or failing a major test in real life. The feeling of sitting alone while the clock ticks creates a heavy sense of performance pressure. This situation highlights a specific self-doubt, where you worry your abilities are not enough to handle the expectations placed on you.",
+        "The intense anxiety around the grade reflects a conflict between proving yourself and believing in yourself. If you feel unprepared, the dream suggests you are overwhelmed by the weight of the evaluation itself. However, if the exam feels surprisingly easy or you feel confident, it might mean you are ready to face that challenge. The outcome depends on whether you feel the pressure is crushing you or motivating you.",
         "The question asks for a diagram of a machine you've never seen. Everyone else has a ruler. You put up your hand to explain that you've spent the entire term studying French poetry. The examiner nods sympathetically and offers you a longer ruler. Then you spot a tiny note at the foot of the page offering full marks for a description of what the machine sounds like. You close your eyes. Somewhere behind the wall a washing machine begins to spin."
       ],
       "general": [
@@ -16965,6 +17521,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A silent school can bring relief from being watched or the sinking feeling that everyone else got a message you missed.",
     "sections": {
       "introduction": [
+        "An empty school in a dream often signals a deep sense of loneliness or a feeling that your current life stage lacks the necessary structure and support you once relied on. It suggests you are standing at a paused point of growth, where the familiar routines and guidance that once made you feel safe are now gone. This emptiness can make you feel isolated, as if the foundation of your development has been removed without a clear path to replace it.",
+        "This image can also reflect a specific fear of growing up too fast, where the absence of teachers or peers highlights a gap in your emotional toolkit. Sometimes, it means you are waiting for an external figure to reappear and guide you again. The feeling of an empty room is not just about missing people, but about missing the very framework that helped you learn how to navigate life. It invites you to consider whether you are ready to build your own support system.",
         "The bell rings on schedule. No chairs scrape across the floor. From the end of the corridor comes the plink of a single piano key. You follow it to the music room, expecting to find the boy who likes to arrive early and practice before anyone can hear him. A window is open. A long branch reaches inside and taps the same note each time the wind blows. You shut the window, then open it again. At least the piano is awake."
       ],
       "general": [
@@ -17026,6 +17584,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Losing your way at school can capture the awkwardness of being expected to know a system nobody has explained.",
     "sections": {
       "introduction": [
+        "Getting lost in school often highlights confusion about the direction your life should take. It feels like you are standing at a crossroads where every path looks similar, making it hard to choose which one is right. This sense of being stuck can stem from an unclear purpose or a fear of making the wrong choice.",
+        "The feeling of being small or overwhelmed might suggest you feel lost because the current environment does not fit your true self. Conversely, a sense of wonder could mean you are simply exploring new possibilities without needing a fixed plan. These emotions help clarify whether the dream signals a genuine blockage or just a natural phase of adjustment.",
         "Room 204 sits between 203 and 205 on paper. In the corridor there's a drinking fountain instead. A stream of children flows around you, each one holding a copy of the same map. You fall in behind a girl carrying a violin because you remember something about music on your timetable. She leads you through two courtyards and into a little shop selling sandwiches. When you finally ask about the missing classroom she points to a staircase printed on the back of the map."
       ],
       "general": [
@@ -17087,6 +17647,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A childhood school dream may bring back the small rituals that once decided whether you felt included.",
     "sections": {
       "introduction": [
+        "Your childhood school often represents the deep formative patterns that shaped your current sense of self and how you relate to authority. These early memories act as an internal blueprint for how you handle rules, competition, and approval-seeking in adult life. The school setting symbolizes that specific era when you first learned to navigate social expectations.",
+        "The feeling of being watched or judged there suggests you might still struggle with proving your worth to others. Conversely, memories of safety or fun indicate you have successfully integrated those early lessons into a secure worldview. You likely use this past to guide your decisions today, carrying both the strengths and shadows learned back then.",
         "Two coats lie across the bench. Someone saved you a place. You squeeze into the gap and discover a small paper bag with your name written on it in purple pencil. Inside are the three red sweets you always pick out of a packet first. Across the playground a girl with a crooked fringe waves without interrupting her game. You can remember her address, the pattern on her curtains and the exact sound of her laugh. You can't remember her name."
       ],
       "general": [
@@ -17148,6 +17710,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The seat you choose in a classroom can reveal how much attention you want while you're still figuring things out.",
     "sections": {
       "introduction": [
+        "A school classroom dream often highlights a deep sense of being constantly compared to others while performing a task that feels rigid and unyielding. The orderly rows and strict rules create an atmosphere where your own unique pace seems irrelevant or even wrong. This environment makes you feel like a specimen under observation rather than a student.",
+        "The feeling of being watched can shift the meaning toward a need for validation or fear of failure. When the focus turns to the structured rules, the dream might suggest you feel trapped by external expectations that ignore your internal growth. This contrast between the need to fit in and the desire to express yourself creates a complex emotional struggle. Ultimately, the dream points to tension between following a path and staying true to your own spirit.",
         "Your hand goes up before you know the answer. Now the whole row has turned around. The teacher waits. You count six faces, including the face of the woman who cuts your hair, and decide to tell them exactly what you were thinking when your arm shot up. You'd like to know why the desks are bolted to the floor. The teacher puts down her chalk. By the end of the lesson everyone has a screwdriver and the desks are facing the windows."
       ],
       "general": [
@@ -17209,6 +17773,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming that one missing credit invalidates years of work can expose how fragile a real achievement still feels to you.",
     "sections": {
       "introduction": [
+        "Failing at school in a dream often signals a deep fear of disappointing others or harsh self-judgment. This feeling usually stems from worrying that a serious lapse in competence or preparation will expose you as incapable. The dream highlights how much pressure you feel from external expectations while simultaneously beating yourself up for not measuring up.",
+        "This specific scenario mixes shame with intense anxiety about your future standing. If the dream feels overwhelming, it suggests the worry is dominating your thoughts more than the actual event matters. The focus remains on the emotional cost of failure rather than the academic outcome itself. These feelings show how much you value approval above all else.",
         "Your diploma is framed on the wall. A letter arrives saying you never took swimming. You call the school from the changing room at the pool where you've been teaching children for the last decade. Yes, the woman says, she can hear the splashing. Unfortunately the sound of water is insufficient evidence. Could you bring a signed note from the instructor? You look at the whistle around your neck and begin drafting a very formal letter to yourself. The children start dictating it."
       ],
       "general": [
@@ -17270,6 +17836,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A hospital visit in a dream can raise a very ordinary question about closeness. What do you say when you finally get to sit beside someone you miss?",
     "sections": {
       "introduction": [
+        "Visiting someone in a hospital often signals a deep concern for another person's well-being, perhaps highlighting a fear that you cannot protect them from the inevitable pain they are facing. This setting frequently brings up feelings of guilt, especially if you feel your presence feels small or inadequate against the overwhelming medical situation. You might wonder if your visit truly helps or if it only highlights their suffering.",
+        "Supporting a loved one through such a crisis can create a tension between wanting to be strong and feeling powerless. Sometimes the dream reflects a wish to offer comfort, even when you feel helpless. These conflicting emotions often point to how you relate to the person's vulnerability and your own capacity to help. The dream suggests you are carrying a heavy emotional burden while trying to hold space for their pain.",
         "The bag contains grapes, a crossword puzzle and a letter you've been trying to finish for three weeks. Your brother wants to know what happened to the washing machine. For the next twenty minutes you describe the noise it made and his face lights up as you do your best impression of the spin cycle. A nurse comes to tell you visiting hours are over. On the bus home you discover the letter still in your pocket, folded into a very small square."
       ],
       "general": [
@@ -17331,6 +17899,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Flowers on a grave can make remembrance visible. A second bouquet may introduce you to a part of a loved one's life you never knew.",
     "sections": {
       "introduction": [
+        "Flowers on a grave often signal a deep, lingering care for someone who has passed away, showing that memories remain vivid even after death. This imagery suggests you are offering a small, fresh gift to the departed, keeping their memory alive in a quiet, respectful way. It implies that while the person is gone, your affection continues to grow or simply stays warm.",
+        "This picture can also mean you are trying to find closure, perhaps by finally accepting that a relationship has ended. The act of placing flowers might represent a need for a gentle goodbye, allowing you to let go of lingering guilt or sadness. Ultimately, it reflects a heart that seeks to honor the past while moving forward with kindness.",
         "You bring white roses because that's what everyone remembers your aunt growing along her fence. Someone has already left a jam jar full of dandelions on the grave. There's a crooked paper label with the name of a racehorse and a date in May. You laugh so loudly that a man two rows over looks up from his watering can. For the first time in years you remember the elaborate races your aunt used to organize for snails after a shower of rain."
       ],
       "general": [
@@ -17392,6 +17962,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A hotel offers privacy with an expiry date. How you used the room can reveal what you want from a temporary break.",
     "sections": {
       "introduction": [
+        "A hotel in a dream often signals a current phase of life where you are living in a temporary state, perhaps unsure if this arrangement will last forever. It represents a feeling of being in a new role or environment that feels slightly detached from your core identity, much like staying in a guest room rather than owning a home. This setting highlights the need for privacy while surrounded by strangers, a common experience when stepping out of your usual routine.",
+        "Two distinct feelings shape this meaning. First, the sense of freedom allows you to test a new way of living without long-term commitment, which feels liberating. Second, the underlying anxiety about losing your sense of self can make the space feel transient and unsafe. These contrasting emotions reveal whether you are embracing change or struggling to find your footing in unfamiliar surroundings.",
         "You hang the sign outside and turn the little lock. Nobody here knows your usual routine. For dinner you order a bowl of soup and a second bowl of exactly the same soup. You open the window a crack, turn off every lamp except the one by the armchair and read thirty pages of a book you started last summer. When the phone rings you jump. The person at the desk has a single question. What time would you like to wake up?"
       ],
       "general": [
@@ -17453,6 +18025,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A long hotel stay can raise a question about how much comfort you're willing to create while life is unsettled.",
     "sections": {
       "introduction": [
+        "Staying in a hotel often symbolizes a temporary phase where you feel safe but disconnected from your true life. This space represents a comfortable identity that masks the deeper reality, creating a sense of drifting rather than belonging. You might be living a version of yourself that works well socially but feels hollow underneath.",
+        "This feeling of comfort hiding impermanence suggests you are avoiding a major change or facing a new challenge. You may be trying to keep things familiar while secretly wishing to move out of this limited role. The dream highlights the tension between needing security right now and knowing that staying this way will never truly satisfy your deeper needs.",
         "On the fifth morning you buy flowers for the desk. The woman at the corner shop wraps them in yesterday's paper and asks whether you found the little park she told you about. On the way back you realize that three people on this street now know you by name. At reception there's a message saying your apartment will be ready a week early. You smile, thank the clerk and go upstairs to put the flowers in a water glass. A week suddenly seems very short."
       ],
       "general": [
@@ -17514,6 +18088,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lavish hotel can test how easily you accept pleasure when someone else is doing the work or paying the bill.",
     "sections": {
       "introduction": [
+        "Staying in a luxury hotel often symbolizes a deep desire for recognition and a feeling that you deserve the best in life. It suggests you are looking for a rare reward for your efforts, hoping that your hard work will finally be acknowledged by the world. This setting acts as a mirror for your self-worth, reflecting a wish to elevate your status and feel completely valued.",
+        "However, this comfort can also hide a conflict where you feel unworthy of such high praise. Sometimes, the opulence feels too distant, making you question if you truly have the right to enjoy it. This gap between the dream's splendor and your inner reality shows that while you crave this reward, you may still struggle to believe you truly earn it.",
         "The bath has a view of the sea. You're looking for the price list. A woman in a linen jacket appears with a silver tray of tiny soaps. Would you prefer fig or lemon? You want to say lemon. Instead you ask how much it costs to have the soap explained to you. She laughs, hands you both and draws back a second curtain to reveal a balcony full of lemon trees. You spend the rest of the evening out there in your socks."
       ],
       "general": [
@@ -17575,6 +18151,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Finding a room unprepared can capture the disappointment of paying for care and ending up doing the work yourself.",
     "sections": {
       "introduction": [
+        "A dirty hotel room often signals deep disappointment or a sense that you are neglecting your own well-being. The space looks like a temporary stop, but the grime reveals a lack of care that feels wrong to the soul. This contrast between the expected cleanliness of a stranger's space and the personal mess inside suggests a hidden strain.",
+        "You might feel embarrassed by the state of your own life, thinking others see only the room while you know the cost. The feeling of being trapped in a place that offers no comfort highlights a desire for safety that isn't there. This mix of shame and exhaustion shows how quickly a short stay can feel like a long-term failure when ignored.",
         "There's lipstick on the glass and a wet towel folded neatly on the bed. The card on the pillow says the room was inspected at noon. You turn it over and start a list on the back. Halfway through writing down the crumbs in the drawer, you catch sight of yourself in the mirror, still wearing a winter coat and carrying a suitcase. All you wanted when you came upstairs was ten minutes to lie down before dinner. Now dinner has already started."
       ],
       "general": [
@@ -17636,6 +18214,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Getting lost in a hotel can express the frustration of having proof that you belong somewhere and still being unable to reach it.",
     "sections": {
       "introduction": [
+        "Getting lost in a hotel often signals a deep internal confusion when navigating a major life shift or a new chapter. The unfamiliar corridors and confusing signs mirror how uncertain you feel about your current path. This sense of disorientation suggests your mind is struggling to establish a firm ground while surrounded by too many unknown variables.",
+        "This feeling highlights a specific fear that you might lose your sense of self within a new environment. The sheer size and impersonal nature of the building can make the transition feel overwhelming. It points to a need to find your own center of gravity when external circumstances feel unstable or unrecognizable.",
         "The key card says 612. The corridor jumps from 610 to 614. You turn around to check the other side. All the odd numbers are there, each with a little brass pineapple above it. Only the paintings offer a clue. On the way out to dinner you passed a portrait of a man with a splendid red mustache. You follow a series of increasingly elaborate beards around two corners and find yourself back at the dessert buffet. At least there's still cake."
       ],
       "general": [
@@ -17697,6 +18277,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A hotel elevator puts private destinations on public display. Notice how you felt when someone saw which button you pressed.",
     "sections": {
       "introduction": [
+        "A hotel elevator often represents a sudden, uncontrolled shift in your standing or emotional state. Rising on smooth metal feels safe, yet the narrow space traps you between floors, making the transition itself seem risky. You might feel helpless as the doors close, sealing you inside a space that cannot be changed from the inside.",
+        "This sense of trapped movement highlights the tension between wanting to move forward and fearing you will fall through a new level. The quiet hum of the machine creates a strange calm that masks the panic of losing your footing. This feeling of being a passenger rather than the driver reflects a deep worry about how quickly your circumstances can shift without your permission.",
         "You wait for everyone else to choose a floor before reaching across the panel. Just as your finger touches the button for the roof garden, the woman beside you says she used to play the piano up there on Friday evenings. You know the place. Your parents danced there on the night they met. The little numbers above the door are racing past and you've suddenly got twenty years of questions to ask before this woman gets out at four."
       ],
       "general": [
@@ -17758,6 +18340,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A hotel prepared for hundreds can feel unsettling when every service seems to exist for you alone.",
     "sections": {
       "introduction": [
+        "Staying alone in an empty hotel often signals a period of isolation during a major life transition. The building is clearly just a shell, yet the feeling inside is one of profound loneliness. This specific setting highlights how temporary phases can suddenly feel like permanent exile.",
+        "The starkness of the room suggests you are waiting for something that hasn't arrived yet. A sense of being forgotten may arise if you expect others to notice your presence. Conversely, a feeling of freedom might emerge if you are finally leaving behind an old identity. The interpretation shifts depending on whether you feel trapped or simply unoccupied.",
         "At breakfast there are sixty little jars of jam and one spoon. A pianist in a green jacket asks if you'd prefer something lively. You look behind you before answering. The tables are laid all the way out onto the terrace, each with a newspaper folded to the weather page. You ask him to play whatever he likes. Halfway through the first song he stops to ask if you mind him joining you for toast. He brings his own jar of jam."
       ],
       "general": [
@@ -17819,6 +18403,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A reservation desk can turn a simple arrival into a test of whether somebody remembered to make room for you.",
     "sections": {
       "introduction": [
+        "A hotel check-in often signals stepping into a new chapter while trying to define who you are to the world. You are literally handing over your keys, which represents the effort of presenting a new version of yourself. This moment feels significant because it marks a clear break from the past.",
+        "The feeling of excitement might suggest you are ready to embrace this fresh start wholeheartedly. Conversely, a sense of anxiety could show deep uncertainty about fitting into the new role. The tension between these emotions highlights whether you feel prepared or overwhelmed by this transition.",
         "You spell your surname a third time. The clerk turns the screen toward you. There are nineteen reservations in your name, one for each birthday since you left home. The clerk is very sorry, but you'll have to pick an age before she can give you a key. You study the list. At twenty you had a room overlooking the station. Last year somebody booked you a suite. You ask which year your sister came along. The clerk looks up and smiles."
       ],
       "general": [
@@ -17880,6 +18466,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A hotel room filled with objects from home can blur the line between a new experience and a familiar pattern.",
     "sections": {
       "introduction": [
+        "A strange hotel room in a dream often signals deep unease when you find yourself in a temporary life situation that feels completely out of your control. This unfamiliar space acts as a powerful mirror for your current vulnerability, highlighting how exposed you feel when surrounded by unknown rules or unpredictable people. The very act of checking in suggests you are trying to create a safe haven, yet the room's odd nature reveals that this safety is an illusion.",
+        "This discomfort can shift from simple anxiety to a deeper sense of isolation. While the initial feeling might be just confusion about where you are, the lingering sense of being watched or trapped turns the room into a symbol of emotional dependency. If the room feels cold or unfamiliar, it suggests you are struggling to define your own identity within someone else's structure, leaving you feeling small and unsure of your own worth in the process.",
         "The curtains are unfamiliar. On the bedside table sits your father's chipped alarm clock. It gains eleven minutes every day. You know this with complete certainty even though you haven't seen it since the summer you turned nine. You turn the little dial on the back and a radio station starts playing the weather forecast for your hometown. On the other side of the window, snow is falling upward over a beach full of people eating ice cream. You reach for a sweater."
       ],
       "general": [
@@ -17941,6 +18529,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Your place on a beach can reveal how much of an experience you want to join and how much you'd prefer to watch.",
     "sections": {
       "introduction": [
+        "The beach represents a necessary meeting point where conscious life intersects with deeper, often suppressed emotions. Its most distinctive feature is the vast, shifting sand, which visually mirrors the unstable foundation of one's emotional state. This imagery directly reflects an internal conflict between the desire for calm and the urgent need to process hidden feelings that threaten to overwhelm the surface of daily existence.",
+        "Two contrasting feelings shift this interpretation entirely. The sensation of heat and dryness suggests a lack of emotional nourishment, implying that the person feels exposed and vulnerable without the necessary support system to handle stress. Conversely, the feeling of coolness indicates a healthy capacity for renewal, signaling that the subconscious is ready to heal rather than destroy. These sensory differences determine whether the beach scene signifies a fragile breakdown or a purposeful, restorative transformation of the self.",
         "Everyone runs into the sea. You stay behind to guard the bags. It's a lovely spot under the striped umbrella. You've got the newspaper, half a watermelon and a perfect view of the cousins attempting to stand on each other's shoulders. Then somebody waves you over to be in the photograph. You start counting phones, watches and pairs of sunglasses. By the time you look up, the cousins are already crowded around a screen to see how it came out."
       ],
       "general": [
@@ -18002,6 +18592,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A shoreline walk gives conversation its own pace. The distance between two sets of footprints may tell the story.",
     "sections": {
       "introduction": [
+        "Walking on a beach suggests you are finding a quiet rhythm after a turbulent time, perhaps moving slowly but steadily toward a new beginning. The soft sand offers a gentle contrast to the sharp, hard ground of daily stress. You are likely navigating life with a sense of balance, avoiding the quicksand of rushing or the rocks of rigid thinking.",
+        "This setting often means the current situation, however big or small, is manageable if you give yourself time to adapt. The water nearby can symbolize a deep emotional current that you are now learning to walk across safely. Whether this walk represents a moment of reflection or a slow build of confidence, it points toward finding peace amidst the chaos. The act of stepping forward implies hope, even if the pace feels deliberate rather than fast.",
         "You shorten your stride so the person beside you can finish a sentence. You've been walking since the lighthouse was a pinprick on the headland. Now you can see the green paint peeling off its door. Your companion is still deciding how to tell you why she left town so suddenly in April. You make a small detour to examine a broken shell. When you straighten up she has taken off her shoes and is ready to begin again. This time you stand still."
       ],
       "general": [
@@ -18063,6 +18655,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An empty beach can offer coveted solitude or disappointment when you expected somebody to be there.",
     "sections": {
       "introduction": [
+        "An empty beach in a dream often signals a peaceful need to pull back from the constant noise of daily life. The vast, quiet shoreline suggests a moment where the world feels still enough to simply exist without action. This setting invites a temporary retreat from responsibilities that might otherwise feel overwhelming.",
+        "However, if the solitude feels heavy rather than light, it may reflect a deep longing for connection. The absence of people or activity can highlight a fear of being alone or a sense of loss within relationships. This emotional conflict changes the meaning from restorative to isolating, suggesting you crave space but are afraid of the void it might create.",
         "You've brought two towels. There isn't another person in sight. Even the gulls seem to have taken the afternoon off. The kiosk where you bought lemonade last year is a pale square in the sand with a bottle cap in the middle. You lay one towel over the empty square. Then you wave the other one above your head like a signal flag, just in case the person you're meeting is watching from the road. There's no answering flash of color."
       ],
       "general": [
@@ -18124,6 +18718,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Repeated waves can give a feeling a rhythm. A worry recedes, you relax, and the next one reaches a little farther.",
     "sections": {
       "introduction": [
+        "Rhythmic beach waves in a dream often mirror emotions that rise and fall in a cycle you cannot stop or steer. These repeated surges suggest challenges that come back again and again, testing your patience and resilience over time. The image captures a feeling where the ocean's power feels both inevitable and slightly out of your hands.",
+        "The soothing motion can hint at a need for calm amidst chaos, while the crashing force might reveal a fear of being overwhelmed by life's ups and downs. This contrast shows how the same pattern can feel like a comforting rhythm or a relentless pressure, depending on how you view your own stability.",
         "Each time you move the picnic blanket uphill the water finds a corner. First the blue corner with the embroidered whale, then the yellow one under the basket. You've almost reached the steps to the car park when your youngest cousin points out that you're carrying a blanket with a very long ribbon trailing behind it. Each time the ribbon brushes the sea, a line of little silver bubbles races up the fabric and bursts on the whale's nose. Everyone wants another turn with the ribbon."
       ],
       "general": [
@@ -18185,6 +18781,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A beach storm can dramatize the moment a much anticipated outing stops being worth the effort of carrying on.",
     "sections": {
       "introduction": [
+        "A stormy beach often signals emotional turbulence right at the edge of your awareness. It suggests that a previously calm area of your life is being disrupted by sudden, powerful feelings that feel too strong to hold. The crashing waves near the shore illustrate how external or internal forces are breaking through a protective layer.",
+        "This imagery can mean you are feeling overwhelmed by unexpected grief or anger while trying to stay grounded. Alternatively, it might show that you are on the verge of a necessary emotional shift. The chaos near the waterline warns that suppressing these feelings could make the waves crash harder later.",
         "You spent all morning packing. Nobody wants to be first to say it's time to go. The wind has already turned the parasol inside out twice. Your brother is standing over the birthday cake with both arms spread like a goalkeeper, trying to keep the sand off the icing. Then the birthday girl herself picks up the box and heads for the bus. She's been waiting all afternoon for a chance to sit upstairs at the front. The rest of you scramble after her."
       ],
       "general": [
@@ -18246,6 +18844,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A sunny beach may show how easy or difficult it feels to enjoy a stretch of time with nothing due.",
     "sections": {
       "introduction": [
+        "A sunny beach in a dream often signals a deep sense of relief or a well-deserved break from daily stress. The bright light and open space suggest that your subconscious is processing a need for restoration. This imagery acts as a gentle reminder that you have navigated difficult times successfully. It feels like a natural pause after a long, heavy climb.",
+        "This feeling of ease might also point to an emerging optimism about your future path. You may be subconsciously acknowledging that your efforts are finally yielding positive results. The clarity of the scene suggests you are ready to move forward with a lighter heart. It represents a moment where the weight of responsibility feels momentarily lifted.",
         "You keep checking the hour even though the last ferry isn't until evening. You have a plan to swim before breakfast, finish a novel by noon and try the famous mango ice at the far end of the pier. At eleven thirty a little boy appears with a bucket and asks if you can help dig a hole to Australia. At four you're still digging. The book has been open to the same page all afternoon and you've never been happier."
       ],
       "general": [
@@ -18307,6 +18907,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dark shoreline can shift your attention from what you see to what you hear, recognize and trust.",
     "sections": {
       "introduction": [
+        "A beach at night often symbolizes a state of deep introspection where the usual defenses of the day are lowered. The calm, quiet setting invites the mind to explore hidden emotions and mysteries that remain buried during busy hours. This peaceful environment suggests a time for honest self-reflection without the pressure of daily performance.",
+        "The darkness represents a need to confront the unknown parts of oneself that are never seen by others. This setting invites a gentle, protective stillness rather than fear or danger. It signals a moment to listen to inner voices that might otherwise be drowned out by noise and distraction.",
         "You know exactly where the sea is. You can't tell how far away. A thin line of silver keeps appearing at your feet and disappearing again. Somewhere to your left a man is calling a dog named Tuesday. Each time he calls you hear a jingle and a small explosion of water. By the time the dog presses a wet nose into your hand you have a remarkably good picture of the whole beach without seeing much beyond your toes."
       ],
       "general": [
@@ -18368,6 +18970,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A beach discovery can feel like a gift, a puzzle or a responsibility, depending on whether you think someone wants it back.",
     "sections": {
       "introduction": [
+        "Finding an object on a beach often signals a sudden, unexpected insight or a forgotten resource surfacing from beneath your conscious awareness. It suggests something valuable was already there, hidden away but waiting for the right moment to resurface. This discovery usually points to potential you have overlooked in your daily life.",
+        "The feeling of relief often accompanies this moment, as if a heavy burden has suddenly lifted. Yet, some might feel a flicker of guilt or confusion about how something so significant could have been ignored for so long. This mix of relief and lingering doubt shapes the deeper meaning, suggesting the insight is both a gift and a reminder of what was already within reach.",
         "A wedding ring sits in the sieve among bits of shell. You look up at hundreds of hands. A woman is shaking sand out of a shoe, a man is slicing peaches and three children are applauding a particularly good cartwheel. You start to call out, then notice two dates engraved inside the band. One is your birthday. The other is tomorrow. You put the sieve down beside the castle you were building and begin to look a little more closely at the people nearest you."
       ],
       "general": [
@@ -18429,6 +19033,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Losing your way on an open beach can capture the frustration of seeing everything except the one familiar face you need.",
     "sections": {
       "introduction": [
+        "Being lost on a beach often signals feeling lost during a time meant for rest or recharging. It suggests that a calm period has unexpectedly turned into a confusing maze where familiar paths disappear. You might feel adrift even when the world around you appears peaceful and quiet.",
+        "This disorientation can clash with the need to simply relax. While the sea usually offers comfort, the inability to find your footing turns a relaxing holiday into a mental burden. This contrast might mean you are struggling to rest because your mind keeps searching for answers that don't exist right now.",
         "Every umbrella is blue. Yours was blue too. You remember laughing about the shade of it when you bought it together. Blue as a swimming pool, your sister said. Now you have no idea which of these six hundred swimming pools belongs to your family. You stand on tiptoe, shake the water out of your ears and try to remember whether the ice cream van was parked above you or a hundred yards down the shore. A familiar jingle would settle it."
       ],
       "general": [
@@ -18490,6 +19096,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A forest changes how far ahead you can see. Your comfort with the next few steps may matter more than knowing the whole route.",
     "sections": {
       "introduction": [
+        "A forest in a dream often signals that the path forward is less important than the immediate safety of the next step. The dense trees block the view, forcing you to focus on navigating just a few feet ahead. This limitation suggests that your current anxiety prevents you from seeing the full picture of your situation.",
+        "The lack of visibility creates a specific tension between needing to move now versus wanting to understand where you are going. Fear of getting lost drives the need for constant reassurance, while the desire for clarity clashes with the reality of the overwhelming surroundings. These conflicting needs highlight how uncertainty can make simple steps feel like impossible tasks.",
         "The trail bends behind a beech tree. You have to reach it to see what comes next. Around the bend another beech offers the same arrangement. You could spend the whole day going from one to the next. In the pocket of your jacket is a map so large it takes two people to unfold. You leave it where it is and follow a line of tiny hoofprints toward a patch of blue between the trunks. You're curious to see where the owner drinks."
       ],
       "general": [
@@ -18551,6 +19159,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "In a dark forest the gap between hearing something and recognizing it can become the whole dream.",
     "sections": {
       "introduction": [
+        "A dark forest in a dream often signals a deep-seated fear of the unknown or a sense of being lost without clear direction. This imagery suggests the mind is overwhelmed by vast, uncharted territory where safety feels impossible to find. The environment itself feels threatening because it hides everything you cannot see or understand.",
+        "This feeling of confusion might stem from an unresolved part of the self that has not yet come to light. Anxiety about the future can make the darkness feel overwhelming, while curiosity might suggest you are ready to explore despite the risks. The atmosphere shifts depending on whether you feel trapped or simply lost.",
         "A branch cracks. You freeze until a second crack matches your own footstep. You take three more steps. Three more cracks. Now you're quite sure there's somebody behind you with exactly your length of stride and a remarkably similar squeak in the heel of their left boot. You stop and hold your breath. Somewhere above your head an owl gives a small disapproving cough. For the first time since the sun went down you're tempted to laugh. The owl coughs again."
       ],
       "general": [
@@ -18612,6 +19222,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A woodland walk can give you a pace slow enough to notice what you've been passing by.",
     "sections": {
       "introduction": [
+        "Walking through a forest often signals a period of moving forward when the path ahead is unclear. This journey suggests you are exploring new ground or finding inner clarity while navigating uncertain times. The act of simply stepping forward indicates a steady, deliberate pace toward self-discovery.",
+        "This imagery highlights the tension between the unknown environment and your growing confidence. While the trees might seem overwhelming at first, your continued movement shows resilience against the fear of the dark. Trusting this progression means accepting that understanding comes gradually, not all at once.",
         "Halfway up the path you realize you're no longer rehearsing yesterday's argument. You've been trying to work out why every third footprint is a tiny pool of water while the other two are perfectly dry. The pattern goes on for a surprising distance. You start stepping over the pools in time to a tune from a dance class you took once. A mile later the tune is still there and you can't remember the clever reply you were going to make."
       ],
       "general": [
@@ -18673,6 +19285,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Recognizing the same tree twice can capture the sinking feeling of working hard and ending up where you started.",
     "sections": {
       "introduction": [
+        "Getting lost in a forest often signals a deep sense of disorientation regarding your current life path or unclear goals. It suggests you feel overwhelmed by too many choices or unfamiliar situations where you cannot find your way without external guidance. This imagery highlights a struggle to trust your own instincts when the environment feels strange and confusing.",
+        "The sheer size of the woods represents the vastness of uncertainty you face today. Feeling small in this space shows how intimidating the unknown can make you feel when you lack a clear plan. This confusion might also point to a fear of making the wrong decision, which leads to a paralyzing pause where you simply cannot move forward.",
         "There's the red scarf you tied to a branch an hour ago. Except the knot is on the wrong side. You turn the branch over and find a second scarf, then a third, each in a slightly different shade of red. From the far side of the clearing a woman calls out that she's found the way. You recognize your own voice from early this morning, still wonderfully confident about getting home in time for lunch. The clearing fills with red."
       ],
       "general": [
@@ -18734,6 +19348,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A burning forest can make a shared loss feel personal, especially if you know the trail, the trees or the creatures that live there.",
     "sections": {
       "introduction": [
+        "A burning forest often signals a period of rapid, chaotic change that feels dangerous and uncontrollable. The intense heat represents a fear that essential resources will vanish instantly, leaving you stranded or unable to find footing in a landscape that is constantly shifting. This imagery highlights a deep anxiety about losing stability while the environment around you seems to be collapsing under its own pressure.",
+        "The combination of fire and trees specifically suggests a conflict between the need for survival and the terror of being consumed by the very transformation happening around you. One feeling might be the urgent drive to protect what remains, while another could be the paralyzing dread that no part of the forest will survive the blaze. These contrasting emotions reveal whether the dreamer views the change as a necessary cleanup or an existential threat to their foundation.",
         "You can still picture the clearing where you ate lunch last summer. Smoke hides it now. From the train window the whole ridge looks like a strip of gray paper folded against the sky. You turn to the passenger beside you and start describing the picnic table, the one with a chessboard carved into the wood. He knows it. His grandfather made the pieces from acorns and left them there in a little blue tin. He remembers which corner wobbled, too."
       ],
       "general": [
@@ -18795,6 +19411,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A green forest may feel generous overhead and fiercely competitive underfoot. Notice which plants caught your eye.",
     "sections": {
       "introduction": [
+        "A green forest in a dream often suggests a mix of abundant potential and intense pressure to succeed. The canopy feels generous because the trees seem to offer shade and resources, while the undergrowth feels fiercely competitive because every branch vying for light creates a crowded, crowded environment. This duality reflects how you might feel supported by your community yet constantly judged by how you measure up to others.",
+        "The specific plants you noticed shape the emotional core of this message. If you saw towering, majestic trees, it likely points to a desire for respect and a sense of personal power. Conversely, if the focus was on small, struggling weeds, it may reveal anxiety about feeling overwhelmed by the sheer volume of work required. These details help clarify whether the feeling is one of hopeful growth or the stress of constant comparison.",
         "A tiny shoot has found the one coin of sunlight on the path. It's no taller than the second joint of your thumb. A dozen enormous branches sway above you and the little patch of light slides away. You wait. The shoot waits. A minute later the light comes back and you realize the whole forest floor is winking on and off in shades of green you don't have names for. You sit down to learn a few. Fern green comes easily."
       ],
       "general": [
@@ -18856,6 +19474,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Meeting an animal in the woods can reverse the usual feeling of being in charge. You're the visitor in a place it knows well.",
     "sections": {
       "introduction": [
+        "Forest animals in a dream often signal instinctive urges or hidden aspects of yourself surfacing in a place where personal defenses are down. This wild setting allows these primal forces to move freely, suggesting that parts of your personality are reasserting themselves when you are least guarded.",
+        "The specific nature of these creatures changes the message, revealing whether you feel empowered or threatened by your own depths. Seeing them as helpful allies might mean you are discovering a creative strength within, while encountering them as dangerous could indicate feeling overwhelmed by your own inner nature or external pressures.",
         "A deer raises its head. You both wait for the other to move. You have one foot planted in a puddle and the other poised above a very dry stick. A drop of water slips off your sleeve. Somewhere to the right a second pair of ears comes up, then a third. The clearing you thought was empty has been full of deer for the last ten minutes. You're the last one to find out. Even the youngest deer looks amused."
       ],
       "general": [
@@ -18917,6 +19537,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Running through a forest can feel like flight, pursuit or the pure pleasure of moving quickly over difficult ground. When did you first look back?",
     "sections": {
       "introduction": [
+        "Running through a forest in a dream often reflects an urgent need to escape an uncertain threat that feels overwhelming. The sheer speed of the movement suggests you are trying to outrun anxiety or a situation that is shifting beneath your feet. This frantic pace usually happens when you feel you have no clear path forward.",
+        "A sense of urgency might show you are avoiding a problem by focusing on movement instead of staying still. Conversely, the feeling of being chased could reveal a deep fear of facing a specific danger head-on. These contrasting emotions highlight whether you are running away from a burden or running toward a goal you cannot see.",
         "A low branch comes toward you and your body ducks before you have time to think about it. Three quick steps over a line of roots, a leap across a ditch and you're out on the wide path by the stream. Your friend catches up, breathless with laughter. She thought you were running away from something. You thought she was trying to beat you to the bridge. Neither of you can remember who suggested going for a walk in the first place."
       ],
       "general": [
@@ -18978,6 +19600,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An enchanted forest lets you try out a world where ordinary gestures have extraordinary consequences.",
     "sections": {
       "introduction": [
+        "An enchanted forest in a dream often signals a place where your imagination runs wild, hiding untapped potential or an unusual chance that feels both exciting and scary. These woods are not meant to be fully explored right now. They suggest you are currently living inside a story that feels magical but still has no clear map.",
+        "The feeling of being small within those tall trees shows how easily you can feel overwhelmed by a new path. Yet, the gentle light filtering through suggests a hidden hope that this strange place will eventually make sense. This mix of awe and fear means the opportunity is just beginning to take shape, waiting for you to approach it with curiosity rather than rushing in blindly.",
         "You say thank you to a tree and a staircase unfolds from its trunk. Halfway up you discover a little brass plaque with the names of everyone who has ever climbed it. The list includes your dentist, an uncle who never leaves the city and a girl you were unkind to at school. Beside her name somebody has written that she came all the way back down to thank the tree a second time. You peek over the rail and call down."
       ],
       "general": [
@@ -19039,6 +19663,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fish dream can turn a seemingly empty stretch of water into a place full of activity. What helped you see below the surface?",
     "sections": {
       "introduction": [
+        "Fish in a dream often point to trusting your inner voice when logic feels too distant or overwhelming. These creatures swim deep below the visible water, representing hidden strengths and emotional reserves that sustain you during difficult times. Their presence suggests that your ideas and feelings are already growing, ready to surface when you are ready to act.",
+        "Feeling energized by the fish implies a sense of renewal, where you finally feel capable of handling your responsibilities. Conversely, sensing that you cannot catch or hold onto them may signal a fear of losing your creative spark or feeling emotionally drained. This shift highlights whether you feel supported by your inner world or if you worry that your resources will run dry before you can use them.",
         "You shade your eyes with both hands. Suddenly the whole pond is moving. Hundreds of small mouths are investigating the shadow of your hat, opening and closing in what looks like a spirited debate. You move your head a little to the left. The meeting moves with you. At the far end of the pond your grandfather is reading a newspaper on a bench. He folds it deliberately, puts on a magnificent straw hat and walks over to join the discussion."
       ],
       "general": [
@@ -19100,6 +19726,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An enormous fish can turn a welcome success into a practical question about what you're equipped to handle.",
     "sections": {
       "introduction": [
+        "Dreaming of a big fish suggests you are currently facing a challenge that feels unusually significant or perhaps overwhelming compared to your usual experiences. This large creature may represent a major opportunity or a new ambition that demands your full attention and energy. It signals that a situation in your life has grown to a scale where its impact is no longer negligible.",
+        "The feeling of awe or excitement might indicate that this opportunity feels vast enough to change your life, while a sense of smallness could reflect fear that you are not big enough to handle it. If the fish appears powerful, it might suggest an emotional resource you are tapping into to solve a difficult problem. The size of the fish changes whether you feel empowered by the scale of the task or paralyzed by it.",
         "You've brought a bucket. The fish is longer than the boat. Your first thought is that nobody at the harbor is going to believe you. Your second is that the kitchen table seats four and this creature could feed the entire street. By the time you get around to wondering what the fish thinks of all this, it has put one enormous eye level with yours and appears to be considering a similar question about you. Neither of you blinks first."
       ],
       "general": [
@@ -19161,6 +19789,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead fish can make you look again at the conditions around something you assumed was thriving.",
     "sections": {
       "introduction": [
+        "A dead fish in a dream often signals a lost opportunity or a part of yourself that has stopped growing. Seeing the lifeless creature represents something once promising that now feels empty or unresponsive to your efforts. It suggests you may be holding onto a feeling that no longer serves you, even though the situation was once full of potential.",
+        "This image can also reflect emotional numbness when you feel disconnected from your own vitality. The lack of movement mirrors a silence inside that has grown heavy over time. While this might feel like a failure, it could also be your subconscious asking you to release an old resource that is no longer capable of helping you move forward.",
         "The food floats untouched. That's when you notice the missing flash of orange. For a moment you keep shaking the tin over the tank as if the sound could bring your small companion out from behind the shipwreck. Then you see the still shape under a leaf. The kitchen clock says eight. In a minute a child will come down the stairs in pajamas to ask if it's her turn to do the feeding. You can already hear her slippers scuffing the landing."
       ],
       "general": [
@@ -19222,6 +19852,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Catching a fish can make a long stretch of apparently fruitless waiting feel worthwhile in an instant.",
     "sections": {
       "introduction": [
+        "Catching a fish often symbolizes a successful effort where you finally seize a new opportunity or gain a clearer understanding of a hidden truth. This act suggests that your persistence has paid off, turning potential into something tangible and manageable. It represents a moment of breakthrough where you feel capable of handling a previously overwhelming challenge.",
+        "However, the feeling attached matters deeply. If the catch feels light and effortless, it usually signals deep satisfaction and a sense of abundance in your resources. Conversely, if the fish resists or gets away, it might reflect anxiety about whether the effort was truly enough. These emotional nuances help determine if the dream celebrates a hard-won victory or warns against feeling unprepared for the responsibilities that come with such a gain.",
         "You'd nearly packed up when the line went tight. Your tea is stone cold. The passenger ferry has made four crossings and the man who sells sandwiches at the end of the pier is locking up. Now there's a bright little fish swinging above your knees and nobody here to applaud except a row of gulls. You reach for your phone to tell your uncle. He's already calling to ask what took you so long. The gulls are getting impatient too."
       ],
       "general": [
@@ -19283,6 +19915,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A school of fish can make belonging look effortless until one fish turns and takes a route of its own.",
     "sections": {
       "introduction": [
+        "Swimming fish in a dream often signal a sense of ease when navigating emotional waters or shifting circumstances. These creatures glide effortlessly through the water, suggesting your intuition is guiding you through a transition without unnecessary struggle. This imagery reflects a state where you feel comfortable adapting to new changes in your environment or relationships.",
+        "The movement of the fish implies a healthy connection to your inner feelings. Their natural flow indicates that your emotional life is moving naturally rather than feeling stuck or forced. This suggests a period where your intuition supports your actions, making the journey feel smooth and manageable even when the situation itself is fluid.",
         "Hundreds turn silver at once. One keeps heading upstream. From the bridge you can see its whole journey between the dark patches of weed. It stops under the arch, comes back a few feet and takes off again. Then you notice a second tiny shadow keeping close to the wall. The first fish has been waiting for the smaller one to catch up. In the time it takes you to lean over the railing, both are gone. Two ripples meet below you."
       ],
       "general": [
@@ -19344,6 +19978,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fish breaking the surface can capture the excitement of seeing something briefly that you can't make happen again.",
     "sections": {
       "introduction": [
+        "A fish leaping from water often signals a sudden, surprising moment of clarity that catches you off guard. This unexpected jump represents a thought or feeling that suddenly breaks through a barrier, appearing without warning or clear preparation. It feels like an opportunity surfacing just when you least expect it.",
+        "This vivid motion can show relief when a long-held confusion finally dissolves. Alternatively, the surprise might feel overwhelming if the insight arrives too quickly for your mind to fully grasp. You might feel a mix of excitement and shock as an emotion or idea bursts forth unexpectedly.",
         "You call a friend over. By the time they look there's only a widening ring. You describe the silver curve above the pond with a sweep of your hand. Your friend nods politely and returns to a crossword. A moment later the fish jumps again, much higher this time, right behind the paper. You nearly spill your drink. Then a drop of water lands neatly in the empty square between two clues. Your friend lowers the paper and grins. Now you're both watching."
       ],
       "general": [
@@ -19405,6 +20041,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Bright fish can make a crowd feel like a collection of individuals. Which pattern could you still draw from memory?",
     "sections": {
       "introduction": [
+        "A colorful fish in a dream often symbolizes a vivid emotion or a creative opportunity that stands out from the rest of your experience. This striking creature represents a unique spark, a burst of energy that catches your attention immediately. It suggests something new is emerging that feels bright, lively, and full of life compared to the dull routine you might be living through.",
+        "This imagery can also point to a specific talent or passion that is waiting to be expressed. The fish might be urging you to embrace a side of yourself that feels wild or unconventional. It invites you to look closer at these bright possibilities and consider how they could transform your current path or mindset.",
         "A yellow tail threads through a hundred blue bodies. You follow it all the way across the glass. It disappears behind a little ceramic castle and three yellow tails come out the other side. For a moment you feel quite cheated. Then you see a dot of red at the base of one fin, just where the first fish had it. You tap your sister on the arm. She's been following a completely different fish with a crooked blue stripe."
       ],
       "general": [
@@ -19466,6 +20104,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Clear water lets you see what a fish is doing without giving you any control over where it goes.",
     "sections": {
       "introduction": [
+        "Seeing fish swimming in clear water suggests you are currently in a state of emotional clarity where things feel straightforward and honest. This imagery points to an opportunity that requires no complicated decoding, allowing you to see the truth directly. The transparency of the water mirrors a moment where hidden motives are gone, leaving only simple, understandable options on the table.",
+        "This sense of openness can bring relief if you have been stuck in confusion or suspicion for too long. However, the same clarity might also feel unsettling if you are afraid to act quickly. The water is so clean that nothing seems to need fixing, which can make the responsibility of making a decision feel heavy.",
         "You count the pebbles beneath a trout. Then it slips under the only stone you can't see through. You walk around the pool looking for another angle. From the far side you can see a button from a school uniform, three copper coins and a little green train with a wheel missing. The trout has come out again and is floating in the space where your reflection used to be. For a second you're looking straight into each other's eyes."
       ],
       "general": [
@@ -19527,6 +20167,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An aquarium can combine the pleasure of watching a quiet world with the responsibility of keeping it livable.",
     "sections": {
       "introduction": [
+        "A fish tank in a dream often points to keeping deep emotions safely contained within a controlled environment. It suggests you are observing your feelings from a protected distance, creating a barrier between your inner self and the outside world. This setting allows you to witness your own reactions without the risk of them spilling out and causing immediate damage.",
+        "However, this safety can also feel like a cage. The water might feel stagnant or too deep to touch, leading to a sense of isolation. You may wish more freedom to interact with those emotions directly rather than watching them through glass. This tension between protection and suffocation often drives the interpretation of the dream.",
         "The room goes silent when the filter stops humming. You hadn't noticed it working. From the sofa you can see three small fish paused in a row behind the toy diver, all facing you. Then one opens its mouth and asks very clearly whether you've remembered to eat. You look down at the sandwich you made at noon. It's nearly dark outside. The fish waits until you've taken a bite before getting on with its evening. The hum returns on cue."
       ],
       "general": [
@@ -19588,6 +20230,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bird can visit for a moment and leave a surprisingly precise memory of the place it chose to land.",
     "sections": {
       "introduction": [
+        "A bird in a dream often symbolizes a sudden shift in how you see a problem. This flying creature suggests that a new perspective might arrive just when you feel stuck. It represents the hope that an answer or a message will finally reach you from outside your current reality.",
+        "This imagery can also carry the weight of feeling disconnected or unseen. If the bird flies away, it might mean you fear losing your own unique voice or insight. Conversely, if it circles back, it often signals that you are ready to share a difficult truth with others. The bird acts as a bridge between your inner struggle and a potential moment of clarity.",
         "Of all the branches outside your window it picks the handle of your bicycle. You already have one trouser leg tucked into your sock. The front gate is open and the first drops of rain are making little dark spots on the pavement. For some reason you haven't the heart to move this small brown passenger. You fetch an umbrella and stand over the two of you until a neighbor comes out with a third idea. Why don't you walk together?"
       ],
       "general": [
@@ -19649,6 +20293,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Watching a bird fly away can reveal whether you wanted to follow it or simply needed to see it get clear.",
     "sections": {
       "introduction": [
+        "A flying bird often signals a powerful surge of optimism or a sudden, clear sense of freedom breaking through your current restrictions. It represents ambition that has found its wings, suggesting you are finally ready to rise above daily burdens and limitations that once felt heavy and suffocating. This imagery implies that your efforts are aligning with a larger purpose or that a long-held hope is finally coming to fruition.",
+        "However, the specific feeling attached to the bird changes the core message. If you feel awe, the bird suggests your capacity for flight is real and accessible, reinforcing a deep inner confidence. Yet, if you feel small or distant, the same bird might highlight a fear that the time to soar has not yet arrived. It could also indicate that while you have the ability to fly, you are currently holding back from that potential for one reason or another.",
         "You keep watching until the last dark speck crosses the ridge. A few minutes ago the bird was hopping across your open suitcase on the terrace. Now it could be over the next town. You try to calculate how long the same journey would take on the bus with its dozen stops and that terrible turn by the quarry. Then you notice your hands. You've been holding the lid of the case open the whole time. A feather rests on the lining."
       ],
       "general": [
@@ -19710,6 +20356,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dark bird can look mysterious until a familiar call gives it an identity. What changed when you recognized it?",
     "sections": {
       "introduction": [
+        "A black bird often signals an unexpected event or a sudden shift in your life that you cannot fully control or understand. This creature represents a mysterious message or feeling that arrives without warning, bringing a sense of unease because its true nature is hidden. The darkness surrounding it suggests that the situation may feel overwhelming or scary at first glance.",
+        "The bird itself carries a heavy burden, much like grief or a serious problem that feels too big to face alone. Its unpredictable flight path mirrors how life changes can be confusing and hard to anticipate. While it might bring a sense of loss, it also marks the beginning of a necessary change that eventually brings clarity.",
         "The shape on the fence opens its beak and produces your neighbor's whistle. Two short notes and one ridiculously long one. The dog next door comes racing out of the kitchen, takes a good look at the bird and sits down to wait for a biscuit. There's a pause. The bird looks at you through the window with an expression you can only describe as professional embarrassment. You open the cupboard where you keep the treats. The bird gives a hopeful chirp."
       ],
       "general": [
@@ -19771,6 +20419,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white bird may bring back a particular wedding, farewell or family ceremony. Start with the people who were watching.",
     "sections": {
       "introduction": [
+        "A white bird often symbolizes a sudden sense of peace or clarity cutting through confusion. It represents a moment where difficult thoughts become clear and manageable, offering spiritual reassurance when life feels uncertain. This image suggests an inner shift toward hope and a desire for simplicity in a chaotic world.",
+        "This gentle symbol might also point to a need for solitude and reflection. The bird's presence implies that clarity will arrive even if it feels distant now. It invites you to trust that confusion will eventually dissolve into something peaceful and bright, regardless of current struggles.",
         "A hundred conversations stop when the wings open. For the length of a breath even the little boy kicking the leg of your chair holds still. The bird steps across a row of empty glasses on the top table and settles on the back of your grandmother's chair. She died a year before the wedding. Your cousin reaches under the table for your hand and you realize she's been thinking exactly what you have. Neither of you lets go for a while."
       ],
       "general": [
@@ -19832,6 +20482,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A swooping bird can turn a public path into contested ground. Look up to see what you were walking beneath.",
     "sections": {
       "introduction": [
+        "A bird attack often signals sudden criticism or a fear of being judged unfairly. The avian predator represents an external voice that feels aggressive and unwelcome, invading your personal space without warning. This imagery captures the sharp sting of unexpected negativity, where you feel trapped and unable to defend yourself against the sudden strike.",
+        "The attacker's size or silence can shift the meaning. A massive bird suggests overwhelming pressure, while a small, quiet one might point to subtle gossip or hidden judgment. Whether the bird flies away or strikes hard, the core conflict remains the inability to control public perception. The dream highlights a moment where you feel exposed and vulnerable to others' opinions.",
         "The bird dives at your hat every morning beside the same tree. Today you've left the hat at home. You've also changed your coat, borrowed a bicycle and set off half an hour before the bakery opens. Right on schedule a pair of wings brushes your ear. You look up in outrage and see three little open mouths in a tangle of straw just inches from your face. The bird has been having a difficult morning too. Three voices demand breakfast."
       ],
       "general": [
@@ -19893,6 +20545,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead bird may bring the absence of a familiar sound into focus. Which part of your day used to begin with it?",
     "sections": {
       "introduction": [
+        "A dead bird in a dream often signals a sudden loss of hope or a stalled plan that feels impossible to revive. Seeing a wingless creature suggests that something once promising has now become completely still, leaving you wondering where the energy went. This image can also represent the sharp sting of grief over a freedom or opportunity that has definitively ended without your ability to change the outcome.",
+        "The stillness of the body contrasts with the usual motion of life, highlighting a deep sense of stagnation. You might feel stuck in a cycle of waiting for things to come back to life that simply won't. Simultaneously, the fragility of the bird can evoke a fear of vulnerability, where your own potential feels as if it has just been crushed and cannot rise again.",
         "You sleep past sunrise because the little singer on the sill is quiet. In the kitchen you put a spoonful of sugar in the wrong cup and stand by the window waiting for the first note. It's only when you pull the curtain aside that you see the folded wing below the glass. The kettle clicks off. Somebody upstairs starts a shower. The morning sounds exactly as it always does except for the one voice that used to start it."
       ],
       "general": [
@@ -19954,6 +20608,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A nest can make the work of building a home visible in tiny installments. Notice what the birds carried away from yours.",
     "sections": {
       "introduction": [
+        "A bird's nest in a dream often represents a deep desire to build a secure foundation for something new, reflecting a need for protection and belonging. This image highlights the careful, deliberate work required to create a safe space where vulnerability can finally rest without fear. It suggests you are currently in a phase of nurturing potential, perhaps preparing for a significant life shift or establishing a stable environment for loved ones.",
+        "The feeling of warmth and care suggests you are successfully offering yourself a sanctuary, but there is also a risk of feeling trapped if the structure becomes too small or suffocating. Conversely, emptiness or damage within the nest might signal anxiety that the new beginning lacks necessary support or feels fragile. Ultimately, the dream captures the delicate balance between the joy of building a home and the worry that it might not be strong enough to hold everything you need.",
         "A blue thread from your old scarf is woven neatly around the edge. You recognize the peculiar shade because you spent a whole Saturday trying to find a matching ball of wool. Now there's a second piece hanging from the beak of a small bird on the fence. You watch it tuck the loose end into a gap between two twigs. The scarf has been unraveling for months. At last you know where it's going. It's a wonderfully neat bit of stitching."
       ],
       "general": [
@@ -20015,6 +20671,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A singing bird may return you to a place through sound alone, before the rest of the landscape appears.",
     "sections": {
       "introduction": [
+        "A singing bird often signals a moment of genuine joy or a helpful message from a trusted friend. Its cheerful melody suggests that you are surrounded by people who care and encourage you. This image frequently appears when you need a gentle reminder that brighter things are ahead.",
+        "The presence of a songbird can shift the mood from worry to hope. If the bird sings loudly, it might mean your hard work is finally being heard by others. However, if you feel the song is too loud, you could be overwhelmed by praise or a sudden influx of attention that feels impossible to handle right now.",
         "You know you're at your aunt's kitchen table from the three notes outside. First a long one, then two short ones that sound like a question. The room appears a piece at a time. A yellow bowl with a crack in the glaze, the steam coming off a boiled egg, a pair of glasses folded on top of a magazine. You whistle a fourth note and wait. From the far end of the kitchen your aunt supplies the fifth. The bird starts again."
       ],
       "general": [
@@ -20076,6 +20734,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A flock shifting direction as one can capture the exhilaration of belonging or the difficulty of disagreeing with a crowd.",
     "sections": {
       "introduction": [
+        "A flock of birds often represents a strong desire to feel connected to a group that shares your goals or values. Seeing them move together suggests you crave belonging within a community where everyone is pulling in the same direction. This image highlights the comfort found in shared purpose rather than standing alone.",
+        "However, the feeling of being watched by the flock can introduce tension. You might worry that fitting in means sacrificing your unique voice or personal freedom. This conflict between connection and individuality is central to the dream. It shows whether you feel empowered by the crowd or pressured to conform to a collective path.",
         "The sky folds like fabric. One bird breaks away and you forget the rest. It crosses the football field alone, drops below the level of the floodlights and circles a man putting the corner flags away. He looks up and waves one of the flags. By now the other birds are all the way across town. You look from the man to the empty sky and wonder whether this is some sort of regular afternoon arrangement. Then the bird waves back."
       ],
       "general": [
@@ -20137,6 +20797,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A horse brings a very large opinion into a dream. What happened when the two of you wanted different things?",
     "sections": {
       "introduction": [
+        "A horse in a dream often represents the raw power and drive you possess to move forward toward a significant goal. This animal symbolizes the instinctual energy that propels you, acting as a vehicle for your ambition and the vitality needed to chase what matters most. It reflects the inner force that refuses to stay still, pushing you to act despite fears or distractions.",
+        "The specific feeling of riding versus being ridden by the horse clarifies the emotional conflict. If you feel in control, it suggests confidence in your own momentum. However, if the horse becomes wild or uncontrollable, it signals a struggle where your instincts overwhelm your ability to direct them. This tension highlights whether you are harnessing your drive or being swept away by it.",
         "You're holding a photograph of yourself at six years old beside a pony with a crooked white stripe down its nose. Across the fence a tall chestnut horse is studying the same picture over your shoulder. It has exactly that stripe. You turn the photograph over. On the back, in your grandfather's square handwriting, are the words you always said when you came to the gate. You say them now. A velvet nose goes straight into your pocket looking for an apple."
       ],
       "general": [
@@ -20198,6 +20860,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white horse can carry other people's expectations of a perfect entrance. What happened once it started behaving like a horse?",
     "sections": {
       "introduction": [
+        "A white horse often signals a powerful, purposeful drive moving you forward. It represents a clear intention that feels clean and pure, like a fresh start or a sudden burst of hope. This image suggests you are riding a wave of energy that aligns with a genuine desire to change or heal.",
+        "However, the meaning shifts depending on your current emotional state. If you feel overwhelmed, this pure energy might highlight a gap between your noble goals and the messy reality you face. Conversely, if you feel lost, it could point to an inner call to trust your instincts over outside noise. The animal's brightness suggests your own potential is waiting to be ridden.",
         "The procession waits while the horse lowers its head to eat somebody's roses. The photographer lowers his camera. Your aunt, who has been waiting twenty minutes for a picture of the bride, holds out a napkin to wipe a smear of pink from an enormous white chin. The bride starts laughing. Somewhere in the crowd a small girl asks in a clear voice whether the horse gets a slice of cake as well. The photographer starts working again. This time nobody poses."
       ],
       "general": [
@@ -20259,6 +20923,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dark horse can make strength tangible through sound, heat and motion. How close did you want to get?",
     "sections": {
       "introduction": [
+        "A black horse often represents a powerful, hidden force or drive that you possess but have not yet fully recognized or understood. This untamed energy can feel both mysterious and intimidating, acting as a wild animal that refuses to be tamed by your current plans or logic.",
+        "This sense of the unknown can clash with your desire for control and predictability. The fear of losing control suggests you worry that this instinct will take over if you ignore it. Conversely, the excitement of potential indicates you might be ready to finally harness this strength. The outcome depends on whether you feel threatened by the power or empowered by its presence.",
         "Hooves sound behind a gate. A warm breath reaches your palm through the slats. In the dim yard you can just make out a line of blue light along the animal's back. Then the head comes down and you see a burr stuck to the long hair above one eye. The horse tips its head to offer you a better view. You'd been wondering how to introduce yourself to a creature this imposing. Apparently you have a job already. The gate swings open."
       ],
       "general": [
@@ -20320,6 +20986,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Riding asks you to coordinate with another living being. Remember the moment your movements began to agree.",
     "sections": {
       "introduction": [
+        "Riding a horse often symbolizes your need for personal control and confidence when directing your own energy and life path. The animal acts as a powerful extension of your will, allowing you to feel like a direct commander of your surroundings rather than a passive observer. This interaction suggests you are asserting authority over your internal momentum.",
+        "However, the dream also highlights the delicate balance between trust and autonomy. If the horse is wild or uncooperative, it may signal anxiety about losing control or feeling misunderstood by those around you. Conversely, a gentle ride reflects a growing sense of self-reliance and the ability to navigate challenges with steady grace.",
         "You stop bouncing in the saddle and suddenly have attention left for the scenery. A row of little stone walls is running down the hill toward the river. There are sheep on the far bank and a woman hanging sheets in a yard. You've ridden this path three times in the last hour and never seen any of it. At the next bend the horse turns an ear toward you. You could swear it's waiting to hear what you think of the view."
       ],
       "general": [
@@ -20381,6 +21049,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wild horse can bring up the contradiction of wanting to keep something precisely because it runs free.",
     "sections": {
       "introduction": [
+        "A wild horse in a dream often signals raw, untamed ambition that refuses to be tamed by rules or schedules. This powerful, unpredictable energy represents a drive that thrives on chaos rather than order, demanding space to run free from any kind of cage or leash. It suggests a part of you that is eager to break boundaries, even if doing so feels dangerous.",
+        "This fierce, untamed nature can feel thrilling to one who craves total freedom. However, it can also cause deep anxiety for those who fear losing their sense of safety or stability. The sheer power of the animal might feel overwhelming, suggesting the dreamer is struggling to control their own massive, perhaps reckless, desires. This creates a tension between the joy of liberation and the terror of losing control.",
         "You open the paddock gate and hope the horse will choose to stay. It walks past you with a mouthful of grass, looks down the long open slope and comes back for another bite from exactly the same patch. For a few seconds you're absurdly pleased. Then a dozen heads appear on the ridge and the horse lifts its own to listen. You find yourself holding your breath over a decision you were quite sure you'd made peace with. The herd calls again."
       ],
       "general": [
@@ -20442,6 +21112,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A change in a horse's stride can make you reconsider an arrangement you thought was working well for everyone. Who was first to notice?",
     "sections": {
       "introduction": [
+        "An injured horse in a dream often signals that a powerful drive you once had is now weakened by exhaustion or blocked progress. This image suggests a situation where a once-vibrant goal feels heavy, slow, or difficult to move forward. The animal represents a force you relied on, which now requires careful handling rather than just riding or commanding.",
+        "The key to understanding this dream lies in noticing if the horse appears still or if it is trying to run despite its pain. If it stands still, your energy might feel drained, making it hard to see past the immediate struggle. However, if the horse struggles to move, it could show a deeper resistance from yourself, perhaps feeling that your own strength has run out just when it was most needed.",
         "The children are lined up at the gate with paper tickets for pony rides. You can hear the brass band warming up on the far side of the field. The old gray takes a few uneven steps and the girl at the front of the queue folds her ticket in half. She wants to know whether he still likes being read to. She has a book in her bag and she's quite prepared to spend her turn on a chapter about pirates."
       ],
       "general": [
@@ -20503,6 +21175,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead horse may bring an old dependence into view. What journey or daily task suddenly became impossible?",
     "sections": {
       "introduction": [
+        "A dead horse often signals that you feel you are wasting time or energy on a project that has already failed or is no longer worth pursuing. It represents a heavy sense of loss after letting a major dream or goal die, leaving you feeling stuck with the weight of an abandoned ambition. This imagery suggests you might be holding onto the past while trying to move forward, unable to accept that the effort is truly over.",
+        "The feeling of helplessness can make this dream heavy, as it highlights the struggle of letting go of something that once mattered deeply. Conversely, a sense of relief might indicate you are finally ready to stop pouring energy into something that no longer works. These contrasting emotions show whether the dream reflects lingering grief over lost momentum or a necessary, though difficult, step toward finding a new direction.",
         "You take the harness down out of habit and stand with it in your hands. Across the yard the cart is full of boxes for the market. Somebody has already painted the price of plums on a piece of board. For the first time in fifteen years you have no idea how you're going to get there. Then you hear yourself laughing through tears at the memory of a horse who could eat half the profits before the first customer arrived."
       ],
       "general": [
@@ -20564,6 +21238,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A horse race can put the pleasure of speed beside the strain of being compared. Where did you look at the finish?",
     "sections": {
       "introduction": [
+        "A horse race in a dream often signals intense pressure to keep up with others or prove your worth through speed and success. The image of competing animals galloping creates a feeling of urgency that can make you feel like you are constantly running out of time. This specific sense of urgency usually stems from a deep-seated fear of falling behind or failing to meet expectations.",
+        "However, the interpretation shifts if the race feels chaotic or unfair rather than focused. If the competitors are jostling blindly, it may suggest that your ambition is driving you to neglect your own well-being. When the race feels exhausting, the dream highlights how your drive for excellence is turning into a burden. This change in feeling shows that the pressure might be overwhelming you more than motivating you.",
         "Everyone checks the scoreboard. You turn around to see how the last horse is doing. There he is, an elderly chestnut with a white sock and a highly individual opinion about speed. You recognize him from the field behind your school. By the time he gets to the line half the crowd has gone for tea. A girl at the rail holds up a drawing of a carrot. He finishes at a magnificent trot directly in front of her. She awards him the drawing."
       ],
       "general": [
@@ -20625,6 +21301,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The sound of a horse gaining on you can give urgency a physical rhythm. Did you know what would happen if it caught up?",
     "sections": {
       "introduction": [
+        "A horse chasing you in a dream often represents an overwhelming drive or pressure stemming from your own ambition. It captures the feeling of being pursued by a powerful force that you cannot easily stop or escape. The animal represents the sheer momentum of your goals or expectations, rushing ahead of you at a speed that feels impossible to match.",
+        "This sense of being overwhelmed creates a specific emotional conflict between your desire to move forward and your fear of losing control. If the chase feels frantic, it might suggest you are running from responsibilities or expectations you have projected onto yourself. However, if the chase feels inevitable rather than terrifying, it could signal a necessary push that is driving you toward a change you are too afraid to acknowledge. The feeling shifts depending on whether the pursuit feels like an external enemy or an internal engine.",
         "Each time you glance back the horse slows too. You try a few experimental steps to the left. The horse follows. A few more to the right and there it is again, keeping a very neat distance of about three yards. You've been sprinting down this lane for what feels like half the afternoon and only now notice the little girl on the fence calling out dance instructions. Apparently the horse knows the steps better than you do. She calls for a bow."
       ],
       "general": [
@@ -20686,6 +21364,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wolf at the edge of a clearing can raise a question about belonging. Were you hoping it would come closer or call the others away?",
     "sections": {
       "introduction": [
+        "A wolf in a dream often signals a clash between your natural instincts and the need to fit into a group. The image of a lone wolf suggests a deep longing for connection or fear of isolation, while a pack represents the pressure to conform. This tension highlights an internal struggle where personal freedom feels threatened by the demands of belonging.",
+        "The specific behavior of the wolf shifts the meaning entirely. A protective or loyal wolf points to a desire for deep community and safety, suggesting you may feel overwhelmed by the weight of others' expectations. Conversely, a predatory or aggressive wolf indicates hidden anger or a boundary being crossed, meaning you might be protecting your independence by rejecting a toxic relationship. Both feelings reveal how you balance staying true to yourself with the risk of losing your way in a crowd.",
         "The wolf looks over its shoulder twice. Only then do you notice tracks all around you. Your own boot prints come straight down the hill and stop in the middle of a broad path packed hard by hundreds of paws. Somewhere beyond the trees a second wolf calls. The one in front of you answers so quietly that you have to watch the movement of its throat to be sure the sound came from there. The answering call is much louder."
       ],
       "general": [
@@ -20747,6 +21427,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black wolf standing still can draw your attention to the uncertainty of being observed without knowing why.",
     "sections": {
       "introduction": [
+        "A black wolf in a dream often represents a hidden instinct or an unfamiliar danger that feels powerful and difficult to read. Its dark coat suggests something concealed within the self or a threat that hides in the shadows, making it hard to identify its true intentions. This creature does not always attack openly; instead, it watches from the edge, waiting for a moment when its presence becomes undeniable.",
+        "This ambiguity can create tension between feeling safe and sensing an underlying threat. On one hand, the wolf might symbolize a wild intuition that guides you through unknown territory, offering strength where reason fails. On the other, its eerie appearance can trigger fear, suggesting that ignoring these signals could lead to a loss of control. The interpretation shifts depending on whether you feel empowered by the shadow or paralyzed by its mystery.",
         "The snow records every step it took to reach you. Now it waits. You have one arm raised to throw a snowball at the trunk of a pine. You've been doing this for a good half hour, trying to hit the same knot twice. Somehow it seems a very odd occupation for a grown person once there's a witness. You lower your arm. The black wolf sits down and looks expectantly from your hand to the tree. You try once more."
       ],
       "general": [
@@ -20808,6 +21490,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white wolf can be easier to follow by its footprints than by sight. Which clues persuaded you to continue?",
     "sections": {
       "introduction": [
+        "A white wolf often signals a trustworthy instinct guiding you through a time of great uncertainty. This gentle guardian represents a source of pure guidance, suggesting that deep within you or around you lies a powerful ally ready to offer protection when you feel most vulnerable. It feels like having a loyal friend who understands your fears and offers a steady path forward without judgment.",
+        "This gentle guidance can shift from fear to confidence. When you feel the wolf watching with kindness, the unknown stops feeling so overwhelming. Instead of facing danger alone, you realize a safe haven exists within your own instincts. The dream invites you to trust this inner wisdom, turning a scary journey into one where you are never truly lost.",
         "The snow seems empty until two ears turn toward you. You stop halfway through telling your friend that nothing has crossed this meadow all morning. Now you can see the slope of a back and a tail curved neatly over a pair of feet. When the wolf stands, a whole trail of little hollows becomes visible behind it. Your friend takes off her glasses, wipes them on a sleeve and asks what you're smiling at. She still sees only snow."
       ],
       "general": [
@@ -20869,6 +21553,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wolf attack may reveal how you expect a group to respond when somebody needs help quickly.",
     "sections": {
       "introduction": [
+        "A wolf attack in a dream often signals a sudden betrayal or a sharp social conflict where someone you trusted turns against you. It represents a threat to your loyalty, showing that a person you relied on has betrayed your trust in a way that feels dangerous and unpredictable. This imagery captures the shock of realizing your safety was never truly secure.",
+        "The feeling of vulnerability highlights the fear of being powerless against someone who caused the harm. Conversely, the aggression of the predator might reflect your own repressed anger toward a relationship that has become toxic. Both emotions shape the message: one warns of an external danger, while the other suggests the conflict may stem from your own unresolved tensions within that bond.",
         "You shout once. The people beside you scatter in opposite directions. For a few seconds all you can hear is the clatter of lunch boxes tumbling down the steps. The wolf is close enough for you to see a streak of gray above its eye. Then a hand closes around yours. It's the new boy from the end of your street, the one whose name you can never quite remember. He knows yours perfectly. He says it twice before you answer."
       ],
       "general": [
@@ -20930,6 +21616,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being surrounded by wolves can feel protective from the middle and intimidating from the edge. Where did you stand?",
     "sections": {
       "introduction": [
+        "A pack of wolves in a dream often signals that you feel overwhelmed by a unified group demanding your attention or obedience. This coordinated threat creates intense pressure where individual voices feel lost against the collective will of the larger group. The sheer number and organization of the wolves highlight how easily one can be swayed or crushed by external forces.",
+        "This image frequently reflects a conflict between your personal instincts and the demands of your social circle. On one hand, the fear represents the anxiety of losing your identity to the crowd. On the other, the wolves might symbolize a protective force you are struggling to trust. The tension arises from whether you feel forced to conform or if the pack is actually defending you.",
         "The pack stops moving whenever the smallest animal falls behind. At first you think they're waiting for a cub. Then you catch sight of the gray muzzle and the ragged ear of the oldest wolf you've ever seen. He picks his way carefully down the bank. When he reaches the water the whole group turns toward him. Apparently he's the only one who knows where the river gets shallow enough to cross. He takes his time choosing the right spot."
       ],
       "general": [
@@ -20991,6 +21679,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A gentle wolf can let you experience trust without expecting complete predictability from the other party.",
     "sections": {
       "introduction": [
+        "A friendly wolf often signals a deep, reliable bond with your inner wild side or a loyal companion who feels safe. This image suggests you are embracing a powerful, untamed instinct that brings you genuine comfort rather than fear. It points to a trust in forces you might have once suppressed or feared.",
+        "This shift from danger to safety changes the meaning from warning to empowerment. While a dangerous wolf might suggest a need for boundaries, this gentle version implies you have already integrated your wild nature. It reflects a state where your instincts no longer feel like a threat but act as a steady, protective force. The feeling is one of quiet confidence.",
         "It sits just out of reach. You put your hand down and it settles beside you. The heat coming through your coat is extraordinary. You were planning to take a picture to show the people back at the cabin. Now you're reluctant to move so much as a finger in case the wolf remembers another appointment. A few minutes later it yawns, lays its tail neatly across your boots and goes to sleep in the middle of your best story."
       ],
       "general": [
@@ -21052,6 +21742,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead wolf may leave you grieving the disappearance of a wild presence you once found frightening.",
     "sections": {
       "introduction": [
+        "A dead wolf often signals that a dangerous threat you once feared is finally gone, bringing a sense of relief that the danger has passed. It can also point to a lost loyalty that has faded because you chose to ignore its warnings or needs long ago. This symbol suggests you may have stopped listening to an instinct that tried to protect you when it mattered most.",
+        "The feeling of loss might come from realizing you let a vital bond break apart without noticing until it was too late. Conversely, the image could bring a quiet gratitude that the danger is truly over, allowing you to rest. You might feel a mix of sadness for what was lost and a deep relief that the immediate pressure is no longer there.",
         "The sheep are quiet. You keep listening for the sound that used to keep you awake. Your brother has set out two chairs by the kitchen stove to celebrate the first evening in months that you can both spend indoors. Instead you stand at the fence with your hands in your pockets looking at the gray shape on the other side. You realize you knew that particular wolf well enough to pick it out in a crowd. You'd even given it a name."
       ],
       "general": [
@@ -21113,6 +21805,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A howl carries across a distance. In a dream the pause afterward may feel longer than the call itself.",
     "sections": {
       "introduction": [
+        "A howling wolf in a dream often represents a deep, resonant need to be heard by those who are currently ignoring you. The sound carries far, yet the silence that follows feels heavier than the cry itself. This contrast suggests you are shouting from a lonely place, hoping for a response that never comes.",
+        "The intensity of the howl might hide a hidden insecurity about your own voice. You may feel the wolf's wild, untamed nature is a threat to your safety or reputation. This fear shifts the meaning from pure loneliness to a struggle between your authentic needs and the need to appear safe.",
         "One voice rises beyond the lake. A second answers from your side of the water. Your sister reaches for your wrist. You wait for a third voice. When it finally comes it's a boy of about twelve doing a surprisingly good imitation from the end of the jetty. The two of you used to do exactly the same thing on summer evenings here. You take a breath, catch your sister's eye and begin to laugh before you can finish the first note."
       ],
       "general": [
@@ -21174,6 +21868,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wolf pursuit often gives you a very precise destination. Who was supposed to open the door when you got there?",
     "sections": {
       "introduction": [
+        "A wolf chasing you in a dream often signals a deep fear that someone you trust is about to betray you, or that social pressure is becoming overwhelming. This image captures the feeling of being pursued by a threat that is both dangerous and impossible to escape. The predator represents a situation where you feel cornered by forces you cannot control or defend against.",
+        "The sense of being hunted reflects an urgent need for safety that feels out of reach. Your instinct to run suggests a strong desire to escape a toxic environment or dishonesty. However, the overwhelming fear of being caught or cornered reveals a worry that no matter how hard you try, the betrayal or pressure will eventually catch up to you.",
         "The porch is lit. You reach it and remember the latch is on the inside. Through the frosted panel you can see a figure in a familiar dressing gown carrying two mugs very carefully across the hall. You knock again. The wolf is almost at the garden gate. In the strange arithmetic of this dream you know there are exactly seven steps between the kitchen and the door and you've been counting them since you reached the bottom of the hill."
       ],
       "general": [
@@ -21235,6 +21931,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bear can make a familiar place feel newly shared. Even standing still it changes where everyone else can go.",
     "sections": {
       "introduction": [
+        "A bear in a dream often signals a deep well of inner strength or a protective instinct you might be suppressing. It represents a powerful force within you that keeps you safe when things get overwhelming. This wild animal can also embody a need for solitude, suggesting you crave some distance from a chaotic world.",
+        "The specific emotion felt while seeing the bear changes everything. If the creature feels gentle, it likely means your instincts are ready to nurture and support you. However, if the bear appears aggressive, it suggests you are fighting an external threat or guarding yourself against perceived danger.",
         "You open the curtains and discover a bear sitting in your usual garden chair. It has pulled the chair around to face the pear tree, which is exactly what you like to do on a warm afternoon. On the other side of the glass your daughter is drawing a picture of the scene. She adds a newspaper, a pair of slippers and the little round glasses you insist you haven't lost. You're beginning to see a family resemblance. Your daughter is laughing."
       ],
       "general": [
@@ -21296,6 +21994,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black bear wandering through a campsite can reveal what you thought was safely put away for the night.",
     "sections": {
       "introduction": [
+        "A black bear in a dream often signals a powerful force you feel is waiting beneath your own calm exterior. This wild creature represents a hidden strength that you have yet to fully acknowledge or control. It could also stand for an unfamiliar threat that feels surprisingly dangerous because it hides behind a peaceful or gentle appearance.",
+        "This specific image suggests a conflict between your need for safety and the instinctual urge to defend yourself. The peaceful mask might hide a deep, protective rage or a primal fear of being exposed. Depending on whether the bear appears threatening or majestic, the dream shifts from warning you of a danger to empowering you to embrace a latent capability. It highlights the tension between remaining still and acting on a sudden, powerful drive.",
         "Something nudges the cooler. You recognize the yellow latch before you see the paws. Across the tent your brother is asleep with a paperback on his chest. You can just make out the dark outline of an enormous backside through the mesh. Somewhere under that bear is a package of sandwiches with the names of all six cousins written on the wrapper. You find yourself listening intently for the particular crackle of greaseproof paper. It comes from the paperback as your brother turns over."
       ],
       "general": [
@@ -21357,6 +22057,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A brown bear standing in moving water can make patience look intensely active. What were you waiting to see it do?",
     "sections": {
       "introduction": [
+        "A brown bear often represents grounded strength or a protective power you can call upon when needed. This large, sturdy animal suggests an inner reserve of resilience that keeps you balanced during turbulent times. It signals a need to rely on that dependable force to face challenges head-on rather than shrinking back.",
+        "Sometimes, this image reflects a fear of needing to become that protector for someone else. You might worry that you are sacrificing your own well-being to shield others from harm. This conflict can make you feel exhausted by the constant burden of responsibility. Recognizing this dynamic helps you understand whether you are truly strong or merely carrying too much weight.",
         "For ten minutes only its ears move. Then a silver fish flashes between its paws. You'd been on the point of turning to your father to ask whether the bear was asleep standing up. Now the two of you are leaning forward at exactly the same angle. Another fish goes by. The bear lets it pass. Your father opens his notebook to show you a row of small pencil marks, each one a guess about what will happen next. He hands you the pencil."
       ],
       "general": [
@@ -21418,6 +22120,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An attacking bear can compress a whole argument about distance into one terrifying moment. What changed just before it charged?",
     "sections": {
       "introduction": [
+        "A bear attack in a dream often signals an overwhelming threat that feels impossible to control or escape. This powerful, wild creature represents a force so strong it breaks through your personal boundaries, leaving you feeling exposed and vulnerable. The dream highlights a situation where you are trapped against a predator that demands immediate action or surrender.",
+        "The specific feeling of terror usually points to a fear of losing your safety or autonomy. However, if the dreamer feels anger rather than just fear, it might suggest they are resisting a situation they feel powerless to stop. Conversely, if the bear is tamed or small, the interpretation shifts to feeling that a major challenge is no longer a direct danger, suggesting a need to re-evaluate one's confidence in handling difficult circumstances.",
         "You step sideways for a better picture and see a second pair of ears in the grass. A shout from behind you arrives at the same instant the bear moves. Everything goes sideways. The next thing you remember is sitting at a kitchen table with the picture in your hand. There, at the very edge of the frame, is a small brown shape you had taken for a stone. Your friend wants to see the photograph. You turn it over."
       ],
       "general": [
@@ -21479,6 +22183,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bear offering comfort can give physical form to the wish for someone strong enough to hold you without needing anything back.",
     "sections": {
       "introduction": [
+        "A friendly bear often symbolizes a deep comfort with your own inner strength, suggesting you feel protected by a trustworthy power source nearby. This image can represent a moment where you realize your reserves are enough to handle current challenges without needing outside help. It hints at a sense of safety found in facing difficulties alone, or perhaps a trusted ally who understands your needs without judgment.",
+        "This protective energy might also indicate you are ready to use your capabilities to shield others or your own values. The gentle nature of the bear suggests this power is not aggressive but rather reliable and calming. It reflects a shift from feeling vulnerable to feeling secure in your ability to act, offering a reassurance that your resources are abundant and ready when needed.",
         "You lean into warm fur and finally put your bags down. One of them has been cutting a deep red line across your palm since you left the station. You try to explain to the bear that you've missed two connections and a birthday dinner. It makes a noise like a kettle just beginning to boil. Somehow this is exactly the reply you wanted. You feel the fingers of your hand slowly opening against the fur. Your train ticket flutters down."
       ],
       "general": [
@@ -21540,6 +22246,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bear cub can trigger an immediate wish to help and an equally strong question about where its family is.",
     "sections": {
       "introduction": [
+        "A baby bear in a dream often represents a new responsibility or potential that is currently fragile and fragile. This small figure symbolizes a strength that is still growing, much like a cub learning to hunt or protect its own. It highlights moments where you feel unexpectedly needed, perhaps by a younger generation or a new project that requires you to adapt quickly.",
+        "The specific vulnerability of this image can point to a fear that you are not yet ready to take on the burden. However, if the bear appears strong or playful, it suggests that you trust your ability to handle the challenge. These contrasting feelings shift the meaning from one of being overwhelmed to one of appreciating the necessary power to grow.",
         "A cub tumbles off a log, sneezes and tries again before you reach it. On the second attempt it gets one back paw up and spends a whole minute looking around as though the view from there was the point of the exercise. You can hardly bear the suspense. A larger shape behind a clump of ferns rolls over in the sun. Apparently somebody else has seen this performance quite a few times before. The cub considers its third attempt."
       ],
       "general": [
@@ -21601,6 +22309,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead bear can change the scale of a landscape. The biggest presence in it suddenly needs care from others.",
     "sections": {
       "introduction": [
+        "A dead bear in a dream often signals that a powerful but exhausting phase of life has finally ended. This image can represent the loss of a protective force that was always strong, even if it felt heavy to carry. The animal once stood as a formidable guardian, but its stillness now suggests that the era of needing that shield is over.",
+        "The feeling of vulnerability might stem from realizing that while the bear was gone, you were never truly on your own. However, finding peace in the scene shifts the meaning toward necessary rest. You may feel relieved that the burden of maintaining such a strong exterior has lifted, allowing you to finally breathe without the constant pressure of having to be that tough.",
         "You can see the whole valley now. Yesterday the bear filled the entrance to the cave. Now the great dark shape lies still beside the stream below. Two birds land on a rock you hadn't even noticed before. A whole procession of smaller creatures appears on the bank and begins the business of getting a drink. You've been wishing for a clear view of this place all winter. It's a beautiful morning. You wish the bear would come and block the view again."
       ],
       "general": [
@@ -21662,6 +22372,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An impossibly tall bear may bring back the experience of being small beside somebody whose mood filled the house.",
     "sections": {
       "introduction": [
+        "A giant bear in a dream often represents an overwhelming responsibility or a threat that feels too massive to handle alone. This image suggests a situation where power or pressure seems disproportionate to your current ability to act. The sheer size of the creature highlights how a single task or demand can feel like an insurmountable mountain.",
+        "One feeling might be pure fear of the danger the beast poses to your safety. Another could be a sense of being helpless against a force beyond your control. When these emotions clash, the dream shifts from a warning about danger to a struggle for survival. It reflects the internal battle of trying to manage a task that initially appears impossible to complete.",
         "You look up past the kitchen window and still can't see its face. A brown paw rests on the sill beside the dish of loose change. You reach up for a coin to use as a measuring stick and discover you can walk straight under the table without bending. A pair of enormous knees in blue trousers comes into view. Your older brother is about to explain something very important about bears. He must be all of seven. You settle in to listen."
       ],
       "general": [
@@ -21723,6 +22435,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bear chase can turn a group outing into a test of how much attention you can spare for others while frightened.",
     "sections": {
       "introduction": [
+        "Running from a bear in a dream often signals an active avoidance of a serious threat or an intense fear of a powerful force you cannot control. The size and strength of the predator suggest that the pressure you feel in waking life feels overwhelming and potentially dangerous to your safety or well-being.",
+        "This specific imagery highlights a deep conflict between self-preservation and avoidance. While the urge to flee feels natural, the bear represents a force that cannot be outrun, suggesting a fear that you are escaping something that will eventually catch up with you. The chase implies a feeling of being hunted by circumstances or people who hold significant power over your life.",
         "You reach the car and count three voices. There were four of you on the trail. Somebody starts naming colors. A blue jacket, a green fleece, the ridiculous purple hat you all tried on at the shop this morning. Nobody can remember what color your brother wore. Then you hear a small metallic rattle. He's sitting in the back seat in his oldest gray sweater, quietly trying every key on a ring to get a tiny suitcase open. Four voices start at once."
       ],
       "general": [
@@ -21784,6 +22498,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lion can draw attention to the way authority works before anyone speaks. Watch who changes seats when it arrives.",
     "sections": {
       "introduction": [
+        "A lion often symbolizes inner strength and the need to face challenges with confidence. It represents a powerful authority that demands respect, yet also holds the potential for uncontrolled aggression. This creature embodies the tension between leading with pride and the fear of becoming too aggressive.",
+        "The image of a lion can shift meaning depending on how you feel about it. If you feel small, it suggests a need to stand up for yourself. Conversely, if you feel threatened, it might reveal an internal struggle with your own wild instincts. It asks whether you are ready to lead or if you are simply observing the danger.",
         "The lion lies under the conference table. Nobody volunteers to move it. The director steps carefully over its tail on her way to the coffee pot. You've prepared a little speech about the new seating plan and now every sentence seems hopelessly beside the point. A young woman at the far end of the table takes out a tape measure. She's going to need the exact width of a sleeping lion before she can approve the drawing. She asks you to help."
       ],
       "general": [
@@ -21845,6 +22561,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An attacking lion can put you in the spotlight in the worst possible way. Were people watching when you needed them to act?",
     "sections": {
       "introduction": [
+        "A lion attack in a dream often signals a sudden, overwhelming encounter with authority or a powerful force that tests your courage. It represents a moment where you feel pressured to defend yourself or prove your resolve against someone who seems much stronger than you. The predator's roar can feel like a demand for immediate action or a warning that you are stepping into dangerous territory.",
+        "This imagery suggests the conflict lies in your fear of losing control or facing a harsh reality that demands honesty. You might feel the weight of responsibility pressing down on you, making it hard to find a safe path forward. The dream highlights a clash between your instinct to flee and the need to stand your ground. It invites you to consider whether this confrontation is actually an opportunity to grow stronger or just a threat designed to intimidate you.",
         "You hear a camera clicking behind you as the lion springs. Then a white flash and the strange experience of looking at your own face on a giant screen above the seats. You can see a woman in the front row rising to her feet with both hands over her mouth. You recognize her coat. It's the one your sister borrowed for a job interview last winter. You wake up trying to catch her eye. The click is still in your ears."
       ],
       "general": [
@@ -21906,6 +22624,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lion making space for you can express the relief of discovering warmth in someone whose reputation arrived first.",
     "sections": {
       "introduction": [
+        "A friendly lion in a dream often signals a shift toward genuine confidence that has been earned through personal growth. It suggests a powerful ally or inner strength that now supports your leadership without the threat of attack. This image replaces the fear of danger with a sense of safe authority.",
+        "This specific bond changes the meaning from danger to protection. While wild lions usually represent scary power, this gentle version implies you have mastered your own instincts. The respect you feel or receive reflects a place where you no longer need to fight for your position.",
         "It slides one enormous paw aside so you can sit on the step. There's a brass plate on the door announcing that all visitors must wait to be called. You've been practicing the first sentence of your introduction since the bus stop. Now a heavy head settles on your knee and your opening line comes out as a whispered complaint about the cold stone. The lion lifts its head, looks at the step and offers you the end of its scarf."
       ],
       "general": [
@@ -21967,6 +22687,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lion that follows you from one part of your day into another may have something in common with a responsibility that keeps traveling home with you.",
     "sections": {
       "introduction": [
+        "A lion chasing you often signals overwhelming pressure from authority or a fear of a direct confrontation. The predator represents a powerful force that feels out of your control, forcing you to run just to stay safe. This dynamic suggests a situation where your confidence is being actively challenged by someone or something larger than yourself.",
+        "The feeling of being pursued highlights a conflict between self-preservation and the desire to stand your ground. Fear suggests you feel trapped and unable to defend your position, while a sense of anger might indicate you are pushing back against an unfair demand. These shifting emotions show whether you are currently overwhelmed or preparing for a necessary defense.",
         "You duck into the bakery. The reflection in the bread case shows a mane outside. It was there when you left the office, there at the bus stop and briefly visible above the heads of the passengers on the lower deck. You order a loaf and ask for it sliced as thin as possible. The longer the machine takes, the longer you can stand here listening to the baker describe his daughter's first week at college. You have never been so interested in another family's news."
       ],
       "general": [
@@ -22028,6 +22750,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead lion may leave a vacancy in the dream. Who is expected to make the decision everyone used to leave to the lion?",
     "sections": {
       "introduction": [
+        "A dead lion in a dream often signals a loss of personal power or the fading of one's own sense of confidence. It suggests that a once-mighty force within you has become still and unable to act. This imagery can mirror the feeling of watching a once-secure position crumble or realizing that your own strength has waned.",
+        "The stillness of the animal highlights a deep disconnect between what you used to be and who you are now. It may point to guilt over taking authority that no longer fits your current circumstances. Alternatively, the scene can reflect a quiet fear that you will never reclaim that former vitality or lead with the same energy again.",
         "The great chair stays empty. Everyone turns toward you. The lion lies quite still beneath the long windows of the council chamber, its paws curled under its chin. Someone has put a saucer of milk beside it out of habit. All morning people have been arriving with questions about the bridge, the school and a pair of missing library books. You would happily give a speech about the magnificent animal. What you cannot imagine doing is choosing which street gets new lamps this year."
       ],
       "general": [
@@ -22089,6 +22813,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lion's roar can rearrange a room without the animal ever entering it. Notice who suddenly has everyone's attention and who loses their turn to speak.",
     "sections": {
       "introduction": [
+        "A roaring lion in a dream often signals a moment when you feel compelled to assert your authority or make a bold declaration that demands immediate attention. This image represents an internal shift where you are no longer silent, but actively setting boundaries or challenging a situation that has felt unfair or stagnant for too long. It suggests a powerful surge of energy rising up to address a long-ignored issue directly.",
+        "This roar can also reflect a fear of being misunderstood or overreacting. You might worry that your loud voice will scare away friends or colleagues who prefer quiet harmony. The conflict lies between the need for safety and the necessity of being heard. One feeling pushes you to speak up, while the other holds you back, creating a tense balance.",
         "The cups rattle on their saucers. For several seconds nobody remembers the question. You are sitting in the front row of a cookery demonstration and the woman at the stove has just opened a small tin of cinnamon. The roar comes again from somewhere beneath the stage. People begin looking at the exits. Then the cook sets down her spoon and roars back so magnificently that the lid slides off the pan. When she resumes the demonstration everyone writes down every word."
       ],
       "general": [
@@ -22150,6 +22876,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lion cub lets you hold the present and imagine the future at the same time. Which version of the animal did the people around you keep talking about?",
     "sections": {
       "introduction": [
+        "A lion cub in a dream often signals a budding sense of confidence or a new urge to take charge. Unlike a fully grown beast, this young animal carries its strength in its potential, suggesting you are currently in a phase where leadership qualities are waking up but have not yet taken full form. The image captures a moment of transition where internal power is beginning to stir.",
+        "The small size of the cub highlights the tension between your growing abilities and the world that still expects you to be more mature. This difference in scale can make you feel like you are holding back, waiting for the right moment to step up and lead. It points to a feeling of readiness that is just on the edge of breaking through.",
         "It fits on your lap today. Its paws already spill over both knees. At the family picnic your uncle is making extravagant predictions about the size of its mane while your sister tries to get a photograph of its first roar. The cub has fallen asleep with a corner of your shirt in its mouth. You have been sitting on a sharp little stone for twenty minutes. All you want from the assembled experts is somebody willing to slide a cushion under you."
       ],
       "general": [
@@ -22211,6 +22939,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black lion can make recognition happen in stages. What you felt when you saw two eyes may differ sharply from what you felt once the whole animal came into view.",
     "sections": {
       "introduction": [
+        "A black lion in a dream often signals a hidden authority or unfamiliar power rising within you. This majestic yet dark creature represents confidence that has not yet been recognized by others. Its presence suggests an inner strength waiting to emerge from the shadows.",
+        "The contrast between its fierce nature and its dark coat highlights a conflict between knowing your own power and feeling unseen. This dynamic feeling changes the meaning from simple fear to a sense of untapped potential. You may feel powerful but invisible, holding a strength that feels strange yet necessary.",
         "Two eyes catch the headlights. The mane appears only when the car turns. You have driven down this lane to your aunt's house every winter since you learned to drive, and you could have sworn there was a stone wall beside the oak. Now the wall has a tail. Your aunt is standing on the porch with a tray of tea. She calls out that you have arrived just in time to see the most beautiful part of the evening."
       ],
       "general": [
@@ -22272,6 +23002,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white lion may bring the experience of being singled out into sharp focus. Perhaps you joined the crowd, or perhaps you knew exactly why the lion turned away.",
     "sections": {
       "introduction": [
+        "A white lion in a dream often signals a sense of unique, almost sacred strength that sets you apart from ordinary challenges. This rare appearance suggests you possess a rare quality of leadership or moral clarity that commands respect without needing to shout. It represents a position where your actions naturally carry weight because they come from a place of purity or exceptional integrity.",
+        "This vision can also highlight a tension between your inner power and how others might perceive it. You might feel the burden of being the only one with this clear vision while everyone else remains confused or ordinary. The dream reflects a mix of deep confidence and the subtle worry that such a distinct presence is hard to understand or maintain.",
         "Every visitor presses against the glass. The lion turns its back and faces a blank wall. You have brought your niece across town for this and she has been saving a whole page of her sketchbook for the famous white face. After a minute she sits down and begins drawing the backs of the people in front of her. She gets the tilt of your head exactly right. You find yourself hoping the lion will stay put until she finishes the picture."
       ],
       "general": [
@@ -22333,6 +23065,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A tiger can make a place you know by heart suddenly interesting again. What did you notice about the room once its usual rules stopped applying?",
     "sections": {
       "introduction": [
+        "A tiger in a dream often signals a deep well of passion, aggression, and fierce independence that demands respect. This powerful animal represents a part of you that is wild, energetic, and ready to take charge of your life with great force. It highlights a need to establish clear boundaries and protect your energy from those who might try to tame or control you.",
+        "This image can also mean you are feeling overwhelmed by your own driving force or the urge to act impulsively. You might struggle to balance this fierce power with the need for gentleness or cooperation. The dream suggests that while this energy is valuable, learning to direct it wisely is essential for maintaining harmony.",
         "The supermarket doors slide apart and a striped tail disappears into the cereal aisle. You have exactly twelve minutes to buy milk and catch the last bus home. A man at the cheese counter asks whether you have a loyalty card. Through the gaps between the boxes you can see a huge orange shoulder rising and falling with each breath. You realize you have been visiting this shop for nine years without ever looking all the way to the end of an aisle."
       ],
       "general": [
@@ -22394,6 +23128,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A tiger attack can compress an entire afternoon into a second of surprise. Sometimes the detail that stays with you is a promise you made before anything went wrong.",
     "sections": {
       "introduction": [
+        "A tiger attack in a dream often signals a sudden, overwhelming aggression that forces you to face a fierce confrontation you cannot easily avoid. This powerful threat tests your boundaries by demanding you defend your safety or territory against a force that feels larger than life. The predator represents a situation where control slips away, leaving you trapped in a struggle for survival.",
+        "This image can mean you feel outnumbered or cornered by a powerful person or situation. You may sense that a hidden tension is about to erupt into something violent. However, the dream could also reflect a fear that your own aggressive instincts are surfacing unexpectedly. The feeling of vulnerability contrasts with the instinct to fight back, creating a tension between wanting to be safe and needing to prove your strength.",
         "Your little brother wants a photograph of the lake to send home. You ask him to wait for the breeze to stop so the mountains will appear in the water. What you took for shadows between the reeds suddenly gathers itself and leaps. The camera swings wildly. In the next scene you are both sitting on the steps of the hotel, perfectly well, arguing about whether the photograph is worth keeping. You can see a splash of orange and the clean white reflection of a cloud."
       ],
       "general": [
@@ -22455,6 +23191,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white tiger can be the most conspicuous creature in a dream and still take you a while to see clearly. Which small movement broke the spell?",
     "sections": {
       "introduction": [
+        "Seeing a white-tiger in a dream often points to a rare strength or striking individuality that sets you apart from the ordinary. This powerful instinct suggests you possess a unique capacity to face challenges that others might find overwhelming. The animal's distinctive color highlights a specific kind of courage that shines through the noise of everyday life.",
+        "This image might reflect a desire to be seen for who you truly are, not just what you do. Yet, that very distinctiveness can create tension when others struggle to understand your unusual approach. The contrast between the rare beauty and the hidden power suggests a conflict between wanting to stand out and fearing the isolation that comes with it. Your internal battle may revolve around accepting this special gift while navigating a world not built for it.",
         "The stripes line up perfectly with the bars until the animal takes a step. You have been drawing the enclosure for an art class, carefully counting the vertical lines. Your instructor leans over your shoulder and asks where you intend to put the tiger. You point to the white space in the middle of the page. Just then the animal stretches, turns and walks the entire length of the enclosure in four strides. You are going to need a much wider sheet of paper."
       ],
       "general": [
@@ -22516,6 +23254,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black tiger can give you two moments of recognition. First you see the shape of something powerful, then you begin to appreciate its surprising detail.",
     "sections": {
       "introduction": [
+        "A black tiger often signals a hidden aggression or an unfamiliar power that feels difficult to predict. This image represents an intense force that you might not even be aware of lurking beneath your own behavior. It is a wild energy that is both powerful and dangerous, yet its true nature remains elusive.",
+        "The fear of this creature can mirror an internal conflict about how you handle your own strength. You might feel overwhelmed by a sudden change in your environment or relationship. Understanding that this force is unpredictable helps you realize you do not need to control it completely. Instead, learning to respect its wild nature becomes the key to navigating these unknown waters.",
         "You tilt the photograph toward a lamp and discover stripes within the darkness. Your father had always called this picture the night we saw absolutely nothing. There are six copies of it in the old album, each printed a little lighter than the last. You spread them out across the carpet. By the sixth picture you can distinguish a black tiger drinking from a stone basin and the pointed tips of two ears turned toward the photographer. You wish you could ask him which print he saw first."
       ],
       "general": [
@@ -22577,6 +23317,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "The friendship may begin the moment you notice how much effort the tiger puts into being gentle with you.",
     "sections": {
       "introduction": [
+        "A friendly tiger in a dream often signals a healthy balance between your inner power and your ability to connect with others. It suggests that you can hold your ground with warmth rather than aggression, turning raw strength into approachable confidence. This image bridges the gap between feeling safe and feeling capable.",
+        "This combination reflects a comfortable acceptance of your own intensity. You are not trying to soften your spirit, nor are you being pushed away by your force. Instead, your fierce nature is respected by yourself and perhaps even welcomed by those around you.",
         "It bats a cushion toward you, then carefully draws its claws back. You send the cushion sliding across the polished floor. For the next ten minutes the two of you play a splendid game in which the tiger pretends to miss every third pass. Then your grandfather comes in with his evening newspaper. The animal gets up, returns the cushion to his chair and lies down beside the radiator. You are astonished to discover that a tiger knows the household schedule better than you do."
       ],
       "general": [
@@ -22638,6 +23380,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead tiger can leave a landscape looking exactly as it did yesterday while changing everybody's reason for coming there.",
     "sections": {
       "introduction": [
+        "A dead tiger in a dream often signals a loss of fierce energy or the fading of a powerful, aggressive phase of your life. It suggests that a period of high intensity has naturally run its course, leaving you with a sense of diminished passion or quiet resignation. This image reflects the internal shift from a state of controlled rage or bold action to a more subdued, perhaps weary, existence where the heat has gone out of the situation.",
+        "This feeling can create a conflict between accepting the end and longing for a renewed spark. Some might interpret this as a necessary letting go, a relief that the struggle is over. Others might feel a sharp sting of regret, wondering if the fire could be reignited. The dream highlights the tension between respecting the natural cycle of decline and the deep, often unspoken, desire to reclaim the vitality that was once unmistakably present.",
         "The guides open the trail again. Nobody wants to be first through the gate. On a table beside the entrance lies a book of photographs of the tiger that died last week. You recognize the bend in the path where every photographer waited, sometimes for days. Now you can walk straight through without a delay. You buy a cup of tea and take your old place on the bench anyway. Something about the long wait had become your favorite part of the journey."
       ],
       "general": [
@@ -22699,6 +23443,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A tiger chase can have two peaks of fear. One comes when you discover how fast the animal can move and the other when you can no longer hear it.",
     "sections": {
       "introduction": [
+        "A tiger chasing you often signals a deep fear of an intense confrontation or an unavoidable aggressive force that feels impossible to escape. This image suggests you are being pursued by a powerful rival or a situation that demands a fierce battle you are currently unprepared to fight. The feeling of being hunted implies a loss of control over your own safety and choices.",
+        "The speed of the chase can shift the meaning toward panic rather than just anger. If the tiger appears small, it might indicate that the pressure feels overwhelming despite its size. Conversely, a massive beast suggests you are facing a threat that truly threatens your well-being. Both angles highlight how the dreamer feels trapped between the desire to fight and the instinct to run.",
         "Your phone starts vibrating against the wooden floor just as the footsteps stop outside. It is a message from your sister asking whether you want pancakes or eggs. You have been running through the corridors of the seaside hotel for what feels like hours, a tiger close enough behind you to see its whiskers in every brass lift door. Somewhere in the same building people are buttering toast. You stare at the two breakfast choices and feel an extraordinary longing for a normal morning."
       ],
       "general": [
@@ -22760,6 +23506,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A baby tiger may be learning its own strength at exactly the same time you are discovering how much room that strength will need.",
     "sections": {
       "introduction": [
+        "Seeing a baby tiger in a dream often points to a part of yourself that is growing stronger but hasn't fully grown up yet. This image captures that exciting yet messy stage where you are learning to stand on your own two feet. It suggests you are holding onto a spark of wild energy or a fierce desire that feels a little too small for the world around you right now.",
+        "This emerging power might feel overwhelming because it is new and unrefined. You could be struggling with the fear that your instincts are too sharp for others to handle, or perhaps you feel you don't have enough power to protect what matters to you. The contrast between the baby's size and the tiger's ferocity highlights the tension between wanting to be gentle and needing to be strong.",
         "It pounces on a cardboard box and looks astonished when the whole thing collapses. The cub sits down beside the wreckage and waits for you to put it back together. You have been saving that box for a move, carefully printing the word fragile on all four sides. Your daughter brings another one from the hall. For the next hour you watch the tiger practice landing with just enough weight to make the lid dip and spring back into place."
       ],
       "general": [
@@ -22821,6 +23569,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A giant tiger can give a private concern the proportions of a public event. The surprise may be how little anyone else's day has changed.",
     "sections": {
       "introduction": [
+        "A giant tiger often symbolizes a threat that feels far too large or scary for the current reality. This oversized predator represents a problem where the intensity overwhelms your ability to respond, making the situation seem impossible to face. The sheer size creates a sense of powerlessness where normal coping mechanisms fail.",
+        "This disproportionate fear suggests you may be waiting for a reason to be afraid. Yet, the dream also shows that the threat feels personal and specific rather than random. You might feel the weight of responsibility without having the power to control the outcome. The fear is real, but the tiger remains just a symbol of your internal struggle.",
         "Its tail curls around the water tower. People below keep waiting for the bus. You walk down the line looking for a face tilted up toward the enormous striped belly that now shades three blocks of shops. A man asks if you know whether the number sixteen stops here on Sundays. You're about to point out the animal when he steps forward and holds out his ticket. The bus has come right on time. What would you have liked him to say before he got on?"
       ],
       "general": [
@@ -22882,6 +23632,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming of a shark can bring you back to the moment you borrowed somebody else's alarm, before you knew what had happened or who might need you.",
     "sections": {
       "introduction": [
+        "A shark in a dream often signals a sudden, sharp sense of threat that feels invisible until it strikes. Its sleek, silent movement beneath the water mirrors a fear of danger lurking just out of sight, where you feel trapped and unable to see the source of the danger. The predator's calm demeanor while you panic highlights how intimidating it can feel when a powerful force operates without warning.",
+        "This image usually points to a conflict between your instinct to stay hidden and the need to protect yourself. You might feel threatened by someone whose intentions are unclear or who seems harmless until they act with unexpected cruelty. The dream suggests a deep anxiety about being a victim of a force you cannot control or fully understand, leaving you feeling small against a larger, dangerous power.",
         "A whistle sounds. Every head on the beach turns in the same direction. The woman beside you puts her paperback face down in the sand and stands up. You've spent the last ten minutes trying to work out which of the swimmers in blue caps is your brother. Now all you can see is a patch of silver where the sun hits the water. Someone behind you says the word shark. For the rest of the dream you're trying to get a better view."
       ],
       "general": [
@@ -22943,6 +23695,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A shark attack in a dream can turn a shared outing into separate stories of fear and responsibility. Whose version did you need to hear afterward?",
     "sections": {
       "introduction": [
+        "A shark attack in a dream often signals a sudden, terrifying threat that feels completely out of your control. It captures the shock of realizing someone you trust is hiding a cruel, predatory side that strikes without any clear warning. The image of a sleek, dangerous creature leaping toward you highlights how helpless you feel when facing a ruthless betrayal.",
+        "This feeling of being ambushed can mirror a deep anxiety about trusting the wrong people. The cold, slick skin of the shark represents a threat that seems impossible to stop once it moves. Unlike a predictable storm, this attack feels random and overwhelming, leaving you vulnerable to a strike that could destroy your sense of safety in an instant.",
         "You hear your name being called from three directions at once. A minute ago you were posing in the shallows for a photograph, arms linked so nobody would fall over when the wave came in. Now your sister is waving both arms from the steps of the jetty. You've heard that a shark has attacked somebody near the steps. You count the people standing beside her twice and come up one short. Only after waking do you realize you forgot to count yourself."
       ],
       "general": [
@@ -23004,6 +23758,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Seeing a dead shark can invite a second look at someone you once feared. When the need to keep your distance disappears, unexpected tenderness may surface.",
     "sections": {
       "introduction": [
+        "A dead shark in a dream often signals that a serious, long-standing threat has finally been neutralized. This image represents a dangerous situation that no longer poses a real danger because it has been confronted and dealt with. The creature is lifeless, suggesting that the power behind the fear has been stripped away or acknowledged.",
+        "The feeling of relief might dominate if the dreamer realizes they had to face the danger alone. Conversely, a sense of emptiness or unease could arise if the threat was so consuming that its removal feels hollow. The presence of the carcass specifically shifts the meaning toward the finality of the conflict, emphasizing that the struggle is over.",
         "Children gather around a fin. Up close you notice a scar older than anything that happened today. It runs in a pale curve along the shark's side and disappears under a fold of wet skin. A boy asks his father whether the mark hurt when the animal was alive. You find yourself waiting for the answer with him. All morning you've been hoping somebody would announce that the water was safe again. Now you wish the tide would come in and carry this particular shark home."
       ],
       "general": [
@@ -23065,6 +23821,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A shark larger than your boat can make a shared plan feel surprisingly fragile. Notice what the people aboard were still able to do together.",
     "sections": {
       "introduction": [
+        "A giant shark in a dream often represents an exaggerated threat that feels overwhelming and far larger than the actual situation warrants. This image suggests a sense of impending danger that seems impossible to control or escape from. The sheer size of the creature highlights how a single problem can feel life-threatening when viewed from a place of powerlessness.",
+        "This specific feeling of being hunted by a massive predator connects to deep-seated anxiety about losing control. One might feel trapped by circumstances they cannot change, while another might sense that a minor issue has been blown out of proportion. The dream may simply reflect a temporary state of high alert where normal risks feel like immediate attacks.",
         "The shadow reaches the bow before its tail clears the stern. Your cousin lays a fishing rod along the rail and tries to measure the animal in rod lengths. By the time he gets to six, you can see another whole section of dark blue back emerging from under the boat. The two of you have been out here since breakfast arguing about whose turn it is to clean the cooler. You hand him the other rod and start counting from the opposite end."
       ],
       "general": [
@@ -23126,6 +23884,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Swimming beside sharks can express confidence in a demanding environment, especially if you chose when to enter the water and could leave whenever you wanted.",
     "sections": {
       "introduction": [
+        "Swimming with sharks in a dream often signals that you are facing a situation requiring careful calculation rather than blind bravery. It suggests you are navigating a threatening environment while deliberately choosing to stay safe. This imagery highlights the tension between the need for protection and the inevitable exposure required to move forward. The act of swimming implies active participation, not just passive waiting.",
+        "This calculated approach contrasts with a more frantic fear response. While the danger is obvious, the dreamer chooses to control the depth and speed of their movement. This deliberate caution suggests you are managing a risky scenario by keeping your distance or timing your actions perfectly. The dream reflects a mind that knows the risks but refuses to retreat entirely, opting instead for a controlled engagement.",
         "You lower your face into the water. The animal beside you barely changes course. From the deck you could hear your friends chanting your name and someone giving instructions about the camera. Down here you hear your own breathing and the occasional click of a buckle against your mask. A second shark comes into view. You turn your head to follow it and discover you've swum a little way past the ladder. For the first time all afternoon you have a decision to make in complete quiet."
       ],
       "general": [
@@ -23187,6 +23947,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A black shark can begin as an uncertain shape. How you settled the question of what was moving below you may reveal how you handle incomplete information.",
     "sections": {
       "introduction": [
+        "A black shark in a dream can convey the strain of sensing a hidden danger without knowing how close it is. A dark outline against deep water gives you just enough information to recognize a powerful animal. Its direction and its distance from you are much harder to judge. That gap can feel familiar when a decision depends on someone whose intentions you cannot read.",
+        "Fear that grows while the shark stays far away may reflect the exhausting work of anticipating trouble. A sense of awe, by contrast, can draw attention to the animal’s ability to move with purpose through conditions that leave you disoriented. What seems threatening at first may also be a quality you wish you could draw on.",
         "You cross the deck and the shape follows. You take three quick steps back toward the cabin and it follows you there too. For a minute you're convinced you've been watching your own shadow. Then the long black shape turns sharply toward the open sea while you're standing perfectly still. Is there a hidden danger below you after all? You call your father over to the rail. By the time he finds his glasses and leans out beside you there's only the reflection of a cloud and a few bright flecks of foam."
       ],
       "general": [
@@ -23248,6 +24010,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A shark pursuit can turn a short swim into an impossible distance. Notice whether the animal actually gains on you or the shore keeps moving away.",
     "sections": {
       "introduction": [
+        "A shark chasing you often signals a deep fear of being targeted or facing an inescapable threat. This image captures a sense of vulnerability where the threat feels relentless and physically dangerous, leaving you trapped in your own panic. The creature represents a ruthless rival or a situation where escape seems impossible, creating a constant state of high alert.",
+        "The feeling of being hunted suggests you may feel powerless against a powerful force in your life. Conversely, the sheer terror of the chase might reflect an internal conflict where you fear your own worst impulses or aggressive instincts. If the shark feels small or distant, the threat feels more like a looming danger than an immediate attack. These different emotions help clarify whether the dream points to external pressure or internal struggle.",
         "You swim hard enough to hear your breath and the same striped umbrella stays exactly where it was. Every few strokes you lift your chin to check the distance between its red fringe and the water. There should be faces under it by now. Behind you a triangular fin cuts through the little waves your feet are making. You turn onto your back for a second and discover a long line of yellow buoys stretching away behind you. You've already passed a dozen of them."
       ],
       "general": [
@@ -23309,6 +24073,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Seeing a shark clearly can calm one fear and intensify another. Now you know exactly how close it is and have to decide where to stand.",
     "sections": {
       "introduction": [
+        "A shark swimming in clear water represents a threat that is obvious and impossible to hide. Unlike hidden dangers, this visible risk forces you to acknowledge the danger directly rather than hoping to sneak past it unnoticed. The transparency of the water means there is no room for surprise or denial about the presence of the predator.",
+        "This clarity often creates a specific kind of anxiety because the danger is fully exposed. You may feel helpless trying to avoid something you can plainly see, knowing that the threat is closer than you think. At the same time, the openness suggests a chance to prepare yourself or understand the nature of the danger before it strikes. The dream points to a situation where safety depends on recognizing the reality of the risk rather than ignoring it.",
         "Light moves across its back. You can count the small fish keeping pace beside it. One drops away to investigate a silver coin on the bottom and you can even make out the date stamped on the metal. You're so taken with the extraordinary clarity of the water that you lean forward until your nose touches something cold. A faint print of somebody else's hand appears beside your cheek. You've been standing at an aquarium window with your heart pounding as if you were in the sea."
       ],
       "general": [
@@ -23370,6 +24136,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A shark bite can shift a dream from anticipating danger to discovering what remains possible afterward. What did you reach for once the animal let go?",
     "sections": {
       "introduction": [
+        "A shark bite in a dream often signals a sudden loss or a painful betrayal from someone you trusted. The image of a sharp, unprovoked strike mirrors how a relationship can snap without warning, leaving you shocked and vulnerable. This feeling of helplessness against a powerful, hidden threat creates a deep sense of insecurity and fear for the future.",
+        "The suddenness of the attack reflects a fear that your defenses are not strong enough against unexpected betrayal. While the pain suggests a need for self-protection, the lingering image of the wound also invites reflection on what specific actions led to this vulnerability. These contrasting feelings highlight the tension between trusting others and realizing the fragility of that trust.",
         "The surfboard has a perfect crescent missing. You stare at your feet and wiggle all ten toes. A little boy crouches beside you on the sand and traces the edge of the bite with one finger held carefully above the foam. He wants to know whether the board will still float. You were planning to throw it away as soon as you got back to the car. Now you find yourself carrying it down to the shallows to find out."
       ],
       "general": [
@@ -23431,6 +24199,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Blood on clothing can make a private experience visible before you're ready to talk about it. Who saw the mark and how they responded may matter most.",
     "sections": {
       "introduction": [
+        "Blood on your clothes in a dream often signals a deep sense of betrayal or a painful realization that something deeply personal has been violated. This specific image acts as a stark reminder that you have been forced to confront a hidden wound that you desperately tried to keep covered. The vividness of the stain suggests you can no longer ignore the reality of the conflict, even if you hoped to avoid it entirely.",
+        "Anger at the source of the injury might shift the focus from self-blame to recognizing your own resilience. Conversely, a feeling of shock could indicate that you are still in the early stages of processing the impact, unsure whether you can ever truly heal. These shifting emotions help clarify whether the dream is a warning about future vulnerability or a necessary step toward finally acknowledging the damage.",
         "You reach across the dinner table for the salt. Halfway back to your plate you see a dark red stain inside the cuff of your white shirt. Your aunt sees it too. She keeps talking about her train journey while she quietly passes you a folded napkin under the table. You're almost certain the blood came from helping someone earlier in the evening. What you can't remember is whether you promised to keep that part of the evening to yourself."
       ],
       "general": [
@@ -23492,6 +24262,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Hair falling out can express the shock of seeing a change before you've had time to get used to it. Consider whose eyes you imagined seeing yourself through.",
     "sections": {
       "introduction": [
+        "Hair falling out in a dream often signals a deep fear of losing the strength or attractiveness that defines your current self. This vision reflects a sudden panic that you will become frail, old, or incapable of handling daily tasks, even if nothing has physically changed yet. The suddenness of the loss highlights a fragility in your sense of identity that you cannot control or explain.",
+        "This image may also point to a loss of confidence in your abilities, making you doubt your worth or future potential. While one feeling suggests a fear of physical decline, another might reveal a worry about being judged for looking different. These contrasting emotions show how the dream mixes practical anxiety with social insecurity, blending health fears with concerns about how others see you.",
         "Your family is waiting downstairs for a photograph. You give your hair one last pass with the brush and an entire curl comes away tangled in the bristles. It still has the little kink where you slept on it. You hold it against the side of your head and try to see the gap from the angle your cousin usually takes pictures. Somebody on the stairs asks whether you're ready. You hear yourself calling back that you can't find your shoes."
       ],
       "general": [
@@ -23553,6 +24325,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream about an ex's family may bring back a relationship you lost almost by accident. You can miss those people while feeling settled about the breakup.",
     "sections": {
       "introduction": [
+        "Seeing an ex's family in a dream often signals that you are struggling to let go of shared histories that still hold emotional weight. Even after the relationship ends, memories of gatherings, inside jokes, or family traditions can linger, creating a lingering attachment to a world that no longer exists together. This image suggests you may be grieving the loss of those specific bonds, not just the person, but the entire ecosystem of support they provided.",
+        "This lingering attachment can coexist with a desire for closure, yet it rarely offers a clean break. The feeling of being watched by them might signal guilt over the separation, while the warmth of their faces could reflect a genuine fondness that refuses to fade. These conflicting emotions reveal that you are likely processing the complexity of moving forward while carrying the invisible weight of what was once yours.",
         "The back door sticks halfway open. You lift the handle with your knee the way you always used to and step straight into the Sunday argument about how much garlic goes into the dressing. Your ex's brother hands you a spoon to settle it. Nobody asks where you've been for the last three years. You take a taste and suddenly remember that the last time you stood in this kitchen you left without saying goodbye to anybody except the dog."
       ],
       "general": [
@@ -23614,6 +24388,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Kissing a celebrity may let you experience being singled out by someone whose attention is usually shared with millions. The audience can change everything.",
     "sections": {
       "introduction": [
+        "Kissing a celebrity often signals a deep desire for fame or a strong attraction to the qualities they represent. This act suggests you crave the spotlight or wish someone else could validate your own worth for you. It points toward an aspiration where external approval feels more important than internal satisfaction.",
+        "The gesture itself highlights a specific emotional conflict between humility and ego. You might feel the pull of wanting to be seen by others, yet simultaneously fear the loss of privacy or authenticity that comes with such attention. This tension often reveals a struggle to balance personal values with the pressure to impress the world.",
         "The director calls cut and a woman with a headset steps forward to take your coat. Somewhere behind the lights people are already discussing lunch. The actor you've watched in half a dozen films asks if you'd like to finish the conversation you were having before the take. You say yes. They lean over and kiss you very gently. The oddest part is how pleased you are that the person operating the camera has already gone off to find a sandwich."
       ],
       "general": [
@@ -23675,6 +24451,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A father's absence can focus attention on a very particular wish for support. What would you have turned to tell him if he had been there?",
     "sections": {
       "introduction": [
+        "An absent father in a dream often signals a deep sense of missing guidance or the need for support that never arrived. It might mean you built your own strength because you couldn't rely on anyone else to hold your hand. This feeling of being on your own can make everyday tasks feel heavy and confusing, as if you are trying to navigate a maze without a map.",
+        "The lingering emptiness might also point to unresolved anger about wasted trust or broken promises made during childhood. Yet, this same dream can also highlight a healthy realization that you are now capable of finding your own footing. This shift suggests the pain of loss is slowly transforming into a solid foundation for the kind of independence you once lacked.",
         "You saved him an aisle seat because he likes to stretch out his left leg. Every time the doors at the back of the hall open, you glance around and lift your jacket a few inches off the chair. They call your name. On the short walk to the platform you remember something funny he said about the shoes you're wearing. You turn toward the empty seat with a smile already on your face and for a moment lose your place in the line."
       ],
       "general": [
@@ -23736,6 +24514,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An argument with your sister can bring years of family history into a few ordinary words. Listen for the moment one of you says always or never.",
     "sections": {
       "introduction": [
+        "Arguing with your sister often signals a clash with an older version of yourself. This relationship frequently mirrors internal conflicts where you are trying to override your own past behaviors or deeper needs. The conflict may stem from unresolved resentment or a struggle to define your own identity against a familiar, critical voice.",
+        "Sometimes this argument represents a fierce competition where you feel the need to outperform someone who knew you first. Other times, it reveals how you are fighting against a part of yourself that refuses to change. The tension might also highlight a fear that this familiar dynamic will inevitably repeat itself in your adult life.",
         "Your sister wraps the blue serving dish in sheets of old newspaper and puts it in the box marked for her flat. You take it straight back out. Neither of you has served anything in that dish since the summer the handle broke, yet within minutes you're shouting about who drove Mum to the station in 2014. Your sister remembers rain. You remember sitting in the car with the windows down. Somewhere between those two versions of the weather you start crying."
       ],
       "general": [
@@ -23858,6 +24638,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A rat in a dream can make ingenuity uncomfortable to watch. You might object to where it has got to while being fascinated by how it got there.",
     "sections": {
       "introduction": [
+        "Rats in a dream often signal a deep-seated distrust of those around you, suggesting you feel unable to trust anyone's intentions fully. Their presence might also point to a nagging sense of guilt for having hidden problems or secrets that you are struggling to keep secret. This feeling of being watched while hiding one's true nature creates a constant, low-level anxiety that gnaws quietly in the background, making it hard to feel safe or secure.",
+        "The image of a rat can shift meaning depending on whether you feel trapped or feel like a survivor. If the creature seems aggressive or invasive, it may highlight a fear of betrayal or a belief that others are trying to hurt you. Conversely, if the rat appears small or ignored, it might reflect a desire to survive with dignity despite the difficult circumstances. These contrasting emotions change the interpretation from one of pure threat to one of quiet resilience.",
         "It works the lid off a biscuit tin you've never been able to open with one hand. First it wedges the tin against the bread bin. Then it leans its whole small weight on the edge where the metal has a dent. You stand in the doorway in your dressing gown holding a shoe, waiting to see what it will do next. The rat selects the broken half of a ginger biscuit and carefully pushes the lid back into place."
       ],
       "general": [
@@ -23919,6 +24701,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Rats in the house can bring a shared problem into view. The surprise may be how many people noticed a small part of it and kept quiet.",
     "sections": {
       "introduction": [
+        "Rats in the house often signal a hidden problem eroding your private life. You might feel a deep unease inside a place meant to feel safe, where something familiar is turning against you. This image suggests that small, unwanted intrusions are gaining a foothold in your sanctuary, making you question what is truly secure.",
+        "The presence of these pests can create a conflict between your need for safety and the growing sense of invasion. While some might feel purely angry at the intruders, others may feel paralyzed by the sheer scale of the mess. This shift changes the interpretation, moving the dream from simple annoyance to a deeper fear of losing control over your most intimate spaces.",
         "You pull the oven forward. Everyone suddenly remembers hearing the scratching last week. Your flatmate thought you were hanging a picture in the hallway. You thought she was trying to get the lid off the paint again. Now three rats sit perfectly still in a little shower of plaster while four adults in socks argue about which day the sound began. Somebody fetches a torch. In the narrow beam you can see a neat trail of blue wool leading into the wall."
       ],
       "general": [
@@ -23980,6 +24764,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A rat bite can give a well-meant gesture an abrupt ending. You may be trying to understand how an offer of help looked to the one receiving it.",
     "sections": {
       "introduction": [
+        "A rat biting you often signals a small betrayal or nagging guilt that has grown into real harm. This tiny creature feels like an unwelcome visitor that ignores your boundaries, yet its bite hurts more than a larger, obvious threat. It suggests something hidden is slowly undermining your peace.",
+        "This specific image highlights the conflict between trusting your surroundings and feeling betrayed by them. While the pain is sharp, the damage is often slow and difficult to spot until it matters. The feeling of being attacked by something small reveals a need to address these quiet annoyances before they become a bigger problem.",
         "You lift a box to free it and feel a sharp nip through your glove. The rat disappears behind a stack of empty terracotta flowerpots. Your neighbor, who has been watching over the fence, asks why on earth you put your hand so close. You're still holding the box in the air. There's a little round hole in the cardboard where the animal had been working on a way out of its own, just an inch or two from the edge."
       ],
       "general": [
@@ -24041,6 +24827,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of many rats can make you feel responsible for a dozen interruptions at once. Watch for the moment the crowd begins to move as one.",
     "sections": {
       "introduction": [
+        "Many rats in a dream often point to feeling overwhelmed by a growing number of minor worries that seem to multiply and clutter your mind. This image suggests a situation where small, nagging problems have piled up, creating a sense of infestation that makes it hard to find peace or focus. The sheer quantity of these creatures reflects a mental state where distractions are everywhere, making it difficult to distinguish which issue needs immediate attention.",
+        "The feeling of being surrounded by these pests can highlight a deep distrust within your current social circle or environment. You might sense that others are acting with hidden agendas or that loyalty is scarce around you. However, if the rats appear harmless or are easily swatted away, the meaning shifts toward a need to confront trivial anxieties rather than fear a genuine threat. This contrast shows whether the dreamer is paralyzed by the noise or ready to clear the clutter.",
         "You block one opening with a towel. Three more noses appear beneath the next door. By the time you've emptied the linen cupboard the hallway looks like the edge of a swimming pool on a busy afternoon. Your favorite blue towel begins to travel slowly toward the stairs. You follow it around the corner and for the first time see the rats from behind. They're all heading in exactly the same direction, toward a bag of birdseed with a torn paper seam."
       ],
       "general": [
@@ -24102,6 +24890,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A white rat can stand out as an individual among animals you usually think of together. It may feel quite different to be recognized in return.",
     "sections": {
       "introduction": [
+        "A white rat in a dream often signals an unexpected ally who seems harmless but holds a secret agenda. This small creature, typically seen as dangerous or untrustworthy, might actually represent a warning in a gentler, less aggressive form. It suggests that what feels like a threat could simply be a misunderstood friend.",
+        "The contrast between fear and trust creates a complex emotional conflict. On one hand, the instinct is to distrust the animal due to its wild nature. On the other, recognizing its potential loyalty offers a surprising sense of safety. This shift from fear to hope is the core of the message.",
         "It climbs your sleeve and settles under your collar as if it knows the way. The woman behind the counter looks genuinely surprised. She's been trying to coax this particular rat out of its little wooden house all morning. You feel two cool feet against your neck and the faint vibration of a nose investigating your hair. Somebody asks whether you're taking it home. Until that question you were simply enjoying the astonishing good fortune of being chosen by a stranger."
       ],
       "general": [
@@ -24163,6 +24953,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead rat can mark the end of an irritation and the beginning of a negotiation about who handles the unpleasant work that remains.",
     "sections": {
       "introduction": [
+        "A dead rat in a dream often signals that a long-term, nagging problem has finally been resolved or exposed. This image represents the moment when something persistent, perhaps something difficult to acknowledge, is laid to rest without further delay. The deadness of the creature suggests that the threat has lost its power to cause harm.",
+        "The feeling of relief usually follows this realization. While the presence of a dead animal might initially seem unsettling or gross, it actually points to a sense of closure. The focus shifts from the lingering anxiety of the struggle to the relief of knowing the issue is no longer active.",
         "The scratching has stopped. Your flatmate hands you a dustpan without saying a word. You look at the small gray body behind the washing machine and remember the three nights you spent on the sofa to get away from the noise. You should be delighted to have your room back. Instead you're standing in the narrow space between the machine and the sink thinking about the little pile of sunflower shells you found in an old bedroom slipper yesterday morning."
       ],
       "general": [
@@ -24224,6 +25016,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fleeing rat can draw attention to an exit you never knew was there. Your reason for following it may change along the way.",
     "sections": {
       "introduction": [
+        "A rat running away often suggests a problem that slips just out of view, or a person who chooses to flee instead of meeting a conflict head-on. The creature scurries quickly into the shadows, leaving you behind with nothing but the sound of its escape. This fleeting movement can make the issue feel impossible to catch or solve.",
+        "The speed of the escape highlights the difficulty of facing a hidden threat. If the rat runs, it may mean you feel you cannot stop someone from walking away from a serious issue. However, if the animal is trapped or struggling, the meaning shifts to a fear of being caught or exposed. In either case, the image reflects how we handle things we cannot control or cannot fix.",
         "It slips through a gap beside the pipe. You kneel to see where the light is coming from. A minute ago you were rushing around the kitchen with a cardboard tube from a roll of wrapping paper, determined to get the rat out before your guests arrived. Now you can hear a small portable radio playing on the other side of the wall. You recognize the voice of the woman who used to live next door when you were a child."
       ],
       "general": [
@@ -24285,6 +25079,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An alligator dream can turn on a tiny correction to something you thought you knew. A familiar route looks quite different once the scenery starts watching you.",
     "sections": {
       "introduction": [
+        "An alligator in a dream often signals a hidden threat that feels surprisingly calm on the surface. Its flat, silent body suggests a danger that waits patiently beneath the water or in a dark corner, ready to strike when you least expect it. This creature taps into our primal fear of being ambushed by something we cannot see or control.",
+        "The feeling of being watched while doing important work can highlight a need for greater vigilance. A sense of unease might point to a situation where trust has been misplaced or where a secret is about to surface. Conversely, feeling small or outmatched could reveal how a powerful force is currently dominating your life, leaving you feeling powerless.",
         "You've been using the same fallen tree as a landmark all week. Turn left at the log and the path brings you straight to the little shop that sells cold drinks. This morning the log opens one golden eye. You take a slow step back and look for the other walkers. A couple in matching red caps have already gone around the bend. You wonder how many times you've stood right here unfolding a map within a few feet of an alligator."
       ],
       "general": [
@@ -24346,6 +25142,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An elephant in water can show you how different a familiar burden feels in surroundings that help carry its weight. Look for the first playful movement.",
     "sections": {
       "introduction": [
+        "An elephant in water often represents a memory or emotion that is both massive and deeply moving. The image suggests carrying something incredibly heavy with remarkable grace, where the sheer size of the emotion could easily crush the person holding it. Yet the water allows it to float, showing how patience can keep even the heaviest past from sinking.",
+        "This scene highlights a delicate balance between being overwhelmed by the weight of a life event and the calm required to navigate through it. One feeling acknowledges the struggle of keeping the massive burden afloat, while another celebrates the strength found in allowing the water to soften its grip. The interpretation shifts from pure tragedy to resilience when the movement becomes steady rather than struggling.",
         "It takes the elephant a long time to get down the bank. Each foot comes to rest in its own small cloud of dust. You're sitting on a wooden landing with your sandals beside you, watching the careful descent. Then the water reaches the animal's shoulders and something wonderful happens. The trunk curls up and sends a shower of bright drops over its head. A minute later your sandals are floating away and you're laughing too hard to reach for them."
       ],
       "general": [
@@ -24407,6 +25205,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreams about work can reveal which part of a job stays with you after you leave. Look for the responsibility you still feel is yours at home.",
     "sections": {
       "introduction": [
+        "Work in a dream often mirrors the heavy weight we feel carrying our daily duties and professional identity. It can feel like an endless obligation where our sense of self is defined entirely by what we produce. This constant pressure threatens to swallow our personal life, making it hard to find time for anything other than effort.",
+        "The feeling of being exhausted highlights a conflict between needing to perform and wanting to rest. One emotion might suggest we are overworking ourselves, while another could point to fear of losing our purpose if we stop. These shifting feelings show that the dream isn't just about the job, but about whether we are losing ourselves in the process.",
         "The first customer is very polite about the fact that you're still in your pajamas. She asks for the usual and stands beside the fridge while you hunt for a pencil. Through the kitchen window you can see a line of people going all the way down the garden path. It's your day off. You know this because the person covering your shift is at the front of the queue asking whether you've had a chance to look at next week's rota."
       ],
       "general": [
@@ -24468,6 +25268,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A phone in a dream can put two relationships in the same room. Notice which voice you wanted to follow and which one you felt obliged to answer.",
     "sections": {
       "introduction": [
+        "A phone in a dream often highlights a pressing need to reach out or a sudden fear of losing contact with someone important. The device acts as a bridge, but if it rings without a message, it suggests anxiety about being overwhelmed by demands that feel unending. This sense of urgency can make you feel trapped, as if your safety depends entirely on an external signal you cannot control.",
+        "However, if the phone is dead or silent, the feeling shifts from fear to exhaustion. You might be tired of trying to maintain those connections when you simply need space to breathe. In this case, the object doesn't represent a threat, but rather the heavy burden of constant availability in a world that rarely stops talking. It shows how the very link meant to support you can sometimes feel like a chain that pulls you down.",
         "Your father is halfway through a story when the screen lights up on the table between you. He's finally about to explain how he got that piano down three flights of stairs in the winter of 1978. The name on the phone belongs to someone you've been hoping to hear from all week. He pauses and makes a little gesture with his coffee cup to say you should take it. By the time you look up again he's already talking about the weather."
       ],
       "general": [
@@ -24529,6 +25331,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Losing your phone can reveal how much of an ordinary day you keep in one place. The first thing you tried to recover may surprise you.",
     "sections": {
       "introduction": [
+        "Losing your phone often signals a deep fear of being disconnected from others or losing your primary way of accessing support. It suggests you feel your identity is tied so tightly to a device that separating from it feels like isolation. The anxiety lies in the sudden loss of a lifeline that keeps you safe and informed.",
+        "This specific fear reveals how much you rely on constant contact to feel grounded and understood. If the phone disappears, it means you may worry about having no one to turn to in a crisis. The dream highlights a vulnerability where your sense of connection depends entirely on an external tool rather than inner resilience.",
         "You borrow a stranger's phone and realize you can't remember a single number. You know exactly how your best friend's name looks on your screen, right down to the tiny lemon you put beside it after a holiday in Italy. You can see the picture of her dog that comes up when she calls. The woman lending you the phone is trying very hard to be patient. Her bus is pulling in and you've managed to type the first two digits of your own postcode."
       ],
       "general": [
@@ -24590,6 +25394,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A broken phone can separate the parts of a conversation you usually experience together. You might hear every word and still miss the look that explains it.",
     "sections": {
       "introduction": [
+        "A broken phone in a dream often signals a deep sense of isolation, where the connection you rely on to feel close to others has physically failed. Even if you are technically present in the conversation, the device's malfunction creates a gap that prevents true understanding, leaving you to feel unheard or misinterpreted. This disconnect highlights a fear that no matter how hard you try to communicate, the barrier between you and the other person remains too wide to bridge.",
+        "The specific image of a cracked screen or a dead battery suggests a loss of trust or a sudden realization that a relationship is no longer functioning smoothly. This frustration can stem from feeling stuck in a cycle of trying to force a connection that the other person is unwilling to maintain. The dream may reflect a lingering sadness over missed opportunities for clarity, where the broken device symbolizes a part of the relationship that simply cannot be fixed again.",
         "You can hear your sister laughing. A crack across the screen splits her face just above the mouth and you can't tell whether she's enjoying the joke or trying hard to keep from crying. She has been showing you around her new apartment, opening cupboards and leaning out of the window to give you a view of the square. Now you can see only half a kitchen and a strip of blue sky. You ask her to tell you how the place feels at night."
       ],
       "general": [
@@ -24651,6 +25457,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A phone that fails at the crucial moment can dramatize the gap between what you meant to say and the version someone else receives.",
     "sections": {
       "introduction": [
+        "A phone that will not work often signals a deep sense of urgency where you desperately need to reach out for help or express something important but cannot. This broken connection creates a powerful feeling of isolation, highlighting a situation where you feel trapped because you lack the ability to communicate your needs or call upon support when it matters most. The inability to make a call suggests that the pressure you are under feels overwhelming and perhaps even dangerous.",
+        "The specific failure of the device points to a conflict between your urgent need for assistance and the reality of being stuck. One feeling of panic might arise from the fear that a critical situation is worsening because no one can reach you. Another feeling of shame could come from the guilt of being unable to explain why you are struggling or why you have not asked for help sooner. These emotions shift the meaning from simple inconvenience to a deeper loss of control.",
         "Every time you type the word 'wait' the phone changes it to 'go'. Your friend is standing at the departure gate with two tickets and you've just found the passport you thought you left at home. You delete the word, switch keyboards and try to send a picture of the passport in your hand. The little circle beside the photograph keeps turning. Then a reply pops up thanking you for being so understanding and promising to send pictures from the island."
       ],
       "general": [
@@ -24712,6 +25520,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A call from an unknown number can give you a moment to discover whom you're expecting. Listen to the greeting you chose before you had any evidence.",
     "sections": {
       "introduction": [
+        "An unknown caller often signals a part of yourself that has been ignored or a surprise message trying to get your attention. This mysterious visitor might represent a hidden talent, a repressed emotion, or a sudden insight that feels foreign yet necessary. It suggests something important is knocking on the door of your conscious mind, asking to be heard.",
+        "The feeling of confusion or fear you experience usually stems from not knowing who is speaking or why. This uncertainty mirrors the anxiety of facing new perspectives that challenge your current understanding of yourself. Conversely, a sense of calm excitement indicates that this unrecognized aspect is ready to integrate and help you see a bigger picture. Both feelings highlight the delicate balance between welcoming the new and resisting the unknown.",
         "You answer with a name even though the display is blank. For a second there's only the distant sound of cups being stacked and a chair scraping across a tiled floor. You know that café. You spent half your student years at the table by the radiator, trying to stretch one pot of tea across an entire afternoon. A stranger comes on the line and asks if you've lost a brown leather notebook. You haven't owned one in twenty years."
       ],
       "general": [
@@ -24773,6 +25583,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Missed calls can make you feel late to a story you haven't heard yet. Consider what you assumed had happened before anyone had a chance to tell you.",
     "sections": {
       "introduction": [
+        "Missed calls in a dream often point to neglected relationships or overlooked signals from others. The ringing phone rings in your mind, but you choose not to answer, or perhaps you simply cannot reach the person you need. This creates a heavy silence where important conversations should happen. The act of ignoring the notification feels loud even if no one is speaking.",
+        "This feeling of guilt about being unavailable usually stems from a desire to reconnect but fear of rejection. You might worry that ignoring the call teaches the other person to leave you alone. Alternatively, the missed connection could represent your own hesitation to admit vulnerability. You may feel torn between staying close and needing space, creating a loop of missed opportunities that weighs on your peace.",
         "There are twelve calls from home and a text saying 'never mind.' You've been sitting in the front row of a small theater with your coat folded neatly over your bag. At the interval you step out into the lobby and find the first call came just as the curtain went up. The last one was three minutes ago. You ring back immediately. While you listen to the dial tone you begin to compose a remarkably detailed defense of where you've been."
       ],
       "general": [
@@ -24834,6 +25646,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A ringing phone can turn a private invitation into a public demand. Notice whether you were eager to hear the caller or simply wanted the sound to stop.",
     "sections": {
       "introduction": [
+        "A phone ringing in a dream often signals a situation demanding your immediate attention or an opportunity that requires a quick response. The sharp, urgent sound cuts through silence, forcing you to pause whatever you are doing. This interruption can feel jarring because it disrupts your current flow.",
+        "The feeling of being interrupted might highlight a conflict between your desire to focus deeply and the pressure to stay connected to others. If the ringing feels overwhelming, you could be struggling with the fear of missing a vital connection. Conversely, if you answer eagerly, the dream might suggest you are ready to embrace a new chance, even if it means leaving something else behind.",
         "The whole restaurant goes quiet. Your bag is still ringing. You've emptied a purse, two pens, a tangled pair of headphones and a small packet of almonds onto the freshly pressed white tablecloth. The waiter has stopped halfway through pouring the wine. Just as the tune reaches the chorus a woman three tables away reaches into her coat and answers her phone. You look down at the almonds and realize you're going to have to put everything back very slowly."
       ],
       "general": [
@@ -24895,6 +25709,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Crawling in a dream can be a clever way to reach something or a frustrating limit on your movement. Try remembering whether standing up occurred to you.",
     "sections": {
       "introduction": [
+        "Crawling in a dream often reflects a deep sense of vulnerability when standing upright feels impossible. This posture suggests a temporary regression, where the dreamer feels they must go back to basics to move forward. It highlights the struggle of taking small, perhaps undignified, steps toward a goal that seems too large to handle from a standing position.",
+        "This imagery can also point to humility born from realizing one cannot carry the burden alone. The act of dragging oneself forward shows that while progress is happening, it feels exhausting and exposed. The dreamer may be navigating a phase where they must lower their guard to survive a difficult situation. This is not about failure, but about finding a new way to walk when the path ahead is too steep for normal movement.",
         "Under the long dining table the world is surprisingly busy. A dog has one paw resting on the toe of a polished shoe. Two children are passing a folded piece of paper between the chair legs. You're halfway to the other end on your hands and knees when you realize the ceiling is high enough for you to stand if you move a little to the left. You stay where you are. The note has just reached you and there's a pencil tucked inside."
       ],
       "general": [
@@ -24956,6 +25772,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Crawling on the floor can bring an overlooked detail into sharp focus. The surface beneath your hands may tell you as much as the thing you're looking for.",
     "sections": {
       "introduction": [
+        "Crawling on the floor often points to a period where you feel forced to drop your usual standards because the work ahead is too heavy for standing. This posture suggests a struggle with dignity, where the path forward demands a loss of pride or a retreat from how others might expect you to move. The act itself highlights a tension between wanting to maintain your status and needing to go back to basics.",
+        "This image can also mean that the struggle for progress feels undignified compared to the goal. You might be trying to convince yourself that bending down is a necessary step, even though it feels humiliating to others. The feeling of being small in the room contrasts with the desire to be seen as capable, creating a mix of shame and resolve.",
         "The back of an earring hits the floor with a bright little click. You follow the sound down onto your knees and crawl toward the radiator, keeping one cheek close to the boards so the metal will catch the light. Under there you find a red marble, a train ticket and an envelope addressed to the previous tenant. You've lived in this flat for eight years. You sit back on your heels and try to remember the last time you saw a marble."
       ],
       "general": [
@@ -25017,6 +25835,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Crawling like a baby may return you to the experience of learning in public. Notice how it felt to have an audience for such a short journey.",
     "sections": {
       "introduction": [
+        "Crawling like a baby often brings up the memory of learning in public. It highlights how the need for approval can turn a simple movement into a performance. The small size of the body contrasts with the heavy weight of watching eyes. This image suggests a deep desire to be seen clearly, even when the task seems trivial.",
+        "The feeling of being watched can create a conflict between wanting to move forward and fearing judgment. If the crawling feels clumsy, it might show a struggle with confidence in a new role. Conversely, if it feels smooth, the dreamer may be finding comfort in the vulnerability of starting small. These shifting emotions reveal whether the person is ready to leave the stage or still needs an audience.",
         "Your uncle holds out a wooden spoon from the far side of a yellow rug. Every adult in the room seems to be holding their breath. You know the word for spoon in three languages and you're fairly sure you drove yourself here, yet getting one knee to follow the other takes all the concentration you have. When you reach the fringe everybody claps. You feel a rush of pride followed by an urgent wish for them to turn around so you can try it again."
       ],
       "general": [
@@ -25078,6 +25898,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Someone crawling toward you can leave you uncertain whether to reach out or step back. Look for the detail that first made their intention seem clear.",
     "sections": {
       "introduction": [
+        "Someone crawling toward you in a dream often signals a fear that a threat is approaching from a place where it feels helpless or unexpected. This image suggests that the person or situation is moving closer while still in a state of vulnerability, making the encounter feel dangerous or unpredictable. The dreamer may feel overwhelmed because the advance comes from somewhere they could not protect or control, leaving them exposed.",
+        "The feeling of helplessness changes the meaning, suggesting that the dreamer lacks the power to stop or stop the approach. Conversely, if the figure is friendly, it might indicate an unwanted intrusion or a loss of boundaries. The crawling motion specifically highlights how the dreamer perceives the other as fragile, perhaps making them seem more dangerous because they are small and unguarded.",
         "A hand appears around the end of the library reference shelves. Then another hand lands flat on the carpet and a face comes into view at the height of your shoes. You pull your feet under the chair. The person keeps coming until they're close enough for you to recognize the green stone on a ring. It's the librarian who helped you yesterday. She holds one finger to her lips and points to something moving very quietly under your seat."
       ],
       "general": [
@@ -25139,6 +25961,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A train dream can make the difference between choosing your surroundings and choosing your direction unusually clear. What did you hope would change when you moved seats?",
     "sections": {
       "introduction": [
+        "A train in a dream often signals feelings about whether you are moving forward on your own terms or being pushed along by a group. The rigid tracks suggest a sense of losing personal agency, as the path seems predetermined rather than chosen by your own will. This image can highlight a deep anxiety about relying on external timing or the expectations of others to guide your life's journey.",
+        "The collective momentum of the train creates pressure to keep pace, even when you feel stuck or unsure. This contrast between the desire for control and the overwhelming force of the group creates a specific emotional conflict regarding autonomy. While one feeling emphasizes the need to adapt to the flow, the other insists on steering the destination yourself, forcing a difficult choice about where to go.",
         "You walk through six carriages looking for a better view. The same farmhouse keeps passing the window. There's a woman in a blue apron shaking a cloth over the garden fence and a small dog leaping up to catch the corners. By the fourth sighting you start waving. By the sixth the woman seems to be expecting you. She puts down the cloth and points to the empty seat across the aisle as if you've been standing up quite long enough."
       ],
       "general": [
@@ -25200,6 +26024,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Missing a train can hurt most when somebody else gets to leave on time. You might be mourning the journey you intended to make together.",
     "sections": {
       "introduction": [
+        "Missing a train in a dream often signals a deep fear that you are losing a vital opportunity or a cherished moment due to your own hesitation. The image of standing helplessly beside the departing car captures the specific anxiety of watching something valuable slip away right before your eyes, even though you tried to catch it. This feeling can feel overwhelming because the wait is always followed by the realization that the connection has been severed.",
+        "This sense of regret usually stems from a conflict between the desire to move forward and the fear of falling behind. If the dream feels heavy with guilt, it may mean you are judging yourself for not being quick enough in life. However, if the mood is lighter or filled with relief, it could suggest that letting go of an old path was actually necessary for your growth. The emotion in the dream acts as the key to whether this is a warning or a release.",
         "You reach the yellow line just as a friend waves from behind the glass. She's holding up two paper cups of coffee and trying to gesture with her elbow toward the next carriage. You run the length of three windows before realizing she's moving faster than you are. The last thing you see is her setting one cup carefully on the empty seat beside her. There's another departure in twelve minutes. You sit on a bench and cry as if the station were closing for good."
       ],
       "general": [
@@ -25261,6 +26087,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A train crash can interrupt a plan you expected to follow without much thought. The first moments afterward may reveal whose welfare you felt responsible for.",
     "sections": {
       "introduction": [
+        "A train crash in a dream often represents a collective plan colliding with harsh reality. It captures the intense fear that a committed path, once carefully laid out by a group, will suddenly end badly despite all preparation. This imagery suggests that shared hopes are fragile when they meet unexpected obstacles or internal doubts. The collision implies that the group's unity might shatter the moment the engine hits a hidden track issue.",
+        "This specific fear of total failure can stem from a loss of trust in leadership or a sudden shift in shared goals. While some might feel relief that the crash happened in the dream, others may experience deep anxiety about the real-world consequences of such a breakdown. The dream highlights a tension between the need for unity and the inevitable friction that occurs when plans meet the unpredictable nature of daily life. It warns that relying on a single path without flexibility invites disaster.",
         "Your coffee spills before you hear anything. Then every passenger in the carriage seems to reach for a different object at exactly the same time. A man catches the violin case sliding off the rack. You grab the sleeve of the woman beside you. There's a terrible metallic scraping sound and the view outside tips sideways. In the silence that follows somebody several rows back asks very politely whether anybody has seen a pair of glasses in a green case."
       ],
       "general": [
@@ -25322,6 +26150,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Boarding the wrong train can reveal an attraction to a direction you hadn't considered. Your reaction to the correction may tell you more than the mistake.",
     "sections": {
       "introduction": [
+        "Being on the wrong train often signals a deep sense of regret or confusion about where you are in your life. It suggests you might have drifted along with the flow of events without checking if the direction truly matches your personal values or long-term goals. This feeling highlights a disconnect between your current reality and where you actually want to go.",
+        "The specific sensation of missing a stop or watching the train move away reflects a fear of wasted time. Realizing you followed momentum instead of intention brings a sharp awareness of missed opportunities. This awareness can bring both relief, as the realization is clear, and anxiety, because the path forward now feels unfamiliar and uncertain.",
         "The conductor punches your ticket and asks why you're going north. You point to the name of the seaside town printed in blue at the top. He turns the ticket around and shows you the arrow you took for a little drawing of a sailboat. Through the window you can already see snow on the mountains. You ask when the next train back is due and then, to your own astonishment, how much it costs to stay on until the end of this line."
       ],
       "general": [
@@ -25383,6 +26213,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An empty train offers complete freedom to choose a seat. After a few stops you may discover how much you rely on strangers to confirm you're going somewhere.",
     "sections": {
       "introduction": [
+        "An empty train often signals a deep sense of solitude during a personal journey where no one else is traveling with you. It suggests you are moving forward alone on a path that others have long since left behind or chose not to follow. The carriages standing still or rolling without passengers highlight a feeling of being disconnected from the crowd, even while keeping the momentum of life going.",
+        "This image can reflect a specific tension between the desire for progress and the fear of being forgotten. You might feel proud of your independence but simultaneously burdened by the weight of carrying everything without a shared experience. The emptiness invites you to consider if this solitary path is truly necessary or if you are simply waiting for a ride that will never come. The meaning shifts depending on whether you feel relieved to be free or trapped by the lack of connection.",
         "You put your feet up. Three stops later nobody has boarded and you take them down again. The little table opposite is still folded against the seat. A newspaper lies open at the crossword with a pencil tucked into the crease and the answer to seven across written in enormous capitals. You walk to the door between carriages and press your face to the glass. Every reading light is on as far as you can see. You'd give quite a lot to hear somebody cough."
       ],
       "general": [
@@ -25444,6 +26276,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A train station can bring a wish for reunion into a place full of departures. You may be wondering how two people will recognize the same moment.",
     "sections": {
       "introduction": [
+        "A train station in a dream often symbolizes a moment of pause where you are waiting for a new chapter or deciding which path to follow. The platform serves as a threshold between where you have been and where you are going.",
+        "The feeling of waiting suggests a desire for clarity when the future feels uncertain. Conversely, the anxiety of the departing train might show fear of losing control over your own life direction. Both emotions highlight the tension between readiness and hesitation during major life shifts.",
         "You agreed to meet under the clock. The station has four clocks. One hangs above a florist selling tulips by the bucket, two face opposite ends of the main hall and the fourth is painted on the wall of a café that closed last year. You walk a circuit of all four and come back to find a bunch of yellow tulips propped against your suitcase. Somewhere in the building a person who knows your favorite color is looking for you too."
       ],
       "general": [
@@ -25505,6 +26339,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Stopping a train can give a private concern a very public audience. Notice whose need seemed important enough to interrupt everybody else's journey.",
     "sections": {
       "introduction": [
+        "Stopping a train in a dream often highlights a situation where one personal need has temporarily halted the progress of many others. This action suggests that a single individual's urgency or distress took precedence over the collective schedule. It points to a moment where personal priorities felt too strong to ignore the flow of daily life.",
+        "The act of halting movement reveals a conflict between self-preservation and community responsibility. One might feel guilty for prioritizing their own comfort or emotions while others are delayed. Conversely, the dreamer may feel justified in protecting their own well-being above all else. This tension shows whether the interruption was necessary or simply selfish.",
         "You stand up to speak and an entire carriage turns toward you. A boy in a striped jumper is still on the platform with his grandmother's bright red shopping bag. She's in the seat opposite yours, counting out change for the tea trolley. The doors have closed and the first few inches of platform are sliding past the window. You hear yourself calling for the train to stop. A hundred faces turn from you to the boy and back again."
       ],
       "general": [
@@ -25566,6 +26402,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Stairs connect parts of a life that can feel quite separate. A pause on the landing may reveal the different things people expect from you on each floor.",
     "sections": {
       "introduction": [
+        "Stairs in a dream often mirror the tension between the energy needed to climb up and the fear of falling back down. Each step represents a deliberate choice to move toward a higher status or a new way of seeing things. This physical movement highlights the visible effort required to shift perspectives, making the journey feel both necessary and exhausting.",
+        "The specific direction matters deeply for the emotional meaning. Going up suggests a desire for growth but can carry a heavy weight of insecurity, as every step up feels like one more step away from safety. Going down indicates an urge to retreat, perhaps because the climb above feels too steep or unstable. Both directions show an internal struggle where the will to change clashes with the human need to stay grounded and safe.",
         "Somebody upstairs calls down to ask whether you've seen the good pair of sewing scissors. Somebody downstairs wants to know if the taxi has arrived. You're standing halfway between them with a wedding cake balanced against your chest and absolutely no idea who opened the box. A small sugar flower comes loose and rolls down three steps. In the sudden quiet you can hear the bride laughing in the kitchen. You sit on the landing long enough to laugh with her."
       ],
       "general": [
@@ -25627,6 +26465,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Climbing stairs can reveal how you respond when a goal takes more work than you expected. Notice when you find a pace you could keep all afternoon.",
     "sections": {
       "introduction": [
+        "Climbing stairs in a dream often symbolizes your ambition and the steady effort required to reach a higher position in life. The physical act of ascending step by step mirrors how personal growth rarely happens overnight but demands patience and consistent action. Each foot placed higher represents a small victory that builds toward a larger goal.",
+        "The steepness or slippage of these steps can highlight the emotional weight you carry while striving upward. Feeling exhausted might suggest that the path feels too long or demanding for your current energy levels. Conversely, feeling energized indicates a deep sense of hope and belief that your hard work will eventually pay off.",
         "From below it looked like a single flight. Around the corner another twenty steps lead to a green door and a handwritten sign asking visitors to continue to the fifth floor. You're carrying a bag of oranges for a friend who's just moved in. You take one out to eat on the landing and hear her calling down to ask if you want a hand. You hadn't realized how far a voice could travel up the center of the building."
       ],
       "general": [
@@ -25688,6 +26528,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Falling down stairs may bring home how much you rely on arrangements you rarely think about. What did your hand expect to find beside you?",
     "sections": {
       "introduction": [
+        "Falling down stairs often signals a sudden setback that interrupts a build-up of confidence or status you thought was secure. It captures the sharp anxiety of realizing you lost your footing just as you were about to reach a new level. This image frequently mirrors the fear of public failure or the shock of losing ground after months of careful preparation.",
+        "The sudden impact reflects a moment where external circumstances overwhelm your internal preparation. While the fall suggests a loss of control, the act of falling itself can represent the necessary release of pressure that had built up over time. The dream likely balances the pain of the crash with the hidden relief of finally dropping the burden of having to stay perfectly balanced.",
         "You reach for the banister exactly where it used to be. Your hand closes on air and for a moment you can see the pale rectangle of paint where the bracket was fixed to the wall. Then the full laundry basket goes over and you land sitting down three steps below it. Socks drift onto your lap. The decorator appears at the bottom of the stairs with a mug in each hand and says he thought somebody had told you."
       ],
       "general": [
@@ -25749,6 +26591,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Endless stairs can make a long effort feel impossible to measure. A small change on a familiar landing may be the only evidence that time is passing.",
     "sections": {
       "introduction": [
+        "Endless stairs often symbolize the exhaustion of climbing toward a goal that seems to always recede just as you reach it. The sheer number of steps suggests a journey where effort feels futile because the destination never arrives. This image captures the heavy weight of working hard while feeling stuck in a cycle of repetition.",
+        "One feeling of hopefulness might see these steps as a necessary test of endurance, where every rung brings you closer to a breakthrough. A deeper sense of dread could interpret the endless nature as a sign that the goal itself is unattainable or that the person has lost the will to keep climbing. The shift between these emotions changes whether the dream represents a temporary hurdle or a fundamental blockage.",
         "The same potted palm greets you on every landing. Its leaves are a little browner each time. At first you think the management of this building must have got a good price on a dozen identical plants. Then you notice the same chip in the blue pot and the same teaspoon sticking out of the soil. You take the pencil from behind your ear and draw a line on the rim. One flight later there are two lines waiting for you."
       ],
       "general": [
@@ -25810,6 +26654,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Broken stairs can make a routine trip feel like a negotiation. A missing step may reveal the difference between knowing about a problem and being able to cross it.",
     "sections": {
       "introduction": [
+        "Broken stairs in a dream often signal a fear that a new phase of life lacks the necessary stability or support to carry you forward. This image reflects a deep anxiety about a plan that feels fragile, where every step forward might lead to a fall rather than progress. It captures the worry that relying on an unreliable path will leave you stranded before you even begin.",
+        "The specific crack in the wood or the uneven step highlights the conflict between wanting to move ahead and needing something solid underneath. Confusion about the path might mean you doubt your own judgment in choosing that direction. Fear of the fall suggests you worry you cannot handle the consequences if things go wrong. These shifting feelings reveal whether you feel unsafe in the situation or simply unsure of the way.",
         "Someone has written 'mind the gap' in pencil on the wall. The writing is so small you have to lean over the missing stair to read it. Above you a man in a brown coat steps across the gap without breaking his conversation with the woman above him. You've got a sleeping child in your arms and a bag cutting into your elbow. The man looks back, sees you standing there and offers to explain where you should put your foot."
       ],
       "general": [
@@ -25871,6 +26717,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Going downstairs in a dream may be a journey toward warmth, memory or company. Recall what reached you from the lower floor before you took a step.",
     "sections": {
       "introduction": [
+        "Going down stairs in a dream often signals a return to basics or a need for humility after reaching a high point. This downward movement can represent voluntarily stepping back from a position of power or control. It suggests that the dreamer is choosing to lower their standards or acknowledge their limitations.",
+        "This contrast between height and depth creates a tension between achievement and grounding. The feeling of relief comes from shedding the weight of responsibility, yet a sense of loss arises from leaving a platform once owned. Ultimately, this motion reflects an internal choice to prioritize stability over status.",
         "Somebody is frying onions. You follow the smell barefoot down the stairs, lifting your heel over the board that squeaks outside your brother's room. There's a thin gold line under the kitchen door and a radio playing so softly that you have to stop moving to recognize the song. You were supposed to be upstairs finishing a letter. Now all you want is to sit on the high stool beside the cooker and ask whoever is there what time it is."
       ],
       "general": [
@@ -25932,6 +26780,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A spiral staircase can make progress feel like repetition until you look outside. What could you see on the last turn that was hidden on the first?",
     "sections": {
       "introduction": [
+        "A spiral staircase often represents progress that circles familiar themes, or rising while revisiting the same emotional ground. It suggests moving upward in life while constantly returning to past experiences that still hold significant weight. This structure implies that personal growth might not be a straight line but a winding journey where old lessons shape new perspectives.",
+        "Climbing high to only find yourself back at the same level can create a sense of stagnation or confusion. Conversely, seeing the stairs lead toward a bright top suggests hope that current efforts will eventually bring relief. The feeling of spinning might indicate a desire for more direction, while the act of ascending points to resilience despite feeling trapped in a cycle.",
         "First you see the garden wall, then the neighbor's roof, then the river that everyone said was just beyond the houses. The windows in the tower are so narrow that each view lasts only a step or two. You begin to count the stairs between them. On the fourth turn you stop with your forehead against the cool glass. From here you can finally see where the path behind your old school comes out on the other side of town."
       ],
       "general": [
@@ -25993,6 +26843,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of being trapped can turn a private constraint into a physical barrier. Sometimes the hardest part is persuading somebody outside that you can't move.",
     "sections": {
       "introduction": [
+        "Being trapped in a dream often mirrors a deep sense of powerlessness when life circumstances feel completely sealed off. The feeling of having no exit suggests you are currently overwhelmed by pressure that you cannot physically or mentally escape from. This stuckness creates a heavy weight where every direction seems blocked, leaving you with no agency to change your situation.",
+        "The claustrophobia of the dream highlights a conflict between needing to breathe and the inability to move. One strong feeling might be the sheer terror of being unable to act, which signals a fear of losing control. Another, softer feeling could be a lingering hope that something will shift, even if the dream itself shows no way out. These shifting emotions show whether you feel truly stuck or just waiting for a crack in the wall.",
         "The door opens about as wide as your hand. Through the gap you can see your friends putting on their coats and deciding where to eat. You tell them you're stuck. Someone laughs and reminds you that the handle turns to the left, which you know perfectly well because you've been turning it to the left for the last ten minutes. One by one they disappear around the corner. Only the youngest member of the group comes back to look from your side of the door."
       ],
       "general": [
@@ -26053,6 +26905,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Being lost can mean knowing exactly where you are and having no idea how to get where you meant to go. Which connection disappeared overnight?",
     "sections": {
       "introduction": [
+        "Being lost in a dream often points to feeling disconnected from your current life path or unsure which choices align with your true values. This sense of floating without a map suggests you are searching for guidance but cannot find a clear direction yet. The anxiety of not knowing the next turn reflects a deep internal conflict between the fear of making the wrong decision and the need to move forward.",
+        "One feeling is the overwhelming pressure of the unknown, where every step feels like a gamble. Another is the relief of realizing the struggle itself is part of the journey. These shifting emotions change the interpretation from a sign of failure to a necessary phase of self-discovery. You are not broken; you are simply finding your own compass.",
         "The bakery is on the right and the bicycle shop is on the left. You can even remember which paving stone tips up when somebody steps on the far edge. There should be a narrow lane between the two shops that takes you straight to your front door. Today the buildings share a wall. You walk around the block twice before going in to buy a loaf and ask a woman who knows your name if she can tell you where you live."
       ],
       "general": [
@@ -26114,6 +26968,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Twins can bring two very different experiences into the same frame. The moment you recognize a difference may matter more than the first impression of likeness.",
     "sections": {
       "introduction": [
+        "Dreaming of twins often suggests that two aspects of your personality or life are developing simultaneously, requiring your energy to be split between them. This image highlights how closely related these paths are, yet they might feel like separate entities pulling in different directions. You may be trying to nurture both at once without enough time or resources.",
+        "The act of mirroring can also point to a need to reconcile conflicting parts of yourself. If one twin seems stronger or more active, it might reflect an internal struggle where one identity is overshadowing the other. This dynamic forces you to balance divided attention, making it hard to focus deeply on either path without feeling overwhelmed by the second.",
         "The twins exchange places every time the photographer puts his head behind the camera. Both are wearing green coats with wooden buttons. Their grandmother has given you the job of writing the names on the back of each print before anyone forgets who was standing where. You're beginning to panic when one of the children leans close and whispers that her sister always buttons her coat from the bottom up. Now you have to persuade them to take the coats off and start again."
       ],
       "general": [
@@ -26175,6 +27031,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A lottery dream can give you a few minutes to imagine life without a familiar constraint. Listen for the first ordinary thing you would do differently.",
     "sections": {
       "introduction": [
+        "Lottery dreams often point to a deep longing for sudden fortune or a life changed without ordinary effort. They reflect the hope that something extraordinary will drop from the sky, changing your reality instantly. This dream suggests a desire for a break from the grind of daily struggle.",
+        "The focus on chance highlights a wish to bypass hard work entirely. The fantasy of luck reveals a tension between believing in your own effort and hoping for an easy win. You may feel the weight of working too much while secretly wishing the effort was unnecessary. This mix of faith and doubt creates a complex emotional landscape.",
         "Five numbers match. The presenter takes an extraordinarily long time to straighten a pile of cards before announcing the sixth. Beside you on the sofa your brother is already describing a swimming pool with a little bridge across the middle. You find yourself thinking about the alarm on Monday morning. If the next ball is a seven, you could sleep until the bakery opens and take your daughter to school the long way through the park. You haven't done that since September."
       ],
       "general": [
@@ -26236,6 +27094,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Dreaming about debt can bring an unspoken agreement into the open. You might be trying to discover whether two people remember a generous gesture the same way.",
     "sections": {
       "introduction": [
+        "Debt in a dream often mirrors the heavy pressure of feeling unable to meet obligations or repay what you owe. This weight can make every step feel impossible, as the burden seems to grow heavier with each passing day. The dream highlights a state where exchanges have clearly gone out of balance, leaving you in a precarious position.",
+        "Worrying about repayment might stem from a fear of losing control over your life or resources. Conversely, the feeling of being trapped by this obligation can spark a desire for freedom or a need to clear your name. These contrasting emotions suggest the conflict is not just about money, but about personal responsibility and the fear of judgment.",
         "At the bottom of the restaurant bill there's a handwritten charge for six lifts to the station, a weekend of looking after your cat and an afternoon spent helping you choose a sofa. The handwriting belongs to your closest friend. You remember every one of those occasions, right down to the terrible coffee you bought on the way home from the furniture shop. The figure beside the sofa seems particularly unfair. She was the one who wanted to try all the recliners."
       ],
       "general": [
@@ -26297,6 +27157,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A rabbit can make you aware of your smallest movements. You might find yourself willing to give up considerable comfort for the pleasure of keeping its company.",
     "sections": {
       "introduction": [
+        "A rabbit in a dream often represents a deep-seated fear of being exposed or a sudden, instinctive urge to escape a dangerous situation. Its small size and quick movements suggest you feel small or powerless against overwhelming forces, leading you to freeze or run away before you can act. This animal embodies a delicate balance between the need to create or reproduce and the anxiety that prevents you from ever taking the first step forward.",
+        "The presence of such a creature might signal an internal conflict where caution overrides ambition. If the rabbit is running, it suggests you are prioritizing safety over growth, perhaps avoiding a challenge because you believe you aren't ready. Conversely, a still or trapped rabbit could indicate that your timidity is causing real stagnation, making you wonder why you hesitate while others move ahead with freedom. These contrasting behaviors reveal whether your instinct is protecting you or holding you back.",
         "Your tea is getting cold on the little iron table. A rabbit has settled under your chair with one ear resting against the bare skin of your ankle. You were halfway through a chapter when it arrived and you've now read the same paragraph so many times you could probably recite it at dinner. Your left foot has begun to tingle. You would dearly love to cross your legs, but you want even more to know whether the rabbit will fall asleep."
       ],
       "general": [
@@ -26358,6 +27220,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A boat can give two people a shared direction before they've agreed on a destination. Pay attention to who steers and who thinks the other person is steering.",
     "sections": {
       "introduction": [
+        "A boat in a dream often points to the need to steer your feelings through tricky or unpredictable times. The vessel acts as a symbol for how stable or fragile your current life situation feels right now. If the ship is rocking or sinking, it suggests you feel unsure about whether you can handle the challenges ahead.",
+        "Relying on a boat implies a desire to control your emotional journey rather than let it drift away. Yet, if the boat is too small for the waves, it highlights a fear that you cannot manage the rising tides of stress alone. This tension between needing to sail and feeling inadequate at steering reflects the struggle of staying afloat when circumstances seem overwhelming.",
         "The sandwiches are wrapped in yesterday's newspaper and there's a thermos rolling gently between your shoes. You put down your oar to catch it. Your cousin takes this as a suggestion that you both stop for lunch. For a few delicious minutes you eat cheese and pickle sandwiches and watch the willow trees slide past. Then you see the blue bridge you've been aiming for all morning getting smaller behind you. Your cousin says he thought you wanted to go back."
       ],
       "general": [
@@ -26419,6 +27283,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Keys can put real authority into a very small object. Notice what you felt free to do the moment someone placed one in your hand.",
     "sections": {
       "introduction": [
+        "Keys in a dream often represent the struggle to gain access to something important or to move a plan forward. You might feel stuck because you are waiting for permission or the right moment to unlock a door. The small object feels heavy, as if every single lock requires all your strength to turn. This weight can make the journey feel endless and exhausting.",
+        "Confidence about holding the key shifts the meaning toward feeling capable of solving a problem. However, losing or misplacing it suggests a fear that you are not ready yet. These feelings highlight whether you feel in control or if you worry that the next step will never come. The dream simply mirrors this internal tension between moving forward and staying behind.",
         "The shop owner presses a small brass key into your palm. Tomorrow you open up alone. She shows you how to jiggle the handle when the weather is damp and where she keeps the chalk for the pavement sign. On the way home you keep slipping a hand into your pocket to feel the little row of teeth. By the time you get to your street you've thought of six different things you could write on that board in the morning."
       ],
       "general": [
@@ -26480,6 +27346,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Lost keys can make an ordinary arrival depend on somebody else's availability. The person you considered asking for help may be the most revealing detail.",
     "sections": {
       "introduction": [
+        "Lost keys in a dream often represent a sudden blockage in a plan you could see but cannot yet begin. This feeling of access being delayed creates a sharp tension between having the vision and lacking the immediate means to act on it. The keys themselves symbolize that specific permission or resource that unlocks the door to your next step.",
+        "This delay can feel like a temporary pause rather than a permanent loss. It might highlight a period where you are waiting for the right conditions to finally move forward. The dream suggests that while the path is clear in your mind, the external circumstances are currently holding the resources you need.",
         "You empty your pockets onto the step a third time. The porch light clicks off. For a moment the only light comes from a television across the street and you can just make out the shapes of two coins, a bus ticket and a cough sweet in a yellow wrapper. Upstairs your neighbor is still playing the piano. You know he has a spare set. You also remember exactly what you said about his piano at the last residents' meeting."
       ],
       "general": [
@@ -26541,6 +27409,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Finding keys can end a search or start a more interesting one. What did you think you had found before you tried the key in a lock?",
     "sections": {
       "introduction": [
+        "Finding keys in a dream often signals a sudden realization of a capability you once overlooked. It represents a hidden resource or a backup plan that suddenly becomes clear when you need it most. This discovery suggests you possess a solution or a path forward that you had forgotten existed until the moment of need.",
+        "The feeling of relief that accompanies this discovery points to overcoming a sense of being trapped or lost. Conversely, the shock of finding them late in the day may reflect anxiety about whether you are still in time to act. These contrasting emotions highlight whether the breakthrough feels like a long-awaited gift or a missed opportunity for preparation.",
         "A little silver key drops out of a secondhand book. There's a number scratched into it. You turn back to page forty-six and find a pressed violet, a faint pencil mark beside a paragraph about a railway journey and the remains of a bus timetable someone has used as a bookmark. The bookseller offers to knock a little off the price because of the marks. You would happily pay twice as much to hear where she got this particular copy."
       ],
       "general": [
@@ -26602,6 +27472,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "House keys can make a change in a relationship audible before you see the person arriving. What did you expect them to do before coming inside?",
     "sections": {
       "introduction": [
+        "House keys in a dream often signal a sudden shift in who gets to enter your private life. They represent the doorways to your inner thoughts, memories, and personal safety. Holding them means you feel in control of these boundaries, while losing them suggests a fear that someone will walk into your sanctuary without asking.",
+        "Finding keys usually reflects a desire for stability and a need to feel safe again. Missing them, however, can show deep anxiety about losing your sense of self or having your secrets exposed. The feeling of holding them tightly versus letting them slip out of your hand highlights whether you feel secure or vulnerable regarding your personal space. This contrast helps clarify if the dream is about reclaiming power or fearing a breach of trust.",
         "You hear the front door open and remember you gave them a copy yesterday. There's a rustle of paper bags and the sound of somebody trying to take off a boot without putting the shopping down. You go out to help and find a toothbrush in a little plastic case balanced on top of the oranges. It occurs to you that you have no idea which side of the bathroom cabinet you're prepared to give up. You've been looking forward to this evening for months."
       ],
       "general": [
@@ -26663,6 +27535,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A broken key can leave you wondering whether the trouble began with the tool, the lock or the pressure you used. Which explanation did you reach for first?",
     "sections": {
       "introduction": [
+        "A broken key in a dream often signals a sudden failure at the very start of a new attempt. It suggests the effort collapsed before it could even begin, leaving you stuck with no way forward. This image captures the sharp sting of realizing your chosen path was the wrong one from the moment you stepped onto it.",
+        "This feeling of futility clashes with the lingering hope that things might just work out. While the disappointment highlights the pain of wasted effort, the broken key also whispers a warning about trusting the wrong path. One emotion drives you to blame yourself for the mistake, while the other invites you to admit the situation never truly started in the first place.",
         "Half the key sits in your hand. The other half is exactly where you wanted it to go. You look at the bright grainy edge of the metal and remember how often you've had to lift the door with your knee to make the lock turn. The person waiting behind you says you should have let them try. You're suddenly very interested in a hairline crack running through the plastic ring where somebody once wrote a telephone number in blue ink."
       ],
       "general": [
@@ -26724,6 +27598,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A bunch of keys can feel like a portable history of places that depended on you. How many of those doors are still yours to open?",
     "sections": {
       "introduction": [
+        "A bunch of keys in a dream often signals feeling overwhelmed by having too many paths open or too many roles to manage simultaneously. Holding so many options can make it feel like you are responsible for several different doors at once, creating a heavy burden of expectation. This visual clutter suggests that the dreamer may be struggling to decide which path to take when the choices seem endless.",
+        "The feeling of being unable to unlock anything can highlight a fear of making the wrong move in a complex situation. If the keys feel too heavy to carry, it might point to burnout from juggling too many jobs or family expectations. Conversely, if the keys are easily lost, it could suggest a deep worry that a specific opportunity will slip away because you are too busy managing everything else.",
         "You know the long one belongs to a bicycle you sold ten years ago. The flat square one used to open a cupboard full of music stands at the school where you taught on Fridays. You spread the rest across the counter and the locksmith brings you a little saucer so the loose rings won't roll away. He's asked which ones you want copied. So far you've managed to tell him the story of your first apartment and nothing else."
       ],
       "general": [
@@ -26785,6 +27661,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Shoes can tell two stories about the same occasion. One concerns the impression you wanted to make and the other concerns how far you could comfortably walk.",
     "sections": {
       "introduction": [
+        "Shoes in a dream often symbolize your readiness to take on a new path or the public image you project to the world. They represent the specific armor you wear to navigate daily life and the journey ahead. When your footwear feels tight or fails, it highlights a conflict between your internal desire for freedom and the external pressure to maintain a polished, controlled appearance.",
+        "If the shoes are new and shiny, the dream might suggest you are overly concerned with how others perceive your readiness, fearing judgment before you even begin. Conversely, worn or missing shoes could indicate that you feel your efforts have been worn down by life's demands. This distinction shifts the meaning from one of anxiety about presentation to a deeper sense of exhaustion, where the journey itself has taken its toll.",
         "You smile for the official family photograph. Under the table you've already slipped both shoes off and planted your feet on a wonderfully cold patch of tile. The photographer asks everyone to stand up for one last picture on the steps outside. You reach down with your toes and find a small satin bag, the leg of a chair and somebody else's enormous boot. Your own shoes have apparently made their way to the other end of the table without you."
       ],
       "general": [
@@ -26846,6 +27724,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "New shoes can capture the delight of seeing yourself differently and the frank opinion your feet have about the change once you set out.",
     "sections": {
       "introduction": [
+        "New shoes in a dream often signal a desire to move forward with fresh energy or a new way of presenting yourself. They represent stepping onto a fresh path or adopting a role where you are still learning how to walk confidently. The act of walking in them suggests a transition from the old habits or situations that no longer fit.",
+        "The feeling of lightness might reflect excitement about a new beginning or a hope for improved performance. Conversely, if the shoes feel tight or strange, it could show anxiety about whether you are truly ready for the responsibilities ahead. This tension highlights the fear of outgrowing old comfort zones or the worry that the new fit will actually become painful over time.",
         "You keep looking down at your feet in shop windows. Then the first painful little blister makes itself known halfway across the square. You're wearing the red pair you saw in a magazine on a train last winter and thought about for months. A woman coming out of the florist stops to ask where you bought them. You give her very precise directions to the shop while looking over her shoulder for somewhere to sit down and untie the laces."
       ],
       "general": [
@@ -26907,6 +27787,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A door can give you a few seconds to choose how to enter a situation. What did you know about the room before anyone knew you were there?",
     "sections": {
       "introduction": [
+        "A door in a dream often highlights a moment where you feel uncertain about which path to take. You might be standing just outside a new challenge or a change in your life, waiting to step inside. The threshold represents a boundary that separates the familiar world from something unknown and potentially risky.",
+        "The feeling of waiting for the door to open can show a fear of making a permanent decision. If the door is locked, it might suggest you feel trapped by circumstances you cannot control right now. Conversely, an open door could mean you are ready to embrace a new phase, even if you are nervous about what lies beyond.",
         "Your hand rests on the handle while people on the other side finish a song. You recognize every voice except the low one doing an excellent job of holding the harmony together. The brass feels warm. Someone starts counting in the next verse and you realize that opening the door now would let a whole corridor full of conversation into the room. You wait for a gap in the music. By the time it comes you've decided exactly which part you'd like to sing."
       ],
       "general": [
@@ -26968,6 +27850,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A locked door can mean welcome privacy to the person inside and an unwelcome surprise to the person outside. Where were you when you heard the click?",
     "sections": {
       "introduction": [
+        "A locked door in a dream can express the frustration of knowing exactly where you want to go while someone else controls access. The lock makes a difference. A closed door leaves you free to decide whether to go through. Discovering that it is locked raises a more personal issue of who has the authority to let you in.",
+        "Being shut out can hurt because it calls your sense of belonging into question, especially in a place you once entered freely. Relief at finding the door secure suggests a different concern. You may have been missing the privacy of a space where nobody can claim your attention without your consent.",
         "You hear the bolt slide. Your shoulders drop with relief. On the other side of the bathroom door a small voice asks if you know where the purple marker has gone. You give very precise directions to a drawer in the hall and turn the tap on. For the first time since breakfast nobody can come in and put something directly into your hands. You sit on the edge of the bath in your socks and watch the steam climb the window."
       ],
       "general": [
@@ -27029,6 +27913,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An open door can let you feel connected to another room without having to go there. How much of the opening did you actually want?",
     "sections": {
       "introduction": [
+        "An open door in a dream often signals a genuine invitation or a clear path where the way forward is already prepared for you. It suggests that the necessary steps to move ahead have been taken, leaving you free to simply walk through without facing overwhelming obstacles.",
+        "Yet, this image can also create tension if the door feels too accessible. You might feel guilty for hesitating to take the offered step, worrying that accepting the path means losing control or making a mistake. Conversely, keeping the door closed might reveal a fear that the invitation is a trap or that the path is too risky to trust.",
         "A strip of hallway light stretches all the way to your pillow. Somewhere down the hall two people are playing cards and every few minutes one of them laughs so hard the other has to remind them you're trying to sleep. You could get up and shut the door without leaving the rug. Instead you find yourself waiting for the next burst of laughter. The room is unfamiliar and that little piece of the evening is the only thing you recognize."
       ],
       "general": [
@@ -27090,6 +27976,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A closed door leaves part of the story to your imagination. The first explanation you supply for a sudden silence can be worth listening to closely.",
     "sections": {
       "introduction": [
+        "A closed door often represents a boundary you have drawn to protect your peace or limit outside interference. It signals a clear separation between what is yours to keep and what remains public or shared. This barrier can feel protective, offering a safe space where you can rest without feeling exposed or overwhelmed by external demands.",
+        "Yet, this same barrier can feel like a permanent wall when you crave connection or a specific change. The distinction lies in whether the door feels like a shield or a cage. If you feel secure, it suggests healthy self-preservation. If you feel trapped, it hints at a fear that necessary opportunities or relationships are being blocked by your own protective habits.",
         "There's a pause in the laughter just as you approach. You stand in the hallway with a dish of sliced pears and hear the quick scrape of a chair. A voice says to put it away and someone turns up the radio. Your birthday is next week. You know this because you spent the entire morning telling your friends how much you hate surprises. The pears are starting to slide toward one end of the plate and you have a decision to make."
       ],
       "general": [
@@ -27151,6 +28039,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A door that won't open can leave you questioning a skill you use every day. What made you so certain the next attempt should work?",
     "sections": {
       "introduction": [
+        "A door that refuses to open often mirrors feelings of being trapped or stuck in a situation you cannot move past. It suggests you are pouring energy into an effort that simply does not work, perhaps because you are using the wrong approach or trying to force a change that isn't ready. This sensation highlights a disconnect between your desire for escape and the reality of the barrier before you.",
+        "Sometimes, this locked door represents an internal blockage where fear prevents you from acting, even when you know you should. Other times, it signals that you are trying to reach a stage of life or a new opportunity that requires patience rather than force. The specific feeling of hitting the threshold depends on whether you feel helpless or just misunderstood, shifting the meaning from a personal failure to a necessary waiting period.",
         "The sign says push. A stranger strolls up, pulls once and walks through with a cello case in one hand and a paper cup in the other. You've been bracing your shoulder against the glass for so long there's a damp patch on your coat. You look again at the sign. The letters are beautifully clear and there's even a small drawing of a hand. When you turn around you discover six people behind you reading exactly the same instructions."
       ],
       "general": [
@@ -27212,6 +28102,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Many doors can make choosing feel like losing sight of every other possibility. What convinced you that a decision had to be final?",
     "sections": {
       "introduction": [
+        "Many doors in a dream often signal feeling overwhelmed by too many upcoming choices or uncertain paths forward. Standing before a crowded hallway, the sheer number of options can make it hard to know which room of life to enter. This scene suggests a state of confusion where every path looks possible, yet none seem clearly right.",
+        "The weight of indecision might stem from a fear of making the wrong move. Conversely, seeing so many open doors can reflect a hidden excitement about the future. It hints at a desire to explore new possibilities rather than stay stuck in the past, even if the variety feels paralyzing at first.",
         "You open one door a crack and hear the others clicking shut. Inside there's a perfectly pleasant room with a view of the square and a jug of water on the table. You hardly give it a glance. You're busy trying to remember which of the other doors had the sound of somebody tuning a violin behind it. A woman at the far end of the corridor looks up from her newspaper and asks whether you'd like to see the rooms again."
       ],
       "general": [
@@ -27273,6 +28165,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An elevator gives you a button for your destination and very little say about the stops along the way. Notice whose timetable changes yours.",
     "sections": {
       "introduction": [
+        "An elevator often symbolizes a sudden shift in your life's position, whether you feel lifted up or suddenly dropped down. This vertical movement represents shortcuts that feel out of your control, leaving you trapped in a small, sealed space between different stages of your life. The feeling of being unable to steer the car adds a layer of helplessness to the experience.",
+        "While the rise might suggest unexpected recognition or promotion, the drop usually signals a loss of status or support. The anxiety of the closed box highlights a fear of being isolated from those who truly matter during these transitions. One feeling suggests you are moving too fast, while the other implies you are falling behind without a chance to catch up.",
         "You press seven. A small hand reaches past you and lights up every floor from two to sixteen. The child's father shuts his eyes for a very long second. You have an appointment in four minutes and a folder of papers tucked under your chin. On the second floor the doors open onto a full orchestra in evening clothes. Nobody gets in. By the third floor you've forgotten to be annoyed and are wondering what else goes on in this building."
       ],
       "general": [
@@ -27334,6 +28228,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A falling elevator can turn a routine trip into a sudden loss of bearings. You might remember the hand beside yours more clearly than the drop.",
     "sections": {
       "introduction": [
+        "A falling elevator often symbolizes a sudden loss of status or the feeling that your support system is crumbling beneath you. It captures the panic of being trapped in a closed space where escape seems impossible, highlighting a fear that no one is coming to save you. This imagery reflects the terror of watching an upward climb reverse into a downward spiral.",
+        "If the panic feels overwhelming, it may suggest you believe your standing is fragile and easily shaken by others. Yet, if the sensation is less about fear and more about relief, the dream could mean you are ready to let go of a high-pressure position. The shift between dread and relief shows whether you feel trapped by the fall or glad to have finally left the high place behind.",
         "The numbers blur and your shopping bag floats up beside you. An apple rolls out and hangs at the height of your nose long enough for you to read the little sticker on its side. Across the elevator a woman in a navy coat reaches toward you. You have no idea whether she's offering a hand or looking for one. You take it anyway. The next thing you remember is the astonishing weight of the bag pulling at your wrist again."
       ],
       "general": [
@@ -27395,6 +28291,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A stuck elevator can make an uncertain wait feel more difficult than the delay itself. What would you have done differently if you'd known how long it would last?",
     "sections": {
       "introduction": [
+        "A stuck elevator often symbolizes a sense of being trapped in a situation where moving forward feels impossible. The image captures the anxiety of being suspended, unable to rise to a new level despite wanting to move. It feels like progress has halted completely, leaving you waiting while others pass you by. This feeling of powerlessness can make a difficult life transition feel like an endless wait.",
+        "The public nature of the setting highlights a fear of losing control in a shared space. Being unable to signal for help suggests you feel isolated in your struggle. However, the specific emotion changes the meaning. If you feel calm, it might represent a necessary pause. If you feel panicked, it likely signals a deeper fear that no one will come to assist you.",
         "The music keeps playing after the floor indicator goes dark. A man with a florist's apron begins to whistle along. By the third repetition of the tune you've learned the little flourish at the end and by the fourth you're seriously considering asking him to stop. Then he tells you the flowers are for his daughter's first night on stage. You look at your watch. For the first time in the whole dream you want to know the hour for somebody else's sake."
       ],
       "general": [
@@ -27456,6 +28354,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An elevator going up can give you very little time to get used to a new position. The gesture you make before the doors open may say why.",
     "sections": {
       "introduction": [
+        "An elevator moving upward often symbolizes a desire for a shortcut toward a new status or perspective without the usual struggle of climbing. It suggests a feeling of being lifted or promoted, perhaps by circumstances or other people, rather than through personal effort alone. This image can reflect a mix of relief at avoiding hard work and anxiety about the lack of earned foundation.",
+        "The sensation of speed creates tension between feeling rewarded and fearing the cost. If the ride feels smooth, it might signal relief at escaping a difficult situation. However, if the ascent feels too fast or sudden, it could indicate worry that the new position lacks substance. The dream highlights the conflict between wanting to rise quickly and needing to feel the climb was truly your own.",
         "Your ears pop. Someone straightens your collar just before the doors part. It's the woman who showed you how to use the photocopier on your first morning in the building and she's wearing exactly the same green cardigan. You ask if she's coming in with you. She smiles and reaches past you to press the button for the ground floor. Ahead of you a long table is set for lunch with your name written on a card at the far end."
       ],
       "general": [
@@ -27517,6 +28417,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A descending elevator may mark the private interval between a public performance and the rest of your day. What did you let yourself do on the way down?",
     "sections": {
       "introduction": [
+        "An elevator going down often signals a sense of losing control or being pushed downward without your consent. This image captures the feeling of descending into something deep and unknown, perhaps a place where you lack power or support. It represents a sudden shift from a position of safety to one where the path below is unclear.",
+        "The direction of the ride defines the emotional weight. If the descent feels fast and sudden, it suggests anxiety about an unwanted change or a fear of falling. Conversely, if the movement is slow and controlled, it might reflect a necessary retreat or a deliberate choice to simplify your life. Both scenarios point to a struggle between staying put and letting go.",
         "For the first time all day you loosen your tie and breathe out. The lift glides past the floor where you gave a presentation, the floor where you ate a sandwich standing up and the floor where you spent twenty minutes looking for a printer. You meant to get out at street level. Instead you press the button for the basement because you remember the woman who runs the little café down there always saves you a piece of lemon cake."
       ],
       "general": [
@@ -27578,6 +28480,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A crowded elevator can make a reasonable request feel like a major disturbance. How much space did you believe you were entitled to ask for?",
     "sections": {
       "introduction": [
+        "A crowded elevator can symbolize feeling trapped by overwhelming social pressure or a situation where you feel you cannot move forward without others. The confined, rising space represents a climb that becomes impossible to complete when too many voices fill the air. This creates a sense of being unable to breathe or think clearly because the environment is too full.",
+        "The feeling of being smothered often points to a conflict between your need for privacy and the unavoidable demand to perform socially. Some might see this as a sign that you are holding back your true self to fit in. Others may interpret the tight squeeze as a warning that your personal space is being invaded, making it hard to maintain your own boundaries.",
         "Your floor arrives. You politely say excuse me and nobody moves. You're wedged between a tightly rolled green carpet from the lobby and a man carrying a birthday cake with the candles already in place. Beyond the open doors your dentist's receptionist looks up from her desk and gives you a cheerful wave. You wave back with the two fingers you can get free. Then the doors close and the man with the cake asks whether anybody wanted to get out there."
       ],
       "general": [
@@ -27639,6 +28543,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A familiar tree can hold several ages of your life in one place. The surprise may be discovering how much you've changed beside something that still feels the same.",
     "sections": {
       "introduction": [
+        "A tree in a dream often represents your deep connection to family history and the steady growth you have achieved over time. It stands as a living structure that offers shelter, suggesting you feel safe and supported by your past experiences. However, the act of climbing implies a current desire to reach something new or higher than what is currently within reach.",
+        "This imagery can highlight a conflict between feeling securely anchored and the anxiety of whether you are ready to move upward. One feeling might be the comfort of knowing your roots are strong, while another could be the fear that climbing too high will cause you to lose that essential grounding. The dream asks if you are ready to grow further or if staying rooted is the better choice.",
         "The swing hangs so low now that your knees touch the grass. You try to remember whether somebody lengthened the ropes or whether your legs really were that short the last time you came here. The branch still has a smooth patch where you used to sit with a library book. Higher up there's a pair of initials inside a crooked heart. You recognize the handwriting immediately and have to sit down on the ground to work out whose name went with the other letter."
       ],
       "general": [
@@ -27700,6 +28606,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Climbing a tree can begin with a simple wish to see farther. Once you have the view, a different question arises about how to bring that knowledge back.",
     "sections": {
       "introduction": [
+        "Climbing a tree in a dream often symbolizes a desire to rise above daily troubles by reaching for something higher. The act of using your own limbs suggests you are building that elevation through personal effort rather than borrowing help from others. This vertical movement represents a mental shift, where you are striving to see things from a fresh perspective that feels distant from your usual routine.",
+        "This upward motion can also mean you are holding firmly to your core values while expanding your horizons. It implies a balance between staying grounded in your origins while actively reaching for new opportunities. The image suggests a dynamic tension where growth feels both empowering and precarious, as every step upward relies on your own strength and stability.",
         "You can finally see over the wall. Now you have to find the branch you used to get up here. On the other side of the bricks a group of people are laying out white lines for a tennis court where you were absolutely certain there was a swimming pool. You turn to call down the news to your nephew and find his head level with your elbow. He's followed you all the way up and would like to know whose turn it is to go first."
       ],
       "general": [
@@ -27761,6 +28669,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A falling tree can alter a whole familiar landscape in seconds. You might miss the shelter it gave and still be glad to see what was behind it.",
     "sections": {
       "introduction": [
+        "A falling tree in a dream often signals that a long-standing foundation or belief system is crumbling under pressure. It represents an old support structure that can no longer hold your life the way it once did. This imagery captures the specific fear that a trusted source of security has suddenly become unstable or broken.",
+        "This sense of loss can shift depending on whether the tree is falling or standing. If it falls without warning, it suggests a sudden shock to your sense of safety. However, if the tree is already leaning or appears dead, it indicates a more gradual realization that a part of your life has simply outgrown its usefulness.",
         "The crash is over. For the first time sunlight reaches the breakfast table and you can see every tiny scratch on the blue enamel teapot. You look out to find the great trunk lying across the lawn with its roots tilted up toward the windows. A robin is already investigating the exposed soil. Your partner comes in and says how lovely the kitchen looks this morning. You start to agree and then feel a surprising loyalty to the old tree."
       ],
       "general": [
@@ -27822,6 +28732,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fruit tree in a dream can make different stages of readiness visible on the same branch. Which fruit did you choose to leave for another day?",
     "sections": {
       "introduction": [
+        "A fruit tree in a dream often symbolizes the rewards that come after a period of dedicated effort and patience. It represents the natural connection between the hard work of planting seeds and the eventual harvest you enjoy. The presence of ripe fruit suggests that your past struggles are finally paying off in ways that feel satisfying and fulfilling.",
+        "However, if the tree looks bare or unfruitful, it might highlight a deep feeling that your current efforts are going nowhere. This gap between what you have put in and what you have received can create a sense of unfairness or disappointment. The image reminds you to evaluate whether the conditions are right for growth, or if you simply need to wait longer for nature to do its work.",
         "One peach comes away in your hand. The next one refuses to budge. They're the same lovely shade of pink and you've promised to bring enough for a pie to the picnic this afternoon. You stand on the wooden box with the first warm peach tucked beneath your chin and look around for another splash of color among the leaves. Your niece is waiting below with a basket nearly as big as she is. She has a much simpler plan involving two bites each."
       ],
       "general": [
@@ -27883,6 +28795,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dead tree can leave a space in the landscape long before it falls. Look for what still depends on the parts you've stopped expecting to grow.",
     "sections": {
       "introduction": [
+        "A dead tree in a dream often signals a sense of loss regarding something that has stopped providing nourishment or hope. It represents a branch of your life or a relationship that has fully dried up and no longer offers water or shade. This imagery suggests you are looking at a past chapter that has closed its final chapter without offering any new growth.",
+        "This stillness can feel heavy, especially if you expected renewal from this part of your life. It might reflect a quiet grief for the energy you once poured into a project or person that has now passed away. Yet, this absence can also mean you are finally free from the weight of caring for something that can never be revived. The tree stands as a silent reminder of what was once alive, now serving as a boundary rather than a source of life.",
         "You reach for the saw and hear chicks calling inside the trunk. All spring you've been checking the tips of the branches for the smallest sign of green. Your neighbor lent you a book with pictures of buds at every stage of opening and you carried it out into the rain often enough to wrinkle the pages. Now a small brown bird arrives with a mouthful of food and waits on the fence for you to get out of the way."
       ],
       "general": [
@@ -27944,6 +28858,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A tree inside a house can give a growing part of family life an address. Which room has changed most to accommodate what began there?",
     "sections": {
       "introduction": [
+        "A tree growing inside your home often symbolizes a powerful life force that has taken root within your private sphere, blending wild potential with domestic safety. This image suggests that a significant personal growth is happening or about to happen, possibly one that feels too big to fit neatly into your current plans or structures.",
+        "The contrast between the natural tree and the built house creates a tension between your inner needs and your external roles. While the growth might feel overwhelming or chaotic, it also represents necessary nourishment that cannot be suppressed. This conflict highlights how deeply internal changes are reshaping your sense of belonging and where you feel most grounded.",
         "Every spring you cut a slightly larger hole in the ceiling. This year the tree has put out a branch directly above the piano and your daughter has taken to hanging her music from it with wooden clothes pegs. You sit down to listen to her practice and a leaf lands in your tea. That's when it occurs to you that nobody coming to visit has asked about the tree in years. They just take the long way around the sofa."
       ],
       "general": [
@@ -28005,6 +28921,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A beautiful garden can give you a remarkably precise picture of rest. Notice where you wanted to sit after you'd admired the view from the gate.",
     "sections": {
       "introduction": [
+        "A beautiful garden in a dream often points to a season where hard work finally blooms into something lasting and visible. It suggests that your inner peace or a relationship is reaching a healthy, fertile stage where things are growing rather than struggling. This imagery reflects a deep sense of appreciation for the time and effort required to cultivate that sense of flourishing.",
+        "This specific vision can mean you are ready to enjoy the fruits of your labor without feeling the need to fight for them. The feeling of safety in the garden might indicate that you have built a secure emotional foundation. Conversely, if the garden feels too perfect, it could hint at a fear of the work being too easy or that you are avoiding the challenges that true growth requires.",
         "Only when you bend to smell the roses do you notice the gardener's muddy boots. They're standing neatly beside a little blue stool with a cup of tea balanced on the seat. The roses climb a stone wall so high you have to tip your head all the way back to see the last pale flower against the sky. You've been taking photographs since you arrived. Now you put the camera away and start looking for the person who made this place."
       ],
       "general": [
@@ -28066,6 +28984,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A vegetable garden can give you something tangible to show for many quiet mornings of work. Which part of the harvest did you want somebody else to see?",
     "sections": {
       "introduction": [
+        "A vegetable garden in a dream suggests that your efforts are grounded in real, tangible benefits for you and those around you. Unlike fleeting fame, the reward here comes slowly, measured only by the seeds you plant and the crops that finally grow. This image highlights how patience turns simple daily labor into something that genuinely sustains life.",
+        "The focus on harvest rather than applause shifts the meaning from seeking praise to finding deep, quiet satisfaction in survival. While some might feel the struggle is a burden, the vision frames it as a necessary contribution. Ultimately, the dream reflects a preference for steady, honest living over the fleeting excitement of public recognition.",
         "You pull a carrot and call everyone over to see how crooked it is. Two orange legs are crossed at the ankle and a third little root sticks out like a walking stick. Your father puts on his reading glasses for a closer look. The two of you spent a wet afternoon in March stretching string between wooden pegs to make the rows perfectly straight. Neither of you expected to be quite so proud of a vegetable that looks like it's dancing."
       ],
       "general": [
@@ -28127,6 +29047,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An overgrown garden can hold evidence of both neglect and extraordinary persistence. Notice which discovery changes your plans for the first afternoon back.",
     "sections": {
       "introduction": [
+        "An overgrown garden in a dream often signals neglected potential or a part of your life that has slipped away from your daily care. It suggests something beautiful is currently hidden beneath a layer of weeds, waiting simply for you to return your attention. This imagery frames a situation where growth has been interrupted not by failure, but by a lack of consistent tending.",
+        "This scene invites a conflict between the desire for order and the reality of letting things slide. While the weeds feel messy, they also protect the plants underneath, suggesting that ignoring a problem might sometimes be necessary to let it heal on its own. The feeling of missing out is real, yet the possibility of a wilder, less controlled beauty offers an alternative path forward.",
         "Under waist-high grass the strawberries have spread across the entire path. You'd come out with a pair of thick gloves and an old photograph of the garden in June, intending to put everything back exactly as it was. Twenty minutes later you're kneeling in the shade eating the sweetest fruit you can remember. The photograph lies face down beside a snail. You can still see the edge of the paving stones, but you're beginning to wonder how much you really need a path."
       ],
       "general": [
@@ -28188,6 +29110,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Planting a garden can be an act of imagination about a place you may never see again. Who did you picture bending down to admire the first flowers?",
     "sections": {
       "introduction": [
+        "Planting a garden in a dream often signals a desire to build something new that requires patience and trust in things growing slowly. The image of tending to seeds suggests you are investing energy in a future you cannot see yet, hoping it will eventually bloom despite the waiting. This act represents your willingness to nurture potential rather than forcing immediate results.",
+        "The specific focus on the earth indicates a need to ground your hopes in reality while accepting the messy work involved. This feeling of anticipation can coexist with a quiet anxiety about whether the soil is fertile enough to support your vision. One might feel hopeful about the harvest while simultaneously fearing that the effort will go unnoticed or that the season will never arrive as planned.",
         "The moving boxes are packed. You spend your last afternoon burying bulbs beside the gate while your brother stands on the pavement holding a roll of tape and asking where the kettle went. You'd ordered the bulbs in July when you still expected to live here next spring. Now you arrange them in a line of bright yellow promises all the way to the front step. Before you leave you draw a little map on the back of an envelope and put it through the letterbox."
       ],
       "general": [
@@ -28249,6 +29173,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Watering a garden can give a familiar routine a revealing order. Which plant gets your attention first and which one depends on what you have left?",
     "sections": {
       "introduction": [
+        "Watering a garden in a dream often represents the steady, quiet care you give to preserve something important. It suggests you are quietly investing energy to keep a relationship, a hobby, or a personal goal from withering away. This simple act of pouring water highlights how much effort is hidden behind the surface of things.",
+        "The focus on maintenance reveals a deep desire to nurture rather than change. While the image can show patience, the specific act of watering implies a need for resilience. You might feel the weight of holding something together when others see only the green leaves. This feeling of being the unseen protector shapes the meaning.",
         "By the time you reach the last pot there's barely a spoonful left. You tip the watering can upside down and a single drop lands on the rim. It's a little pot of mint your neighbor asked you to look after for a week. Everything else on the balcony is glistening and the geraniums are dripping onto the striped awning below. You carry the mint into the kitchen and set it beside the tap so you'll see it first tomorrow."
       ],
       "general": [
@@ -28310,6 +29236,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A secret garden can give you the rare pleasure of deciding who knows where to find you. What did you do there before thinking about whom to tell?",
     "sections": {
       "introduction": [
+        "A secret garden in a dream often points to a private inner life or a hidden source of joy you have kept from others. This imagery suggests a part of yourself you have not shown anyone yet, perhaps because you feel unsafe sharing it. It acts as a sanctuary where your true feelings can rest without judgment.",
+        "While this space offers comfort, it can also signal fear of losing control if that part is ever revealed. The very act of guarding the gate might mean you feel your joy is too fragile for the outside world. Ultimately, it invites you to decide if you want to keep this garden hidden or open it slightly to share the peace it holds.",
         "You slip behind the laundry line and find a gate you can open with one finger. On the other side there's a narrow garden running the whole length of the street behind the houses. You recognize your neighbor's bathroom window and the back of the shop where you buy milk. Under a pear tree somebody has left a chair with a book lying open on the seat. You put a clean handkerchief between the pages to keep the reader's place."
       ],
       "general": [
@@ -28371,6 +29299,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A dream of Eden may draw on a story you first heard as a child. Which moment did your imagination return to?",
     "sections": {
       "introduction": [
+        "The Garden of Eden in a dream often signals a deep longing for a past state of complete innocence and safety. It represents a yearning for a time when needs were met effortlessly and complex choices did not yet exist. This feeling arises when current life feels too complicated or when past traumas make it hard to trust the world again.",
+        "This specific imagery captures the tension between needing to grow up and the fear that adulthood brings unnecessary pain. The desire to return suggests a struggle with accepting responsibility for one's own path. The dream highlights how much we crave the simplicity of a time when everything was provided, even if we know that era has officially passed.",
         "You remember naming every animal but can't remember seeing a single apple. The tortoise has a fine long name with seven syllables. The bird on your shoulder keeps changing its mind. By the time you get to the last creature waiting under a tree, you've forgotten what to call yourself. A voice from somewhere near the river suggests you ask the tortoise. Apparently it has been taking notes on the inside of its shell. It has underlined your name in green."
       ],
       "general": [
@@ -28432,6 +29362,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A snake and a current can travel together for a while and then part company. What could the snake choose that the water couldn't?",
     "sections": {
       "introduction": [
+        "A snake in water often signals a hidden threat or a deep transformation moving through your emotions. The imagery suggests you might feel trapped by something difficult that is rising beneath the surface, where it cannot easily be seen or controlled. This combination creates a sense of uncertainty about whether the danger is approaching or if the flow will simply change things internally.",
+        "The feeling of danger suggests you sense an upcoming challenge that feels slippery and hard to catch. However, the water also carries a powerful message of cleansing and renewal. These two sensations can shift the interpretation from fear to healing. It implies that while the situation feels unstable, the underlying current is working to wash away old burdens, even if the process feels overwhelming and unpredictable.",
         "At low tide a narrow stone path connects the village to a little island with a bakery. You set out with a basket on your arm. Halfway across, a green snake lies along the top of the wall as though somebody has drawn a careful line to show how high the water will come. A fishing boat goes by. One wave lifts the snake clean off the stone. It swims toward the village while you stand there trying to remember when the bakery closes."
       ],
       "general": [
@@ -28493,6 +29425,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A fire can reveal a snake and make it look ten times its size in the same instant. The distance between the animal and its shadow may be the clue.",
     "sections": {
       "introduction": [
+        "A snake and fire together often signal a situation where danger meets sudden, unpredictable change. This pairing can represent anger flaring up quickly, or a powerful urge to transform that feels overwhelming and risky. The heat suggests the situation is moving too fast to understand or control, while the serpent hints at hidden motives or a threat lurking beneath the surface.",
+        "This combination creates a sharp tension between feeling threatened and being drawn in by excitement. The danger of the fire might make you fear losing control or burning out, while the snake's allure suggests a temptation to take a risky leap. These conflicting feelings highlight a struggle between safety and the unknown, where the rapid shift feels both necessary and terrifying.",
         "Someone is telling a ghost story by the hearth when a long black curve appears on the wall behind the storyteller. You watch it rise past a shelf of photographs and curl around the clock. A little girl at your feet starts laughing. From where she's sitting she can see a snake no longer than a pencil crossing a patch of warm brick. For the rest of the evening you keep catching her eye whenever the storyteller lowers his voice."
       ],
       "general": [
@@ -28554,6 +29488,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Water can give a goodbye a place, a sound and a timetable. Follow the part of the journey you expected to make together.",
     "sections": {
       "introduction": [
+        "Death and water often symbolize a profound release of grief, suggesting that the end of a relationship or phase is finally being processed through deep emotion. The water acts as a vessel for the tears and sorrow that have been held back for too long. This combination implies that the pain is not static but is flowing out, allowing the heavy burden of loss to lighten.",
+        "The presence of water suggests a necessary cleansing, where the intensity of the feeling becomes a tool for healing rather than just suffering. This can mean that the ending, though painful, is also providing a necessary space for closure and emotional freedom. The dream highlights how the end of something can actually bring relief when the feelings associated with it are finally allowed to move freely.",
         "Your grandfather died before the ferry company changed the color of its boats. In the dream you buy two tickets out of habit and stand at the rail while a blue hull pulls away from the landing. You'd give a great deal to hear his opinion of that particular blue. Halfway across, the woman who checks the tickets hands you a pencil. There's a space on the back for a comment about the service. You know exactly what he would have written."
       ],
       "general": [
@@ -28615,6 +29551,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A spider and a snake can divide your attention between a thread above you and a rustle at your feet. Which creature did you lose sight of first?",
     "sections": {
       "introduction": [
+        "A spider and a snake together often signal feeling trapped by both a slow, creeping worry and a sudden, sharp danger. The spider represents something that slowly pulls you in while the snake suggests an immediate attack, leaving you unsure which threat is real. This combination creates a deep sense of being watched from all sides.",
+        "One part of the dream suggests you feel slowly losing control to a situation that is hard to escape. The other part indicates a fear of a quick betrayal or surprise attack. Together, these feelings show a complex mix of anxiety about long-term entanglement and panic about sudden harm.",
         "Your brother has been staring at the same corner of the greenhouse for ten minutes. He says the spider is about to drop straight onto the snake. You say the snake is on the other side of the glass. A third person arrives with a pot of basil and asks what the two of you are doing on your knees. When you both start to explain, the spider climbs back up its thread and the snake slips out of sight behind a row of tomatoes."
       ],
       "general": [
@@ -28676,6 +29614,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Watching a cat and a dog decide how close to sleep can tell you a great deal about the arrangements you make for people you love.",
     "sections": {
       "introduction": [
+        "A cat-and-dog dream often mirrors the tension between self-reliance and total loyalty, or two very different relationship styles clashing. The cat represents a need for freedom, while the dog embodies a desire for close connection. This mix can happen when you feel pulled in opposite directions by your own values.",
+        "The fear of losing independence might grow if the loyal part of you feels overwhelmed by demands for constant attention. Conversely, the cat's need to retreat could signal a worry that being too dependent will trap you. This internal battle suggests you are choosing between two equally valid but conflicting needs.",
         "You've bought two identical beds to put an end to the evening arguments. The cat inspects both with the seriousness of a surveyor and settles down in the cardboard box they came in. The dog brings a blanket over, drops it into the box and waits. A single paw emerges, considers the edge of the blanket and pulls the whole thing inside. You're about to say something in the dog's defense when you hear the thunderous sound of a tail against the floor."
       ],
       "general": [
@@ -28737,6 +29677,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "A wedding can make an absence unusually vivid. Look for the small part of the celebration you always imagined somebody would be there to see.",
     "sections": {
       "introduction": [
+        "The wedding-and-death symbol suggests a deep transition where one major part of your life is ending so a new one can truly begin. It often represents an old identity dissolving to make room for something fresh, but the process feels heavy because the two events are bound together tightly. This blending can make the change feel inevitable yet strangely complicated.",
+        "This specific pairing creates a tension between relief and grief. You might feel grateful to leave behind a past version of yourself, yet still mourn the loss of its comforts and habits. The feeling of being both celebrated and mourned simultaneously reflects the complex reality of growing up or changing roles. It captures the bittersweet truth that endings and beginnings are often inextricably linked.",
         "Your sister is getting married in the hall above the bakery. The band knows the song your father used to request at every party and the baker has made the little almond cakes he liked. You know he died before your sister met her partner. Still, when the microphone squeals at the start of the speeches, you turn automatically toward the chair where he would have been sitting. Nobody in the family ever did a better imitation of that sound."
       ],
       "general": [
@@ -28798,6 +29740,8 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "Blood at a wedding can bring a private discomfort into a very public occasion. Who came over to ask how you were feeling?",
     "sections": {
       "introduction": [
+        "A wedding combined with blood often signals a commitment that feels heavy with sacrifice or hidden tension. The imagery suggests a union where the joy is overshadowed by the pain required to bind the couple together. This mix of celebration and violence hints at deep family conflict or a relationship built on significant personal cost.",
+        "The presence of blood specifically shifts the tone from simple happiness to danger or tragedy. It suggests the marriage might be stained by past grievances or recent betrayals. This contrast creates a feeling of foreboding, implying that the happiness is fragile and could be easily ruined by the very forces holding the couple together.",
         "Your sister has sewn a tiny blue flower inside the cuff of your wedding dress. She holds it up to the light to show you the stitches and notices a spot of blood on the white silk. She must have pricked her finger on the last stitch. Within seconds there are four aunts in the room discussing the sleeve at full volume. Your sister sits down on the window seat. You sit beside her and ask when she last had breakfast."
       ],
       "general": [

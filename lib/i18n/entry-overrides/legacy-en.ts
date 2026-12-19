@@ -68,6 +68,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "airport": {
     "sections": {
       "introduction": [
+        "An airport in a dream often represents a major life transition, where you feel caught between leaving one chapter behind and not yet fully entering the next. The constant feeling of rushing to catch a flight mirrors the anxiety of fearing you will miss a critical opportunity or fail to keep up with expectations. This pressure to be exactly on time can make the process of change feel overwhelming and chaotic.",
+        "The specific emotion of anticipation suggests you are hopeful about what lies ahead, even if the journey feels uncertain. Conversely, the stress of a boarding gate closing represents a fear of losing control or regretting a decision made too quickly. Together, these feelings highlight the tension between wanting to move forward and the natural human need for security during such significant shifts.",
         "You hug someone at the barrier and watch them disappear into the crowd. Then you turn around with the parking ticket in your hand. If that was your dream, the hardest part of the journey may belong to the person who stayed behind.",
         "Other airport dreams barely feature a goodbye. You might spend the night [waiting at the gate](/dreams/waiting-at-airport) or feel a sudden rush of excitement as you step onto [a plane](/dreams/plane).",
         "Sometimes you recognize the place only by the sound of suitcase wheels clicking over the seams in the floor. For a moment, everyone around you is going somewhere."
@@ -134,6 +136,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "airport-security": {
     "sections": {
       "introduction": [
+        "Airport security in a dream often represents the anxiety of being closely watched before a major life shift. The feeling of having to remove your shoes or belt your bag highlights how exposing your personal items can feel like stripping away your comfort. This heightened awareness suggests you are preparing to step into a new phase where your behavior will be observed more sharply than usual.",
+        "The tension between wanting to please authority figures and the fear of being misunderstood creates a deeper conflict. You might feel pressured to meet strict standards while secretly worrying that you will never quite match them. This internal struggle emphasizes the burden of expectation that often accompanies new responsibilities or changes in status.",
         "Out of your bag comes a perfectly ordinary object, perhaps a birthday card you kept for years. The officer starts reading it aloud. Suddenly you're trying to explain a family joke to a queue of strangers.",
         "The search gives someone else temporary control of your belongings. Compare that feeling with [losing a suitcase](/dreams/lost-luggage-at-airport) or the release of finally [boarding](/dreams/boarding-a-plane).",
         "You look behind you. One person has started laughing just where your sister always laughs. For a second you feel as if somebody has taken her seat at the kitchen table."
@@ -200,6 +204,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "angel": {
     "sections": {
       "introduction": [
+        "An angel appearing in a dream often signals that you feel deeply supported during a season of life that feels particularly heavy or confusing. This image represents an internal or external source of calm stepping in when you might feel overwhelmed by the weight of your responsibilities. It suggests a need for comfort or a reminder that you are not entirely alone in facing these challenges.",
+        "The feeling of being watched over can ease the burden of feeling responsible for everything around you. Conversely, if the angel seems distant or silent, it might highlight a fear that you are running out of resources or support. This shift suggests a worry that the protection you once felt is no longer there, leaving you to carry the weight entirely on your own shoulders.",
         "Somebody is sitting on the stairs outside the intensive care unit. You know this is an angel, although all you can see is a pair of wet shoes and a dark coat. You sit down too. For the first time since the phone rang, you can hear the rain against the glass. By morning you have forgotten the face and every word you exchanged. Yet you remember exactly how much room the stranger made for you on that narrow step. You can still feel the cold stone under your palms."
       ],
       "general": [
@@ -258,6 +264,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "baby": {
     "sections": {
       "introduction": [
+        "A baby appearing in a dream often highlights a period of new beginnings filled with profound vulnerability and great potential. This image can represent the fragile responsibility of caring for a fresh idea or a new phase in your life that requires gentle attention. It signals that something significant is emerging, but it also warns that this area of your life is currently very sensitive and needs protection.",
+        "The tender nature of the baby suggests a deep emotional need for safety and nurturing. If you feel overwhelmed, the dream may reflect your anxiety about handling this new responsibility without losing your own energy. Conversely, seeing the baby as a symbol of potential can offer hope, reminding you that even fragile situations hold the capacity for great growth if treated with patience and love.",
         "Your coffee has gone cold on the windowsill. A baby has fallen asleep against your chest with one tiny hand curled around a button on your shirt. Somebody across the room offers to take over so you can eat. You have been hoping for that offer all morning. Now that it has come, you lower your voice and say you can manage a little longer. What lingers when you wake up is the surprising difficulty of letting another person take that warm weight from your arms."
       ],
       "general": [
@@ -316,6 +324,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "baby-and-water": {
     "sections": {
       "introduction": [
+        "A baby surrounded by water often symbolizes a new beginning that is both deeply emotional and potentially overwhelming. This image captures the delicate balance between the innocence of a fresh start and the powerful, shifting currents of feeling that surround it. The water acts as a mirror for the intensity of these early emotions, which can be both nourishing and dangerous depending on how they flow.",
+        "The baby's vulnerability highlights a fear of losing control during a major life transition. If the water feels too deep, it suggests anxiety about being swept away by changing circumstances or overwhelming grief. Conversely, if the water is calm, it indicates a trust in the healing power of new experiences, even when emotions feel unstable. This contrast shows how the same situation can feel either safe or terrifying based on your current emotional state.",
         "The bath is yellow plastic, just like the one in an old family photograph. A baby kicks a fan of warm water across your glasses and laughs when you blink. You take them off to wipe the lenses on your sleeve. By the time you put them back on, the sides of the bath have stretched to the far walls of a swimming pool. The child is still laughing. You are suddenly very conscious of how far away the other adults are."
       ],
       "general": [
@@ -374,6 +384,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "being-chased": {
     "sections": {
       "introduction": [
+        "Being chased in a dream often signals a pressing problem that feels just out of reach. The runner cannot stop, yet the pursuer never catches them. This image mirrors a situation where you are constantly forced to flee from a threat that refuses to let you stand still.",
+        "The speed of the chase reveals the intensity of the pressure. A frantic sprint suggests you feel trapped by an unresolved conflict. A slower, wandering pace might indicate you are trying to avoid a difficult conversation or a hard truth. Both feelings highlight how your body reacts to the demand to keep moving.",
         "The footsteps stop when you stop. You tell yourself it could be an echo and take three quick steps up the stairs. This time there is a fourth sound. You run. On every landing you pass a familiar doormat, a bicycle and a pair of muddy boots. You could knock at any of these apartments, yet you keep climbing toward the roof. In the morning you can still hear that extra footfall. You have absolutely no idea whose shoe made it."
       ],
       "general": [
@@ -432,6 +444,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "boarding-a-plane": {
     "sections": {
       "introduction": [
+        "Boarding a plane often signals your willingness to commit to a significant change or accept a new path forward. It represents the moment you step away from the familiar ground to embrace an uncertain future. This act of checking your belongings and finding your seat shows you are ready to let go of the past.",
+        "The specific image of walking through the airport can highlight a fear of losing control once you leave your safety zone. While the plane itself suggests moving toward a goal, the waiting period might reveal anxiety about the journey ahead. These mixed feelings show that while you are ready to change, you still carry the weight of uncertainty.",
         "For months the trip has been a date on your calendar. Now someone in a uniform is saying good morning and pointing you down a narrow aisle. You have to find 18A.",
         "A dream about [the flight itself](/dreams/plane) may carry you miles from home. Here you can still see the [airport](/dreams/airport) through the little window beside your seat.",
         "There is a smear of jam on the glass. You wipe it away with a paper napkin just in time to see the last suitcase disappear into the hold."
@@ -498,6 +512,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cancelled-flight": {
     "sections": {
       "introduction": [
+        "A cancelled flight often mirrors plans that suddenly fall apart, leaving you feeling helpless when things shift beyond your control. This image captures the sharp sting of watching a carefully laid schedule dissolve into nothing, creating a deep sense of powerlessness. The sudden halt forces you to confront the fragility of expectations that relied on things going exactly as anticipated.",
+        "The feeling of wasted effort can sharpen the disappointment, making it harder to see this as a chance to rethink the route. Conversely, the sudden relief of unburdening oneself from a heavy schedule might suggest that avoiding a difficult journey is more important than sticking to the original path. These contrasting emotions highlight whether the dream represents a genuine loss or a necessary pause.",
         "You have the right passport, the right gate and forty minutes to spare. Then the word CANCELLED appears beside your destination. For once, there is absolutely nothing you could have done differently.",
         "That detail separates this scene from [missing a flight](/dreams/missing-flight). And unlike [waiting through a delay](/dreams/waiting-at-airport), you can finally walk away from the gate.",
         "At the coffee counter, the woman who served you earlier asks why you're back so soon. You hear yourself telling her the news with a grin."
@@ -564,6 +580,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "being-naked": {
     "sections": {
       "introduction": [
+        "Being naked in public often signals a deep fear of losing your personal defenses or privacy. It suggests you feel completely exposed to judgment or scrutiny while trying to be authentic. This image usually points to a moment where you believe you have no cover, leaving you vulnerable to harsh opinions.",
+        "The feeling of shame here might stem from a past mistake that still haunts you. Conversely, the sense of raw honesty could mean you are finally ready to drop the masks you wear daily. Both emotions highlight the tension between wanting to be seen as truly yourself and the terror of being stripped of your usual protections.",
         "You are halfway through giving directions to a visitor at your old school when you glance down and realize you are wearing only your shoes. The visitor thanks you politely and heads off toward the gym. A group of teachers walks past without a second look. You can feel the heat climbing into your cheeks as you try to remember where you left your coat. Then the visitor comes back. Could you show them the way? The hallways have changed since they were here last."
       ],
       "general": [
@@ -622,6 +640,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "car": {
     "sections": {
       "introduction": [
+        "A car in a dream often points to your sense of control over how you move through daily life. It represents your personal agency, the vehicle you use to reach your goals and maintain your status. When the car runs smoothly, it suggests you feel empowered by your own choices and direction.",
+        "Confusion or broken engines can signal a loss of trust in your own ability to navigate life's challenges. This feeling might mean you are stuck, relying too much on others to guide your path. The dream might simply reflect your current level of confidence and how ready you are to keep driving forward.",
         "The seat is too far forward and the rearview mirror points at the ceiling. Somebody has been driving your car. When you turn the key, the radio plays a station you loved at seventeen. There is even a cassette wedged into the gap beside the handbrake. You reach for it and recognize your own handwriting on the label. Now you know who had the car before you. The person who left everything at the wrong height was you, years before you learned this route by heart."
       ],
       "general": [
@@ -680,6 +700,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cat": {
     "sections": {
       "introduction": [
+        "A cat in a dream often signals a desire for personal freedom or a sharp, intuitive sense of truth. These creatures move with quiet confidence, defying human attempts to leash or confine them. They represent a boundary between what is known and what remains wild, refusing to be tamed by external rules.",
+        "This image might highlight a tension between needing to trust your gut and fearing that intuition feels unreliable. The cat's independent nature can also reflect an emotional need to maintain distance from others. If the animal seems curious or affectionate, it suggests a healthy respect for one's own boundaries while staying open to connection.",
         "A cat you have never seen before walks into the kitchen and heads straight for the drawer where you keep the tea towels. It sits down and waits. You open the drawer, and the cat hooks out a faded blue cloth with one claw. You remember spreading that towel on a chair for a pet you lost years ago. The visitor turns around twice on the cloth and goes to sleep. For the rest of the dream you make breakfast as quietly as possible."
       ],
       "general": [
@@ -738,6 +760,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cat-and-bird": {
     "sections": {
       "introduction": [
+        "A cat and bird in a dream often symbolize a conflict between safety and the desire for freedom. The cat represents an instinctual need to stay hidden, secure, and grounded, while the bird stands for the urge to rise above problems and express oneself openly. This pairing creates a tension where the animal's natural hunting drive clashes with the bird's need to soar, leaving the dreamer feeling torn between hiding and exposing themselves.",
+        "The specific danger of the bird being caught or the cat stalking it suggests that pursuing a new opportunity might feel risky or overwhelming. The dreamer may be unsure if they are ready to let go of their protective shell to embrace something new. This delicate balance highlights a fear that gaining freedom could also mean losing the security that currently keeps them safe.",
         "Your cat has gone perfectly still on the kitchen windowsill. Outside, a little bird is tugging at a length of red wool caught in the hedge. You enjoy watching them both until you notice the window is open a few inches. Now even getting up from your chair feels risky. The scrape of a wooden leg on the tiles could startle the bird into flight or send the cat straight through the gap. You hold your breath as the wool comes loose."
       ],
       "general": [
@@ -796,6 +820,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sister": {
     "sections": {
       "introduction": [
+        "Seeing a sister in a dream often points to the deep sense of connection and shared history that defines that relationship. This close bond can also trigger a feeling of comparison, where you measure your own life against hers or see yourself reflected in her choices. Such familiarity might bring up a strong need for empathy, urging you to understand another perspective that mirrors your own inner struggles or joys.",
+        "When the dream leans toward closeness, it usually signals a genuine desire to nurture that bond. If the focus shifts to comparison, it might reveal an internal conflict about feeling inadequate or overly critical of oneself. These two feelings change the meaning because one highlights a source of warmth and support, while the other exposes a pressure to define your worth against another person. The dream likely asks you to balance seeing the unique reflection within the sister with acknowledging your own separate path.",
         "You and your sister are clearing out the kitchen cupboards when a chipped yellow cup turns up behind the good china. You both reach for it. She remembers drinking hot chocolate from it every Sunday. You remember painting it at school and carrying it home on the bus in a box stuffed with newspaper. Before either of you can make a case for keeping it, your sister fills it with water and puts a cutting from the windowsill in it. You wake up wondering whose windowsill it was."
       ],
       "general": [
@@ -854,6 +880,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "kissing": {
     "sections": {
       "introduction": [
+        "Kissing in a dream often signals a deep desire for emotional connection or a need to feel truly seen by others. It represents an invitation to bridge gaps between yourself and someone else, whether through romantic affection, friendship, or simply letting someone know they are important to you. This act suggests you are ready to share vulnerability, or perhaps you are waiting for that moment of acceptance.",
+        "The specific context of the kiss changes everything. If the feeling is warm, it usually points to a healthy, growing bond where both parties feel safe. However, if the kiss feels forced or cold, it might highlight a conflict where you want closeness but fear it will lead to disappointment. The dream asks you to consider whether this connection is mutual or if you are giving more than you are receiving.",
         "Your friend has just carried the last box up three flights of stairs. There is a streak of dust across one cheek. You lean in to brush it away, and the two of you kiss. Then the kettle whistles. You spend the next few minutes looking for mugs in a kitchen full of cardboard boxes while your friend stands in the doorway. Only when you find two matching cups do you realize how desperately you want somebody to say something about what just happened."
       ],
       "general": [
@@ -912,6 +940,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cat-and-snake": {
     "sections": {
       "introduction": [
+        "A cat confronting a snake often signals a clash between your instinct to protect yourself and a hidden threat that feels overwhelming. The cat represents your inner guard, ready to defend against something you sense but cannot quite define, while the snake embodies a fear lurking just beneath the surface of your awareness. This image suggests you are balancing two opposing forces: the desire for safety against the creeping uncertainty of a danger that has not yet revealed itself.",
+        "The cat's calm demeanor contrasts sharply with the snake's hidden nature, highlighting how you manage to stay alert despite deep-seated anxiety. This dynamic reflects a situation where your intuition is on high alert, yet you feel powerless to act immediately because the danger remains ambiguous. The tension arises from needing to stay vigilant without causing unnecessary alarm, walking a fine line between caution and panic.",
         "The garden gate swings inward and your cat suddenly flattens itself across your shoes. Behind the watering can a thin green head rises. You reach down to pick up the cat, but it has already sprung across the path.",
         "If a cat defended you from a snake, start with the relief—or the fear you felt for the cat. Receiving protection is different from wanting to protect a pet. The animals do not reliably identify trustworthy or dangerous people in your life.",
         "Did you want the [cat](/dreams/cat) to win the encounter or simply to come back inside with you and leave the [snake](/dreams/snake) alone?"
@@ -988,6 +1018,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "dog-and-snake": {
     "sections": {
       "introduction": [
+        "A dog and a snake appearing together suggest a conflict where deep loyalty clashes with a sudden sense of danger or betrayal. The image of the dog, usually a symbol of faithful protection, standing right next to a venomous serpent highlights how one relationship can hold two very different energies at once. This juxtaposition often means you are navigating a situation where someone you trust deeply is simultaneously offering support and hiding a hidden risk.",
+        "The presence of both animals shifts the meaning depending on their posture and interaction. If the dog appears fierce while guarding the snake, it might indicate a protective stance against a threat within your circle. Conversely, if the snake coils around the dog, it could signal a fear that a trusted bond is slowly turning toxic or that a hidden betrayal is undermining your reliance on them.",
         "Halfway around the field the leash goes tight. Your dog has stopped so suddenly that the buckle of its collar rattles. It stands across the path with its nose pointed toward a snake curled on a warm rock. You call the dog's name once, then again in the cheerful voice you reserve for treats. One ear flicks back toward you. The rest of that usually obedient body stays perfectly still. It occurs to you that the dog may be waiting for you to follow its lead."
       ],
       "general": [
@@ -1057,6 +1089,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
+        "A snake and rat appearing together often signal a situation where a hidden betrayal is being used to exploit a smaller issue. This dynamic suggests that one danger is feeding on another, creating a cycle where dishonesty grows from a minor mistake. The image shows how a larger threat might be hiding within a smaller problem, making it harder to see the real source of the trouble.",
+        "This combination creates a sense of being trapped between two enemies. The snake's danger feels like a direct attack, while the rat's presence suggests the damage is already done or is being hidden. Recognizing this link helps clarify that the core issue is likely a lack of trust rather than just a simple conflict. It implies that trying to fix the small problem might actually make the bigger lie worse.",
         "The flour sack has a hole in one corner. You follow a trail of tiny white footprints along the pantry shelf and discover a rat sitting absolutely still. For days you have been hoping to catch it. Now you see the snake sliding out from behind the tins and find yourself silently urging the rat to run. Your sympathies have changed so quickly that you are already reaching for a wooden spoon to break up a hunt you thought you wanted to see."
       ],
       "general": [
@@ -1127,6 +1161,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-fish": {
     "sections": {
       "introduction": [
+        "A snake and fish together often signal a complex mix of nourishment and danger. This pairing suggests you are finding a resource or opportunity that is both vital to your survival and potentially dangerous to hold. The image blends the life-giving nature of the fish with the deceptive, twisting energy of the serpent.",
+        "This duality creates a specific emotional tension between gratitude and fear. One feeling pushes you to seize the chance, convinced it is a blessing. The other warns that this gift might be a trap or a deception. You are stuck weighing the need for support against the risk of being hurt by it.",
         "A silver shape turns beneath the pier. You point it out to the person beside you, who insists there were two creatures moving together. The surface wrinkles again and a long dark ribbon slides between the smaller shapes. Was that a snake following a school of fish, or one of the eels you used to watch in the shallows? You lean out over the water to settle the question and see only two faces looking back at you from the surface."
       ],
       "general": [
@@ -1196,6 +1232,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-tree": {
     "sections": {
       "introduction": [
+        "A snake and a tree together often symbolize a temptation or a new knowledge that arrives right where growth should happen. The image suggests a dangerous risk is wrapped around something deeply rooted, like family history or a foundational life stage. This combination feels like transformation is trying to climb through those old structures, but the path is fraught with hidden dangers.",
+        "This pairing creates tension between the urge to change and the fear of losing what has been built. One feeling might see this as a necessary but scary evolution, while another feels the same moment as a betrayal of safety. The dream likely reflects an internal struggle where the desire to learn or evolve clashes with a deep need to protect the current home or family unit from harm.",
         "You reach for the lowest branch of the apple tree and feel the bark move. A brown snake has been stretched along the underside so neatly that you mistook its pattern for the cracks in the wood. It slides away from your fingers and disappears among the leaves. You have climbed this tree every summer since you were tall enough to reach the first fork. For the first time you stand back and look at the whole thing from the other side of the fence."
       ],
       "general": [
@@ -1267,6 +1305,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "empty-airport": {
     "sections": {
       "introduction": [
+        "An empty airport often signals a period of isolation while you transition between life stages or projects. The vast, silent terminal highlights how unsupported you feel during a journey that lacks clear direction or a welcoming crowd. You are left alone in a space meant for departure, wondering if you are truly ready to leave or if the path ahead is too vague to trust.",
+        "This setting suggests a deep unease about stepping out into the unknown without a safety net. The silence emphasizes a fear of being caught between places, unsure if the destination is worth the effort. It reflects a desire for connection while simultaneously feeling trapped by the weight of making a difficult choice alone.",
         "The coffee is hot. Suitcases still make their slow circuit on the belt. Somewhere a recorded voice welcomes you to a city, and you seem to be the only person left in it.",
         "What do you miss about a busy [airport](/dreams/airport)? Perhaps the little reassurance of having someone beside you while you are [waiting for a flight](/dreams/waiting-at-airport).",
         "A recorded message asks you to report any unattended baggage. You almost laugh. There must be forty bags here and nobody left to take the report."
@@ -1333,6 +1373,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "waiting-at-airport": {
     "sections": {
       "introduction": [
+        "Waiting at an airport often mirrors the tension of holding your breath for a message that might never come. You stand still while the world moves around you, desperate to catch a signal that could change everything. This stillness creates a heavy pressure to stay ready, even when nothing is happening.",
+        "The fear of being left behind fuels this state. While the long lines offer a sense of safety, the silence inside grows louder. You might feel trapped by your own anticipation, unable to move forward until the plane finally arrives.",
         "Every time you open your book, the speaker crackles. You close it to listen. The announcement is for somebody else. By the time you wake up, you've read the first line a dozen times.",
         "The busy [airport](/dreams/airport) around you can make your own stillness hard to bear. In [an empty terminal](/dreams/empty-airport), you might welcome the first interruption.",
         "A man beside you finishes an entire crossword and starts another. You envy the way he can settle into a puzzle with his suitcase still balanced between his knees."
@@ -1399,6 +1441,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "lost-luggage-at-airport": {
     "sections": {
       "introduction": [
+        "Losing luggage at an airport often signals a deep fear that something essential is slipping away during a major life shift. The airport itself represents a neutral zone where rules are loose and familiar anchors feel distant. When an item vanishes in this chaotic space, it usually points to anxiety about losing a part of your identity or the resources needed to navigate the new terrain.",
+        "This specific image can shift meaning depending on whether the feeling is one of shock or relief. If the bag is gone, it may suggest you feel stripped of your safety net, leaving you vulnerable to the unknown. Conversely, if the loss feels freeing, it could mean you are ready to shed an old version of yourself that no longer fits. The emotion attached to the disappearance dictates whether this is a crisis or an inevitable evolution.",
         "At first you check every black suitcase. Then you watch the same red one go around three times. The belt shudders to a stop, and all you can think about is the speech tucked into the pocket of your jacket.",
         "At [airport security](/dreams/airport-security) you might dread strangers seeing what you packed. Here, in the nearly [empty airport](/dreams/empty-airport), you would give anything to see those things yourself.",
         "You check the folded claim ticket in your palm. The ink has rubbed off on your skin, leaving a row of numbers you can only read backward."
@@ -1465,6 +1509,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "missing-flight": {
     "sections": {
       "introduction": [
+        "Missing a flight in a dream often signals a deep worry that a chance opportunity is slipping away forever. This feeling of poor timing creates a heavy sense of regret, as if you are left standing at the gate while everyone else moves on. The image of the missed departure highlights a specific fear that you cannot control the exact moment things happen for you.",
+        "This anxiety usually points to a desire for better planning or a wish for things to go more smoothly. However, if the dream also feels surprisingly calm, it might suggest you are letting go of the need to be perfect. In that case, the missed flight could simply mean you are ready to accept that some delays are just part of life.",
         "The plane is still there. You can see it through the glass, close enough to count the windows, but the agent has already shut the door. There is a peculiar sting to being seconds too late for something that still looks possible.",
         "If you woke up mid-sprint, try [running through an airport](/dreams/running-through-airport). If everyone was turned away together, [a cancelled flight](/dreams/cancelled-flight) raises a different question about responsibility.",
         "Then somebody waves at you from a window seat. Until that instant you had been thinking entirely about the time. Now you remember who was supposed to be beside you."
@@ -1531,6 +1577,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "running-through-airport": {
     "sections": {
       "introduction": [
+        "Running through an airport often signals a deep sense of urgency or a fear that a plan is slipping through your fingers. It captures the feeling of being chased by time, where every step feels heavier and more frantic than the last. The vast, busy terminal becomes a chaotic mirror for a mind racing to finish something before it is too late.",
+        "This frantic energy might also hide a hidden pressure to maintain control over a situation that feels increasingly unstable. The sheer scale of the crowd can highlight how small you feel when everything is moving too fast. Sometimes, this rush reflects an internal need to outrun the consequences of past mistakes or missed opportunities.",
         "You're running flat out on a moving walkway. People standing still on the other side slide past you faster than you can run. Even the building seems to have taken sides.",
         "There may be no ending to the race. [Missing the flight](/dreams/missing-flight) starts where this dream often stops, while [boarding the plane](/dreams/boarding-a-plane) gives your legs a chance to rest.",
         "You try carrying your bag against your chest instead of dragging it behind you. For three glorious seconds the wheels stop clattering and you think you might actually make it."
@@ -1597,6 +1645,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "plane": {
     "sections": {
       "introduction": [
+        "Flying on a plane often symbolizes a shift toward high goals or a desire to rise above daily struggles. It suggests you feel supported by larger forces or systems that are bigger than yourself. This imagery reflects trust in structures designed to carry you safely through difficult journeys. The act of ascending implies you are reaching a vantage point where you see things clearly.",
+        "Yet, this elevated view can also mask a lack of personal agency. You might feel overwhelmed by the distance and speed, wondering if you truly control the outcome. There is often a conflict between wanting to move quickly toward a dream and fearing the loss of ground beneath your feet. The plane represents both the freedom of travel and the anxiety of letting go of the path you chose.",
         "You press your forehead against the window and try to pick out your street. For a few seconds you can see the bend in the river, the football pitch, even the road you take to work. Then a cloud covers the whole town.",
         "Where does your memory of the trip begin? [Boarding the plane](/dreams/boarding-a-plane) puts you in the aisle with a bag in your hand. A view from the ground might leave you back at the [airport](/dreams/airport), wondering who is on board."
       ],
@@ -1662,6 +1712,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "hurricane": {
     "sections": {
       "introduction": [
+        "Hurricanes in dreams often signal how overwhelming a sudden shift feels, creating a sense of helplessness against forces you cannot control. The powerful winds suggest that a major disruption is gathering strength, leaving you feeling small and trapped while trying to find safety. This imagery reflects the deep anxiety that comes when life changes faster than you can adapt.",
+        "The need for shelter highlights a specific fear of being left exposed during the storm. However, the part of the mind that survives afterward shifts the focus from panic to resilience. This surviving element suggests that while the chaos is terrifying, there is still a core strength waiting to rebuild once the winds finally clear.",
         "The weather map is blue except for a white spiral big enough to cover the names of three towns where your family lives. You call your aunt to ask about the storm. She tells you the mangoes have all fallen at once, even the green ones. In the background you can hear somebody sweeping broken glass. You move a finger around the map, trying to figure out which of your cousins you should call next. The spiral keeps widening until it covers your town too."
       ],
       "general": [
@@ -1723,6 +1775,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "tornado": {
     "sections": {
       "introduction": [
+        "A tornado in a dream often represents a sudden, overwhelming surge of chaotic emotion that derailes your sense of control. It symbolizes an internal upheaval where anxiety feels too large to contain within your own mind. This destructive force arrives without warning, leaving you scattered and unable to find footing in the swirling air.",
+        "This imagery usually highlights a conflict between needing safety and being violently tossed around by forces beyond your reach. While the storm feels terrifying, the wind also carries the potential to clear away old burdens that no longer serve you. Whether you feel trapped or free depends on whether you see the storm as a threat or a necessary cleansing.",
         "There is a dark thread hanging from a cloud beyond the football field. Someone in the stands points at it. The players keep running, the referee raises a flag, and a father beside you asks which team scored. You try to remember your daughter's shirt number. By the time you spot her, the thread has thickened into a funnel and everyone is calling a name. You wake up with the odd sensation of having shouted at the top of your lungs without making a sound."
       ],
       "general": [
@@ -1781,6 +1835,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "heights": {
     "sections": {
       "introduction": [
+        "Heights in a dream often point to a deep sense of ambition pushing you toward new, elevated opportunities. Standing at the edge of a cliff or a tall building suggests you are embracing a significant challenge while feeling a sharp, dizzying fear of falling back to the familiar world below.",
+        "This vertical distance creates a powerful tension between your drive to rise and your instinct to stay safe. The thrill of the view might coexist with a genuine panic that you are too high to make a mistake. Ultimately, the dream captures that precarious moment where the reward of the top feels just out of reach while the drop below seems too dangerous.",
         "You ride an elevator to a restaurant on the top floor. The host shows you to a table beside a wall of glass and mentions that on a clear day you can see all the way to the river. You would gladly swap seats with the person facing the kitchen. When you pull out your chair, the floor turns transparent too. Far below, a taxi the size of a yellow button is pulling away from the curb where you stood a minute ago."
       ],
       "general": [
@@ -1839,6 +1895,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "nightmare": {
     "sections": {
       "introduction": [
+        "A nightmare usually signals that your mind is trying to work through a deep, lingering fear or a stress that feels too heavy to carry alone overnight. These disturbing scenes often serve as a safety valve, allowing the brain to release built-up tension by dramatizing a real or imagined threat. The brain uses these vivid, scary images to help you feel safer when you wake up.",
+        "The specific horror in the dream often mirrors a current situation where you feel powerless or trapped. If the fear feels overwhelming and random, it might mean you are overwhelmed by life pressures you cannot control right now. However, if the threat feels personal, it could indicate an unresolved emotional conflict or a worry about a specific person or event that keeps you up at night.",
         "It takes a few seconds to recognize the striped dressing gown on the back of the door. A moment ago somebody was standing there. You switch on the bedside lamp and see an empty sleeve stirring in the draft. The fear hangs around long enough for you to get up and check the hallway. By the time you slip back under the covers, you can remember very little of the nightmare except how badly you wanted the person in the doorway to go away."
       ],
       "general": [
@@ -1897,6 +1955,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "crawling-through-small-spaces": {
     "sections": {
       "introduction": [
+        "Crawling through small spaces in a dream often signals a struggle to move forward while feeling trapped by rigid limits. You might be trying to advance, but the tight environment forces you to shrink your presence just to fit through. This physical constraint mirrors an internal pressure where personal needs feel too large for the current situation, leaving you to adapt by diminishing yourself.",
+        "The act of crawling suggests that progress is happening, but it requires an exhausting amount of effort. There is a sense of claustrophobia that the space itself feels hostile or suffocating, making movement feel like a surrender rather than an action. Yet, the very fact that you are moving forward despite the confinement indicates a resilient determination to navigate these restrictive boundaries, even if the journey feels slow and humbling.",
         "Your keys have slid underneath a wooden platform at the back of the theater. From the aisle you can see the red tassel a few feet away. You get down on your knees, put one cheek against the dusty boards and reach in. Still a few inches short. By the time you manage to hook one finger through the ring, both your shoulders are inside the gap. Above your head the audience breaks into applause. You have no idea how to turn around."
       ],
       "general": [
@@ -1955,6 +2015,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "dead-rabbit": {
     "sections": {
       "introduction": [
+        "A dead rabbit in a dream often signals a painful shift where something once soft and trusting has been lost forever. This image suggests that a period of safety or openness has ended abruptly, perhaps because the person or situation could not withstand the realities of life. You might feel a deep sense of sadness for a part of yourself or a connection that simply could not survive the journey.",
+        "The specific feeling of grief here highlights a loss of innocence that feels both final and irreversible. While this might feel like a harsh reality, it also points to a necessary ending of vulnerability. This transition requires accepting that some gentle things cannot survive the world. The dream asks you to acknowledge the end while finding strength in what remains.",
         "You are rinsing lettuce when you notice how quiet the kitchen is. Usually the sound of the tap brings a small rabbit skidding around the corner. Today you find it lying still in a patch of sunlight. You know it has died, although there is nothing in the dream to tell you how. For a long time you stand at the sink holding the wet leaves. They are the tender ones you always saved from the middle of the lettuce."
       ],
       "general": [
@@ -2024,6 +2086,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sick-family-member": {
     "sections": {
       "introduction": [
+        "A sick family member in a dream often reflects a heavy burden of responsibility that feels too large for one person to carry alone. Seeing a loved one struggle can make the dreamer feel trapped, as if every small action becomes a major decision with no clear outcome. This image highlights the tension between wanting to fix everything and knowing the limits of one's own power.",
+        "The feeling of helplessness might shift if the dreamer feels surprisingly strong or capable in the vision. This could suggest a need to acknowledge their own agency rather than just being a passive observer. Conversely, if the dreamer feels completely overwhelmed, it may point to an internal conflict about prioritizing personal needs against others' well-being. Both emotions offer different angles on how the dreamer processes their role within the family dynamic.",
         "You bring your father a bag of oranges and find him fully dressed on top of the bed. He wants you to take him home. Your mother says somebody at the hospital asked them to wait. Nobody remembers who it was or when they might be back. You sit down to peel an orange, and your father holds out his hand for half, just as he did on long drives when you were a child. The smell stays with you all morning."
       ],
       "general": [
@@ -2098,6 +2162,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "pope": {
     "sections": {
       "introduction": [
+        "A pope in a dream often points to your relationship with the moral rules you followed growing up. It reflects a deep need for spiritual guidance or a strong desire to be forgiven for past mistakes. This figure represents the weight of tradition, asking if you are living up to the expectations of your upbringing.",
+        "You might feel torn between following these old standards and wanting to set your own conscience free. If the pope offers forgiveness, it suggests you are seeking relief from the guilt of breaking those rules. Conversely, if you reject the pope, it indicates a rebellion against feeling trapped by rigid moral codes. Your feelings toward the figure reveal whether you seek validation or want to break free.",
         "The pope is standing on a folding chair in the parish hall, helping somebody hang a string of paper stars. You came prepared with a question you have carried for years. Instead you pass him the tape. By the time he climbs down, a crowd has gathered around the table and your chance to speak has slipped away. You leave the church smiling despite yourself. Nobody at home will believe how long it took the two of you to get the last star straight."
       ],
       "general": [
@@ -2172,6 +2238,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "swimming-with-whales": {
     "sections": {
       "introduction": [
+        "Swimming with whales in a dream often points to moving with your deepest feelings while trusting something vast and ancient within you. This image suggests a moment where you feel surprisingly small yet completely safe, as the gentle motion of the water carries you effortlessly. The whales represent a power greater than yourself that you can rely on during difficult times.",
+        "This feeling of being small might actually be a source of strength rather than fear. It implies that you do not need to carry everything alone because the universe supports your journey. Trusting such a massive presence allows your emotions to flow without resistance. The dream highlights a profound sense of peace that comes from surrendering to a larger force.",
         "You are a few strokes from the boat when a pale shape appears beneath your feet. The white patches move together and you realize you are looking at one enormous whale. It rises beside you, breathes and settles back into the ocean. You have been holding your own breath the whole time. Then the person on the boat calls out to ask whether you want the ladder. You look at the empty stretch of blue and ask for one more minute."
       ],
       "general": [
@@ -2242,6 +2310,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "mud": {
     "sections": {
       "introduction": [
+        "Mud in a dream can express how discouraging it feels to work hard and have very little progress to show for it. Soft ground gives way under your weight. Before you can take another step, you have to spend some of your strength freeing the foot you just put down. That effort is easy for an observer to miss.",
+        "Frustration with the slow pace may reflect a wish for someone to recognize what the work actually costs you. Embarrassment about being dirty points in another direction. You may worry that people will judge the marks the struggle left on you without considering what you had to get through.",
         "The kitchen floor was spotless when you left to cut a few herbs for dinner. Now a trail of brown half moons runs from the back door to the sink. You are walking in mud even here on the tiles. Outside, the rain has filled your footprints with dirty water, and a pair of boots is slowly sinking in mud beside the parsley. You look down to check what you have on your feet. They are perfectly clean. Behind you somebody quietly closes the back door."
       ],
       "general": [
@@ -2305,6 +2375,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "walking-in-mud": {
     "sections": {
       "introduction": [
+        "Walking in mud symbolizes navigating a life path that demands significant physical and emotional labor. The deep, sticky texture of the ground reflects the pressure to maintain a steady pace despite the hidden, unseen work required to move forward. This imagery captures the internal conflict between the desire for effortless progress and the harsh reality of having to struggle against resistance.",
+        "The dream shifts when the dreamer chooses a more manageable route, introducing a second feeling of cautious self-preservation. While the initial sensation suggests exhaustion and the weight of obligation, the decision to alter the path reveals a growing awareness that not every journey must be taken at full speed. These contrasting feelings transform the dream from a story of failure into one of strategic adaptation, highlighting the balance between enduring necessary hardship and protecting one's energy by finding a gentler way through difficult times.",
         "You lift a foot, pull it free and discover that your left boot has stayed behind. Your friends are already at the picnic table unfolding a yellow cloth. They wave at you to hurry up. You wave back with one of your shoes in your hand and start laughing. By the time you have worked the other one out of the mud, the cloth is covered with plates. You can still walk, but each pause leaves you sinking in mud a little farther."
       ],
       "general": [
@@ -2368,6 +2440,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sinking-in-mud": {
     "sections": {
       "introduction": [
+        "Sinking in mud often signals a sense of losing your footing while trying to shoulder heavy responsibilities that feel too large to carry alone. It suggests you may be feeling trapped by obligations that pull you downward, making every step forward feel like a struggle against an invisible weight. This imagery captures the physical exhaustion of maintaining balance when the ground beneath you offers no resistance.",
+        "The feeling of wanting to set limits becomes a protective mechanism against this sinking, urging you to stop trying to hold everything up by yourself. Conversely, the willingness to accept help introduces a different possibility: rather than sinking deeper, you might realize the mud is simply a temporary place to rest. This shift suggests that letting go of the burden could actually lift you out of the struggle.",
         "The football has landed just beyond the edge of the playing field. You walk out to collect it and feel a cold trickle run over the tops of your boots. A moment ago you were walking in mud. Now the mud is up to your knees. Your teammates are still calling for the ball. You try to shout back, startled by the fear of drowning in a place where you have never seen more than a few inches of standing water."
       ],
       "general": [
@@ -2431,6 +2505,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cat-and-rat": {
     "sections": {
       "introduction": [
+        "A cat and rat chase often mirrors the tension between trying to control a situation and facing a problem that keeps slipping away. The predator represents your desire to grip a small threat or a persistent issue, while the prey symbolizes the part of the problem you cannot quite catch or the person who is outmaneuvering you. This dynamic highlights the exhausting effort required to stay one step ahead of something that constantly changes shape.",
+        "The feeling of being the hunter suggests you are tired of the endless cycle of pursuit without success. Conversely, if you feel like the rat, it points to a sense of powerlessness where you are being hunted by forces or people beyond your control. Both emotions reveal a deep struggle to maintain balance against a nagging issue that refuses to be easily resolved.",
         "A cat is sitting beside the refrigerator with one paw lifted. You pull up a kitchen chair to watch. After a few minutes a gray rat slips out from behind the cooker, crosses the room in full view of the cat and disappears through a hole beside the sink. The paw stays exactly where it was. You have spent half the night listening to scratching in the walls. How can the one animal in the house equipped to do something about it seem so completely uninterested?"
       ],
       "general": [
@@ -2489,6 +2565,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "earthquake-and-tsunami": {
     "sections": {
       "introduction": [
+        "An earthquake followed by a tsunami in a dream suggests that one sudden crisis is likely to trigger another, overwhelming wave of emotion. The initial shock represents a moment when the ground beneath you feels unstable, causing a deep sense of loss of control. This instability quickly builds pressure until a massive, destructive force finally breaks through.",
+        "This sequence highlights how fear of the immediate event often coexists with the terror of what comes next. While the earthquake demands quick reaction, the tsunami reveals a lingering, deeper panic about future ruin. The dreamer may feel overwhelmed by the sheer scale of the aftermath, realizing that fixing one problem often just creates a bigger one.",
         "The cups stop rattling. You get up from under the table and begin picking pieces of a blue saucer out of the rug. The earthquake seems to be over. Then somebody on the balcony calls you outside. From the seventh floor you can see the sea moving across the road where buses normally turn around. You are still holding the pieces of china when you realize a tsunami is coming. There was barely enough time between the two events to take a breath."
       ],
       "general": [
@@ -2547,6 +2625,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "fish-and-water": {
     "sections": {
       "introduction": [
+        "Fish swimming in water often symbolize life moving through emotion, showing that abundance, fresh ideas, and hidden opportunities are already inside your inner world. The clarity or turbidity of this scene reveals how you currently feel about those possibilities. When the water is bright and the fish glide easily, it suggests you are ready to let your potential flow without unnecessary resistance.",
+        "If the water looks murky or the fish move sluggishly, it may indicate that you are struggling to access those same gifts because of doubt or fear. This shift means the presence of the fish remains the same, but the feeling of being trapped changes the meaning entirely. You are still surrounded by resources, yet the emotional tone suggests you might be holding yourself back from moving forward.",
         "The pond behind the garden looks empty until somebody holds a jacket over your head to block the glare. Suddenly there are dozens of fish resting just below the surface. One has a white patch shaped like a thumbprint. You move a little closer to get a better look and the whole school turns at once. When your companion lowers the jacket, all you can see is the sky. You know exactly where the fish are now. You still cannot see a single one."
       ],
       "general": [
@@ -2605,6 +2685,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "cheating": {
     "sections": {
       "introduction": [
+        "Cheating in a dream often signals deep-seated fears that loyalty within a close relationship is fragile or unattainable. Seeing someone betray your trust suggests you might be struggling to feel secure in your current connection. This feeling can stem from past wounds that make you suspect others will cross lines you cannot follow.",
+        "The specific emotion you feel while watching the act changes the meaning significantly. If you feel pure shock, it highlights a sudden crack in your confidence regarding your partner. However, feeling guilty instead of angry suggests you may have been hiding similar actions, or perhaps you are projecting your own insecurities onto the relationship.",
         "You learn about the affair from a parking receipt. It falls out of your partner's coat while you are looking for the car keys. The address means nothing to you in daylight, yet in the dream you know exactly who lives there. At breakfast your partner reaches across the table for the jam and you pull your hand away. It takes a moment to separate the person pouring your coffee from the one who spent the night insisting you had imagined the whole thing."
       ],
       "general": [
@@ -2663,6 +2745,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "death": {
     "sections": {
       "introduction": [
+        "Death in a dream often signals the end of a phase in your life, marking a necessary transformation where an old identity closes to make room for something new. It is rarely about the physical body, but rather the finality of a chapter that has reached its natural conclusion. This feeling of closure can bring a sense of relief as burdens lift.",
+        "However, if the scene feels frightening, it might reflect a fear that this necessary shift will be too sudden or traumatic. The sharp edge of the word itself can indicate a need to confront difficult truths about what has been lost. These contrasting emotions help clarify whether the dream urges you to accept the change or highlights a lingering resistance to letting go.",
         "You are trying to tell the woman at the bakery that your father has died. She keeps asking whether you still want his usual loaf sliced. You say yes because you cannot remember a Saturday when you gave a different answer. On the way home you can feel the warmth of the bread through the paper. When you wake up, the thought that finally brings tears is how long a loaf like that would last if you had to eat it by yourself."
       ],
       "general": [
@@ -2721,6 +2805,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "dog": {
     "sections": {
       "introduction": [
+        "A dog in a dream often signals a deep, intuitive connection where your subconscious understands you before your conscious mind can catch up. This sudden recognition speaks to a part of yourself that has always known your true needs, even when you are too busy or distracted to ask for help.",
+        "The specific feeling of being watched or known can reveal a conflict between seeking independence and needing genuine support. If the encounter feels warm, it suggests you are ready to trust your inner wisdom over external advice. However, if the presence feels overwhelming or intrusive, it may indicate a fear that your true nature is too difficult for others to understand or accept.",
         "A dog is waiting outside the grocery store with a frayed red lead looped around a post. You whistle the two notes you used to call your childhood pet. The dog lifts one ear, springs to its feet and begins the ridiculous sideways dance you thought you would never see again. Just as you crouch down to greet it, a stranger comes out carrying a bag of potatoes and calls it by a name you have never heard. The dog looks from you to the stranger and back again."
       ],
       "general": [
@@ -2779,6 +2865,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "drowning": {
     "sections": {
       "introduction": [
+        "Drowning in a dream often signals feeling completely overwhelmed by emotions or responsibilities that seem too heavy to carry alone. Water rises around you, leaving no solid ground beneath your feet. The struggle to stay afloat highlights a deep sense of exhaustion, where your energy drains away before you can rest. This image captures the terrifying feeling that you have lost all control over your own life.",
+        "This specific struggle contrasts sharply with the desire to reach out for help. You might feel trapped because you believe asking for support is too hard or feels like a betrayal of your own strength. Yet, the act of trying to breathe while underwater suggests a desperate need for assistance that you cannot yet voice. The dream reflects the tension between wanting to save yourself and fearing the vulnerability required to do so.",
         "You are close enough to the beach to recognize the pattern on your friend's towel. She raises a hand and you raise yours. She thinks you are waving hello. You are trying to tell her that your feet can no longer find the bottom and you cannot get your mouth high enough above the water to call her name. In the moment before you wake up you see her reach into a bag for a book and settle back into her chair."
       ],
       "general": [
@@ -2837,6 +2925,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "eating": {
     "sections": {
       "introduction": [
+        "Eating in a dream often points to your current need for nourishment or the desire to absorb new experiences. It can signal that you are hungry for guidance, support, or perhaps just a moment of genuine pleasure in daily life. This act of consuming reflects how much energy you are pouring into trying to understand or accept something new.",
+        "Whether the food tastes good or feels scarce changes the emotional weight of the moment. Enjoying a meal suggests you are ready to receive help or embrace a positive shift in your outlook. Conversely, feeling hungry or finding the food unappetizing highlights a deeper sense of emptiness or a reluctance to accept what is being offered.",
         "You order the soup you used to eat after school. The bowl arrives with a chipped blue rim and a spoon so hot you have to hold it in a napkin. Everything is exactly right until the first mouthful. There is no taste at all. Across the table your brother is already asking for seconds. You reach for the salt and he laughs because that is what you always did before tasting anything. This time you have a reason, but you cannot make him believe you."
       ],
       "general": [
@@ -2895,6 +2985,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "ex": {
     "sections": {
       "introduction": [
+        "Your ex in a dream often signals lingering emotional echoes that refuse to fade with time. It suggests the mind is still processing unresolved feelings, perhaps hoping for a sudden closure that never came. This image can also highlight a pattern where you keep seeking validation from someone who is no longer in your life.",
+        "Sometimes, the dream reflects a warm, bittersweet nostalgia for the past rather than active pain. Other times, it warns against repeating the same mistakes by reaching out too soon. The feeling shifts depending on whether the memory brings comfort or a fresh sense of responsibility to learn a hard lesson.",
         "The two of you are in a supermarket trying to remember which brand of coffee you used to buy. Your ex insists it came in a green packet. You are certain it was red. You have almost reached the checkout when you remember that you live in different cities now and neither of you drinks coffee anymore. Your ex puts both packets back on the shelf. You wake up missing the argument more than you expected to miss anything about that relationship."
       ],
       "general": [
@@ -2953,6 +3045,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "falling": {
     "sections": {
       "introduction": [
+        "Falling in a dream often signals a deep sense of insecurity or a fear that you have lost your footing in a specific area of life. This image captures the sudden, often scary feeling that things are slipping away before you can even react to the situation. It reflects a moment where support seems to vanish, leaving you vulnerable to a crash you cannot stop.",
+        "This sensation of dropping can also point to a need to surrender rather than fight against an impossible current. However, the feeling of helplessness might shift the meaning if it feels more like a necessary letting go. You might realize that letting go of a rigid grip is actually the only way to find a new, more stable path forward.",
         "You have carried laundry down these stairs so many times that you can do it without seeing your feet. Today the basket is full of white sheets. You take what ought to be the last step and your foot keeps going. For an instant the sheets hang in the air in front of you like washing on a line. Then you wake up gripping the blanket. You can still picture the landing exactly where it should have been, a few inches above your toes."
       ],
       "general": [
@@ -3011,6 +3105,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "fire": {
     "sections": {
       "introduction": [
+        "Fire in a dream often signals a powerful urge to purge something old to make room for new growth. It represents a burning need to cleanse the self, perhaps by releasing deep-seated anger or a consuming passion that demands immediate action. This element acts as a catalyst, turning internal tension into a visible force that cannot be ignored or suppressed.",
+        "The specific quality of the flames shifts the meaning entirely. If the fire feels warm and inviting, it likely reflects a creative spark or a hopeful desire for emotional release. However, if the flames are chaotic or destructive, it suggests an internal conflict where anger threatens to burn out one's own resources rather than illuminate the path forward.",
         "The first flame is barely taller than the match. You cup your hand around it until the paper catches, then sit back on your heels to watch the logs begin to glow. Somebody brings in a tray of tea. By the time you reach for your cup, a thin orange line has appeared along the edge of the rug. You remember clearly how much trouble you took to keep that first flame alive. Now you want everybody in the room to stop admiring it and get up."
       ],
       "general": [
@@ -3069,6 +3165,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "flying": {
     "sections": {
       "introduction": [
+        "Flying in a dream often symbolizes a powerful sense of freedom and the ability to rise above current problems. It suggests you feel confident enough to expand your perspective and take on new challenges. This sensation indicates a strong internal drive to move forward without being held back by external rules or limitations.",
+        "However, the specific feelings of the flight change the meaning significantly. Feeling in control of your own movements points to genuine ambition and self-reliance. Conversely, feeling like a passenger or unable to steer suggests a fear that this newfound confidence might be temporary or imposed by others. The emotion determines whether the flight represents true empowerment or a fleeting escape.",
         "It happens at the pedestrian crossing. You push off the curb to avoid a puddle and float straight over a row of parked cars. A woman waiting for the bus looks up briefly, then goes back to reading. You have to concentrate to keep your shopping bag level because there are eggs inside. By the time you reach the end of the block you are laughing. After years of wondering what it would feel like to fly, you are using the gift to bring home groceries."
       ],
       "general": [
@@ -3127,6 +3225,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
+        "A flying cow suggests a powerful, perhaps impossible hope taking off from a very practical reality. It represents a sacred duty that has suddenly been freed from the ground, lifting above all daily responsibilities and expectations. This imagery captures the moment when a deeply held belief or mission detaches from the mundane world around it.",
+        "The sheer impossibility of the scene reflects an internal tension between practical constraints and soaring aspirations. One feeling is the exhilaration of that sudden, unexpected freedom, as if a long-held dream finally gains momentum. The other is the confusion of seeing something that defies physics, which can feel like a warning that such high-flying hopes might not survive a real-world crash.",
         "The first thing you notice is the bell. It ought to be coming from the field beside the bus stop, yet the sound is directly overhead. A brown cow is drifting above the road, working its jaw with the same patient rhythm you remember from yesterday. Below it a farmer on a bicycle is trying to keep up. Everyone else at the stop watches the farmer. You seem to be the only person surprised that the cow has left the ground."
       ],
       "general": [
@@ -3185,6 +3285,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "garden": {
     "sections": {
       "introduction": [
+        "A garden in a dream often represents your inner world and the emotional work you are doing to nurture your own well-being. It highlights the tension between the energy you invest in growing something new and the anxiety that might not bloom when you least expect it.",
+        "The distinction between cultivated growth and wild weeds can mirror a conflict between what you control and what you cannot. Enjoying the beauty of the flowers suggests you feel your efforts are finally paying off, while watching plants wither might show fear that your care is not enough. These feelings shift the meaning from a simple vision of nature to a complex assessment of your self-worth.",
         "You let yourself into the garden through the side gate and find a row of handwritten labels sticking out of bare earth. Most carry the names of vegetables. The last one has your name on it in your grandmother's handwriting. You kneel down to see whether anything has come up. There is a tiny pair of leaves under a clump of soil. Behind you somebody turns on a hose and asks whether you would like to do the watering this summer."
       ],
       "general": [
@@ -3243,6 +3345,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "ghost-and-demon": {
     "sections": {
       "introduction": [
+        "A ghost and a demon together often signal that past regrets are colliding with current fears, creating a sense of being overwhelmed from multiple directions. This pairing suggests the mind is wrestling with old guilt while simultaneously facing a sharper, more urgent threat that feels both personal and supernatural. The presence of two distinct entities implies that the burden is not just one heavy weight, but a tangled mix of internal shame and external dread.",
+        "The specific combination shifts the meaning from simple haunting to a conflict between accountability and survival. One figure might represent a memory you cannot fully release, while the other signals a new, aggressive worry that feels like an attack. This duality suggests the dreamer feels trapped between the need to forgive the past and the terror of the present, where spiritual anxiety and unresolved emotions are merging into a single, suffocating night.",
         "You recognize your grandfather's cough before you see him. He is sitting in his usual chair beside the radio, turning the dial with two fingers. In the dream you know he is a ghost, and for a few minutes you are delighted to have him back. Then a voice from the hall says there is a demon in the room. You look at the chair again. Nothing about your grandfather has changed, but now you are afraid to go near him."
       ],
       "general": [
@@ -3301,6 +3405,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
+        "A golden swan often signals a moment where hidden worth finally becomes visible to others. It represents a love, talent, or grace that has been quietly cultivated until it shines with undeniable beauty. This rare sight suggests that something deeply precious is being revealed, urging the viewer to see value where there might once have been only ordinary effort.",
+        "The image carries a dual tone of awe and urgency. On one side, there is pure joy at recognizing a gift that was always there. On the other, there is a poignant fear that this fleeting miracle will not last long. The feeling changes the meaning from simple celebration to a warning, urging the dreamer to cherish and protect this specific beauty before it fades.",
         "The first photograph comes out white. You wipe the lens on your sleeve and try again. Out on the river a golden swan turns its head to settle a feather against its back. You can see every fine line in the shining plumage, yet the little screen shows an ordinary white bird. Someone behind you asks what you are trying to photograph. You hand them the camera and point across the water, hoping the swan will stay in the sunlight long enough for another person to see it."
       ],
       "general": [
@@ -3359,6 +3465,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "house": {
     "sections": {
       "introduction": [
+        "A house in a dream often represents the self, family, privacy, memory, emotional foundations, and the different rooms of inner life. The structure usually mirrors how you feel about your personal safety and the stability of your relationships. It acts as a container for everything that holds you together or threatens to come crashing down.",
+        "The specific condition of the house changes the meaning entirely. A sturdy, warm home suggests you feel secure and supported by your inner world and loved ones. However, a crumbling or locked house indicates deep insecurity or a fear that your personal memories and defenses are no longer protecting you. The building itself becomes the measure of your emotional resilience.",
         "The key still sticks halfway around, so you lift the handle the way your mother taught you. The door opens into the hallway of the house where you grew up. There is the dent in the plaster from moving the piano. There is your coat on the second hook. Beyond the kitchen, where the back steps ought to be, a long corridor leads to a room with tall windows and a desk already set up for the work you do today."
       ],
       "general": [
@@ -3417,6 +3525,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "lion-and-snake": {
     "sections": {
       "introduction": [
+        "A lion standing over a snake often signals deep inner courage meeting a hidden threat that feels dangerous yet hard to see. This image suggests your strength is ready to face a trickery or a secret attack, but the situation feels unstable because the danger is not obvious to everyone else. It creates a tension where your confidence clashes with a subtle, sneaky fear that you cannot easily spot or explain to others.",
+        "The lion's roar represents your willingness to stand firm even when the danger is quiet and deceptive. However, the snake's presence introduces a layer of anxiety about whether your strength will actually protect you from being outmaneuvered. This shift shows that while you feel brave, the underlying worry is about the unfairness of the fight or the risk of losing your footing against something you cannot easily defeat.",
         "A lion has stretched out in the strip of shade beside a dry stream. You have been watching its enormous paws long enough to notice a thorn caught in the fur. Then the lion raises its head and looks directly at your feet. A snake is crossing the dust between your sandals. You hold perfectly still. For the first time it occurs to you that the animal you have spent the entire morning watching might have a better view of your surroundings than you do."
       ],
       "general": [
@@ -3475,6 +3585,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "lion-and-tiger": {
     "sections": {
       "introduction": [
+        "Seeing a lion and tiger together suggests a clash between your conscious leadership and your raw, untamed instincts. This image often highlights an internal struggle where your need to control the situation fights against a powerful, unpredictable force inside you. You might feel torn between acting with dignity and letting emotions take over.",
+        "The lion's open stance contrasts sharply with the tiger's hidden growl, showing how your true power might be suppressed or ignored. One force demands order and respect, while the other seeks freedom and action. This duality reveals a deep conflict where you cannot fully express your authority without risking a chaotic, instinct-driven reaction that undermines your control.",
         "The keeper gives you two bowls and points to a pair of gates. One has a painted mane and the other has black stripes. It seems easy enough until both gates swing open and the lion walks straight past its bowl to lie down beside the tiger. The crowd behind you starts chanting as if a match were about to begin. The animals look up together, apparently more interested in the noise of the people than in anything the other cat might do."
       ],
       "general": [
@@ -3533,6 +3645,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "money": {
     "sections": {
       "introduction": [
+        "Money in a dream often signals a deep conflict between the desire for security and the fear of not having enough to sustain yourself. Seeing value or power in objects suggests you feel your efforts are being undervalued by those around you. This tension can highlight how anxious you are about whether your current resources are truly sufficient for your needs.",
+        "The specific way money appears shapes the emotional weight. If it feels clean and abundant, you might be craving the confidence that comes from feeling financially safe and respected. However, if the money is dirty or hard to find, you could be struggling with feelings of inadequacy or worry that you will run out of support. These details reflect your internal struggle to balance ambition with the reality of available resources.",
         "There is a folded banknote inside the cover of a library book. You smooth it against the table and recognize the amount immediately. It is exactly what you need to get home after leaving your wallet on the train. On the back somebody has written a shopping list in pencil. Milk, onions, two birthday candles. You look up at the desk where the librarian is stacking returns. A minute ago you were already counting the stops to your station. Now you are wondering whose birthday it is."
       ],
       "general": [
@@ -3591,6 +3705,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "music": {
     "sections": {
       "introduction": [
+        "Music in a dream often signals a sudden, powerful return to a past memory that feels both comforting and overwhelming. The melody acts like a key that unlocks a specific time and place, instantly transporting you back to a moment you cannot fully control. This sudden shift brings the past into the present, making it impossible to stay in your current reality.",
+        "The way the sound changes might highlight a conflict between what you remember and what you feel now. If the rhythm speeds up or becomes distorted, it could suggest you are struggling to accept that some parts of your past cannot be relived exactly as they were. The contrast between the familiar and the altered sound forces you to confront how much has truly changed since that time.",
         "The radio has been unplugged for years. Still, as you pass the spare room, you hear the opening bars of a song your mother used to play on Sunday mornings. You know exactly when the drums will come in. You even lift a wooden spoon to mark the beat against the doorframe. The drums never arrive. Instead a voice you have never heard before begins to sing your name to the tune, and you find yourself answering in the same key.",
         "Begin with the scene rather than a universal song dictionary. Music at a [wedding](/dreams/wedding), inside a [church](/dreams/church), through a [phone](/dreams/phone), or from a [singing bird](/dreams/singing-bird) changes what the sound belongs to. If a lyric matters, write the exact words you remember without trying to complete them after waking."
       ],
@@ -3679,6 +3795,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "plane-crash": {
     "sections": {
       "introduction": [
+        "A plane crash in a dream often signals a deep fear that a high-ambition plan will fail catastrophically. It represents a moment when the engine of your ambition suddenly stalls, leaving you grounded and helpless despite your best efforts to fly high. This imagery suggests you are clinging to a specific path or strategy, hoping it will carry you safely, even when the signs of turbulence are already visible.",
+        "The feeling of losing trust in a path you cannot pilot alone adds a darker layer to this fear. It implies you have delegated the control of your future to something or someone beyond your grasp, which now feels dangerously unstable. While the crash confirms the potential for disaster, the inability to steer suggests a deeper vulnerability where you feel powerless to change the outcome, leaving you exposed to a sudden and unavoidable collapse.",
         "A plane passes so low over the supermarket that you can read the letters on its side. You turn to point it out to the person beside you. By the time you look back, the aircraft has dipped behind a row of apartment buildings. There is a dull sound, and everybody in the parking lot stops moving. You reach for your phone to call a friend who left for the airport this morning. Suddenly you cannot remember which direction she was going."
       ],
       "general": [
@@ -3737,6 +3855,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "pregnancy": {
     "sections": {
       "introduction": [
+        "A pregnancy dream often signals a major life shift or the beginning of something significant that is currently in development within you. It represents a period of quiet growth where an important project or change is taking root before it ever becomes visible to others. This symbol points to the internal work required to nurture a new idea or situation until it is strong enough to emerge.",
+        "This imagery highlights the tension between what is happening inside and what is expected outside. While the dream may suggest a sense of hope and excitement for a new chapter, it can also bring a heavy feeling of responsibility. The dreamer might feel overwhelmed by the need to care for something new without having all the answers yet. Ultimately, this reflects the delicate balance between anticipation and the pressure that comes with bringing something important into the light.",
         "You are sitting on the bathroom floor with a calendar spread across your knees. In the dream you have just learned that you are pregnant, and the first thing you do is count forward to your sister's wedding. You picture the dress already hanging in the wardrobe. Then you imagine telling her why it might need altering. You start to laugh and find yourself crying before you have even reached for the phone. Both reactions feel completely sincere to you."
       ],
       "general": [
@@ -3795,6 +3915,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sex": {
     "sections": {
       "introduction": [
+        "Sex in a dream often signals a desire to connect deeply or share a vulnerable moment with someone else. It can also reflect how easily you feel you could influence another person's thoughts or actions in real life. This imagery suggests a fluidity in your relationships where boundaries might feel porous.",
+        "The feeling of intimacy brings a sense of warmth and potential understanding. Yet, the underlying anxiety about losing control or being easily swayed creates a tension. You might want to be more open, but fear that changing your mind or speaking freely could hurt others or damage your reputation. This mix of connection and vulnerability shapes the deeper message.",
         "The detail you remember is the lamp. Someone asked whether you wanted it left on, and you were surprised to hear yourself say yes. The rest of the dream comes back in fragments, a familiar laugh, a hand reaching past you for a glass of water, a long conversation after sex that seemed perfectly clear until you woke. You spend breakfast trying to remember the person's face. What you know for certain is how easy it felt to answer that first question honestly."
       ],
       "general": [
@@ -3853,6 +3975,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "sex-with-a-coworker": {
     "sections": {
       "introduction": [
+        "Dreams of sexual encounters with a coworker usually signal a desire for professional recognition and closeness rather than actual romantic feelings. The symbol often highlights how much admiration you crave from your team or feel shortchanged by your rank. It reflects a tension where personal connection is mistakenly sought through a work relationship.",
+        "This feeling of powerlessness can feel frustrating when you feel your contributions are overlooked. However, if the dreamer feels distant from colleagues, the imagery might instead represent a fear of isolation or a longing for warmth. The dreamer might be trying to balance a need for approval with a concern for maintaining professional boundaries.",
         "The person who usually sends you the weekly figures is making toast in your kitchen. In the dream you have just spent the night together. They know which cupboard holds the plates and exactly how dark you like the bread. Then your work phone rings on the counter. You both reach to silence it with the same impatient gesture. By the time you sit down at your real desk in the morning, you are dreading the perfectly ordinary email you know is about to arrive."
       ],
       "general": [
@@ -3911,6 +4035,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "shark-and-crocodile": {
     "sections": {
       "introduction": [
+        "A shark and crocodile appearing together in deep water often signals that you feel threatened by danger from multiple, unpredictable sources. This imagery suggests a situation where safety is impossible because the risks come from different directions simultaneously. You may sense that no single approach will help you escape the pressure.",
+        "The presence of two distinct predators highlights a sense of being cornered, where one threat does not cancel out the other. This combination amplifies the feeling of being hunted on all sides, leaving you with nowhere to hide or rest. It reflects a deep anxiety about facing overwhelming odds without a clear path to victory.",
         "A fin circles the boat just as the bow nudges the bank. You have been waiting to step onto dry ground for what feels like hours. Then the log beside the landing opens one yellow eye. There is a crocodile lying across the only set of steps. Somebody behind you asks why you have stopped. You try to point out the animal without losing sight of the shark, and for a ridiculous second you wish you had brought a longer boat."
       ],
       "general": [
@@ -3969,6 +4095,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "shark-and-dolphin": {
     "sections": {
       "introduction": [
+        "A shark and a dolphin swimming together create a striking picture of danger and kindness coexisting in the same space. This image suggests that a person might be facing a serious threat while simultaneously relying on a compassionate friend or family member. The two animals represent opposing forces that are unexpectedly close, highlighting how quickly one environment can shift from hostile to supportive.",
+        "The shark brings a sense of vulnerability and fear, making the dreamer feel exposed to a powerful, uncontrollable force. Yet the dolphin offers a feeling of protection and trust, suggesting that support is available even when things look bleak. This contrast shows that while the situation feels terrifying, a reliable source of care is right there. The dream likely reflects a deep awareness of both the risks ahead and the strength of one's support system.",
         "Two fins appear just beyond the end of the pier. Your cousin shouts that a dolphin has come to play and starts kicking off her sandals. You are sure you saw a shark. Before either of you can get a better look, the animals pass beneath the boards and come up on opposite sides. One breaks the surface with a tremendous splash. The other is already heading out to sea. You and your cousin have switched places without realizing it, each looking for the animal the other one saw."
       ],
       "general": [
@@ -4027,6 +4155,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake": {
     "sections": {
       "introduction": [
+        "A snake in a dream can express the unease of sensing a change before you know whether it poses a threat. A snake can lie motionless so close to you that the moment you recognize it, you have to reconsider how safe you feel in familiar surroundings. That sudden revision of what you thought you knew can be the most unsettling part of the dream.",
+        "Fear of a strike may reflect the effort of constantly anticipating another person’s reaction. Curiosity about the snake as it sheds its skin suggests a different tension. A way of protecting yourself that once served you well may now feel too restrictive to live with comfortably.",
         "You pull a warm towel from the washing line and discover that a small green snake has been resting along the top fold. It slips into the grass before you have time to drop the towel. A moment later your neighbor opens the gate barefoot. You start to call out and realize you have no idea which way the animal went. While you could see it, you knew exactly where to stand. Now you are looking at every blade of grass in the garden."
       ],
       "general": [
@@ -4085,6 +4215,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-crocodile": {
     "sections": {
       "introduction": [
+        "A snake and crocodile appearing together often signal danger coming from two different sources at once. The hidden betrayal represents a wound inflicted by someone you thought you trusted, while the raw, ancient force suggests a threat lurking in your emotional waters that you cannot easily control or escape.",
+        "One feeling is the sharp sting of being let down by a friend, creating a sense of vulnerability. The other is the overwhelming power of something deep and primal, which makes you feel small and trapped. These distinct emotions shift the interpretation from simple fear to a complex mix of trust issues and a loss of safety. The snake adds personal betrayal, while the crocodile brings a wild, uncontrollable threat. Together, they create a feeling of being cornered on all sides.",
         "The guide has asked you to count the eyes shining back from the bank. You get to six before a snake drops from the branch above the canoe and lands across the folded map. Everybody leans away at once. The boat rocks and a crocodile slides off the bank so quietly that you are the only person who notices. You keep trying to give the guide the number you counted, although by now you have no idea how many eyes are still there."
       ],
       "general": [
@@ -4143,6 +4275,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-frog": {
     "sections": {
       "introduction": [
+        "A snake and frog appearing together often signal a time of significant personal change where vulnerability is unavoidable. The sudden encounter with a predator can make you feel small and exposed while trying to survive a necessary transformation. This dynamic highlights how growth sometimes requires confronting fears that feel overwhelming in the moment.",
+        "The contrast between the dangerous snake and the delicate frog shifts the meaning depending on who dominates the scene. If the snake looks threatening, it suggests an internal fear that a new phase might destroy your current sense of safety. However, if the frog remains calm, it indicates that your resilience is stronger than you realize, proving you can navigate the danger without getting harmed.",
         "You are trying to record the chorus of frogs behind the cottage. Every time you lift your phone, one voice stops and then another until the whole pond falls silent. A snake draws a narrow line across the reflection of the moon. On the flat stone beside you a single frog is sitting with its throat puffed out, apparently halfway through a note. You wait for the sound to start again. Even the smallest splash now seems loud enough to wake the house."
       ],
       "general": [
@@ -4201,6 +4335,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "snake-and-tiger": {
     "sections": {
       "introduction": [
+        "The snake and tiger together often signal a clash between hidden cunning and raw, uncontrolled power. The snake represents a calculated, quiet threat that waits to strike when least expected, while the tiger embodies an explosive, open force that demands immediate action. This pairing suggests your mind is currently wrestling with whether to rely on strategy or let instinct take the wheel.",
+        "This tension usually arises when you feel two opposing drives are fighting for dominance in your life. One might be a desire for safety and control through planning, while the other is a burning urge to act or feel deeply. Understanding which energy is stronger helps you decide whether to temper your boldness with wisdom or stop overthinking your moves.",
         "There is a tiger walking along the other side of the fence. Each time it reaches the end it turns around and walks back. You begin counting the seconds between turns so you can get a photograph as it passes. On the third circuit it stops. A snake has wound itself around the lowest rail and the tiger is waiting with one paw in the air. You lower the camera. You have never seen such a large animal take so much care over a single step."
       ],
       "general": [
@@ -4259,6 +4395,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "spider": {
     "sections": {
       "introduction": [
+        "Spiders in a dream often symbolize a tension between the need for patience and the fear of being trapped by your own webs. These creatures are quiet architects of complex networks, building structures that require time and skill before they ever become visible. Their presence suggests you are currently in a phase of carefully crafting a new plan or relationship, perhaps while feeling anxious that it will not hold up.",
+        "This image can also highlight a conflict where your creative efforts feel overwhelming or invisible to others. The fear of being entangled suggests you worry your own strategies might backfire or bind you in ways you cannot escape. Meanwhile, the patience required to build such a network might make you feel stagnant or stuck, fearing that your progress is too slow for those around you to appreciate.",
         "A spider has stretched a thread from the handle of your mug to the sugar bowl. You notice it only because the morning sun hits the silk just as you reach for your coffee. You pull your hand back. Yesterday you would have wiped the table without a second thought. Today you sit down to watch the spider make the crossing with a second thread. The coffee goes cold while you try to work out how it ever got the first one across."
       ],
       "general": [
@@ -4317,6 +4455,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "teeth-falling-out": {
     "sections": {
       "introduction": [
+        "Teeth falling out in a dream often signals a deep fear that a major change is coming, causing you to lose control of a situation you once thought was stable. This image captures the sudden panic of realizing that a long-held identity or power structure is crumbling right before your eyes, leaving you feeling helpless.",
+        "The embarrassment of losing teeth can reflect a specific worry about how others will judge your vulnerability during a transition. If the dream feels sudden, it may highlight an internal conflict where you desperately want to maintain your dignity while fearing the inevitable loss of authority. Conversely, if the scene feels messy, it suggests you are overwhelmed by the emotional weight of letting go of something important.",
         "You are halfway through a toast when something hard taps against the rim of your glass. A front tooth is floating among the ice cubes. You put the glass down carefully and feel another tooth slide onto your tongue. Around the table everyone is still smiling, waiting for the end of the story. You remember the punch line perfectly. What you cannot work out is how to say it without letting the rest of your teeth fall into your open hand in front of the guests."
       ],
       "general": [
@@ -4375,6 +4515,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "tunnel": {
     "sections": {
       "introduction": [
+        "A tunnel often represents a necessary transition through a difficult or confusing period in life. It suggests that while the path ahead feels narrow and limiting, you are likely moving toward a new state of being. This space acts as a threshold, separating where you are now from what lies beyond, regardless of whether the exit is bright or shadowy.",
+        "The feeling of being enclosed highlights a temporary loss of control, yet the act of passing through implies inner strength and adaptability. If the tunnel feels short, you may sense that this challenge is passing quickly, even if it feels endless right now. Conversely, a long, dark passage can signal deep uncertainty about the nature of the future that awaits. Ultimately, the tunnel frames the journey as a bridge rather than a dead end.",
         "A cyclist enters the tunnel ahead of you with a little red light under the seat. For several minutes you can judge the curve of the path by watching that light. Then it goes out. You stop walking and hear the wheels turning somewhere around the bend. A moment later a voice asks whether you have a spare battery. You had been counting on the rider to show you the way through. Now the two of you are standing together comparing what you have in your pockets."
       ],
       "general": [
@@ -4433,6 +4575,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "walking-with-my-mother": {
     "sections": {
       "introduction": [
+        "Walking with your mother often symbolizes a shared life journey where you are navigating new stages while still feeling her guidance. This image can highlight how deeply rooted family patterns shape your own path forward. It reflects the delicate balance between the comfort of her support and the growing desire for independence.",
+        "The specific distance or closeness in the walk reveals your current emotional state regarding this bond. If you feel dragged back, it might suggest fear of leaving the safety of the past behind. Conversely, if you walk ahead while she trails, it could mean you are ready to move on, even if she struggles to keep up with your new rhythm.",
         "Your mother stops outside a shop that closed twenty years ago and asks whether you remember the shoes she bought you there. You remember them perfectly. They were red and they rubbed the backs of your heels all the way home. She laughs and takes your arm as you cross the street. Only halfway to the next corner do you realize that she is leaning on you. You slow down a little without mentioning it, and she starts telling you about her first pair of shoes."
       ],
       "general": [
@@ -4491,6 +4635,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "water": {
     "sections": {
       "introduction": [
+        "Water in a dream often signals how fluid or uncertain your inner world feels right now. Clear streams suggest you are moving toward a new understanding, while murky depths hint at hidden emotions you haven't yet sorted through. This element reflects the balance between your conscious mind and deeper, often mysterious, feelings.",
+        "The state of the water usually reveals the emotional conflict. Calm surfaces might mean you feel safe despite the ambiguity, whereas rushing currents often show a fear of losing control. Sometimes the water feels cold, suggesting a desire for purification, while hot water can indicate sudden, overwhelming changes. Ultimately, this imagery tracks how you navigate the shifting tides of your own emotions.",
         "A thin sheet of water is moving across the kitchen tiles. At first you think the refrigerator has leaked. Then a tiny silver fish swims under the table and disappears beneath your chair. You open the back door and find the entire street covered to the same depth. Your neighbor is sweeping the pavement as usual, sending little waves toward your steps. You stand there with a towel in your hand, wondering where you could possibly begin to dry a whole neighborhood."
       ],
       "general": [
@@ -4549,6 +4695,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "wedding": {
     "sections": {
       "introduction": [
+        "A wedding often signals a major shift where old habits are left behind to make room for a new chapter in life. It represents a formal agreement to build a shared future, blending two separate worlds into one cohesive whole. This setting usually highlights the weight of public vows, reminding the dreamer that their private feelings now carry the expectation of others.",
+        "The specific feeling of joy or anxiety shapes the meaning significantly. If the dream brings overwhelming pressure, it may suggest fear that you cannot handle the responsibilities of a long-term partnership. Conversely, a dream filled with celebration might reveal an inner desire to finally commit deeply, even if the external circumstances feel uncertain.",
         "You arrive early enough to help put the place cards on the tables. There is your sister beside the window, your oldest friend beside the band and your uncle as far from the speakers as possible. You go around the room twice before somebody explains why you cannot find your own name. You are getting married today. There is a suit bag hanging behind the door with a note pinned to it asking you to be ready in ten minutes."
       ],
       "general": [
@@ -4607,6 +4755,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "mother-and-father": {
     "sections": {
       "introduction": [
+        "The mother and father appearing together often signal a sense of being deeply rooted in your family's history, where your core values and instincts were shaped by their bond. Seeing them share a space represents how their dynamic became the foundation for your own sense of safety and identity. This image suggests you are still drawing strength from that early connection.",
+        "This shared presence can also reflect a tension between relying on that inherited stability and feeling the weight of their expectations. You might carry their unresolved dynamics as if they were part of your own internal landscape. This mixture of comfort and obligation shapes how you navigate current relationships.",
         "Your mother asks you to tell your father his tea is ready. He’s sitting right beside her. As you turn to pass on the message, the keys to your own car knock against your knee inside the pocket of a school uniform you last wore decades ago.",
         "The mood of the scene carries the meaning. Parents together and at peace may reflect a longing for stability or gratitude for what they gave you. Parents fighting often replays tension you absorbed as a child or mirrors conflict in your current relationships. Deceased parents appearing together can be deeply comforting and often relate to grief — see [visitation dreams](/dreams/visitation-dreams)."
       ],
@@ -4684,6 +4834,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "being-chased-and-flying": {
     "sections": {
       "introduction": [
+        "When you are being chased yet flying, the dream often suggests a powerful struggle against overwhelming pressure that feels inescapable on the ground. The distinct sensation of soaring above the pursuer indicates a shift in perspective, turning a terrifying threat into something manageable from a higher vantage point. This image of flight represents an internal decision to rise above the immediate stress rather than being trapped by it.",
+        "The feeling of speed while fleeing reflects a deep desire to escape a situation that feels relentless and unyielding. Conversely, the sensation of freedom while airborne highlights a growing confidence in your ability to control the narrative. These contrasting emotions show that the dream is less about the chase itself and more about finding the perspective that allows you to rise above the pressure without being crushed by it.",
         "Somebody behind you is running hard enough for you to hear the coins in their pocket. You miss the last stair, brace for the pavement and sail straight over a parked van. The footsteps stop. For several seconds you keep pedalling the air, desperate to stay above the street.",
         "The quality of the flight tells a lot. Flying high and steady suggests confidence and a real change in perspective. Struggling to stay airborne, or being pursued even in the sky, suggests that avoidance is not solving the problem. Some people become lucid at this moment — see [lucid dreams](/dreams/lucid-dreams), which often begin with flight."
       ],
@@ -4763,6 +4915,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "storm-and-tree": {
     "sections": {
       "introduction": [
+        "A storm hitting a tree often mirrors how sudden emotional pressures test the stability of your personal foundations, like family bonds or life goals. The image of roots being pulled or bent by strong winds suggests a moment where external chaos challenges your sense of security. It highlights the tension between feeling unsupported during turbulent times and the resilience required to endure those storms.",
+        "This scene can also signal a specific conflict regarding your own capacity to adapt. If the tree bends rather than snaps, it may reflect a feeling of needing flexibility to survive change, even when that requires reshaping your core beliefs. Conversely, if the tree looks brittle or uprooted, it often points to deep anxiety that your current structure cannot withstand the next pressure wave. The outcome depends on whether you feel you are holding steady or being carried away by the wind.",
         "Through the kitchen window you watch a storm bend the pear tree almost to the ground. Every gust brings a branch up against the glass. Then the tapping stops. Before you can see what broke, you find yourself wondering where the blackbirds that nested there last spring have gone.",
         "What happens to the tree is the heart of the reading. A tree that bends and stays standing suggests resilience. A tree uprooted or snapped often reflects fear of losing something established — a relationship, a job, a family structure. A tree struck by lightning can point to a sudden shock. See [falling tree](/dreams/falling-tree) and [thunder and lightning](/dreams/thunder-and-lightning)."
       ],
@@ -4841,6 +4995,8 @@ export const EDITED_EN: Record<string, EntryL10nOverride> = {
   "teeth-and-hair": {
     "sections": {
       "introduction": [
+        "Teeth and hair in a dream often signal a deep fear that the parts of you people see—the face, your energy, and your control—are slipping away without your consent. This image captures the terror of aging while simultaneously losing the vitality and confidence that made you feel strong. It feels as though the very foundation of your identity is crumbling beneath your eyes.",
+        "The sharpness of the pain suggests you are fighting hard to keep hold of your life, yet the imagery implies you cannot stop the inevitable loss. Perhaps you feel a sudden, scary vulnerability that you cannot explain to others. There is a sense of powerlessness in watching your own strength erode, even as you try desperately to hold it together.",
         "You lean over the bathroom sink to untangle a clump of hair from the drain. Something hard clicks against the porcelain. A tooth lies caught in the strands. Your tongue finds the gap just as somebody knocks and asks if you’re ready for the photograph.",
         "These dreams frequently appear during transitions — a birthday, a breakup, a new job, a period of illness or exhaustion — and during times of social scrutiny. They are rarely about actual dental or hair health, although it is sensible to rule out real concerns. See [teeth falling out](/dreams/teeth-falling-out) and [hair falling out](/dreams/hair-falling-out) for each image alone."
       ],

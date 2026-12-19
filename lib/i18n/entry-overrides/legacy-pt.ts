@@ -71,6 +71,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "hurricane": {
     "sections": {
       "introduction": [
+        "Sonhar com furacão indica uma mudança intensa que ganha força e exige que você busque refúgio em momentos de caos. A imagem de uma tempestade violenta que se aproxima sugere um período de desorganização onde nada parece firme, forçando você a se proteger contra forças externas que parecem incontroláveis.",
+        "A necessidade de abrigo reflete um medo de perder o controle da sua própria vida frente a um evento maior. Por outro lado, o que resiste após a tempestade aponta para uma resiliência interna que permite reconstruir algo sólido. Esses dois sentimentos mostram como a mesma situação pode ser vista como uma ameaça destrutiva ou como uma oportunidade para fortalecer suas raízes.",
         "As palmeiras se dobram diante do hotel e uns dez celulares tocam ao mesmo tempo no corredor. Os hóspedes descem com as malas. Você tenta ligar para quem ficou de buscar você de manhã, mas a cada tentativa fica mais difícil ouvir o sinal de chamada no meio da ventania.",
         "Vale distinguir as imagens. Um funil estreito de vento se aproxima do [tornado](/dreams/tornado); uma onda enorme, do [tsunami](/dreams/tsunami). A página sobre [tempestade](/dreams/storm) trata do tempo ruim de modo mais amplo. No furacão, a extensão e a duração do evento podem ser justamente o que tornou o sonho marcante."
       ],
@@ -135,6 +137,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "cat-and-snake": {
     "sections": {
       "introduction": [
+        "Sonhar com um gato e uma cobra frequentemente revela um instinto independente frente a um perigo que se esconde, mostrando uma intuição em alerta para proteger o seu bem-estar. Essa imagem sugere um embate silencioso entre duas forças internas: a cautela necessária diante de uma ameaça pressentida e a necessidade de agir sem depender da lógica racional que falha na hora.",
+        "O detalhe do garras do gato afiadas pode refletir um conflito específico sobre a sua confiança na sua própria leitura da situação, onde você sente que precisa confiar mais na sua intuição do que nas convicções alheias. Se o gato se retira, a interpretação muda para um medo de que essa proteção falhe, transformando a sensação de segurança em ansiedade sobre a capacidade de se defender sozinho.",
         "O gato cutuca com a pata um cinto enrolado junto à porta. Você ri de tanto cuidado, até ver uma língua bifurcada sair do cinto. Do outro lado, uma chave começa a girar na fechadura.",
         "Se o gato entrou na frente da cobra para proteger você, lembre primeiro do que sentiu: segurança ou medo por ele? Receber ajuda e querer cuidar do animal são experiências diferentes. Nenhum dos dois identifica, por si só, alguém confiável ou perigoso na sua vida.",
         "Um gato caçando sozinho não conta a mesma história que um gato defendendo você. Depois de reconstruir a sequência, compare suas associações com [gato](/dreams/cat) e [cobra](/dreams/snake)."
@@ -213,6 +217,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "dead-rabbit": {
     "sections": {
       "introduction": [
+        "Sonhar com um coelho morto sugere que algo inocente ou frágil foi atingido por uma força externa que você não controlava. Esse momento pode marcar o fim de uma fase de proteção que você mesmo construiu, deixando você exposto ao mundo sem as camadas de segurança que costumava usar. A imagem do animal inerte não é apenas sobre perda, mas sobre a descoberta repentina de que certas coisas simplesmente não têm como ser salvas da realidade que as envolve.",
+        "Essa vulnerabilidade pode gerar uma mistura de raiva e tristeza profunda. A raiva surge porque você sentiu que deveria ter podido proteger aquilo, enquanto a tristeza acontece ao perceber que a dor dessa perda é maior do que o medo inicial. Ambos os sentimentos coexistem porque o luto exige reconhecer que o que foi perdido era precioso, mesmo quando a sua força não foi suficiente para impedir o fim.",
         "Você chega com um punhado de trevo ainda molhado de orvalho. Pela primeira vez não ouve as unhas arranhando a porta de madeira. Ao abrir o trinco, percebe que o coelho morreu.",
         "Reconhecer seu coelho pode trazer apego e medo de perdê-lo. Um animal desconhecido talvez deixe uma impressão de fragilidade ou apenas uma imagem triste. Comece por essa diferença: uma morte sonhada não anuncia necessariamente um luto real.",
         "O artigo sobre [coelho](/dreams/rabbit) trata do animal vivo; o de [morte](/dreams/death), da perda de forma mais ampla. Aqui importam o vínculo e o que você tentou fazer."
@@ -287,6 +293,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "dog-and-snake": {
     "sections": {
       "introduction": [
+        "Sonhar com um cachorro e uma cobra juntos pode refletir a tensão entre lealdade e perigo em um relacionamento próximo. Essa imagem sugere que você pode estar vivendo uma situação onde a segurança de alguém é imediatamente contrastada por um risco inesperado ou uma traição potencial.",
+        "A presença do cachorro sugere que você busca apoio e proteção, mas a cobra alerta sobre uma ameaça real ou uma promessa vazia. Esse contraste pode indicar que você está confuso sobre se deve confiar cegamente ou se manter vigilante, sentindo simultaneamente gratidão pela proximidade e medo da quebra do vínculo.",
         "Na trilha de sempre, seu cachorro empaca e puxa a guia para trás. Você insiste, ele recua. Ao se abaixar para soltar a guia de um galho, você vê uma cobra cruzar o caminho bem na frente do seu pé.",
         "Um cachorro entre você e uma cobra pode trazer segurança. Se ele é picado, a preocupação pode se voltar para protegê-lo. Diferencie assistir ao encontro, ser defendido e tentar separar os animais: cada papel muda a experiência.",
         "A relação com um [cachorro](/dreams/dog) específico pode pesar mais que uma ideia geral de lealdade. Compare [cobra](/dreams/snake), ou [gato e cobra](/dreams/cat-and-snake) se era um felino."
@@ -361,6 +369,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "baby-and-water": {
     "sections": {
       "introduction": [
+        "Sonhar com um bebê e água pode indicar uma nova fase de vida que traz tanto esperança quanto uma vulnerabilidade intensa. A presença do bebê simboliza o início de algo importante, mas a água ao redor lembra que esse começo é delicado e exposto a influências externas.",
+        "Se a água estiver calma, o foco é no cuidado necessário para proteger essa nova etapa. Já se a corrente mover com força, a interpretação aponta para um medo de perder o controle em meio às emoções que surgem. Você pode sentir esse conflito entre o desejo de abraçar o novo e o receio de que as ondas o arrastem.",
         "O bebê empurra um barquinho amarelo na banheira. Com uma mão você apoia as costas dele e com a outra tenta alcançar a toalha. O barco vira. Seu corpo dá um pulo como se fosse o pequeno que tivesse afundado. Aí vem a gargalhada dele.",
         "Dar banho num bebê contente pode destacar proximidade e cuidado cotidiano. Uma queda ou tentativa de resgate traz medo e responsabilidade para a frente. Comece pelo que ocorreu: água, por si só, não transforma o sonho em afogamento.",
         "Compare [bebê](/dreams/baby) para pensar no vínculo e [água](/dreams/water) para o ambiente. O artigo sobre [afogamento](/dreams/drowning) é mais próximo quando submersão e falta de ar dominam."
@@ -439,6 +449,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "sick-family-member": {
     "sections": {
       "introduction": [
+        "Sonhar com um familiar doente revela uma profunda preocupação com a estabilidade da família. Esse cenário costuma aparecer quando há luto antecipado ou quando a situação de alguém próximo deixa a pessoa sem descanso, gerando uma inquietação constante.",
+        "A imagem do membro da família doente pode envolver o medo de perder o apoio que aquela pessoa oferece na vida diária. Por outro lado, o sonho pode refletir a ansiedade diante da fragilidade de um ente querido, sugerindo que o sonho não é apenas sobre a doença, mas sobre a vulnerabilidade que isso expõe no núcleo familiar.",
         "Sua tia liga do hospital pedindo a xícara velha de asa quebrada. Você pega a peça, embrulha num pano e guarda na bolsa. Só então percebe que nem perguntou o que ela tinha.",
         "Separe duas situações: alguém saudável que aparece doente e alguém que já está em tratamento. Na primeira, pode surgir o medo de perder apoio ou proximidade. Na segunda, o sonho pode retomar espera, cansaço e esperança. Nenhuma oferece informação médica sobre a pessoa.",
         "Se as visitas e a espera dominavam, compare [hospital](/dreams/hospital). Se o vínculo era o centro, pense nas suas associações com [mãe](/dreams/mother) ou [pai](/dreams/father), conforme o caso."
@@ -517,6 +529,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "swimming-with-whales": {
     "sections": {
       "introduction": [
+        "Sonhar com baleias sugere que você está aceitando uma calma profunda que vem de dentro. Esse cenário indica que você está permitindo que suas emoções mais intensas guiem seus passos, confiando em algo muito maior que você mesmo.",
+        "A sensação de nadar suavemente reflete uma confiança renovada, enquanto o tamanho das criaturas pode trazer um misto de admiração e humildade. Você pode estar aprendendo a encontrar segurança no próprio fluxo emocional, sem precisar de grandes esforços para manter a tranquilidade.",
         "A guia desliga o motor do barco e você entra na água. Um sopro comprido soa à esquerda. O dorso de uma baleia rompe a superfície e a sombra ocupa todo o espaço entre seus pés e o fundo.",
         "Uma baleia tranquila ao lado pode parecer companhia; uma sombra enorme passando por baixo pode assustar. O tamanho não decide o significado. Você escolheu chegar perto? Conseguia respirar e sabia como voltar?",
         "O artigo sobre [baleia](/dreams/whale) explora o animal; o de [oceano](/dreams/ocean), o ambiente. Aqui você está dentro da água, numa posição diferente de quem observa de um barco."
@@ -591,6 +605,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-tree": {
     "sections": {
       "introduction": [
+        "Sonhar com uma cobra em uma árvore pode indicar uma escolha entre um risco imediato e um crescimento mais amplo. A imagem de uma serpente enrolada em galhos enraizados sugere que algo familiar ou seguro pode estar escondendo perigos ocultos que exigem atenção constante.",
+        "A tensão entre a tentação da serpente e a estabilidade da árvore reflete um conflito interno. Por um lado, há o desejo de seguir a intuição e transformar a vida, mesmo que isso signifique expor-se a riscos. Por outro, há o medo de perder a segurança que a raiz oferece. A interpretação muda dependendo se você sente mais atração pela serpente ou medo da queda da árvore.",
         "Você sobe na jabuticabeira do jardim do seu avô para colher a fruta mais escura. Ao esticar o braço, vê a jabuticaba tremer logo acima da cabeça de uma cobra enrolada no galho em que você está apoiado.",
         "A cobra subia para longe, descia na sua direção ou descansava num galho? Observar com curiosidade é diferente de ter o caminho bloqueado. A árvore não precisa representar sua família, nem o animal um inimigo dela.",
         "Compare suas associações com [árvore](/dreams/tree) e [cobra](/dreams/snake). Um jardim conhecido pode ter importância pessoal sem transformar automaticamente a cena num relato religioso."
@@ -665,6 +681,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
+        "Sonhar com uma cobra e um rato juntos sugere uma situação onde uma ameaça maior se aproveita de um pequeno problema para criar caos. A cobra, geralmente associada à traição ou perigo oculto, pode indicar alguém que usa desonestidade para resolver um conflito menor, transformando uma questão simples em uma crise maior. Isso reflete a ideia de que um vilão menor foi ignorado até que uma sombra maior se alimentasse dele.",
+        "Essa imagem pode refletir a sua frustração com a manipulação de situações que deveria ser apenas pequenas. Se você sente que uma pessoa pequena está sendo usada para causar mais dor, isso sugere que a desonestidade está crescendo desproporcionalmente. Por outro lado, se a presença da cobra parece controladora, pode indicar que você está tentando usar um problema menor para se livrar de algo muito maior, embora o risco de que a situação se torne irreversível permaneça alto.",
         "Toda vez que você abre o armário da cozinha, alguma coisa farfalha atrás do saco de arroz. Você puxa o pacote para enfrentar o rato que acordou a casa inteira e vê uma cobra chegar primeiro ao buraco na parede.",
         "Ver uma cobra atrás de um rato pode provocar preocupação com o animal pequeno, curiosidade ou incômodo com a caça. Comece por essa reação. Nenhum dos dois precisa representar uma pessoa, e o tamanho não define quem é bom ou mau.",
         "Se era um camundongo ou uma ratazana, preserve o detalhe. Compare [cobra](/dreams/snake) e [rato](/dreams/rat), mas volte ao encontro entre eles em vez de apenas somar definições."
@@ -739,6 +757,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-fish": {
     "sections": {
       "introduction": [
+        "Sonhar com cobra e peixe sugere uma situação onde benefícios práticos vêm acompanhados de um perigo latente ou de uma enganação oculta. Você pode estar recebendo uma oportunidade útil que parece segura na superfície, mas que esconde riscos ou dependências perigosas que você ainda não percebeu totalmente.",
+        "O detalhe da sombra na bênção reflete o medo de confiar cegamente em alguém que parece ser seu aliado. Ao mesmo tempo, a presença do peixe representa a esperança de encontrar sustento mesmo em meio à desconfiança. Dois sentimentos contrastantes surgem: a gratidão pelo apoio inesperado e o medo de ser prejudicado por quem se aproxima. A interpretação depende de como você sente ao ver essa mistura de dourado e veneno ao seu redor.",
         "O pescador vira a rede na ponta do cais. Peixes prateados saltam em volta dos seus pés. De repente um corpo comprido e escuro desliza entre eles e você recolhe a mão antes mesmo de encostar na primeira escama.",
         "Havia dois tipos de animal ou um peixe alongado parecido com cobra? Uma enguia não precisa ser tratada como dois símbolos juntos. Se não consegue identificar o animal, mantenha a dúvida em vez de substituir a lembrança por um nome.",
         "Para animais separados, compare [cobra](/dreams/snake) e [peixe](/dreams/fish). Se a correnteza ou a visibilidade dominava, consulte [água](/dreams/water). A relação importa mais que somar significados."
@@ -813,6 +833,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "pope": {
     "sections": {
       "introduction": [
+        "Sonhar com o papa pode refletir o peso de buscar validação moral ou a necessidade de perdoar você mesmo por falhar nas suas próprias regras internas. Imaginar essa figura centralizada na sua mente sugere que você está lidando com a pressão de manter uma imagem de integridade ou de enfrentar o julgamento interno sobre seus erros.",
+        "A sensação de inadequação pode surgir quando você se sente incapaz de alcançar esse ideal elevado de pureza ou bondade. Por outro lado, a vontade de pedir perdão indica que você aceita suas falhas e busca alívio emocional para continuar, transformando a culpa em uma jornada de reconexão consigo mesmo.",
         "Junto à grade da praça, você ensaia a pergunta que escreveu antes de sair do hotel. O papa para na sua frente e estende a mão. No bolso, em vez do papel com a pergunta, você encontra a conta do café da manhã.",
         "Receber uma bênção, discutir com o papa e vê-lo numa multidão são encontros diferentes. A imagem pode abrir uma pergunta sobre orientação ou acolhimento. Comece pela interação e pela sua relação com a religião, sem presumir uma mensagem divina.",
         "Se o prédio era o principal, compare [igreja](/dreams/church). Se importava ser reconhecido por alguém famoso, leia sobre [celebridade](/dreams/celebrity). O detalhe pode dizer mais que o cargo."
@@ -891,6 +913,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "mud": {
     "sections": {
       "introduction": [
+        "Sonhar com lama pode traduzir o desgaste de fazer um esforço enorme para avançar muito pouco. Quando o pé afunda, parte da energia que você usaria para dar o próximo passo acaba sendo gasta só para se soltar. É uma sensação familiar para quem precisa resolver repetidamente um problema que parecia superado.",
+        "A irritação com a demora pode estar ligada à falta de reconhecimento pelo trabalho que ninguém vê. Já a vergonha das manchas pode apontar para o receio de que as pessoas formem uma opinião a seu respeito pelas marcas que ficaram, sem levar em conta as dificuldades que você enfrentou.",
         "Na volta da horta, você esconde no colo a manga enlameada da camisa assim que alguém entra no ônibus.",
         "Uma coisa é voltar de uma trilha com o tênis enlameado; outra é entrar assim numa sala onde todo mundo está arrumado. A lama é a mesma, mas o constrangimento muda a história. Também há sonhos em que mexer na terra molhada dá prazer. Comece por essa sensação, não por uma regra de que sujeira sempre significa algo ruim.",
         "Quando o sonho se concentra no esforço dos passos, veja [andar na lama](/dreams/walking-in-mud). Se o chão prende e puxa você, leia [afundar na lama](/dreams/sinking-in-mud). Já [água suja](/dreams/dirty-water) pode ser mais próxima de uma cena sem terra pegajosa."
@@ -956,6 +980,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "sinking-in-mud": {
     "sections": {
       "introduction": [
+        "Sonhar com afundar na lama sugere que você está enfrentando uma situação onde o peso das responsabilidades parece aumentar mais rápido que sua capacidade de avançar. O cenário de ficar atolado indica um momento de estagnação, onde a ansiedade de se manter no lugar supera o impulso natural de buscar ajuda externa.",
+        "Isso reflete um conflito entre a necessidade urgente de reconhecer seus limites e a dificuldade em aceitar que outros possam carregar parte desse peso. Enquanto o medo da culpa domina quando a imagem foca no esforço inútil, a raiva surge quando a visão se volta para o apoio concreto disponível mas recusado, mostrando como o orgulho bloqueia a resolução.",
         "Você arma o tripé na beira do rio, liga o temporizador e corre para a foto da turma. Faltam cinco segundos. Suas botas afundaram na lama até os tornozelos e, quanto mais você tenta sair, mais o chão cede.",
         "Afundar na lama pode ser especialmente angustiante quando cada tentativa parece prender mais. É uma imagem que pode combinar com a sensação de estar atolado em compromissos. Ainda assim, não é preciso encontrar um problema equivalente à força: primeiro reconheça o que sentiu.",
         "Compare [andar na lama](/dreams/walking-in-mud) se ainda havia movimento. Quando a água e a falta de ar dominam a cena, [afogamento](/dreams/drowning) pode ser mais pertinente. A página sobre [lama](/dreams/mud) reúne outros contextos."
@@ -1021,6 +1047,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "walking-in-mud": {
     "sections": {
       "introduction": [
+        "Andar na lama reflete a realidade de trabalhar duro em meio a obstáculos que parecem intransponíveis. O peso do ritmo diário muitas vezes se perde em um esforço invisível, onde o desgaste físico corre paralelo à falta de reconhecimento imediato.",
+        "Do lado da irritação com o cansaço constante, surge a necessidade urgente de buscar alternativas para diminuir essa sobrecarga. Enquanto o medo da culpa por não ter feito mais surge, a vontade de descansar para evitar o colapso também é uma resposta válida diante dessa realidade.",
         "A luz vermelha do último ônibus aparece do outro lado do campo. Você pegou um atalho, mas o barro gruda na sola. Seu amigo deu a volta pela cerca e já chegou ao ponto.",
         "Você faz força, mas parece sair pouco do lugar. Andar na lama pode dar uma imagem àqueles dias em que resolver uma coisa cria mais três pendências. O ponto não é concluir que falta empenho: talvez a cena ajude a perguntar por que o caminho ficou tão trabalhoso.",
         "O tema geral está em [lama](/dreams/mud). Se o tênis ou a bota chamavam mais atenção, compare [sapatos](/dreams/shoes). Se você parou de conseguir dar passos, consulte [afundar na lama](/dreams/sinking-in-mud)."
@@ -1087,6 +1115,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "mother-and-father": {
     "sections": {
       "introduction": [
+        "Sonhar com a figura dos pais juntos costuma revelar como seus padrões familiares moldam ainda hoje a forma como você lida com o cuidado e a autoridade. A cena de ambos presentes na mesma hora sugere que a dinâmica de poder e afeto que você viu na infância permanece viva e ativa na sua mente, guiando reações automáticas em situações novas.",
+        "A sensação de segurança que surge quando vê essa união pode indicar que você aceita esses laços como base sólida para sua própria vida. Por outro lado, se a presença deles causa ansiedade ou distância, talvez você esteja lidando com o conflito interno entre seguir o exemplo deles e buscar uma autonomia que nem eles conseguiram totalmente construir para você.",
         "Sua mãe pede que você avise seu pai que o café está pronto. Ele está sentado ao lado dela. Quando você se levanta, a chave do carro que comprou no ano passado faz barulho no bolso do seu antigo uniforme de escola.",
         "O clima da cena define o sentido. Pais juntos e em paz podem refletir desejo de estabilidade ou gratidão. Pais brigando costumam repetir tensões que você absorveu na infância ou espelhar conflitos dos seus relacionamentos atuais. Pais já falecidos aparecendo juntos podem trazer um consolo profundo ligado ao luto; veja [sonhos de visitação](/dreams/visitation-dreams)."
       ],
@@ -1164,6 +1194,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "being-chased-and-flying": {
     "sections": {
       "introduction": [
+        "Sonhar com a perseguição enquanto voa indica uma necessidade urgente de evitar uma ameaça que persiste. A imagem de escapar ao subir sugere que você está usando sua capacidade de observar de cima para acalmar a ansiedade gerada por algo que te segue constantemente.",
+        "A sensação de urgência na fuga revela o medo de perder o controle diante de um problema não resolvido. Já a liberdade do voo aponta para a esperança de ganhar uma nova perspectiva e encontrar alívio, transformando a pressão em um desafio superado.",
         "Alguém vem correndo atrás de você pela escada. Dá até para ouvir as moedas batendo no bolso da pessoa. Você erra o último degrau e sai voando por cima de uma van estacionada. Os passos somem. Suas pernas continuam pedalando no ar, como se uma pausa fosse provocar a queda.",
         "A qualidade do voo diz muito. Voar alto e firme sugere confiança e mudança real de perspectiva. Custar a ficar no ar, ou continuar sendo perseguido até no céu, indica que fugir não está resolvendo. Algumas pessoas ficam lúcidas exatamente nesse momento; veja [sonhos lúcidos](/dreams/lucid-dreams)."
       ],
@@ -1243,6 +1275,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "storm-and-tree": {
     "sections": {
       "introduction": [
+        "Sonhar com uma tempestade batendo contra uma árvore forte sugere que você consegue manter a estabilidade mesmo quando as emoções estão agitando tudo ao seu redor. As raízes desse símbolo representam sua capacidade de se segurar e não permitir que o caos externo derrube sua base emocional, mesmo sob pressão extrema.",
+        "Isso pode refletir uma situação onde uma força poderosa, como uma crise familiar ou um conflito interno, tenta sacudir suas certezas. Você pode sentir o tremor, mas a árvore indica que suas fundações ainda estão sólidas, resistindo à tempestade sem se quebrar.",
         "Da cozinha você vê a ventania dobrar a goiabeira. A cada rajada, um galho bate na janela. De repente o barulho para. Antes mesmo de descobrir onde o galho quebrou, você pensa no casal de sabiás que fez um ninho ali na primavera passada.",
         "O que acontece com a árvore é o centro da leitura. Envergando e continuando de pé, fala de resiliência. Arrancada ou partida, costuma refletir medo de perder algo estabelecido: um relacionamento, um emprego, uma estrutura familiar. Um raio que a parte fala de choque repentino. Veja [árvore caindo](/dreams/falling-tree) e [trovões e relâmpagos](/dreams/thunder-and-lightning)."
       ],
@@ -1321,6 +1355,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "teeth-and-hair": {
     "sections": {
       "introduction": [
+        "Sonhar com dentes e cabelo caindo juntos revela o medo de perder a própria essência e a força que construimos com tanto cuidado. Quando algo tão vital escapa, como um dente ou uma mecha, é como se parte da identidade que sustentou a autoestima se desmoronasse de uma vez.",
+        "A imagem conjunta sugere que o medo não é só sobre o cabelo, mas sobre o envelhecimento que pode tirar a confiança. Isso mostra como a aparência física se misturou com a sensação de controle sobre a vida. Se você sente que está perdendo a vitalidade, o sonho reflete o pânico de ver a força interna se dissipar junto com a imagem externa.",
         "Você se abaixa para tirar do ralo da pia um tufo de cabelo. Alguma coisa dura bate na louça. Há um dente preso entre os fios. Sua língua acaba de encontrar a falha quando alguém bate na porta. Só falta você para a foto da família.",
         "Esses sonhos aparecem muito em transições — aniversário redondo, fim de relacionamento, emprego novo, fase de cansaço ou doença — e em momentos de muita exposição. Raramente falam da saúde dos dentes ou dos fios, embora seja sensato descartar problemas reais. Veja [dentes caindo](/dreams/teeth-falling-out) e [cabelo caindo](/dreams/hair-falling-out)."
       ],
@@ -1399,6 +1435,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "fish-and-water": {
     "sections": {
       "introduction": [
+        "Sonhar com peixes e água pode indicar uma vida que pulsa por dentro, cheia de energia e possibilidades. Nesse cenário, a água representa as emoções que fluem naturalmente, carregando ideias e oportunidades que você mesmo germina na sua mente. Se as águas estiverem cristalinas, sugere que seu mundo interior está em harmonia e livre de barreiras internas.",
+        "No entanto, se as águas estiverem turvas ou com muitos peixes apertados, isso pode refletir uma sensação de sobrecarga emocional ou confusão na navegação. Você pode sentir que as correntes internas são fortes demais para ser completamente controladas, ou que o excesso de vida e emoção dificulta ver o caminho claro. É importante notar que essa interpretação varia conforme a sensação de liberdade ou caos que o sonho transmite.",
         "Você leva um peixe para casa num saco com água. A cada curva do ônibus, amortece os solavancos com as mãos. Ao descer, sente uma gota no joelho. O saco está vazando, mas o peixe continua nadando com toda a calma do mundo.",
         "O estado dos dois conta a história. Peixes saudáveis em água limpa costumam trazer fluidez e bem-estar. Água turva ou rasa muda o quadro: peixes sofrendo em água suja podem refletir criatividade ou vínculos afetados por um ambiente confuso. Veja [água limpa](/dreams/clear-water) e [água suja](/dreams/dirty-water)."
       ],
@@ -1478,6 +1516,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "lion-and-snake": {
     "sections": {
       "introduction": [
+        "Sonhar com leão e cobra pode indicar uma situação onde sua força bruta precisa enfrentar uma ameaça que parece silenciosa e traiçoeira. Essa combinação sugere que você está pronto para usar sua autoridade para revelar uma mentira ou um perigo oculto que está sendo mantido em segredo.",
+        "A presença do leão reflete a coragem necessária para confrontar o engano diretamente, enquanto a cobra representa o medo instintivo de um ataque repentino. Dois sentimentos dividem a interpretação: o orgulho de defender sua posição contra injustiças e a ansiedade de que seu próprio instinto de proteção possa ser malinterpretado como agressão.",
         "O leão para no meio da trilha. Você espera um rugido, mas ele dá um passo para trás. Só então dá para ver uma cobra da cor da areia atravessando devagar a marca da pata dele. Era bem ali que você ia pisar.",
         "Se o leão vence, o sonho reflete confiança voltando ou uma autoridade pondo limites. Se a cobra pica o leão, expressa o medo de que orgulho, reputação ou uma posição firme estejam vulneráveis a algo pequeno e venenoso — o velho «não existe inimigo pequeno». Veja [leão](/dreams/lion) e [picada de cobra](/dreams/snake-bite)."
       ],
@@ -1557,6 +1597,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "cat-and-bird": {
     "sections": {
       "introduction": [
+        "Sonhar com um gato observando um pássaro revela a tensão entre o conforto da rotina e a ansiedade de mudar de rumo. Você pode sentir o peso de permanecer no chão, mas também a atração viciosa pela possibilidade de se libertar, mesmo que isso envolva riscos invisíveis.",
+        "Esse cenário reflete um conflito interno onde a segurança do conhecido se enfrenta com o medo do desconhecido. Um lado quer estabilidade e proteção, enquanto o outro sente uma urgência incontrolável para escapar ou explorar algo novo, criando uma vibração constante entre medo e desejo.",
         "Seu gato fica imóvel diante do comedouro. Você bate no vidro para avisar o pardal. O pássaro levanta voo e o gato se vira com um olhar tão surpreso que você sente o rosto esquentar.",
         "Sua emoção diz muito. Se você torcia pelo passarinho, o sonho pode estar protegendo um plano delicado. Se você se viu no gato, talvez esteja mirando algo que sempre escapa — e o ditado «mais vale um pássaro na mão do que dois voando» vira pergunta: o que você largaria pelo que ainda está no ar? Veja [gato](/dreams/cat) e [pássaro](/dreams/bird)."
       ],
@@ -1635,6 +1677,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "cat-and-rat": {
     "sections": {
       "introduction": [
+        "Sonhar com gato e rato pode indicar uma dinâmica de perseguição onde você tenta controlar uma situação que parece fugir de suas mãos. Essa imagem sugere que há algo que escapa do seu alcance, seja um problema pessoal ou alguém que você não consegue manter sob controle.",
+        "Do lado do gato, há a frustração de tentar dominar algo que se move rápido e imprevisível, o que gera uma ansiedade constante. Já do lado do rato, surge o medo de ser caçado ou perseguido por uma força que sente além do seu poder, criando uma tensão entre quem persegue e quem foge.",
         "Faz três noites que o gato monta guarda junto ao armário. Você finalmente arrasta o móvel. O rato escapa entre seus pés, mas o gato continua sentado diante do mesmo buraco, sem desviar o olhar por um segundo.",
         "O final é a chave. Gato que pega o rato costuma indicar que uma pendência chata finalmente está sendo resolvida. Rato que escapa ou engana o gato traz a frustração de um problema que cresce enquanto você corre atrás. Rato perseguindo gato inverte a ordem e aparece quando algo pequeno ficou grande demais. Para ratos em casa, veja [ratos em casa](/dreams/rats-in-the-house)."
       ],
@@ -1713,6 +1757,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "lion-and-tiger": {
     "sections": {
       "introduction": [
+        "Sonhar com leão e tigre juntos sugere que duas energias poderosas estão se encontrando dentro de você. A imagem mostra a autoridade visível do leão contrastando com a intensidade feroz e instintiva do tigre. Isso pode indicar um conflito interno entre a vontade de liderar com dignidade e a necessidade de agir por impulso ou medo.",
+        "Um detalhe chave é a proximidade dos animais, que reflete uma tensão entre o orgulho de querer ser visto e o instinto de proteger seu território. Sentir-se dividido por essas forças grandes pode gerar uma ansiedade constante, onde tentar ser forte demais acaba por esmagar a parte mais vulnerável. Enquanto o leão exige controle e estrutura, o tigre exige liberdade e ação rápida, criando uma dinâmica onde você pode sentir-se preso entre dois modos de ser incompatíveis.",
         "Um leão e um tigre esperam diante do único bebedouro do parque. O leão se afasta. O tigre bebe um pouco e dá passagem. Você abaixa a câmera. Tinha vindo fotografar uma briga.",
         "O que os bichos fazem muda tudo. Andando juntos e calmos, sugerem confiança e instinto remando para o mesmo lado. Brigando, encenam uma disputa — dois chefes, duas pessoas da família ou o seu papel público contra um impulso íntimo. Correndo atrás de você, mostram pressão vindo de mais de uma direção; o verbete [ser perseguido](/dreams/being-chased) explica como esses sonhos funcionam."
       ],
@@ -1790,6 +1836,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-crocodile": {
     "sections": {
       "introduction": [
+        "Sonhar com cobra e jacaré sugere que você enfrenta dois tipos de perigos diferentes ao mesmo tempo. A cobra representa uma traição calculada ou uma ameaça que surge da confiança, enquanto o jacaré simboliza uma força bruta antiga e incontrolável que pode atacar de uma forma assustadora. Esse cenário de dois monstros mostra que a situação atual não é simples, mas sim uma batalha contra múltiplas fontes de tensão.",
+        "Você pode sentir-se dividido entre o medo de ser desengannado por alguém próximo e a sensação de estar subjugado por um passado que continua a influenciar suas decisões. Dois sentimentos opostos — a vulnerabilidade da confiança quebrada e a impotência diante de um poder implacável — transformam essa imagem em um alerta sobre como lidar com essas ameaças sem se deixar vencer por nenhuma delas.",
         "Uma cobra nada junto ao barco. Você se inclina para enxergar melhor o desenho das escamas. Na margem, um tronco abre um olho. Num pulo você endireita as costas. Há quanto tempo aquele jacaré está observando você?",
         "A água quase sempre está presente e pesa na leitura. Bichos em água barrenta falam de emoções ou relações difíceis de ler; em água limpa, de um perigo que você já está enxergando. Se você estava nadando, o sonho pergunta quão exposto você se sente. Veja [cobra e água](/dreams/snake-and-water) e [crocodilo na água](/dreams/crocodile-in-water)."
       ],
@@ -1868,6 +1916,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-frog": {
     "sections": {
       "introduction": [
+        "Sonhar com uma cobra e um sapo pode indicar uma transformação forçada onde algo que você considera frágil precisa resistir a uma ameaça externa. A imagem da cobra, que se enrola ao redor, sugere um medo de perder o controle sobre algo pequeno e delicado, como uma amizade recente ou um projeto novo.",
+        "Por outro lado, ver o sapo dentro ou sobre a cobra pode mostrar que essa vulnerabilidade encontrou uma fonte de força inesperada. Você pode estar sentindo que, apesar de parecer pequeno, seu instinto de sobrevivência é mais forte do que parece. O sonho não define o futuro, mas reflete como você lida com a incerteza de proteger seus valores frente a pressões que parecem grandes demais.",
         "Você se abaixa para gravar o coro dos sapos na lagoa. Pelo fone só dá para ouvir o atrito da sua jaqueta. Uma cobra desliza entre duas folhas. Seu dedo para sobre o botão vermelho. Para onde será que pulou o sapinho menor?",
         "Se a cobra pega o sapo, muita gente sente pena do bicho menor, o que pode refletir preocupação com algo frágil: um hábito novo, um namoro no começo, um filho, um plano cheio de esperança. Se o sapo escapa, o sonho celebra a capacidade de se adaptar. Veja [sapo](/dreams/frog) e [sapo que se transforma](/dreams/frog-turning-into-something)."
       ],
@@ -1946,6 +1996,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "earthquake-and-tsunami": {
     "sections": {
       "introduction": [
+        "Sonhar com um terremoto seguido de um tsunami sugere uma instabilidade súbita que solta uma onda de emoção ou uma crise que dispara a resposta seguinte. Essa sequência violenta indica que algo firme na sua rotina foi abalado de repente, criando uma situação de caos iminente onde nada parece estar seguro.",
+        "A sensação de pânico inicial pode refletir o medo de perder o controle diante de uma mudança inesperada. Já a sensação de poder da onda que vem depois pode mostrar a sua capacidade natural de reagir rápido a pressões externas, transformando o caos em movimento.",
         "Você está no corredor recolhendo os cacos de uma tigela que caiu durante o terremoto. O chão finalmente parou de tremer. Da varanda o vizinho pede que você olhe para o mar. No lugar onde os barcos balançavam há âncoras deitadas na areia.",
         "A dupla costuma surgir depois de um golpe real — um término, uma demissão, um diagnóstico, uma briga de família —, quando o primeiro impacto passou mas a onda emocional ainda está a caminho. Se você viu notícias de desastres recentes, o sonho pode ser mais digestão do que recado. Veja [terremoto](/dreams/earthquake) e [tsunami](/dreams/tsunami)."
       ],
@@ -2025,6 +2077,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "ghost-and-demon": {
     "sections": {
       "introduction": [
+        "Sonhar com fantasmas e demônios sugere que o medo do passado encontrou uma ameaça mais escura, revelando lembranças e culpas mal resolvidas que pairam no ar. Essa imagem não é apenas sobre medo espiritual, mas sobre como o subconsciente projeta uma ansiedade profunda sobre eventos não encerrados. Você pode sentir como se velhos fantasmas estivessem observando suas ações atuais, criando uma atmosfera de perseguição constante e sem saída.",
+        "Do lado de fora, a sensação é de terror e medo imediato, como se uma força invisível cercasse cada movimento. Do lado de dentro, a vergonha e o remorso podem ser os verdadeiros vilões, transformando um erro antigo em um demônio que impede a liberdade. Dois sentimentos diferentes mudam totalmente a leitura: o medo externo explica o pânico visceral, enquanto a culpa interna revela que o terror real vem da incapacidade de perdoar ou esquecer, mantendo o pesadelo vivo.",
         "Você ouve os chinelos do seu avô arrastando pelo corredor. Sorri ao reconhecer o passo. Alguém ao seu lado cochicha que é um demônio. O barulho continua exatamente igual, mas você já não tem coragem de abrir a porta.",
         "Vale saber que essas experiências são comuns e muitas vezes ligadas ao funcionamento do sono. Muitas «presenças» acontecem na beira do adormecer, durante a [paralisia do sono](/dreams/sleep-paralysis) ou as [alucinações hipnagógicas](/dreams/hypnagogic-hallucinations). Reconhecer isso diminui o medo sem apagar o sentido do que foi vivido."
       ],
@@ -2104,6 +2158,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "shark-and-crocodile": {
     "sections": {
       "introduction": [
+        "Sonhar com tubarão e jacaré costuma refletir um medo profundo de estar cercado por ameaças que se alimentam da sua vulnerabilidade. A presença desses animais juntos sugere que você pode sentir-se pressionado por forças opostas que não permitem qualquer fuga ou refúgio seguro.",
+        "A sensação de impotência diante do predador de água doce pode indicar que você sente que não consegue controlar uma situação que ameaça sua estabilidade emocional. Por outro lado, o instinto de defesa contra o predador marinho pode mostrar o seu esforço para proteger o que é seu contra ataques que vêm de lugares inesperados.",
         "Um tubarão passa por baixo do cais. Você procura com o pé o degrau da escada e recua na hora. Entre os juncos da margem, os olhos de um jacaré aparecem rente à água. Será que existe outra escada do lado de terra?",
         "Esse sonho costuma vir em fases de estresse forte: conflito no trabalho e em casa, aperto financeiro junto com preocupação de saúde, ou uma relação hostil por vários lados. Se os predadores brigam entre si, pode tratar-se de rivais cujo conflito respinga em você. Veja [ataque de tubarão](/dreams/shark-attack) e [ataque de crocodilo](/dreams/crocodile-attack)."
       ],
@@ -2183,6 +2239,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "shark-and-dolphin": {
     "sections": {
       "introduction": [
+        "Sonhar com um tubarão e um golfinho juntos sugere que você vive uma realidade onde perigos reais convivem com momentos de proteção inesperada. Esse cenário indica que, mesmo em situações onde se sente ameaçado, pode haver uma força salvadora presente no próprio ambiente que o rodeia.",
+        "A imagem do predador alerta para medos de ser ferido ou abandonado, enquanto a presença do animal gentil convida a confiar na própria capacidade de superação. Você precisa equilibrar a vigilância necessária com a abertura para aceitar que o apoio pode surgir da própria fonte da dificuldade.",
         "Alguém grita na praia que viu um golfinho. Todo mundo corre para a água. Você acaba de largar a toalha quando uma menina aponta para outra barbatana e pergunta se pode ser um tubarão. Você fica esperando a próxima onda.",
         "Há muitas histórias de golfinhos afastando tubarões de nadadores, e muita gente sonha exatamente isso. Costuma refletir ajuda chegando — um amigo, uma intuição, um momento de clareza — quando você se sente exposto. Se os golfinhos não conseguem proteger, o sonho fala do medo de que o apoio não baste. Veja [nadar com golfinhos](/dreams/swimming-with-dolphins) e [nadar com tubarões](/dreams/swimming-with-sharks)."
       ],
@@ -2262,6 +2320,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "snake-and-tiger": {
     "sections": {
       "introduction": [
+        "Sonhar com uma cobra e um tigre juntos sugere que você está lidando com duas formas de poder que se chocam dentro da sua vida. A cobra representa uma inteligência calculadora que observa e planeja, enquanto o tigre simboliza uma força bruta impulsiva que age sem pensar.",
+        "O medo de um ataque silencioso pode refletir o descontentamento com uma pessoa que critica por trás das costas, gerando uma insegurança constante. Por outro lado, a aversão ao confronto aberto pode indicar que você se sente sobrecarregado pela exigência de agir imediatamente, o que causa uma ansiedade paralisante. Ambos os sentimentos mostram como você tenta equilibrar sua mente lógica contra seus impulsos.",
         "O tigre ocupa o visor inteiro da câmera. Você prende a respiração até ele olhar na sua direção. Ao ampliar a foto, descobre no canto uma cobra tão perto do seu sapato que dá para ver a costura do couro.",
         "A cena mais comum é a briga, e quem vence mostra que tipo de poder está mandando agora. Se ganha o tigre, talvez seja hora de ser direto; se ganha a cobra, jogo de cintura e resistência podem valer mais que força. Para uma dupla parecida, veja [leão e cobra](/dreams/lion-and-snake); para rivalidade entre felinos, [leão e tigre](/dreams/lion-and-tiger)."
       ],
@@ -2341,6 +2401,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "music": {
     "sections": {
       "introduction": [
+        "Sonhar com música pode indicar que você está buscando um lugar seguro para expressar sentimentos e memórias que nem sempre saem à tona. Às vezes, o som preenche espaços vazios e dá a sensação de não estar sozinho, servindo como companhia durante momentos de confusão.",
+        "A escolha de um instrumento próprio revela vontade de ser ouvido e ter uma voz única. Por outro lado, um som distorcido ou forçado pode mostrar resistência em se expor, sugerindo que você ainda hesita em abandonar o silêncio para falar sobre o que sente.",
         "Na fila do mercado começam a tocar os primeiros acordes de uma música. Você ainda não lembra o título, mas seus dedos já marcam o ritmo no carrinho. De repente vem o cheiro do carro em que seu pai levava você para a natação.",
         "O cenário muda a leitura: música em um [casamento](/dreams/wedding), em uma [igreja](/dreams/church), saindo do [celular](/dreams/phone) ou no canto de um [pássaro](/dreams/singing-bird) participa de histórias diferentes. Se lembrar de uma frase da letra, registre só o que apareceu no sonho, sem completar as partes que faltam depois de acordar.",
         "O cenário muda a leitura: música em um [casamento](/dreams/wedding), em uma [igreja](/dreams/church), saindo do [celular](/dreams/phone) ou no canto de um [pássaro](/dreams/singing-bird) participa de histórias diferentes. Se lembrar de uma frase da letra, registre só o que apareceu no sonho, sem completar as partes que faltam depois de acordar."
@@ -2433,6 +2495,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
+        "Sonhar com um cisne dourado sugere que algo de grande valor dentro de você está finalmente sendo reconhecido pelo mundo. Esse momento de brilho indica que uma qualidade rara, talvez guardada por muito tempo, ganhou a liberdade de se expressar com clareza. Você pode sentir como se uma coroa de admiração caísse sobre suas ações, transformando o esforço silencioso em algo admirado.",
+        "A sensação de poder pode estar ligada à confiança de que sua essência não será ignorada. Já o medo de perder esse tesouro pode refletir a ansiedade de que essa beleza exige cuidado e não pode ser desperdiçada. Dois sentimentos opostos emergem aqui: a gratidão por ser visto e o receio de que esse reconhecimento venha com um custo emocional alto que você talvez não tenha previsto.",
         "No lago nada um cisne dourado. Você pega o celular, mas na tela aparece uma ave branca comum. É só baixar a mão que a plumagem volta a brilhar. Você chama alguém da outra margem. Nos poucos minutos que a pessoa leva para atravessar a ponte, o sol se esconde atrás do telhado do galpão de barcos. Agora o cisne também parece branco para você. O que faz mais falta, aquela luz ou alguém que tivesse chegado a tempo de vê-la?"
       ],
       "general": [
@@ -2493,6 +2557,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
+        "Sonhar com uma vaca voando sugere a descoberta de um poder dentro de você que permite superar obstáculos que antes pareciam intransponíveis. Essa imagem evoca a sensação de alucinar e encontrar uma liberdade inesperada, como se as barreiras que você construiu ou que a vida impôs se dissolvessem magicamente.",
+        "A presença dela no trem pode refletir como você carrega a esperança de que uma mudança acontecerá mesmo enquanto está preso à rotina. A alegria de ver algo impossível acontece indica que você está pronto para aceitar que suas próprias ações podem criar essa realidade, transformando o impossível em possível através da sua imaginação e força.",
         "Uma vaca passa pela janela do trem. Ela mastiga olhando para você. Nada de extraordinário até você perceber que o trem está cruzando uma ponte altíssima e a vaca continua voando na altura da janela. Uma criança no banco da frente acena para ela. Quando você também levanta a mão, a vaca muda de direção e desliza sobre o rio. Você olha em volta à procura de alguém que tenha visto a mesma coisa. Como é que ninguém naquele vagão parece espantado?"
       ],
       "general": [
@@ -2553,6 +2619,8 @@ export const EDITED_PT: Record<string, EntryL10nOverride> = {
   "garden": {
     "sections": {
       "introduction": [
+        "Sonhar com um jardim cultivado sugere que você está investindo tempo e paciência para criar algo duradouro dentro de si mesmo. As plantas que florescem indicam que as suas ações são reconhecidas e dão frutos, enquanto as que murcham mostram onde sua atenção precisa ser redirecionada. Este cenário reflete a necessidade de gerenciar o seu próprio espaço interno com sabedoria e discernimento.",
+        "A alegria de ver as flores pode celebrar as conquistas recentes do seu esforço pessoal, mas a preocupação com o que falta crescer revela a ansiedade de não alcançar todos os objetivos esperados. Você pode sentir orgulho da manutenção que faz, ao mesmo tempo que teme que a falta de cuidado em certas áreas enfrente o crescimento natural e resulte em desânimo.",
         "No jardim da sua avó ainda está o regador amassado. Você quer molhar as flores perto do portão, mas o caminho de pedrinhas sumiu. Alguém plantou feijão ali. É preciso pular os barbantes para chegar à árvore onde ficava o balanço. Uma menina que você nunca viu está ajoelhada junto ao tronco, fincando plaquinhas com nomes de plantas na terra. Ela oferece a você um lápis verde que acabou de apontar. O que escrever na única plaquinha que ainda está em branco?"
       ],
       "general": [

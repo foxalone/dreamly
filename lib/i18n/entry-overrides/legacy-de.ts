@@ -71,6 +71,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "mother-and-father": {
     "sections": {
       "introduction": [
+        "Der Traum von Mutter und Vater zeigt oft, wie stark du dich an die Herkunft bindest und welche Muster aus der Kindheit noch auf dich wirken. Diese Bilder spiegeln häufig deine innere Autorität wider, die teilweise auf der kindlichen Unterordnung beruht, während gleichzeitig der starke Wunsch nach Fürsorge und Schutz präsente bleibt.",
+        "Je nachdem, wie die Eltern in der Szene interagieren, deutet dies auf unterschiedliche innere Konflikte hin. Wenn sie sich scheiden oder bekämpfen, kannst du unsicher sein, ob du dich auf das richtige Elternteil verlassen kannst, was dich in der Zukunft vor unvorhersehbaren Zuständen zurückschrecken lässt. Stehen sie jedoch harmonisch nebeneinander, deuten sie oft auf ein stabiles Gefühl der Sicherheit hin, das dich in schwierigen Zeiten stark unterstützt. Beide Szenen zeigen, dass deine aktuelle Sicherheit stark von der Vergangenheit und der inneren Autorität beeinflusst wird.",
         "Deine Mutter bittet dich, deinem Vater zu sagen, dass der Tee fertig ist. Er sitzt direkt neben ihr. Als du vom Stuhl rutschst, klappert etwas in der Tasche deiner alten Schulhose. Es ist der Autoschlüssel, mit dem du heute Morgen zur Arbeit gefahren bist.",
         "Die Stimmung der Szene prägt die Bedeutung. Eltern in Frieden können Sehnsucht nach Stabilität oder Dankbarkeit spiegeln. Streitende Eltern wiederholen oft Spannungen, die du als Kind aufgenommen hast, oder bilden Konflikte in heutigen Beziehungen ab. Erscheinen bereits verstorbene Eltern gemeinsam, kann das tief tröstlich sein und mit Trauer zusammenhängen; siehe [Besuchsträume](/dreams/visitation-dreams)."
       ],
@@ -148,6 +150,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "being-chased-and-flying": {
     "sections": {
       "introduction": [
+        "Der Traum, dass du verfolgt wirst und gleichzeitig fliegst, zeigt oft, wie du dich selbst aus einer schmerzhaften Situation herausbegeben willst. Du suchst dabei nicht nur nach einer schnellen Flucht, sondern hoffst auch, dass die Situation automatisch von selbst vorbei ist, ohne dass du aktiv etwas tun musst. Dieser Konflikt zwischen dem Drängen und dem Fliegen deutet auf eine innere Spannung hin, die dich zwängt, sich aber gleichzeitig in die Höhe zu erheben.",
+        "Zwei unterschiedliche Gefühle können hier die Deutung grundverschieden verändern. Wenn dir der Fluchtdruck überwältigend wirkt und du panisch bist, deutet dies auf eine tief sitzende Angst hin, dass etwas dich vernichten könnte, bevor du das Ziel erreichst. Fühlst du dich hingegen frei und glücklich, während du davon trägst, zu entkommen, signalisiert das eher eine gesunde Selbstverteidigung, bei der du deine Energie für etwas Positives nimmst. Die wichtigste Frage bleibt dabei, ob du dich im Flug wirklich sicher fühlst oder ob der Drang, zu entkommen, dich noch immer quält.",
         "Hinter dir rennt jemand so schnell die Treppe herunter, dass du das Kleingeld in seiner Tasche klirren hörst. Du verfehlst die letzte Stufe und schwebst über einen Lieferwagen hinweg. Die Schritte verstummen. Deine Beine strampeln noch immer in der Luft, als könntest du jeden Moment auf den Asphalt fallen.",
         "Die Art des Fliegens verrät viel. Hoch und ruhig zu fliegen, spricht für Zuversicht und einen echten Perspektivwechsel. Mühsam in der Luft zu bleiben oder selbst am Himmel verfolgt zu werden, zeigt, dass Ausweichen das Problem nicht löst. Manche werden genau in diesem Moment klar; siehe [Klarträume](/dreams/lucid-dreams)."
       ],
@@ -227,6 +231,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "storm-and-tree": {
     "sections": {
       "introduction": [
+        "Ein Baum im Sturm steht oft für deine tiesten Werte, die plötzlich unter der Wut anderer leiden. Die Wurzeln, die dich festhalten sollten, schütten sich manchmal auf, weil das Wetter zu wild wird. Vielleicht fragst du dich, ob deine Familie oder deine eigenen Überzeugungen wirklich standhalten können, wenn alles um dich herum zerbröselt.",
+        "Manchmal fühlt sich diese Kraft aber auch an wie eine flexible Verformung, die nichts bricht. Wenn du den Baum als gebeugt, aber intakt siehst, könnte das bedeuten, dass du dich selbst anpassenst, ohne deine Integrität zu verlieren. Ein solches Bild zeigt oft, wie du zwischen dem Bedürfnis nach Sicherheit und der Notwendigkeit, dich zu bewegen, stehst. Es kommt darauf an, ob du dich in diesem Moment erschüttert oder bewundernd fühlst. Wenn das Erstaunen stärker ist, deutet das auf eine Stärke hin, die sich verändert, ohne zu kollabieren. Ein Gefühl der Verwirrung oder des Schocks signalisiert hingegen, dass du unsicher bist, ob deine Fundamente wirklich stabil sind.",
         "Vom Küchenfenster aus siehst du, wie der Sturm den Birnbaum fast bis zum Boden biegt. Bei jeder Böe schlägt ein Ast gegen die Scheibe. Plötzlich ist es still. Noch bevor du den abgebrochenen Ast entdeckst, denkst du an die Amseln, die im Frühjahr dort gebrütet haben.",
         "Was mit dem Baum geschieht, ist der Kern der Deutung. Biegt er sich und bleibt stehen, spricht das für Widerstandskraft. Wird er entwurzelt oder bricht, spiegelt das oft die Angst, etwas Gewachsenes zu verlieren: eine Beziehung, eine Stelle, ein Familiengefüge. Ein Blitz, der ihn spaltet, deutet auf einen plötzlichen Schock. Siehe [umstürzender Baum](/dreams/falling-tree) und [Donner und Blitz](/dreams/thunder-and-lightning)."
       ],
@@ -306,6 +312,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "teeth-and-hair": {
     "sections": {
       "introduction": [
+        "Zähne und Haare im Traum stehen oft für das, was deine Lebenskraft und Lebensfreude ausmacht. Wenn du sie verlierst, signalisiert das meist, dass du Angst hast, zu alt zu werden oder deine Kontrolle über das Leben zu verlieren.",
+        "Ein dunkler Schleier vor den Zähnen zeigt oft eine tiefe Unsicherheit über die Zukunft, während ein plötzlicher, schmerzhafter Verlust eher auf einen inneren Druck hinweist, der dich dazu bringt, dich selbst zu verängstigen. Beide Gefühle können dich dazu bringen, die Ängste zu ignorieren, die du eigentlich trugst.",
         "Du beugst dich übers Waschbecken und ziehst ein Büschel Haare aus dem Abfluss. Etwas Hartes klirrt auf dem Porzellan. Zwischen den Haaren steckt ein Zahn. Gerade als deine Zunge die Lücke findet, klopft jemand an die Tür. Für das Familienfoto fehlst nur noch du.",
         "Diese Träume häufen sich in Übergängen – runder Geburtstag, Trennung, neue Stelle, Zeiten von Erschöpfung oder Krankheit – und in Phasen, in denen man viel beobachtet wird. Selten geht es um die tatsächliche Zahn- oder Haargesundheit, auch wenn es vernünftig ist, echte Beschwerden abzuklären. Siehe [Zähne fallen aus](/dreams/teeth-falling-out) und [Haare fallen aus](/dreams/hair-falling-out)."
       ],
@@ -385,6 +393,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "fish-and-water": {
     "sections": {
       "introduction": [
+        "Ein Traum mit Fisch und Wasser zeigt oft ein Leben, das sich vor allem in deinen Gefühlen entwickelt. Hier stehen die Fülle deiner Gedanken und die vielen neuen Möglichkeiten im Vordergrund. Die Klarheit oder Trübung dieses Wassers spiegelt jedoch genau an, wie durchsichtig oder verwirrt deine innere Welt gerade ist.",
+        "Dieses Bild kann eine tiefe Unsicherheit über deine kreative Kraft verdeutlichen, wenn du dich fragst, ob deine Ideen wirklich ankommen. Manchmal deutet es aber auch auf eine gesunde, trübesen Schutz hin, der deine Energie bewahrt. Da du beide Seiten deiner Persönlichkeit triffst, hängt die Bedeutung davon ab, ob du dich mehr auf die Energie oder auf die Verwirrung konzentrierst.",
         "Im Bus hältst du eine durchsichtige Tüte mit einem Fisch auf dem Schoß. In jeder Kurve fängst du die Bewegung des Wassers mit beiden Händen ab. Beim Aussteigen spürst du einen Tropfen am Knie. Die Tüte ist undicht. Der Fisch schwimmt seelenruhig weiter.",
         "Der Zustand von beidem erzählt die Geschichte. Gesunde Fische in klarem Wasser fühlen sich oft nach Fluss und Wohlbefinden an. Trübes oder seichtes Wasser verändert das Bild: Fische, die in schmutzigem Wasser leiden, können Kreativität oder Beziehungen in einem verwirrenden Umfeld spiegeln, der Fisch auf dem Trockenen das Gefühl, fehl am Platz zu sein. Siehe [klares Wasser](/dreams/clear-water) und [schmutziges Wasser](/dreams/dirty-water)."
       ],
@@ -464,6 +474,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "lion-and-snake": {
     "sections": {
       "introduction": [
+        "Ein Löwe, der eine Schlange angrifft, zeigt oft, dass du Mut hast, auch wenn du dich unsicher fühlst. Die Schlange steht für etwas, das du nicht sofort erkennst, wie eine versteckte Gefahr oder jemanden, der dich manipulieren will. Ein Löwe dagegen steht für deine innere Kraft, die selbst in dunklen Momenten noch da ist.",
+        "Dass ein Löwe eine Schlange frisst, kann bedeuten, dass deine Stärke genau dem entgegensteht, was du am meisten bangst. Vielleicht hast du die Angst, dass etwas Schlechtes auf dich zukommt, oder du fürchtest, dass deine Autorität bedroht wird. Das Bild sagt aber auch, dass du das kontrollieren kannst, wenn du bereit bist, deine Kraft einzusetzen.",
         "Mitten auf dem Weg bleibt der Löwe stehen. Du wartest auf ein Brüllen. Stattdessen weicht er einen Schritt zurück. Erst jetzt erkennst du die sandfarbene Schlange, die sich langsam durch seinen Pfotenabdruck schiebt. Genau dort wolltest du gerade deinen eigenen Fuß hinsetzen.",
         "Siegt der Löwe, spiegelt der Traum zurückkehrendes Vertrauen oder eine Autorität, die Grenzen setzt. Beißt die Schlange den Löwen, zeigt sich die Angst, dass Stolz, Ruf oder eine starke Stellung für etwas Kleines, Giftiges anfällig sind – »viele Hunde sind des Hasen Tod«, und manchmal genügt eine einzige Schlange. Siehe [Löwe](/dreams/lion) und [Schlangenbiss](/dreams/snake-bite)."
       ],
@@ -543,6 +555,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "cat-and-bird": {
     "sections": {
       "introduction": [
+        "Wenn du einem Vogel die Gefahr durch eine Katze aushelfst, zeigt das oft, dass du dich stark um Schutzbedürftige kümmern willst. In diesem Moment trittst du als rettender Hüter auf, der einem anderen Wesen den Tod ersparen möchte. Die Situation birgt aber auch einen inneren Konflikt zwischen deinem Wunsch nach Hilfe und der Angst, selbst in die Enge getrieben zu werden. Vielleicht fürchtest du, dass dein Eingreifen die Aufmerksamkeit der Bedrohung auf dich lenkt, sodass du keine eigene Sicherheit mehr hast.",
+        "Zwei Gefühle können diese Deutung komplett ändern. Fühlst du dich stark und gewaltig, deutet der Traum auf eine echte, mutige Tat hin, die dich gegen eine echte Gefahr verteidigt. Fühlst du dich jedoch unsicher oder klein, könnte der Traum zeigen, dass du dich selbst überfordern, indem du Verantwortung übernimmst, die du nicht tragen kannst.",
         "Deine Katze duckt sich vor dem Futterhäuschen. Du klopfst gegen die Scheibe, um den Spatz zu warnen. Er fliegt auf. Die Katze sieht dich so verblüfft an, dass du plötzlich merkst, wie dir die Wärme ins Gesicht steigt.",
         "Dein Gefühl entscheidet. Wolltest du, dass der Vogel entkommt, schützt der Traum vielleicht eine verletzliche Hoffnung. Hast du dich mit der Katze identifiziert, zeigt sich womöglich ein Ehrgeiz, der etwas verfolgt, das immer wieder wegfliegt – und das Sprichwort vom Spatz in der Hand und der Taube auf dem Dach wird zur Frage: Was würdest du loslassen für das, was noch in der Luft ist? Siehe [Katze](/dreams/cat) und [Vogel](/dreams/bird)."
       ],
@@ -621,6 +635,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "cat-and-rat": {
     "sections": {
       "introduction": [
+        "Katzen und Ratten in einem Traum spiegeln oft eine Spannung wider, bei der du jemanden kontrollieren willst, der sich doch immer wieder entwand. Dieses Bild passt gut dazu, wenn du dich in der Arbeit oder im privaten Leben ständig darum bekämpfst, eine Situation unter Kontrolle zu bringen, die sich einfach mehr und mehr aus der Hand rutscht.",
+        "Je nachdem, ob du die Katze oder die Ratte siehst, ändert sich die Deutung grundlegend. Sehnst du dich nach der Katze, kämpfst du vielleicht gegen eine Angst an, die aus dem Griff gerät, und willst sie zurückholen. Sehnst du dich nach der Ratte, suchst du eher nach einer Lösung für ein echtes Problem, das dir nicht ausweichen will. Beide Gefühle zeigen, dass du nicht nur die Situation, sondern auch dein eigenes Verhalten in der Auseinandersetzung spürst.",
         "Seit drei Nächten hält die Katze vor dem Küchenschrank Wache. Endlich rückst du den Schrank von der Wand. Die Ratte huscht zwischen deinen Füßen hindurch. Die Katze sitzt immer noch vor demselben Loch und lässt es keine Sekunde aus den Augen.",
         "Der Ausgang ist der Schlüssel. Fängt die Katze die Ratte, wird eine lästige Angelegenheit wohl endlich erledigt. Entkommt die Ratte oder trickst sie die Katze aus, zeigt sich der Frust über ein Problem, das wächst, während man ihm hinterherläuft. Jagt die Ratte die Katze, ist die Ordnung verkehrt – oft, wenn etwas Kleines zu groß geworden ist. Für viele Ratten im Haus siehe [Ratten im Haus](/dreams/rats-in-the-house)."
       ],
@@ -699,6 +715,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "lion-and-tiger": {
     "sections": {
       "introduction": [
+        "Ein Traum mit Löwe und Tiger zeigt oft, dass zwei starke Seiten in dir aufeinandertreffen. Der Löwe steht für eine klare Autorität und ein offenes Ehrgeiz, während der Tiger das verborgene, wilde Instinkt repräsentiert. Diese beiden Tierarten stehen für völlig unterschiedliche Arten von Macht, die sich in derselben Situation begegnen.",
+        "Solche Träume können bedeuten, dass du zwischen zwei gegensätzlichen Drängen ringst. Vielleicht möchtest du einerseits die Ordnung und das öffentliche Image der Führungskraft, andererseits aber auch deine wilde, intuitive Seite nicht unterdrücken. Es geht oft um einen inneren Konflikt zwischen dem Wunsch, kontrolliert und sichtbar zu sein, und dem Bedürfnis, rein und spontan zu bleiben.",
         "Am einzigen Wasserloch im Park warten ein Löwe und ein Tiger. Der Löwe tritt zur Seite. Der Tiger trinkt ein paar Schlucke und macht Platz. Du lässt die Kamera sinken. Du warst eigentlich gekommen, um einen Kampf zu fotografieren.",
         "Entscheidend ist, was die Tiere tun. Gehen sie ruhig nebeneinander, arbeiten Selbstvertrauen und Instinkt zusammen. Kämpfen sie, inszeniert der Traum eine Rivalität – zwei Chefs, zwei Familienmitglieder oder deine öffentliche Rolle gegen einen privaten Antrieb. Jagen beide dich, kommt Druck von mehreren Seiten; wie Verfolgungsträume funktionieren, erklärt die Seite [Verfolgung](/dreams/being-chased)."
       ],
@@ -776,6 +794,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "snake-and-crocodile": {
     "sections": {
       "introduction": [
+        "Ein Traum von Schlange und Krokodil zeigt oft eine doppelte Gefahr, die von zwei unterschiedlichen Seiten her kommt. Die Schlange steht meist für versteckten Verrat oder einen Betrug, der sich langsam und schleichend in deiner Umgebung entwickelt. Das Krokodil hingegen verkörpert eine elementare, aber bedrohliche rohe Kraft, die in einem emotionalen Zustand lauert und unkontrollierbar wirkt.",
+        "Diese beiden Bilder verändern die Deutung grundlegend, weil sie unterschiedliche Ursachen für deine Ängste widerspiegeln. Wenn die Schlange im Vordergrund steht, deutet der Traum eher auf eine konkrete, manipulierende Person oder ein vertrauliches Geheimnis hin, das dich aus dem Unbekannten in eine bekannte Falle lockt. Steht das Krokodil hingegen im Fokus, liegt die Gefahr oft in einer eigenen inneren Energie, die über deine Kontrolle hinausgeht und dich überwältigt, ohne dass ein konkreter Täter da ist.",
         "Eine Schlange gleitet neben deinem Boot her. Du lehnst dich weit hinaus, um ihre Zeichnung zu erkennen. Da öffnet der Baumstamm am Ufer ein Auge. Mit einem Mal sitzt du kerzengerade da. Wie lange hat dich das Krokodil schon beobachtet?",
         "Wasser gehört fast immer dazu – und es zählt. Reptilien in trübem Wasser deuten auf Gefühle oder Beziehungen, die schwer zu durchschauen sind; in klarem Wasser auf eine Gefahr, die du schon siehst. Bist du geschwommen, fragt der Traum, wie ausgeliefert du dich fühlst. Siehe [Schlange und Wasser](/dreams/snake-and-water) und [Krokodil im Wasser](/dreams/crocodile-in-water)."
       ],
@@ -854,6 +874,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "snake-and-frog": {
     "sections": {
       "introduction": [
+        "Ein Traum mit einer Schlange und einem Frosch deutet oft auf eine Situation hin, in der eine kleine Veränderung die innere Empfindsamkeit bedroht oder eine Neugründung erfordert, die vorher keine Chance hatte. Die Schlange symbolisiert hier meist eine Gefahr, die sich als etwas Unbeachtetes oder Schleichendes anfühlt, während der Frosch die verletzliche Seite des eigenen inneren Lebens darstellt, die nun offen ist.",
+        "Diese beiden Bilder können je nach Deutung ganz unterschiedliche Gefühle widerspiegeln, die deine aktuelle Lage prägen. Wenn du dich vor der Schlange fürchtest, liegt der Fokus auf der Angst vor dem Verlust deiner bisherigen Stabilität und dem Gefühl, aus der Sicherheit herausgezogen zu werden. Fühlst du dich hingegen von der Veränderung unterstützt, zeigt das Froschbild eher einen überwältigenden Neuanfang, bei dem du bereit bist, dich neuen Bedingungen zu stellen. Die Deutung hängt davon ab, ob das Gefühl der Bedrohung oder des Wachstums stärker ist. Eine Bedrohung deutet darauf hin, dass du dich vor dem Verschwinden deiner bisherigen Identität fürchtest, während ein Gefühl des Wachstums zeigt, dass du die Veränderung als notwendig und sogar bereichernd erinnerst.",
         "Du gehst in die Hocke, weil du das Konzert der Frösche am Teich aufnehmen willst. Im Kopfhörer hörst du nur noch das Rascheln deiner Jacke. Zwischen zwei Seerosen bewegt sich eine Schlange. Dein Finger schwebt über der roten Taste. Plötzlich möchtest du lieber wissen, wohin der kleinste Frosch gesprungen ist.",
         "Packt die Schlange den Frosch, empfinden viele Mitleid mit dem kleineren Tier – das kann Sorge um etwas Zerbrechliches spiegeln: eine neue Gewohnheit, eine junge Beziehung, ein Kind, einen hoffnungsvollen Plan. Entkommt der Frosch, feiert der Traum Anpassungsfähigkeit. Siehe [Frosch](/dreams/frog) und [Frosch verwandelt sich](/dreams/frog-turning-into-something)."
       ],
@@ -932,6 +954,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "earthquake-and-tsunami": {
     "sections": {
       "introduction": [
+        "Ein Erdbeben im Traum steht oft für einen unerwarteten Schock, der dein stabilen Lebensrhythmus plötzlich in Schwingung bringt. Diese plötzliche Instabilität wirkt wie ein innerer Sturm, der deine bisherigen Überzeugungen erschüttert und dich zwingt, deine Grundlage zu hinterfragen.",
+        "Die dazugekommende Flut kann symbolisieren, wie diese Verunsicherung Gefühle oder Gedanken überflutet, die du bisher unterdrückt hast. Vielleicht hast du lange Zeit eine Welle an Belastungen in dir aufgespeichert, die nun an die Oberfläche drängt. Oft liegt der Kern in der Angst vor dem Zusammenbruch der eigenen Ordnung, während gleichzeitig ein tieferes Bedürfnis nach Veränderung lauert. Die Deutung hängt davon ab, ob das Vorgehen als überwältigend empfinden wird oder als notwendige Reinigung, die alte Strukturen auflöst.",
         "Du kniest im Flur und sammelst die Scherben einer Schale ein, die beim Erdbeben vom Regal gefallen ist. Endlich wackelt der Boden nicht mehr. Da ruft dein Nachbar vom Balkon, du sollst zum Meer schauen. Wo eben noch die Fischerboote schaukelten, liegen jetzt die Anker im Sand.",
         "Das Paar erscheint oft nach einem echten Einschnitt – Trennung, Kündigung, Diagnose, Familienstreit –, wenn der erste Schlag vorbei ist, die emotionale Welle aber noch kommt. Hast du kürzlich Katastrophenbilder gesehen, verarbeitet der Traum womöglich eher diese als eine Botschaft. Siehe [Erdbeben](/dreams/earthquake) und [Tsunami](/dreams/tsunami)."
       ],
@@ -1011,6 +1035,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "ghost-and-demon": {
     "sections": {
       "introduction": [
+        "Ein Geist oder ein Dämon im Traum steht oft für eine dunkle Erinnerung, die noch nicht verhandelt ist. Diese schwebenden oder greifenden Wesen können zeigen, wie alt und festgefahren ein Trauma ist, das du längst nicht mehr als Teil deiner Geschichte betrachtest. Es ist als hätte eine alte Nacht dich plötzlich wieder heimsucht, als ob Vergangenheit und Gegenwart sich überschneiden würden.",
+        "Der Unterschied zwischen einem harmlosen Geist und einem bösen Dämon hängt davon ab, was dich gerade beschäftigt. Ein Geist deutet meist auf eine leise, aber anhaltende Verwirrung hin, die dich daran hindert, voranzuschreiten. Ein Dämon hingegen signalisiert eine tiefe Schuldgefühle, die dich in den eigenen Schatten stellen und lähmen. Beide Figuren zeigen an, dass du dich nicht mehr sicher fühlst, ob du die Vergangenheit wirklich hinter dir gelassen hast.",
         "Du hörst die Pantoffeln deines Großvaters über die Dielen im Flur schlurfen. Du lächelst, weil du seinen Schritt sofort erkennst. Dann flüstert jemand neben dir, da draußen sei ein Dämon. Die Schritte klingen noch genauso wie vorher, aber jetzt traust du dich nicht mehr an die Tür.",
         "Wichtig zu wissen: Solche Erfahrungen sind häufig und oft mit der Physiologie des Schlafs verknüpft. Viele »Anwesenheiten« treten an der Schwelle zum Schlaf auf, bei [Schlafparalyse](/dreams/sleep-paralysis) oder [hypnagogen Halluzinationen](/dreams/hypnagogic-hallucinations) – der Alb auf der Brust ist ein altes Bild dafür. Das zu wissen, mindert die Angst, ohne dem Erlebten die Bedeutung zu nehmen."
       ],
@@ -1090,6 +1116,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "shark-and-crocodile": {
     "sections": {
       "introduction": [
+        "Eine Begegnung mit Haien und Krokodilen deutet oft auf eine überwältigende emotionale Gefahr hin, die von mehreren Seiten gleichzeitig eintritt. Es fühlt sich an, als stünde man in tieferem Wasser, doch die gefährlichen Wesen nähern sich plötzlich ohne Warnung. Diese Situation spiegelt oft den inneren Konflikt wider, der entsteht, wenn man gleichzeitig von unterschiedlichen Richtungen bedroht wird, während keine sichere Basis zur Flucht existiert.",
+        "Die genaue Deutung hängt stark davon ab, ob die Angst vor den Tieren oder die Angst vor der eigenen Unfähigkeit herrscht. Wenn das Schreckgefühl stark ist, kann dies darauf hindeuten, dass man sich in einer Situation fühlt, in der man keine Kontrolle mehr besitzt und von außen bedrängt wird. Im Gegensatz dazu lässt die Angst vor dem eigenen Versagen oder dem Gefühl, nicht zu schwimmen, deuten auf ein inneres Scheitern hin, das sich als äußere Gefahr manifestiert. Beide Gefühle zeigen, dass sich die Bedrohung aus der Situation heraus entwickelt, nicht aus der eigenen Stärke.",
         "Ein Hai zieht unter dem Steg vorbei. Du tastest mit dem Fuß nach der untersten Sprosse der Leiter und ziehst ihn sofort zurück. Zwischen dem Schilf am Ufer liegen die Augen eines Krokodils knapp über dem Wasser. Zum ersten Mal fragst du dich, ob der Steg auch landwärts eine Leiter hat.",
         "Der Traum kommt oft in Zeiten starker Belastung: Konflikte im Job und zu Hause, Geldsorgen plus gesundheitliche Ängste oder eine Beziehung, die von mehreren Seiten feindselig wirkt. Kämpfen die Räuber miteinander, sind vielleicht Rivalen gemeint, deren Streit dich trifft. Siehe [Haiangriff](/dreams/shark-attack) und [Krokodilangriff](/dreams/crocodile-attack)."
       ],
@@ -1169,6 +1197,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "shark-and-dolphin": {
     "sections": {
       "introduction": [
+        "Die Begegnung mit Haien und Delfinen im selben Wasser zeigt, dass du gleichzeitig mit scharfen Bedrohungen und tiefer Freundlichkeit konfrontiert bist. Es ist ein Bild, das in dir einen Konflikt zwischen dem Drang zur Selbstverteidigung und dem Wunsch nach Verbindung widerspiegelt. Einerseits spürst du die Kälte des Raubtiers, das unsichtbar lauert, während andererseits die Wärme des Delfins dir Nähe und Sicherheit verspricht.",
+        "Diese beiden Gefühle können je nach deiner aktuellen Situation ganz unterschiedliche Deutungen annehmen. Wenn du dich überwältigt fühlst, könnte der Hai deine Unwirklichkeit über deine Grenzen markieren, während der Delfin die Notwendigkeit zeigt, diese Grenzen aufzureißen. Im Gegensatz dazu, wenn du dich stabil und sicher fühlst, spiegeln diese Tiere vielleicht deinen inneren Dialog wider, in dem du zwischen Angst vor dem Unbekannten und Freude an der Verbindung schwankst.",
         "Am Strand ruft jemand begeistert, da draußen sei ein Delfin. Alle laufen ins Wasser. Du hast gerade das Handtuch abgelegt, als hinter dir ein Kind auf eine zweite Flosse zeigt und fragt, ob das auch ein Hai sein könnte. Plötzlich wartest du auf die nächste Welle.",
         "Geschichten von Delfinen, die Haie von Schwimmern fernhalten, sind weit verbreitet, und viele träumen genau diese Szene. Sie spiegelt oft Hilfe, die kommt – ein Freund, eine Eingebung, ein klarer Moment –, wenn du dich ausgeliefert fühlst. Können die Delfine dich nicht schützen, zeigt sich die Sorge, dass Unterstützung nicht reicht. Siehe [mit Delfinen schwimmen](/dreams/swimming-with-dolphins) und [mit Haien schwimmen](/dreams/swimming-with-sharks)."
       ],
@@ -1248,6 +1278,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "snake-and-tiger": {
     "sections": {
       "introduction": [
+        "Eine Schlange neben einem Tiger zeigt oft eine Spannung zwischen einer heimlichen, aber durchdringenden Bedrohung und einer offenen, gewalttätigen Kraft. Während die Schlange für einen unsichtbaren Druck steht, der alles durchdringt, verkörpert der Tiger die direkte, kaum zu überwindende Konfrontation. Diese Kombination widerspiegelt häufig einen inneren Kampf, in dem man zwischen versteckten Manipulationen und explosivem Wutausbruch schwankt.",
+        "Die Deutung verschiebt sich, je nachdem, ob man mehr Angst vor dem unsichtbaren Gift hat oder sich durch den greifbaren Sturm überwältigt fühlt. Wenn die Schlange dominanter wirkt, deutet das oft auf eine tiefe Unsicherheit hin, die man nicht benennen kann. Ist hingegen der Tiger im Fokus, zeigt sich eher ein Kampf gegen eigene Zerstörungstrieb oder übermäßigen Eifer, der aus dem Gleichgewicht bringt.",
         "Im Sucher deiner Kamera füllt der Tiger das ganze Bild aus. Du hältst den Atem an, bis er dich direkt anschaut. Erst als du das Foto später vergrößerst, entdeckst du am unteren Rand eine Schlange. Sie lag so nah an deinem Schuh, dass man die Naht im Leder erkennt.",
         "Die häufigste Szene ist der Kampf, und der Sieger zeigt, welche Machtform gerade dominiert. Siegt der Tiger, ist vielleicht Direktheit gefragt; siegt die Schlange, zählen Geschick und Ausdauer mehr als Wucht. Ein verwandtes Paar findest du unter [Löwe und Schlange](/dreams/lion-and-snake), eine Rivalität unter Großkatzen unter [Löwe und Tiger](/dreams/lion-and-tiger)."
       ],
@@ -1327,6 +1359,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "music": {
     "sections": {
       "introduction": [
+        "Musik im Traum ist oft ein Zeichen dafür, dass du dich in einer Situation verlierst, die dir zu laut wird. Wenn du Musik hörst, die du nicht magst, könnte das bedeuten, dass du die Wahrheit von dir selbst verschweigen musst. Vielleicht fühlst du dich in einer Beziehung oder am Arbeitsplatz wie ein Fremder, der nur zur Unterhaltung da ist.",
+        "Solch ein Gefühl der Fremde kann mit der Angst zusammenhängen, dass deine eigene Stimme nicht gehört wird. Vielleicht bist du bereit, laut zu werden, aber die Unsicherheit, dass andere dich nicht verstehen, hält dich zurück. Diese innere Zerrissenheit zwischen dem Wunsch, gehört zu werden, und der Angst, aufzufallen, verändert die Deutung grundlegend. Es geht nicht darum, dass du falsch bist, sondern darum, dass du dich selbst nicht traust, laut zu werden.",
         "An der Kasse hören Sie aus einem winzigen Lautsprecher die ersten Takte eines Liedes. Sie wissen noch nicht, wie es heißt, aber Ihre Hand klopft schon den Rhythmus auf den Griff des Einkaufswagens. Plötzlich riecht es nach dem Auto, in dem Ihr Vater Sie früher zum Schwimmen gefahren hat.",
         "Beginnen Sie mit dem Schauplatz: Musik auf einer [Hochzeit](/dreams/wedding), in einer [Kirche](/dreams/church), aus einem [Telefon](/dreams/phone) oder der Gesang eines [Vogels](/dreams/singing-bird) gehört jeweils zu einer anderen Geschichte. Erinnern Sie sich an eine Textzeile, notieren Sie nur das tatsächlich Gehörte, ohne Lücken nachträglich mit dem bekannten Liedtext zu füllen.",
         "Beginnen Sie mit dem Schauplatz: Musik auf einer [Hochzeit](/dreams/wedding), in einer [Kirche](/dreams/church), aus einem [Telefon](/dreams/phone) oder der Gesang eines [Vogels](/dreams/singing-bird) gehört jeweils zu einer anderen Geschichte. Erinnern Sie sich an eine Textzeile, notieren Sie nur das tatsächlich Gehörte, ohne Lücken nachträglich mit dem bekannten Liedtext zu füllen."
@@ -1419,6 +1453,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "golden-swan": {
     "sections": {
       "introduction": [
+        "Ein goldener Schwan steht oft für einen Moment in deinem Leben, der so wertvoll ist, dass er sich erst durch das Teilen seines Wertes offenbart. Der Schwan scheint auf dem Foto weiß, weil seine wahre Farbe nur im Versuch, einen Augenblick zu teilen, sichtbar wird. Vielleicht hast du gerade etwas getan, das du als kostbar empfindest, aber du hast es noch nicht mit anderen geteilt.",
+        "Dazu kommt oft ein innerer Konflikt zwischen dem Wunsch, diesen Moment zu bewahren, und dem Drang, ihn zu zeigen. Manchmal fühlst du dich unsicher, ob dein Schatz wirklich so wertvoll ist, wie du denkst, oder ob er nur durch die Hoffnung auf Anerkennung glänzt. Die Deutung hängt davon ab, ob du dich mehr auf die Privatsphäre deines Moments konzentrieren oder auf die Notwendigkeit, ihn anderen zu zeigen, lebst.",
         "Auf dem See schwimmt ein goldener Schwan. Sie holen das Telefon heraus, doch auf dem Bildschirm erscheint ein ganz gewöhnlicher weißer Vogel. Erst als Sie die Hand sinken lassen, leuchtet sein Gefieder wieder auf. Sie rufen jemanden vom anderen Ufer herüber. In den wenigen Minuten, die er für den Weg über die Brücke braucht, verschwindet die Sonne hinter dem Dach des Bootshauses. Jetzt ist der Schwan auch für Sie weiß. Was bedauern Sie mehr, das verlorene Licht oder den fehlenden Zeugen?"
       ],
       "general": [
@@ -1479,6 +1515,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "flying-cow": {
     "sections": {
       "introduction": [
+        "Eine fliegende Kuh steht oft für eine Hoffnung, die plötzlich eine andere Form annimmt, als ihr eigentliches Wesen entspricht. Das Bild zeigt, wie etwas, das tief im Boden verwurzelt sein sollte, plötzlich in die Luft geht. Es ist eine seltene Verbindung, die die Logik herausfordert und zeigt, dass nicht alles so bleiben muss, wie es scheint. Dieses merkwürdige Phänomen deutet oft auf einen inneren Konflikt hin, bei dem eine tief sitzende Pflicht plötzlich loslässt. Vielleicht fühlst du dich als das Opfer einer Situation, die sich nicht mehr halten will. Die Kuh, als Symbol für Versorgung und Treue, hebt sich ab, weil die Last zu schwer wurde oder weil sie endlich frei werden muss.",
+        "Zwei unterschiedliche Gefühle können diese Deutung stark verändern. Wenn das Aufschweben mit Freude verbunden ist, zeigt es, dass du die alte Rolle endlich loslässt und eine neue Phase beginnst. Wenn jedoch Angst vorherrscht, bedeutet es, dass du dich vor dem Verlust der Sicherheit fürchtest. Die Kuh bleibt dann nur ein symbolischer Verlust, der unsinnig wirkt, weil sie ihren Platz nicht mehr finden kann.",
         "Am Fenster des Regionalzugs zieht eine Kuh vorbei. Sie kaut und sieht Sie an. Eigentlich nichts Besonderes, bis Sie merken, dass der Zug gerade über eine hohe Brücke fährt und die Kuh auf gleicher Höhe mit dem Fenster bleibt. Ein Kind auf dem Sitz gegenüber winkt ihr zu. Als Sie selbst die Hand heben, schwenkt sie ab und segelt über den Fluss. Sie schauen sich im Abteil um. Warum ist hier niemand so erstaunt wie Sie? Der Schaffner kontrolliert ungerührt die Fahrkarten."
       ],
       "general": [
@@ -1539,6 +1577,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "garden": {
     "sections": {
       "introduction": [
+        "Garten im Traum steht oft für einen inneren Raum, in dem du deine eigenen Gedanken und Gefühle kultivierst. Die Pflanzen dort repräsentieren deine Projekte und deine Entwicklung, wobei der Boden deine Geduld und deine Energie zeigt. Wenn du sie schützend umarmst, wächst etwas Neues, was dir vielleicht zunächst unklar ist, aber mit Geduld sichtbar wird.",
+        "Je nach Zustand des Gartens spiegelt sich dein Verhältnis zur Zukunft wider. Ein gepflegter Garten deutet auf Hoffnung hin, dass du langsam Ergebnisse sehen wirst, während ein verwilderter oder trockener Platz auf innere Unruhe zeigt. Vielleicht hast du gerade nicht genug Zeit, um zu warten, oder du fürchtest dich davor, dass deine Bemühungen nicht belohnt werden.",
         "Im Garten Ihrer Großmutter steht noch die verbeulte Gießkanne. Sie wollen die Blumen am Zaun gießen, doch der vertraute Kiesweg ist verschwunden. Zwischen den Beeten hat jemand Bohnen gepflanzt. Sie müssen über die niedrigen Schnüre steigen, um zu dem alten Baum zu gelangen, an dem früher die Schaukel hing. Dort kniet ein fremdes Kind und steckt kleine Schilder mit Pflanzennamen in die Erde. Es bietet Ihnen einen frisch gespitzten grünen Stift aus seiner Schultasche an. Was würden Sie auf das leere Schild schreiben?"
       ],
       "general": [
@@ -1598,6 +1638,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "baby-and-water": {
     "sections": {
       "introduction": [
+        "Ein Baby in Wasser zu träumen zeigt, wie verwundbar ein neues Leben wirkt, wenn es von starken, oft unbeständigen Emotionen umgeben ist. Das Kind symbolisiert hier deine eigene Anfälligkeit in einer Phase, in der du dich neu aufstellen musst, während dich große Strömungen beeinflussen.",
+        "In ruhigem Wasser deutet der Traum auf eine sanfte, schützende Entwicklung hin, die dir Zeit zur Anpassung gibt. Bei wilden Wellen spiegelt das Bild jedoch die Angst wider, dass eine neue Situation dich überrollt oder dass du dich durch die Intensität deiner Gefühle nicht ausreichend schützen kannst.",
         "Du hast das Baby gerade in die kleine Wanne gesetzt, als das Handtuch vom Hocker rutscht. Es liegt jetzt genau eine Armlänge zu weit weg. Vom Flur aus fragt eine vertraute Stimme, ob du irgendetwas brauchst.",
         "Ein zufriedenes Baby zu baden kann Nähe und alltägliche Fürsorge hervorheben. Bei einem Sturz oder Rettungsversuch treten Angst und Verantwortung nach vorn. Beginne mit dem tatsächlichen Ablauf: Wasser allein bedeutet nicht Ertrinken.",
         "Vergleiche [Baby](/dreams/baby) für die Beziehung und [Wasser](/dreams/water) für die Umgebung. Der Artikel über [Ertrinken](/dreams/drowning) passt, wenn Untertauchen und Atemnot den Traum bestimmten."
@@ -1676,6 +1718,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "cat-and-snake": {
     "sections": {
       "introduction": [
+        "Ein Traum mit Katze und Schlange zeigt oft, dass deine innere Wachsamkeit auf eine versteckte Gefahr trifft, die du zunächst nicht erkennst. Die Katze steht für deinen Schutzinstinkt und deine Intuition, während die Schlange symbolisiert, dass eine Bedrohung lauert, die du vielleicht noch nicht vollständig verstehst.",
+        "Dieses Bild kann bedeuten, dass du dich in einer Situation befindest, in der zwei gegensätzliche Kräfte in dir kämpfen. Vielleicht spürst du Unsicherheit, weil du nicht weißt, ob du die nächste Gefahr sehen kannst oder nicht. Es ist wichtig, auf deine inneren Signale zu hören, um zu verstehen, ob du dich verteidigen musst oder lieber zurückhaltend bleibst.",
         "Deine Katze sitzt mit dem Rücken zu dir auf der Schwelle. Als du über sie hinwegsteigen willst, siehst du zwischen ihren Vorderpfoten eine feine Bewegung. Du hältst mitten im Schritt inne.",
         "Stellte sich die Katze zwischen dich und die Schlange, warst du vielleicht erleichtert – oder hattest Angst um das Tier. Beschützt zu werden ist etwas anderes, als selbst schützen zu wollen. Keines der Tiere verrät zuverlässig, welchem Menschen du vertrauen kannst.",
         "Eine Katze, die unabhängig von dir jagt, erzählt eine andere Geschichte als eine, die dich verteidigt. Erinnere dich an den Ablauf, bevor du deine Verbindungen zu [Katze](/dreams/cat) und [Schlange](/dreams/snake) vergleichst."
@@ -1754,6 +1798,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "dead-rabbit": {
     "sections": {
       "introduction": [
+        "Ein totes Kaninchen in einem Traum deutet oft auf eine tiefe Trauer hin, wenn etwas Schützenswertes verloren ging, das du nicht mehr schützen konntest. Dieses Bild wirkt besonders kraftvoll, weil es den Verlust einer naiven oder fragilen Seite in dir veranschaulicht, die durch äußere Umstände zerstört wurde. Es ist ein Moment, in dem du dich über die endgültige Unmöglichkeit des Rückgangs beugen musstest.",
+        "Solche Träume können aber auch eine bewusste Abschiedsfeier sein, wenn du dich nicht mehr verletzlich fühlst und deine Anfälligkeit als Schutz gegen neue Verletzungen aufgegeben hast. Die Deutung wandelt sich je nach deiner aktuellen Stimmung: Bei innerer Verletzlichkeit deutet das tote Tier auf unausgesprochene Verluste hin, während es in einer Phase der Selbstsicherheit eher die Entscheidung signalisiert, die naiven Aspekte des eigenen Wesens zu hinterlassen. Oft ist dieses Bild ein Spiegelbild dafür, wie du selbst das Opfer einer Situation geworden bist, die du nicht kontrollieren konntest.",
         "Beim Aufräumen im Garten findest du unter der umgedrehten Schubkarre ein totes Kaninchen. Du stellst die Karre behutsam zurück und bleibst mit dem Laubrechen in der Hand daneben stehen. Wem solltest du davon erzählen?",
         "Dein eigenes Kaninchen zu erkennen kann Bindung und Verlustangst hervorheben. Ein unbekanntes Tier hinterlässt vielleicht eher einen Eindruck von Verletzlichkeit. Beginne mit diesem Unterschied: Ein geträumter Tod kündigt keinen realen Trauerfall an.",
         "Der Artikel über das [Kaninchen](/dreams/rabbit) betrachtet das lebende Tier, der über den [Tod](/dreams/death) Verlust allgemein. Hier sind eure Beziehung und dein Versuch zu helfen zentral."
@@ -1828,6 +1874,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "dog-and-snake": {
     "sections": {
       "introduction": [
+        "Ein Hund und eine Schlange zu sehen, zeigt oft, dass zwei scheinbar gegensätzliche Kräfte in einem vertrauten Umfeld aufeinandertreffen. Einerseits steht die treue, schützende Nähe einer Person, die du als sicher angrinst, andererseits birgt diese Beziehung eine laute Warnung über eine verborgene Gefahr oder einen potenziellen Verrat.",
+        "Diese beiden Bilder spiegeln oft einen inneren Konflikt wider, bei dem Vertrauen und Misstrauen gleichzeitig im Kopf mitschwimmen. Ein Gefühl der Sicherheit kann abrupt von Angst überflutet werden, wenn du bezweifeltst, dass dein Partner wirklich auf deiner Seite steht. Die Deutung verschieht sich je nachdem, ob das dominante Gefühl hereinsehend oder bedrohlich wirkt. Wenn die Nähe stärker ist, deutet dies auf eine tiefe, wenn auch komplizierte Bindung hin. Steht die Gefahr im Vordergrund, warnt der Traum eher vor einer Verletzung, die sich erst im weiteren Verlauf zeigt.",
         "Dein Hund bleibt auf der Brücke stehen. Du hörst das vertraute Klicken der Leine, die sich strafft. Erst als du zurückgehst und dich neben ihn hockst, entdeckst du die Schlange zwischen den warmen Holzplanken.",
         "Ein Hund zwischen dir und einer Schlange kann Sicherheit vermitteln. Wird er gebissen, gilt deine Sorge vielleicht ihm. Unterscheide Zuschauen, Beschütztwerden und Eingreifen: Deine Rolle verändert die Erfahrung.",
         "Die Bindung an einen bestimmten [Hund](/dreams/dog) kann wichtiger sein als das allgemeine Bild von Treue. Vergleiche [Schlange](/dreams/snake) oder [Katze und Schlange](/dreams/cat-and-snake), falls es ein anderes Tier war."
@@ -1902,6 +1950,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "hurricane": {
     "sections": {
       "introduction": [
+        "Ein Hurrikan im Traum steht oft für eine Krise, die an Kraft gewinnt, während du dich instinktiv auf die Suche nach einem sicheren Hafen begebenst. Dieses Bild spiegelt wider, wie stark die aktuelle Situation dich dazu bringt, alte Strukturen zu verlassen und in die unbekannten, aber möglicherweise stabilen Bereiche einer neuen Phase zu ziehen.",
+        "Die Deutung verschieht sich je nachdem, ob du im Sturm zerstört wirst oder in der Mitte der Welle stehst, ohne zu brechen. Wenn das Gefühl überwältigend ist, deutet dies auf eine Angst hin, dass die Macht der Umstände deine Resilienz sprengt, während die Sorge um das Leben danach darauf hindeutet, dass du dich mit der Veränderung auseinandersetzen musst.",
         "Vor dem Fenster fliegt der rote Sonnenschirm des Nachbarn vorbei, noch immer fest am Gartentisch verschraubt.",
         "Ein Hurrikan verändert eine ganze Gegend. Im Traum kann dieses Ausmaß das Gefühl abbilden, dass Zuhause, Arbeit und Beziehungen zugleich unter Druck stehen. Doch der Sturm allein erzählt noch nicht alles. Hattest du eine Warnung? Konntest du Schutz finden? Wen wolltest du in Sicherheit bringen?",
         "Ein schmaler Windtrichter passt eher zum [Tornado](/dreams/tornado), eine überwältigende Welle zum [Tsunami](/dreams/tsunami). Der allgemeinere Artikel über den [Sturm](/dreams/storm) behandelt Gewitter und Konflikte. Beim Hurrikan fallen vor allem die große Fläche und die Dauer ins Gewicht. Das kann für eine Belastung stehen, die nicht auf einen einzigen Lebensbereich begrenzt ist."
@@ -1967,6 +2017,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "mud": {
     "sections": {
       "introduction": [
+        "Schlamm im Traum kann ausdrücken, wie zermürbend es ist, sich sehr anzustrengen und trotzdem kaum voranzukommen. Auf weichem Boden kostet es schon Kraft, den Fuß wieder herauszuziehen. Ein Teil deiner Arbeit bleibt dadurch für alle unsichtbar, die nur darauf achten, wie weit du gekommen bist.",
+        "Ärger über das langsame Tempo kann mit dem Wunsch zusammenhängen, dass jemand diesen Aufwand endlich anerkennt. Schämst du dich vor allem für die schmutzige Kleidung, beschäftigt dich vielleicht stärker, wie andere deinen Einsatz beurteilen. Du fürchtest womöglich, dass ihnen die Flecken auffallen, während sie die Bedingungen übersehen, unter denen du deinen Weg zurückgelegt hast.",
         "Erst beim Ausziehen fällt Ihnen auf, dass der Schlamm auf dem Absatz das feine Muster der Fußmatte angenommen hat.",
         "Mit schlammigen Stiefeln im Flur zu stehen, kann im Traum unangenehmer sein als der ganze Weg zuvor. Vielleicht geht es weniger um den Boden als um die Spuren, die man hinterlässt. Im Garten dagegen kann dieselbe feuchte Erde zu einer befriedigenden Arbeit gehören. Entscheidend ist, ob Sie sich schämten, ärgerten oder wohlfühlten.",
         "War vor allem jeder Schritt mühsam, passt [durch Schlamm gehen](/dreams/walking-in-mud). Wenn der Boden Sie festhielt, lesen Sie [im Schlamm versinken](/dreams/sinking-in-mud). Eine trübe Wasserfläche ohne klebrige Erde gehört eher zu [schmutzigem Wasser](/dreams/dirty-water)."
@@ -2032,6 +2084,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "sinking-in-mud": {
     "sections": {
       "introduction": [
+        "Wenn du im Schlamm versinkst, deutet das oft auf eine tiefe inneren Leere hin, die dich an den Boden drückt. Es fühlt sich an, als wäre der Boden unter deinen Füßen weggebrochen, und jeder Schritt wird von schwerer Last zurückgehalten. Dieses Bild kann genau den Moment treffen, in dem du dich nicht mehr sicher fühlst, weil du dich von jemandem oder etwas anderem abhängig fühlst, das sich suddenly als nicht da herausstellt.",
+        "Wenn du allein bist, bedeutet es meist, dass du dich auf deine eigenen Füße stellen musst, ohne dass andere dich tragen. Doch wenn du dich anhalten lässt, zeigt es, dass du dich verzweifelt nach Hilfe sehst, die nicht da ist, wie du es erwartest. Der Schlamm selbst ist nicht das Problem, sondern die Einsamkeit oder das Gefühl, dass niemand da ist, der dich zurückzieht.",
         "Eben konnten Sie noch die Schnürsenkel sehen. Jetzt schließt sich der Schlamm über dem ersten Metallhaken Ihres Stiefels.",
         "Beim Versinken fehlt nicht nur Tempo, sondern Halt. Besonders beklemmend kann sein, dass die gewohnte Anstrengung nichts mehr ausrichtet. Vielleicht erinnert das an eine Verpflichtung, die immer neue Verpflichtungen nach sich zieht. Vielleicht bleibt es auch eine einzelne, erschreckende Traumszene ohne klare Entsprechung.",
         "Solange Sie noch vorankommen, vergleichen Sie [durch Schlamm gehen](/dreams/walking-in-mud). Geht es vor allem um Wasser und Untertauchen, lesen Sie [Ertrinken](/dreams/drowning). Das allgemeine Bild behandelt die Seite [Schlamm](/dreams/mud)."
@@ -2097,6 +2151,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "walking-in-mud": {
     "sections": {
       "introduction": [
+        "Dass du durch Schlamm gehst, zeigt oft, wie mühsam es ist, im Alltag gegen fremde Zeitvorgaben anzukämpfen. Es fühlt sich an, als müsste man gegen den Widerstand des Bodens ankämpfen, nur um an einem bestimmten Ort zu stehen. Die Situation lässt sich oft so beschreiben, als würde jede weitere Bewegung viel mehr Energie kosten als das Ziel wert ist.",
+        "Wenn du ihn nass und klebrig siehst, deutet das oft auf eine emotionale Überlastung hin, bei der du dich nicht genug bewegen kannst. Ist er dagegen trocken und staubig, könnte es um ein Gefühl der Enttäuschung gehen, weil du erwartetest, dass die Bedingungen besser wären, als sie tatsächlich sind.",
         "Sie sehen den Bus schon an der Haltestelle. Im Schlamm vor Ihnen endet eine Reihe sauberer Holzplanken.",
         "Sie sind unterwegs, aber der Weg verlangt für jeden Meter mehr Kraft als erwartet. Vielleicht müssen Sie pünktlich sein, während der Boden Sie aufhält. Ein solcher Traum kann sich mit dem Gefühl verbinden, an Ergebnissen gemessen zu werden, obwohl die Bedingungen schwierig sind.",
         "Weitere Zusammenhänge finden Sie unter [Schlamm](/dreams/mud). Steht das Schuhwerk im Mittelpunkt, vergleichen Sie [Schuhe](/dreams/shoes). Wenn gar kein Schritt mehr möglich ist, passt [im Schlamm versinken](/dreams/sinking-in-mud) besser."
@@ -2162,6 +2218,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "pope": {
     "sections": {
       "introduction": [
+        "Der Papst steht für die innerste Stimme, die dir sagt, ob du die Regeln noch glaubst, die du als Kind gelernt hast. Oft fragt sich der Träumer, ob er diesen Autoritätspersonen wirklich folgt oder eher nur eine Rolle spielt. Diese Figur verkörpert häufig das eigene Gewissen, das prüft, ob wir unsere Taten mit den alten Werte messen.",
+        "Manchmal zeigt der Traum, wie sehr wir uns in diese Autorität verliebt fühlen, obwohl wir sie vielleicht eigentlich ablehnen. Andere Male spiegelt er den Wunsch wider, eine Vergebung zu finden, die wir uns selbst oder anderen gegenüber nicht gewähren können. Die Bedeutung verschieht je nachdem, ob der Papst in deinem Traum freundlich oder streng wirkt.",
         "Der Papst steht vor dir am Fahrkartenautomaten und sucht Kleingeld. Du zeigst ihm, welche Taste er drücken muss. Erst als er sich bedankt, erkennst du sein Gesicht und vergisst, wohin du selbst fahren wolltest.",
         "Gesegnet zu werden, mit dem Papst zu streiten und ihn aus einer Menschenmenge zu sehen sind unterschiedliche Begegnungen. Vielleicht geht es um Orientierung oder Zugehörigkeit. Beginne mit dem tatsächlichen Austausch und deiner Beziehung zur Religion, ohne einen göttlichen Auftrag vorauszusetzen.",
         "War das Gebäude wichtiger, vergleiche [Kirche](/dreams/church). Ging es um die Aufmerksamkeit einer bekannten Person, kann [Berühmtheit](/dreams/celebrity) näherliegen. Das konkrete Detail kann wichtiger sein als das Amt."
@@ -2240,6 +2298,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "sick-family-member": {
     "sections": {
       "introduction": [
+        "Ein krankes Familienmitglied zu sehen, zeigt oft eine tiefe Sorge um den Verlust des Vertrauens in die Zukunft. Du trägst vielleicht das Gewicht einer bevorstehenden Trauer, die du noch nicht fühlst, weil du dich noch auf den nächsten Tag konzentrierst. Die Unruhe vor dem möglichen Zusammenbruch der Familie liegt darin, dass du dich nicht traust, die Rolle des Erhaltungswerts für den Rest der Gruppe zu übernehmen.",
+        "Diese Angst kann sich je nach deinem Verhältnis zum Betroffenen verändern. Fühlt sich deine Sorge eher als reine Liebe an, bedeutet sie meist, dass du bereit bist, den Schmerz als Teil eines notwendigen Abschieds zu akzeptieren. Trägst du jedoch die Angst, dass die Familie ohne diese Person zusammenbricht, zeigt das Bild, dass du dich noch nicht als Nachfolger akzeptieren kannst. Du trägst vielleicht die Hoffnung, dass es sich nur um einen vorübergehenden Zustand handelt, während du gleichzeitig die Sorge tragest, dass du die Verantwortung für den Rest der Gruppe übernehmen musst.",
         "Im Wartezimmer zieht dein Bruder einen zerknitterten Einkaufszettel aus der Jackentasche. Er möchte wissen, ob zu Hause noch Kaffee da ist. Du hast die ganze Fahrt über eine tröstende Rede vorbereitet und musst jetzt erst einmal überlegen.",
         "Unterscheide zuerst zwei Situationen: Ein gesunder Mensch erscheint krank, oder jemand ist bereits in Behandlung. Im ersten Fall können Ängste um Nähe und Sicherheit auftauchen; im zweiten Erinnerungen an Pflege, Warten und Hoffnung. Medizinische Informationen liefert beides nicht.",
         "Standen Besuche und Wartezimmer im Mittelpunkt, vergleiche [Krankenhaus](/dreams/hospital). Ging es vor allem um die Beziehung, helfen deine Verbindungen zu [Mutter](/dreams/mother) oder [Vater](/dreams/father), je nach Person."
@@ -2318,6 +2378,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "snake-and-fish": {
     "sections": {
       "introduction": [
+        "Ein Traum von Schlange und Fisch deute oft auf eine doppelte Botschaft hin, die in der Nähe deiner eigenen Umgebung verankert ist. Es könnte sein, dass du gerade eine Situation erlebst, in der du sowohl Unterstützung als auch eine gewisse Täuschung spürst. Vielleicht erscheint dir eine Chance, die zunächst wie ein voller Segen wirkt, doch hinter der glatten Oberfläche verbirgt sich eine gewisse Ungewissheit oder ein Risiko, das man leicht übersieht.",
+        "Zwei völlig unterschiedliche Gefühle können die Deutung in entgegengesetzte Richtungen lenken. Wenn das Gefühl der Dankbarkeit überwiegt, deutet der Traum darauf hin, dass du dich in einer Phase voller Möglichkeiten befindest, die dich vielleicht erst einmal überraschen werden. Fühlt sich das Bild jedoch eher bedrohlich an, weil du die Schlange als Gefahr wahrnimmst, könnte die Botschaft darauf hinweisen, dass eine versprochene Hilfe nicht so zuverlässig ist, wie es scheint.",
         "Am Steg wirft ein Kind Brotkrumen ins Wasser. Zwischen den silbrigen Rücken der Fische taucht eine dunkle Linie auf. Jemand ruft, das sei eine Schlange. Das Kind hält die offene Hand über dem Wasser und wartet auf deine Antwort.",
         "Waren es zwei Tierarten oder ein langer Fisch, der einer Schlange ähnelte? Ein Aal muss nicht als Kombination zweier Symbole gelesen werden. Wenn du das Tier nicht bestimmen kannst, lass die Frage offen, statt deine Erinnerung durch einen Namen zu ersetzen.",
         "Bei getrennten Tieren vergleiche [Schlange](/dreams/snake) und [Fisch](/dreams/fish). Standen Sicht oder Strömung im Zentrum, lies [Wasser](/dreams/water). Ihre Beziehung ist wichtiger als addierte Bedeutungen."
@@ -2392,6 +2454,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
+        "Ein Schlange und eine Ratte im gemeinsamen Traum deuten oft auf eine bedingungslose Gefahr hin, die sich von einem kleineren Problem ernährt. Dies kann Verrat oder Unehrlichkeit am selben Ort bedeuten, wo man ohnehin unsicher ist. Oder es zeigt eine Gefahr, die eine andere beseitigen will, als ob sie selbst unschuldig sei. Beide Tiere wirken zusammen und verstärken sich gegenseitig in ihrer Bedrohung.",
+        "Wenn die Schlange frisst, bedeutet das meist eine konkrete Verschmutzung durch jemanden, der aus Interesse handelt. Das eigene Grundgefühl ist hier oft Verzagtheit oder die Angst, dass ein anderer das eigene Vertrauen missbraucht. Wenn sie jedoch nebeneinander liegen, ohne zu greifen, deutet dies eher auf eine innere Spannung hin. Hier steht der eigentliche Konflikt oft zwischen zwei eigenen Gefühlen, etwa dem Wunsch, sich zu schützen, und dem Bedürfnis, die Wahrheit zu akzeptieren.",
         "Nachts hörst du ein Scharren hinter den Mehlsäcken. Als du mit der Taschenlampe in die Speisekammer leuchtest, drückt sich eine Ratte an die Wand. Eine Schlange versperrt ihr den einzigen Ausgang. Ausgerechnet jetzt hast du Mitleid mit ihr.",
         "Vielleicht sorgtest du dich um das kleinere Tier, vielleicht warst du neugierig oder von der Jagd abgestoßen. Beginne mit dieser Reaktion. Keines der Tiere muss eine Person vertreten, und die Größe entscheidet nicht über Gut und Böse.",
         "Behalte den Unterschied zwischen Maus und Ratte, wenn du ihn erinnerst. Vergleiche [Schlange](/dreams/snake) und [Ratte](/dreams/rat), kehre aber zum Geschehen zwischen beiden zurück."
@@ -2466,6 +2530,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "snake-and-tree": {
     "sections": {
       "introduction": [
+        "Ein Schlange-Baum-Traum zeigt oft eine gefährliche Versuchung am Ort deiner Wurzeln auf. Du stehst vielleicht an einem Ort, an dem dir Sicherheit und Heimat wichtig sind, und ein Verlockender Versuchung bietet sich dort an. Die Schlange symbolisiert hier oft das wilde, unberechenbare Leben, das sich um deine festen Grundlagen windet.",
+        "Solch ein Bild kann zwischen zwei gegensätzlichen Gefühlen stehen. Einerseits könnte es das Gefühl der aufgewiegten Neugier bedeuten, die dich dazu bringt, neue, vielleicht sogar gefährliche Wege zu gehen. Andererseits kann es auch das tiefe Bedürfnis nach Veränderung oder Wandlung widerspiegeln, die sich aus der Familie und dem Leben entwickelt. Die Deutung hängt davon ab, ob du dich eher von der Versuchung angezogen fühlst oder ob du dich mehr auf das Verwurzelte und die Sicherheit konzentrierst. Es bleibt offen, ob diese Zukunft tatsächlich ein Risiko darstellt oder eine notwendige Entwicklung bedeutet.",
         "Beim Äpfelpflücken spürst du, wie sich der Ast unter deiner Hand bewegt. Du siehst eine Schlange am Stamm hinaufgleiten. Eine Sprosse tiefer hält dir jemand den leeren Korb entgegen und fragt ungeduldig, warum du aufgehört hast.",
         "Kletterte die Schlange weg, kam sie herunter oder ruhte sie auf einem Ast? Neugieriges Beobachten unterscheidet sich von einem versperrten Weg. Der Baum muss nicht deine Familie darstellen und das Tier keinen Feind in ihr.",
         "Vergleiche deine Verbindungen zu [Baum](/dreams/tree) und [Schlange](/dreams/snake). Ein vertrauter Garten kann persönlich wichtig sein, ohne die Szene automatisch zu einer religiösen Erzählung zu machen."
@@ -2540,6 +2606,8 @@ export const EDITED_DE: Record<string, EntryL10nOverride> = {
   "swimming-with-whales": {
     "sections": {
       "introduction": [
+        "Mit Walen zu schwimmen, fühlt sich an wie eine Begegnung mit einer gewaltigen, aber wohlwollenden Kraft, die dich in ihre weite Welt nimmt. Oft symbolisiert dieser Umstand, dass du dich selbst in einem Moment großer Ruhe und Sicherheit fühlst, obwohl du dich gleichzeitig sehr klein vorkommst. Dieses Bild lässt darauf schließen, dass du dich vielleicht darauf verlassen musst, dass etwas Größeres oder Unfassbares das Schiff in einer Sturmzeit ausgleicht.",
+        "Fühlst du dich dabei frei und flott, dann deutet das eher auf eine tiefe innere Harmonie hin, in der du dich akzeptierst, ohne dich zu versuchen. Wenn das Schwimmen jedoch anstrengend ist oder die Tiere fern bleiben, könnte das zeigen, dass du dich zwar Vertrauen schenkest, aber gerade Schwierigkeiten hast, diese Verbindung wirklich zu erfahren oder zu nutzen.",
         "Du schwimmst auf dem Rücken und hörst neben deinem Ohr ein gewaltiges Ausatmen. Für einen Moment hängt ein feiner Nebel über dir. Als du den Kopf drehst, taucht der erste Wal schon wieder ab und ein zweiter holt Luft.",
         "Ein ruhiger Wal neben dir kann sich wie Gesellschaft anfühlen; ein riesiger Schatten unter dir kann beunruhigen. Größe allein bestimmt die Bedeutung nicht. Hast du die Nähe gewählt, konntest du ruhig atmen und wusstest du, wie du zurückkommst?",
         "Der Artikel über den [Wal](/dreams/whale) betrachtet das Tier, der über den [Ozean](/dreams/ocean) die Umgebung. Hier bist du selbst im Wasser und nicht sicher auf einem beobachtenden Boot."
