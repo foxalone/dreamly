@@ -1,6 +1,70 @@
 import type { EntryL10nOverride } from "./types";
 
 export const EDITED_ES: Record<string, EntryL10nOverride> = {
+  "ghost": {
+    "seoTitle": "Soñar con un fantasma que repite un gesto conocido",
+    "seoDescription": "Cada noche una silueta dobla el mismo periódico en el salón. Explora qué cambia si reconoces el gesto, sientes curiosidad o prefieres mantenerte lejos.",
+    "shortMeaning": "Soñar con un fantasma puede expresar cuánto sigue pesando en tus decisiones un vínculo que terminó o una pérdida que aún estás asimilando.",
+    "updatedAt": "2026-12-19",
+    "sections": {
+      "introduction": [
+        "Un fantasma reúne dos experiencias que parecen incompatibles. Sabes que alguien ya no está y, sin embargo, sigues contando con su presencia. Tras una separación puede costar más dejar de esperar la aprobación de esa persona que aceptar que la relación ha terminado. A veces la nostalgia tiene que ver con la parte de ti que solo se sentía libre en su compañía."
+      ],
+      "general": [
+        "Si reconoces al fantasma y sientes alivio, quizá conserves una forma de apoyo en el recuerdo de esa relación. Si te avergüenza que te vea, vale la pena distinguir entre algo que hoy querrías reparar y una antigua exigencia que todavía te hace sentir en falta.",
+        "Una aparición desconocida puede dar forma a una inquietud cuyo origen aún no sabes precisar. Importa en qué momento cambia tu ánimo. El miedo a que la figura se acerque puede expresar la necesidad de proteger tu intimidad. La angustia al verla desaparecer puede revelar cuánto temes que se borre un recuerdo querido.",
+        "Desde el sofá del salón ves cómo se hunde el cojín del sillón vacío. El periódico que dejaste abierto empieza a doblarse en cuatro, con las páginas de deportes hacia afuera. Poco a poco distingues una figura transparente que alisa los pliegues con el canto de la mano. Te escondes detrás de una manta. Cuando vuelves a mirar, el sillón está vacío y el periódico descansa sobre la mesa exactamente como solía dejarlo tu padre antes de irse temprano a trabajar.",
+        "Una aparición puede inquietarte por lo desconocido y al mismo tiempo resultar profundamente familiar.",
+        "Quizá la idea de una [casa embrujada](/dreams/haunted-house) te haga pensar en ruidos violentos, mientras que aquí la escena depende de la precisión de un gesto doméstico. ¿Cuándo fue la última vez que viste a alguien doblar así el periódico? Si ha pasado mucho tiempo, puede que estés recuperando una parte de tu historia a través de un detalle que nunca consideraste importante. Si tú también adquiriste esa costumbre, quizá te sorprenda descubrir hasta qué punto una relación pasada sigue presente en la manera en que organizas una mañana cualquiera."
+      ],
+      "psychological": [
+        "La memoria asocia a las personas con secuencias de movimientos, sonidos y objetos.",
+        "Por eso un [fantasma en tu casa](/dreams/ghost-in-your-house) puede resultar reconocible incluso antes de que consigas distinguir su rostro. Piensa en los cambios recientes del salón, en una visita inesperada o en una conversación que te llevó a recordar antiguas rutinas. Quizá alguno de esos detalles haya devuelto importancia a un lugar que atraviesas todos los días sin detenerte a observar lo que todavía conserva de otra época."
+      ],
+      "spiritual": [
+        "Una manera de acercarte al misterio de la escena consiste en preguntar qué deseas conservar de aquel gesto.",
+        "Si recuerdas un [fantasma amistoso](/dreams/friendly-ghost), quizá quieras contar a alguien cómo empezaba el día en tu familia. Recuperar una anécdota concreta puede darte una forma de honrar ese pasado y dejarte libre para elegir cuáles de sus costumbres siguen teniendo sentido en tu casa actual."
+      ],
+      "islamic": [
+        "En una lectura islámica conviene distinguir el recuerdo de una figura soñada de una afirmación sobre el mundo invisible. Si el gesto te hizo pensar en alguien fallecido, puedes pedir a Alá misericordia para esa persona y recordar el bien que compartieron. La forma del sillón o el movimiento del periódico durante el sueño no demuestran que haya una presencia en la vivienda."
+      ],
+      "biblical": [
+        "En Lucas, los discípulos se asustan al creer que están viendo un espíritu y el relato se detiene en la respuesta a su temor. Esa primera reacción de desconcierto puede resultar cercana a quien se escondió bajo la manta. Quizá la pregunta más útil al despertar sea qué te ayuda a recuperar la calma cuando una experiencia desafía por completo lo que esperabas encontrar."
+      ],
+      "commonScenarios": [
+        {
+          "title": "La figura nunca levanta la cabeza",
+          "meaning": "El anonimato puede concentrar tu atención en una costumbre aprendida y en lo que todavía significa para ti repetirla."
+        },
+        {
+          "title": "El fantasma ocupa tu lugar habitual",
+          "meaning": "Quizá una expectativa heredada se haya instalado en una parte de la vida que deseas organizar según tu propio criterio."
+        },
+        {
+          "title": "Intentas tocar el periódico",
+          "meaning": "Buscar una prueba tangible puede expresar el deseo de confirmar un recuerdo que otras personas de la familia cuentan de manera distinta."
+        },
+        {
+          "title": "Dejas la manta y te acercas",
+          "meaning": "La curiosidad que aparece después del susto puede señalar que empiezas a sentirte preparado para explorar una historia antigua."
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Significa que hay un fantasma en mi casa?",
+          "answer": "El sueño por sí solo no demuestra una presencia externa. Los recuerdos de habitaciones conocidas pueden producir escenas de enorme realismo."
+        },
+        {
+          "question": "¿Y si la persona que reconocí sigue viva?",
+          "answer": "Puede que extrañes una etapa de su relación o una costumbre compartida que desapareció después de una mudanza."
+        },
+        {
+          "question": "¿Por qué el fantasma hace siempre lo mismo?",
+          "answer": "La repetición puede conservar un detalle muy asociado a alguien o a una pregunta que vuelve cada vez que recuerdas esa época."
+        }
+      ]
+    }
+  },
   "mother-and-father": {
     "sections": {
       "introduction": [

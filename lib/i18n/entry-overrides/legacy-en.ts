@@ -1,6 +1,70 @@
 import type { EntryL10nOverride } from "./types";
 
 export const EDITED_EN: Record<string, EntryL10nOverride> = {
+  "ghost": {
+    "seoTitle": "Ghost Dream Meaning When Someone Still Knows the Way Home",
+    "seoDescription": "A ghost reaches for a light switch you moved last spring. Old household habits can make an unfamiliar visitor feel strangely close.",
+    "shortMeaning": "A ghost in a dream can express the hold an absent person, an ended relationship or an earlier part of your life still has on you.",
+    "updatedAt": "2026-12-19",
+    "sections": {
+      "introduction": [
+        "A ghost makes absence visible. You recognize someone and feel the pull of a familiar relationship, yet the ordinary ways of reaching that person are out of reach. That tension can be part of grieving. It can also surface after a separation when you still measure your choices against someone else’s imagined response. Sometimes what you miss most is who you could be in their company."
+      ],
+      "general": [
+        "The feeling that lingers after the encounter helps distinguish longing from unfinished conflict. A welcome presence may mean you can still draw on a relationship for comfort. Dread of being recognized may reflect a conversation you regret or a judgment you still carry, even though the person who made it has gone.",
+        "An unfamiliar ghost can give an uncertain fear a shape. Consider whether the worst moment was its approach or its disappearance. Wanting more distance suggests a need to feel safe in your own space. Wishing the figure would stay points toward a different concern, the fear of losing contact with a memory that has begun to fade.",
+        "The ghost reaches behind the door to turn on the light. You had the switch moved to the other side last spring and for weeks you made exactly the same mistake. Before you've decided whether to scream, you've already pointed across the room to show the figure where to put its hand. The light comes on. There's a small hesitation as both of you look around at the new furniture. You have the uncomfortable feeling that you ought to offer an explanation.",
+        "What convinced you this was a ghost?",
+        "Perhaps you could see the wallpaper through a shoulder or recognized the coat of someone who died years ago. In a [haunted house](/dreams/haunted-house) you might feel a presence without ever getting a good look at its occupant. Here you have a piece of behavior to go on. Somebody knows an older version of the room as well as you do. Think about the last person to visit after you made a big change. Did you want them to admire what you'd done or remember aloud how the place used to look on a winter evening?"
+      ],
+      "psychological": [
+        "Old habits can outlive the arrangements that gave them a purpose.",
+        "You still buy enough fruit for two people or reach for the phone on Sunday at the time you used to call home. A dream of [a ghost in your house](/dreams/ghost-in-your-house) might make one of those gestures visible from the outside. Would you laugh kindly at the figure fumbling for the switch? Consider offering yourself the same patience the next time you catch your hand making a familiar journey."
+      ],
+      "spiritual": [
+        "There can be hospitality in keeping a little space for the past.",
+        "A [friendly ghost](/dreams/friendly-ghost) might enjoy hearing why you chose the yellow chairs. Imagine giving a short tour of the room to the person you were when you moved in. Which change would you take particular pleasure in pointing out, and what would the two of you be glad to find exactly where you left it?"
+      ],
+      "islamic": [
+        "A Muslim reader unsettled by the visitor might turn to a familiar prayer for reassurance. A vivid encounter during sleep gives you little basis for identifying an unseen presence in your home. You might find comfort in the very ordinary things that make the room familiar on waking, including the sound of someone moving about nearby and the first light coming through the curtains."
+      ],
+      "biblical": [
+        "In Luke 24 the startled disciples think they are seeing a spirit when Jesus stands among them. The account moves through questions, an invitation to look closely and a request for something to eat. Within that particular story ordinary gestures carry extraordinary reassurance. Which everyday detail in your dream first allowed you to feel curious about the visitor instead of simply afraid?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "The ghost sits in your usual chair",
+          "meaning": "You may be struck by how many people have called the same corner of a room their favorite place."
+        },
+        {
+          "title": "It repeats a single unfinished sentence",
+          "meaning": "Pay attention to how you wanted to complete the thought. Your answer may be the conversation worth writing down."
+        },
+        {
+          "title": "You see the figure only in daylight",
+          "meaning": "An ordinary bright setting can lend a memory a startling immediacy, especially when you expected old fears to belong to the dark."
+        },
+        {
+          "title": "You walk through each other",
+          "meaning": "The brief overlap might capture the strangeness of sharing a place with somebody whose life there ended before yours began."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Was the ghost really visiting me?",
+          "answer": "The dream can feel like an encounter without settling what exists outside it. You can value the experience while leaving its origin open."
+        },
+        {
+          "question": "Why was I annoyed with the ghost?",
+          "answer": "A visitor who interrupts your routine may feel demanding even when you're fond of them. What were you trying to finish before they arrived?"
+        },
+        {
+          "question": "What if I recognized nobody?",
+          "answer": "Look for something you knew well about the visitor's gestures, clothing or route through the room. A familiar movement can carry a memory all by itself."
+        }
+      ]
+    }
+  },
   "airport": {
     "sections": {
       "introduction": [

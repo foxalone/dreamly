@@ -1,6 +1,70 @@
 import type { EntryL10nOverride } from "./types";
 
 export const EDITED_FR: Record<string, EntryL10nOverride> = {
+  "ghost": {
+    "seoTitle": "Rêver d’un fantôme qui connaît les habitudes de la maison",
+    "seoDescription": "Un fantôme cherche l’interrupteur à son ancienne place. Et si sa façon de se déplacer vous en disait plus que son visage ?",
+    "shortMeaning": "Rêver d’un fantôme peut traduire la place que tient encore dans votre vie une personne absente ou une relation terminée.",
+    "updatedAt": "2026-12-19",
+    "sections": {
+      "introduction": [
+        "Le fantôme rend sensible une contradiction du deuil ou de la séparation. On sait qu’une époque est révolue, mais on continue à attendre une réponse, un regard, une approbation. Cette attente peut survivre longtemps à la relation qui lui donnait son sens. Parfois, ce qui manque le plus, c’est la liberté que l’on avait d’être soi auprès de cette personne."
+      ],
+      "general": [
+        "La douceur des retrouvailles peut indiquer que le souvenir constitue encore un appui. Si vous redoutez le regard du fantôme, il se peut au contraire que vous continuiez à vous juger selon les exigences de quelqu’un qui ne partage plus votre quotidien. La culpabilité ressentie en rêve mérite alors d’être distinguée de votre responsabilité réelle.",
+        "Un fantôme inconnu peut aussi donner des contours à une inquiétude encore difficile à nommer. Le moment où la peur culmine est révélateur. Craindre que la silhouette ne s’approche évoque le besoin de préserver son intimité. Redouter qu’elle s’efface peut exprimer la crainte de perdre jusqu’au souvenir d’une présence aimée.",
+        "Le fantôme tend la main derrière la porte pour allumer la lumière. Vous avez fait déplacer l’interrupteur au printemps et, pendant plusieurs semaines, vous avez commis exactement la même erreur. Avant de savoir si vous allez hurler, vous lui montrez déjà du doigt le mur d’en face. La lampe s’allume. Vous hésitez tous les deux un instant devant les nouveaux meubles du salon. Il vous vient l’impression assez embarrassante de devoir justifier auprès de ce visiteur le choix de la couleur des fauteuils.",
+        "À quoi avez-vous reconnu un fantôme ?",
+        "Peut-être distinguiez-vous les motifs du papier peint à travers son épaule ou connaissiez-vous ce manteau pour l’avoir vu sur une personne morte depuis des années. Dans une [maison hantée](/dreams/haunted-house), on peut sentir une présence sans jamais apercevoir la silhouette de celui qui occupe les lieux. Ici, un geste vous donne une piste. Quelqu’un connaît une version passée de la pièce aussi bien que vous. Rappelez-vous la première visite reçue après une grande transformation chez vous. Aviez-vous envie de faire admirer les travaux ou de vous entendre rappeler le charme de l’ancien salon un soir d’hiver ?"
+      ],
+      "psychological": [
+        "Les habitudes durent parfois plus longtemps que les circonstances qui les ont fait naître.",
+        "Vous achetez encore des fruits pour deux ou vous tendez la main vers votre portable le dimanche à l’heure où vous appeliez autrefois vos parents. Voir [un fantôme chez vous](/dreams/ghost-in-your-house) peut vous permettre d’observer l’un de ces gestes de l’extérieur. Vous avez souri avec tendresse en voyant cette main chercher l’interrupteur ? Accordez-vous la même patience la prochaine fois que votre main reprendra un trajet familier presque malgré vous."
+      ],
+      "spiritual": [
+        "On peut faire une petite place au passé dans sa façon de recevoir.",
+        "Un [fantôme bienveillant](/dreams/friendly-ghost) écouterait peut-être volontiers l’histoire des nouveaux fauteuils jaunes. Imaginez une visite guidée du salon à l’intention de la personne que vous étiez le jour de votre emménagement. Quel changement lui présenteriez-vous avec fierté et quel objet vous réjouiriez-vous de retrouver ensemble exactement à la même place ?"
+      ],
+      "islamic": [
+        "Si cette apparition vous a troublé, une prière familière peut vous apporter du réconfort dans la foi musulmane. Une rencontre saisissante pendant le sommeil ne permet pas d’identifier une présence invisible dans votre logement. Au réveil, reprenez vos repères parmi les choses ordinaires de la maison, le bruit d’un proche dans la pièce voisine ou la première clarté du jour à travers les rideaux."
+      ],
+      "biblical": [
+        "En Luc 24, les disciples prennent peur quand Jésus se tient au milieu d’eux. Ils croient voir un esprit. Le récit passe par des questions, une invitation à regarder de près et une demande de nourriture. Dans cette rencontre, des gestes ordinaires ont une force rassurante. Quel détail quotidien vous a permis de faire une première place à la curiosité au milieu de la peur ?"
+      ],
+      "commonScenarios": [
+        {
+          "title": "Le fantôme s’assoit dans votre fauteuil",
+          "meaning": "Vous réalisez peut-être combien de personnes ont choisi le même coin de cette pièce pour y passer leur fin de journée."
+        },
+        {
+          "title": "Il répète une phrase inachevée",
+          "meaning": "Quelle suite aviez-vous envie de lui souffler ? Vous pourriez écrire cette conversation en commençant par les mots qui vous sont venus spontanément."
+        },
+        {
+          "title": "Vous le voyez en plein jour",
+          "meaning": "Une pièce lumineuse peut donner à un souvenir une présence saisissante, surtout si vous pensiez que les vieilles peurs appartenaient à la nuit."
+        },
+        {
+          "title": "Vous vous traversez en marchant",
+          "meaning": "Cette seconde de superposition peut évoquer l’étrangeté de partager un lieu avec quelqu’un qui y a vécu bien avant votre arrivée."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Est-ce une véritable visite ?",
+          "answer": "Vous pouvez avoir éprouvé le sentiment très net d’une rencontre. L’expérience garde sa valeur même si le rêve ne permet pas d’en déterminer l’origine."
+        },
+        {
+          "question": "Pourquoi ce fantôme m’agaçait-il ?",
+          "answer": "Une visite peut vous sembler exigeante même quand vous aimez la personne. Qu’essayiez-vous de terminer au moment où elle a poussé la porte ?"
+        },
+        {
+          "question": "Et si je ne reconnais personne ?",
+          "answer": "Cherchez un détail de posture, de vêtement ou de démarche qui vous semblait familier. Un geste suffit parfois à faire revenir un souvenir précis."
+        }
+      ]
+    }
+  },
   "abandoned-church": {
     "updatedAt": "2026-12-18",
     "seoTitle": "Rêver d’une église abandonnée où une voix résonne encore",

@@ -1,6 +1,73 @@
 import type { EntryL10nOverride } from "./types";
 
 export const EDITED_PT: Record<string, EntryL10nOverride> = {
+  "ghost": {
+    "seoTitle": "Sonhar com fantasma no último vagão do trem",
+    "seoDescription": "Uma figura transparente ocupa o assento de sempre no trem. Entenda o que muda quando você prefere ficar por perto para ver o que ela faz.",
+    "shortMeaning": "Sonhar com fantasma pode revelar a influência que uma perda ou uma relação já encerrada ainda exerce sobre as suas escolhas.",
+    "updatedAt": "2026-12-19",
+    "sections": {
+      "introduction": [
+        "A imagem do fantasma ajuda a entender um desencontro comum no luto. Você sabe que a pessoa se foi, mas uma parte de você ainda espera uma resposta dela. Essa expectativa também pode sobreviver a uma separação. Às vezes a saudade mais difícil de reconhecer é a de quem você era quando se sentia à vontade ao lado daquela pessoa."
+      ],
+      "general": [
+        "Se o reencontro traz sossego, a lembrança pode estar servindo de amparo numa fase em que você precisa decidir por conta própria. Já o receio de ser visto pelo fantasma pode indicar que você ainda se cobra de acordo com as expectativas de alguém que saiu da sua vida.",
+        "Quando a figura é desconhecida, ela pode dar contorno a uma preocupação que você ainda não consegue explicar. Faz diferença perceber se a aflição cresce com a aproximação ou com a despedida. Querer distância pode apontar para uma necessidade de privacidade. Querer que a figura fique pode expressar o medo de perder até a lembrança de alguém querido.",
+        "Quando você entra no último vagão, o banco perto da saída já está ocupado. Uma senhora de chapéu lê um jornal aberto na página dos classificados. Através do braço dela dá para enxergar perfeitamente o mapa das estações colado na parede.",
+        "Você muda de lugar para conferir se é algum efeito da luz e acaba sentando bem na frente do fantasma. A cada parada ela dobra uma ponta diferente do jornal e olha para o banco vazio ao seu lado.",
+        "Por que alguém que poderia atravessar uma parede escolhe esperar pela próxima estação? O comportamento comum de uma figura tão estranha talvez ajude a entender por que o encontro ficou na memória.",
+        "Ao contrário de um [fantasma que persegue você](/dreams/haunted-by-a-ghost), a passageira parece envolvida numa espera particular. Se você conhece bem aquela linha de trem da sua cidade, tente lembrar quem costumava viajar ao seu lado num trecho específico do caminho. Existem trajetos que continuam marcados pelo horário em que um amigo entrava no vagão mesmo depois de uma mudança de emprego ou do fim de um curso que vocês fizeram juntos."
+      ],
+      "psychological": [
+        "Sentar de frente para algo que provoca estranheza permite observar sem precisar tocar.",
+        "Você poderia ter procurado outro vagão como talvez fizesse num [pesadelo](/dreams/nightmare), mas ficou tempo suficiente para aprender o ritmo das dobras do jornal. Pense em algum assunto antigo que hoje desperta mais curiosidade do que medo. O que mudou na sua vida para que seja possível olhar para ele com essa distância? Pode ser que agora você conheça as saídas da situação melhor do que conhecia na primeira vez."
+      ],
+      "spiritual": [
+        "Um assento vazio costuma receber um olhar rápido de quem entra no trem.",
+        "Ao perceber a insistência com que a mulher voltava os [olhos](/dreams/eyes) para aquele lugar, você talvez tenha começado a imaginar a história de alguém desconhecido. Na próxima viagem, experimente dar um pouco de atenção às pessoas que fazem o mesmo trajeto em silêncio sem que você saiba por quem esperam."
+      ],
+      "islamic": [
+        "Al-Hujurat 49:6 fala da importância de verificar uma notícia para evitar causar dano por ignorância. A orientação se refere às informações que circulam entre pessoas.",
+        "Ela pode inspirar prudência ao ouvir explicações assustadoras sobre um sonho com fantasmas, especialmente se alguém pretende associar a figura a uma pessoa real. Há liberdade para guardar a lembrança do vagão sem aceitar uma acusação sem fundamento."
+      ],
+      "biblical": [
+        "Em Lucas 24:36–43, os discípulos se assustam e pensam estar vendo um espírito ao encontrar Jesus ressuscitado. O relato inclui um convite a observar de perto e até um pedaço de peixe.",
+        "Para quem acordou pensando no mapa através do braço, a reação inicial dos discípulos pode abrir uma reflexão sobre a rapidez com que buscamos uma explicação para o que nos surpreende."
+      ],
+      "commonScenarios": [
+        {
+          "title": "O fantasma lê seu nome em voz alta",
+          "meaning": "Talvez a experiência de ser reconhecido em meio a passageiros desconhecidos desperte uma pergunta sobre o passado que você leva consigo."
+        },
+        {
+          "title": "Você oferece seu lugar à figura",
+          "meaning": "Um gesto automático de educação pode revelar a maneira como tenta criar familiaridade até nas situações mais estranhas."
+        },
+        {
+          "title": "A aparição some dentro de um túnel",
+          "meaning": "Observe se a falta de luz trouxe descanso ou frustração por ter interrompido uma observação que estava ficando interessante."
+        },
+        {
+          "title": "Todos conversam com o fantasma normalmente",
+          "meaning": "A naturalidade dos outros pode tocar no desconforto de ser a única pessoa a estranhar uma regra do grupo."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Ver um fantasma em sonho prova que existe uma presença comigo?",
+          "answer": "A imagem sonhada não permite confirmar uma presença externa. Você pode explorar as lembranças associadas ao lugar onde ela surgiu."
+        },
+        {
+          "question": "Por que o fantasma parecia cansado?",
+          "answer": "O rosto da figura talvez tenha recuperado uma expressão que você conhece bem das viagens de volta depois de um dia longo."
+        },
+        {
+          "question": "E se eu queria acompanhar a passageira?",
+          "answer": "A curiosidade sobre o destino dela pode indicar vontade de conhecer melhor uma história da qual você viu apenas um trecho."
+        }
+      ]
+    }
+  },
   "hurricane": {
     "sections": {
       "introduction": [

@@ -1,6 +1,73 @@
 import type { EntryL10nOverride } from "./types";
 
 export const EDITED_DE: Record<string, EntryL10nOverride> = {
+  "ghost": {
+    "seoTitle": "Ein Geist im Traum und die Frage, was du gesehen hast",
+    "seoDescription": "Im Spiegel des Aufzugs steht eine Gestalt hinter dir. Was Vertrautheit, Zweifel und ein zweiter Blick für deinen Traum von einem Geist bedeuten.",
+    "shortMeaning": "Ein Geist im Traum kann dafür stehen, dass ein Verlust oder eine frühere Beziehung bis heute beeinflusst, was du von dir selbst erwartest.",
+    "updatedAt": "2026-12-19",
+    "sections": {
+      "introduction": [
+        "In einer Geistergestalt treffen zwei Erfahrungen aufeinander. Du weißt, dass jemand nicht mehr da ist, und rechnest innerlich immer noch mit einer Antwort. Nach einer Trennung kann der Wunsch nach Zustimmung lange bestehen bleiben. Manchmal gilt die Sehnsucht auch einer eigenen Seite, die du im Beisein dieses Menschen besonders selbstverständlich zeigen konntest."
+      ],
+      "general": [
+        "Wenn dir die Begegnung mit einem vertrauten Geist guttut, findest du womöglich in der Erinnerung Rückhalt für eine Entscheidung, die du heute allein treffen musst. Fürchtest du dagegen seinen Blick, könnte ein altes Urteil nachwirken. Dann lohnt sich die Frage, ob du selbst den Maßstab noch teilst, an dem du dich misst.",
+        "Eine unbekannte Gestalt kann einer schwer greifbaren Sorge ein Gesicht geben. Wann die Angst am stärksten wird, hilft bei der Deutung. Beim Näherkommen kann es um den Schutz deines persönlichen Raums gehen. Beim Verschwinden spürst du vielleicht, wie sehr du fürchtest, dass selbst die Erinnerung an einen geliebten Menschen verblasst.",
+        "Du drückst im Aufzug auf die Taste für den vierten Stock. Im Spiegel hinter den Knöpfen steht eine Frau mit einem zusammengeklappten Schirm direkt hinter dir. Du trittst zur Seite, um ihr Platz zu machen.",
+        "Als du dich umdrehst, siehst du nur die leere Rückwand aus gebürstetem Stahl. Der Schirm tropft weiter auf den Boden. Bis die Türen wieder aufgehen, hast du dich längst entschieden, heute Abend lieber die sechsundachtzig Stufen zu nehmen. Unten auf der Fußmatte siehst du zwei verschiedene Schuhabdrücke.",
+        "Der Schirm macht die Frau für einen Augenblick zu einer ganz gewöhnlichen Nachbarin.",
+        "Erst der Unterschied zwischen dem [Spiegel](/dreams/mirror) und der leeren Kabine lässt dich an einen Geist denken. Vielleicht hast du zuletzt erlebt, dass eine vertraute Erklärung plötzlich nicht mehr zu deinen Beobachtungen passte. Dazu kann ein Gespräch gehören, in dem jemand ein Ereignis völlig anders beschrieben hat als du. Achte darauf, wie wichtig dir die Wassertropfen und die Schuhabdrücke sind. Würdest du jemandem von der Begegnung erzählen, wenn du diese Spuren nicht vorweisen könntest? Die Sorge, mit deiner Wahrnehmung allein zu bleiben, kann der eigentliche Schrecken dieser kurzen Fahrt sein."
+      ],
+      "psychological": [
+        "In einem engen Raum hast du wenig Zeit, einen ersten Eindruck zu überprüfen.",
+        "Der Aufzug hält schon wieder, bevor du dich darüber vergewissern kannst, woher das [Wasser](/dreams/water) kommt. Vielleicht erinnerst du dich an Geschichten über dieses Gebäude oder an einen Film, den du vor Kurzem gesehen hast. Im Schlaf können einzelne vertraute Bilder eine unerwartete Verbindung eingehen. Versuche, der Frau einmal einen anderen Gesichtsausdruck zu geben. Wie verändert sich deine Erinnerung an die Fahrt, wenn sie sich für den Platz bedankt, den du ihr gemacht hast?"
+      ],
+      "spiritual": [
+        "Du hast eine Wahl.",
+        "Der Entschluss für die [Treppe](/dreams/stairs) gibt dir die Freiheit, an jedem Absatz stehen zu bleiben. Manchmal braucht eine irritierende Erfahrung genau dieses langsamere Tempo. Welche Fragen dürfen vorerst offenbleiben, ohne dass du dich mit der ersten Erklärung zufriedengeben musst? Vielleicht lässt sich die Aufmerksamkeit, mit der du die Abdrücke betrachtet hast, auch auf den freundlichen Schritt zur Seite am Anfang der Fahrt richten."
+      ],
+      "islamic": [
+        "Al-Hujurat 49,6 fordert dazu auf, eine Nachricht aus einer unzuverlässigen Quelle sorgfältig zu prüfen, damit anderen durch vorschnelles Handeln kein Schaden entsteht. Im Haus könnte aus deiner Erzählung schnell ein Gerücht über eine frühere Bewohnerin werden.",
+        "Der Vers kann zur Vorsicht beim Weitererzählen anregen. Was könntest du als eigenen Traumeindruck beschreiben, ohne daraus eine Behauptung über eine wirkliche Person zu machen?"
+      ],
+      "biblical": [
+        "Als Jesus in Lukas 24,36 bis 43 mitten unter seinen Jüngern steht, erschrecken sie und meinen, einen Geist zu sehen. Die Erzählung von der Auferstehung gibt ihrem ersten Schrecken und ihren Zweifeln Raum.",
+        "Die Jünger bekommen Gelegenheit, genauer hinzusehen. Vielleicht berührt dich gerade die Geduld, mit der ihrer Verwirrung begegnet wird, wenn du dich an die widersprüchlichen Eindrücke in der Kabine erinnerst."
+      ],
+      "commonScenarios": [
+        {
+          "title": "Der Geist trägt deine Jacke",
+          "meaning": "Ein Stück deiner Kleidung kann die fremde Erscheinung mit einer früheren Seite deiner eigenen Geschichte verbinden, die dir heute ungewohnt vorkommt."
+        },
+        {
+          "title": "Du erkennst die Gestalt am Gang",
+          "meaning": "Vielleicht hat sich die Bewegung einer vertrauten Person tiefer in dein Gedächtnis eingeprägt als die Einzelheiten ihres Gesichts."
+        },
+        {
+          "title": "Der Geist verschwindet im Licht",
+          "meaning": "Achte darauf, ob du dich nach dem Verschwinden sicherer fühlst oder eine Gelegenheit vermisst, die Gestalt etwas zu fragen."
+        },
+        {
+          "title": "Du grüßt den Geist zuerst",
+          "meaning": "Deine spontane Freundlichkeit kann auf die Bereitschaft hinweisen, auch bei ungewohnten Begegnungen eine vertraute Form des Umgangs zu bewahren."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Beweist dieser Traum eine Erscheinung im Haus?",
+          "answer": "Die lebhafte Szene liefert keinen Nachweis für einen Geist in deiner Wohnung oder für ein übernatürliches Ereignis."
+        },
+        {
+          "question": "Warum hatte ich erst nach dem Aufwachen Angst?",
+          "answer": "Vielleicht fiel dir die unheimliche Seite der Begegnung erst auf, als du sie mit einer wirklichen Fahrt im Aufzug verglichen hast."
+        },
+        {
+          "question": "Was hilft mir, die Szene einzuordnen?",
+          "answer": "Schreib auf, was du zuerst gesehen hast und ab wann du von einem Geist ausgegangen bist. Der Unterschied kann aufschlussreich sein."
+        }
+      ]
+    }
+  },
   "mother-and-father": {
     "sections": {
       "introduction": [
