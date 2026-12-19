@@ -8,7 +8,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Uma discussão com sua irmã pode colocar em palavras o cansaço de cumprir um acordo familiar que vocês nunca chegaram a fazer.",
     "sections": {
       "introduction": [
-        "Sonhar com a discussão com a irmã frequentemente reflete a tensão gerada por uma competição saudável e a necessidade de estabelecer limites claros. Esse cenário pode indicar que há um ressentimento antigo bloqueando a conexão real e que a energia emocional necessária para resolver o conflito está sendo desperdiçada em brigas estéris.",
+        "Sonhar com a discussão com a irmã frequentemente reflete a tensão gerada por uma competição saudável e a necessidade de estabelecer limites claros. Esse cenário pode indicar que há um ressentimento antigo bloqueando a conexão real e que a energia emocional necessária para resolver o conflito está sendo desperdiçada em brigas estéreis.",
         "A mágoa acumulada muitas vezes se manifesta como uma resistência inconsciente a aceitar o sucesso do outro, transformando a rivalidade em algo tóxico. Por outro lado, ao perceber que a discussão representa apenas uma parte de si mesma, a briga pode sinalizar a luta interna pela autonomia e por uma identidade própria distinta, permitindo que o relacionamento saia de um ciclo de conflito constante.",
         "Sua irmã já está na garagem com o motor ligado quando você aparece com uma travessa de lasanha nas mãos. Ela abaixa o vidro e pergunta se você lembrou de buscar a tia. Você coloca a travessa no chão e pede a chave do carro.",
         "Em dois minutos as duas estão gritando sobre quem levava o lixo para fora na casa antiga. Lá em cima, na janela do segundo andar, a tia acompanha a discussão com a bolsa pendurada no braço."
@@ -1392,7 +1392,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Um fantasma amigável pode marcar a mudança de uma primeira impressão assustadora para a descoberta de que existe ajuda onde você esperava desconforto.",
     "sections": {
       "introduction": [
-        "Sonhar com um fantasma amigável sugere que você está encontrando uma paz interior ao aceitar memórias que antes te angustiam. Esses espíritos não assombram, mas se sentam ao lado para te dizer que o peso do passado já foi leveado pela compreensão.",
+        "Sonhar com um fantasma amigável sugere que você está encontrando uma paz interior ao aceitar memórias que antes te angustiam. Esses espíritos não assombram, mas se sentam ao lado para te dizer que o peso do passado já foi aliviado pela compreensão.",
         "Aquele contato tranquilo pode indicar que você parou de lutar contra a saudade e encontrou uma forma de conviver com ela. Isso transforma a dor da perda em uma calma duradoura, permitindo que você caminhe mais leve, sabendo que algo importante nunca se apagou, mesmo que não mais esteja presente.",
         "Na biblioteca do bairro tem uma escada de madeira que corre sobre um trilho. Você tenta puxar a escada para perto da seção de poesia quando um braço transparente atravessa a estante e entrega o livro certo.",
         "O fantasma usa um crachá de funcionário com a fotografia apagada. Ele pede silêncio pondo o dedo nos lábios e aponta para uma cadeira de leitura onde um menino dorme com o rosto apoiado numa pilha bem alta de revistas antigas de futebol."
@@ -1591,7 +1591,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar em tornar-se um fantasma reflete a sensação de estar ausente em um lugar onde antes se sentia presente e valorizado. Essa imagem capta a dor de assistir a uma mudança em que sua voz não foi ouvida, como se sua presença física desaparecesse enquanto a história do grupo continuava sem você.",
-        "A tristeza de sentir-se esquecido contrasta com a raiva de ver a si mesmo descartado. Um sentimento de solidão profunda sugere que você precisa ser visto e ouvido novamente, enquanto a furia indica que não aceitará esse fim silencioso e espera ser reconhecido por sua contribuição real.",
+        "A tristeza de sentir-se esquecido contrasta com a raiva de ver a si mesmo descartado. Um sentimento de solidão profunda sugere que você precisa ser visto e ouvido novamente, enquanto a fúria indica que não aceitará esse fim silencioso e espera ser reconhecido por sua contribuição real.",
         "A reunião do condomínio já começou quando você chega ao salão de festas. Em vez de abrir a porta, atravessa a parede e encontra uma cadeira vazia na primeira fila. A síndica pergunta quem teve a ideia de transformar o terraço numa horta.",
         "Você levanta a mão, tenta falar e percebe que o senhor sentado atrás consegue olhar o quadro de avisos através do seu peito. Agora que virou fantasma, você pode ouvir tudo que os vizinhos pensam da sua proposta."
       ],
@@ -1788,7 +1788,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "A possessão demoníaca em sonho pode dramatizar o instante em que você se vê fazendo algo muito distante da intenção com que começou uma tarefa.",
     "sections": {
       "introduction": [
-        "Sonhar com posse demoníaca reflete o peso de sentir que uma força externa ou interna domina sua vontade. Isso ocorre quando uma emoção, um hábito ou uma influência forte takes o controle, fazendo com que suas ações não sejam guiadas pelo seu julgamento consciente.",
+        "Sonhar com posse demoníaca reflete o peso de sentir que uma força externa ou interna domina sua vontade. Isso ocorre quando uma emoção, um hábito ou uma influência forte assume o controle, fazendo com que suas ações não sejam guiadas pelo seu julgamento consciente.",
         "A sensação de ser manipulado por um vício pode indicar que você luta para superar um hábito antigo que insiste em se impor. Já o medo de se sentir invadido por uma raiva ou depressão sugere que esses sentimentos têm crescido demais, sufocando sua capacidade de tomar decisões. Em ambos os casos, a imagem mostra que a barreira entre o \"eu\" e a influência externa parece estar sendo rompida.",
         "Você sobe ao palco para agradecer uma homenagem da empresa e reconhece na primeira fila a equipe que ajudou a terminar o projeto. Ao abrir a boca sai uma voz grossa que começa a insultar cada pessoa pelo nome.",
         "Você sabe dentro do sonho que um demônio tomou conta do seu corpo. Tenta virar o microfone para baixo, mas sua mão o segura ainda mais perto. No telão atrás do palco vê seu rosto sorrindo enquanto procura uma forma de parar."
@@ -1920,7 +1920,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Um demônio em casa pode expressar a tensão de viver perto de um assunto que muda a rotina da família mesmo quando ninguém o menciona.",
     "sections": {
       "introduction": [
-        "Sonhar com um demônio em sua casa sugere que algo destrutivo está infiltrado no seu meio ambiente íntimo, afetando a dinâmica da família ou da sua própria vida interna. Essa presença não é apenas um visitante passageiro, mas uma influência que se enraízou e gera um clima de tensão constante, como se uma força externa estivesse operando por dentro dos seus limites mais seguros.",
+        "Sonhar com um demônio em sua casa sugere que algo destrutivo está infiltrado no seu meio ambiente íntimo, afetando a dinâmica da família ou da sua própria vida interna. Essa presença não é apenas um visitante passageiro, mas uma influência que se enraizou e gera um clima de tensão constante, como se uma força externa estivesse operando por dentro dos seus limites mais seguros.",
         "A imagem da casa representa o seu santuário pessoal, onde deveria haver paz e controle total. Quando esse espaço é invadido por uma entidade malévola, indica que você pode estar lidando com um comportamento tóxico de alguém próximo ou com uma sensação de traição. O medo é palpável porque a ameaça vem do seu próprio lar, desafiando a ideia de que nada de ruim pode acontecer em casa.",
         "O varal da área de serviço continua cheio de roupas desde a última chuva. Para chegar até lá você teria que passar pela porta do quarto de despejo, onde no sonho mora um demônio.",
         "Sua família aprendeu a lavar as meias na pia do banheiro e a pendurar toalhas nas costas das cadeiras. Numa manhã de sábado seu sobrinho pergunta por que ninguém usa o varal. Pela primeira vez em semanas você tenta lembrar quem ouviu o barulho dentro do quarto."
@@ -3504,7 +3504,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Um elefante em sonho pode destacar a possibilidade de ocupar um espaço grande sem abrir mão da atenção aos movimentos das pessoas ao redor.",
     "sections": {
       "introduction": [
-        "Sonhar com um elefante sugere que algo muito pesado e importante está ocupando sua mente, exigindo uma paciência que pode estar ficando muito difícil de manter. A imagem de um animal tão grande e lento remete a uma responsabilidade que parece impossível de ser carregada sozinha, como um faroel que exige muita força para se mover. Isso pode indicar que você está tentando manter a lealdade a um grupo ou causa, mesmo que sinta que o peso é insustentável.",
+        "Sonhar com um elefante sugere que algo muito pesado e importante está ocupando sua mente, exigindo uma paciência que pode estar ficando muito difícil de manter. A imagem de um animal tão grande e lento remete a uma responsabilidade que parece impossível de ser carregada sozinha, como um fardo que exige muita força para ser transportado. Isso pode indicar que você está tentando manter a lealdade a um grupo ou causa, mesmo que sinta que o peso é insustentável.",
         "Do outro lado, o tamanho da criatura pode causar medo de não conseguir controlar a situação, enquanto a sua própria lentidão revela um cansaço acumulado. Uma pessoa pode sentir orgulho por sua resistência contra um problema que todos querem ignorar, mas também dor porque a grandeza do assunto a deixa vulnerável. O conflito interno surge entre a necessidade de persistir e o desejo de recuar para proteger sua própria energia.",
         "Você desce do ônibus dois pontos antes do mercado porque o trânsito parou na avenida. Um elefante caminha pela faixa da direita com a ponta da tromba enrolada e espera junto com os pedestres na esquina da farmácia.",
         "Quando o sinal abre, ele contorna uma banca de jornal sem derrubar uma revista sequer. O dono da banca continua arrumando os jornais como se já conhecesse aquele cliente. Você corre pela calçada para ver como ele vai passar sob a marquise."
@@ -3834,7 +3834,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Ver um elefante na água pode destacar o alívio de encontrar condições em que até um esforço muito grande parece exigir menos força para continuar.",
     "sections": {
       "introduction": [
-        "Sonhar com um elefante na água pode simbolizar uma memória profunda ou uma emoção muito forte que você carrega consigo. A imagem de um animal tão grande e pesado flutando sugere que, mesmo sendo algo que parece impossível de ser movido, sua mente conseguiu lidar com ele com uma paciência silenciosa. Essa capacidade de se manter flutuando indica uma resiliência interna, onde você não se afunda, mas sim encontra um equilíbrio para carregar o peso sem afogar-se.",
+        "Sonhar com um elefante na água pode simbolizar uma memória profunda ou uma emoção muito forte que você carrega consigo. A imagem de um animal tão grande e pesado flutuando sugere que, mesmo sendo algo que parece impossível de ser movido, sua mente conseguiu lidar com ele com uma paciência silenciosa. Essa capacidade de se manter flutuando indica uma resiliência interna, onde você não se afunda, mas sim encontra um equilíbrio para carregar o peso sem afogar-se.",
         "O detalhe da água tranquila ao redor do elefante mostra que o conflito emocional não está explosivo, mas sim contido e em movimento lento. Enquanto a água corrente poderia indicar a necessidade de ação urgente, a flutuação no meio do nada sugere que você está aprendendo a aceitar essas questões pesadas sem que elas te consumam. Dois sentimentos diferentes moldam essa visão: a calma da água reflete a sua capacidade de suportar, enquanto o tamanho do elefante revela a magnitude do passado ou da dor que ainda existe, mas que agora se move com você.",
         "Você está sentado num barranco com os pés dentro do rio quando um elefante desce pela margem oposta. Ele entra devagar até a água cobrir o alto das costas e deixa apenas a tromba aparecendo por alguns segundos.",
         "A onda chega do seu lado e leva uma das suas sandálias. Você se levanta para buscar o calçado e percebe que o animal está brincando de jogar água para cima com um grupo de elefantes menores perto de uma pequena ilha de areia."
@@ -4032,7 +4032,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "A nudez na escola durante um sonho pode recuperar o medo de enfrentar uma avaliação antiga justamente quando você ocupa uma posição de experiência.",
     "sections": {
       "introduction": [
-        "Sonhar com estar nu na escola pode indicar uma ansiedade de desempenho intensa, onde a sensação de exposição é como se todos os olhos do mundo estivessem fixos em você. Esse cenário muitas vezes reviviza medos antigos de ser julgado ou rejeitado, fazendo com que você sinta que não tem direito de estar ali.",
+        "Sonhar com estar nu na escola pode indicar uma ansiedade de desempenho intensa, onde a sensação de exposição é como se todos os olhos do mundo estivessem fixos em você. Esse cenário muitas vezes reaviva medos antigos de ser julgado ou rejeitado, fazendo com que você sinta que não tem direito de estar ali.",
         "Essa vulnerabilidade contrasta com o medo de expor falhas ou inseguranças sociais antigas que podem ter sido reprimidas. Ao mesmo tempo, a nudez pode representar uma liberdade interna para ser autêntico, enquanto o uniforme sugere que você ainda se sente preso a papéis e expectativas externas. A tensão entre esses dois lados mostra como você luta entre querer ser verdadeiro e ter que agir como um personagem.",
         "Você voltou à escola onde estudou para conduzir uma oficina de escrita para professores da rede municipal. Já faz vinte anos que terminou o ensino médio e o auditório ainda tem a mesma cortina verde de veludo pesado.",
         "A diretora anuncia seu nome e lê um resumo da sua carreira. Quando você se levanta para receber o microfone, percebe que está sem roupa. Um antigo professor de português abre o caderno na primeira fila e anota a data no alto da página."
@@ -4099,7 +4099,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar com estar nu no trabalho reflete uma profunda sensação de vulnerabilidade na sua carreira, como se você se sentisse desprotegido diante de colegas e chefes. Essa imagem captura o medo constante de ser exposto como despreparado, carregando um peso de culpa sobre qualquer falha que possa ocorrer.",
-        "Dois sentimentos diferentes alteram essa leitura: a angústia que a nuidez gera sugere que você teme sua competência ser julgada por padrões irreais. Já a sensação de liberdade, se presente, indica que você deseja quebrar barreiras invisíveis que o impedem de ser totalmente autêntico no ambiente profissional.",
+        "Dois sentimentos diferentes alteram essa leitura: a angústia que a nudez gera sugere que você teme sua competência ser julgada por padrões irreais. Já a sensação de liberdade, se presente, indica que você deseja quebrar barreiras invisíveis que o impedem de ser totalmente autêntico no ambiente profissional.",
         "O aviso da reunião aparece na tela às sete e meia da manhã, meia hora antes do combinado. Você entra para conferir se o horário mudou e a câmera abre sozinha. Na miniatura do vídeo percebe que está sem roupa diante da equipe inteira.",
         "O gerente pergunta se pode compartilhar a planilha. Você procura o botão de desligar a câmera e encontra apenas uma opção estranha que permite esconder sua imagem de você mesmo enquanto os outros continuam assistindo normalmente à reunião."
       ],
@@ -4165,7 +4165,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar com o medo de se expor nua sugere que você vive mais o pânico da julgamentos do que a realidade dos fatos. A imagem de nuas sem cobertura reforça como a ansiedade sobre ser avaliada pode distorcer sua percepção dos riscos reais.",
-        "A sensação de ver pessoas observando apela ao medo de rejeição social, enquanto a vergonha da nudez aponta para um orgulmo ferido. Dois sentimentos distintos alteram o significado: um foca na vulnerabilidade emocional e o outro na necessidade de proteção, mostrando como sua mente amplifica ameaças que não precisam existir.",
+        "A sensação de ver pessoas observando apela ao medo de rejeição social, enquanto a vergonha da nudez aponta para um orgulho ferido. Dois sentimentos distintos alteram o significado: um foca na vulnerabilidade emocional e o outro na necessidade de proteção, mostrando como sua mente amplifica ameaças que não precisam existir.",
         "O rapaz da peixaria pergunta se você quer o peixe inteiro ou cortado em postas. Você olha para baixo e percebe que está sem roupa no meio do mercado municipal. A senhora que espera atrás comenta o preço do camarão.",
         "O rapaz repete a pergunta e aponta duas opções na bancada. Você responde com cuidado, paga no cartão e atravessa mais três corredores tentando encontrar alguém que dê o menor sinal de ter percebido alguma coisa fora do comum naquela manhã."
       ],
@@ -4891,7 +4891,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar com um celular pode refletir a necessidade de se conectar com os outros em um ritmo acelerado. A imagem do aparelho vibrando sugere que você sente a pressão constante de esperar respostas ou manter a atenção sobre demandas externas que exigem sua presença imediata.",
-        "A ansiedade pela desconexão pode indicar um medo de se sentir sozinho ou abandonado, enquanto a obsessão pelo volume das notificazes mostra um conflito entre o desejo de estar presente e o cansaço de não conseguir se isolar.",
+        "A ansiedade pela desconexão pode indicar um medo de se sentir sozinho ou abandonado, enquanto a obsessão pelo volume das notificações mostra um conflito entre o desejo de estar presente e o cansaço de não conseguir se isolar.",
         "Você está cortando uma fatia de bolo para sua irmã quando a tela do celular acende entre os pratos. É uma foto antiga de vocês duas na mesma varanda, enviada por uma prima que mora longe. Você pega o aparelho para mostrar a coincidência.",
         "Quando levanta os olhos de novo, já escureceu e o café da sua irmã está frio. Ela pergunta se você ouviu a parte mais importante da história. Você lembra de cada detalhe da foto e de nenhuma palavra do que ela disse."
       ],
@@ -6012,7 +6012,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Atravessar um túnel escuro pode tornar mais perceptíveis os recursos em que você confia quando já não consegue conferir com os olhos o que imagina.",
     "sections": {
       "introduction": [
-        "Sonhar com um túnel escuro reflete o medo paralisante de avançar sem saber exatamente para onde você vai. A sensação de estar preso num corredor sem luzes ou saída indica que você está enfrentando uma fase de incerteza que parece impossível de atravegar. Nesse cenário, o próprio túnel pode representar a ansiedade de não conseguir visualizar o resultado final da situação que está vivenciando.",
+        "Sonhar com um túnel escuro reflete o medo paralisante de avançar sem saber exatamente para onde você vai. A sensação de estar preso num corredor sem luzes ou saída indica que você está enfrentando uma fase de incerteza que parece impossível de atravessar. Nesse cenário, o próprio túnel pode representar a ansiedade de não conseguir visualizar o resultado final da situação que está vivenciando.",
         "Do outro lado, o medo de cair no abismo abaixo pode estar ligado ao receio de que você não tenha recursos suficientes para suportar o tempo da transição. Dois sentimentos diferentes, o de estar preso e o de ser assombrado, mudam a interpretação ao mostrar se a barreira é externa ou interna. Você pode estar mais preocupado com a falta de direção do que com a força necessária para seguir em frente.",
         "A bicicleta furou um pneu logo no começo da passagem sob a avenida. Você desce para empurrar e as lâmpadas se apagam todas de uma vez. O barulho dos carros continua no teto, mas agora dá para ouvir alguém assobiando a mesma sequência de quatro notas mais adiante.",
         "Você aperta a campainha para avisar que está ali. O assobio para. Durante alguns segundos só existe o som da roda vazia roçando no cimento e de uns passos que parecem acompanhar os seus com um pequeno atraso."
@@ -7068,7 +7068,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Um pesadelo da infância que reaparece pode aproximar duas épocas pelo som de uma porta, pela mudança de endereço ou pela lembrança de quem oferecia conforto.",
     "sections": {
       "introduction": [
-        "Sonhar com um pesadelo de infância pode indicar que medos antigos estão resurgindo com força, despertando uma ansiedade profunda sobre o crescimento. Você pode sentir como se algo da sua fase anterior voltasse para te assombrar agora, como se o tempo tivesse parado e o passado tivesse regained as chaves do presente.",
+        "Sonhar com um pesadelo de infância pode indicar que medos antigos estão ressurgindo com força, despertando uma ansiedade profunda sobre o crescimento. Você pode sentir como se algo da sua fase anterior voltasse para te assombrar agora, como se o tempo tivesse parado e o passado tivesse recuperado as chaves do presente.",
         "A sensação de medo antigo pode estar ligada a um trauma não resolvido que te impede de avançar. Já a surpresa de ver aquele pesadelo agora pode mostrar que você está pronto para lidar com o assunto inacabado que te atormenta há anos. Dois sentimentos diferentes mudam a interpretação porque o contexto atual altera o peso da memória.",
         "Você tem oito anos outra vez e precisa passar pelo armário de toalhas para chegar ao banheiro sem acordar ninguém. A porta entreaberta faz o ruído fino que costumava anunciar a chegada de um bicho enorme nos seus sonhos de criança.",
         "Desta vez existe uma novidade pendurada na maçaneta. É o crachá da empresa onde você começou a trabalhar na semana passada. Você se estica para pegar o cordão e descobre que já alcança a prateleira onde sua mãe escondia as toalhas boas."
@@ -7267,7 +7267,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar com um tsunami sugere uma onda emocional tão poderosa que se torna impossível resistir a ela. Essa imagem reflete momentos de crise onde os sentimentos sobrecarregam a razão, deixando a pessoa sem controle sobre a própria reação.",
-        "A avassaladora força pode indicar um medo real de perder o equilíbrio diante de um evento externo inesperado. Por outro lado, o pavor antecipado revela uma ansiedade crônica sobre o que poderia vir a seguir. Enquanto um sentimento sugere que a situação é fora de sua volunta, o outro aponta para uma vulnerabilidade interna que se preocupa com o futuro.",
+        "A avassaladora força pode indicar um medo real de perder o equilíbrio diante de um evento externo inesperado. Por outro lado, o pavor antecipado revela uma ansiedade crônica sobre o que poderia vir a seguir. Enquanto um sentimento sugere que a situação está fora do seu controle, o outro aponta para uma vulnerabilidade interna que se preocupa com o futuro.",
         "O primeiro sinal de que alguma coisa mudou é um guarda-sol vermelho passando pela janela do segundo andar. Você está na cadeira do dentista, de boca aberta, quando a parede da clínica fica transparente.",
         "Um tsunami atravessa o bairro inteiro e carrega o letreiro azul da farmácia até a praça. No meio de tanta água você reconhece a pequena banca onde comprava figurinhas depois da escola. É quando a banca sai do lugar que você sente vontade de chorar e tenta chamar alguém."
       ],
@@ -7926,7 +7926,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Nadar debaixo d’água pode oferecer alguns instantes de distância do barulho do grupo e uma chance de perceber detalhes que a superfície escondia.",
     "sections": {
       "introduction": [
-        "Sonhar sobre nadar debaixo d'água sugere que você busca mergulhar fundo para entender emoções que ficam escondidas na sua própria vida. Esse movimento de explorar a água escura indica que você está se permitindo sentir o peso dos seus medos e desejos sem resistência, permitindo que a correnteça das memórias te traga até o centro do seu ser.",
+        "Sonhar sobre nadar debaixo d'água sugere que você busca mergulhar fundo para entender emoções que ficam escondidas na sua própria vida. Esse movimento de explorar a água escura indica que você está se permitindo sentir o peso dos seus medos e desejos sem resistência, permitindo que a correnteza das memórias te traga até o centro do seu ser.",
         "A sensação de respirar fundo no meio do fluxo mostra que você aceita a intensidade sem fugir do desconforto. Em contraste, tentar segurar a respiração sugere que há algo que você não consegue processar agora, pois a pressão do ambiente parece sufocante demais para o seu momento atual.",
         "A festa de aniversário começou há pouco e três caixas de som tocam músicas diferentes ao redor da piscina. Você mergulha para pegar uma pulseira que caiu do seu braço e descobre um silêncio tão bom que resolve atravessar a piscina inteira por baixo da água.",
         "No caminho vê uma fileira de moedas entre os desenhos de peixes do azulejo. Uma delas tem um furo no meio e brilha quando alguém passa em cima da luz. Você quase esquece o que veio buscar."
@@ -9445,7 +9445,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar em pilotar um avião sugere que você assumiu um papel de liderança ou gestão em uma situação onde a pressão é alta e a margem para erro é pequena. Aeronaves exigem foco total e controle preciso, o que reflete bem uma responsabilidade incomum que a vida lhe entregou recentemente.",
-        "A sensação de ser responsável por algo maior do que você pode lidar surge porque o piloto sente o peso da decisão, enquanto o medo do voo indica a aversão a riscos que podem causar danos irreversíveis. Um desses sentimentos pode transformar a experiência em um ato de heroismo, enquanto o outro a torna uma batalha contra a própria incapacidade de gerenciar a situação.",
+        "A sensação de ser responsável por algo maior do que você pode lidar surge porque o piloto sente o peso da decisão, enquanto o medo do voo indica a aversão a riscos que podem causar danos irreversíveis. Um desses sentimentos pode transformar a experiência em um ato de heroísmo, enquanto o outro a torna uma batalha contra a própria incapacidade de gerenciar a situação.",
         "No lugar do volante do carro da autoescola existe um painel cheio de luzes. Você reconhece a voz do antigo instrutor perguntando para onde pretende levar tanta gente. Pelo espelho dá para ver seus colegas de trabalho acomodados com travesseiros de viagem e fones de ouvido.",
         "Alguém na torre pede que confirme a rota. Você encontra um mapa dobrado dentro do bolso da camisa e percebe que ele tem as mesmas ruas do bairro em que aprendeu a dirigir aos dezoito anos."
       ],
@@ -11755,7 +11755,7 @@ export const PT_READINGS_03 = {
     "sections": {
       "introduction": [
         "Sonhar com gêmeos brigando revela um conflito interno onde duas partes de você lutam por atenção e validade. Essa imagem espelha dilemas onde valores ou responsabilidades concorrentes exigem uma escolha que dilacera a harmonia interna.",
-        "A tensão entre os irmãos pode indicar que duas necessidades urgentas — como trabalho e família — estão em guerra pela sua energia. Já a briga física sugere que você sente que uma faceta da sua personalidade está mais agressiva, reprimindo a outra. Ambos os lados têm razão, pois a luta reflete a dificuldade de equilibrar demandas que se opõem diretamente.",
+        "A tensão entre os irmãos pode indicar que duas necessidades urgentes — como trabalho e família — estão em guerra pela sua energia. Já a briga física sugere que você sente que uma faceta da sua personalidade está mais agressiva, reprimindo a outra. Ambos os lados têm razão, pois a luta reflete a dificuldade de equilibrar demandas que se opõem diretamente.",
         "O cartaz da feira de ciências está pronto, com uma maquete de ponte colada bem no centro. Um dos gêmeos risca o nome do outro da parte de cima. O irmão pega a caneta e risca os dois.",
         "Quando você entra na sala, cada um apresenta uma versão muito convincente de quem teve a ideia primeiro. Debaixo da mesa há uma sacola cheia de palitos quebrados e uma folha de caderno com as primeiras tentativas de desenhar uma ponte que ficasse em pé."
       ],
@@ -12414,7 +12414,7 @@ export const PT_READINGS_03 = {
     "shortMeaning": "Não conseguir pagar uma dívida em sonho pode destacar a distância entre sua intenção de cumprir um compromisso e os recursos disponíveis naquele momento.",
     "sections": {
       "introduction": [
-        "Sonhar com a incapacidade de pagar uma dívida reflete a sensação de estar submerido sob uma carga que parece impossível de carregar sozinha. Essa imagem sugere que você está enfrentando uma pressão externa ou interna que excede seus recursos atuais, seja por dinheiro ou por responsabilidade emocional.",
+        "Sonhar com a incapacidade de pagar uma dívida reflete a sensação de estar submerso sob uma carga que parece impossível de carregar sozinha. Essa imagem sugere que você está enfrentando uma pressão externa ou interna que excede seus recursos atuais, seja por dinheiro ou por responsabilidade emocional.",
         "A culpa pela incapacidade pode indicar um medo de falhar frente às expectativas alheias. Já a ansiedade pelo colapso da situação aponta para o desgaste de tentar manter o equilíbrio quando tudo se sobrecarrega. Dois sentimentos diferentes moldam a interpretação: a frustração pela situação e a preocupação com o futuro.",
         "A atendente conta as notas pela segunda vez e vira a calculadora para mostrar a diferença. Faltam oito reais. Você sabe que tem moedas no bolso de algum casaco, mas está de camiseta e a fila atrás de você já chega à porta.",
         "A pessoa seguinte começa a procurar dinheiro na bolsa. Antes que ela ofereça qualquer coisa, você tenta explicar que separou o valor inteiro ontem à noite e que não entende o que aconteceu no caminho até ali."

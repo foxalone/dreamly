@@ -339,7 +339,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com uma floresta encantada sugere que sua imaginação está despertando um potencial vasto e ainda não explorado. Esse cenário pode representar uma oportunidade inesperada que aparece no seu caminho, convidando você a navegar por um mundo onde as possibilidades se multiplicam. No entanto, a beleza dessa floresta também traz uma sensação de inquietação, pois ela se parece com algo que não se conhece completamente.",
-        "O detalhe das luzes que dançam entre as árvores pode refletir um conflito entre o desejo de agir com coragem e o medo de perder o controle da situação. Você pode sentir-se atraído pela magia que há ali, mas também ansioso por não saber exatamente onde o caminho vai levá-lo. Dois sentimentos diferentes, a esperança e o receio, mudam a interpretação porque a floresta pode ser tanto um refúgo seguro quanto uma armadilha complexa.",
+        "O detalhe das luzes que dançam entre as árvores pode refletir um conflito entre o desejo de agir com coragem e o medo de perder o controle da situação. Você pode sentir-se atraído pela magia que há ali, mas também ansioso por não saber exatamente onde o caminho vai levá-lo. Dois sentimentos diferentes, a esperança e o receio, mudam a interpretação porque a floresta pode ser tanto um refúgio seguro quanto uma armadilha complexa.",
         "Você pergunta as horas por brincadeira a um ipê coberto de flores. Ele responde com a voz da sua avó que já passou da hora de entrar para o café. Do outro lado da trilha uma figueira protesta que ainda tem sol para mais uma partida de bola.",
         "Em poucos segundos a mata inteira começa a discutir o assunto com a animação de um almoço de domingo. Você encosta o ouvido no tronco mais fino para escutar quem está tentando falar baixinho."
       ],
@@ -1262,7 +1262,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "O ataque de um pássaro pode traduzir a surpresa de descobrir que um gesto comum foi recebido como uma invasão de espaço.",
     "sections": {
       "introduction": [
-        "Sonhar com um ataque de pássaro sugere um momento de vulnerabilidade onde você se sente sobrepoderizado por uma crítica súbita ou uma mensagem agressiva. Essa imagem reflete a sensação de estar cercado por uma multidão silenciosa que observa suas falhas, transformando a ansiedade de ser julgado em um medo real de exposição.",
+        "Sonhar com um ataque de pássaro sugere um momento de vulnerabilidade onde você se sente dominado por uma crítica súbita ou uma mensagem agressiva. Essa imagem reflete a sensação de estar cercado por uma multidão silenciosa que observa suas falhas, transformando a ansiedade de ser julgado em um medo real de exposição.",
         "A cor da plumagem do pássaro que ataca pode indicar se a crítica é interna, como uma voz de cobiça que se opõe a você, ou externa, como uma pressão social que exige conformidade. Se as penas voam, isso mostra que a tensão ainda não se resolveu; se o pássaro cai, indica que o medo de julgamento foi superado pela aceitação de suas próprias falhas.",
         "Você passa naquela calçada todos os dias para comprar leite. Hoje alguma coisa puxa seu cabelo por trás e você se vira pronto para dar uma bronca no amigo que adora fazer isso. Uma ave pequena já vem de novo na altura da sua testa.",
         "Você ergue a sacola vazia, corre até a banca de jornal e vê o jornaleiro apontando para uma placa escrita à mão. Ele desenhou uma seta enorme indicando a calçada oposta e três passarinhos de cara feia."
@@ -1856,7 +1856,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Um cavalo selvagem pode mostrar a intensidade do interesse por uma vida independente e a dificuldade de conhecer de perto aquilo que prefere manter distância.",
     "sections": {
       "introduction": [
-        "Sonhar com um cavalo selvagem sugere uma energia poderosa que não se quer domesticar, muitas vezes ligada a um desejo profundo de liberdade ou a uma ambição que ignera barreiras. Esse animal representa uma força natural que se move por seu próprio instinto, sem ser guiado por regras externas.",
+        "Sonhar com um cavalo selvagem sugere uma energia poderosa que não se quer domesticar, muitas vezes ligada a um desejo profundo de liberdade ou a uma ambição que ignora barreiras. Esse animal representa uma força natural que se move por seu próprio instinto, sem ser guiado por regras externas.",
         "A velocidade e a imprevisibilidade desse montado podem refletir uma ambição indomada que se sente sufocada por exigências rotineiras. Por outro lado, o instinto cru dessa criatura pode indicar um medo de perder o controle total sobre a própria vida, sugerindo que a liberdade absoluta gera uma insegurança sobre como manter a direção.",
         "A placa da estrada pede atenção aos animais soltos. Você está terminando de ler a parte de baixo quando um cavalo com a crina cheia de sementes atravessa a pista e entra no pasto pelo vão de uma cerca caída.",
         "O motorista diz que ninguém conseguiu descobrir de onde ele veio. Você pede para parar, tira da mochila uma cenoura cortada em palitos e percebe que o cavalo já tem companhia do outro lado da colina. Nenhum dos dois olha para trás."
@@ -3440,7 +3440,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Um leão atacando pode destacar a pressão de escolher em poucos segundos como proteger alguém quando ainda falta informação sobre a dimensão do perigo.",
     "sections": {
       "introduction": [
-        "Sonhar com um ataque de leão geralmente reflete um medo de uma autoridade que se sente ameaçada por você. Isso pode surgir quando uma figura poderosa exige uma mudança drástica ou impõe regras rígidas que você não aceita. A sensação de ser desafiado por uma força superior pode trazer um receijo de que sua posição seja comprometida.",
+        "Sonhar com um ataque de leão geralmente reflete um medo de uma autoridade que se sente ameaçada por você. Isso pode surgir quando uma figura poderosa exige uma mudança drástica ou impõe regras rígidas que você não aceita. A sensação de ser desafiado por uma força superior pode trazer um receio de que sua posição seja comprometida.",
         "A postura defensiva contra esse animal sugere que você sente vulnerável e inseguro diante dessa pressão. Por outro lado, a coragem de enfrentar o ataque indica uma maior resistência e uma capacidade de reagir à adversidade. Ambos os sentimentos mostram que você está lidando com uma situação que exige uma avaliação interna sobre sua própria postura e limites.",
         "Você segura o banco da bicicleta e promete à menina que só vai soltar quando ela pedir. O chão de terra treme, um leão salta por cima do canteiro e a pata arranca a cestinha de plástico do guidão.",
         "Você larga o banco para puxar a criança e agarra um punhado de ar. Ela já está pedalando sozinha em linha reta para o clube. Enquanto tenta chegar ao portão, você pensa na promessa que acabou de quebrar e no equilíbrio que ela finalmente encontrou."
@@ -3573,7 +3573,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com um leão perseguindo você reflete a intensidade de uma pressão externa que se sobrepõe à sua autonomia. Quando a imagem do animal aparece como se o caçador fosse a vítima, isso geralmente indica que uma autoridade ou um conflito agindo na sua vida está explorando sua energia vital.",
-        "A sensação de perseguição sugere um medo de confronto direto com uma figura poderosa que desafia sua confiança. Por outro lado, ver o leão atacando pode indicar um medo de perder o controle ou a força necessária para lutar. Você pode sentir-se presionado a agir ou a reagir de forma que não é sua.",
+        "A sensação de perseguição sugere um medo de confronto direto com uma figura poderosa que desafia sua confiança. Por outro lado, ver o leão atacando pode indicar um medo de perder o controle ou a força necessária para lutar. Você pode sentir-se pressionado a agir ou a reagir de forma que não é sua.",
         "Você sai do metrô com o sapato desamarrado e vê o reflexo de um leão na vitrine da farmácia. Ele sobe os últimos degraus atrás de você e começa a correr assim que o sinal abre.",
         "Na esquina seguinte o relógio da praça marca oito e cinquenta e oito. Você passa a catraca do escritório com a gravata presa no ombro, olha para a recepcionista e pergunta se ainda dá tempo de registrar a entrada. Ela aponta para a juba aparecendo pela porta giratória."
       ],
@@ -3770,7 +3770,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Um filhote de leão pode aproximar você do cuidado necessário para que uma capacidade ainda pequena encontre oportunidades de crescer sem precisar impressionar ninguém.",
     "sections": {
       "introduction": [
-        "Sonhar com um filhote de leão sugere que uma força poderosa e valente está despertando dentro de você, ainda que não tenha reached sua plenitude. Essa imagem representa uma confiança emergente que se constrói com o tempo, indicando que você está pronto para assumir um papel de liderança ou a enfrentar desafios maiores do que os que enfrenta hoje. O pequeno tamanho do animal, no entanto, revela que essa energia ainda precisa ser fortalecida pela prática e pela experiência para se tornar totalmente capaz.",
+        "Sonhar com um filhote de leão sugere que uma força poderosa e valente está despertando dentro de você, ainda que não tenha atingido sua plenitude. Essa imagem representa uma confiança emergente que se constrói com o tempo, indicando que você está pronto para assumir um papel de liderança ou a enfrentar desafios maiores do que os que enfrenta hoje. O pequeno tamanho do animal, no entanto, revela que essa energia ainda precisa ser fortalecida pela prática e pela experiência para se tornar totalmente capaz.",
         "A vulnerabilidade do filhote pode refletir o medo de falhar ao tentar dirigir ou liderar um grupo, enquanto a feroz natureza instintiva do leão aponta para a vontade inabalável de proteger e defender os seus. A tensão entre a fragilidade física e a grandeza espiritual do animal mostra como seus sentimentos conflitantes podem fazer você alternar entre o orgulho de sua nova capacidade e o receio de não ser suficiente para a missão que se espera de você.",
         "O primeiro som que sai da boca do filhote parece o espirro de um gato. Os meninos no passeio da escola caem na risada e o leãozinho volta para trás de uma pedra.",
         "Você fica por último na fila de saída para guardar os bonés esquecidos e ouve outra tentativa. Desta vez o som sustenta uma nota mais grave por quase dois segundos. Quando a turma volta para buscar uma mochila, você percebe que está fazendo sinal de silêncio com as duas mãos."
@@ -4826,7 +4826,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Nadar entre tubarões pode colocar em primeiro plano os acordos que permitem participar de uma experiência intensa sem abrir mão de escolher quando parar.",
     "sections": {
       "introduction": [
-        "Sonhar com nadar com tubarões sugere que você está se exponting deliberadamente a riscos calculados ou navegando uma situação ameaçada com cautela. A imagem do seu corpo flutuando sobre a água enquanto predadores cercam indica que você mantém a cabeça ereta, controlando a respiração e a profundidade, mesmo quando o ambiente parece perigoso.",
+        "Sonhar com nadar com tubarões sugere que você está se expondo deliberadamente a riscos calculados ou navegando uma situação ameaçada com cautela. A imagem do seu corpo flutuando sobre a água enquanto predadores cercam indica que você mantém a cabeça ereta, controlando a respiração e a profundidade, mesmo quando o ambiente parece perigoso.",
         "Esse detalhe da postura equilibrada mostra que o medo não paralisou sua ação, mas sim transformou-se em estratégia. Um sentimento de tensão alta pode fazer você focar apenas na sobrevivência imediata, enquanto outro de confiança revela que você entende as regras da água e está preparado para usar o perigo como ferramenta de movimento.",
         "O fotógrafo combina um sinal com os mergulhadores para que todos olhem na direção da câmera ao mesmo tempo. Já dentro do mar, você vê dois tubarões passando lá embaixo e se esquece completamente do sinal.",
         "Dá vontade de ficar junto à escada observando as curvas que eles fazem ao redor de uma pedra. Um colega puxa sua nadadeira e aponta para a fila que começou a se formar atrás do fotógrafo. Pela primeira vez na viagem, você deseja ter pago por um passeio individual."
@@ -7334,7 +7334,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Um terremoto pode tornar visível a experiência de perder referências que pareciam permanentes e descobrir que até movimentos simples precisam de uma nova orientação.",
     "sections": {
       "introduction": [
-        "Sonhar com terremoto pode indicar que algo que você considerava sólido ou eterno está enfrentando uma ameaça real e repentina. Os alicerces abalados sugerem que a base de uma situação está vibrando, gerando uma sensação de instabilidade que pode parecer injusta ou injustificável no momento. Essa imagem reflete o medo de que o que construimos juntos ou sozinho comece a ruína sem aviso prévio.",
+        "Sonhar com terremoto pode indicar que algo que você considerava sólido ou eterno está enfrentando uma ameaça real e repentina. Os alicerces abalados sugerem que a base de uma situação está vibrando, gerando uma sensação de instabilidade que pode parecer injusta ou injustificável no momento. Essa imagem reflete o medo de que o que construímos juntos ou a sós comece a ruir sem aviso prévio.",
         "Essa instabilidade pode marcar um conflito entre o desejo de manter a normalidade e a realidade da mudança forçada. Enquanto um lado sente medo do colapso iminente, o outro pode sentir alívio ao ver que era hora de reconstruir. Você pode sentir-se dividido entre a necessidade de se adaptar rapidamente e o cansaço de ter que defender uma ideia que agora se mostrou frágil.",
         "Você desce a rua de mochila nas costas e percebe que o ponto de ônibus está do outro lado de um rio que nunca passou pelo bairro. Ainda sente nas pernas o terremoto que acabou de acontecer e tenta lembrar onde ficava a banca de jornal.",
         "O jornaleiro acena de uma margem com o mesmo boné desbotado de sempre. Você reconhece a voz dele perguntando se vai querer a revista de sábado e começa a rir porque hoje nem sabe em que lado da cidade acordou."
@@ -7863,7 +7863,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com trovão e relâmpago sugere um momento de despertar repentino ou uma explosão de força reprimida. A imagem do raio que corta o céu pode refletir a necessidade urgente de sair de um ciclo vicioso de silêncio ou contensão interna.",
-        "Esse fenômeno visual conecta-se ao conflito entre a calma externa e a tempestade interna que você sente. Enquanto o baruldo alto indica uma raiva necessária para limpar o ar, o brilho repentino do relâmpago mostra o alívio profundo que vem após esse descarrego, transformando a tensão em energia vital.",
+        "Esse fenômeno visual conecta-se ao conflito entre a calma externa e a tempestade interna que você sente. Enquanto o barulho alto indica uma raiva necessária para limpar o ar, o brilho repentino do relâmpago mostra o alívio profundo que vem após esse descarrego, transformando a tensão em energia vital.",
         "O quarto fica branco por um instante e você consegue enxergar o desenho de cada folha da samambaia na parede. Seu irmão começa a contar baixinho na cama ao lado. Quando ele chega ao sete, o trovão faz o vidro da janela vibrar e vocês dois caem na risada.",
         "No clarão seguinte você resolve contar também. Sua voz chega ao quatro quando a dele já está no seis e vocês passam a discutir qual dos dois está marcando o tempo certo."
       ],
@@ -8127,7 +8127,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com uma tempestade passando sugere que um período difícil finalmente chegou ao fim. Esse cenário indica que a situação tensa que você vivencia está se dissipando, permitindo que a ordem retorne. A imagem de céu limpo após o caos reflete uma sensação de alívio e a certeza de que as coisas se estabilizarão.",
-        "O alívio predominante contrasta com a ansiedade por um conflito que ainda não se resolveu completamente. Enquanto o medo do tempestade pode refletir o pânico diante de uma crise em curso, a visão da passagem indica que a calma prevalece. Isso mostra que o sentimento de exaustio está dando lugar a uma perspectiva de esperança e resolução iminente.",
+        "O alívio predominante contrasta com a ansiedade por um conflito que ainda não se resolveu completamente. Enquanto o medo do tempestade pode refletir o pânico diante de uma crise em curso, a visão da passagem indica que a calma prevalece. Isso mostra que o sentimento de exaustão está dando lugar a uma perspectiva de esperança e resolução iminente.",
         "O barulho da chuva no toldo começa a falhar como uma música que está chegando ao fim. Você desliga o ventilador para ouvir melhor e reconhece o canto de um passarinho na árvore da praça. A tempestade está passando.",
         "Sobre a mesa ainda há duas passagens de cinema para uma sessão que começa em quarenta minutos. Sua amiga manda uma mensagem perguntando se vocês vão mesmo assim e você percebe que já estava de pijama, com a pipoca quase pronta para comer no sofá."
       ],
@@ -8588,7 +8588,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "O sangue no chão pode representar um vestígio de uma experiência que você encontrou já terminada e que agora tenta compreender com poucas informações sobre quem participou.",
     "sections": {
       "introduction": [
-        "Sonhar com sangue espalhado no chão pode significar o peso de um conflito passado que, embora resolvido, deixou marcas visíveis na realidade. Essa imagem não fala sobre a agressão ativa, mas sobre as consequências inevitáveis de uma batalra travada, onde o preço foi pago e agora nada se esconde. O chão coberto funciona como um espelho da verdade: o dano é real e tangível, exigindo uma resposta prática para a reconstrução.",
+        "Sonhar com sangue espalhado no chão pode significar o peso de um conflito passado que, embora resolvido, deixou marcas visíveis na realidade. Essa imagem não fala sobre a agressão ativa, mas sobre as consequências inevitáveis de uma batalha travada, onde o preço foi pago e agora nada se esconde. O chão coberto funciona como um espelho da verdade: o dano é real e tangível, exigindo uma resposta prática para a reconstrução.",
         "A sensação de limpeza necessária pode refletir a vontade incontrolável de apagar rastro de algo que você ajudou a destruir, seja por mágoa ou orgulho. Por outro lado, o sangue também pode ser a evidência da sua própria vitalidade e resistência, lembrando que você sobreviveu e resistiu à pressão. Ambos os lados da moeda mostram que a vida continua, mas carregando a memória dessa ferida que não se fecha completamente.",
         "A reunião de pais acabou e você voltou à escola para procurar o estojo que seu filho esqueceu na carteira. No piso claro do corredor há três gotas de sangue separadas por uma distância quase igual.",
         "Uma quarta aparece na entrada da sala de artes e a última fica embaixo de um cartaz sobre a feira de ciências. Você percebe que está andando com cuidado para evitar pisar nas marcas e que já passou duas vezes pela porta da sala onde deveria buscar o estojo."
@@ -8721,7 +8721,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com cabelo pode refletir uma luta interna sobre quem você quer ser e como o mundo te vê. Seu cabelo muitas vezes simboliza a força que protege sua identidade e a imagem que você constrói para se relacionar com os outros. Quando as pontas ficam secas ou descoloridas, isso indica que você pode estar cansada de manter uma cara perfeita por muito tempo.",
-        "Se as pontas estiverem apodrecendo, você talvez sinta que sua autoestima está se desfazendo porque não é reconhecida como merece. Se o cabelo for perdedo, isso pode indicar medo de perder o controle sobre como os outros avaliam sua presença. Ambos os cenários mostram como a aparência externa pode ser uma arma para se defender ou uma gaiola para se esconder.",
+        "Se as pontas estiverem apodrecendo, você talvez sinta que sua autoestima está se desfazendo porque não é reconhecida como merece. Se o cabelo for perdido, isso pode indicar medo de perder o controle sobre como os outros avaliam sua presença. Ambos os cenários mostram como a aparência externa pode ser uma arma para se defender ou uma gaiola para se esconder.",
         "A parede do salão está cheia de fotografias de clientes e você encontra a própria franja numa foto desbotada perto do ventilador. Foi o corte que usou no ano em que fez dezoito anos e aprendeu a dirigir.",
         "O cabeleireiro reconhece a imagem, abre a primeira gaveta e tira de lá um pente roxo que você jurava ter perdido naquela época. Ele pergunta se pode fazer igual e você pede um minuto para olhar o comprimento do cabelo que tem agora."
       ],
@@ -8984,7 +8984,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Ver fios brancos pode tornar visível uma mudança que você percebeu primeiro no jeito de falar, nas responsabilidades ou na maneira de ocupar um lugar na família.",
     "sections": {
       "introduction": [
-        "Sonhar com cabelos brancos ou grisalhos pode refletir uma consciência profunda do tempo passando sobre você. Muitas vezes, essa imagem aparece quando você carrega uma carga de ansiedade pela velocidade das mudanças, sentindo que o futuro se esvaseia sem controle.",
+        "Sonhar com cabelos brancos ou grisalhos pode refletir uma consciência profunda do tempo passando sobre você. Muitas vezes, essa imagem aparece quando você carrega uma carga de ansiedade pela velocidade das mudanças, sentindo que o futuro se esvazia sem controle.",
         "Esse detalhe da cor branca no cabelo conecta-se diretamente ao medo de perder o poder que a experiência lhe deu. Por um lado, há respeito ganho pela sabedoria acumulada ao longo dos anos. Por outro, há uma tensão interna com a vulnerabilidade de envelhecer, gerando uma mistura de orgulho e receio sobre o que isso significa para sua identidade.",
         "No almoço de domingo alguém inventa de refazer uma fotografia de vinte anos atrás. As crianças de então mal cabem juntas no degrau da varanda. Quando a imagem aparece na tela do celular, você procura o rosto da sua avó e encontra o seu no lugar dela.",
         "O cabelo ficou inteiramente branco, com aquela mesma onda por cima da orelha esquerda. Você passa os dedos nos fios para conferir e pede que ninguém apague a foto antes de conseguir olhar direito."
@@ -10239,7 +10239,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com o próprio casamento reflete um momento de decisão vital onde você se sente pronto ou ansioso por um novo compromisso. Essa imagem não é apenas sobre celebrar, mas sobre a tensão entre a alegria pela união e o medo de perder a liberdade individual ao fazer essa escolha importante.",
-        "O detalhe da roupa nova pode indicar a vontade de começar algo limpo, mas a falta de convite sugere um conflito com a sensação de ser forçado a casar. Se você se sentir confortável, o sonho aponta confiança, mas se sentir aperto, revela o medo de se tornar prisionário de uma decisão tomada por terceiros.",
+        "O detalhe da roupa nova pode indicar a vontade de começar algo limpo, mas a falta de convite sugere um conflito com a sensação de ser forçado a casar. Se você se sentir confortável, o sonho aponta confiança, mas se sentir aperto, revela o medo de se tornar prisioneiro de uma decisão tomada por terceiros.",
         "O microfone está ligado e dá para ouvir o vento batendo na lona que cobre o jardim. Você desdobra o cartão dos votos e encontra apenas a marca de uma xícara de café no canto do papel.",
         "Na primeira fila, uma tia começa a soprar o texto que ajudou a ensaiar na véspera. A pessoa ao seu lado aperta sua mão e pergunta bem baixinho se você quer começar contando o que aconteceu naquela terça em que os dois perderam o ônibus."
       ],
@@ -10899,7 +10899,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com ser beijado de surpresa aponta para um afeto inesperado que rompeu seus limites habituais. Essa imagem carrega uma energia vibrante que sugere uma conexão emocional surge sem que você tivesse preparado o terreno para tal intimidade.",
-        "Do outro lado, essa mesma cena pode indicar uma atenção que você não tinha previsto, onde o ego da pessoa quebeija se dissolve na vulnerabilidade do momento. A surpresa é a chave: o sonho não diz se esse contato será duradouro ou passageiro, apenas que algo externo mudou a percepção de segurança que você construía.",
+        "Do outro lado, essa mesma cena pode indicar uma atenção que você não tinha previsto, onde o ego da pessoa que beija se dissolve na vulnerabilidade do momento. A surpresa é a chave: o sonho não diz se esse contato será duradouro ou passageiro, apenas que algo externo mudou a percepção de segurança que você construía.",
         "O fotógrafo avisa que vai contar até três e pede que o grupo se aperte um pouco mais para caber na foto. No dois, alguém segura de leve seu ombro e beija seu rosto. O clarão chega antes que você consiga se virar.",
         "Quando a fotografia aparece impressa numa tirinha de papel, todo mundo comenta como seu sorriso ficou bonito. Você ainda está tentando entender se sorriu porque gostou do beijo ou porque já estava sorrindo muito antes de a pessoa chegar perto."
       ],
@@ -11030,7 +11030,7 @@ export const PT_READINGS_02 = {
     "shortMeaning": "Beijar uma celebridade pode reunir a vontade de ser escolhido entre muitas pessoas e a curiosidade de conhecer quem existe por trás de uma imagem admirada.",
     "sections": {
       "introduction": [
-        "Beijar uma celebridade no sonho pode indicar uma forte aspiração por reconhecimento ou admiração por qualidades que aquela figura representa. Você pode estar anseioso por validar sua própria existência ou buscar uma conexão que pareça impossível na vida real.",
+        "Beijar uma celebridade no sonho pode indicar uma forte aspiração por reconhecimento ou admiração por qualidades que aquela figura representa. Você pode estar ansioso por validar sua própria existência ou buscar uma conexão que pareça impossível na vida real.",
         "Esse contato íntimo sugere que você valoriza o que aquela pessoa tem a oferecer, não apenas o brilho externo. A imagem reflete um desejo profundo de ser visto e apreciado pela sua própria essência, misturando ambição com uma certa insegurança sobre a aceitação genuína.",
         "Todo mundo corre para a porta principal depois do show. Você volta ao corredor dos banheiros para procurar um brinco e esbarra no cantor que acabou de receber aplausos de um estádio inteiro.",
         "Ele está de chinelo, com um saco de gelo no ombro, tentando entender uma placa de saída de emergência. Vocês encontram a escada, conversam alguns minutos e trocam um beijo antes de descer. Já na rua, você procura uma fotografia do encontro e descobre que nem tirou o telefone da bolsa."
@@ -11295,7 +11295,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar com sexo com um desconhecido pode indicar uma curiosidade genuína sobre uma faceta em si mesmo que ainda não foi explorada. Essa imagem sugere que há algo novo e inesperado despertando dentro de você, talvez um desejo latente que falta uma palavra para ser nomeado.",
-        "O medo do julgamento pode bloquear a vontade de aceitar essa novidade, enquanto a excitação pela descoberta aconceita o momento como uma jornada necessária. Dois sentimentos opostos coexistem: o terror de expor o interior ao estranho e o prazer de ver o que há de desconhecido dentro da própria alma.",
+        "O medo do julgamento pode bloquear a vontade de aceitar essa novidade, enquanto a excitação pela descoberta faz do momento uma jornada necessária. Dois sentimentos opostos coexistem: o terror de expor o interior ao estranho e o prazer de ver o que há de desconhecido dentro da própria alma.",
         "Você pergunta na recepção se o hotel empresta carregador e recebe uma caixinha cheia de cabos enrolados. Quando chega ao quarto, encontra uma pessoa que nunca viu sentada na beira da cama tentando resolver o mesmo problema. Os dois riem da quantidade de fios.",
         "Mais tarde, durante um momento de intimidade sexual, você percebe que está falando com uma facilidade incomum sobre o que gosta e o que prefere deixar para outra ocasião. Só falta lembrar de perguntar o nome daquela pessoa."
       ],
@@ -12351,7 +12351,7 @@ export const PT_READINGS_02 = {
     "sections": {
       "introduction": [
         "Sonhar em discutir com seu pai costuma refletir conflitos com figuras de autoridade ou uma luta interna por aprovação. Esse cenário não é apenas sobre briga, mas sobre como você negocia suas próprias expectativas herdadas.",
-        "O detalhe da autoridade presente no sonho pode conectar-se à sua necessidade de validar suas escolhas. Se a discussão é intensa, talvez você esteja lutando contra expectativas herdadas que limitam sua autonomia. Por outro lado, a própria existência do diálogo sugera que você ainda busca validação, mostrando que o medo de ser rejeitado ainda influencia suas decisões.",
+        "O detalhe da autoridade presente no sonho pode conectar-se à sua necessidade de validar suas escolhas. Se a discussão é intensa, talvez você esteja lutando contra expectativas herdadas que limitam sua autonomia. Por outro lado, a própria existência do diálogo sugere que você ainda busca validação, mostrando que o medo de ser rejeitado ainda influencia suas decisões.",
         "As malas já estão no porta-malas quando seu pai aparece com um mapa impresso em quatro folhas coladas com fita adesiva. Ele marcou de amarelo a estrada que considera melhor para chegar ao litoral.",
         "Você mostra o aplicativo com uma rota diferente e a discussão começa antes que alguém entre no carro. Em determinado momento seu pai dobra o papel com tanta força que rasga a parte onde ficava a cidade de destino. Vocês ficam olhando para o buraco no mapa em completo silêncio."
       ],

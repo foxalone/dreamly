@@ -1188,7 +1188,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
   "shark-and-dolphin": {
     "sections": {
       "introduction": [
-        "Soñar con un tiburón y un delfin en las mismas aguas evoca la coexistencia de amenazas y bondad en un mismo espacio. Esta imagen sugiere que vives situaciones donde fuerzas opuestas, como el miedo y la esperanza, comparten tu realidad. No es raro que sientas que algo peligroso se acerca mientras algo intenta protegerte.",
+        "Soñar con un tiburón y un delfín en las mismas aguas evoca la coexistencia de amenazas y bondad en un mismo espacio. Esta imagen sugiere que vives situaciones donde fuerzas opuestas, como el miedo y la esperanza, comparten tu realidad. No es raro que sientas que algo peligroso se acerca mientras algo intenta protegerte.",
         "Puede significar que sientes una tensión constante entre tu instinto de defensa y tu deseo de confianza. Si la presencia del tiburón te asusta, tal vez sientas que una situación actual te pone en riesgo. En cambio, si el delfín te da seguridad, quizás busques activamente ese apoyo en medio de un entorno difícil.",
         "Alguien grita en la playa que hay un delfín. Todos corren al agua. Acabas de soltar la toalla cuando una niña señala otra aleta y pregunta si podría ser un tiburón. Te quedas esperando la próxima ola.",
         "Circulan muchas historias de delfines que alejan tiburones de un nadador, y mucha gente sueña exactamente eso. Suele reflejar una ayuda que llega —un amigo, una intuición, un momento de claridad— justo cuando te sientes expuesto. Si los delfines no alcanzan a protegerte, el sueño expresa el temor de que el apoyo no sea suficiente. Mira [nadar con delfines](/dreams/swimming-with-dolphins) y [nadar con tiburones](/dreams/swimming-with-sharks)."
@@ -1351,7 +1351,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
     "sections": {
       "introduction": [
         "Soñar con música suele indicar que tu alma busca rescatar momentos de alegría o recuerdos de una época más ligera. El sonido que experimentas representa a menudo tu propia voz intentando salir al paso de situaciones silenciosas o aburridas en la vida real.",
-        "Si el tono era melancólico, puede que necesites permitirtiés sentirte solo un poco para sanar heridas antiguas. Si la melodía era vibrante, quizás te sientas atrapado en un trabajo que no alimenta tu creatividad.",
+        "Si el tono era melancólico, puede que necesites permitirte sentirte solo un poco para sanar heridas antiguas. Si la melodía era vibrante, quizás te sientas atrapado en un trabajo que no alimenta tu creatividad.",
         "En la caja del supermercado suenan por un altavoz las primeras notas de una canción. Todavía no recuerdas el título, pero ya llevas el ritmo con los dedos en el carrito. De repente reconoces el olor del coche en que tu padre te llevaba a nadar.",
         "El lugar da contexto: no cuenta la misma historia una canción en una [boda](/dreams/wedding), dentro de una [iglesia](/dreams/church), desde un [teléfono](/dreams/phone) o el canto de un [pájaro](/dreams/singing-bird). Si recuerdas una frase, anótala tal como apareció; no rellenes después los huecos con la letra que ya conoces.",
         "El lugar da contexto: no cuenta la misma historia una canción en una [boda](/dreams/wedding), dentro de una [iglesia](/dreams/church), desde un [teléfono](/dreams/phone) o el canto de un [pájaro](/dreams/singing-bird). Si recuerdas una frase, anótala tal como apareció; no rellenes después los huecos con la letra que ya conoces."
@@ -2440,7 +2440,7 @@ export const EDITED_ES: Record<string, EntryL10nOverride> = {
   "snake-and-rat": {
     "sections": {
       "introduction": [
-        "Soñar con una serpiente y una rata juntos sugiere que un pequeño problema está siendo engullido por una amenaza mayor, donde la deslealidad de alguien cercano complica tu situación. Imagina que la rata representa una traición o una mentira que daña tu seguridad, mientras que la serpiente simboliza cómo ese pequeño engaño se ha convertido en una fuente de peligro activo que te roba la energía o el tiempo.",
+        "Soñar con una serpiente y una rata juntos sugiere que un pequeño problema está siendo engullido por una amenaza mayor, donde la deslealtad de alguien cercano complica tu situación. Imagina que la rata representa una traición o una mentira que daña tu seguridad, mientras que la serpiente simboliza cómo ese pequeño engaño se ha convertido en una fuente de peligro activo que te roba la energía o el tiempo.",
         "La interpretación cambia totalmente según lo que sientas: si te asustas, es señal de que te sientes vulnerado por la confianza rota de alguien en tu entorno inmediato. En cambio, si sientes calma o incluso curiosidad, podría indicar que estás utilizando esa situación para resolver otro problema más grande, como una defensa estratégica contra una presión externa.",
         "De noche oyes rascar detrás de la harina. Al encender la linterna ves a la rata acorralada. Para tu sorpresa, te da pena.",
         "Ver una serpiente perseguir a un ratón puede despertar temor por el animal pequeño, curiosidad o rechazo ante la caza. Empieza por tu reacción: no existe una equivalencia obligatoria entre la serpiente y un enemigo, ni entre el ratón y una persona débil de tu vida.",

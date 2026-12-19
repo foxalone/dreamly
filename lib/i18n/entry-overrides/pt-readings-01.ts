@@ -8,7 +8,7 @@ export const PT_READINGS_01 = {
     "shortMeaning": "Uma cobra no sonho pode chamar sua atenção para o intervalo entre perceber algo estranho e decidir se existe motivo para se proteger.",
     "sections": {
       "introduction": [
-        "Sonhar com cobras pode indicar uma transformação necessária ou um medo profundo sendo revelado. A serente que se enrosca sugere que algo está se transformando dentro de você, talvez revelando uma parte da sua natureza que você costuma esconder.",
+        "Sonhar com cobras pode indicar uma transformação necessária ou um medo profundo sendo revelado. A serpente que se enrosca sugere que algo está se transformando dentro de você, talvez revelando uma parte da sua natureza que você costuma esconder.",
         "A cobra que se aproxima pede atenção para um instinto antigo que precisa ser ouvido. Já a serpente que se afasta pode sinalizar que uma situação exige cautela, pois uma energia curativa pode estar tentando se manifestar, mas ainda não é o momento certo para agir.",
         "Faltam uns vinte passos para chegar ao portão quando a sacola de pão começa a rasgar. Você para, ajeita os pães contra o peito e vê uma cobra atravessando a calçada. De dentro de casa alguém pergunta por que você está demorando tanto.",
         "Na hora de responder, você percebe que não faz ideia de onde ela se meteu. A pessoa abre o portão, põe o pé para fora e, pela primeira vez na vida, você se pega desejando que a cobra volte a aparecer."
@@ -206,7 +206,7 @@ export const PT_READINGS_01 = {
     "shortMeaning": "A cobra verde se confunde com aquilo que você cultivou. Pode haver uma surpresa no rumo que tomou um projeto ao ganhar vida própria.",
     "sections": {
       "introduction": [
-        "Sonhar com uma cobra verde pode indicar um renascimento interno ou a emergência de uma nova oportunidade que exige atenção. Esseanimal simboliza a energia da natureza renovando-se, como uma semente germinando ou uma cicatrização que acontece invisível.",
+        "Sonhar com uma cobra verde pode indicar um renascimento interno ou a emergência de uma nova oportunidade que exige atenção. Esse animal simboliza a energia da natureza renovando-se, como uma semente germinando ou uma cicatrização que acontece invisível.",
         "A sensação de crescimento pode vir da energia vital que pulsa por você, mas o ciúme surge quando você sente que alguém está se beneficiando dessa mudança sem que você receba crédito. Um sentimento de vitalidade pode te motivar a agir, enquanto o medo da inveja de terceiros pode paralisar sua própria iniciativa, mostrando como a mesma imagem carrega polaridades opostas dependendo da emoção predominante.",
         "Faltam cinco minutos para servir o almoço e alguém pede um punhado de cebolinha. Você abre a janela que dá para a jardineira da cozinha, pega a tesoura e escolhe os talos mais compridos. Um deles recua.",
         "Só então dá para distinguir a cabeça de uma cobra verde deitada sobre a terra escura. Do lado de dentro, o feijão ferve e começa a derramar no fogão. Você ainda está tentando descobrir desde quando uma cobra tão comprida cabe naquele caixote de feira."
@@ -4695,7 +4695,7 @@ export const PT_READINGS_01 = {
     "sections": {
       "introduction": [
         "Sonhar com medo de altura reflete o medo de perder o apoio que você construiu ao avançar. A sensação de vertigem na borda da vida mostra como a confiança recente se torna frágil quando a estabilidade externa desaparece.",
-        "Essa insegurança contrasta com a sensação de liberdade quando a altura é vista como oportunidade. Enquanto o pavor foca no risco de cair e perder tudo, a exposição celebrateda o alcance de novos horizontes, lembrando que o medo e a coragem coexistem no mesmo momento.",
+        "Essa insegurança contrasta com a sensação de liberdade quando a altura é vista como oportunidade. Enquanto o pavor foca no risco de cair e perder tudo, a exposição celebra o alcance de novos horizontes, lembrando que o medo e a coragem coexistem no mesmo momento.",
         "Foram meses guardando dinheiro para conhecer aquele mirante. No sonho, a serra está limpa, o vale inteiro aparece na foto e só você fica de costas para a paisagem. A barriga se contrai cada vez que alguém chama para chegar mais perto da grade.",
         "Por fim, você se senta no chão, encosta a nuca no banco de madeira e começa a contar os parafusos. É uma posição estranha para quem tanto quis chegar ali. E é a primeira em que consegue respirar à vontade."
       ],
@@ -5355,7 +5355,7 @@ export const PT_READINGS_01 = {
     "sections": {
       "introduction": [
         "Sonhar com uma casa vazia reflete momentos de isolamento onde há muito potencial não aproveitado. Imagine o espaço grande e silencioso esperando alguém que sinta que está vazio dentro do peito.",
-        "A sensação de solidão pode indicar que você se sente desconectado de sua própria história. Já a ausência de emoções pode sugerer que você está bloqueando partes de si mesmo para não se machucar. Ambos os sentimentos mostram como o silêncio da casa espelha o vazio que você carrega no coração.",
+        "A sensação de solidão pode indicar que você se sente desconectado de sua própria história. Já a ausência de emoções pode sugerir que você está bloqueando partes de si mesmo para não se machucar. Ambos os sentimentos mostram como o silêncio da casa espelha o vazio que você carrega no coração.",
         "Você bate palmas no meio da sala e a casa responde com um eco comprido. No chão de taco há um retângulo mais claro onde ficava o tapete. As marcas dos móveis ajudam a montar a sala inteira de cabeça, até a poltrona que ninguém usava porque a mola pegava nas costas.",
         "Mas a primeira coisa que você faz no sonho é calçar as meias e escorregar de um lado ao outro. Finalmente há espaço para brincar ali dentro sem medo de quebrar alguma coisa."
       ],
@@ -7664,7 +7664,7 @@ export const PT_READINGS_01 = {
     "shortMeaning": "A escola pode trazer de volta o prazer de aprender em companhia e o receio de ficar de fora. Observe quem abriu espaço para você participar.",
     "sections": {
       "introduction": [
-        "Sonhar com escola costuma refletir a ansiedade por cumprir expectativas externas e a pressão constante de provar sua competência. Quando a imagem da instituição aparece, pode indicar que você está preso a padrões rígicos impostos por outros, em vez de seguir sua própria direção.",
+        "Sonhar com escola costuma refletir a ansiedade por cumprir expectativas externas e a pressão constante de provar sua competência. Quando a imagem da instituição aparece, pode indicar que você está preso a padrões rígidos impostos por outros, em vez de seguir sua própria direção.",
         "O medo da avaliação detalhada muitas vezes revela um conflito sobre a falta de reconhecimento do seu crescimento pessoal, enquanto a sensação de estar sempre \"por trás\" sinaliza o medo de não pertencer ao grupo. Já a presença de lições inacabadas sugere que o passado ainda exerce influência, tirando o foco do presente.",
         "A professora anuncia um trabalho em grupo e em poucos segundos todas as carteiras mudam de lugar. Você ainda está tirando o caderno da mochila quando ouve seu nome lá no fundo. Uma menina que você mal conhece guardou uma cadeira para você.",
         "É um alívio tão grande que nem importa qual matéria vai cair no trabalho. Só ao acordar você percebe que a menina tem o rosto da colega de escritório que começou a trabalhar na sua equipe na semana passada."
@@ -8060,7 +8060,7 @@ export const PT_READINGS_01 = {
     "shortMeaning": "A escola da infância pode devolver a perspectiva de uma criança que ainda está aprendendo a ficar longe de casa. Lembre como foi a despedida no portão.",
     "sections": {
       "introduction": [
-        "Sonhar com a escola da infância pode indicar que memórias profundas de identidade ou padrões familiares resurgem inesperadamente. Você pode estar revisitando regras rígidas impostas no passado que ainda guiam suas escolhas atuais sem perceber, como se o ambiente escolar antigo fosse um espelho de expectativas sociais fixas que nunca foram questionadas.",
+        "Sonhar com a escola da infância pode indicar que memórias profundas de identidade ou padrões familiares ressurgem inesperadamente. Você pode estar revisitando regras rígidas impostas no passado que ainda guiam suas escolhas atuais sem perceber, como se o ambiente escolar antigo fosse um espelho de expectativas sociais fixas que nunca foram questionadas.",
         "A sensação de estar preso pode refletir o medo de perder sua história pessoal reconhecida pela sociedade. Já a vontade de recomeçar pode sinalizar a busca por reconstruir uma identidade mais livre dos moldes rígidos que foram impostos por gerações anteriores e que ainda ecoam em seus pensamentos.",
         "Uma mão aparece entre as grades do portão entregando a lancheira que você esqueceu no ônibus. É a mão da sua avó, com o mesmo anel de pedra verde e uma manchinha de tinta no polegar.",
         "Você já ia começar a chorar quando percebeu que ela tinha vindo atrás. No sonho basta encostar na ponta daqueles dedos para conseguir entrar no pátio e ir procurar a fila da sua classe. Fazia anos que você nem lembrava da cor da lancheira."
@@ -10767,7 +10767,7 @@ export const PT_READINGS_01 = {
     "sections": {
       "introduction": [
         "Esperar num aeroporto reflete planos que ficaram suspenso enquanto você tenta manter a calma diante de algo que não fecha. Essa sensação de estar pronto para partir, mas preso numa sala cheia de ruído e pessoas, mostra como a ansiedade pode bloquear a ação necessária.",
-        "A impaciência surge porque há uma expectativa de que a situação se resolva rápida, mas a realidade é um ciclo vazio. Já o medo de perder o voo pode indicar o receio de que uma oportunidade se esvaseie antes de estar totalmente preparada, gerando uma tensão entre querer agir e querer estar seguro.",
+        "A impaciência surge porque há uma expectativa de que a situação se resolva rápida, mas a realidade é um ciclo vazio. Já o medo de perder o voo pode indicar o receio de que uma oportunidade se esvazie antes de estar totalmente preparada, gerando uma tensão entre querer agir e querer estar seguro.",
         "O painel avisa que o avião pousou às três e dez. Agora são três e quarenta e os passageiros continuam saindo em grupos pequenos, empurrando carrinhos cheios de caixas. Você segura um cartaz feito pelos seus filhos com letras de cores diferentes.",
         "Sempre que a porta de vidro se abre, levanta o cartaz um pouco mais. Uma senhora de chapéu vermelho acena na sua direção. Você responde depressa, até perceber que ela está chamando um casal que se escondeu atrás da coluna para fazer surpresa."
       ],
@@ -11360,7 +11360,7 @@ export const PT_READINGS_01 = {
     "shortMeaning": "Fugir da prisão em sonho pode revelar quanto você se dedicou a imaginar uma saída e o pouco tempo que sobrou para pensar na vida depois dela.",
     "sections": {
       "introduction": [
-        "Sonhar em fugir da prisão sugere uma forte vontade de romper barreiras que parecem confinar sua energia. Esse movimento representa a busca por liberdade interna, onde você se sente preso por rigididade externa ou por padrões repetitivos que limitam sua autonomia.",
+        "Sonhar em fugir da prisão sugere uma forte vontade de romper barreiras que parecem confinar sua energia. Esse movimento representa a busca por liberdade interna, onde você se sente preso por rigidez externa ou por padrões repetitivos que limitam sua autonomia.",
         "A imagem da fuga indica um conflito entre a necessidade de ação e o medo de consequências. Se a fuga for corrida, a ansiedade sobre o futuro pode estar maior que o medo da liberdade. Se houver uma sensação de planejamento, o orgulho de recuperar o controle prevalece sobre a insegurança da ruptura.",
         "Ninguém corre atrás de você. Essa é a primeira surpresa depois de fugir da prisão no sonho. A segunda é que a padaria da esquina virou uma loja de colchões e o ponto de ônibus agora fica do outro lado da avenida.",
         "Você atravessa, senta no banco de metal e começa a procurar moedas no bolso da calça. Na placa com os nomes dos bairros há pelo menos seis lugares onde conhece alguém. O primeiro ônibus chega e você continua sentado, acompanhando com os olhos o letreiro até ele sumir."
@@ -11558,8 +11558,8 @@ export const PT_READINGS_01 = {
     "shortMeaning": "Ser preso injustamente em sonho pode expressar a necessidade de corrigir diante dos outros uma acusação que continuou circulando depois de você provar o engano.",
     "sections": {
       "introduction": [
-        "Sonhar com ser preso injustamente reflete a sensação de estar acorrentado a circunstâncias que você não controla. Isso pode indicar um momento de injustiça onde você se sente culpado por algo que é, na verdade, fruto de um mal-entendido ou da vontade alheia. A imagem do cativeo sugere que você está preso emocionalmente a uma narrativa que não lhe foi permitida.",
-        "A raiva surge quando percebe que a culpa é impostida, enquanto o medo aparece ao enfrentar a incerteza de provar sua inocência. Dois sentimentos moldam a interpretação: a indignação por um tratamento desigual e a ansiedade por um futuro incerto onde a liberdade depende de argumentos que talvez nunca sejam ouvidos.",
+        "Sonhar com ser preso injustamente reflete a sensação de estar acorrentado a circunstâncias que você não controla. Isso pode indicar um momento de injustiça onde você se sente culpado por algo que é, na verdade, fruto de um mal-entendido ou da vontade alheia. A imagem do cativeiro sugere que você está preso emocionalmente a uma narrativa que não lhe foi permitida.",
+        "A raiva surge quando percebe que a culpa é imposta, enquanto o medo aparece ao enfrentar a incerteza de provar sua inocência. Dois sentimentos moldam a interpretação: a indignação por um tratamento desigual e a ansiedade por um futuro incerto onde a liberdade depende de argumentos que talvez nunca sejam ouvidos.",
         "A data de nascimento no formulário é a sua. A cidade também. Só a fotografia mostra um homem de bigode que você nunca viu e que parece pelo menos vinte anos mais velho. Você pede que o funcionário aproxime o papel do seu rosto e compare os dois.",
         "Ele leva a folha para outra sala, volta sem ela e diz que você pode ir. Seus colegas de trabalho, que assistiram à prisão no começo do sonho, já foram embora. Você fica no corredor esperando uma cópia da explicação."
       ],

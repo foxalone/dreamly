@@ -2151,7 +2151,7 @@ export const SEEDS_ES: Record<string, SeedL10n> = {
     focus: "fluidez emocional, confianza en una situación cargada de sentimiento o fluir por una temporada difícil",
   },
   "struggling-to-swim": {
-    name: "cuestar nadar",
+    name: "dificultad para nadar",
     focus: "esfuerzo sin avance en una situación emocional o cansancio de mantenerte a flote",
   },
   "swimming-underwater": {

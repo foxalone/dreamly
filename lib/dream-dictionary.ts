@@ -3714,11 +3714,11 @@ const CATEGORY_LENSES: Record<DreamCategory, { psychological: string; spiritual:
 };
 
 function titleCase(value: string) {
-  return value.replace(/\b\w/g, (letter) => letter.toUpperCase());
+  return value.replace(/(?<!['’])\b\w/g, (letter) => letter.toUpperCase());
 }
 
 function makeTitle(name: string) {
-  return `${titleCase(name)} Dream Meaning`;
+  return `${titleCase(name)} ${/\bdream$/i.test(name) ? "Meaning" : "Dream Meaning"}`;
 }
 
 function clipMeta(value: string, max: number) {
@@ -3744,7 +3744,7 @@ function themeHook(source: string, maxItems: number) {
 
 /** Query first, then a unique meaning — not a tautology and not a generic 4-lens suffix. */
 function makeSeoTitle(name: string, hookSource: string) {
-  const head = `${titleCase(name)} Dream Meaning`;
+  const head = makeTitle(name);
   for (let count = 3; count >= 1; count -= 1) {
     const title = `${head}: ${themeHook(hookSource, count)}`;
     if (title.length <= 65) return title;

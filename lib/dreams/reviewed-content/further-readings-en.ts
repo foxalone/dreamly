@@ -8,7 +8,7 @@ export const FURTHER_READINGS_EN = {
     "shortMeaning": "Blue sometimes carries a whole place into a dream on the surface of a single object. Try finding the closest match for that shade in your own history.",
     "sections": {
       "introduction": [
-        "Blue in a dream often signals a period where deep sadness coexists with a need for emotional distance or inner quiet. This cool color creates a atmosphere that feels detached, suggesting you are retreating from others while processing grief or overwhelming melancholy. It represents a space where feelings are heavy but still manageable, allowing you to breathe rather than panic.",
+        "Blue in a dream often signals a period where deep sadness coexists with a need for emotional distance or inner quiet. This cool color creates an atmosphere that feels detached, suggesting you are retreating from others while processing grief or overwhelming melancholy. It represents a space where feelings are heavy but still manageable, allowing you to breathe rather than panic.",
         "This calmness might mean you are successfully protecting your heart from temporary pain, keeping emotions contained until they can heal. However, if the blue feels cold or empty, it could indicate loneliness or a desire to disconnect entirely from the world. The shift between these feelings shows whether you are healing alone or feeling abandoned.",
         "The estate agent is halfway through her speech about the plumbing when you open a cupboard and see the blue inside. You know that color. It took your father three attempts to mix it for the bottom of a wooden boat you helped him paint one summer. You can practically feel the grit of the sandpaper between your fingers. By the time the agent reaches the garden you have decided to take the flat. You cannot remember how many bedrooms it has."
       ],
@@ -136,7 +136,7 @@ export const FURTHER_READINGS_EN = {
       "introduction": [
         "Insects in a dream often point to small, persistent forces that create a constant background irritation. They represent swarming worries that feel like an overwhelming noise, even though the individual bugs are tiny. This imagery suggests a situation where you sense an instinctual urge to swat them away, yet you cannot simply ignore the collective presence.",
         "The feeling of being swarmed usually signals that a larger stressor is hiding behind these smaller annoyances. It might mean your mind is overactive because you are trying to handle too many minor issues at once. Alternatively, the urge to swat could reflect a deep-seated frustration with a lack of control. You are aware that these small forces are adding up, yet you feel powerless to stop them from taking over your energy.",
-        "You are supposed to be listening to the head teacher explain the new timetable. Instead you are watching a small green insect work its way along the seam of your jacket. It reaches a loose thread, turns around, then comes back for another attempt. By the time it succeeds you feel an absurd little rush of triumph. Everybody stands up. You have missed the entire discussion about Wednesday afternoons, and the parent beside you wants to know which arrangement you voted for."
+        "You are supposed to be listening to the head teacher explain the new timetable. Instead, you are watching a small green insect work its way along the seam of your jacket. It reaches a loose thread, turns around, then comes back for another attempt. By the time it succeeds you feel an absurd little rush of triumph. Everybody stands up. You have missed the entire discussion about Wednesday afternoons, and the parent beside you wants to know which arrangement you voted for."
       ],
       "general": [
         "Start with the relative size of the insect and the task it interrupts.",
@@ -1540,7 +1540,7 @@ export const FURTHER_READINGS_EN = {
         "For a Muslim reflecting on the small creature, the uncertainty of that first impression might invite humility about what Allah knows of lives beyond our own. It is easy to imagine a whole story from a brief sound. Consider how patiently you would want somebody to listen before deciding what was happening in your family. Could you extend that patience to an unfamiliar household whose customs you have yet to understand?"
       ],
       "biblical": [
-        "Job chapter thirty nine opens with questions about the birth of young animals in places beyond the usual reach of human observation. The questions concern mountain goats and deer, yet a listener by the reeds might recognize the wonder of arriving in the middle of a life already unfolding. What would you like to learn about that small creature if you were allowed to spend the afternoon simply watching?"
+        "Job chapter thirty-nine opens with questions about the birth of young animals in places beyond the usual reach of human observation. The questions concern mountain goats and deer, yet a listener by the reeds might recognize the wonder of arriving in the middle of a life already unfolding. What would you like to learn about that small creature if you were allowed to spend the afternoon simply watching?"
       ],
       "commonScenarios": [
         {
@@ -1711,7 +1711,7 @@ export const FURTHER_READINGS_EN = {
       "introduction": [
         "Swimming with dolphins often signals a desire to feel lighter in your emotional life and trusted support during difficult times. The water represents deep feelings, while the dolphins suggest a safe, wise presence guiding you through those depths. This imagery can mean you are finally allowing yourself to relax and enjoy a sense of play again.",
         "The feeling of weightlessness might reflect a need to trust that things will work out naturally. Alternatively, the interaction with the creatures could highlight a longing for gentle connection with people who truly understand your inner world. Both possibilities point toward healing and a return to joy rather than survival.",
-        "You have been swimming beside the dolphin for nearly half an hour when you realize you cannot possibly keep this up. The shore is a thin yellow line. Each time you turn your head there is that smooth gray flank a little farther ahead. Finally you roll onto your back and let your arms float out to either side. The dolphin makes a wide circle, returns and settles beside you. So this was an option all along. You spend the next few minutes looking up at the clouds together."
+        "You have been swimming beside the dolphin for nearly half an hour when you realize you cannot possibly keep this up. The shore is a thin yellow line. Each time you turn your head there is that smooth gray flank a little farther ahead. Finally, you roll onto your back and let your arms float out to either side. The dolphin makes a wide circle, returns and settles beside you. So this was an option all along. You spend the next few minutes looking up at the clouds together."
       ],
       "general": [
         "The water puts you on unusually intimate terms with a creature that moves through it much more easily than you do.",
@@ -3160,7 +3160,7 @@ export const FURTHER_READINGS_EN = {
       "introduction": [
         "A giraffe often symbolizes a desire to see things from a perspective most people simply cannot reach. This unique height forces you to stretch your neck, representing the awkwardness of holding views that others find too difficult to grasp or acknowledge. You might feel isolated because your vantage point makes it hard to connect with the group standing close to the ground.",
         "This elevated stance can also reflect an internal struggle between wanting to be understood and fearing the exposure that comes with being so different. The length of its neck suggests you are trying to gather more information than your peers have access to. This ability to see further often creates tension when you try to share those insights, as others may struggle to look up at your specific level.",
-        "You are hanging washing in a yard barely wide enough for a sheet. A giraffe leans over the fence and lifts a striped pillowcase off the line with its lips. You expect to be frightened. Instead you wonder what the neighborhood looks like from up there. Can it see the people who bought your old school? You fetch a kitchen chair and stand on it. The giraffe patiently bends its knees until you can look straight into each other's eyes. You still have no idea what happened to the school."
+        "You are hanging washing in a yard barely wide enough for a sheet. A giraffe leans over the fence and lifts a striped pillowcase off the line with its lips. You expect to be frightened. Instead, you wonder what the neighborhood looks like from up there. Can it see the people who bought your old school? You fetch a kitchen chair and stand on it. The giraffe patiently bends its knees until you can look straight into each other's eyes. You still have no idea what happened to the school."
       ],
       "general": [
         "A giraffe can see farther than you can and still have trouble understanding what you want to know.",
@@ -4546,7 +4546,7 @@ export const FURTHER_READINGS_EN = {
       "introduction": [
         "A stag with antlers often signals a time when you are gathering inner strength and the ability to lead, even when you feel small or unassuming. The horns represent a growing power that belongs to you, offering a sense of dignity and a quiet confidence that comes from within.",
         "This image can also reflect how you are shedding an old identity to make room for something new and more capable. It suggests that your worth is not lost, but rather waiting to be recognized as a natural and necessary part of your journey. This growth often feels temporary, reminding you that your strength will shift forms but never disappear.",
-        "The stag is waiting outside the village hall to collect a prize. Somebody has polished the floor, a brass band is ready and the mayor has put on his best tie. There is just one problem. The antlers extend several inches beyond both sides of the doorway. People offer increasingly complicated suggestions about how the animal might turn its head. Finally a little girl asks why the mayor cannot bring the prize outside. You wake wondering why nobody thought of that when they ordered the flowers."
+        "The stag is waiting outside the village hall to collect a prize. Somebody has polished the floor, a brass band is ready and the mayor has put on his best tie. There is just one problem. The antlers extend several inches beyond both sides of the doorway. People offer increasingly complicated suggestions about how the animal might turn its head. Finally, a little girl asks why the mayor cannot bring the prize outside. You wake wondering why nobody thought of that when they ordered the flowers."
       ],
       "general": [
         "The very feature people admire can become inconvenient when it enters a room built with somebody else in mind.",
@@ -4939,7 +4939,7 @@ export const FURTHER_READINGS_EN = {
         "You may be halfway through an elaborate plan to house a [dinosaur](/dreams/dinosaur) when it yawns for the first time and everything stops. Which little discovery would you most like to see again? You might keep a record of small firsts in a growing project alongside the more practical list of things that need to happen next."
       ],
       "islamic": [
-        "Verses twenty three and twenty four of Surah Al Kahf put the confidence of our plans for tomorrow in perspective through remembrance of Allah. For someone measuring doorways in a hurry, that teaching could bring a welcome measure of humility. There is care in preparing a comfortable place for a dependent creature today while admitting how little you know about the exact shape of next year."
+        "Verses twenty-three and twenty-four of Surah Al Kahf put the confidence of our plans for tomorrow in perspective through remembrance of Allah. For someone measuring doorways in a hurry, that teaching could bring a welcome measure of humility. There is care in preparing a comfortable place for a dependent creature today while admitting how little you know about the exact shape of next year."
       ],
       "biblical": [
         "In Mark chapter four the mustard seed becomes large enough for birds to find shelter in its branches. Jesus uses the image in a parable about God's kingdom. One detail worth carrying into a private reflection is the arrival of the birds. Who else might eventually find a place in a venture that begins with one person tending something very small?"
@@ -5065,7 +5065,7 @@ export const FURTHER_READINGS_EN = {
         "Watching a familiar patch of [river](/dreams/river) closely can turn a delay into an unexpected appointment. Imagine the people who make this crossing every morning and the things they have come to recognize on the bank. Who knows where the reeds grow thickest? A shared interest in the place you usually pass through can be a modest beginning to feeling at home there."
       ],
       "islamic": [
-        "Surah Al An'am, verse thirty eight, describes creatures of the earth and birds as communities. For a Muslim watching a single animal carry a branch, that thought can open a wider field of curiosity. Who else lives beyond the reeds? It is possible to appreciate the animal's activity for its own sake and to be grateful for an afternoon when another community briefly came into view."
+        "Surah Al An'am, verse thirty-eight, describes creatures of the earth and birds as communities. For a Muslim watching a single animal carry a branch, that thought can open a wider field of curiosity. Who else lives beyond the reeds? It is possible to appreciate the animal's activity for its own sake and to be grateful for an afternoon when another community briefly came into view."
       ],
       "biblical": [
         "Proverbs chapter six sends a reader to observe an ant and consider its ways. The invitation involves looking carefully at a particular creature. Try offering your dream beaver that same close attention before assigning it a lesson. What did you actually see it choose, leave behind or return for? The detail that surprises you may tell you more than the familiar saying about keeping busy."
@@ -5131,7 +5131,7 @@ export const FURTHER_READINGS_EN = {
         "The image of a balance in Surah Ar Rahman, verses seven through nine, invites reflection on giving due measure. A Muslim reader might bring that care to a conversation about a shared resource. How would you know whether an arrangement was fair if you heard only from the people living beside the pond? You may want to begin by inviting the person furthest downstream to speak."
       ],
       "biblical": [
-        "In Ezekiel chapter forty seven, a stream grows deeper along its course and trees flourish on its banks. The vision directs attention to what happens wherever the water reaches. For a reader standing beside a dam, that detail could inspire a gentle inventory. Which parts of your common life have flourished under a recent arrangement? Where would a little more of your shared time make growth possible again?"
+        "In Ezekiel chapter forty-seven, a stream grows deeper along its course and trees flourish on its banks. The vision directs attention to what happens wherever the water reaches. For a reader standing beside a dam, that detail could inspire a gentle inventory. Which parts of your common life have flourished under a recent arrangement? Where would a little more of your shared time make growth possible again?"
       ],
       "commonScenarios": [
         {
@@ -5383,7 +5383,7 @@ export const FURTHER_READINGS_EN = {
         "For a Muslim, remembering a person through some good that continues after their death may inspire a prayer for them and those who benefit from their work. Perhaps the most personal act of remembrance available today is to keep one small piece of that work going. You could ask who now holds the address list and offer to call the members who have difficulty getting to the gathering."
       ],
       "biblical": [
-        "Deuteronomy chapter thirty four recounts the death of Moses, a period of mourning and the leadership of Joshua. Even on a very different scale, a reader might appreciate the place the account gives both to grieving and to the work ahead. Who has permission to mourn when everyone is looking for somebody to take charge? Consider how a new organizer might be included in the remembrance as well."
+        "Deuteronomy chapter thirty-four recounts the death of Moses, a period of mourning and the leadership of Joshua. Even on a very different scale, a reader might appreciate the place the account gives both to grieving and to the work ahead. Who has permission to mourn when everyone is looking for somebody to take charge? Consider how a new organizer might be included in the remembrance as well."
       ],
       "commonScenarios": [
         {
@@ -5443,7 +5443,7 @@ export const FURTHER_READINGS_EN = {
         "Even among a rail of beautiful [new clothes](/dreams/new-clothes), you might reach for the sweater that lets you disappear into a book. A familiar garment can preserve the memory of how you spend time when you have nothing to prove. Which activity would deserve a place in your bag on those grounds alone?"
       ],
       "islamic": [
-        "Surah Al A'raf, verse twenty six, speaks of garments that cover and adorn, and of the garment of righteousness. A Muslim reader might linger over the generosity of having something both useful and beautiful to wear. Then consider the part of getting ready that a mirror cannot show. How would you like to greet the first person you meet when you go through the door?"
+        "Surah Al A'raf, verse twenty-six, speaks of garments that cover and adorn, and of the garment of righteousness. A Muslim reader might linger over the generosity of having something both useful and beautiful to wear. Then consider the part of getting ready that a mirror cannot show. How would you like to greet the first person you meet when you go through the door?"
       ],
       "biblical": [
         "In Colossians chapter three, readers are invited to put on qualities including compassion, kindness and patience. Getting dressed is a repeated activity, which makes the image especially practical. Which quality would come in handy at the very first appointment on tomorrow's calendar? Think of one small gesture that would let somebody else recognize it even if they never saw what you chose to wear."
@@ -5502,7 +5502,7 @@ export const FURTHER_READINGS_EN = {
         "If you opened your [wallet](/dreams/wallet) and found enough for either the coat or a train ticket, you may have discovered something interesting about the kind of change you want. The chance to travel, the experience of being recognized somewhere and the pleasure of wearing a beautiful color are separate possibilities. Which one would you choose if you could have it tomorrow without having to explain why it mattered to anyone else?"
       ],
       "spiritual": [
-        "Leaving a shop empty handed can feel surprisingly rich.",
+        "Leaving a shop empty-handed can feel surprisingly rich.",
         "A few minutes in front of a [mirror](/dreams/mirror) may remind you of colors you had quietly stopped wearing or a place you used to mean to visit. What could you bring away from this encounter for free? You might begin with the name of the street where the woman imagined having dinner."
       ],
       "islamic": [
@@ -5569,10 +5569,10 @@ export const FURTHER_READINGS_EN = {
         "Imagine finding a box of [childhood clothes](/dreams/childhood-clothes) and recognizing the extravagant stitches of somebody who mended your knees every summer. Which marks would you be reluctant to erase even if you could restore the fabric perfectly? The pleasure of recognizing another person's handiwork might explain your unexpected choice of thread."
       ],
       "islamic": [
-        "In Surah Yusuf, verses twenty six through twenty eight, the direction of a tear in a shirt is considered in a particular dispute. The passage can prompt a Muslim reader to appreciate how much depends on the circumstances surrounding a damaged garment. A tear in a dream establishes no case against anyone. Think instead about the care you would want others to take before telling your story for you."
+        "In Surah Yusuf, verses twenty-six through twenty-eight, the direction of a tear in a shirt is considered in a particular dispute. The passage can prompt a Muslim reader to appreciate how much depends on the circumstances surrounding a damaged garment. A tear in a dream establishes no case against anyone. Think instead about the care you would want others to take before telling your story for you."
       ],
       "biblical": [
-        "Genesis chapter thirty seven describes a distinctive robe that Jacob recognizes and the terrible conclusion he draws about Joseph after seeing it stained. Readers know more about what happened than the grieving father does. If a torn garment appeared without its owner in your dream, you may recognize the impulse to fill in a frightening story. Which parts did you actually witness, and which did you imagine upon seeing the fabric?"
+        "Genesis chapter thirty-seven describes a distinctive robe that Jacob recognizes and the terrible conclusion he draws about Joseph after seeing it stained. Readers know more about what happened than the grieving father does. If a torn garment appeared without its owner in your dream, you may recognize the impulse to fill in a frightening story. Which parts did you actually witness, and which did you imagine upon seeing the fabric?"
       ],
       "commonScenarios": [
         {
@@ -5887,7 +5887,7 @@ export const FURTHER_READINGS_EN = {
         "A Muslim might choose to remember Allah during a pause in the journey, just as a familiar landscape might invite gratitude. The clock need not carry a special religious instruction for the moment to be meaningful. If you find yourself weighing an important decision, consider the facts you can establish and the advice of people you trust. A visually pleasing sequence has very little to say about those practical details."
       ],
       "biblical": [
-        "In Genesis chapter forty one, Joseph interprets two dreams of Pharaoh that present related images in different forms. The account supplies a specific explanation for the repetition within that story. A reader wondering about repeated digits in a personal dream might begin more modestly by comparing the scenes. What changes between the first appearance and the last, and what concern remains present throughout both encounters?"
+        "In Genesis chapter forty-one, Joseph interprets two dreams of Pharaoh that present related images in different forms. The account supplies a specific explanation for the repetition within that story. A reader wondering about repeated digits in a personal dream might begin more modestly by comparing the scenes. What changes between the first appearance and the last, and what concern remains present throughout both encounters?"
       ],
       "commonScenarios": [
         {
@@ -5995,7 +5995,7 @@ export const FURTHER_READINGS_EN = {
       "introduction": [
         "Counting in a dream often signals a desperate need to find control over a chaotic or uncertain life. It suggests you are trying to inventory your experiences, perhaps because you feel out of your depth or afraid that events are spinning too fast to understand. This action reflects an internal struggle where logic and order are being used as a shield against overwhelming emotion.",
         "The specific act of tallying items can reveal a deep anxiety that only numbers will prevent disaster. While some might see this as a search for clarity, others might feel the heavy burden of responsibility that comes with tracking every detail. This conflict shows whether you are reaching for safety through structure or feeling trapped by an endless list of expectations.",
-        "There were twenty three children on the coach this morning. You know because you wrote the total on your wrist in blue ink. Outside the aquarium you count twenty two hats and begin again. Somebody swaps seats. Two children duck down to retrieve a lunch box. Finally the driver points to the little girl standing beside you holding your clipboard. You have counted every seat on the coach three times without thinking to include the person who has been helping you count."
+        "There were twenty-three children on the coach this morning. You know because you wrote the total on your wrist in blue ink. Outside the aquarium you count twenty-two hats and begin again. Somebody swaps seats. Two children duck down to retrieve a lunch box. Finally, the driver points to the little girl standing beside you holding your clipboard. You have counted every seat on the coach three times without thinking to include the person who has been helping you count."
       ],
       "general": [
         "What will happen once you reach the correct total?",
@@ -6199,7 +6199,7 @@ export const FURTHER_READINGS_EN = {
         "Even a moment at a [mirror](/dreams/mirror) may usually be devoted to fixing something before you leave the house. What would it be like to give somebody a little time today without checking how to improve their appearance, their story or their plans? Remember how little the stranger needed to do for you."
       ],
       "islamic": [
-        "Surah Al Isra, verse thirty six, links a caution about following what we lack knowledge of with accountability for hearing, sight and the heart. A Muslim reader might reflect on the responsibility involved in repeating an impression of another person's expression. Before telling a friend that somebody looked offended, what could you ask the person themselves? There is considerable kindness in leaving them room to describe their own experience."
+        "Surah Al Isra, verse thirty-six, links a caution about following what we lack knowledge of with accountability for hearing, sight and the heart. A Muslim reader might reflect on the responsibility involved in repeating an impression of another person's expression. Before telling a friend that somebody looked offended, what could you ask the person themselves? There is considerable kindness in leaving them room to describe their own experience."
       ],
       "biblical": [
         "In First Samuel chapter sixteen, Samuel is warned about relying on appearance when considering the sons of Jesse. The distinction between human sight and God's knowledge of the heart may speak to a reader who woke certain of what a stranger meant. What would remain valuable about that moment of eye contact if the person's actual thoughts were allowed to stay a mystery?"

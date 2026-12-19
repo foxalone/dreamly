@@ -328,7 +328,7 @@ export const FINAL_READINGS_EN = {
       ],
       "general": [
         "A family member can leave behind a surprising number of unofficial jobs.",
-        "Somebody remembers which two aunts prefer to sit apart, somebody knows how to include a shy newcomer and somebody brings the chairs. In a dream of [eating with family](/dreams/eating-with-family), watch which problem seems to disappear as soon as the relative walks in. Is that responsibility yours these days? You might be missing the person and the luxury of turning up empty handed because somebody else had already thought of everything. Which part of their old role would you enjoy sharing with a cousin who remembers the same gatherings?"
+        "Somebody remembers which two aunts prefer to sit apart, somebody knows how to include a shy newcomer and somebody brings the chairs. In a dream of [eating with family](/dreams/eating-with-family), watch which problem seems to disappear as soon as the relative walks in. Is that responsibility yours these days? You might be missing the person and the luxury of turning up empty-handed because somebody else had already thought of everything. Which part of their old role would you enjoy sharing with a cousin who remembers the same gatherings?"
       ],
       "psychological": [
         "Families often tell one good story about a person so many times that another side of them comes as a surprise.",
@@ -1592,7 +1592,7 @@ export const FINAL_READINGS_EN = {
       ],
       "psychological": [
         "You might have expected to feel triumphant.",
-        "Instead you find yourself scanning the wreckage of a [house](/dreams/house) for someone else's belongings and feeling uneasy about your own good fortune. Mixed feelings can make sense when the same disruption has affected friends in unequal ways. Think of keeping your job while a colleague empties a desk beside you. The impulse to return the wagon may offer a way to acknowledge that your lives are still connected even though the storm left you in different positions."
+        "Instead, you find yourself scanning the wreckage of a [house](/dreams/house) for someone else's belongings and feeling uneasy about your own good fortune. Mixed feelings can make sense when the same disruption has affected friends in unequal ways. Think of keeping your job while a colleague empties a desk beside you. The impulse to return the wagon may offer a way to acknowledge that your lives are still connected even though the storm left you in different positions."
       ],
       "spiritual": [
         "Gratitude can arrive through the ears.",
@@ -2470,7 +2470,7 @@ export const FINAL_READINGS_EN = {
       ],
       "general": [
         "Much of the action in this dream takes place in the future tense.",
-        "You imagine the arrival of [rain](/dreams/rain), the scramble for coats and the conversation you will have with somebody who trusted you to arrange a beautiful afternoon. Meanwhile the chairs are still dry. Consider a decision that currently depends on how you read a handful of early signs. Perhaps a client has grown quiet just as you are about to commit weeks of work to a project. The distance between the dark clouds and your particular patch of ground can express how much uncertainty you are trying to plan around."
+        "You imagine the arrival of [rain](/dreams/rain), the scramble for coats and the conversation you will have with somebody who trusted you to arrange a beautiful afternoon. Meanwhile, the chairs are still dry. Consider a decision that currently depends on how you read a handful of early signs. Perhaps a client has grown quiet just as you are about to commit weeks of work to a project. The distance between the dark clouds and your particular patch of ground can express how much uncertainty you are trying to plan around."
       ],
       "psychological": [
         "Disagreement about a forecast can reveal a division of labor.",
@@ -5742,7 +5742,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "A dream featuring a father often points to internalizing the values or standards you absorbed from that early figure. This image might represent the pressure to measure your own life against the high expectations someone once held for you. It can also highlight a longing for the safety and guidance that person used to provide during formative years.",
         "When this figure appears as a source of strict rules, it might signal anxiety about failing those specific duties. Conversely, seeing the father as a comforting protector suggests you crave a stable foundation in uncertain times. The dream likely reflects your current struggle to balance respecting those early lessons while finding your own independent path.",
-        "Your father is waiting in the passenger seat of a car you sold ten years ago. He has brought a paper map of the city, folded so precisely that only the neighborhood you need is showing. You were expecting him to tell you which streets to take. Instead he puts the map in the glove compartment and asks if you know a good place for breakfast. You drive past three perfectly good cafés just to keep the morning going a little longer."
+        "Your father is waiting in the passenger seat of a car you sold ten years ago. He has brought a paper map of the city, folded so precisely that only the neighborhood you need is showing. You were expecting him to tell you which streets to take. Instead, he puts the map in the glove compartment and asks if you know a good place for breakfast. You drive past three perfectly good cafés just to keep the morning going a little longer."
       ],
       "general": [
         "Some fathers explain things with maps.",
@@ -6055,7 +6055,7 @@ export const FINAL_READINGS_EN = {
     "shortMeaning": "An angry father in a dream can bring back a particular kind of authority. Find out who he was angry with before assuming the anger belonged to you.",
     "sections": {
       "introduction": [
-        "An angry father in a dream often signals deep-seated fear regarding how you will be judged by others, reflecting internalized criticism from your past. This image serves as a internal echo of authority figures who have previously been harsh or demanding. It can represent the lingering pressure you feel when trying to please those in positions of power.",
+        "An angry father in a dream often signals deep-seated fear regarding how you will be judged by others, reflecting internalized criticism from your past. This image serves as an internal echo of authority figures who have previously been harsh or demanding. It can represent the lingering pressure you feel when trying to please those in positions of power.",
         "The specific emotion of anger toward this figure suggests a struggle between your desire to please and the need for self-respect. If the father appears calm but stern, it might indicate suppressed expectations that you feel pressured to meet. Conversely, a violently aggressive version of him often reveals unresolved resentment or a fear that your mistakes will lead to harsh consequences. The interpretation shifts based on whether you feel overwhelmed or simply guarded.",
         "The report card is on the breakfast table beside your father's newspaper. He reads it once, puts down his glasses and asks for the name of the teacher who wrote the last comment. You feel the familiar drop in your stomach. Then you realize he is angry about the way the teacher described you. In the dream you are forty years old and the relief of hearing somebody object to that sentence is so great you have to sit down."
       ],
@@ -6939,7 +6939,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "Talking to God in a dream often signals a deep internal search for guidance when life feels too heavy to face alone. This image suggests you are engaging in an important conversation with your conscience, trying to find moral clarity or spiritual answers to overwhelming questions. It represents a moment where you feel isolated and need a higher perspective to navigate a difficult path.",
         "This dialogue usually emerges when you are struggling with a decision that has no clear right or wrong answer. The act of speaking to a higher power may indicate you are testing your own beliefs against a larger sense of purpose. It can also show a desire for comfort, hoping that a divine presence will offer words of wisdom when you cannot find them within yourself.",
-        "You had planned to ask about the distant future. Instead you find yourself telling God about a small incident on a crowded bus when you were twelve, the day you laughed along with a joke that hurt somebody you liked. In the dream you have all the time in the world to explain why it happened. Halfway through your careful account you hear yourself say that you still wish you could have sat beside that person on the journey home."
+        "You had planned to ask about the distant future. Instead, you find yourself telling God about a small incident on a crowded bus when you were twelve, the day you laughed along with a joke that hurt somebody you liked. In the dream you have all the time in the world to explain why it happened. Halfway through your careful account you hear yourself say that you still wish you could have sat beside that person on the journey home."
       ],
       "general": [
         "Listen for the pauses.",
@@ -7191,7 +7191,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "Being judged by God in a dream often signals a deep internal conversation where you are weighing your actions against your highest moral principles. This feeling of watching yourself from above can highlight moments where your conscience feels particularly sharp or where you feel you have stumbled against your own values. It suggests you are doing a rigorous audit of your character in private.",
         "This specific sense of divine scrutiny shifts the dream from simple fear to active self-reflection. While anxiety might suggest you are afraid of punishment, the guilt aspect points toward a desire to align your life with your soul's expectations. The moral self-examination implies you are not just avoiding mistakes, but striving to understand if your intentions were truly pure. It is a call to reconcile what you know you are capable of with what you fear you have failed to achieve.",
-        "There is a long table with a stack of notebooks at one end. You have been expecting a list of the worst things you have ever done. Instead the first page contains an exact account of a winter afternoon when an elderly neighbor asked if you had time for a cup of tea. You said you were busy. In the dream you are waiting for God to pronounce judgment while you try to remember what was so important about that afternoon."
+        "There is a long table with a stack of notebooks at one end. You have been expecting a list of the worst things you have ever done. Instead, the first page contains an exact account of a winter afternoon when an elderly neighbor asked if you had time for a cup of tea. You said you were busy. In the dream you are waiting for God to pronounce judgment while you try to remember what was so important about that afternoon."
       ],
       "general": [
         "A dream of judgment can place a single event under an extraordinarily bright light.",
@@ -7254,7 +7254,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "Receiving a blessing in a dream often signals a moment of deep reassurance and gratitude for a new sense of permission to move forward. This image suggests that uncertainty is being replaced by a feeling of hope, as if an unseen force is gently lifting the weight of doubt. It marks a turning point where you feel supported enough to take the next step.",
         "This specific imagery highlights a shift from fear to trust. The blessing acts as a shield against anxiety, allowing you to feel safer in the unknown. While some might see only comfort, others interpret it as a sign that you are finally ready to embrace your future.",
-        "The driver has already put your suitcase in the luggage compartment when your aunt taps on the bus window. You hurry down the steps expecting to receive a neatly wrapped paper bag of sandwiches. Instead she places a warm hand on your head and says a few words in the language she used with your grandparents. You understand only the word for road. By the time the bus leaves the station you are sitting a little taller in your seat."
+        "The driver has already put your suitcase in the luggage compartment when your aunt taps on the bus window. You hurry down the steps expecting to receive a neatly wrapped paper bag of sandwiches. Instead, she places a warm hand on your head and says a few words in the language she used with your grandparents. You understand only the word for road. By the time the bus leaves the station you are sitting a little taller in your seat."
       ],
       "general": [
         "A blessing can do something quite different from giving advice.",
@@ -7820,7 +7820,7 @@ export const FINAL_READINGS_EN = {
     "sections": {
       "introduction": [
         "White worms in a dream often signal small, persistent worries that seem to gnaw away at you quietly over time. These tiny, pale creatures suggest problems that are eating at your peace of mind without making a loud fuss. They represent a burden that feels light to the outside world but heavy enough to cause constant distraction in your daily life.",
-        "The stark color of the worms highlights a conflict between internal anxiety and external calm. One feeling might be the irritation of realizing these issues are growing, while another is the dread of finally confronting them. This shift changes the meaning from simple stress to a urgent need for a cleanup that has been overdue for too long.",
+        "The stark color of the worms highlights a conflict between internal anxiety and external calm. One feeling might be the irritation of realizing these issues are growing, while another is the dread of finally confronting them. This shift changes the meaning from simple stress to an urgent need for a cleanup that has been overdue for too long.",
         "The hotel has sent up a stack of fresh towels tied with a wide ribbon. You are congratulating yourself on booking such a lovely room when a short white thread near the top begins to curl. A dozen others follow. They are little white worms, almost exactly the color of the cotton. Your traveling companion has already unpacked and gone downstairs to order supper. You stand by the telephone trying to work out how to explain what you have found without sounding ridiculous."
       ],
       "general": [
@@ -8910,7 +8910,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader might find a question about attentiveness in the return of the scarf. How did the bird notice what you needed when you had barely noticed its presence? Think of a person who quietly keeps track of other people's belongings after a gathering. Perhaps you could join them next time and enjoy the conversation that starts once the hall has emptied."
       ],
       "biblical": [
-        "Psalm fifty one draws on the whiteness of snow in a prayer for cleansing. If the sight of the bird brought relief after an argument, a Christian reflection might begin with the wish for a fresh start. Is there something specific you hope to put right while the details are still clear enough for both people to talk about them?"
+        "Psalm fifty-one draws on the whiteness of snow in a prayer for cleansing. If the sight of the bird brought relief after an argument, a Christian reflection might begin with the wish for a fresh start. Is there something specific you hope to put right while the details are still clear enough for both people to talk about them?"
       ],
       "commonScenarios": [
         {
@@ -9099,7 +9099,7 @@ export const FINAL_READINGS_EN = {
         "In a Muslim reflection the encounter might open a discussion of good manners when visiting. A warm welcome on one occasion can leave you eager to return with friends. How would you make sure the next visit suited the host? If you identified with the swan, think of a way to make your own visiting hours clear before the next unexpected arrival."
       ],
       "biblical": [
-        "Matthew twenty three contains a poignant image of a hen gathering her chicks under her wings as Jesus speaks of Jerusalem. For a Christian reader, the spread of a large bird's wings may look very different indeed from the sheltered space beneath them. Who would have been grateful for the very gesture that made you scramble backward in the canoe?"
+        "Matthew twenty-three contains a poignant image of a hen gathering her chicks under her wings as Jesus speaks of Jerusalem. For a Christian reader, the spread of a large bird's wings may look very different indeed from the sheltered space beneath them. Who would have been grateful for the very gesture that made you scramble backward in the canoe?"
       ],
       "commonScenarios": [
         {
@@ -9162,7 +9162,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim reader the request in the window might invite reflection on privacy and mutual consideration. It is easy to appreciate the sweetness of a sleeping child and want the whole family to share the sight. What care would you hope a visitor would take with a similarly tender moment in your own home before passing the picture along?"
       ],
       "biblical": [
-        "Psalm twenty three gives a memorable place to rest in green pastures beside quiet waters. A biblical reader might be drawn to the simple provision of a peaceful spot where a tired creature can lie down. Where do you find that kind of welcome after a long journey? Recall who helps make the place quiet enough for you to settle."
+        "Psalm twenty-three gives a memorable place to rest in green pastures beside quiet waters. A biblical reader might be drawn to the simple provision of a peaceful spot where a tired creature can lie down. Where do you find that kind of welcome after a long journey? Recall who helps make the place quiet enough for you to settle."
       ],
       "commonScenarios": [
         {
@@ -9225,7 +9225,7 @@ export const FINAL_READINGS_EN = {
         "A reader thinking within Islam could consider the responsibility that comes with being trusted with something fragile. In the excitement of an unexpected discovery it may take a moment to wonder who else is looking for the cub. What would help you enjoy the brief experience of caring for it while keeping a place in your thoughts for the family it came from?"
       ],
       "biblical": [
-        "Isaiah forty nine draws on a mother's remembrance of her nursing child to speak of God's enduring remembrance of Zion. For someone who woke wondering whether the cub had been forgotten, the passage may offer a tender point of reflection. Who has kept track of your whereabouts and your changing needs through periods when you felt almost invisible to everybody else?"
+        "Isaiah forty-nine draws on a mother's remembrance of her nursing child to speak of God's enduring remembrance of Zion. For someone who woke wondering whether the cub had been forgotten, the passage may offer a tender point of reflection. Who has kept track of your whereabouts and your changing needs through periods when you felt almost invisible to everybody else?"
       ],
       "commonScenarios": [
         {
@@ -9467,7 +9467,7 @@ export const FINAL_READINGS_EN = {
       ],
       "psychological": [
         "The first slip could easily have ended in a rush to the nearest chair.",
-        "Instead you discovered something about the possibilities of [new shoes](/dreams/new-shoes) on a glossy surface. Think of a recent mistake that made people laugh. Were you able to join in or did you feel the laughter following you around for the rest of the evening? It may have mattered enormously that somebody else was willing to repeat the movement on purpose and invite you to take another turn."
+        "Instead, you discovered something about the possibilities of [new shoes](/dreams/new-shoes) on a glossy surface. Think of a recent mistake that made people laugh. Were you able to join in or did you feel the laughter following you around for the rest of the evening? It may have mattered enormously that somebody else was willing to repeat the movement on purpose and invite you to take another turn."
       ],
       "spiritual": [
         "A dance begins the instant two people agree to hear the same beat.",
@@ -9666,7 +9666,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader could consider the responsibility of someone who has been given an opportunity to demonstrate a skill. The swimmer can now see things from the front of the ferry that the passengers have yet to discover. What would you enjoy bringing back in the way of news to your companions from a place you can reach with such ease?"
       ],
       "biblical": [
-        "In John twenty one Peter goes into the water when he hears who is standing on shore, while the other disciples come in the boat with the catch. A biblical reader may enjoy the different speeds of arrival. Which part of a reunion draws you most strongly, the first delighted greeting or the shared business of bringing everything safely ashore?"
+        "In John twenty-one Peter goes into the water when he hears who is standing on shore, while the other disciples come in the boat with the catch. A biblical reader may enjoy the different speeds of arrival. Which part of a reunion draws you most strongly, the first delighted greeting or the shared business of bringing everything safely ashore?"
       ],
       "commonScenarios": [
         {
@@ -9711,7 +9711,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "Seeing an emperor penguin in a dream often points to a period of deep commitment where you might be enduring significant hardship for the sake of others or a cause. These birds are famous for standing in freezing cold together, so the image suggests you are holding your ground even when conditions seem impossible to survive. You may feel a strong sense of duty that requires you to stay present despite the physical or emotional toll.",
         "This specific breed of penguin highlights how your actions are being tested by extreme adversity. While your sacrifice might seem like a burden, the collective warmth of the group shows that your loyalty is strengthening the whole. Your focus is less on the cold itself and more on the responsibility of leading or protecting those who cannot do it alone.",
-        "The museum has announced a royal visit. Schoolchildren stand along a strip of red carpet waving paper flags while a local brass band makes a heroic attempt to stay in tune. An emperor penguin appears at the far end of the gallery with a single egg balanced on its feet. Everybody waits for it to start down the carpet. Finally a little boy walks up to the conductor and asks whether the band could go down to the penguin instead."
+        "The museum has announced a royal visit. Schoolchildren stand along a strip of red carpet waving paper flags while a local brass band makes a heroic attempt to stay in tune. An emperor penguin appears at the far end of the gallery with a single egg balanced on its feet. Everybody waits for it to start down the carpet. Finally, a little boy walks up to the conductor and asks whether the band could go down to the penguin instead."
       ],
       "general": [
         "The title emperor has suggested an entire long winter afternoon of elaborate ceremony to the organizers.",
@@ -9981,7 +9981,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader could reflect on gentleness toward those who depend on a leader for direction. There is an opportunity at the gate to discover how the smallest member of the procession is doing. Perhaps someone at the back has been paying attention all along. Giving them a say in the route home could make the return journey easier for everyone."
       ],
       "biblical": [
-        "Matthew twenty three evokes a hen gathering her chicks under her wings in a lament over Jerusalem. The image may speak to a Christian reader who longs to bring a scattered group close again. Consider the shape of a welcome that would let even a very tired traveler find a sheltered place without having to explain the long and unexpected delay."
+        "Matthew twenty-three evokes a hen gathering her chicks under her wings in a lament over Jerusalem. The image may speak to a Christian reader who longs to bring a scattered group close again. Consider the shape of a welcome that would let even a very tired traveler find a sheltered place without having to explain the long and unexpected delay."
       ],
       "commonScenarios": [
         {
@@ -10107,7 +10107,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader may find an opening for gratitude in the modest company of a grazing animal. Your companion takes time to eat and wanders away from the first apparent shortcut. Looking back on a journey that took longer than you expected, can you remember a particularly welcome kindness you would have missed if everything had gone according to schedule?"
       ],
       "biblical": [
-        "Psalm twenty three gives its speaker the position of one who receives a shepherd's guidance through changing terrain. A biblical reader might linger on the relief of having company where visibility is poor. Which part of the walk felt most reassuring to you, the sight of a moving shape ahead or the discovery that the gate was familiar after all?"
+        "Psalm twenty-three gives its speaker the position of one who receives a shepherd's guidance through changing terrain. A biblical reader might linger on the relief of having company where visibility is poor. Which part of the walk felt most reassuring to you, the sight of a moving shape ahead or the discovery that the gate was familiar after all?"
       ],
       "commonScenarios": [
         {
@@ -10989,7 +10989,7 @@ export const FINAL_READINGS_EN = {
         "A reader reflecting within Islam could consider the courtesy of checking on the comfort of someone doing you a kindness on a warm and busy afternoon. The painter has asked for stillness and received it in abundance. What would be a considerate way for her to offer a break before her model has to interrupt the work to ask for one?"
       ],
       "biblical": [
-        "Psalm one hundred thirty nine contains an intimate image of being formed and known in detail. A biblical reader may find comfort in the thought that an experience so difficult to communicate from the sitter's chair could be understood completely. What would you most like someone to appreciate about the effort behind the finished portrait hanging in a local gallery?"
+        "Psalm one hundred thirty-nine contains an intimate image of being formed and known in detail. A biblical reader may find comfort in the thought that an experience so difficult to communicate from the sitter's chair could be understood completely. What would you most like someone to appreciate about the effort behind the finished portrait hanging in a local gallery?"
       ],
       "commonScenarios": [
         {
@@ -11178,7 +11178,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reflection might begin with the responsibilities of a devoted keeper who enjoys a bird's company. What has the person with the key learned about the needs of the creature in their care? The time spent observing a particular animal may reveal a great deal more than the price of an elaborate cage or the beauty of its workmanship."
       ],
       "biblical": [
-        "Psalm one hundred thirty seven describes exiles asked to sing songs of Zion in a foreign land. A biblical reader might attend to the painful circumstances of that request when considering a silent bird surrounded by expectant visitors. What does an audience need to understand about a singer's situation before asking for a favorite tune to be performed one more time?"
+        "Psalm one hundred thirty-seven describes exiles asked to sing songs of Zion in a foreign land. A biblical reader might attend to the painful circumstances of that request when considering a silent bird surrounded by expectant visitors. What does an audience need to understand about a singer's situation before asking for a favorite tune to be performed one more time?"
       ],
       "commonScenarios": [
         {
@@ -11241,7 +11241,7 @@ export const FINAL_READINGS_EN = {
         "Someone reflecting through Islam might be drawn to the simple pleasure of making your own corner of a shared home welcoming. A hallway is a room people spend very little time in and nearly every visitor sees. Which small detail of an entrance has made you feel glad to arrive somewhere before you even had a chance to greet the household?"
       ],
       "biblical": [
-        "Genesis thirty seven tells of the special robe Jacob gives Joseph and the tensions among the brothers in that household surrounding their father's preference. A biblical reader might consider what happens when a striking item of clothing makes a private affection visible to an entire household. How did the other customers react when the parrot showed you its most splendid feathers?"
+        "Genesis thirty-seven tells of the special robe Jacob gives Joseph and the tensions among the brothers in that household surrounding their father's preference. A biblical reader might consider what happens when a striking item of clothing makes a private affection visible to an entire household. How did the other customers react when the parrot showed you its most splendid feathers?"
       ],
       "commonScenarios": [
         {
@@ -11430,7 +11430,7 @@ export const FINAL_READINGS_EN = {
         "Children watching an adult get a demonstration wrong have an unexpected chance to see how graciously a teacher can learn. There can be considerable value in letting a younger person hear you admit discomfort without blaming the animal for responding to an unexpected human approach. What would you like your nephew to remember about the way you spoke while waiting for the grip to loosen?"
       ],
       "biblical": [
-        "Proverbs twenty five offers memorable advice about the frequency of visits to a neighbor's home. A biblical reflection might explore how closeness feels when one party would appreciate an interval of space. Think of a signal that usually tells you a visit has been long enough and how easy it is to miss while thoroughly enjoying yourself over a shared meal."
+        "Proverbs twenty-five offers memorable advice about the frequency of visits to a neighbor's home. A biblical reflection might explore how closeness feels when one party would appreciate an interval of space. Think of a signal that usually tells you a visit has been long enough and how easy it is to miss while thoroughly enjoying yourself over a shared meal."
       ],
       "commonScenarios": [
         {
@@ -11493,7 +11493,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reflection might linger over the courtesy of leaving a shared public place ready for its next visitors. The paper flags and the spoon have a journey home to make with you. Think of a public space you enjoy today because someone took care of it for a few quiet minutes after everybody else had packed up and left."
       ],
       "biblical": [
-        "John twenty one describes a meal waiting on the shore for disciples returning from a night of fishing. A biblical reader might remember the particular pleasure of finding a welcome prepared at the water's edge. Who made the beach feel familiar on your first morning there, and what could you pass on to the travelers arriving early tomorrow morning by train?"
+        "John twenty-one describes a meal waiting on the shore for disciples returning from a night of fishing. A biblical reader might remember the particular pleasure of finding a welcome prepared at the water's edge. Who made the beach feel familiar on your first morning there, and what could you pass on to the travelers arriving early tomorrow morning by train?"
       ],
       "commonScenarios": [
         {
@@ -11682,7 +11682,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim dreamer could consider the difference between appreciating a wonderful story and asking it to settle a question about the unseen. There is plenty to enjoy in the ordinary generosity of a shopkeeper who remembers a visitor's favorite fruit. You might also have a very good question for him about whose turn it was to pay for the apple."
       ],
       "biblical": [
-        "Numbers twenty three uses the strength of a wild ox as a comparison in the New International Version of the Bible. A reader interested in remarkable horned creatures might begin by considering what quality the animal contributes to a particular story. In your own encounter, was it the visitor's physical power that impressed you or its astonishing confidence in a neighborhood grocer?"
+        "Numbers twenty-three uses the strength of a wild ox as a comparison in the New International Version of the Bible. A reader interested in remarkable horned creatures might begin by considering what quality the animal contributes to a particular story. In your own encounter, was it the visitor's physical power that impressed you or its astonishing confidence in a neighborhood grocer?"
       ],
       "commonScenarios": [
         {
@@ -11808,7 +11808,7 @@ export const FINAL_READINGS_EN = {
         "Within a Muslim reflection, the trust involved in borrowing a mount and the courtesy owed to the person waiting for your return may come to mind. How would you enjoy an unplanned excursion while keeping faith with the people who expect you back? Perhaps there is someone at the stables who would be delighted to arrange a longer ride tomorrow."
       ],
       "biblical": [
-        "Psalm thirty two refers to the bit and bridle used with horses and mules in a passage concerned with understanding and guidance. A biblical reader might linger over the sensitivity of a mount that responds to the slightest shift in weight. What have you learned to communicate to a familiar companion without either of you needing to pull very hard?"
+        "Psalm thirty-two refers to the bit and bridle used with horses and mules in a passage concerned with understanding and guidance. A biblical reader might linger over the sensitivity of a mount that responds to the slightest shift in weight. What have you learned to communicate to a familiar companion without either of you needing to pull very hard?"
       ],
       "commonScenarios": [
         {
@@ -11934,7 +11934,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reflection could begin with the care owed to a message carried on behalf of someone else. The animal has accepted an unusual commission with very few practical directions. Think of a time you were asked to pass a greeting between people who had been apart for years. Which details helped you convey the warmth of the original request?"
       ],
       "biblical": [
-        "Psalm one hundred thirty nine imagines traveling on the wings of dawn to the far side of the sea and still being within God's reach. A biblical reader may find reassurance in that image during a journey away from familiar company. What gave you the feeling of being known so far above a landscape you could barely see from above?"
+        "Psalm one hundred thirty-nine imagines traveling on the wings of dawn to the far side of the sea and still being within God's reach. A biblical reader may find reassurance in that image during a journey away from familiar company. What gave you the feeling of being known so far above a landscape you could barely see from above?"
       ],
       "commonScenarios": [
         {
@@ -11997,7 +11997,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader can enjoy the phoenix as a creature of storytelling while reflecting on the human possibility of beginning again after a long interruption. The return of something borrowed may be an especially satisfying place to start. Is there a small promise you would still be glad to honor even if the other person had stopped expecting it years ago?"
       ],
       "biblical": [
-        "Isaiah sixty one speaks of comfort for mourners and a beautiful headdress in place of ashes. A biblical reader may find the red crown of the phoenix a vivid companion to that imagery. What would it mean to welcome somebody back into public life with a public gesture of honor after a season when they had little reason to celebrate?"
+        "Isaiah sixty-one speaks of comfort for mourners and a beautiful headdress in place of ashes. A biblical reader may find the red crown of the phoenix a vivid companion to that imagery. What would it mean to welcome somebody back into public life with a public gesture of honor after a season when they had little reason to celebrate?"
       ],
       "commonScenarios": [
         {
@@ -12046,7 +12046,7 @@ export const FINAL_READINGS_EN = {
       ],
       "general": [
         "You may have expected a splendid upward sweep accompanied by an orchestra.",
-        "Instead you have arrived early enough to see the [phoenix](/dreams/phoenix) work out how to stand on its own feet. What did you do with the seat numbers while the bird was getting its balance? The task that brought you back to the theater suggests you had already accepted a particular ending. A sign of life can be wonderfully unsettling once you have found a use for the remains of a project. Consider what you would have to rearrange if a door you had carefully closed opened again tomorrow."
+        "Instead, you have arrived early enough to see the [phoenix](/dreams/phoenix) work out how to stand on its own feet. What did you do with the seat numbers while the bird was getting its balance? The task that brought you back to the theater suggests you had already accepted a particular ending. A sign of life can be wonderfully unsettling once you have found a use for the remains of a project. Consider what you would have to rearrange if a door you had carefully closed opened again tomorrow."
       ],
       "psychological": [
         "The first attempt can feel painfully public even in an empty building.",
@@ -12060,7 +12060,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim dreamer the scene might bring to mind the hope involved in resuming a neglected practice. The first effort may be brief and accompanied by considerable uncertainty about where to begin. Who could make room beside you without requiring an account of the entire absence? Remember the welcome you would like to extend to somebody making a similar return."
       ],
       "biblical": [
-        "Ezekiel thirty seven describes a vision of dry bones coming together and receiving breath in a message of hope for the house of Israel. A biblical reflection might attend to the collective dimension of the ruined theater. Which people would have to find their way back to one another before a performance could take place on this particular stage again?"
+        "Ezekiel thirty-seven describes a vision of dry bones coming together and receiving breath in a message of hope for the house of Israel. A biblical reflection might attend to the collective dimension of the ruined theater. Which people would have to find their way back to one another before a performance could take place on this particular stage again?"
       ],
       "commonScenarios": [
         {
@@ -12249,7 +12249,7 @@ export const FINAL_READINGS_EN = {
         "There is a special satisfaction in helping somebody reach the point where they can choose a direction without needing to ask you first. What would make you glad to have spent those weeks opening the shed on cold mornings even if the bird never returned to perform for the crowd? Perhaps the sight of a confident turn above the tracks would be thanks enough for the whole enterprise."
       ],
       "biblical": [
-        "Psalm fifty five contains a longing for the wings of a dove to fly away and find rest. A biblical reader might appreciate the possibility that a creature capable of an immense journey would choose an afternoon beside the sea. Where would you like to settle for a while if you could travel as easily as the bird outside the carriage?"
+        "Psalm fifty-five contains a longing for the wings of a dove to fly away and find rest. A biblical reader might appreciate the possibility that a creature capable of an immense journey would choose an afternoon beside the sea. Where would you like to settle for a while if you could travel as easily as the bird outside the carriage?"
       ],
       "commonScenarios": [
         {
@@ -12375,7 +12375,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim dreamer the change in perspective could prompt reflection on how a gathering makes room for participants who arrive by different routes. An entrance that has always seemed perfectly convenient to regular visitors can present an extraordinary difficulty to somebody new. Whose experience would you want to hear about before deciding where to hold your next community event?"
       ],
       "biblical": [
-        "Psalm forty two brings the sound of deep waters together with a longing to be present in worship and memories of going with a crowd. A biblical reader might recognize something of that longing at the foot of the steps. Which part of a familiar gathering did you miss first when you realized you might have to listen from outside?"
+        "Psalm forty-two brings the sound of deep waters together with a longing to be present in worship and memories of going with a crowd. A biblical reader might recognize something of that longing at the foot of the steps. Which part of a familiar gathering did you miss first when you realized you might have to listen from outside?"
       ],
       "commonScenarios": [
         {
@@ -12438,7 +12438,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader might find a personal point of reflection in the memory of a parent's ordinary presence at the start of a day. Think of the tasks already completed by the time you came into the kitchen and heard the kettle. Which small kindness from those mornings would you like to repeat for someone coming home tired after a long night?"
       ],
       "biblical": [
-        "Psalm one hundred thirty seven remembers the pain of being asked for songs of home in a place of exile. A biblical reader might consider the distance a tune can carry between the place where somebody first learned it and the place where it is heard again. Did the mermaid sound homesick to you or entirely at ease beneath the pier?"
+        "Psalm one hundred thirty-seven remembers the pain of being asked for songs of home in a place of exile. A biblical reader might consider the distance a tune can carry between the place where somebody first learned it and the place where it is heard again. Did the mermaid sound homesick to you or entirely at ease beneath the pier?"
       ],
       "commonScenarios": [
         {
@@ -12879,7 +12879,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim reader the scene might raise a question about the kindness of a joke whose subject has very little power to end it. The visitor has an excellent view of your discomfort from behind her napkin. What would a considerate guest do on noticing that one person at the table had suddenly stopped enjoying the evening’s entertainment altogether?"
       ],
       "biblical": [
-        "Proverbs twenty six uses a startling picture of dangerous objects thrown about to describe someone who deceives a neighbor and then claims to be joking. A biblical reflection might attend to the moment a speaker learns how a joke was received. What would you have wanted the fairy to do once you made the awkward consequences of her gift clear?"
+        "Proverbs twenty-six uses a startling picture of dangerous objects thrown about to describe someone who deceives a neighbor and then claims to be joking. A biblical reflection might attend to the moment a speaker learns how a joke was received. What would you have wanted the fairy to do once you made the awkward consequences of her gift clear?"
       ],
       "commonScenarios": [
         {
@@ -13320,7 +13320,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim dreamer the imagined lesson could open a reflection on sharing knowledge with patience and humility. There is a special pleasure in seeing a beginner succeed with a method you took years to discover. How would you acknowledge the teachers whose corrections helped you arrive at the movement you now demonstrate so casually before breakfast beside the stream?"
       ],
       "biblical": [
-        "Exodus thirty one describes Bezalel receiving skill and understanding for detailed work in a variety of materials. A biblical reader might be drawn to the precision of a hand at work behind an impressive spectacle. Think of a craft you appreciate more deeply after watching an experienced maker pause to explain a single small movement that you had missed the first time."
+        "Exodus thirty-one describes Bezalel receiving skill and understanding for detailed work in a variety of materials. A biblical reader might be drawn to the precision of a hand at work behind an impressive spectacle. Think of a craft you appreciate more deeply after watching an experienced maker pause to explain a single small movement that you had missed the first time."
       ],
       "commonScenarios": [
         {
@@ -13446,7 +13446,7 @@ export const FINAL_READINGS_EN = {
         "Respect across generations can leave room for both the pleasure of learning from an elder and the offer of something useful you've discovered since your last meeting. You could simply read aloud from the notebook or invite your teacher to examine a drawing and tell you what you missed. Which approach would bring the most pleasure to the person across the table?"
       ],
       "biblical": [
-        "Job thirty two introduces Elihu's explanation that he waited to speak because others were older and his conviction that age alone does not guarantee wisdom. A biblical reader might consider the moment a younger participant decides to offer an observation. What made it possible for the old wizard to hear an idea from somebody he once taught at that same table?"
+        "Job thirty-two introduces Elihu's explanation that he waited to speak because others were older and his conviction that age alone does not guarantee wisdom. A biblical reader might consider the moment a younger participant decides to offer an observation. What made it possible for the old wizard to hear an idea from somebody he once taught at that same table?"
       ],
       "commonScenarios": [
         {
@@ -13698,7 +13698,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim reader a period of waiting may bring a desire to pray for ease, patience and good company. A snake in a dream gives no grounds for accusing a relative of envy or for drawing conclusions about a pregnancy. Who has shown you the courtesy of allowing you to choose when you feel ready to share something personal?"
       ],
       "biblical": [
-        "Psalm one hundred thirty nine speaks intimately of being formed in the womb and known by God. A biblical reader might find comfort in language that makes room for a part of life hidden from public view. Which questions would you prefer to hold quietly in prayer for a while before inviting other people you trust to join the conversation?"
+        "Psalm one hundred thirty-nine speaks intimately of being formed in the womb and known by God. A biblical reader might find comfort in language that makes room for a part of life hidden from public view. Which questions would you prefer to hold quietly in prayer for a while before inviting other people you trust to join the conversation?"
       ],
       "commonScenarios": [
         {
@@ -13761,7 +13761,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader might find comfort in a familiar personal prayer for a child or in the company of someone who can respond gently to grief. A distressing dream offers no grounds for blame and no verdict on the quality of your care. You can choose how much of the scene you wish to share with a person you trust."
       ],
       "biblical": [
-        "Isaiah sixty six uses the comfort a mother gives her child to describe the comfort God offers. For a biblical reader shaken by an image of loss, that picture may offer a place to rest without requiring an answer to the question of why the dream came. Who has given you a similar feeling of being welcomed just as you are?"
+        "Isaiah sixty-six uses the comfort a mother gives her child to describe the comfort God offers. For a biblical reader shaken by an image of loss, that picture may offer a place to rest without requiring an answer to the question of why the dream came. Who has given you a similar feeling of being welcomed just as you are?"
       ],
       "commonScenarios": [
         {
@@ -13824,7 +13824,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim dreamer a frightening image of fire offers no verdict on the fate of a person who has died. A more personal response might be to remember the good that person did for a neighborhood and offer a prayer for them. Which everyday service would people on the street still be grateful for when they gathered to speak about his life?"
       ],
       "biblical": [
-        "Isaiah forty three addresses Israel with an assurance of divine presence through waters and fire. A biblical reader might take comfort in the idea of company during an overwhelming experience while leaving the particular events of a dream open to reflection. Who was standing close enough for you to recognize a familiar human voice when the street seemed entirely changed?"
+        "Isaiah forty-three addresses Israel with an assurance of divine presence through waters and fire. A biblical reader might take comfort in the idea of company during an overwhelming experience while leaving the particular events of a dream open to reflection. Who was standing close enough for you to recognize a familiar human voice when the street seemed entirely changed?"
       ],
       "commonScenarios": [
         {
@@ -13887,7 +13887,7 @@ export const FINAL_READINGS_EN = {
         "A public difficulty can leave someone longing for a companion who knows how to protect their dignity while offering a little help. One guest can keep a conversation going while another quietly offers company away from the table. Recall a moment when somebody understood how little attention you wanted drawn to an embarrassing interruption and found a graceful way to let the evening continue."
       ],
       "biblical": [
-        "Psalm one hundred forty one includes a prayer for a guard over the speaker's mouth and watchfulness at the door of the lips. A biblical reader may be drawn to that image if the dream interrupted a carefully chosen sentence. Which words felt especially important to deliver with care in a room containing people with very different memories of the same family story?"
+        "Psalm one hundred forty-one includes a prayer for a guard over the speaker's mouth and watchfulness at the door of the lips. A biblical reader may be drawn to that image if the dream interrupted a carefully chosen sentence. Which words felt especially important to deliver with care in a room containing people with very different memories of the same family story?"
       ],
       "commonScenarios": [
         {
@@ -14454,7 +14454,7 @@ export const FINAL_READINGS_EN = {
         "For a Muslim reader the experience might bring up the responsibility of describing an alarming sight accurately to someone who arrived later. A dream of a black snake gives no grounds for naming a person as an enemy. Consider how much the story changes when you include the distance between the animal, the source of light and the white sheet."
       ],
       "biblical": [
-        "Psalm one hundred thirty nine speaks of darkness being as visible as light to God. A biblical reader might find reassurance in the idea that the hidden parts of a scene beyond the reach of human sight are still known. Which detail would you most like to have seen clearly before the people beside you began to leave their seats?"
+        "Psalm one hundred thirty-nine speaks of darkness being as visible as light to God. A biblical reader might find reassurance in the idea that the hidden parts of a scene beyond the reach of human sight are still known. Which detail would you most like to have seen clearly before the people beside you began to leave their seats?"
       ],
       "commonScenarios": [
         {
@@ -14643,7 +14643,7 @@ export const FINAL_READINGS_EN = {
         "A frightening experience may still be very much alive for the person describing it after every visible sign of the cause has disappeared. A dream of a snake bite gives no grounds for identifying a hidden enemy among the people in the next room. Think about the first response that helped you feel somebody was finally attending to what had happened."
       ],
       "biblical": [
-        "Acts twenty eight describes a viper fastening on Paul's hand and the abrupt changes in the conclusions drawn by the people watching him. A biblical reader might be interested in the speed with which spectators decide what an event means for the person at its center. What would you have wanted a witness to ask before offering an explanation of the bite?"
+        "Acts twenty-eight describes a viper fastening on Paul's hand and the abrupt changes in the conclusions drawn by the people watching him. A biblical reader might be interested in the speed with which spectators decide what an event means for the person at its center. What would you have wanted a witness to ask before offering an explanation of the bite?"
       ],
       "commonScenarios": [
         {
@@ -14769,7 +14769,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reflection might concern the responsibility of someone with a wider view toward a person who can see very little from where they happen to be standing. How would you acknowledge the man's alarm while telling him what you have observed through the lens? A dream of many snakes gives no reason to count enemies among the people you meet."
       ],
       "biblical": [
-        "Numbers twenty one contains a difficult account of snakes during Israel's wilderness journey and a plea from the people for Moses to pray for them. A biblical reader might recognize the urgency of a voice calling from beside the wall. The account has its own setting and gives no basis for treating a frightening private dream as evidence of punishment."
+        "Numbers twenty-one contains a difficult account of snakes during Israel's wilderness journey and a plea from the people for Moses to pray for them. A biblical reader might recognize the urgency of a voice calling from beside the wall. The account has its own setting and gives no basis for treating a frightening private dream as evidence of punishment."
       ],
       "commonScenarios": [
         {
@@ -15115,7 +15115,7 @@ export const FINAL_READINGS_EN = {
         },
         {
           "question": "Does a dog bite dream mean I betrayed someone?",
-          "answer": "The scene gives no verdict on your conduct. Was there a recent moment when a well meant gesture took someone by surprise?"
+          "answer": "The scene gives no verdict on your conduct. Was there a recent moment when a well-meant gesture took someone by surprise?"
         }
       ]
     }
@@ -15196,7 +15196,7 @@ export const FINAL_READINGS_EN = {
       ],
       "general": [
         "Look beyond the dog.",
-        "Were you trying to get home or entering a yard you had never visited? Being refused entry to a place you consider yours can feel oddly humiliating. A [friendly dog](/dreams/friendly-dog) would have confirmed the invitation in the most straightforward way possible. Instead you have two incompatible accounts of how welcome you are. Think about a recent occasion when the person who invited you forgot to tell the people who would actually receive you. A perfectly ordinary misunderstanding can leave you wondering whether to explain your connection with the host or wait for somebody to come and claim you as a guest."
+        "Were you trying to get home or entering a yard you had never visited? Being refused entry to a place you consider yours can feel oddly humiliating. A [friendly dog](/dreams/friendly-dog) would have confirmed the invitation in the most straightforward way possible. Instead, you have two incompatible accounts of how welcome you are. Think about a recent occasion when the person who invited you forgot to tell the people who would actually receive you. A perfectly ordinary misunderstanding can leave you wondering whether to explain your connection with the host or wait for somebody to come and claim you as a guest."
       ],
       "psychological": [
         "A strong reaction can make you reconsider an assumption about where you're welcome.",
@@ -16460,7 +16460,7 @@ export const FINAL_READINGS_EN = {
       ],
       "psychological": [
         "A familiar bed in a public place can capture how exposed you feel when someone discusses your private life.",
-        "Even a well meant conversation can make you feel like a visitor in your own story when someone else gets to tell it. Remember a [childhood bedroom](/dreams/childhood-house) where you might have put a sign on the door announcing who could come in. What would today's sign say? Maybe a close friend can still walk straight in as long as they leave the details of what you tell them inside when they go."
+        "Even a well-meant conversation can make you feel like a visitor in your own story when someone else gets to tell it. Remember a [childhood bedroom](/dreams/childhood-house) where you might have put a sign on the door announcing who could come in. What would today's sign say? Maybe a close friend can still walk straight in as long as they leave the details of what you tell them inside when they go."
       ],
       "spiritual": [
         "Rest requires enough trust to let the world go on without your supervision.",
@@ -16767,7 +16767,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "A spider web in a dream often speaks to the delicate balance between connecting ideas and feeling trapped by them. Seeing a fine, intricate pattern suggests that your creativity is weaving things together with great care and precision. However, if the web appears to catch something or hang heavily, it might signal that you feel stuck by your own careful planning or past consequences.",
         "This distinction changes the meaning entirely. Feeling the web's fragility highlights a desire for new connections and artistic freedom, while noticing its stiffness or weightiness points to anxiety about being bound by rules or old mistakes. The emotion you feel toward the structure tells you whether you are building something or being held back by it.",
-        "At sunrise the dew reveals a whole bridge between two chairs you used yesterday. Your coffee goes cold while you count the spokes. Halfway across, a tiny brown spider stops at a gap and heads straight back the way it came. You've been planning to put the chairs in the sun. Instead you sit on the step with your knees up around your ears, waiting to see how a builder no bigger than a raisin is going to get across."
+        "At sunrise the dew reveals a whole bridge between two chairs you used yesterday. Your coffee goes cold while you count the spokes. Halfway across, a tiny brown spider stops at a gap and heads straight back the way it came. You've been planning to put the chairs in the sun. Instead, you sit on the step with your knees up around your ears, waiting to see how a builder no bigger than a raisin is going to get across."
       ],
       "general": [
         "Did you duck under the silk to preserve it?",
@@ -17082,7 +17082,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "A new car often symbolizes a sudden shift in how you see yourself or handle your life. This fresh vehicle represents an upgraded identity that feels surprisingly unfamiliar even after only a short time. The excitement of a clean, shiny exterior can mask the deeper, more complex reality of taking control.",
         "This transition can create a specific emotional conflict between feeling ready and feeling unprepared. One feeling might be the thrill of a new start, while another is the anxiety of driving without knowing every road. These conflicting emotions suggest that the change is not just about the vehicle, but about the growing responsibility of navigating a life that has just been refreshed.",
-        "The neighbors have come outside to admire your new car. You'd love to give them a little wave through the open window. Instead you turn on the rear wiper, fold in both mirrors and send the driver's seat gliding slowly away from the wheel. Everybody applauds. You laugh so hard that you forget to be embarrassed. A week later, still in the dream, you find yourself taking the long way home just to get another ten minutes in that seat."
+        "The neighbors have come outside to admire your new car. You'd love to give them a little wave through the open window. Instead, you turn on the rear wiper, fold in both mirrors and send the driver's seat gliding slowly away from the wheel. Everybody applauds. You laugh so hard that you forget to be embarrassed. A week later, still in the dream, you find yourself taking the long way home just to get another ten minutes in that seat."
       ],
       "general": [
         "How did you learn that the car belonged to you?",
@@ -18090,7 +18090,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "Staying in a luxury hotel often symbolizes a deep desire for recognition and a feeling that you deserve the best in life. It suggests you are looking for a rare reward for your efforts, hoping that your hard work will finally be acknowledged by the world. This setting acts as a mirror for your self-worth, reflecting a wish to elevate your status and feel completely valued.",
         "However, this comfort can also hide a conflict where you feel unworthy of such high praise. Sometimes, the opulence feels too distant, making you question if you truly have the right to enjoy it. This gap between the dream's splendor and your inner reality shows that while you crave this reward, you may still struggle to believe you truly earn it.",
-        "The bath has a view of the sea. You're looking for the price list. A woman in a linen jacket appears with a silver tray of tiny soaps. Would you prefer fig or lemon? You want to say lemon. Instead you ask how much it costs to have the soap explained to you. She laughs, hands you both and draws back a second curtain to reveal a balcony full of lemon trees. You spend the rest of the evening out there in your socks."
+        "The bath has a view of the sea. You're looking for the price list. A woman in a linen jacket appears with a silver tray of tiny soaps. Would you prefer fig or lemon? You want to say lemon. Instead, you ask how much it costs to have the soap explained to you. She laughs, hands you both and draws back a second curtain to reveal a balcony full of lemon trees. You spend the rest of the evening out there in your socks."
       ],
       "general": [
         "Was the best part expensive linen or simply having breakfast brought to you?",
@@ -21744,7 +21744,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "A dead wolf often signals that a dangerous threat you once feared is finally gone, bringing a sense of relief that the danger has passed. It can also point to a lost loyalty that has faded because you chose to ignore its warnings or needs long ago. This symbol suggests you may have stopped listening to an instinct that tried to protect you when it mattered most.",
         "The feeling of loss might come from realizing you let a vital bond break apart without noticing until it was too late. Conversely, the image could bring a quiet gratitude that the danger is truly over, allowing you to rest. You might feel a mix of sadness for what was lost and a deep relief that the immediate pressure is no longer there.",
-        "The sheep are quiet. You keep listening for the sound that used to keep you awake. Your brother has set out two chairs by the kitchen stove to celebrate the first evening in months that you can both spend indoors. Instead you stand at the fence with your hands in your pockets looking at the gray shape on the other side. You realize you knew that particular wolf well enough to pick it out in a crowd. You'd even given it a name."
+        "The sheep are quiet. You keep listening for the sound that used to keep you awake. Your brother has set out two chairs by the kitchen stove to celebrate the first evening in months that you can both spend indoors. Instead, you stand at the fence with your hands in your pockets looking at the gray shape on the other side. You realize you knew that particular wolf well enough to pick it out in a crowd. You'd even given it a name."
       ],
       "general": [
         "Who celebrated and who turned away?",
@@ -22216,7 +22216,7 @@ export const FINAL_READINGS_EN = {
         },
         {
           "title": "It carries the wrong bag",
-          "meaning": "A well meant favor can become funny when you realize how different your idea of the heavy part is from your helper's."
+          "meaning": "A well-meant favor can become funny when you realize how different your idea of the heavy part is from your helper's."
         },
         {
           "title": "You fall asleep beside it",
@@ -22644,7 +22644,7 @@ export const FINAL_READINGS_EN = {
         "A Muslim reader might see an opportunity to practice humility when others are nervous in their presence. A person who knows the building well can forget the effort it takes to arrive at the right entrance on a first visit. What would happen if you came outside to meet a guest yourself? A few words on the steps might ease the whole conversation that follows."
       ],
       "biblical": [
-        "Isaiah's vision of a lion eating straw gives familiar power an unexpected expression. In Isaiah 11 even a familiar appetite changes in a picture of peace. A Christian reader might ask what they expected the lion on the steps to want from them before it made that small movement. What was it like to discover that you could arrive empty handed and still be offered a seat?"
+        "Isaiah's vision of a lion eating straw gives familiar power an unexpected expression. In Isaiah 11 even a familiar appetite changes in a picture of peace. A Christian reader might ask what they expected the lion on the steps to want from them before it made that small movement. What was it like to discover that you could arrive empty-handed and still be offered a seat?"
       ],
       "commonScenarios": [
         {
@@ -24955,7 +24955,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "A dead rat in a dream often signals that a long-term, nagging problem has finally been resolved or exposed. This image represents the moment when something persistent, perhaps something difficult to acknowledge, is laid to rest without further delay. The deadness of the creature suggests that the threat has lost its power to cause harm.",
         "The feeling of relief usually follows this realization. While the presence of a dead animal might initially seem unsettling or gross, it actually points to a sense of closure. The focus shifts from the lingering anxiety of the struggle to the relief of knowing the issue is no longer active.",
-        "The scratching has stopped. Your flatmate hands you a dustpan without saying a word. You look at the small gray body behind the washing machine and remember the three nights you spent on the sofa to get away from the noise. You should be delighted to have your room back. Instead you're standing in the narrow space between the machine and the sink thinking about the little pile of sunflower shells you found in an old bedroom slipper yesterday morning."
+        "The scratching has stopped. Your flatmate hands you a dustpan without saying a word. You look at the small gray body behind the washing machine and remember the three nights you spent on the sofa to get away from the noise. You should be delighted to have your room back. Instead, you're standing in the narrow space between the machine and the sink thinking about the little pile of sunflower shells you found in an old bedroom slipper yesterday morning."
       ],
       "general": [
         "How did the two of you decide whose turn it was?",
@@ -27293,7 +27293,7 @@ export const FINAL_READINGS_EN = {
       ],
       "psychological": [
         "Trust can arrive well before confidence.",
-        "At a [new job](/dreams/new-job) you might be waiting for the day you feel ready to handle the place alone. Meanwhile the owner has watched you find a missing order, calm a worried customer and remember who likes a chair near the window. What did she see in the weeks before she handed you the key? Try describing your readiness from the point of view of the person who has already decided to depend on you."
+        "At a [new job](/dreams/new-job) you might be waiting for the day you feel ready to handle the place alone. Meanwhile, the owner has watched you find a missing order, calm a worried customer and remember who likes a chair near the window. What did she see in the weeks before she handed you the key? Try describing your readiness from the point of view of the person who has already decided to depend on you."
       ],
       "spiritual": [
         "Picture the first arrival.",
@@ -27915,7 +27915,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "An open door in a dream often signals a genuine invitation or a clear path where the way forward is already prepared for you. It suggests that the necessary steps to move ahead have been taken, leaving you free to simply walk through without facing overwhelming obstacles.",
         "Yet, this image can also create tension if the door feels too accessible. You might feel guilty for hesitating to take the offered step, worrying that accepting the path means losing control or making a mistake. Conversely, keeping the door closed might reveal a fear that the invitation is a trap or that the path is too risky to trust.",
-        "A strip of hallway light stretches all the way to your pillow. Somewhere down the hall two people are playing cards and every few minutes one of them laughs so hard the other has to remind them you're trying to sleep. You could get up and shut the door without leaving the rug. Instead you find yourself waiting for the next burst of laughter. The room is unfamiliar and that little piece of the evening is the only thing you recognize."
+        "A strip of hallway light stretches all the way to your pillow. Somewhere down the hall two people are playing cards and every few minutes one of them laughs so hard the other has to remind them you're trying to sleep. You could get up and shut the door without leaving the rug. Instead, you find yourself waiting for the next burst of laughter. The room is unfamiliar and that little piece of the evening is the only thing you recognize."
       ],
       "general": [
         "How wide was the opening when you first noticed it?",
@@ -28171,7 +28171,7 @@ export const FINAL_READINGS_EN = {
       ],
       "general": [
         "Go back to the lobby.",
-        "There's a reason you chose the elevator over the [stairs](/dreams/stairs) this morning. Perhaps you were carrying something awkward or wanted a quiet minute to run through what you planned to say at the appointment. Instead you're getting a tour of places you normally pass without knowing they exist. Think about the first stop where you wanted to get out and look around. What did that floor offer that was missing from the meeting on seven? You might be remembering how often a small interruption has introduced you to someone you'd never have met if your day had gone exactly to plan."
+        "There's a reason you chose the elevator over the [stairs](/dreams/stairs) this morning. Perhaps you were carrying something awkward or wanted a quiet minute to run through what you planned to say at the appointment. Instead, you're getting a tour of places you normally pass without knowing they exist. Think about the first stop where you wanted to get out and look around. What did that floor offer that was missing from the meeting on seven? You might be remembering how often a small interruption has introduced you to someone you'd never have met if your day had gone exactly to plan."
       ],
       "psychological": [
         "Waiting can feel much longer when there's a person standing right beside you in silence who could have prevented the delay.",
@@ -28419,7 +28419,7 @@ export const FINAL_READINGS_EN = {
       "introduction": [
         "An elevator going down often signals a sense of losing control or being pushed downward without your consent. This image captures the feeling of descending into something deep and unknown, perhaps a place where you lack power or support. It represents a sudden shift from a position of safety to one where the path below is unclear.",
         "The direction of the ride defines the emotional weight. If the descent feels fast and sudden, it suggests anxiety about an unwanted change or a fear of falling. Conversely, if the movement is slow and controlled, it might reflect a necessary retreat or a deliberate choice to simplify your life. Both scenarios point to a struggle between staying put and letting go.",
-        "For the first time all day you loosen your tie and breathe out. The lift glides past the floor where you gave a presentation, the floor where you ate a sandwich standing up and the floor where you spent twenty minutes looking for a printer. You meant to get out at street level. Instead you press the button for the basement because you remember the woman who runs the little café down there always saves you a piece of lemon cake."
+        "For the first time all day you loosen your tie and breathe out. The lift glides past the floor where you gave a presentation, the floor where you ate a sandwich standing up and the floor where you spent twenty minutes looking for a printer. You meant to get out at street level. Instead, you press the button for the basement because you remember the woman who runs the little café down there always saves you a piece of lemon cake."
       ],
       "general": [
         "Follow the order in which the numbers disappear.",
@@ -28490,7 +28490,7 @@ export const FINAL_READINGS_EN = {
       ],
       "psychological": [
         "Courtesy gets surprisingly complicated when everyone is trying to be considerate at the same time.",
-        "You don't want to spoil the cake. The man holding it is concentrating on keeping the box clear of your sleeve. Meanwhile you're both going to be [late for an appointment](/dreams/late-to-an-appointment) because neither of you has said where you need to go. Remember a recent exchange in which you were careful to ask for as little as possible. Did the other person understand how much the timing mattered to you?"
+        "You don't want to spoil the cake. The man holding it is concentrating on keeping the box clear of your sleeve. Meanwhile, you're both going to be [late for an appointment](/dreams/late-to-an-appointment) because neither of you has said where you need to go. Remember a recent exchange in which you were careful to ask for as little as possible. Did the other person understand how much the timing mattered to you?"
       ],
       "spiritual": [
         "Look for the smallest quiet kindness in the ride.",

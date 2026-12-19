@@ -1593,7 +1593,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com um amigo antigo pode refletir a saudade de um tempo em que você e ele tinham um vínculo mais intenso e profundo. Essa imagem muitas vezes aparece quando o passado recente se mistura com memórias de uma vida compartilhada que não se encerra totalmente, deixando espaços vazios no presente.",
-        "A dor de ver algo inacabado pode estar ligada ao medo de que esse laço nunca se desfazera completamente, mesmo após a distância. Por outro lado, a alegria de reencontrar alguém que entende seu passado sugere que alguns laços emocionais se mantêm fortes e resilientes, resistindo à passagem do tempo sem se romper.",
+        "A dor de ver algo inacabado pode estar ligada ao medo de que esse laço nunca tenha se desfeito por completo, mesmo após a distância. Por outro lado, a alegria de reencontrar alguém que entende seu passado sugere que alguns laços emocionais se mantêm fortes e resilientes, resistindo à passagem do tempo sem se romper.",
         "Você está tentando descobrir qual pacote de sabão sai mais barato quando ouve alguém anunciar pelo alto-falante que o campeão mundial de corrida de tampinhas deve comparecer ao caixa três. Faz quase vinte anos que ninguém chama você desse jeito.",
         "Atrás do balcão está o amigo que desenhava pistas de giz no chão do prédio depois da escola. Ele tira do bolso uma tampinha azul com um risco de caneta no meio e pergunta se você ainda aceita uma revanche."
       ],
@@ -1856,7 +1856,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Discutir com um amigo antigo pode ser uma tentativa de atualizar um combinado que parecia funcionar bem quando a vida dos dois era diferente.",
     "sections": {
       "introduction": [
-        "Sonhar com discutir um amigo antigo sugere que uma tensão antiga está resurficendo, revelando uma mágoa não resolvida ou uma transformação pessoal que mudou a dinâmica de vocês. A imagem da rivalidade voltando mostra que, ao tentar reafirmar a amizade, você pode estar projetando seus próprios conflitos internos sobre essa pessoa.",
+        "Sonhar com discutir um amigo antigo sugere que uma tensão antiga está ressurgindo, revelando uma mágoa não resolvida ou uma transformação pessoal que mudou a dinâmica de vocês. A imagem da rivalidade voltando mostra que, ao tentar reafirmar a amizade, você pode estar projetando seus próprios conflitos internos sobre essa pessoa.",
         "A briga pode estar ligada à culpa por ter deixado o vínculo esfriar por muito tempo. Já o medo de perder a conexão aponta para o receio de que a amizade nunca mais será a mesma. Dois sentimentos diferentes mudam a leitura: a raiva foca no que foi perdido, enquanto a tristeza reflete o que foi ganho, alterando a interpretação da discussão.",
         "Seu amigo publicou uma foto da primeira apresentação da banda de vocês na festa do colégio. A legenda conta que você precisou sair do palco no meio da segunda música porque esqueceu a letra.",
         "Ele acha a lembrança adorável e está respondendo aos comentários com uma coleção de figurinhas engraçadas. Você pede que apague a postagem. Quando ele pergunta desde quando perdeu o senso de humor, você descobre que ainda sabe de cor cada palavra da música que cantou naquela tarde."
@@ -4035,7 +4035,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com um dragão voando sugere uma energia criativa que transcende limites e se expande sem barreiras físicas. Essa imagem evoca uma força poderosa capaz de elevar a visão de quem a sente, permitindo que ideias complexas sejam carregadas por uma liberdade que não conhece o chão.",
-        "A sensação de voo pode refletir a euforia de alcançar um objetivo ambicioso, enquanto o corpo mitico do dragão indica que tal potencial precisa ser ancorado em uma identidade forte. O dragão não é apenas um veículo de transporte, mas a própria essência da ambição que se torna tangível e imponente.",
+        "A sensação de voo pode refletir a euforia de alcançar um objetivo ambicioso, enquanto o corpo mítico do dragão indica que tal potencial precisa ser ancorado em uma identidade forte. O dragão não é apenas um veículo de transporte, mas a própria essência da ambição que se torna tangível e imponente.",
         "A bola para bem na linha do gol quando uma sombra enorme cobre o campo. Você levanta o rosto e vê um dragão prateado voando na direção dos prédios do centro. Cada batida de asa levanta um pouco da poeira branca que marca a lateral do gramado.",
         "O juiz apita para retomar a partida, mas você já está atravessando o alambrado para acompanhar o voo pela avenida. O mais estranho é que o dragão parece diminuir a velocidade toda vez que o sinal fecha para os pedestres."
       ],
@@ -5222,7 +5222,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Abelhas podem realçar o movimento de um trabalho coletivo que já estava em andamento quando você chegou com planos próprios para aquele lugar.",
     "sections": {
       "introduction": [
-        "Sonhar com abelhas pode indicar uma comunhão intensa onde a colaboração gera resultados concretos e prazerosos. Nessas imagens, as criadas não são apenas uma ferreão, mas representam um esforço coletivo que transforma tarefas difíceis em algo valioso para todos os envolvidos.",
+        "Sonhar com abelhas pode indicar uma comunhão intensa onde a colaboração gera resultados concretos e prazerosos. Na colmeia, o trabalho de cada abelha contribui para a sobrevivência do grupo. Essa imagem pode expressar a satisfação de ver que uma tarefa difícil se tornou possível porque cada pessoa fez a sua parte.",
         "A sensação de produtividade pode refletir um orgulho silencioso pelo seu trabalho em equipe, enquanto a energia da colmeia sugere que você encontra motivação em servir a um propósito maior. No entanto, se as abelhas se comportarem de forma agressiva, isso apontaria um conflito interno entre a necessidade de proteger seus limites e o desejo de manter a harmonia necessária para continuar trabalhando juntos.",
         "A mesa de doces já está montada debaixo da jabuticabeira e falta prender as bandeirinhas no galho mais baixo. Quando você sobe no banquinho, escuta um som grave vindo das flores que cobrem o tronco.",
         "Há dezenas de abelhas se deslocando entre os pontinhos brancos. Seu cunhado sugere levar a festa para a garagem e a aniversariante pede para deixar uma cadeira perto da janela porque quer continuar olhando a árvore. O zumbido parece diminuir quando você desce do banco."
@@ -5619,7 +5619,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com um invasor em casa reflete a invasão de seus limites pessoais por algo externo. Esse cenário sugere que você sente que alguém ou algo não autorizado está tentando invadir sua esfera de segurança e decisão.",
-        "A sensação de vulnerabilidade pode indicar que você se sente exposto quando tenta estabelecer fronteiras com outra pessoa. Por outro lado, a vontade de expulsar o intrusor pode mostrar sua resistência ativa contra influências que você não aceita, revelando um conflito entre a necessidade de proteção e a defesa dos seus próprios desejos.",
+        "A sensação de vulnerabilidade pode indicar que você se sente exposto quando tenta estabelecer fronteiras com outra pessoa. Por outro lado, a vontade de expulsar o intruso pode mostrar sua resistência ativa contra influências que você não aceita, revelando um conflito entre a necessidade de proteção e a defesa dos seus próprios desejos.",
         "O som da chaleira faz você levantar antes do despertador. Tem um homem encostado na pia olhando a rua pela janela da cozinha e tomando café na caneca azul que seu filho pintou na escola.",
         "Ele sabe onde fica a colher pequena e abre a gaveta sem precisar olhar. Você pergunta o que ele está fazendo ali. O homem mostra um bilhete com o endereço do apartamento e explica que sempre toma café nesse horário quando você ainda está dormindo."
       ],
@@ -5684,7 +5684,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Esconder-se de um intruso pode representar uma necessidade de ganhar tempo para entender uma situação antes de mostrar onde você está ou como pretende reagir.",
     "sections": {
       "introduction": [
-        "Sonhar com esconder-se de um invasor mostra uma defesa interna ativa diante de uma ameaça que você ainda não enfrenta. Esse detalhe da fuga reflete um medo real de não estar pronto para uma mudança que você espera, mas que também teme acontecer. A imagem do esconderismo sugere que a sua autoproteção está funcionando como uma barreira para evitar o desconforto de um confronto direto.",
+        "Sonhar com esconder-se de um invasor mostra uma defesa interna ativa diante de uma ameaça que você ainda não enfrenta. Esse detalhe da fuga reflete um medo real de não estar pronto para uma mudança que você espera, mas que também teme acontecer. O ato de se esconder sugere que a sua autoproteção está funcionando como uma barreira para evitar o desconforto de um confronto direto.",
         "Do outro lado, essa mesma ação pode vir da esperança de nunca ser encontrado, indicando um desejo profundo de manter o status quo para evitar a dor da exposição. Você pode estar se protegendo porque acredita que a vida seria muito mais difícil se tivera que lidar com essa nova realidade agora.",
         "A equipe de teatro já foi embora e você ainda está costurando uma barra no camarim quando a porta dos fundos bate duas vezes. Uma pessoa entra sem acender a luz e começa a chamar o nome de uma atriz que acabou de sair.",
         "Você larga a agulha e fica atrás da cortina de veludo onde as roupas aguardam a próxima sessão. Os passos diminuem perto do espelho. Seu maior receio agora é que o celular comece a tocar dentro da bolsa pendurada do outro lado."
@@ -5816,7 +5816,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Um intruso na janela pode destacar a dificuldade de relaxar quando existe dúvida sobre quem tem acesso a uma parte da sua vida particular.",
     "sections": {
       "introduction": [
-        "Sonhar com um intrusor na janela sugere que algo externo está tentando invadir sua esfera privada, seja como uma ameaça real ou uma tentação que se aproxima demais. Essa imagem reflete a tensão entre a necessidade de segurança e a vontade de não se fechar totalmente.",
+        "Sonhar com um intruso na janela sugere que algo externo está tentando invadir sua esfera privada, seja como uma ameaça real ou uma tentação que se aproxima demais. Essa imagem reflete a tensão entre a necessidade de segurança e a vontade de não se fechar totalmente.",
         "O medo do desconhecido pode virar frustração quando você se sente vigiado sem controle. Por outro lado, a curiosidade sobre a figura pode indicar uma curiosidade sobre o problema que você tenta esconder. A interpretação muda porque sua postura: se você se assusta, a situação é uma invasão; se você observa, é uma oportunidade de enfrentar o medo.",
         "Você está treinando uma apresentação de dança na sala porque o espelho do quarto é estreito demais para acompanhar o movimento dos braços. Na terceira volta percebe um rosto na janela do prédio em frente.",
         "Você para a música e a pessoa levanta uma das mãos como se fosse pedir desculpas. Quando tenta fechar a cortina, o tecido prende no trilho e deixa uma faixa aberta justamente na altura em que seus pés precisam aparecer para conferir o último passo."
@@ -6807,7 +6807,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar nadar com golfinhos sugere que a água se tornaria um lugar de conexão suave e espontaneidade, não de luta. Esses animais costumam simbolizar uma inteligência intuitiva que guia por instinto, oferecendo um senso de segurança sem exigir esforço consciente. A imagem de se equilibrar sobre suas costas indica que você talvez esteja encontrando um ritmo mais fluido em meio a situações que antes parecem complexas.",
-        "O fato de os animais serem vivos e próximos à superfície pode refletir uma busca por brincadeira e leveza após um tempo de tensão. Por outro lado, o meio d'água sugere que você está aprendendo a confiar em sua própria capacidade de navegar por emoções profundas. Ambas as leituras apontam para uma fase de ajuste onde a ansça substitui a luta, permitindo que a confiança se instale naturalmente.",
+        "O fato de os animais serem vivos e próximos à superfície pode refletir uma busca por brincadeira e leveza após um tempo de tensão. Por outro lado, o meio d'água sugere que você está aprendendo a confiar em sua própria capacidade de navegar por emoções profundas. Ambas as leituras apontam para uma fase de adaptação em que a resistência dá lugar à curiosidade, permitindo que a confiança se instale naturalmente.",
         "Você está nadando de costas quando sente a água se mover em ondas curtas perto dos ombros. Três golfinhos passam em fila e um deles faz uma curva tão bonita que você vira de barriga para baixo para tentar repetir o movimento.",
         "Por alguns instantes todos parecem seguir na mesma direção. Quando você levanta a cabeça para procurar a barraca de sorvete que marcava o começo da praia, só consegue enxergar as cores pequenas dos guarda-sóis e um morro azul bem longe."
       ],
@@ -7004,7 +7004,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Muitos golfinhos podem representar o prazer de participar de uma descoberta coletiva e a dificuldade de escolher onde pousar a atenção quando há movimento por toda parte.",
     "sections": {
       "introduction": [
-        "Sonhar com muitos golfinhos sugere uma necessidade de se sentir acolhido e supportedo por várias fontes ao mesmo tempo. A água turva e cheia de vida reflete um ambiente onde você precisa se adaptar rapidamente às mudanças constantes do grupo ao seu redor.",
+        "Sonhar com muitos golfinhos sugere uma necessidade de se sentir acolhido e apoiado por várias fontes ao mesmo tempo. A água turva e cheia de vida reflete um ambiente onde você precisa se adaptar rapidamente às mudanças constantes do grupo ao seu redor.",
         "A sensação de liberdade surge quando os animais se aproximam sem medo, indicando que o apoio que você espera está finalmente chegando. Por outro lado, a ansiedade aparece quando a agitação da água ameaça espalhar os animais, revelando o receio de que o carinho recebido seja apenas temporário ou que você precise se esconder para não se perder.",
         "A professora de fotografia propõe um exercício durante o passeio da turma. Cada pessoa deve escolher um assunto e fazer uma única imagem antes do almoço. Perto da ilha aparecem tantos golfinhos que metade dos alunos esquece de tirar a tampa da lente.",
         "Você conta doze do lado esquerdo, ouve um colega anunciar trinta do outro lado e passa o resto do tempo procurando um animal menor que faz uma curva fechada toda vez que chega perto da sombra do barco."
@@ -7665,7 +7665,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com uma raposa em casa sugere a presença de astúcia dentro da vida privada ou um problema difícil que se esconde no ambiente familiar. Esse animal inteligente representa uma parte de você que não se adapta facilmente às regras normais, agindo com um propósito próprio que foge ao controle esperado.",
-        "A astúcia pode indicar um conflito entre a necessidade de manter um lar harmonioso e a liberdade de agir de forma independente. Enquanto a astúcia sugere que você está lidando com alguém ou algo que se defende muito bem, o desreparo de um animal doméstico aponta para um medo de que sua natureza livre ou desafiadora expõe vulnerabilidades que você tenta esconder.",
+        "A astúcia pode indicar um conflito entre a necessidade de manter um lar harmonioso e a liberdade de agir de forma independente. Enquanto a astúcia sugere que você está lidando com alguém ou algo que se defende muito bem, a presença de um animal selvagem dentro de casa pode revelar o medo de que sua independência exponha vulnerabilidades que você tenta esconder.",
         "O varal da lavanderia está cheio de meias sem par. Você já tentou trocar o cesto de roupa suja e conferir o filtro da máquina duas vezes por semana.",
         "Na tarde em que resolve abandonar a busca, uma raposa passa pelo corredor com uma meia listrada entre os dentes e desaparece atrás do sofá grande. Você afasta o móvel e encontra um ninho colorido com a chave da despensa bem no centro e uma pulseira que sua irmã procura desde a última festa."
       ],
@@ -9777,7 +9777,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com um veado de chifres pode indicar que uma força interna de dignidade está finalmente ganhando a sua luz. Imagine o momento em que você se sente orgulhoso de suas capacidades, como se o mundo visse seu potencial crescer e se fortalecer.",
-        "O detalhe dos chifres pode refletir o medo de que, ao se tornar mais forte, você perca sua humildade ou seja visto como arrogante. Um sentimento de empoderamento pode aparecer quando você reconhece seu valor, enquanto o medo surge se você teme que essa nova força cause distanças nas relações ou seja mal interpretada pelos outros.",
+        "O detalhe dos chifres pode refletir o medo de que, ao se tornar mais forte, você perca sua humildade ou seja visto como arrogante. Um sentimento de empoderamento pode aparecer quando você reconhece seu valor, enquanto o medo surge se você teme que essa nova força provoque um afastamento nas relações ou seja mal interpretada pelos outros.",
         "O fotógrafo da festa pede que todos saiam da frente porque um cervo acaba de aparecer no gramado do hotel. As pontas das galhadas parecem alcançar as lâmpadas penduradas sobre as mesas. O animal caminha até o portão de ferro e tenta passar de frente.",
         "Uma ponta encosta na grade, outra fica entre duas barras. Você percebe que está inclinando o próprio pescoço para a esquerda na esperança de mostrar ao cervo o ângulo exato para conseguir sair daquele lugar sem se machucar."
       ],
@@ -10041,7 +10041,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com um dinossauro te perseguindo pode indicar uma luta contra uma memória antiga que se recusa a ser esquecida. Essa imagem personifica uma força ancestral que ameaça ressurgir se você tentar ignorá-la, como se o passado fosse um predador que nunca dorme.",
-        "A sensação de pânico surge quando você tenta correr para fugir, mas a velocidade é insuperável. Já o medo de ficar preso ao seu próprio rastreo aparece se a perseguição parecer inevitável. Cada fuga rápida pode gerar mais ansiedade, enquanto tentar correr para adiantar o tempo apenas aumenta o medo de ser ultrapassado.",
+        "A sensação de pânico surge quando você tenta correr para fugir, mas a velocidade é insuperável. Já o medo de ficar preso às próprias pegadas aparece se a perseguição parecer inevitável. Cada fuga rápida pode gerar mais ansiedade, enquanto tentar correr para adiantar o tempo apenas aumenta o medo de ser ultrapassado.",
         "Você tem certeza de que estacionou na vaga da coluna amarela. O problema é que todos os andares do shopping têm uma coluna amarela perto da escada. Atrás de você, um dinossauro avança pela rampa derrubando as placas de altura máxima com a cabeça.",
         "Você aperta o botão da chave e ouve um pequeno apito vindo de algum lugar acima. Sobe correndo mais um lance e percebe que o barulho das patas parou no instante em que seu carro respondeu."
       ],
@@ -11889,7 +11889,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com mãos pode refletir como você se sente diante de ações práticas que precisam ser tomadas no momento. As mãos representam a sua capacidade de agir, tocar e segurar situações, funcionando como o mecanismo que decide se você vai avançar ou recuar.",
-        "A sensação de pesadeza pode indicar que você está cansada de tentar segurar algo que deveria ser solto, carregando responsabilidades que esmagam sua energia. Por outro lado, a fraqueza nas mãos pode sinalizar um medo real de não conseguir executar o próximo passo, fazendo você questionar sua própria confiança para resolver o problema.",
+        "A sensação de peso pode indicar que você está cansada de tentar segurar algo que deveria ser solto, carregando responsabilidades que esmagam sua energia. Por outro lado, a fraqueza nas mãos pode sinalizar um medo real de não conseguir executar o próximo passo, fazendo você questionar sua própria confiança para resolver o problema.",
         "Na receita da família está escrito que a massa chega ao ponto quando a palma da mão sai limpa. Você aperta a massa mais uma vez e percebe que os dedos ficaram compridos, com uma pequena curva no indicador igual à de sua mãe.",
         "O anel que costumava ficar largo agora marca a pele. Antes de perguntar como isso aconteceu, você divide a massa em oito partes exatamente iguais sem precisar usar a balança que acabou de colocar em cima da bancada."
       ],
@@ -12615,7 +12615,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com um choro inconsolável sugere que você está enfrentando uma dor emocional tão profunda que nenhum conselho prático parece ter efeito. Isso indica que a perda ou o luto que você vive exige mais tempo para ser processado do que qualquer tentativa de aliviar a situação. A própria imagem das lágrimas que não param mostra que você está tentando expressar uma sensação de vazio que palavras não conseguem preencher.",
-        "A frustração de não conseguir acalmar a si mesmo pode refletir a exaústiva luta interna para controlar um sentimento que se sente incontrolável. Por outro lado, a aceitação de que o choro é necessário revela uma nova coragem em permitir a vulnerabilidade. Dois sentimentos distintos aqui são a urgência de aliviar a dor e a necessidade de reconhecer que o tempo é a única cura real. Você pode estar precisando parar de buscar soluções externas e permitir que a emoção faça seu trabalho sozinho.",
+        "A frustração de não conseguir acalmar a si mesmo pode refletir a exaustiva luta interna para controlar um sentimento que se sente incontrolável. Por outro lado, a aceitação de que o choro é necessário revela uma nova coragem em permitir a vulnerabilidade. Dois sentimentos distintos aqui são a urgência de aliviar a dor e a necessidade de reconhecer que o tempo é a única cura real. Você pode estar precisando parar de buscar soluções externas e permitir que a emoção faça seu trabalho sozinho.",
         "Já guardaram as mesas da festa e o salão tem aquele cheiro de piso recém-lavado. Você continua sentado no degrau da entrada chorando com um guardanapo de papel que se desmancha entre os dedos.",
         "Alguém oferece um pedaço de bolo, outra pessoa faz uma piada e um tio promete levar você para casa assim que conseguir respirar sem soluçar. Sua prima pega duas almofadas no carro, coloca uma no degrau ao seu lado e pergunta se tudo bem ouvir o rádio baixinho enquanto espera."
       ],
@@ -12944,7 +12944,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Quebrar objetos durante uma discussão no sonho pode expressar o desejo de produzir uma interrupção clara quando suas palavras parecem ter perdido efeito.",
     "sections": {
       "introduction": [
-        "Sonhar com a quebra de objetos em um estado de furia revela uma energia interna acumulada que precisa encontrar um alvo físico para se libertar. Esse cenário muitas vezes espelha a necessidade de canalizar uma raiva intensa que não encontrou saída através das palavras ou da comunicação direta, resultando em uma explosão de frustração. A ação de destruir simboliza como o corpo ou a mente, às vezes, \"quebram\" mentalmente para aliviar a pressão de sentimentos reprimidos que não têm para onde ir.",
+        "Sonhar com a quebra de objetos em um estado de fúria revela uma energia interna acumulada que precisa encontrar um alvo físico para se libertar. Esse cenário muitas vezes espelha a necessidade de canalizar uma raiva intensa que não encontrou saída através das palavras ou da comunicação direta, resultando em uma explosão de frustração. A ação de destruir simboliza como o corpo ou a mente, às vezes, \"quebram\" mentalmente para aliviar a pressão de sentimentos reprimidos que não têm para onde ir.",
         "A diferença entre o sentimento e a interpretação reside na natureza da fonte do dano. Se a quebra surge de uma sensação de calor interno e falta de controle, ela aponta para um conflito emocional de repressão, onde a pessoa sente que suas emoções estão sendo sufocadas e precisam de uma válvula de escape. Já se a imagem for mais fria ou calculada, sugere um conflito de poder ou defesa, onde o indivíduo sente-se ameaçado e age para proteger seus limites. O objeto quebrado serve como um espelho do que está sendo destruído: a paciência ou a ilusão de controle sobre a situação.",
         "Há uma pilha de pratos na pia desde o almoço de domingo e alguém acaba de perguntar pela terceira vez se o café já está pronto. Você pega o prato de borda azul que sempre fica reservado para as visitas e joga no chão.",
         "A conversa da sala para no mesmo instante. Seu irmão aparece com uma vassoura e você se abaixa para procurar no meio dos cacos a pequena assinatura que sua tia pintou no verso quando ainda fazia aulas de cerâmica."
@@ -13736,7 +13736,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Uma porta que não abre pode representar um impasse em que as instruções conhecidas deixaram de produzir resultado e ainda falta descobrir outra condição.",
     "sections": {
       "introduction": [
-        "Sonhar com uma porta que não abre revela o bloqueio de tentar forçar uma situação que exige condições ainda não maduras. Você se sente preso por um limite que parece estar trancado, embora a própria trancagem possa ser apenas uma sua resistência. O esforço físico para girar a fechadura mostra como a urgência externa entra em conflito com a necessidade interna de esperar o momento certo.",
+        "Sonhar com uma porta que não abre revela o bloqueio de tentar forçar uma situação que exige condições ainda não maduras. Você se sente preso por um limite que parece estar trancado, embora o bloqueio possa refletir uma resistência sua. O esforço físico para girar a fechadura mostra como a urgência externa entra em conflito com a necessidade interna de esperar o momento certo.",
         "Do outro lado, a imagem da chave que não encaixa sugere uma incompatibilidade entre as ferramentas que você possui e os novos desafios que surgem. Isso pode indicar uma dor por sentir que suas habilidades ou seu histórico não se ajustam a um novo contexto, gerando frustração. Enquanto a porta fechada gera estresse pela impossibilidade de sair, a chave errada traz culpa pela incapacidade de entrar, demonstrando como a rigidez do cenário altera a responsabilidade que você se atribui.",
         "O anfitrião da pousada deixa um bilhete dizendo que a chave precisa dar duas voltas para a esquerda. Você segue a instrução, ouve o trinco recuar e empurra a porta com a ponta dos dedos. Nada acontece.",
         "Tenta de novo com o ombro enquanto a mala começa a descer pelo corredor inclinado. Uma menina que está regando as plantas na varanda pergunta se já tentou levantar a maçaneta antes de empurrar. No bilhete há uma última linha escondida debaixo de uma gota de café."
@@ -15452,7 +15452,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "O divórcio no sonho pode trazer perguntas sobre o que pertence a cada pessoa e o que continuará fazendo parte de uma história comum depois de uma mudança.",
     "sections": {
       "introduction": [
-        "Sonhar com divórcio sugere que você está processando o fim de uma estrutura que sustentava parte da sua identidade. Esse cenário não é apenas sobre o papel, mas sobre como o coração se sente dividido ao ver laços queizaram se romper, seja pelo término de um relacionamento ou pela quebra de uma confiança profunda.",
+        "Sonhar com divórcio sugere que você está processando o fim de uma estrutura que sustentava parte da sua identidade. Esse cenário não é apenas sobre o papel, mas sobre como o coração se sente dividido ao ver laços importantes se romperem, seja pelo término de um relacionamento ou pela quebra de uma confiança profunda.",
         "A culpa que surge ao imaginar o futuro sem o outro pode contrastar com a alívio de finalmente respirar de novo. Um lado do seu espírito pode sentir o peso da traição por deixar o outro sozinho, enquanto o outro lado celebra a liberdade de reconstruir sua própria vida. Ambos os sentimentos são reais e coexistem nessa transição difícil.",
         "Você chega à casa de dois amigos para devolver um livro e encontra a sala cheia de caixas marcadas com nomes diferentes. Eles contam que decidiram se divorciar e pedem sua ajuda para lembrar quem comprou um álbum de fotografias na última viagem de vocês.",
         "Você lembra da livraria, do cachorro dormindo na vitrine e da chuva que obrigou o grupo a ficar ali por quase uma hora. Sobre quem pagou pelo álbum, a única certeza é que os três escolheram juntos a capa azul."
@@ -15584,7 +15584,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "O divórcio dos pais no sonho pode despertar perguntas sobre lealdade, rotinas de família e o espaço que você deseja ocupar nas escolhas de dois adultos.",
     "sections": {
       "introduction": [
-        "Sonhar com pais se divorciando frequentemente reflete uma crise de lealdidade onde você se sente preso entre dois mundos que se afastam. Essa imagem sugere que uma divisão na sua própria história recente pode estar resurgindo, fazendo você questionar a estabilidade do seu próprio núcleo familiar. A sensação de não saber por quem lutar ou quem escolher pode ser a sombra maior que essa imagem projeta.",
+        "Sonhar com pais se divorciando frequentemente reflete uma crise de lealdade onde você se sente preso entre dois mundos que se afastam. Essa imagem sugere que uma divisão na sua própria história recente pode estar ressurgindo, fazendo você questionar a estabilidade do seu próprio núcleo familiar. A sensação de não saber por quem lutar ou quem escolher pode ser a sombra maior que essa imagem projeta.",
         "Esse luto interno pode ser agravado pela culpa de sentir que a presença de um dos pais foi a causa da separação. Por outro lado, se o sonho traz uma sensação de alívio, talvez você esteja finalmente permitindo que essa dor antigo seja processada, reconhecendo que o fim da união não é a sua responsabilidade. A interpretação muda drasticamente dependendo de como você se sente diante da ruptura: preso na culpa ou libertado pela necessidade.",
         "Você recebe uma mensagem da sua mãe perguntando se prefere peixe ou macarrão no domingo. Antes de responder, chega uma foto do seu pai preparando a churrasqueira com a legenda de que guardou o melhor lugar para você.",
         "No sonho os dois acabam de anunciar o divórcio e moram em bairros separados por uma ponte em obras. Você abre o mapa, tenta calcular quanto tempo leva para comer em cada casa e percebe que marcou seu próprio aniversário com os amigos na mesma tarde."
@@ -16046,7 +16046,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Uma briga de família pode mostrar como a expectativa de estar todo mundo junto encontra limites diferentes de tempo, dinheiro e disposição para cada pessoa.",
     "sections": {
       "introduction": [
-        "Sonhar sobre briga com a família sugere que um conflito antigo ou herdado ainda domina suas interações, transformando o lar num campo de batalra constante. Imaginar uma guerra que nunca termina mostra que você pode estar repetindo padrões de comportamento, onde o amor e o ódio se misturam sem que haja espaço para diálogo real.",
+        "Sonhar sobre briga com a família sugere que um conflito antigo ou herdado ainda domina suas interações, transformando o lar num campo de batalha constante. Imaginar uma guerra que nunca termina mostra que você pode estar repetindo padrões de comportamento, onde o amor e o ódio se misturam sem que haja espaço para diálogo real.",
         "Se a imagem fosse uma batalha física, isso refletiria uma raiva pura pela injustiça que sente hoje. Mas ao ver as armas sendo trocadas, indica uma frustração profunda com a falta de resolução, pois você percebe que a luta é mais sobre o medo de perder o controle do que sobre a verdade entre vocês.",
         "Sua tia abre o calendário de parede na mesa do almoço e circula o primeiro domingo de julho para comemorar o aniversário de noventa anos do seu avô.",
         "Um primo abre a escala do hospital no celular, sua mãe lembra de uma passagem comprada e alguém pergunta por que é sempre essa parte da família que precisa viajar. Quando você percebe, há quatro canetas de cores diferentes riscando o mesmo quadrinho e seu avô está na varanda descascando uma laranja em silêncio."
@@ -16706,7 +16706,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Os portões do céu podem concentrar uma expectativa de acolhimento quando você já vê a possibilidade de entrar e ainda procura um sinal de que pertence ali.",
     "sections": {
       "introduction": [
-        "Sonhar com os portões do céu geralmente indica uma transição interna profunda, marcada por um sentimento de passagem ou de renúcia a algo antigo. Essa imagem evoca a sensação de estarmos diante de um momento decisivo, onde a vida cotidiana parece se esvair e uma nova fase se aproxima inevitavelmente.",
+        "Sonhar com os portões do céu geralmente indica uma transição interna profunda, marcada por um sentimento de passagem ou de renúncia a algo antigo. Essa imagem evoca a sensação de estarmos diante de um momento decisivo, onde a vida cotidiana parece se esvair e uma nova fase se aproxima inevitavelmente.",
         "A tensão entre o medo da perda e a ansiedade pela mudança reflete conflitos internos sobre o que permanecerá após essa crise. O medo de perder o controle pode coexistir com a esperança de uma clareza final que traz alívio, mostrando como a dor e a paz podem habitar o mesmo espaço.",
         "Ao fim de uma alameda de pedras claras há dois portões altos com folhas de metal que se movem sem fazer barulho. Você sabe que são os portões do céu porque todos os viajantes tiram o chapéu ao chegar perto e começam a falar bem baixo.",
         "Uma das folhas já está aberta e um menino passa correndo com um catavento amarelo. Você procura uma campainha nas colunas e percebe que o som de uma voz chamando pelo seu nome faria muita diferença naquela entrada."
@@ -17763,7 +17763,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com regar um jardim reflete a dedicação constante para manter algo vivo ou saudável. Você está investindo tempo e energia para preservar algo que precisa de cuidados diários, como uma relação ou um projeto pessoal. Essa ação silenciosa mostra que você está trabalhando com afinco para que nada se perca ou enfraqueça.",
-        "Essa interpretação muda dependendo se a rega parece cansativa ou refrescante. Se sentir exaução, pode haver uma tensão pelo excesso de esforço para manter algo que deveria ser mais natural. Se sentir alegria, indica que você se sente reconhecido por esse papel de sustento e que sua atenção está sendo valorizada pela vida que cria.",
+        "Essa interpretação muda dependendo se a rega parece cansativa ou refrescante. Se sentir exaustão, pode haver uma tensão pelo excesso de esforço para manter algo que deveria ser mais natural. Se sentir alegria, indica que você se sente reconhecido por esse papel de sustento e que sua atenção está sendo valorizada pela vida que cria.",
         "O condomínio avisou que a água vai ficar fechada durante o conserto da caixa e você reservou um regador grande para as plantas da varanda. Começa pelo vaso de rosas que ganhou no aniversário, passa pelo manjericão e descobre que ainda há oito vasos esperando quando a última gota cai sobre a terra.",
         "Sua filha traz um copinho cheio de água e aponta para uma lata de leite em pó. Foi ali que ela plantou três feijões para um trabalho da escola na semana anterior."
       ],
@@ -18356,7 +18356,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "O salto de uma baleia pode dar forma à vontade de presenciar algo extraordinário sem ter de provar depois que você estava lá.",
     "sections": {
       "introduction": [
-        "Sonhar com uma baleia pulando sugere uma verdade profunda ou uma emoção liberada que não pode mais ser contida. A imagem da creatu ra gigante saindo da água representa um alívio repentino, como se um peso longo carregado finalmente caísse. Esse movimento livre indica que algo reprimido ou repressivo finalmente encontrou uma saída natural e poderosa.",
+        "Sonhar com uma baleia pulando sugere uma verdade profunda ou uma emoção liberada que não pode mais ser contida. A imagem da criatura gigante saindo da água representa um alívio repentino, como se um peso longo carregado finalmente caísse. Esse movimento livre indica que algo reprimido ou repressivo finalmente encontrou uma saída natural e poderosa.",
         "Do lado de fora, essa euforia pode vir de uma pessoa que finalmente aceitou sua dor ou descobriu uma fonte de força inesperada. Por dentro, no entanto, a mesma cena pode refletir um medo de perder o controle ou de não saber como retomar o equilíbrio após tão grande uma libertação. O resultado depende se a pessoa se sente aliviada ou vulnerável com essa explosão.",
         "A bateria do celular acaba um segundo antes de a baleia saltar. Faz meia hora que você está com os braços erguidos na proa, acompanhando cada movimento da superfície pela tela. De repente há uma barriga branca enorme no ar e um barulho que parece vir debaixo dos seus pés.",
         "As pessoas atrás de você começam a comparar os vídeos. Na volta ao cais, alguém pergunta se conseguiu uma boa imagem. Você abre a boca para contar o que viu e acaba imitando o som da queda."
@@ -18687,7 +18687,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com uma águia te atacando sugere uma crise provocada por uma autoridade que se sente ameaçada por suas realizações. O detalhe das asas fechadas sobre você remete ao medo de que o seu próprio orgulho, ao tentar vingar-se de injustiças passadas, acabe virando uma arma contra você mesmo.",
-        "Do medo de um julgamento externo surge a sensação de impotência diante de alguém muito mais forte. Já o orgulho interno transforma o ataque em um luto silencioso, onde você se vê como o único culpado por ter desafiado o estatus quo. Ambos os sentimentos mostram como uma situação externa pode ser internalizada e usada contra a própria autoestima.",
+        "Do medo de um julgamento externo surge a sensação de impotência diante de alguém muito mais forte. Já o orgulho interno transforma o ataque em um luto silencioso, onde você se vê como o único culpado por ter desafiado o status quo. Ambos os sentimentos mostram como uma situação externa pode ser internalizada e usada contra a própria autoestima.",
         "A placa indica o fim da trilha, mas logo depois dela existe uma pedra plana de onde a foto vai ficar perfeita. Você dá três passos na terra solta e escuta um assobio bem junto à orelha.",
         "A primeira passagem da águia leva seu boné. Na segunda, você larga a câmera e corre em direção às outras pessoas do grupo. Quando olha para trás, a ave está pousada na pedra e a alça vermelha da câmera balança ao vento bem na beirada."
       ],
@@ -18819,7 +18819,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com uma águia apanhando uma presa pode indicar que você finalmente agiu com força para transformar uma ideia em algo real. A imagem sugere que não foi por acaso, mas pelo resultado de uma decisão firme e rápida. Você pareceu ter dominado a situação com clareza e precisão.",
-        "O momento em que o foco vira resultado pode trazer uma mistura de alívio e euforia. Por um lado, a vitória sobre um obstáculo gera satisfação; por outro, o medo de que a atenção excessiva sobre a conquista possa ser mal interpretada. Dois sentimentos diferentes operam aqui: a gratidão pelo sucesso e o receio de que o resultado alone oculte o esforço humano real por trás da ação.",
+        "O momento em que o foco vira resultado pode trazer uma mistura de alívio e euforia. Por um lado, a vitória sobre um obstáculo gera satisfação; por outro, o medo de que a atenção excessiva sobre a conquista possa ser mal interpretada. Dois sentimentos diferentes operam aqui: a gratidão pelo sucesso e o receio de que o resultado por si só oculte o esforço humano real por trás da ação.",
         "O guia oferece os binóculos e pede que você acompanhe um ponto escuro sobre o campo. A descida da águia é tão rápida que por um momento só aparece grama nas lentes. Quando consegue ajustar o foco, você vê duas orelhas claras entre as garras.",
         "É o coelho que estava comendo perto da cerca quando vocês chegaram. Ao seu lado alguém comemora ter visto a caçada inteira. Você devolve os binóculos sem saber se quer assistir ao que vem depois."
       ],
@@ -20798,7 +20798,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Comer polvo pode colocar você diante da diferença entre querer experimentar uma novidade e sentir que precisa gostar dela para fazer parte do grupo.",
     "sections": {
       "introduction": [
-        "Comer polvo no sonho sugere que você está tentando digerizar algo confuso ou absorver informações que são demasiadas densas para seu processo atual. Essa imagem aponta para a tentativa de lidar com uma situação que parece ser uma massa de mistérios sem estrutura clara, onde você precisa engolir partes que não são fáceis de separar ou entender.",
+        "Comer polvo no sonho sugere que você está tentando digerir algo confuso ou absorver informações que são demasiadas densas para seu processo atual. Essa imagem aponta para a tentativa de lidar com uma situação que parece ser uma massa de mistérios sem estrutura clara, onde você precisa engolir partes que não são fáceis de separar ou entender.",
         "A vontade de comer tudo junto reflete a necessidade de dominar a complexidade, mesmo que isso envolva perder o controle momentâneo para ver o grande quadro. Já o medo da textura viscosa pode sinalizar o desconforto de tentar processar algo que parece artificial ou fora de lugar, gerando uma sensação de inchaço interno pela dificuldade de expelir o que foi ingerido.",
         "A panela ficou no fogo durante uma parte da manhã e todo mundo na varanda tem uma teoria sobre o ponto certo do polvo. Seu cunhado corta a primeira fatia, espreme um limão por cima e entrega o garfo diretamente a você.",
         "A conversa para. O gosto lembra uma viagem boa ao litoral, mas a textura parece mudar toda vez que você tenta mastigar. Do outro lado da mesa uma prima pergunta se pode pegar um pedaço antes que alguém peça sua opinião."
@@ -23108,7 +23108,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "Uma joaninha morta pode condensar a tristeza discreta que surge ao desmontar uma festa ou perceber que um sinal de alegria já pertence à memória.",
     "sections": {
       "introduction": [
-        "Sonhar com uma joaninha morta pode indicar uma pequena esperança que se esvaiu ou um momento de deceção inesperada. Esse detalhe da larva imóvel sugere que você sente um medo profundo de que sua própria sorte tenha acabado definitivamente, mesmo sem provas concretas.",
+        "Sonhar com uma joaninha morta pode indicar uma pequena esperança que se esvaiu ou um momento de decepção inesperada. Esse detalhe da larva imóvel sugere que você sente um medo profundo de que sua própria sorte tenha acabado definitivamente, mesmo sem provas concretas.",
         "A sensação de perda pode refletir um desânimo por um plano que não deu certo. Já o temor de fim pode vir da insegurança de que algo precioso na sua vida tenha se perdido de vez, gerando uma confusão entre culpas e realidades.",
         "A água do vaso ficou turva e chegou a hora de separar as flores que ainda podem durar mais um dia. Você estende uma folha de jornal sobre a mesa e encontra uma joaninha morta no fundo de uma das rosas.",
         "As pintas continuam tão nítidas que por alguns segundos você espera ver as asas se abrirem. Junto ao vaso há um cartão de parabéns que todos assinaram na última noite em que a equipe trabalhou inteira no mesmo escritório."
@@ -23835,7 +23835,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com caranguejo pode simbolizar uma defesa excessiva contra um mundo que se sente inseguro. A casca dura e rígida que envolve o corpo reflete um coração que aprendeu a se proteger, criando uma barreira que impede a vulnerabilidade real. Esses movimentos de lado, onde a criatura se arrasta em vez de andar reto, sugerem uma postura pragmática, tentando sobreviver com recursos limitados e evitando riscos maiores.",
-        "A angústia de sentir preso por essa própria estrutura pode vir da sensação de que suas ações são vistas apenas por fora. Por outro lado, a força dos pinços pode indicar a necessidade de defender limites pessoais com firmeza, mostrando que a proteção não é apenas medo, mas também um mecanismo vital para manter a dignidade e o espaço necessário em um ambiente hostil.",
+        "A angústia de sentir preso por essa própria estrutura pode vir da sensação de que suas ações são vistas apenas por fora. Por outro lado, a força das pinças pode indicar a necessidade de defender limites pessoais com firmeza, mostrando que a proteção não é apenas medo, mas também um mecanismo vital para manter a dignidade e o espaço necessário em um ambiente hostil.",
         "As caixas de isopor formam uma parede comprida entre a banca de peixe e a escada do cais. Um caranguejo escapa debaixo da primeira caixa e começa a andar de lado pela sombra.",
         "Você aposta com seu irmão que ele vai tentar chegar à água pelo espaço entre duas pilhas. O caranguejo continua na direção oposta até encontrar uma tábua solta no piso de madeira. Um segundo depois, vocês dois estão olhando pelo vão para ver onde ele foi parar."
       ],
@@ -26408,7 +26408,7 @@ export const PT_READINGS_04 = {
     "shortMeaning": "A combinação de cobra e gravidez pode reunir a atenção a possíveis riscos e o desejo de escolher com quem dividir uma mudança tão íntima.",
     "sections": {
       "introduction": [
-        "Sonhar com uma cobrã grávida sugere uma situação onde a natureza protetora e cautelosa está em ação. O animal, que por si só carrega uma aura de alerta e perigo, agora guarda dentro de si a vida que está nascendo. Isso indica que há algo valioso em formação, talvez um projeto ou um novo capítulo na sua vida, que precisa ser observado com atenção redobrada.",
+        "Sonhar com uma cobra grávida sugere uma situação onde a natureza protetora e cautelosa está em ação. O animal, que por si só carrega uma aura de alerta e perigo, agora guarda dentro de si a vida que está nascendo. Isso indica que há algo valioso em formação, talvez um projeto ou um novo capítulo na sua vida, que precisa ser observado com atenção redobrada.",
         "A ansiedade que você sente reflete o medo de algo malograr antes de se consolidar, como se a própria existência desse novo elemento dependesse da sua vigilância constante. Enquanto o instinto de proteção motiva ações defensivas para garantir a segurança desse \"bebê\" interno, a preocupação surge porque a natureza instintiva da cobra exige que você seja hipervigilante. Dois sentimentos competem aqui: a necessidade de agir para proteger versus o pânico de que algo possa fugir do seu controle.",
         "A família está reunida debaixo de uma parreira discutindo qual nome combina melhor com os dois sobrenomes. Você sente a barriga encostar na borda da mesa e afasta a cadeira para respirar com mais espaço.",
         "Entre as folhas da parreira passa uma cobra verde que só você parece ter percebido. Quando pede para entrar na sala, três parentes levantam ao mesmo tempo e começam a perguntar se o bebê vai nascer. A lista de nomes cai no chão no meio da confusão."
@@ -26871,7 +26871,7 @@ export const PT_READINGS_04 = {
     "sections": {
       "introduction": [
         "Sonhar com casamento e sangue sugere um compromisso que exige um custo alto, seja por sacrifícios pessoais ou por tensões familiares herdadas. A presença do sangue indica que a união pode carregar uma carga emocional pesada, onde a alegria é misturada com o medo de perder parte de si mesma para manter o relacionamento.",
-        "A tensão pode refletir o cansaço de manter a máscara de harmonia enquanto conflitos internos se acumulam. Já o medo da mancha de sangue aponta para o receio de que a relação se torne tóxica ou que falhas ocultas venha à tona, ameaçando a integridade do vínculo. Ambos os sentimentos revelam como a pressão do compromisso transforma a celebração em um terreno de batalra emocional.",
+        "A tensão pode refletir o cansaço de manter a máscara de harmonia enquanto conflitos internos se acumulam. Já o medo da mancha de sangue aponta para o receio de que a relação se torne tóxica ou que falhas ocultas venha à tona, ameaçando a integridade do vínculo. Ambos os sentimentos revelam como a pressão do compromisso transforma a celebração em um terreno de batalha emocional.",
         "Você segura a flor da lapela enquanto seu irmão procura o fecho do alfinete no forro do paletó. A porta do salão já está aberta e os músicos esperam um sinal para começar. De repente aparece uma gota de sangue no punho branco da camisa.",
         "Seu irmão olha para o fotógrafo, puxa a manga para dentro e diz que está pronto para entrar. Você ainda está tentando descobrir de qual dos dois dedos veio o sangue quando a primeira nota chega pelo corredor."
       ],
