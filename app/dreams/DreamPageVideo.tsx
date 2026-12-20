@@ -181,8 +181,8 @@ export function DreamPageVideoPlayer() {
   const locale = useLocale();
   const { video, playing, play } = usePageVideo();
   if (!video) return null;
-  const title = video.title || (locale === "ja" ? "動画" : locale === "fr" ? "Vidéo" : "Video");
-  const playLabel = locale === "ja" ? `再生: ${title}` : locale === "fr" ? `Lire : ${title}` : `Play: ${title}`;
+  const title = video.title || (locale === "ja" ? "動画" : locale === "fr" ? "Vidéo" : locale === "it" ? "Video" : "Video");
+  const playLabel = locale === "ja" ? `再生: ${title}` : locale === "fr" ? `Lire : ${title}` : locale === "it" ? `Riproduci: ${title}` : `Play: ${title}`;
   return (
     <div id={PLAYER_ID} className="mt-9 scroll-mt-28 overflow-hidden rounded-[1.4rem] border border-[var(--dd-border)] bg-black">
       <div className="relative aspect-video">

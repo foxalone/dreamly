@@ -396,4 +396,52 @@ export const MUSIC_CONTENT: Record<DictionaryLocale, ReturnType<typeof article>>
       ["この記事だけで夢全体が解釈できますか？", "ひとつのシンボルを読み解く手がかりです。より深く振り返るには、場所・人物・出来事・感情をDreamlyにまとめて記録するのがおすすめです。"],
     ],
   ),
+  it: article(
+    "Sognare la musica: canzoni, canto e note musicali",
+    "Cosa può significare la musica in un sogno? Esplora canzoni familiari, canto, concerti, musica ad alto volume e note musicali attraverso quattro prospettive.",
+    {
+      introduction: [
+        "La musica in un sogno può dare forma a un sentimento prima ancora che arrivino le parole. Una canzone conosciuta può riportare l’attenzione su una relazione o su una versione precedente di te stesso; una melodia sconosciuta può adattarsi a uno stato d’animo che stai appena iniziando a riconoscere. Gli indizi più utili sono come ti faceva sentire la musica, chi l’ha scelta e se potevi ascoltare, unirti o spegnerla. Le note musicali simboleggiano suono ed espressione, non la promessa di un evento preciso.",
+        "Parti dalla scena anziché da un dizionario universale delle canzoni. La musica a un [matrimonio](/dreams/wedding), dentro una [chiesa](/dreams/church), da un [telefono](/dreams/phone) o dal canto di un [uccello](/dreams/singing-bird) cambia il contesto a cui appartiene il suono. Se conta un testo, annota le parole esatte che ricordi senza cercare di completarle dopo il risveglio.",
+      ],
+      general: [
+        "Una musica piacevole può suggerire appartenenza, sollievo, festa condivisa o il desiderio di maggiore leggerezza. Musica aspra, distorta o indesiderata può richiamare un’interruzione, una pressione o l’esperienza che l’umore di qualcun altro occupi tutto il tuo spazio. Anche una canzone triste può confortare anziché spaventare. Chiediti se il suono sosteneva le tue emozioni o ti diceva cosa avresti dovuto provare.",
+        "Presta attenzione al tuo ruolo. Scegliere un brano è diverso dal non riuscire a fermarlo; cantare da soli è diverso dall’esibirsi davanti a una folla. Un palco può mettere al centro riconoscimento ed esposizione, soprattutto se è presente una [celebrità](/dreams/celebrity). Fare prove in una [scuola](/dreams/school) può portare in scena apprendimento o valutazione anziché fama.",
+        "Note scritte, uno spartito illeggibile, uno strumento rotto o una canzone che si interrompe appena prima della fine possono suggerire un’espressione che cerca un’altra forma o una conversazione rimasta in sospeso. Sono possibilità da confrontare con le tue circostanze. Non esiste alcuna regola affidabile secondo cui una tonalità maggiore porti buone notizie o una minore annunci una perdita.",
+      ],
+      psychological: [
+        "Una lettura personale parte dalle associazioni: quando hai ascoltato l’ultima volta quella canzone e chi ti viene in mente? Un motivo legato all’infanzia può riportare sicurezza, imbarazzo, nostalgia o aspettative familiari. Anche la musica sentita durante il giorno, un dispositivo vicino o un concerto recente possono offrire una fonte diretta al sogno; non ogni dettaglio richiede una spiegazione nascosta.",
+        "Nota lo scarto emotivo. Un ritornello allegro su una scena spaventosa può somigliare alla pressione di apparire sereni mentre si fatica. Una ninna nanna legata a tua [madre](/dreams/mother) o a un [bambino](/dreams/child) può toccare conforto e responsabilità. Se la musica accompagnava il [pianto](/dreams/crying), chiediti cosa ti ha permesso di sentire invece di presumere che la tristezza predica un evento futuro.",
+      ],
+      spiritual: [
+        "Come metafora spirituale, la musica può invitare a riflettere su ascolto, armonia, silenzio e sul ritmo con cui stai vivendo. L’armonia non richiede che tutti cantino la stessa nota: un coro o un gruppo in sogno può sollevare domande sulla cooperazione senza rinunciare alla tua voce. È una lettura riflessiva, non la prova di un messaggio soprannaturale.",
+        "Chiediti com’era il silenzio dopo la canzone. Un silenzio riposante è diverso da un abbandono improvviso. Registra in Dreamly il clima della melodia, le persone presenti e cosa è cambiato quando il suono è finito. Confrontare questi dettagli nel tempo rivela le tue associazioni ricorrenti meglio che assegnare un significato fisso a 🎶.",
+      ],
+      islamic: [
+        "Per un lettore musulmano, sentire musica in sogno non stabilisce di per sé buona sorte, colpa né la condizione religiosa di qualcuno. L’emoji è un’etichetta moderna, non un segno interpretativo fisso. Rifletti sul luogo, sulle tue emozioni e se la scena richiami distrazione, festa, compagnia o una questione di coscienza.",
+        "Distingui una canzone dal parlato, dalla recitazione e da altri suoni che potresti aver sentito: non vanno trattati come intercambiabili. Se la scena si svolge in un luogo religioso, considera il luogo oltre al suono. Un sogno da solo non stabilisce una norma religiosa né giustifica un’accusa; le domande sulla pratica vanno affrontate con una guida affidabile e competente.",
+      ],
+      biblical: [
+        "Una lettura cristiana può esplorare la musica attraverso lode, gratitudine, lamento e vita comunitaria. Un canto può offrire un modo per dare nome al dolore oltre che alla gioia. Sono associazioni devozionali che un lettore può portare al sogno, non un codice biblico secondo cui ogni melodia è un messaggio o una previsione.",
+        "Se il sogno avviene in una [chiesa](/dreams/church), nota se cantare porta accoglienza, obbligo o esclusione. Una nota stonata non significa fallimento spirituale, e un bel coro non stabilisce l’approvazione divina di una scelta. Lascia che la riflessione conduca a preghiera sincera, dialogo e azioni verificabili nella vita da svegli.",
+      ],
+    },
+    [
+      ["Sentire una canzone preferita", "Può tornare un ricordo personale, una relazione o uno stato d’animo. Individua il periodo di vita a cui la associ."],
+      ["Cantare da soli", "Il desiderio di esprimere qualcosa in privato, o il piacere di avere una voce senza bisogno di pubblico."],
+      ["Cantare sul palco e dimenticare le parole", "Esposizione, valutazione o pressione di esibirsi possono contare più della canzone stessa."],
+      ["Musica ad alto volume che non riesci a fermare", "Una richiesta indesiderata o l’umore di qualcun altro possono sembrare difficili da tenere fuori dal tuo spazio."],
+      ["Una canzone triste che conforta", "Fare spazio al dolore o alla tenerezza, anziché un avvertimento che accadrà qualcosa di brutto."],
+      ["Una melodia sconosciuta", "Un sentimento emergente, curiosità o una scena creativa senza un riferimento evidente nella vita da svegli."],
+      ["Leggere note musicali o suonare uno strumento", "Apprendimento, coordinazione e ricerca di una forma praticabile per ciò che vuoi esprimere."],
+      ["La musica si ferma all’improvviso", "Un’interruzione, uno scambio incompiuto o il passaggio da un’attività condivisa alla solitudine."],
+    ],
+    [
+      ["Cosa significa 🎶 sulla mappa di Dreamly?", "Indica il tema della musica o delle note musicali assegnato a un sogno. L’icona rimanda a questo articolo generale; non rivela l’intero sogno né ogni suo dettaglio."],
+      ["Sentire musica in sogno è un buon segno?", "Non ha un significato positivo o negativo fisso. Se la musica sembrava gradita, invadente, gioiosa o triste offre un punto di partenza più utile."],
+      ["Il testo di una canzone predice il futuro?", "Un testo ricordato non è una prova affidabile sul futuro. Considera piuttosto le tue associazioni personali e le circostanze attuali."],
+      ["E se mi sveglio con una canzone in testa?", "Annota ciò che ricordi e verifica se l’hai sentita di recente. Una canzone che resta in memoria non stabilisce di per sé un messaggio speciale."],
+      ["Questo articolo può interpretare tutto il mio sogno?", "Offre possibili letture di un singolo simbolo. Per una riflessione più completa, registra scena, persone, eventi ed emozioni in Dreamly e leggili insieme."],
+    ],
+  ),
 };

@@ -91,11 +91,11 @@ function foldFrenchLatin(value: string) {
     .replace(/œ/g, "oe")
     .replace(/æ/g, "ae")
     .replace(/[éèêë]/g, "e")
-    .replace(/[àâä]/g, "a")
+    .replace(/[àáâä]/g, "a")
     .replace(/ç/g, "c")
-    .replace(/[ôö]/g, "o")
-    .replace(/[ùûü]/g, "u")
-    .replace(/[îï]/g, "i")
+    .replace(/[òóôö]/g, "o")
+    .replace(/[ùúûü]/g, "u")
+    .replace(/[ìíîï]/g, "i")
     .replace(/ÿ/g, "y");
 }
 

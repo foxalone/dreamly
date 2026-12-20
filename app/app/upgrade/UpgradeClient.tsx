@@ -129,7 +129,7 @@ export default function UpgradeClient({ initialPkg }: { initialPkg: string | nul
         currency: "USD",
         intent: "subscription",
         vault: true,
-        ...(locale === "ja" ? { locale: "ja_JP" } : locale === "fr" ? { locale: "fr_FR" } : {}),
+        ...(locale === "ja" ? { locale: "ja_JP" } : locale === "fr" ? { locale: "fr_FR" } : locale === "it" ? { locale: "it_IT" } : {}),
       }) as const,
     [locale, paypalClientId]
   );
@@ -382,7 +382,9 @@ export default function UpgradeClient({ initialPkg }: { initialPkg: string | nul
                     ? "PayPalからサブスクリプションIDを取得できませんでした。"
                     : locale === "fr"
                       ? "Identifiant d’abonnement PayPal manquant."
-                      : "Missing subscriptionID from PayPal."
+                      : locale === "it"
+                        ? "ID abbonamento PayPal mancante."
+                        : "Missing subscriptionID from PayPal."
                 );
               }
               await activateSubscription(subscriptionID, planId);
@@ -407,7 +409,9 @@ export default function UpgradeClient({ initialPkg }: { initialPkg: string | nul
                   ? "PayPalでエラーが発生しました。もう一度お試しください。"
                   : locale === "fr"
                     ? "Erreur PayPal. Veuillez réessayer."
-                    : "PayPal error. Please try again.")
+                    : locale === "it"
+                      ? "Errore PayPal. Riprova."
+                      : "PayPal error. Please try again.")
             );
           }}
         />

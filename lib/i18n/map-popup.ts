@@ -70,4 +70,11 @@ export const mapPopupMessages: Record<Locale, Copy> = {
     dreamsWithIcon: "Rêves avec cette icône",
     filters: { all: "Tout", dreams: "Rêves", stories: "Histoires", kingdoms: "Royaumes" },
   },
+  it: {
+    analyzeDream: "Analizza il tuo sogno!",
+    buildKingdom: "Costruisci il tuo regno",
+    dreamMeaning: "Significato del sogno",
+    dreamsWithIcon: "Sogni con questa icona",
+    filters: { all: "Tutto", dreams: "Sogni", stories: "Storie", kingdoms: "Regni" },
+  },
 };

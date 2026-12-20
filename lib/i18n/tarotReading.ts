@@ -59,4 +59,10 @@ export const tarotReadingCopy: Record<Locale, ReadingCopy> = {
     resources: "Argent et ressources", innerLife: "Vie intérieure", reflection: "Une question à garder en tête", prompt: "Quel petit choix pouvez-vous faire aujourd'hui avec cette perspective ?",
     note: "Ici, le tarot est un outil de réflexion, pas une prédiction ni un substitut à un avis professionnel.", description: "Explorez la carte de tarot du jour à travers les relations, le travail, les ressources et la vie intérieure.",
   },
+  it: {
+    back: "Torna indietro", eyebrow: "La tua carta per oggi", heading: "Uno sguardo più attento alla tua carta",
+    subtitle: "Un’immagine, diversi modi per riflettere sulla giornata.", relationships: "Relazioni", work: "Lavoro e direzione",
+    resources: "Denaro e risorse", innerLife: "Vita interiore", reflection: "Una domanda da portare con te", prompt: "Quale piccola scelta puoi fare oggi con questa prospettiva?",
+    note: "Qui i tarocchi sono uno strumento di riflessione, non una previsione né un sostituto di una consulenza professionale.", description: "Esplora la carta dei tarocchi di oggi attraverso relazioni, lavoro, risorse e vita interiore.",
+  },
 };

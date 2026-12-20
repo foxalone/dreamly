@@ -13,6 +13,7 @@ import { GUIDES_DE } from "./guides/de";
 import { GUIDES_RU } from "./guides/ru";
 import { GUIDES_FR } from "./guides/fr";
 import { GUIDES_JA } from "./guides/ja";
+import { GUIDES_IT } from "./guides/it";
 
 const GUIDES_BY_LOCALE: Record<Exclude<Locale, "en">, Record<string, GuideL10n>> = {
   es: GUIDES_ES,
@@ -22,6 +23,7 @@ const GUIDES_BY_LOCALE: Record<Exclude<Locale, "en">, Record<string, GuideL10n>>
   ru: GUIDES_RU,
   fr: GUIDES_FR,
   ja: GUIDES_JA,
+  it: GUIDES_IT,
 };
 
 function mergeGuide(shell: DreamGuide, l10n: GuideL10n): DreamGuide {

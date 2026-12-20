@@ -50,7 +50,7 @@ import { getCtrExperimentMeta } from "@/lib/seo/ctr-experiment";
 import LocaleLink from "@/lib/i18n/LocaleLink";
 
 function localizedImageAlt(locale: Locale, name: string): string | undefined {
-  if (locale === "fr" || locale === "ja") {
+  if (locale === "fr" || locale === "ja" || locale === "it") {
     return formatMessage(getMessages(locale).gallery.alt, { name });
   }
 }
@@ -265,7 +265,7 @@ export default async function DreamSymbolView({ symbol, locale }: { symbol: stri
 
       <article lang={locale} dir={localeDir(locale)} className="mx-auto max-w-5xl px-5 pb-12 pt-8 sm:px-8 sm:pt-12">
         <nav
-          aria-label={locale === "ja" ? "パンくずリスト" : locale === "fr" ? "Fil d’Ariane" : "Breadcrumb"}
+          aria-label={locale === "ja" ? "パンくずリスト" : locale === "fr" ? "Fil d’Ariane" : locale === "it" ? "Percorso di navigazione" : "Breadcrumb"}
           className="flex flex-wrap items-center gap-1.5 text-xs text-[var(--dd-subtle)] sm:text-sm"
         >
           <LocaleLink href="/dreams" className="inline-flex items-center gap-2 transition hover:text-[var(--dd-text)]">

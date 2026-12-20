@@ -9,4 +9,5 @@ export const dreamTranslationFeedbackCopy: Record<Locale | "ja", { title: string
   ru: { title: "Не удалось перевести", tryAgain: "Попробуйте ещё раз.", close: "Закрыть" },
   ja: { title: "翻訳できませんでした", tryAgain: "もう一度お試しください。", close: "閉じる" },
   fr: { title: "Traduction impossible", tryAgain: "Veuillez réessayer.", close: "Fermer" },
+  it: { title: "Impossibile tradurre", tryAgain: "Riprova.", close: "Chiudi" },
 };

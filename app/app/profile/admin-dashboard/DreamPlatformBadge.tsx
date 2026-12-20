@@ -13,6 +13,7 @@ const copy: Record<Locale, { web: string; unknown: string }> = {
   de: { web: "Web", unknown: "Plattform unbekannt" },
   ru: { web: "Веб", unknown: "Платформа неизвестна" },
   fr: { web: "Web", unknown: "Plateforme inconnue" },
+  it: { web: "Web", unknown: "Piattaforma sconosciuta" },
 };
 
 export default function DreamPlatformBadge({ platform, locale }: { platform?: DreamPlatform; locale: Locale }) {

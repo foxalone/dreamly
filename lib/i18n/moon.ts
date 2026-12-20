@@ -50,4 +50,10 @@ export const moonMessages: Record<Locale, MoonCopy> = {
     zoomIn: "Zoomer", zoomOut: "Dézoomer", loading: "Chargement de la Lune…", error: "Impossible de charger le globe lunaire. Vérifiez votre connexion et la prise en charge de WebGL.",
     retry: "Réessayer", imagery: "Images de surface", globe: "Globe lunaire interactif", credits: "Crédits des images",
   },
+  it: {
+    title: "La Luna", description: "Esplora un globo lunare con immagini della superficie riprese dalla sonda Lunar Reconnaissance Orbiter della NASA.",
+    preview: "Anteprima", hint: "Trascina per ruotare · Scorri o pizzica per ingrandire", near: "Lato visibile", far: "Lato nascosto", reset: "Ripristina vista",
+    zoomIn: "Ingrandisci", zoomOut: "Riduci", loading: "Caricamento della Luna…", error: "Impossibile caricare il globo lunare. Verifica la connessione e il supporto WebGL.",
+    retry: "Riprova", imagery: "Immagini della superficie", globe: "Globo lunare interattivo", credits: "Crediti delle immagini",
+  },
 };

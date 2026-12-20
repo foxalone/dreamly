@@ -13,7 +13,7 @@ import { LOCALES } from "./i18n/config";
 
 test("every web locale selects an existing YourFit video", () => {
   for (const locale of LOCALES) {
-    const expectedLocale = locale === "fr" ? "en" : locale;
+    const expectedLocale = locale === "fr" || locale === "it" ? "en" : locale;
     const video = analysisPromoVideo(locale);
     assert.equal(video, `/promos/yourfit/v1/yourfit-${expectedLocale}.mp4`, locale);
     assert.ok(existsSync(new URL(`../public${video}`, import.meta.url)), video);

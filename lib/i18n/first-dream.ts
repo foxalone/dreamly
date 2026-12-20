@@ -9,6 +9,7 @@ export const firstDreamMessages: Record<Locale, string> = {
   de: "🦄 Schreibe deinen ersten Traum auf und werde zum Einhorn!",
   ru: "🦄 Запишите свой первый сон и станьте единорогом!",
   fr: "🦄 Écrivez votre premier rêve pour devenir une Licorne !",
+  it: "🦄 Scrivi il tuo primo sogno per diventare un Unicorno!",
 };
 
 export const analyzeDreamMessages: Record<Locale, string> = {
@@ -20,4 +21,5 @@ export const analyzeDreamMessages: Record<Locale, string> = {
   de: "Deinen Traum deuten",
   ru: "Проанализировать сон",
   fr: "Analyser votre rêve",
+  it: "Analizza il tuo sogno",
 };

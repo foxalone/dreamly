@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { DEFAULT_LOCALE, type Locale, isPrefixLocale } from "./config";
+import { DEFAULT_LOCALE, LOCALE_META, type Locale, isPrefixLocale } from "./config";
 import { languageAlternates, localePath } from "./path";
 
 export async function localeFromParams(params: Promise<{ locale?: string }>): Promise<Locale> {
@@ -33,6 +33,7 @@ export function localeOpenGraph(
     title,
     description,
     url: localePath(unprefixedPath, locale),
+    locale: LOCALE_META[locale].ogLocale,
     type,
   };
 }

@@ -8,6 +8,7 @@ import { DE_MESSAGES } from "./de";
 import { JA_MESSAGES } from "./ja";
 import { RU_MESSAGES } from "./ru";
 import { FR_MESSAGES } from "./fr";
+import { IT_MESSAGES } from "./it";
 
 const ALL: Record<Locale, UiMessages> = {
   en: EN_MESSAGES,
@@ -18,6 +19,7 @@ const ALL: Record<Locale, UiMessages> = {
   ru: RU_MESSAGES,
   ja: JA_MESSAGES,
   fr: FR_MESSAGES,
+  it: IT_MESSAGES,
 };
 
 export function getMessages(locale: Locale): UiMessages {

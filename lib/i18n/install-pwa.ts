@@ -11,4 +11,5 @@ export const installPwaCopy: Record<Locale, InstallPwaCopy> = {
   ru: { title: "Установить приложение", android: "Добавьте Dreamly на главный экран, чтобы быстрее его открывать.", ios: "Нажмите «Поделиться», затем «На экран Домой».", install: "Установить", later: "Позже" },
   ja: { title: "アプリとして使う", android: "ホーム画面に追加すると、Dreamlyをすぐに開けます。", ios: "共有ボタンを押し、「ホーム画面に追加」を選んでください。", install: "インストール", later: "あとで" },
   fr: { title: "Installer l'application", android: "Ajoutez Dreamly à votre écran d'accueil pour y accéder rapidement.", ios: "Appuyez sur Partager, puis sur Sur l'écran d'accueil.", install: "Installer", later: "Plus tard" },
+  it: { title: "Installa l'app", android: "Aggiungi Dreamly alla schermata Home per accedervi rapidamente.", ios: "Tocca Condividi, poi Aggiungi alla schermata Home.", install: "Installa", later: "Più tardi" },
 };

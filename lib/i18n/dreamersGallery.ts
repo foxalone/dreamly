@@ -54,4 +54,10 @@ export const dreamersGalleryCopy: Record<Locale, GalleryCopy> = {
     like: "Aimer l’illustration", unlike: "Ne plus aimer l’illustration", publish: "Publier dans la galerie", unpublish: "Retirer de la galerie",
     publicationFailed: "Impossible de modifier la visibilité dans la galerie. Veuillez réessayer.",
   },
+  it: {
+    dictionary: "Dizionario", dreamers: "I tuoi sogni", empty: "Non è stata ancora condivisa alcuna illustrazione di sogni.",
+    loading: "Caricamento illustrazioni…", more: "Carica altro", retry: "Riprova", unavailable: "La galleria è temporaneamente non disponibile.",
+    like: "Metti Mi piace all'illustrazione", unlike: "Rimuovi Mi piace", publish: "Pubblica nella galleria", unpublish: "Rimuovi dalla galleria",
+    publicationFailed: "Impossibile modificare la visibilità nella galleria. Riprova.",
+  },
 };

@@ -4,7 +4,7 @@ import { japaneseWordSegments } from "./i18n/jaLanguage";
 
 const LANGUAGE_NAMES: Record<string, string> = {
   en: "English", es: "Spanish", ar: "Arabic", pt: "Brazilian Portuguese",
-  de: "German", ru: "Russian", he: "Hebrew", ja: "Japanese", fr: "French",
+  de: "German", ru: "Russian", he: "Hebrew", ja: "Japanese", fr: "French", it: "Italian",
 };
 
 export function dreamAnalysisMessages(text: string, lang: string, lens: DreamLens) {

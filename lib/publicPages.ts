@@ -153,6 +153,8 @@ export function listPublicPages(): PublicPage[] {
       url,
       lastModified: url.startsWith(`${SITE_ORIGIN}/ja/`)
         ? (getEntryOverride("ja", entry.canonicalSlug)?.updatedAt ?? getJapaneseDreamUpdatedAt(entry.canonicalSlug) ?? entry.updatedAt)
+        : url.startsWith(`${SITE_ORIGIN}/it/`)
+          ? (getEntryOverride("it", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
         : url.startsWith(`${SITE_ORIGIN}/fr/`)
           ? (getEntryOverride("fr", entry.canonicalSlug)?.updatedAt ?? entry.updatedAt)
           : url.startsWith(`${SITE_ORIGIN}/ru/`)

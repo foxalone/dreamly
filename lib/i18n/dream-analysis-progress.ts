@@ -9,4 +9,5 @@ export const dreamAnalysisProgressMessages: Record<Locale, { title: string; body
   de: { title: "Dein Traum wird gedeutet…", body: "Bitte warte einen Moment, während wir deine Traumdeutung vorbereiten." },
   ru: { title: "Анализируем ваш сон…", body: "Подождите немного — мы готовим толкование вашего сна." },
   fr: { title: "Analyse de votre rêve…", body: "Veuillez patienter pendant que nous préparons votre interprétation." },
+  it: { title: "Analisi del tuo sogno…", body: "Attendi un momento mentre prepariamo la tua interpretazione." },
 };

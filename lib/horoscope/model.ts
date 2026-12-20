@@ -55,6 +55,7 @@ export function validateLocalizedReadings(value: unknown, locale: Locale, source
     pt: /\b(o|a|os|as|e|seu|sua|que|uma|com|para|hoje|você)\b/gi,
     de: /\b(der|die|das|und|du|dein|deine|mit|heute|ein|eine|zu)\b/gi,
     fr: /\b(le|la|les|et|votre|vos|vous|avec|aujourd['’]hui|un|une|pour|dans)\b/gi,
+    it: /\b(il|lo|la|i|gli|le|e|tu|tuo|tua|con|oggi|un|una|per|nel|nella|che|di)\b/gi,
   };
   for (const sign of signs) {
     const reading = data[sign];

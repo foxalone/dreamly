@@ -9,6 +9,7 @@ export const adMessages: Record<Locale, { label: string; preview: string }> = {
   de: { label: "Werbung", preview: "Anzeigenvorschau" },
   ru: { label: "Реклама", preview: "Предпросмотр рекламы" },
   fr: { label: "Publicité", preview: "Aperçu de l’annonce" },
+  it: { label: "Pubblicità", preview: "Anteprima annuncio" },
 };
 
 export const feedAdMessages: Record<Locale, { yourFit: string; currencyHub: string; lottoData: string }> = {
@@ -20,4 +21,5 @@ export const feedAdMessages: Record<Locale, { yourFit: string; currencyHub: stri
   ru: { yourFit: "Дневник тренировок и прогресса", currencyHub: "Управляйте коллекцией монет", lottoData: "Результаты и статистика лотерей" },
   ja: { yourFit: "トレーニングを記録して進捗を確認", currencyHub: "コインコレクションを整理", lottoData: "宝くじの抽せん結果と統計" },
   fr: { yourFit: "Notez vos séances et suivez vos progrès", currencyHub: "Gérez votre collection de pièces", lottoData: "Résultats et statistiques des loteries" },
+  it: { yourFit: "Registra gli allenamenti e segui i progressi", currencyHub: "Organizza la tua collezione di monete", lottoData: "Risultati e statistiche delle lotterie" },
 };

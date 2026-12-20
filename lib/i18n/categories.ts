@@ -115,6 +115,20 @@ const FR: Record<DreamCategory, CategoryCopy> = {
   spiritual: { label: "Rêves spirituels et surnaturels", description: "Foi, invisible, protection, peur de l’au-delà et messages intérieurs." },
 };
 
+const IT: Record<DreamCategory, CategoryCopy> = {
+  animals: { label: "Sogni sugli animali", description: "Istinto, fiducia, confini, protezione e la parte più indomita di sé." },
+  body: { label: "Sogni sul corpo", description: "Sicurezza di sé, salute, espressione, identità e controllo personale." },
+  water: { label: "Sogni sull’acqua", description: "Emozioni, intuizione, cambiamento, purificazione e ciò che si muove sotto la superficie." },
+  "life-events": { label: "Sogni sugli eventi della vita", description: "Inizi, finali, responsabilità, legami, valore e fasi di passaggio." },
+  "fear-nightmares": { label: "Paure e incubi", description: "Pressione, evitamento, insicurezza, vulnerabilità e bisogno di riparo." },
+  places: { label: "Sogni sui luoghi", description: "Appartenenza, memoria, struttura interiore, intimità e basi emotive." },
+  movement: { label: "Sogni sul movimento", description: "Libertà, direzione, ambizione, controllo, slancio e cambio di prospettiva." },
+  objects: { label: "Sogni su oggetti e valore", description: "Sicurezza, opportunità, autostima, risorse e priorità concrete." },
+  people: { label: "Sogni su persone e relazioni", description: "Amore, famiglia, attaccamento, tradimento, nostalgia e legami che modellano l’identità." },
+  nature: { label: "Sogni su natura e catastrofi", description: "Forza elementare, sconvolgimento, rinnovamento ed eventi più grandi del controllo personale." },
+  spiritual: { label: "Sogni spirituali e soprannaturali", description: "Fede, invisibile, protezione, timore dell’ignoto e messaggi interiori." },
+};
+
 const ALL: Record<Locale, Record<DreamCategory, CategoryCopy>> = {
   ja: JA,
   en: EN,
@@ -124,6 +138,7 @@ const ALL: Record<Locale, Record<DreamCategory, CategoryCopy>> = {
   de: DE,
   ru: RU,
   fr: FR,
+  it: IT,
 };
 
 export function getCategoryCopy(locale: Locale, category: DreamCategory): CategoryCopy {

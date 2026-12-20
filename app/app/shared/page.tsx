@@ -665,7 +665,7 @@ export default function SharedPage() {
       void Promise.all(batches.map(async (batch) => {
         const params = new URLSearchParams(batch.map((item) => ["id", item.id]));
         const res = await fetch(`/api/dreams/reactions?${params}`, { credentials: "same-origin" });
-        if (!res.ok) throw new Error(locale === "ja" ? "リアクションを読み込めませんでした。" : locale === "fr" ? "Impossible de charger les réactions." : "Failed to load reactions.");
+        if (!res.ok) throw new Error(locale === "ja" ? "リアクションを読み込めませんでした。" : locale === "fr" ? "Impossible de charger les réactions." : locale === "it" ? "Impossibile caricare le reazioni." : "Failed to load reactions.");
         return (await res.json()) as { reactions?: Record<string, ReactionState> };
       }))
         .then((results) => {
@@ -709,7 +709,7 @@ export default function SharedPage() {
         setMy(map);
       } catch (e: any) {
         console.error(e);
-        setError(e?.message ?? (locale === "ja" ? "リアクションを読み込めませんでした。" : locale === "fr" ? "Impossible de charger les réactions." : "Failed to load reactions."));
+        setError(e?.message ?? (locale === "ja" ? "リアクションを読み込めませんでした。" : locale === "fr" ? "Impossible de charger les réactions." : locale === "it" ? "Impossibile caricare le reazioni." : "Failed to load reactions."));
       }
     })();
 
@@ -750,7 +750,7 @@ export default function SharedPage() {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ dreamId, key }),
         });
-        if (!res.ok) throw new Error(locale === "ja" ? "リアクションを更新できませんでした。" : locale === "fr" ? "Impossible de mettre à jour la réaction." : "Failed to react.");
+        if (!res.ok) throw new Error(locale === "ja" ? "リアクションを更新できませんでした。" : locale === "fr" ? "Impossible de mettre à jour la réaction." : locale === "it" ? "Impossibile aggiornare la reazione." : "Failed to react.");
         const data = await res.json() as { active: boolean };
         setMy((prev) => ({
           ...prev,
@@ -802,7 +802,7 @@ export default function SharedPage() {
         const cur = prev[dreamId] ?? { heart: false, like: false, star: false };
         return { ...prev, [dreamId]: { ...cur, [key]: !cur[key] } };
       });
-      setError(e?.message ?? (locale === "ja" ? "リアクションを更新できませんでした。" : locale === "fr" ? "Impossible de mettre à jour la réaction." : "Failed to react."));
+      setError(e?.message ?? (locale === "ja" ? "リアクションを更新できませんでした。" : locale === "fr" ? "Impossible de mettre à jour la réaction." : locale === "it" ? "Impossibile aggiornare la reazione." : "Failed to react."));
     } finally {
       setBusyKey(null);
     }
@@ -929,7 +929,7 @@ export default function SharedPage() {
     <main className="relative min-h-screen px-6 pt-4 pb-10 max-w-3xl mx-auto">
       <DreamTranslationFeedback active={translateBusyId !== null} error={translationError} onClose={() => setTranslationError(null)} />
       <div>
-        <h1 className="sr-only">{locale === "ja" ? "みんなの夢" : locale === "fr" ? "Fil des rêves" : "Feed"}</h1>
+        <h1 className="sr-only">{locale === "ja" ? "みんなの夢" : locale === "fr" ? "Fil des rêves" : locale === "it" ? "Feed dei sogni" : "Feed"}</h1>
 
         {error && (
           <div className="mt-5 text-sm text-red-200 bg-red-600/15 border border-red-500/30 rounded-xl px-4 py-3">
@@ -939,7 +939,7 @@ export default function SharedPage() {
 
         {list.length === 0 && featuredPosition === null && !feedLoading && !feedFailed ? (
           <div className="mt-2 p-5 rounded-2xl bg-[var(--card)] text-[var(--muted)] border border-white/10">
-            {locale === "ja" ? "まだ投稿はありません。" : locale === "fr" ? "Aucun rêve partagé pour le moment." : "No shared items yet."}</div>
+            {locale === "ja" ? "まだ投稿はありません。" : locale === "fr" ? "Aucun rêve partagé pour le moment." : locale === "it" ? "Nessun sogno condiviso al momento." : "No shared items yet."}</div>
         ) : (
           <div className="mt-2 space-y-3">
             {list.map((d, index) => {
@@ -1026,13 +1026,13 @@ export default function SharedPage() {
                           className="opacity-70 inline-flex items-center"
                           title={
                             d.source === "voice"
-                              ? (locale === "ja" ? "音声入力" : locale === "fr" ? "Enregistré" : "Recorded")
-                              : (locale === "ja" ? "テキスト入力" : locale === "fr" ? "Saisi" : "Typed")
+                              ? (locale === "ja" ? "音声入力" : locale === "fr" ? "Enregistré" : locale === "it" ? "Registrato" : "Recorded")
+                              : (locale === "ja" ? "テキスト入力" : locale === "fr" ? "Saisi" : locale === "it" ? "Scritto" : "Typed")
                           }
                           aria-label={
                             d.source === "voice"
-                              ? (locale === "ja" ? "音声入力" : locale === "fr" ? "Enregistré" : "Recorded")
-                              : (locale === "ja" ? "テキスト入力" : locale === "fr" ? "Saisi" : "Typed")
+                              ? (locale === "ja" ? "音声入力" : locale === "fr" ? "Enregistré" : locale === "it" ? "Registrato" : "Recorded")
+                              : (locale === "ja" ? "テキスト入力" : locale === "fr" ? "Saisi" : locale === "it" ? "Scritto" : "Typed")
                           }
                         >
                           {d.source === "voice" ? (

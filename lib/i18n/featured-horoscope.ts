@@ -82,4 +82,13 @@ export const featuredCopy: Record<Locale, Copy> = {
     personalEyebrow: "Vos propres astres", personalTitle: "Découvrez votre horoscope du jour", personalDescription: "Choisissez votre signe astrologique pour lire votre prévision du jour.", personalAction: "Voir ma prévision",
     discoverDreams: "Rêves à découvrir", openDream: "Ouvrir le rêve",
   },
+  it: {
+    feedTag: "Il segno in evidenza oggi", feedMore: "altro", title: "Segno del giorno", preview: "Anteprima di oggi",
+    relationships: "Relazioni", work: "Lavoro e direzione", wellbeing: "Il tuo ritmo", takeaway: "Da portare con te",
+    locked: "Hai già usato la previsione gratuita di questa settimana. Guarda una breve pubblicità o abbonati per leggere questa.",
+    translateLocked: "La traduzione è disponibile con una breve pubblicità o un abbonamento.", watchAd: "Guarda una pubblicità", subscribe: "Vedi abbonamento", translate: "Traduci in {language}",
+    showEnglish: "Mostra in inglese", loading: "Apertura della previsione di oggi…", error: "Impossibile aprire la previsione. Riprova.",
+    personalEyebrow: "Le tue stelle", personalTitle: "Scopri il tuo oroscopo del giorno", personalDescription: "Scegli il tuo segno zodiacale per leggere la previsione di oggi per te.", personalAction: "Scopri la mia previsione",
+    discoverDreams: "Sogni da scoprire", openDream: "Apri sogno",
+  },
 };

@@ -35,7 +35,7 @@ export async function POST(req: Request) {
         purchase_units: [{ amount: { currency_code: "USD", value: ACTION_PRICE }, description: "Dreamly one-time unlock" }],
         payment_source: { paypal: { experience_context: {
           brand_name: "Dreamly",
-          ...(locale === "ja" ? { locale: "ja-JP" } : locale === "fr" ? { locale: "fr-FR" } : {}),
+          ...(locale === "ja" ? { locale: "ja-JP" } : locale === "fr" ? { locale: "fr-FR" } : locale === "it" ? { locale: "it-IT" } : {}),
           shipping_preference: "NO_SHIPPING", user_action: "PAY_NOW",
           return_url: returnUrl, cancel_url: cancelUrl,
         } } },

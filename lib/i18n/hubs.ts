@@ -291,6 +291,41 @@ const FAITH: Record<DictionaryLocale, Record<FaithSlug, FaithCopy>> = {
       ],
     },
   },
+  it: {
+    biblical: {
+      heading: "Significati biblici dei sogni",
+      perspectiveLabel: "Lettura biblica",
+      seoTitle: "Significato biblico dei sogni: Scrittura, saggezza e speranza",
+      seoDescription:
+        "Sognare serpenti, acqua, morte, fuoco o matrimonio alla luce della Scrittura: saggezza e speranza, non un codice fisso.",
+      intro: [
+        "La Scrittura considera significativi alcuni sogni — i covoni di Giuseppe, le vacche del Faraone, gli avvertimenti ai Magi — senza mai affermare che ogni sogno sia un messaggio. Una lettura biblica di un sogno di oggi resta quindi prudente: pesa il simbolo rispetto ai temi biblici, alla situazione di chi sogna, alla preghiera e al consiglio saggio, anziché leggerlo come una profezia privata.",
+        "Ogni simbolo qui sotto rimanda a una riflessione biblica completa accanto alle letture psicologica, spirituale e islamica, così da esaminare lo stesso sogno da più angolazioni prima di trarre conclusioni.",
+      ],
+    },
+    islamic: {
+      heading: "Significati islamici dei sogni",
+      perspectiveLabel: "Lettura islamica",
+      seoTitle: "Significato islamico dei sogni: simboli, scenari e letture",
+      seoDescription:
+        "Sognare serpenti, acqua, denti, fuoco o matrimonio nella tradizione islamica, senza trasformare l’immagine in una sentenza.",
+      intro: [
+        "La tradizione islamica distingue tre tipi di sogni: i sogni veritieri vissuti come buona notizia, quelli che nascono dall’animo e dalle preoccupazioni quotidiane, e i sogni che turbano. L’interpretazione si affronta con umiltà: un sogno non è conoscenza certa dell’invisibile, non è una prova contro un’altra persona e va confidato solo a qualcuno di fidato.",
+        "Ogni simbolo qui sotto rimanda a una riflessione islamica completa affiancata alle letture psicologica, spirituale e biblica, perché l’interpretazione resti equilibrata e non alimenti la paura.",
+      ],
+    },
+    spiritual: {
+      heading: "Significati spirituali dei sogni",
+      perspectiveLabel: "Lettura spirituale",
+      seoTitle: "Significato spirituale dei sogni: crescita e ascolto",
+      seoDescription:
+        "Sognare serpenti, acqua, angeli, fuoco o morte come invito alla riflessione — non come previsione di ciò che accadrà.",
+      intro: [
+        "Una lettura spirituale fa una domanda diversa dalla previsione: non «che cosa succederà?», ma «quale qualità mi invita a coltivare questa fase della vita?». Pazienza, coraggio, lasciare andare, protezione, gratitudine, discernimento: un simbolo vivido segnala spesso il punto in cui una di queste qualità diventa necessaria.",
+        "Ogni simbolo qui sotto rimanda a una riflessione spirituale completa accanto alle letture psicologica, islamica e biblica, per approfondire la consapevolezza invece di creare timore.",
+      ],
+    },
+  },
 };
 
 export function getFaithCopy(locale: Locale, slug: FaithSlug): FaithCopy {

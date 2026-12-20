@@ -27,8 +27,9 @@ function readings(locale: Locale = 'en'): Readings {
     ja: '今日は少し立ち止まって、これからの予定を落ち着いて見直してみましょう。自分の気持ちに耳を傾け、無理なく過ごしてください。',
     ru: 'Сегодня можно спокойно обдумать свои планы и прислушаться к себе чтобы найти время для отдыха общения и небольшого шага к ясности.',
     fr: "Aujourd'hui vous pouvez prendre le temps de réfléchir à vos projets avec calme et d'écouter ce dont vous avez besoin pour votre équilibre.",
+    it: "Oggi puoi prenderti un momento per riflettere sui tuoi progetti con calma e ascoltare ciò di cui hai bisogno per il tuo equilibrio.",
   }[locale];
-  const title = {en:'A thoughtful moment for your day', es:'Un momento de calma para hoy', ar:'لحظة تأمل هادئة في هذا اليوم', pt:'Um momento de calma para hoje', de:'Ein ruhiger Moment für deinen Tag', ru:'Спокойное время для размышлений о дне', ja:'今日は少し立ち止まって考える日', fr:'Un moment de calme pour votre journée'}[locale];
+  const title = {en:'A thoughtful moment for your day', es:'Un momento de calma para hoy', ar:'لحظة تأمل هادئة في هذا اليوم', pt:'Um momento de calma para hoje', de:'Ein ruhiger Moment für deinen Tag', ru:'Спокойное время для размышлений о дне', ja:'今日は少し立ち止まって考える日', fr:'Un moment de calme pour votre journée', it:'Un momento di calma per la tua giornata'}[locale];
   return Object.fromEntries(SIGNS.map((sign,index) => [sign, {
     ...Object.fromEntries(FIELDS.map(field => [field, field === 'general' ? `${index + 1}. ${Array(3).fill(prose).join(' ')}\n\n${Array(3).fill(prose).join(' ')}` : `${index + 1}. ${prose}`])), headline: title,
   }])) as Readings;

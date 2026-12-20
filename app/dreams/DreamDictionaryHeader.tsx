@@ -11,7 +11,7 @@ import { localePath } from "@/lib/i18n/path";
 export default function DreamDictionaryHeader() {
   const headerRef = useRef<HTMLElement>(null);
   const locale = useLocale();
-  const home = locale === "fr" || locale === "ja" ? localePath("/", locale) : "/";
+  const home = locale === "fr" || locale === "ja" || locale === "it" ? localePath("/", locale) : "/";
 
   useEffect(() => {
     const header = headerRef.current;

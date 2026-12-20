@@ -85,6 +85,15 @@ const dailyFocus: Record<Locale, readonly Focus[]> = {
     ["Aujourd’hui, observez l’énergie que vous consacrez à ce qui compte vraiment.", "Qu’est-ce qui mérite votre attention, et qu’est-ce qui peut attendre ?"],
     ["Aujourd’hui, faites de la place à un changement de cap en douceur.", "Quelle ancienne certitude êtes-vous prêt à réexaminer ?"],
   ],
+  it: [
+    ["Oggi presta attenzione a una conversazione che meriterebbe più sincerità.", "Cosa diresti se parlassi con cura e chiarezza allo stesso tempo?"],
+    ["Oggi concentrati su un piccolo gesto che avvicini un progetto più grande.", "Quale primo passo è alla tua portata proprio adesso?"],
+    ["Oggi osserva il confine tra il dare e il sovraccaricarti.", "Dove un limite gentile ti darebbe più spazio per respirare?"],
+    ["Oggi punta sulla pazienza: lascia maturare un’intuizione utile prima di agire.", "Cosa potrebbe diventare più chiaro se gli concedessi un po’ di tempo?"],
+    ["Oggi guarda una situazione familiare dal punto di vista di un’altra persona.", "Cosa cambia quando consideri un’altra prospettiva?"],
+    ["Oggi osserva l’energia che dedichi a ciò che conta davvero.", "Cosa merita la tua attenzione e cosa può aspettare?"],
+    ["Oggi fai spazio a un cambio di direzione tranquillo.", "Quale vecchia convinzione sei pronto a rivedere?"],
+  ],
 };
 
 export function focusForDay(day: string, locale: Locale): Focus {
@@ -128,6 +137,9 @@ const dailyAngles: Record<Locale, readonly string[]> = {
   fr: [
     "Commencez par un geste modeste avant d’exiger des certitudes.", "Mettez à profit une compétence que vous possédez déjà.", "Laissez reposer une impression discrète avant de l’expliquer.", "Prenez soin de ce qui grandit sans le brusquer.", "Donnez une forme claire à une limite utile.", "Écoutez un conseil, puis décidez de ce qui vous convient encore.", "Choisissez selon vos valeurs, pas seulement selon l’attirance.", "Donnez une même direction à des priorités concurrentes.", "Accueillez une résistance avec patience plutôt qu’en forçant.", "Prenez assez de recul pour entendre votre propre jugement.", "Adaptez un plan au tournant qui se présente.", "Vérifiez les faits avant de qualifier un choix d’équitable.", "Faites une pause assez longue pour voir un autre angle.", "Faites de la place en refermant un chapitre achevé.", "Combinez deux approches viables plutôt que de courir aux extrêmes.", "Nommez un schéma avant qu’il ne choisisse à votre place.", "Consolidez ce qui vacille avant d’ajouter une nouvelle couche.", "Protégez une petite source d’espoir par un geste concret.", "Vérifiez une supposition avant de suivre une émotion forte.", "Laissez une réussite claire être vue et partagée.", "Tirez parti d’une ancienne leçon sans qu’elle vous définisse.", "Reconnaissez ce qui est achevé avant de repartir.",
   ],
+  it: [
+    "Inizia con un gesto modesto prima di pretendere certezze.", "Metti all’opera una competenza che possiedi già.", "Lascia depositare un’impressione silenziosa prima di spiegarla.", "Prenditi cura di ciò che cresce senza affrettarlo.", "Dai una forma chiara a un confine utile.", "Ascolta un consiglio e poi decidi cosa ti è ancora utile.", "Scegli secondo i tuoi valori, non solo per attrazione.", "Dai una sola direzione a priorità in contrasto.", "Affronta una resistenza con pazienza anziché con la forza.", "Prenditi abbastanza spazio per ascoltare il tuo giudizio.", "Adatta un piano alla svolta che hai davanti.", "Verifica i fatti prima di definire equa una scelta.", "Fermati abbastanza a lungo da cogliere un’altra angolazione.", "Fai spazio chiudendo un capitolo ormai concluso.", "Unisci due approcci praticabili invece di correre agli estremi.", "Dai un nome a uno schema prima che decida al posto tuo.", "Consolida ciò che vacilla prima di aggiungere un altro strato.", "Proteggi una piccola fonte di speranza con un atto concreto.", "Verifica una supposizione prima di seguire un’emozione intensa.", "Lascia che un risultato chiaro venga visto e condiviso.", "Usa una vecchia lezione senza lasciare che ti definisca.", "Riconosci ciò che è compiuto prima di ricominciare.",
+  ],
 };
 
 const dailyLenses: Record<Locale, Pick<DailyTarotReading, "relationships" | "work" | "resources" | "innerLife">> = {
@@ -139,6 +151,7 @@ const dailyLenses: Record<Locale, Pick<DailyTarotReading, "relationships" | "wor
   de: { relationships: "Lass in einem Gespräch heute Raum für das, was beiden Seiten wichtig ist.", work: "Wähle eine praktische Aufgabe, die deinen Tag voranbringt, und bestimme den nächsten Schritt.", resources: "Prüfe vor dem Einsatz von Zeit oder Geld, ob die Wahl zu deiner längerfristigen Richtung passt.", innerLife: "Achte auf deine erste Reaktion auf die Karte und darauf, was sie in den Blick rückt." },
   ru: { relationships: "В сегодняшнем разговоре найдите место для того, что важно обеим сторонам.", work: "Выберите одно полезное дело и определите для него ясный следующий шаг.", resources: "Прежде чем тратить время или деньги, проверьте, поддерживает ли выбор ваш долгосрочный путь.", innerLife: "Заметьте свою первую реакцию на карту и то, к чему она привлекает внимание." },
   fr: { relationships: "Dans un échange aujourd’hui, laissez la place d’entendre ce qui compte pour chacun.", work: "Choisissez une tâche concrète qui fait avancer votre journée et fixez-lui une prochaine étape claire.", resources: "Avant de dépenser du temps ou de l’argent, vérifiez si ce choix soutient votre cap à plus long terme.", innerLife: "Observez votre première réaction face à la carte et ce qu’elle vous invite à remarquer." },
+  it: { relationships: "In una conversazione di oggi, lascia spazio per ascoltare ciò che conta per entrambe le parti.", work: "Scegli un compito concreto che faccia avanzare la giornata e definisci il passo successivo.", resources: "Prima di spendere tempo o denaro, verifica se la scelta sostiene la tua direzione a lungo termine.", innerLife: "Osserva la tua prima reazione davanti alla carta e ciò a cui ti invita a prestare attenzione." },
 };
 
 /** Stable daily copy, kept distinct from the public card guide, if text generation is unavailable. */

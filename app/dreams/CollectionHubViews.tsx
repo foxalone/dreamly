@@ -31,7 +31,7 @@ function Breadcrumb({ locale, current }: { locale: Locale; current: string }) {
   const t = getMessages(locale);
   return (
     <nav
-      aria-label={locale === "ja" ? "パンくずリスト" : locale === "fr" ? "Fil d’Ariane" : "Breadcrumb"}
+      aria-label={locale === "ja" ? "パンくずリスト" : locale === "fr" ? "Fil d’Ariane" : locale === "it" ? "Percorso di navigazione" : "Breadcrumb"}
       className="flex items-center gap-1.5 text-xs text-[var(--dd-subtle)] sm:text-sm"
     >
       <LocaleLink href="/dreams" className="inline-flex items-center gap-2 transition hover:text-[var(--dd-text)]">

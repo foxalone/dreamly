@@ -7,7 +7,8 @@ import { browserLanguageMessages } from "./i18n/browser-language-messages";
 test("browser preferences respect priority and supported regional variants", () => {
   assert.equal(browserLocale(["pt-BR", "en-US"]), "pt");
   assert.equal(browserLocale(["fr-FR", "de-DE", "en"]), "fr");
-  assert.equal(browserLocale(["it-IT", "de-DE", "en"]), "de");
+  assert.equal(browserLocale(["it-IT", "de-DE", "en"]), "it");
+  assert.equal(browserLocale(["nl-NL", "de-DE", "en"]), "de");
   assert.equal(browserLocale(["RU_ru"]), "ru");
   assert.equal(browserLocale(["he-IL", "zh-CN"]), null);
   assert.equal(browserLocale([]), null);

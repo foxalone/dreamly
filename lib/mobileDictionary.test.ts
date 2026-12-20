@@ -27,13 +27,13 @@ test("the mobile search index remains complete and exposes no article sections",
 });
 
 test("the per-article route exposes the sections of exactly one public entry", async () => {
-  for (const [lang, slug] of [["ja", "friendly-elephant"], ["fr", "crocodile"]] as const) {
+  for (const [lang, slug] of [["ja", "friendly-elephant"], ["fr", "crocodile"], ["it", "snake"]] as const) {
     const response = await articleRequest(request, { params: Promise.resolve({ lang, slug }) });
     const article = getMobileDictionary(lang).bySlug.get(slug);
     assert.ok(article);
     assert.deepEqual(await response.json(), { locale: lang, slug, sections: article.sections });
   }
-  for (const [lang, slug] of [["fr", "*"], ["fr", "snake,crocodile"], ["it", "snake"], ["fr", "not-an-entry"]]) {
+  for (const [lang, slug] of [["fr", "*"], ["fr", "snake,crocodile"], ["zz", "snake"], ["fr", "not-an-entry"]]) {
     const response = await articleRequest(request, { params: Promise.resolve({ lang, slug }) });
     assert.equal(response.status, 404);
     assert.equal(await response.text(), "");

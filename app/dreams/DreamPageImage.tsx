@@ -290,7 +290,7 @@ export function DreamPageImageFrame({ localizedAlt }: { localizedAlt?: string })
   const locale = useLocale();
   const { image, isAdmin, openPicker } = usePageImage();
   if (!image?.imageUrl) return null;
-  const fallbackAlt = locale === "ja" ? "夢のシンボルのイラスト" : locale === "fr" ? "Illustration du symbole de rêve" : "Dream symbol illustration";
+  const fallbackAlt = locale === "ja" ? "夢のシンボルのイラスト" : locale === "fr" ? "Illustration du symbole de rêve" : locale === "it" ? "Illustrazione del simbolo onirico" : "Dream symbol illustration";
   return (
     <figure className="relative mb-8 max-w-lg overflow-hidden rounded-[1.6rem] border border-[var(--dd-border)] bg-[var(--dd-surface-soft)]">
       <img

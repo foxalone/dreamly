@@ -93,4 +93,15 @@ export const adminChartsCopy: Record<Locale, Copy> = {
     refresh: "Actualiser",
     unknown: "—",
   },
+  it: {
+    tab: "Charts",
+    subtitle: "Totali giornalieri in un unico grafico",
+    title: "Totali giornalieri",
+    note: "Ogni punto rappresenta il totale di quel giorno. Sogni, storie, diario, condivisioni, commenti e XP seguono la data di creazione nel tuo fuso orario. I clic mostrano la variazione rispetto all'ultimo totale salvato. I clic su traduzione, oroscopo e tarocchi vengono salvati giorno per giorno dal lancio di questo grafico.",
+    loading: "Caricamento…",
+    error: "Impossibile caricare il grafico.",
+    empty: "Attiva una metrica per disegnarla.",
+    refresh: "Aggiorna",
+    unknown: "—",
+  },
 };

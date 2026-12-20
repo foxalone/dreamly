@@ -8,6 +8,7 @@ const TARGET_SCRIPT = {
   pt: "latin",
   de: "latin",
   fr: "latin",
+  it: "latin",
 } as const;
 
 type ScriptName = (typeof TARGET_SCRIPT)[keyof typeof TARGET_SCRIPT];

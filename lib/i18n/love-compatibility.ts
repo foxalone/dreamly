@@ -113,6 +113,18 @@ export const loveCompatibilityCopy: Record<Locale, Copy> = {
     reflectionTitle: "Une question pour votre situation", reflections: { together: "Qu'est-ce qui vous aide tous les deux à vous sentir compris quand le quotidien s'accélère ?", dating: "Quel rythme est confortable pour chacun de vous pendant que vous apprenez à vous connaître ?", crush: "Quel petit pas respectueux pourrait vous aider à savoir si l'intérêt est réciproque ?", ex: "Qu'est-ce que cette relation vous a appris sur ce dont vous avez besoin aujourd'hui ?", curious: "Quelles qualités comptent le plus pour vous dans une relation ?" },
     startOver: "Essayer une autre compatibilité", youFallback: "Vous", themFallback: "L'autre personne",
   },
+  it: {
+    seoTitle: "Affinità di coppia: zodiaco e numerologia | Dreamly", seoDescription: "Esplora un’affinità simbolica con i segni zodiacali e i numeri del destino. Confronta sei aspetti della relazione e trova una domanda per aprire il dialogo.",
+    eyebrow: "DREAMLY · AFFINITÀ DI COPPIA", title: "Esplora la vostra connessione",
+    yourName: "Il tuo nome", theirName: "Il suo nome", nameOptional: "Facoltativo", yourBirthday: "La tua data di nascita", theirBirthday: "La sua data di nascita",
+    statusLabel: "A che punto siete?", statuses: { together: "Stiamo insieme", dating: "Ci stiamo frequentando", crush: "Ho una cotta", ex: "Ex partner", curious: "Solo curiosità" },
+    reveal: "Scopri la nostra affinità", dateError: "Inserisci due date di nascita valide che non siano nel futuro.",
+    resultEyebrow: "LA VOSTRA AFFINITÀ", resultTitle: "{you} e {them}", overallMatch: "Affinità complessiva", yourSign: "Il tuo segno", theirSign: "Il suo segno", lifePath: "Numero del destino {number}",
+    dimensionsTitle: "La vostra connessione in breve", dimensions: { emotional: "Connessione emotiva", communication: "Comunicazione", romance: "Romanticismo e passione", trust: "Fiducia e stabilità", longTerm: "Potenziale a lungo termine", values: "Valori condivisi" },
+    strengthTitle: "Dove potete incontrarvi", strengthText: "{dimension} risalta in questa lettura simbolica. Come si manifesta per ciascuno di voi nella vita reale?", growthTitle: "Vale la pena parlarne", growthText: "{dimension} invita al dialogo. Chiedetevi di cosa ha bisogno ciascuno invece di considerare questo punteggio un verdetto.",
+    reflectionTitle: "Una domanda per la vostra situazione", reflections: { together: "Cosa aiuta entrambi a sentirsi compresi quando la vita diventa frenetica?", dating: "Quale ritmo è comodo per entrambi mentre vi conoscete?", crush: "Quale piccolo passo rispettoso potrebbe aiutarti a capire se l’interesse è reciproco?", ex: "Cosa ti ha insegnato questo legame su ciò di cui hai bisogno oggi?", curious: "Quali qualità contano di più per te in una relazione?" },
+    startOver: "Prova un’altra affinità", youFallback: "Tu", themFallback: "L’altra persona",
+  },
 };
 
 type AiCopy = {
@@ -166,6 +178,11 @@ export const loveMatchProfileCopy: Record<Locale, ProfileCopy> = {
     empty: "Enregistrez une compatibilité dans votre compte pour la voir ici.",
     loading: "Chargement de vos compatibilités…", error: "Impossible de charger vos compatibilités.", retry: "Réessayer", close: "Fermer", open: "Ouvrir {you} et {them}",
     remove: "Supprimer {you} et {them}", confirmTitle: "Supprimer cette compatibilité ?", confirmBody: "{you} et {them} seront retirés de votre profil.", confirmDelete: "Supprimer", cancel: "Annuler", deleteError: "Impossible de supprimer cette compatibilité. Veuillez réessayer.",
+  },
+  it: {
+    empty: "Salva un’affinità nel tuo account per vederla qui.",
+    loading: "Caricamento delle tue affinità…", error: "Impossibile caricare le tue affinità.", retry: "Riprova", close: "Chiudi", open: "Apri {you} e {them}",
+    remove: "Rimuovi {you} e {them}", confirmTitle: "Eliminare questa affinità?", confirmBody: "{you} e {them} verranno rimossi dal tuo profilo.", confirmDelete: "Elimina", cancel: "Annulla", deleteError: "Impossibile eliminare questa affinità. Riprova.",
   },
 };
 
@@ -241,5 +258,14 @@ export const loveMatchAiCopy: Record<Locale, AiCopy> = {
     yourGenderLabel: "VOUS", theirGenderLabel: "L'AUTRE", genders: { woman: "Femme", man: "Homme" },
     yourStory: "À propos de vous", theirStory: "À propos de l'autre personne", yourStoryHint: "Qu'est-ce qui compte pour vous dans cette connexion ?", theirStoryHint: "Que savez-vous de cette personne et de votre relation ?",
     genderError: "Choisissez un genre pour les deux personnes.", loading: "Votre compatibilité est en cours", loadingBody: "Veuillez patienter pendant que nous préparons votre résultat.", aiError: "Impossible de créer la lecture pour le moment. Veuillez réessayer.", rateError: "La limite de lectures du jour est atteinte. Revenez demain.", summaryTitle: "Votre lecture",
+  },
+  it: {
+    yourPhoto: "La tua foto", theirPhoto: "La sua foto", addPhoto: "Aggiungi foto", changePhoto: "Cambia foto", removePhoto: "Rimuovi", photoProcessing: "Preparazione foto…",
+    photoError: "Scegli una foto JPEG, PNG o WebP inferiore a 8 MB.", yourPhotoInvalid: "La tua foto non mostra una persona. Affinità di coppia non può confrontare una persona con un animale o un oggetto. Sostituiscila.", theirPhotoInvalid: "La sua foto non mostra una persona. Affinità di coppia non può confrontare una persona con un animale o un oggetto. Sostituiscila.", photoInvalidTitle: "Sostituisci la foto", photoInvalidDismiss: "Ho capito",
+    accessTitle: "Sblocca questa affinità", accessText: "Guarda una pubblicità per questa verifica oppure usa un abbonamento.", watchAd: "Guarda una pubblicità", subscribe: "Vedi abbonamento", adUnavailable: "La pubblicità non è stata completata o non è disponibile. Riprova o usa un abbonamento.",
+    saveLocal: "Salva", savedLocal: "Salvato", saveSignIn: "Accedi e salva", saveToAccount: "Salva nell’account", saving: "Salvataggio…", saved: "Salvato nel tuo account", saveError: "Impossibile salvare questa affinità. Riprova.",
+    yourGenderLabel: "TU", theirGenderLabel: "L’ALTRO", genders: { woman: "Donna", man: "Uomo" },
+    yourStory: "Su di te", theirStory: "Sull’altra persona", yourStoryHint: "Cosa conta per te in questa connessione?", theirStoryHint: "Cosa sai di questa persona e del vostro rapporto?",
+    genderError: "Scegli un’opzione di genere per entrambe le persone.", loading: "La tua affinità è in preparazione", loadingBody: "Attendi un momento mentre prepariamo il risultato.", aiError: "Impossibile creare la lettura in questo momento. Riprova.", rateError: "Hai raggiunto il limite giornaliero di letture. Torna domani.", summaryTitle: "La vostra lettura",
   },
 };

@@ -192,11 +192,12 @@ function guessLang(text: string): "ru" | "en" | "he" | "unknown" {
   if (hasLat && !hasHe && !hasCy) return "en";
   return "unknown";
 }
-type RecLang = "ru-RU" | "en-US" | "he-IL" | "ja-JP" | "fr-FR" | "es-ES" | "ar-SA" | "pt-BR" | "de-DE";
+type RecLang = "ru-RU" | "en-US" | "he-IL" | "ja-JP" | "fr-FR" | "it-IT" | "es-ES" | "ar-SA" | "pt-BR" | "de-DE";
 
 const LOCALE_TO_REC_LANG: Record<Locale, RecLang> = {
   en: "en-US",
   fr: "fr-FR",
+  it: "it-IT",
   ja: "ja-JP",
   es: "es-ES",
   ar: "ar-SA",
@@ -316,6 +317,37 @@ const DREAMS_UI_COPY: Record<Locale, DreamsUiCopy> = {
     stop: "⏹ Arrêter",
     resume: "▶ Reprendre",
     start: "🎙 Démarrer",
+  },
+  it: {
+    recUnsupported: "Il riconoscimento vocale non è supportato su questo dispositivo o browser.",
+    recError: "Errore di riconoscimento vocale",
+    recStartFailed: "Impossibile avviare la registrazione",
+    iphoneDictationTip: "Consiglio: su iPhone usa il pulsante 🎤 sulla tastiera per la dettatura vocale.",
+    loadDreamsFailed: "Impossibile caricare i tuoi sogni.",
+    loadStoriesFailed: "Impossibile caricare le tue storie.",
+    noRootsFound: "Nessun simbolo trovato. Prova ad aggiungere qualche dettaglio in più.",
+    extractRootsFailed: "Impossibile estrarre i simboli.",
+    signInRequired: "Accesso richiesto.",
+    analyzeApiFailed: "L’analisi non è riuscita.",
+    emptyAnalysis: "Nessuna interpretazione ricevuta. Riprova.",
+    analyzeDreamFailed: "Impossibile analizzare il sogno.",
+    close: "Chiudi",
+    cancel: "Annulla",
+    dreamPrefix: "Sogno",
+    storyPrefix: "Storia",
+    newDream: "Nuovo sogno",
+    newStory: "Nuova storia",
+    quickSymbolTitle: "Da Simbolo rapido",
+    quickSymbol: "Simbolo rapido",
+    recorded: "Registrato",
+    storyPlaceholder: "Registra o scrivi la tua storia. Salvala per generare simboli e icone.",
+    dreamPlaceholder: "Registra o scrivi il tuo sogno. Salvalo e poi analizzalo con l’IA.",
+    listening: "In ascolto…",
+    recNotSupportedBtn: "🎙 Registrazione (non supportata)",
+    pause: "⏸ Pausa",
+    stop: "⏹ Ferma",
+    resume: "▶ Riprendi",
+    start: "🎙 Avvia",
   },
   ja: {
     recUnsupported: "この端末またはブラウザは音声入力に対応していません。",
@@ -743,7 +775,7 @@ export default function DreamsPage() {
   const router = useRouter();
   const locale = useLocale();
   const uiCopy = DREAMS_UI_COPY[locale] ?? DREAMS_UI_COPY.en;
-  const defaultRecLang = locale === "fr" || locale === "ja" ? LOCALE_TO_REC_LANG[locale] : "en-US";
+  const defaultRecLang = locale === "fr" || locale === "ja" || locale === "it" ? LOCALE_TO_REC_LANG[locale] : "en-US";
   const t = useMessages();
   const [lens, setLens] = useDreamLens();
   const [open, setOpen] = useState(false);
@@ -920,7 +952,7 @@ export default function DreamsPage() {
   useEffect(() => {
     if (typeof window === "undefined") return;
 
-    if (locale === "fr" || locale === "ja") {
+    if (locale === "fr" || locale === "ja" || locale === "it") {
       setRecLang(defaultRecLang);
       return;
     }
@@ -935,6 +967,7 @@ export default function DreamsPage() {
     else if (nav.startsWith("ru")) setRecLang("ru-RU");
     else if (nav.startsWith("ja")) setRecLang("ja-JP");
     else if (nav.startsWith("fr")) setRecLang("fr-FR");
+    else if (nav.startsWith("it")) setRecLang("it-IT");
     else if (nav.startsWith("es")) setRecLang("es-ES");
     else if (nav.startsWith("ar")) setRecLang("ar-SA");
     else if (nav.startsWith("pt")) setRecLang("pt-BR");
@@ -2420,7 +2453,7 @@ export default function DreamsPage() {
       <div ref={pageEnd} className="h-2" />
       {pageStatus === "loading" && <LoaderCircle aria-hidden className="mx-auto my-3 animate-spin" />}
       {pageStatus === "failed" && <button className="dream-btn dream-btn--neutral" onClick={() => setReloadPage(n => n + 1)}>
-        {{ en: "Retry", es: "Reintentar", pt: "Tentar novamente", de: "Erneut versuchen", ar: "إعادة المحاولة", ru: "Повторить", ja: "再試行", fr: "Réessayer" }[locale]}
+        {{ en: "Retry", es: "Reintentar", pt: "Tentar novamente", de: "Erneut versuchen", ar: "إعادة المحاولة", ru: "Повторить", ja: "再試行", fr: "Réessayer", it: "Riprova" }[locale]}
       </button>}
 
       {/* Bottom sheet modal */}

@@ -62,4 +62,11 @@ export const dreamImageCopy: Record<Locale, Copy> = {
     pending: "Nous confirmons encore la publicité. Rouvrez l’image de ce rêve dans un instant.",
     failed: "Impossible de créer l’image. Vous pouvez réessayer ici.", retry: "Réessayer", close: "Fermer",
   },
+  it: {
+    create: "Crea immagine", createWithAd: "Visualizza sogno", view: "Vedi immagine", title: "Il tuo sogno in un'immagine",
+    watch: "Guarda l'annuncio", preparingAd: "Preparazione dell'annuncio…", generating: "Stiamo illustrando il tuo sogno", waiting: "Stiamo preparando la tua immagine. Potrebbe volerci un momento.",
+    unavailable: "Nessun annuncio disponibile al momento. Riprova più tardi.", interrupted: "Guarda l'annuncio fino alla fine per sbloccare la tua immagine.",
+    pending: "Stiamo ancora confermando l'annuncio. Riapri l'immagine del sogno tra un momento.",
+    failed: "Impossibile creare l'immagine. Puoi riprovare qui.", retry: "Riprova", close: "Chiudi",
+  },
 };

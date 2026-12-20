@@ -9,6 +9,7 @@ export const analysisPurchaseCopy: Record<Locale, { title: string; description: 
   ru: { title: "Разовый анализ", description: "Откройте анализ этого сна разовым платежом." },
   ja: { title: "夢の読み解き1回分", description: "今回の夢の読み解きを1回分だけ購入できます。" },
   fr: { title: "Interprétation unique", description: "Débloquez l’interprétation de ce rêve avec un paiement unique." },
+  it: { title: "Interpretazione singola", description: "Sblocca l'interpretazione di questo sogno con un pagamento una tantum." },
 };
 
 type Copy = {
@@ -59,5 +60,9 @@ export const actionPurchaseCopy: Record<Locale, Copy> = {
   fr: {
     title: "Accès ponctuel", description: "Débloquez cette action pour 0,99 $. Sans abonnement ni prélèvement récurrent.", buy: "Débloquer pour 0,99 $", starting: "Ouverture de PayPal…", failed: "Impossible de lancer l’achat. Veuillez réessayer.", unavailable: "Aucune publicité n’est disponible pour le moment. Choisissez un accès ponctuel ou un abonnement.",
     returnTitle: "Votre accès ponctuel", confirming: "Confirmation de votre paiement PayPal…", completed: "Paiement confirmé. Ouverture de votre sélection…", cancelled: "Achat annulé. Aucun frais n’a été facturé.", expired: "Ce contenu du jour a expiré avant la capture du paiement. Aucun frais n’a été prélevé.", retry: "Réessayer la confirmation", back: "Retour",
+  },
+  it: {
+    title: "Sblocco una tantum", description: "Sblocca solo questa azione per 0,99 $. Nessun abbonamento né addebiti ricorrenti.", buy: "Sblocca per 0,99 $", starting: "Apertura di PayPal…", failed: "Impossibile avviare l'acquisto. Riprova.", unavailable: "Nessun annuncio disponibile al momento. Scegli uno sblocco una tantum o un abbonamento.",
+    returnTitle: "Il tuo sblocco una tantum", confirming: "Conferma del pagamento PayPal…", completed: "Pagamento confermato. Apertura della tua scelta…", cancelled: "Acquisto annullato. Nessun addebito effettuato.", expired: "Questo contenuto giornaliero è scaduto prima dell'addebito. Non è stato addebitato nulla.", retry: "Riprova la conferma", back: "Indietro",
   },
 };

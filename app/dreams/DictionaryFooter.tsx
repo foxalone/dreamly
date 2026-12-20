@@ -13,6 +13,7 @@ const tarotGuideLabel = {
   en: "Tarot card meanings", es: "Significado de las cartas del tarot", ar: "معاني بطاقات التاروت",
   pt: "Significados das cartas de tarô", de: "Bedeutung der Tarotkarten", ru: "Значения карт Таро",
   fr: "Signification des cartes de tarot",
+  it: "Significato delle carte dei tarocchi",
 };
 
 export default function DictionaryFooter() {

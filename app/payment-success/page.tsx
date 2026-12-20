@@ -55,6 +55,22 @@ export default function PaymentSuccessPage() {
         redirecting: "Redirection vers votre profil…",
       };
     }
+    if (locale === "it") {
+      return {
+        pageTitle: "Pagamento",
+        pageAria: "Conferma del pagamento",
+        checking: "Verifica del pagamento…",
+        crediting: "Accredito dei crediti…",
+        needLogin: "Accedi a Dreamly per ricevere i tuoi crediti.",
+        captureFailed: () => "Impossibile accreditare i crediti. Riprova.",
+        success: (credits: unknown) => `✅ Fatto! ${credits ?? "?"} crediti aggiunti.`,
+        missingOrderId: "ID ordine non trovato nell’URL (PayPal non ha trasmesso il riferimento dell’ordine).",
+        afterLoginHint: "Dopo l’accesso, ricarica questa pagina: riproveremo l’accredito con il tuo numero d’ordine.",
+        signIn: "Accedi",
+        retry: "Riprova",
+        redirecting: "Reindirizzamento al tuo profilo…",
+      };
+    }
     return {
       pageTitle: "Оплата",
       pageAria: "Оплата",

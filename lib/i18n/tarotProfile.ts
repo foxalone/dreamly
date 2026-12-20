@@ -11,4 +11,5 @@ export const tarotProfileCopy: Record<Locale, Copy> = {
   de: { title: "Meine Tarotkarten", intro: "Aufgedeckte Karten zeigen hier ihre Vorderseite. Die übrigen bleiben verdeckt.", loading: "Deine Karten werden geladen…", error: "Deine Karten konnten gerade nicht geladen werden.", retry: "Erneut versuchen", close: "Karte schließen" },
   ru: { title: "Мои карты Таро", intro: "Открытые карты здесь поворачиваются лицевой стороной. Остальные остаются рубашкой вверх.", loading: "Загружаем ваши карты…", error: "Сейчас не удалось загрузить ваши карты.", retry: "Попробовать снова", close: "Закрыть карту" },
   fr: { title: "Mes cartes de tarot", intro: "Les cartes que vous découvrez se retournent face visible ici. Les autres restent face cachée.", loading: "Chargement de vos cartes…", error: "Impossible de charger vos cartes pour le moment.", retry: "Réessayer", close: "Fermer la carte" },
+  it: { title: "Le mie carte dei tarocchi", intro: "Le carte che scopri appaiono qui a faccia in su. Le altre restano coperte.", loading: "Caricamento delle tue carte…", error: "Impossibile caricare le tue carte in questo momento.", retry: "Riprova", close: "Chiudi carta" },
 };

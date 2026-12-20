@@ -2,8 +2,8 @@ import { accountDeletion } from "@/lib/i18n/account-deletion";
 import { isLocale, LOCALES, SUPPORT_EMAIL } from "@/lib/i18n/config";
 import { localePath } from "@/lib/i18n/path";
 
-const languageNames = { en: "English", es: "Español", ar: "العربية", pt: "Português", de: "Deutsch", ru: "Русский", ja: "日本語", fr: "Français" };
-const privacyLabels = { en: "Privacy policy", es: "Política de privacidad", ar: "سياسة الخصوصية", pt: "Política de privacidade", de: "Datenschutzerklärung", ru: "Политика конфиденциальности", ja: "プライバシーポリシー", fr: "Politique de confidentialité" };
+const languageNames = { en: "English", es: "Español", ar: "العربية", pt: "Português", de: "Deutsch", ru: "Русский", ja: "日本語", fr: "Français", it: "Italiano" };
+const privacyLabels = { en: "Privacy policy", es: "Política de privacidad", ar: "سياسة الخصوصية", pt: "Política de privacidade", de: "Datenschutzerklärung", ru: "Политика конфиденциальности", ja: "プライバシーポリシー", fr: "Politique de confidentialité", it: "Informativa sulla privacy" };
 
 export function GET(req: Request) {
   const language = new URL(req.url).searchParams.get("lang") ?? "";
@@ -16,7 +16,9 @@ export function GET(req: Request) {
       ? "Dreamlyアカウント削除の申請"
       : locale === "fr"
         ? "Demande de suppression de compte Dreamly"
-        : "Dreamly account deletion request",
+        : locale === "it"
+          ? "Richiesta di eliminazione account Dreamly"
+          : "Dreamly account deletion request",
   );
   const html = `<!doctype html>
 <html lang="${locale}" dir="${locale === "ar" ? "rtl" : "ltr"}">

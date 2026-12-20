@@ -29,6 +29,8 @@ export function legalUpdatedLabel(locale: Locale): string {
       return "2026年12月10日";
     case "fr":
       return "10 décembre 2026";
+    case "it":
+      return "10 dicembre 2026";
     default:
       return "December 10, 2026";
   }
@@ -43,6 +45,7 @@ export function purchaseLegalUpdatedLabel(locale: Locale): string {
     case "ru": return "6 ноября 2026 г.";
     case "ja": return "2026年11月6日";
     case "fr": return "6 novembre 2026";
+    case "it": return "6 novembre 2026";
     default: return "November 6, 2026";
   }
 }
@@ -116,6 +119,13 @@ const featurePrivacy = {
     kingdoms: "Dream Kingdoms enregistre la progression, les créatures et les bâtiments avec un identifiant d’invité ou avec votre compte afin de restaurer et synchroniser la progression. Un bâtiment peut être placé dans la ville associée à votre compte ou dans une ville approximative déduite de votre adresse IP. La carte publique montre le type, le nombre et l’emplacement approximatif des bâtiments.",
     providerPolicy: "Gestion des données par l’API d’OpenAI",
   },
+  it: {
+    title: "Affinità di coppia e Dream Kingdoms",
+    processing: "Quando richiedi una lettura di affinità di coppia, trattiamo le due date di nascita, il genere e lo stato della relazione selezionati, nonché eventuali nomi, descrizioni o foto che scegli di fornire. Inviamo questi dati a OpenAI per generare la lettura e verificare le foto selezionate. L’app per iPhone ti chiede il consenso prima dell’invio. Condividi dati o foto di un’altra persona solo con il suo consenso.",
+    storage: "Dreamly può conservare in cache una copia della lettura generata. Se scegli di salvarla nel tuo account su iPhone, archiviamo in privato il risultato e i dati di base, inclusi gli eventuali nomi inseriti, le date di nascita, le selezioni di genere e lo stato della relazione. Questo salvataggio esclude le descrizioni e le foto originali. OpenAI può conservare i contenuti API per motivi di sicurezza e prevenzione degli abusi secondo i propri controlli sui dati.",
+    kingdoms: "Dream Kingdoms salva progressi, creature ed edifici con un identificativo ospite o con il tuo account per consentire il ripristino e la sincronizzazione dei progressi. Un edificio può essere posizionato usando la città associata al tuo account o una città approssimativa dedotta dal tuo indirizzo IP. La mappa pubblica mostra tipi, quantità e posizioni approssimative degli edifici.",
+    providerPolicy: "Controlli sui dati dell’API OpenAI",
+  },
 } satisfies Record<Locale, { title: string; processing: string; storage: string; kingdoms: string; providerPolicy: string }>;
 
 function FeaturePrivacy({ locale }: { locale: Locale }) {
@@ -150,6 +160,8 @@ function PrivacyDetails({ locale }: { locale: Locale }): ReactNode {
       return <PrivacyJa />;
     case "fr":
       return <PrivacyFr />;
+    case "it":
+      return <PrivacyIt />;
     default:
       return <PrivacyEn />;
   }
@@ -171,6 +183,8 @@ export function TermsBody({ locale }: { locale: Locale }): ReactNode {
       return <TermsJa />;
     case "fr":
       return <TermsFr />;
+    case "it":
+      return <TermsIt />;
     default:
       return <TermsEn />;
   }
@@ -192,6 +206,8 @@ export function RefundBody({ locale }: { locale: Locale }): ReactNode {
       return <RefundJa />;
     case "fr":
       return <RefundFr />;
+    case "it":
+      return <RefundIt />;
     default:
       return <RefundEn />;
   }
@@ -2741,6 +2757,76 @@ function RefundRu() {
           <LocaleLink href="/privacy">Политику конфиденциальности</LocaleLink>.
         </p>
       </section>
+    </>
+  );
+}
+
+function PrivacyIt() {
+  return (
+    <>
+      <section><p>La presente Informativa sulla privacy spiega come <strong>Dreamly</strong> (“Dreamly”, “noi”) tratta le informazioni quando utilizzi <SiteLink /> e le app, le pagine e i servizi correlati (il “Servizio”).</p></section>
+      <section><h2>1. Informazioni su Dreamly</h2><p>Dreamly è un interprete di sogni basato su IA e un diario dei sogni. Offriamo un diario privato, un dizionario dei sogni, la condivisione anonima sulla mappa dei sogni e funzionalità correlate di community e pubblicazione.</p></section>
+      <section>
+        <h2>2. Informazioni che raccogliamo</h2>
+        <p>A seconda delle funzionalità che utilizzi, possiamo raccogliere:</p>
+        <ul>
+          <li><strong>Informazioni dell’account:</strong> nome, indirizzo email, foto del profilo e identificativi di autenticazione quando accedi (ad esempio tramite Firebase Authentication con Google).</li>
+          <li><strong>Contenuti relativi ai sogni:</strong> testi dei sogni, interpretazioni, voci del diario, simboli e note che crei o richiedi.</li>
+          <li><strong>Dati di utilizzo e del dispositivo:</strong> pagine visitate, utilizzo delle funzionalità, tipo di browser o app, diagnostica e posizione approssimativa dedotta dal tuo indirizzo IP quando la mappa o la condivisione lo richiedono.</li>
+          <li><strong>Dati di pagamento e abbonamento:</strong> stato degli acquisti, identificativi di abbonamento PayPal e date di accesso. I pagamenti con carta sono gestiti da PayPal; non memorizziamo i numeri completi delle carte sui nostri server.</li>
+          <li><strong>Comunicazioni:</strong> messaggi che invii tramite la chat integrata o l’assistenza.</li>
+          <li><strong>Integrazioni di pubblicazione esterne:</strong> se autorizzi un collegamento a un servizio di terze parti (come TikTok), conserviamo i token e gli identificativi necessari per pubblicare su tua richiesta finché non revochi l’accesso.</li>
+        </ul>
+      </section>
+      <section><h2>3. Come utilizziamo le informazioni</h2><ul><li>Fornire l’interpretazione dei sogni, il diario, il dizionario, la mappa e le funzionalità dell’account</li><li>Gestire l’accesso, la fatturazione, gli abbonamenti e l’assistenza</li><li>Migliorare qualità, affidabilità, sicurezza e prestazioni del Servizio</li><li>Prevenire spam, frodi, abusi e accessi non autorizzati</li><li>Pubblicare su un servizio di terze parti collegato i contenuti che richiedi esplicitamente</li><li>Adempiere agli obblighi di legge</li></ul></section>
+      <section><h2>4. Elaborazione tramite IA</h2><p>Quando richiedi un’interpretazione o una generazione tramite IA, il testo inserito e il contesto necessario possono essere trasmessi a fornitori di IA di terze parti per generare la risposta. Non inserire informazioni che non desideri siano trattate a tale scopo. Le risposte dell’IA hanno esclusivamente finalità di riflessione e non costituiscono consulenza medica, psicologica, legale o religiosa.</p></section>
+      <section><h2>5. Condivisione delle informazioni</h2><ul><li>Con fornitori di servizi che gestiscono hosting, database, autenticazione, analisi, pagamenti, elaborazione IA, email e notifiche</li><li>Con servizi di terze parti che autorizzi per la pubblicazione o l’accesso (come TikTok)</li><li>Quando richiesto dalla legge o per tutelare Dreamly, i nostri utenti o il pubblico</li></ul><p>Non vendiamo i tuoi dati personali.</p></section>
+      <section><h2>6. Cookie e strumenti di analisi</h2><p>Utilizziamo cookie e archiviazione locale per mantenere attiva la sessione e ricordare le preferenze (come il tema). Possiamo inoltre utilizzare strumenti di analisi come Firebase Analytics. Puoi gestire i cookie nelle impostazioni del browser, ma disattivarli potrebbe limitare alcune funzionalità.</p></section>
+      <section><h2>7. Conservazione dei dati</h2><p>Conserviamo i dati del tuo account e del diario finché il tuo account è attivo e per il tempo necessario a fornire il Servizio. Alcuni registri possono essere conservati più a lungo per motivi di sicurezza, fatturazione, gestione delle controversie o obblighi legali. Puoi richiedere la cancellazione dei dati del tuo account nel rispetto di tali obblighi.</p></section>
+      <section><h2>8. Sicurezza</h2><p>Adottiamo misure tecniche e organizzative ragionevoli per proteggere le tue informazioni. Tuttavia, nessun metodo di trasmissione o archiviazione è completamente sicuro e non possiamo garantire una sicurezza assoluta.</p></section>
+      <section><h2>9. Minori</h2><p>Dreamly non è destinato a minori di 13 anni o di età inferiore a quella minima richiesta nel proprio Paese. Se ritieni che un minore ci abbia fornito dati personali, contattaci affinché possiamo intervenire adeguatamente.</p></section>
+      <section><h2>10. Le tue scelte</h2><ul><li>Aggiornare il profilo nelle impostazioni dell’account</li><li>Smettere di utilizzare il Servizio o richiedere l’eliminazione dell’account</li><li>Revocare l’autorizzazione alla pubblicazione verso un servizio di terze parti</li><li>Gestire i cookie nel browser e controllare le analisi ove disponibile</li></ul></section>
+      <section><h2>11. Trasferimenti internazionali</h2><p>Dreamly può avvalersi di server e fornitori situati in diversi Paesi. Le tue informazioni possono quindi essere trattate al di fuori del tuo Paese di residenza, con le garanzie adeguate ove richieste.</p></section>
+      <section><h2>12. Modifiche alla presente informativa</h2><p>In caso di aggiornamento della presente informativa, aggiorneremo la data di ultima modifica. Continuando a utilizzare il Servizio dopo una modifica, accetti l’informativa aggiornata.</p></section>
+      <section><h2>13. Contatti</h2><p>Per domande sulla privacy, scrivi a <SupportEmail /> oppure contattaci tramite <SiteLink /> o l’assistenza integrata nell’app.</p><p>Consulta anche i nostri <LocaleLink href="/terms">Termini di servizio</LocaleLink> e la nostra <LocaleLink href="/refund">Politica di rimborso</LocaleLink>.</p></section>
+    </>
+  );
+}
+
+function TermsIt() {
+  return (
+    <>
+      <section><p>I presenti Termini di servizio (i “Termini”) regolano l’accesso e l’utilizzo di <strong>Dreamly</strong> su <SiteLink /> e delle app e dei servizi correlati (il “Servizio”). Utilizzando il Servizio, accetti i presenti Termini.</p></section>
+      <section><h2>1. Il Servizio</h2><p>Dreamly offre interpretazione dei sogni tramite IA, un diario dei sogni personale, un dizionario dei sogni, una mappa anonima dei sogni e funzionalità correlate. Le funzionalità possono evolvere; alcune richiedono un account, un abbonamento o la visione di una pubblicità.</p></section>
+      <section><h2>2. Requisiti di accesso</h2><p>Devi avere almeno 13 anni (o l’età minima legale nel tuo Paese) ed essere in grado di stipulare un contratto legalmente vincolante.</p></section>
+      <section><h2>3. Account</h2><ul><li>Sei responsabile della riservatezza delle tue credenziali e di ogni attività svolta tramite il tuo account.</li><li>Fornisci informazioni accurate e tienile aggiornate.</li><li>Avvisaci tempestivamente se sospetti un accesso non autorizzato.</li><li>Possiamo sospendere o chiudere un account in caso di violazione dei Termini o di rischio per gli utenti o per Dreamly.</li></ul></section>
+      <section><h2>4. I tuoi contenuti</h2><p>Mantieni la proprietà dei sogni e dei contenuti che inserisci. Concedi a Dreamly una licenza mondiale e non esclusiva per archiviare, elaborare, visualizzare e utilizzare tali contenuti nella misura necessaria al funzionamento e al miglioramento del Servizio, incluso l’invio ai nostri fornitori di IA quando richiedi un’interpretazione o una generazione.</p><p>Se scegli di pubblicare o condividere un sogno in forma anonima (ad esempio sulla mappa dei sogni), ne autorizzi la visualizzazione secondo le impostazioni della funzionalità. Garantisci di disporre dei diritti necessari sui tuoi contenuti e che essi non violano la legge né i diritti di terzi.</p></section>
+      <section><h2>5. Risposte dell’IA e consulenza professionale</h2><p>Le interpretazioni dei sogni e gli altri contenuti generati dall’IA sono destinati a intrattenimento, riflessione e apprendimento. Non costituiscono consulenza medica, psicologica, psichiatrica, legale, finanziaria o religiosa e non sostituiscono un professionista qualificato. In caso di emergenza, contatta i servizi di emergenza locali o una linea di supporto adeguata.</p></section>
+      <section><h2>6. Usi vietati</h2><ul><li>Violare la legge o ledere i diritti altrui</li><li>Caricare malware, effettuare scraping abusivo o tentare accessi non autorizzati</li><li>Molestare, minacciare o sfruttare altri utenti</li><li>Inviare spam, manipolare classifiche o abusare in modo automatizzato dell’IA o delle funzioni a pagamento</li><li>Effettuare reverse engineering, salvo quanto consentito dalla legge</li><li>Utilizzare Dreamly per generare o diffondere contenuti illegali o vietati</li></ul></section>
+      <section><h2>7. Funzionalità a pagamento, abbonamenti e rimborsi</h2><p>Quando è disponibile una pubblicità, gli ospiti guardano una breve pubblicità per ogni interpretazione, inclusa la prima. Gli utenti registrati dispongono di una quota gratuita limitata e possono sottoscrivere un piano a pagamento per un accesso più ampio. Tariffe, prova gratuita di 3 giorni e limiti giornalieri sono indicati nella pagina <LocaleLink href="/pricing">Prezzi</LocaleLink> e al momento del pagamento. I pagamenti sono gestiti da PayPal.</p><p>Quando non è disponibile alcuna pubblicità, puoi acquistare un accesso singolo per l’azione scelta al costo di 0,99 USD. Questo acquisto una tantum non attiva alcun abbonamento né addebito ricorrente.</p><p>Se annulli durante la prova gratuita, non viene addebitato alcun importo. Una volta iniziato il periodo a pagamento, puoi annullare in qualsiasi momento mantenendo l’accesso fino alla fine del periodo. Consulta la nostra <LocaleLink href="/refund">Politica di rimborso</LocaleLink>. Restano salvi i tuoi diritti inderogabili di consumatore. Chargeback o contestazioni non risolte possono comportare una verifica dell’account.</p></section>
+      <section><h2>8. Servizi di terze parti</h2><p>Utilizziamo servizi di terze parti per autenticazione, hosting, analisi, pagamenti, IA e pubblicazione esterna. Il loro utilizzo è soggetto ai termini e alle informative sulla privacy di tali fornitori. Se colleghi un servizio di terze parti come TikTok per pubblicare, accetti anche le sue regole e resti responsabile dei contenuti pubblicati.</p></section>
+      <section><h2>9. Proprietà intellettuale</h2><p>Il marchio, il software, il design e i contenuti del dizionario pubblicati da Dreamly appartengono a Dreamly o ai suoi licenzianti. Non puoi copiarli, modificarli o ridistribuirli senza previa autorizzazione scritta, salvo quanto consentito dai presenti Termini.</p></section>
+      <section><h2>10. Esclusione di garanzie</h2><p>Il Servizio è fornito “così com’è” e “secondo disponibilità”. Nella misura massima consentita dalla legge, escludiamo qualsiasi garanzia di commerciabilità, idoneità a uno scopo particolare e non violazione. Non garantiamo un funzionamento ininterrotto, l’accuratezza delle risposte dell’IA o la rispondenza alle tue aspettative.</p></section>
+      <section><h2>11. Limitazione di responsabilità</h2><p>Nella misura massima consentita dalla legge, Dreamly e il suo gestore non sono responsabili per danni indiretti, incidentali, speciali, consequenziali o punitivi, né per perdita di profitti, dati o avviamento. La nostra responsabilità complessiva relativa al Servizio è limitata al maggiore tra gli importi da te corrisposti nei 12 mesi precedenti il reclamo o 50 USD.</p></section>
+      <section><h2>12. Manleva</h2><p>Accetti di difendere e manlevare Dreamly da qualsiasi rivendicazione derivante dal tuo utilizzo del Servizio, dai tuoi contenuti o dalla violazione dei presenti Termini o della legge applicabile.</p></section>
+      <section><h2>13. Risoluzione</h2><p>Puoi smettere di utilizzare il Servizio in qualsiasi momento. Possiamo sospendere o interrompere il tuo accesso in caso di violazione dei presenti Termini, creazione di rischi o cessazione del Servizio. Le clausole che per loro natura sopravvivono alla risoluzione (proprietà intellettuale, esclusioni di garanzia, limitazione di responsabilità e manleva) restano efficaci.</p></section>
+      <section><h2>14. Modifiche ai Termini</h2><p>Possiamo modificare i presenti Termini aggiornando la data di ultima modifica. Continuando a utilizzare il Servizio dopo una modifica, accetti i nuovi Termini. Se non sei d’accordo, interrompi l’utilizzo del Servizio.</p></section>
+      <section><h2>15. Legge applicabile</h2><p>I presenti Termini sono regolati dalla legge applicabile al gestore di Dreamly, senza riguardo alle norme sui conflitti di legge, fatte salve le disposizioni inderogabili a tutela dei consumatori del tuo Paese di residenza.</p></section>
+      <section><h2>16. Contatti</h2><p>Per domande sui presenti Termini, scrivi a <SupportEmail /> oppure contattaci tramite <SiteLink /> o l’assistenza integrata nell’app.</p><p>Consulta anche la nostra <LocaleLink href="/privacy">Informativa sulla privacy</LocaleLink> e la nostra <LocaleLink href="/refund">Politica di rimborso</LocaleLink>.</p></section>
+    </>
+  );
+}
+
+function RefundIt() {
+  return (
+    <>
+      <section><p>La presente Politica di rimborso spiega come <strong>Dreamly</strong> gestisce i rimborsi per i servizi digitali acquistati su <SiteLink />. Si applica agli abbonamenti PayPal e alle altre funzionalità digitali a pagamento. Dreamly non vende né spedisce beni fisici.</p></section>
+      <section><h2>1. Cosa acquisti</h2><p>Gli abbonamenti Dreamly danno accesso alle interpretazioni dei sogni tramite IA e alle funzionalità correlate nell’app. I piani e i prezzi aggiornati sono indicati nella pagina <LocaleLink href="/pricing">Prezzi</LocaleLink> e al momento del pagamento. I nuovi abbonamenti includono una prova gratuita di 3 giorni.</p><p>Un acquisto singolo da 0,99 USD sblocca soltanto un utilizzo dell’azione scelta. Non attiva alcun abbonamento né addebito ricorrente.</p></section>
+      <section><h2>2. Gestione dei pagamenti</h2><p>I pagamenti sono incassati dal venditore tramite PayPal. I rimborsi sono gestiti in conformità alla presente Politica di rimborso.</p></section>
+      <section><h2>3. Prova gratuita e disdetta</h2><p>Se annulli durante la prova gratuita di 3 giorni, non viene addebitato alcun importo. Una volta iniziato il periodo a pagamento, puoi annullare in qualsiasi momento dal tuo profilo; manterrai l’accesso fino alla fine del periodo. Non effettuiamo rimborsi proporzionali per i giorni non utilizzati, salvo che la legge del tuo Paese o le regole di PayPal prevedano un diritto più ampio.</p></section>
+      <section><h2>4. Come richiedere un rimborso</h2><p>Scrivi a <SupportEmail /> indicando la data dell’ordine, l’indirizzo email usato per il pagamento e, se disponibile, l’ID dell’ordine o della ricevuta. Ci impegniamo a rispondere rapidamente e ad accreditare i rimborsi approvati sullo stesso metodo di pagamento originale.</p></section>
+      <section><h2>5. Chargeback</h2><p>Prima di aprire un chargeback, contatta noi o il fornitore di pagamenti così da poterti aiutare. Le contestazioni di pagamento non risolte possono comportare una verifica dell’account.</p></section>
+      <section><h2>6. Contatti</h2><p>Per qualsiasi domanda relativa a un acquisto, scrivi a <SupportEmail />, visita <SiteLink /> o utilizza l’assistenza integrata nell’app.</p><p>Consulta anche i nostri <LocaleLink href="/terms">Termini di servizio</LocaleLink> e la nostra <LocaleLink href="/privacy">Informativa sulla privacy</LocaleLink>.</p></section>
     </>
   );
 }

@@ -17,6 +17,7 @@ const languages: Record<Locale, string> = {
   en: "natural US English", es: "natural Latin American Spanish", ar: "Modern Standard Arabic",
   pt: "natural Brazilian Portuguese", de: "natural Standard German", ru: "natural literary Russian", ja: "natural Japanese",
   fr: "natural Standard French",
+  it: "natural Standard Italian",
 };
 
 export function validateDailyTarotReading(value: unknown, locale: Locale): DailyTarotReading {

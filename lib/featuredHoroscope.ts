@@ -11,11 +11,13 @@ import arabicArchive from "@/lib/featured-horoscope-ar-public.json";
 import portugueseArchive from "@/lib/featured-horoscope-pt-public.json";
 import russianArchive from "@/lib/featured-horoscope-ru-public.json";
 import japaneseArchive from "@/lib/featured-horoscope-ja-public.json";
+import italianArchive from "@/lib/featured-horoscope-it-public.json";
 import sample from "@/lib/featured-horoscope-sample.json";
 
 type PreviewCopy = { headline: string; teaser: string };
 
 export type FeaturedForecast = {
+  italianEdition?: Pick<FeaturedForecast, "headline" | "teaser" | "opening" | "relationships" | "work" | "wellbeing" | "takeaway">;
   japanesePreview?: PreviewCopy;
   localizedPreviews?: Partial<Record<PrefixLocale, PreviewCopy>>;
   day: string;
@@ -64,7 +66,7 @@ export function validateFeatured(value: unknown): FeaturedForecast {
 }
 
 const archive: Record<PrefixLocale, Readonly<Record<string, PreviewCopy>>> = {
-  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive, fr: frenchArchive,
+  ja: japaneseArchive, de: germanArchive, es: spanishArchive, ar: arabicArchive, pt: portugueseArchive, ru: russianArchive, fr: frenchArchive, it: italianArchive,
 };
 type PreviewFields = Pick<FeaturedForecast, "day" | "sign" | "headline" | "teaser" | "publishedAtMs" | "japanesePreview" | "localizedPreviews">;
 
@@ -120,12 +122,12 @@ export function featuredSubject(actor: { uid: string } | { guestId: string }) {
   return createHash("sha256").update(value).digest("hex");
 }
 
-export async function readFeatured(day: string, tx?: Transaction): Promise<FeaturedForecast | null> {
+export async function readFeatured(day: string, tx?: Transaction, includeItalianEdition = false): Promise<FeaturedForecast | null> {
   featuredId(day);
   try {
     const db = adminFirestore();
     const [snap] = await (tx ?? db).getAll(db.collection("featured_horoscopes").doc(day), {
-      fieldMask: ["day", "sign", "publishedAtMs", "model", "headline", "teaser", "opening", "relationships", "work", "wellbeing", "takeaway"],
+      fieldMask: ["day", "sign", "publishedAtMs", "model", "headline", "teaser", "opening", "relationships", "work", "wellbeing", "takeaway", ...(includeItalianEdition ? ["italianEdition"] : [])],
     });
     if (snap.exists) return validateFeatured(snap.data());
   } catch (error) {

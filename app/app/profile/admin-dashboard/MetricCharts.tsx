@@ -67,7 +67,7 @@ export default function MetricCharts({ user }: { user: User }) {
   const older = {
     en: "Load earlier days", es: "Cargar días anteriores", ar: "تحميل الأيام السابقة",
     pt: "Carregar dias anteriores", de: "Frühere Tage laden", ru: "Загрузить предыдущие дни",
-    ja: "以前の日を読み込む", fr: "Charger les jours précédents",
+    ja: "以前の日を読み込む", fr: "Charger les jours précédents", it: "Carica i giorni precedenti",
   }[locale];
   const [hidden, setHidden] = useState<MetricKey[] | null>(null);
   const [hover, setHover] = useState<number | null>(null);

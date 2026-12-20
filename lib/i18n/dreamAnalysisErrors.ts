@@ -53,6 +53,13 @@ const COPY: Record<Locale, Record<Code, string>> = {
     AI_TIMEOUT: "L’interprétation du rêve a pris trop de temps. Veuillez réessayer.",
     AI_UNAVAILABLE: "L’interprétation des rêves est indisponible pour le moment. Veuillez réessayer plus tard.",
   },
+  it: {
+    ANALYSIS_DELIVERY_FAILED: "Non siamo riusciti a caricare la tua interpretazione. Riprova.",
+    AI_QUOTA_EXHAUSTED: "L'interpretazione dei sogni non è disponibile al momento. Riprova più tardi.",
+    AI_RATE_LIMITED: "L'interpretazione dei sogni è molto richiesta in questo momento. Riprova tra poco.",
+    AI_TIMEOUT: "L'interpretazione del sogno ha richiesto troppo tempo. Riprova.",
+    AI_UNAVAILABLE: "L'interpretazione dei sogni non è disponibile al momento. Riprova più tardi.",
+  },
 };
 
 export function dreamAnalysisErrorMessage(code: unknown, locale: Locale): string | null {

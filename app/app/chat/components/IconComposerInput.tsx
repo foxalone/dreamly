@@ -5,6 +5,7 @@ import { KeyboardEvent } from "react";
 const COMPOSER_COPY: Record<Locale, { toggleKeyboard: string; send: string }> = {
   en: { toggleKeyboard: "Toggle icon keyboard", send: "Send" },
   fr: { toggleKeyboard: "Afficher ou masquer le clavier d’icônes", send: "Envoyer" },
+  it: { toggleKeyboard: "Mostra o nascondi la tastiera delle icone", send: "Invia" },
   ja: { toggleKeyboard: "絵文字キーボードの表示を切り替える", send: "送信" },
   es: { toggleKeyboard: "Mostrar u ocultar teclado de iconos", send: "Enviar" },
   ar: { toggleKeyboard: "إظهار أو إخفاء لوحة الرموز", send: "إرسال" },

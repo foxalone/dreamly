@@ -185,5 +185,31 @@ export const ANALYSIS_DIAGNOSIS_COPY: Record<Locale, Record<string, string>> = {
     "yourfit_rewarded_left_without_click": "Récompense YourFit accordée. La personne est partie sans cliquer sur le bouton de fermeture.",
     "access_unknown": "L’accès est resté incomplet sans explication enregistrée. Rien n’indique que la personne a choisi de partir.",
     "unlock_rejected": "L’accès ou la connexion a été confirmé avant cette nouvelle tentative, mais le serveur a redemandé l’accès. Vérifiez la continuité de session et la consommation de crédits."
+  },
+  "it": {
+    "network_free_limit": "È stato raggiunto il limite giornaliero di analisi gratuite per questo indirizzo IP. Accedi o guarda un annuncio disponibile per continuare. Un credito pubblicitario già completato può comunque essere usato.",
+    "guest_free_limit": "La tua analisi gratuita come ospite è stata usata. Accedi o guarda un annuncio disponibile per continuare.",
+    "title": "Esito",
+    "service": "Problema tecnico — verifica il servizio, il provider o la connessione",
+    "access": "Requisito di accesso",
+    "unknown": "Dati insufficienti — non presumere l'abbandono dell'utente",
+    "pending": "Ancora in corso",
+    "delivered": "Visualizzazione dell'analisi confermata.",
+    "delivery_failed": "Il browser ha segnalato un errore nella ricezione o nel salvataggio dell'analisi.",
+    "display_unknown": "Il server ha preparato una risposta, ma la visualizzazione non è stata confermata. La consegna o il tracciamento potrebbero non essere riusciti.",
+    "server_failed": "Il server ha registrato un'analisi non riuscita. Controlla il motivo e lo stato HTTP qui sotto.",
+    "flow_failed": "È stato registrato un errore relativo ad annuncio, ricompensa o accesso. Controlla l'ultimo errore qui sotto; potrebbe impedire il servizio.",
+    "access_blocked": "Un limite giornaliero o la mancanza di crediti ha bloccato l'analisi.",
+    "access_incomplete": "L'accesso non è stato completato; vedi l'annullamento o l'errore delle credenziali registrato qui sotto.",
+    "resume_missing": "L'accesso è riuscito, ma non è stato registrato alcun risultato di analisi successivo. Controlla la ripresa automatica e la connettività.",
+    "server_unfinished": "La richiesta al server non ha alcun risultato registrato dopo due minuti. Sono possibili timeout, errore di processo o lacuna nei log.",
+    "ad_unfinished": "La finestra pubblicitaria è apparsa, ma non è stato registrato alcuno sblocco riuscito. Potrebbe essersi bloccata, la pagina potrebbe essere stata chiusa o il tracciamento potrebbe essere incompleto. Questi eventi non dimostrano un limite IP o di frequenza degli annunci.",
+    "yourfit_playing": "Tempo di attesa di Google scaduto. YourFit è partito e la conferma della visione è in sospeso.",
+    "yourfit_unconfirmed": "YourFit è partito dopo il timeout di Google, ma la visione non è stata confermata.",
+    "yourfit_left_without_click": "L'utente ha lasciato YourFit dopo la comparsa del pulsante di chiusura, senza cliccarlo.",
+    "yourfit_rewarded": "Ricompensa YourFit concessa.",
+    "yourfit_rewarded_left_without_click": "Ricompensa YourFit concessa. L'utente è uscito senza cliccare il pulsante di chiusura.",
+    "access_unknown": "L'accesso è rimasto incompleto senza spiegazioni registrate. Non ci sono prove che l'utente abbia scelto di uscire.",
+    "unlock_rejected": "L'accesso è stato confermato prima di questo tentativo, ma il server ha richiesto di nuovo l'accesso. Verifica la continuità della sessione e il consumo di crediti."
   }
 };

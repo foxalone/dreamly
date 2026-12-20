@@ -80,6 +80,18 @@ const CHAT_COPY: Record<
     noChatSelected: "Aucune discussion sélectionnée",
     pickChatHint: "Choisissez une discussion à gauche pour commencer.",
   },
+  it: {
+    title: "Chat",
+    searchPlaceholder: "Cerca chat",
+    addFriend: "Aggiungi amico",
+    noChats: "Nessuna chat al momento",
+    supportHint: "Scrivi a Dreamly per feedback, segnalazioni o domande.",
+    typing: "sta scrivendo…",
+    noMessages: "Nessun messaggio al momento",
+    back: "← Indietro",
+    noChatSelected: "Nessuna chat selezionata",
+    pickChatHint: "Scegli una chat a sinistra per iniziare a scrivere.",
+  },
   ja: {
     title: "チャット",
     searchPlaceholder: "チャットを検索",

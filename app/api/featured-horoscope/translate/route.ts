@@ -3,7 +3,7 @@ import OpenAI from "openai";
 import { adminFirestore } from "@/lib/firebaseAdmin";
 import { earliestWorldDay, readFeatured, featuredId } from "@/lib/featuredHoroscope";
 import { canReadFeatured, authorizeFeaturedTranslation, FeaturedAccessError } from "@/lib/featuredHoroscopeAccess";
-import { cachedFeaturedTranslation, featuredTextFields as fields, type FeaturedText } from "@/lib/featuredTranslationCache";
+import { cachedFeaturedTranslation, isFeaturedTranslation, featuredTextFields as fields, type FeaturedText } from "@/lib/featuredTranslationCache";
 import { FEATURED_MODEL } from "@/lib/featuredHoroscopeGenerate";
 import { horoscopeActor, finishAccess } from "@/lib/horoscope/access-http";
 import { getOneiroOpenAiApiKey } from "@/lib/openaiEnv";
@@ -31,9 +31,10 @@ export async function POST(request: Request) {
     const temporaryExpiry = await authorizeFeaturedTranslation(actor, day, lang, request);
     const cacheRef = adminFirestore().collection("featured_horoscopes").doc(day).collection("translations").doc(lang);
     const translation = await cachedFeaturedTranslation(cacheRef, lang, FEATURED_MODEL, async () => {
-      const forecast = await readFeatured(day);
+      const forecast = await readFeatured(day, undefined, lang === "it");
       if (!forecast) throw new FeaturedAccessError(404, "NOT_FOUND");
-      const apiKey = getOneiroOpenAiApiKey();
+      if (lang === "it" && isFeaturedTranslation(forecast.italianEdition, lang)) return forecast.italianEdition;
+    const apiKey = getOneiroOpenAiApiKey();
       if (!apiKey) throw new Error("OpenAI key is not configured");
       const response = await new OpenAI({ apiKey, timeout: 65_000, maxRetries: 0 }).responses.create({
         model: FEATURED_MODEL,

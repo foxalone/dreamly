@@ -97,4 +97,14 @@ export const chatInviteCopy: Record<Locale, ChatInviteCopy> = {
     signIn: "Se connecter gratuitement", signInFailed: "Échec de la connexion.",
     preparing: "Préparation du chat…", joining: "Ouverture du chat…", joinFailed: "Impossible d’ouvrir le chat.",
   },
+  it: {
+    title: "Invito alla chat di Dreamly",
+    description: "Apri un invito personale per chattare su Dreamly.",
+    invalid: "Questo link di invito è incompleto o non valido. Chiedi un nuovo link a chi te lo ha inviato.",
+    loading: "Apertura invito…", notFound: "Impossibile trovare chi ha inviato questo invito.",
+    unavailable: "Impossibile aprire l'invito.", inviter: "Un utente di Dreamly",
+    invitation: "{name} ti ha invitato a chattare su sogni e storie.",
+    signIn: "Accedi gratis", signInFailed: "Accesso non riuscito.",
+    preparing: "Preparazione della chat…", joining: "Apertura della chat…", joinFailed: "Impossibile aprire la chat.",
+  },
 };

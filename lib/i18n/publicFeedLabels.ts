@@ -9,4 +9,5 @@ export const publicFeedLabels: Record<Locale, { dream: string; story: string }> 
   ru: { dream: "Сон", story: "История" },
   ja: { dream: "夢", story: "ストーリー" },
   fr: { dream: "Rêve", story: "Histoire" },
+  it: { dream: "Sogno", story: "Storia" },
 };

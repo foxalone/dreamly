@@ -1,11 +1,11 @@
-export const LOCALES = ["en", "es", "ar", "pt", "de", "ru", "ja", "fr"] as const;
+export const LOCALES = ["en", "es", "ar", "pt", "de", "ru", "ja", "fr", "it"] as const;
 export type Locale = (typeof LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = "en";
 
 /** Locales that appear as a URL prefix. English stays unprefixed for SEO. */
-export const PREFIX_LOCALES = ["es", "ar", "pt", "de", "ru", "ja", "fr"] as const;
-export const DICTIONARY_LOCALES = ["en", "es", "ar", "pt", "de", "ru", "ja", "fr"] as const;
+export const PREFIX_LOCALES = ["es", "ar", "pt", "de", "ru", "ja", "fr", "it"] as const;
+export const DICTIONARY_LOCALES = ["en", "es", "ar", "pt", "de", "ru", "ja", "fr", "it"] as const;
 export type DictionaryLocale = (typeof DICTIONARY_LOCALES)[number];
 
 export const LOCALE_PREFIX_PATTERN = PREFIX_LOCALES.join("|");
@@ -24,6 +24,7 @@ export const LOCALE_META: Record<
   ja: { label: "Japanese", nativeLabel: "日本語", htmlLang: "ja", dir: "ltr", ogLocale: "ja_JP" },
   ru: { label: "Russian", nativeLabel: "Русский", htmlLang: "ru", dir: "ltr", ogLocale: "ru_RU" },
   fr: { label: "French", nativeLabel: "Français", htmlLang: "fr", dir: "ltr", ogLocale: "fr_FR" },
+  it: { label: "Italian", nativeLabel: "Italiano", htmlLang: "it", dir: "ltr", ogLocale: "it_IT" },
 };
 
 export const SITE_URL = "https://dreamly.art";

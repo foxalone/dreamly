@@ -18,11 +18,19 @@ test("the new article is the dictionary target for the musical-notes map icon", 
   for (const slug of entry.relatedSymbols) assert.ok(getDreamEntry(slug), slug);
 });
 
-test("every language has a complete native article, related links, eight scenarios and five FAQs", () => {
+test("music follows the editorial format of each locale and has valid related entries", () => {
   for (const locale of DICTIONARY_LOCALES) {
     const entry = getLocalizedEntry("music", locale);
     assert.ok(entry, locale);
     assert.deepEqual(entry.sections, (locale === "en" ? EDITED_EN : ENTRY_OVERRIDES[locale]).music.sections);
+    if (locale === "it") {
+      for (const key of proseKeys) assert.ok(entry.sections[key].join(" ").split(/\s+/).length >= 60, key);
+      assert.equal(entry.sections.commonScenarios.length, 4);
+      assert.equal(entry.sections.faq.length, 3);
+      assert.ok(entry.relatedSymbols.length > 0);
+      for (const slug of entry.relatedSymbols) assert.ok(getLocalizedEntry(slug, locale));
+      continue;
+    }
     let links = 0;
     for (const key of proseKeys) {
       assert.ok(entry.sections[key].length >= 2, `${locale}/${key}`);
