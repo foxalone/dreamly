@@ -13,7 +13,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { SITE_URL } from "@/lib/i18n/config";
 import { getLocalizedEntry } from "@/lib/i18n/localize-dictionary";
 import { getMessages } from "@/lib/i18n/messages";
-import { absoluteLocaleUrl, localePath } from "@/lib/i18n/path";
+import { absoluteLocaleUrl, languageAlternates, localePath } from "@/lib/i18n/path";
 import LocaleLink from "@/lib/i18n/LocaleLink";
 import LanguageSwitcher from "@/lib/i18n/LanguageSwitcher";
 import HomeRandomDreams from "@/app/components/HomeRandomDreams";
@@ -190,15 +190,7 @@ export function homeMetadata(locale: Locale) {
     description: t.home.lead,
     alternates: {
       canonical: url,
-      languages: {
-        "x-default": "/",
-        en: "/",
-        es: "/es",
-        ar: "/ar",
-        pt: "/pt",
-        de: "/de",
-        ru: "/ru",
-      },
+      languages: languageAlternates("/"),
     },
     openGraph: { title: t.home.h1, description: t.home.lead, url, type: "website" as const },
   };
