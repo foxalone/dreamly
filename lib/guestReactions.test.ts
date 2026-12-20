@@ -27,7 +27,7 @@ function memoryDb(seed: Record<string, Record<string, unknown>>) {
   });
   const db = {
     doc: ref,
-    collection,
+    collection: () => assert.fail("Unexpected global collection access"),
     getAll: async (...references: { path: string }[]) => references.map((document) => snapshot(document.path)),
     runTransaction: async <T>(work: (tx: unknown) => Promise<T>) => work({
       get: async (document: { path: string }) => snapshot(document.path),
@@ -79,6 +79,7 @@ test("sign-in transfers all guest reactions and prevents duplicate counts", asyn
     "shared_dreams/one/reactions/guest_guest-a": { heart: true, like: true },
     "shared_dreams/one/reactions/user-a": { heart: true },
     "guestQuickSymbol/guest-a/reactions/one": { dreamId: "one" },
+    "guestQuickSymbol/guest-a/reactions/two": { dreamId: "two" },
     "shared_dreams/two": { reactions: { heart: 0, like: 0, star: 1 } },
     "shared_dreams/two/reactions/guest_guest-a": { star: true },
   });
@@ -103,4 +104,14 @@ test("reactions added after an earlier sign-in are claimed from the guest index"
   assert.equal(await claimGuestReactions(db, "guest-a", "user-a"), 1);
   assert.equal(docs.get("shared_dreams/dream-1/reactions/user-a")?.star, true);
   assert.equal(docs.has("guestQuickSymbol/guest-a/reactions/dream-1"), false);
+});
+
+test("first sign-in with no index never scans dreams or touches other guests", async () => {
+  const { db, docs } = memoryDb({
+    "guestQuickSymbol/guest-b/reactions/one": { dreamId: "one" },
+    "shared_dreams/one/reactions/guest_guest-b": { like: true },
+  });
+  assert.equal(await claimGuestReactions(db, "guest-a", "user-a"), 0);
+  assert.equal(docs.size, 2);
+  assert.equal(docs.get("shared_dreams/one/reactions/guest_guest-b")?.like, true);
 });

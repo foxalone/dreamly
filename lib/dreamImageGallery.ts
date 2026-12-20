@@ -1,6 +1,7 @@
+import { readGalleryHearts } from "./getGalleryHearts";
 import { createHash } from "node:crypto";
 import { FieldPath, type DocumentData, type DocumentReference, type Firestore, type Transaction } from "firebase-admin/firestore";
-import { GALLERY_DREAM_HEARTS_COLLECTION, isDreamGalleryHeartSlug, safeHeartCount, USER_GALLERY_HEARTS_COLLECTION } from "./galleryHearts";
+import { isDreamGalleryHeartSlug } from "./galleryHearts";
 
 const COLLECTION = "dreamImageGallery";
 const PAGE_SIZE = 24;
@@ -61,7 +62,10 @@ async function galleryCoordinates(db: Firestore, origins: Array<OriginCity | nul
 export async function isImageVisible(publication: Publication | undefined, dream: DocumentReference, entry: DocumentData | undefined) {
   if (!isImagePublished(publication, entry)) return false;
   if (!publication?.automatic) return true;
-  return matchesSharedCopy(dream, (await sharedCopy(dream)?.get())?.data());
+  const shared = sharedCopy(dream);
+  if (!shared) return false;
+  const [copy] = await dream.firestore.getAll(shared, { fieldMask: ["ownerUid", "ownerDreamId", "deleted"] });
+  return matchesSharedCopy(dream, copy.data());
 }
 
 export async function publishAutomaticImage(tx: Transaction, dream: DocumentReference, entry: DocumentData | undefined, job: DocumentData | undefined,
@@ -103,10 +107,11 @@ export async function publicDreamImage(db: Firestore, id: string) {
   const found = await getDreamImagePublication(db, id);
   if (!found) return null;
   const { publication, dream } = found;
-  return await isImageVisible(publication, dream, (await dream.get()).data()) ? dream : null;
+  const [source] = await db.getAll(dream, { fieldMask: ["shared", "deleted"] });
+  return await isImageVisible(publication, dream, source.data()) ? dream : null;
 }
 
-export async function listDreamGallery(db: Firestore, cursor: string | null, uid: string | null, guestId: string | null) {
+export async function listDreamGallery(db: Firestore, cursor: string | null, uid: string | null, guestId: string | null, includeHearts = true) {
   let query = db.collection(COLLECTION).orderBy("publishedAt", "desc").orderBy(FieldPath.documentId(), "desc");
   if (cursor) {
     const [time, id] = cursor.split(".");
@@ -123,13 +128,9 @@ export async function listDreamGallery(db: Firestore, cursor: string | null, uid
     const ref = sharedCopy(dream);
     return ref ? [ref] : [];
   });
-  const countRefs = page.map(post => db.collection(GALLERY_DREAM_HEARTS_COLLECTION).doc(post.id));
-  const reactionOwner = uid ? db.doc(`users/${uid}`) : guestId ? db.doc(`guestQuickSymbol/${guestId}`) : null;
-  const reactionRefs = reactionOwner ? page.map(post => reactionOwner.collection(USER_GALLERY_HEARTS_COLLECTION).doc(post.id)) : [];
-  const [dreams, liveCopies, counts, likes] = await Promise.all([
+  const [dreams, liveCopies] = await Promise.all([
     db.getAll(...sources, { fieldMask: ["shared", "deleted", "cityId", "city", "country"] }),
     copies.length ? db.getAll(...copies, { fieldMask: ["deleted", "ownerUid", "ownerDreamId", "cityId", "city", "country"] }) : [],
-    db.getAll(...countRefs), reactionRefs.length ? db.getAll(...reactionRefs) : [],
   ]);
   const shared = new Map(liveCopies.map(copy => [copy.ref.path, copy.data()]));
   const visible = page.flatMap((post, index) => {
@@ -138,12 +139,15 @@ export async function listDreamGallery(db: Firestore, cursor: string | null, uid
     const entry = dreams[index].data();
     const copy = shared.get(sharedCopy(dream)?.path ?? "");
     if (!isImagePublished(publication, entry) || (publication.automatic && !matchesSharedCopy(dream, copy))) return [];
-    return [{ id: post.id, count: safeHeartCount(counts[index].get("count")), liked: likes[index]?.exists ?? false,
+    return [{ id: post.id,
       city: galleryOriginCity(dream, entry, copy) }];
   });
-  const coordinates = await galleryCoordinates(db, visible.map(image => image.city));
+  const [coordinates, hearts] = await Promise.all([
+    galleryCoordinates(db, visible.map(image => image.city)),
+    includeHearts ? readGalleryHearts(db, visible.map(image => image.id), uid, guestId) : null,
+  ]);
   return { images: visible.map(({ city, ...image }) => ({
-    ...image,
+    ...image, count: hearts?.counts[image.id] ?? 0, liked: hearts?.liked[image.id] ?? false,
     origin: city ? { ...city, coordinates: coordinates.get(city.cityId) ?? null } satisfies GalleryOrigin : null,
   })), next };
 }

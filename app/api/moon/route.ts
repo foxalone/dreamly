@@ -1,15 +1,14 @@
-import { randomInt, createHash } from "node:crypto";
+import { randomInt } from "node:crypto";
 import type { Transaction } from "firebase-admin/firestore";
 import { NextResponse } from "next/server";
 import { adminFirestore } from "@/lib/firebaseAdmin";
-import { analyzedDreamCount, lunarPoint, MOON_THRESHOLD, publishedDreamCount } from "@/lib/moon/model";
-import { lunarPublicDreams, lunarDreamSummary } from "@/lib/moon/publicDreams";
-import { shareBadgeFor } from "@/lib/shareBadges";
-import { moonPublications, moonPublicationRows, moonVisitor, type MoonVisitor } from "./_lib/visitor";
+import { analyzedDreamCount, lunarPoint, MOON_THRESHOLD } from "@/lib/moon/model";
+import { lunarPublicDreams } from "@/lib/moon/publicDreams";
+import { cached, mapPins, ownerOf, publications, publicResidentId, summarize, verifyAccess } from "./_lib/residents";
+import { moonVisitor } from "./_lib/visitor";
 
 export const runtime = "nodejs";
 const headers = { "Cache-Control": "private, no-store" };
-const publicResidentId = (id: string) => createHash("sha256").update(`moon:${id}`).digest("hex").slice(0, 24);
 
 export async function POST(req: Request) {
   try {
@@ -22,31 +21,32 @@ export async function POST(req: Request) {
       return NextResponse.json({ eligible: false, count: 0, joined: false }, { status: residentRequest ? 403 : 200, headers });
     }
     const db = adminFirestore();
-    const readPublications = async (owner: MoonVisitor, transaction?: Transaction) => {
-      const query = moonPublications(db, owner);
-      const snapshot = transaction ? await transaction.get(query) : await query.get();
-      return moonPublicationRows(snapshot.docs, owner);
-    };
-
-    // Check the publication threshold in the same transaction as first entry.
+    const ownRequest = residentRequest && body.resident === publicResidentId(visitor.id);
     const ref = db.collection("moon_residents").doc(visitor.id);
     const readAccess = async (transaction?: Transaction) => {
-      const shares = await readPublications(visitor, transaction);
-      const count = publishedDreamCount(shares);
-      if (count < MOON_THRESHOLD) return { shares, count, point: null };
-
       const membership = transaction ? await transaction.get(ref) : await ref.get();
-      if (membership.exists) {
-        const point = { lng: Number(membership.get("lng")), lat: Number(membership.get("lat")) };
-        return { shares, count, point };
+      const prior = membership.exists && !transaction && !ownRequest ? cached(membership) : null;
+      const verified = prior ? await verifyAccess(db, visitor, prior) : null;
+      const rows = verified ?? await publications(db, visitor, transaction);
+      const summary = verified && prior ? prior : summarize(rows);
+      const state = { rows, summary, count: summary.count };
+      const patch = { publicId: publicResidentId(visitor.id), pinV1: summary };
+      if (membership.exists && !verified && (!prior || prior.count !== summary.count || prior.count >= MOON_THRESHOLD)) {
+        if (transaction) transaction.update(ref, patch);
+        else await ref.update(patch, { lastUpdateTime: membership.updateTime! }).catch(error => {
+          if (error.code !== 9 && error.code !== 5) throw error;
+        });
       }
-      if (!transaction) return { shares, count, point: null };
-
+      if (summary.count < MOON_THRESHOLD) return { ...state, point: null };
+      if (membership.exists) {
+        return { ...state, point: { lng: Number(membership.get("lng")), lat: Number(membership.get("lat")) } };
+      }
+      if (!transaction) return { ...state, point: null };
       const point = lunarPoint(randomInt(0, 1_000_000) / 1_000_000, randomInt(0, 1_000_000) / 1_000_000);
-      transaction.create(ref, { ...point, joinedAtMs: Date.now(), version: 1, ...(visitor.guestId ? { guestId: visitor.guestId } : {}) });
-      return { shares, count, point };
+      transaction.create(ref, { ...point, ...patch, joinedAtMs: Date.now(), version: 1, ...(visitor.guestId ? { guestId: visitor.guestId } : {}) });
+      return { ...state, point };
     };
-    const { shares, count, point } = body.join === true && !residentRequest
+    const { rows, summary, count, point } = body.join === true && !residentRequest
       ? await db.runTransaction(readAccess)
       : await readAccess();
     const eligible = count >= MOON_THRESHOLD;
@@ -65,35 +65,18 @@ export async function POST(req: Request) {
       return await accessBeforeJoining();
     }
     if (body.pins !== true && !residentRequest) return NextResponse.json({ eligible: true, count, joined: true, point }, { headers });
-    const residents = await db.collection("moon_residents").get();
-    const publicationsByResident = (resident: typeof residents.docs[number]) => {
-      if (resident.id === visitor.id) return shares;
-      const guestId = resident.get("guestId");
-      return readPublications({ id: resident.id, guestId: typeof guestId === "string" ? guestId : undefined });
-    };
     if (residentRequest) {
-      const resident = residents.docs.find(doc => publicResidentId(doc.id) === body.resident);
-      if (!resident) return NextResponse.json({ error: "RESIDENT_NOT_FOUND" }, { status: 404, headers });
-      const published = await publicationsByResident(resident);
+      if (ownRequest) return NextResponse.json({ dreams: lunarPublicDreams(rows) }, { headers });
+      const resident = /^[a-f0-9]{24}$/.test(body.resident)
+        ? (await db.collection("moon_residents").where("publicId", "==", body.resident).select("guestId").limit(1).get()).docs[0]
+        : undefined;
+      if (!resident || publicResidentId(resident.id) !== body.resident) {
+        return NextResponse.json({ error: "RESIDENT_NOT_FOUND" }, { status: 404, headers });
+      }
+      const published = await publications(db, ownerOf(resident));
       return NextResponse.json({ dreams: lunarPublicDreams(published) }, { headers });
     }
-    const pins = [];
-    // One current sharing-level character per resident. Never read private diaries.
-    for (let offset = 0; offset < residents.docs.length; offset += 6) {
-      const batch = await Promise.all(residents.docs.slice(offset, offset + 6).map(async resident => {
-        const published = await publicationsByResident(resident);
-        const sharedCount = publishedDreamCount(published);
-        const summary = lunarDreamSummary(lunarPublicDreams(published));
-        return {
-          ...summary,
-          joinedAtMs: Number(resident.get("joinedAtMs")) || 0,
-          id: publicResidentId(resident.id),
-          lng: Number(resident.get("lng")), lat: Number(resident.get("lat")),
-          character: shareBadgeFor(sharedCount).id, dreams: sharedCount, mine: resident.id === visitor.id,
-        };
-      }));
-      pins.push(...batch);
-    }
+    const pins = await mapPins(db, visitor, summary, rows);
     return NextResponse.json({ eligible: true, count, joined: true, point, pins }, { headers });
   } catch (error) {
     console.error("Moon access failed", error);

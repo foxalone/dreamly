@@ -4,7 +4,7 @@ import { markFreshMoonAnalysis } from "@/lib/moon/freshAnalysis";
 import DreamAnalysisProgress from "./DreamAnalysisProgress";
 import AdIncompleteModal from "./AdIncompleteModal";
 
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useLocale, useMessages } from "@/lib/i18n/LocaleProvider";
 import { formatMessage } from "@/lib/i18n/messages";
 import { analyzeDreamMessages, firstDreamMessages } from "@/lib/i18n/first-dream";
@@ -251,6 +251,19 @@ export default function GuestDreamJournal() {
   }
 
   const visibleNotes = tab === "JOURNAL" ? journal : stories;
+  const [pageSize, setPageSize] = useState(20);
+  const pageEnd = useRef<HTMLDivElement>(null);
+  const totalRows = (tab === "SHARED" ? sharedRows : dreamTab ? dreams : visibleNotes).length;
+  useEffect(() => { setPageSize(20); }, [tab]);
+  useEffect(() => {
+    if (!pageEnd.current || totalRows <= pageSize) return;
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) setPageSize(size => size + 20);
+    });
+    observer.observe(pageEnd.current);
+    return () => observer.disconnect();
+  }, [totalRows, pageSize, tab]);
+
   const hasVisibleDreams = tab === "SHARED" ? sharedDreams.length > 0 : tab === "DREAMS" && dreams.length > 0;
   const emptyCopy = tab === "JOURNAL" ? t.app.noJournal : tab === "STORIES" ? t.app.noStories : tab === "SHARED" ? t.app.noShared : t.app.noDreams;
 
@@ -285,7 +298,7 @@ export default function GuestDreamJournal() {
       {hasVisibleDreams ? <p className="mt-4 text-xs text-[var(--muted)]">{t.home.askCached}</p> : null}
       <div className="mt-8 space-y-3">
         {tab === "SHARED"
-          ? sharedRows.map((row, index) => row.kind === "dream" ? (
+          ? sharedRows.slice(0, pageSize).map((row, index) => row.kind === "dream" ? (
             <GuestDreamCard key={`${row.dream.createdAtMs}:${row.dream.text}:${row.dream.analysis ?? ""}`} dream={row.dream} number={sharedRows.length - index} refresh={refresh} onCompose={openComposer} />
           ) : (
             <GuestNoteCard
@@ -298,10 +311,10 @@ export default function GuestDreamJournal() {
             />
           ))
           : dreamTab
-          ? dreams.map((dream, index, list) => (
-            <GuestDreamCard key={`${dream.createdAtMs}:${dream.text}:${dream.analysis ?? ""}`} dream={dream} number={list.length - index} refresh={refresh} onCompose={openComposer} />
+          ? dreams.slice(0, pageSize).map((dream, index) => (
+            <GuestDreamCard key={`${dream.createdAtMs}:${dream.text}:${dream.analysis ?? ""}`} dream={dream} number={dreams.length - index} refresh={refresh} onCompose={openComposer} />
           ))
-          : visibleNotes.map((note, index) => (
+          : visibleNotes.slice(0, pageSize).map((note, index) => (
             <GuestNoteCard
               key={`${note.createdAtMs}:${note.text}`}
               note={note}
@@ -321,6 +334,7 @@ export default function GuestDreamJournal() {
         {(tab === "SHARED" ? sharedRows : dreamTab ? dreams : visibleNotes).length === 0 && (
           <p className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 text-[var(--muted)]">{emptyCopy}</p>
         )}
+        <div ref={pageEnd} className="h-2" />
       </div>
     </main>
   );

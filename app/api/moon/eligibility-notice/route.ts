@@ -22,9 +22,15 @@ export async function POST(request: Request) {
     const status = await db.runTransaction(async (transaction) => {
       if ((await transaction.get(receiptRef)).exists) return "already_shown";
 
-      const snapshot = await transaction.get(shares);
-      const count = publishedDreamCount(snapshot.docs.map((doc) => ({ id: doc.id, data: doc.data() })));
-      if (count < MOON_THRESHOLD) return "ineligible";
+      const rows = [];
+      let query = shares.limit(MOON_THRESHOLD);
+      while (true) {
+        const snapshot = await transaction.get(query);
+        rows.push(...snapshot.docs.map(doc => ({ id: doc.id, data: doc.data() })));
+        if (publishedDreamCount(rows) >= MOON_THRESHOLD) break;
+        if (snapshot.size < MOON_THRESHOLD) return "ineligible";
+        query = shares.startAfter(snapshot.docs[snapshot.size - 1]).limit(MOON_THRESHOLD);
+      }
 
       // Give only one tab or device permission to open the notice.
       transaction.create(receiptRef, { claimedAtMs: Date.now() });

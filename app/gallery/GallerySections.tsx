@@ -1,19 +1,17 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { onAuthStateChanged, type User } from "firebase/auth";
 import { X } from "lucide-react";
 import DreamOriginGlobe from "@/app/app/shared/DreamOriginGlobe";
 import DreamImageFrame from "@/app/components/DreamImageFrame";
 import type { GalleryOrigin } from "@/lib/dreamImageGallery";
-import { auth } from "@/lib/firebase";
 import { dreamImageCopy } from "@/lib/i18n/dreamImage";
 import { dreamersGalleryCopy } from "@/lib/i18n/dreamersGallery";
 import { useMessages } from "@/lib/i18n/LocaleProvider";
 import type { Locale } from "@/lib/i18n/config";
-import { GalleryHeartControl } from "./GalleryHearts";
+import { GalleryHeartButton } from "./GalleryHearts";
 
-type Illustration = { id: string; liked: boolean; count: number; origin?: GalleryOrigin | null };
+type Illustration = { id: string; origin?: GalleryOrigin | null };
 type Page = { images: Illustration[]; next: string | null };
 export default function GallerySections({ locale, dictionary }: { locale: Locale; dictionary: ReactNode }) {
   const [dreamers, setDreamers] = useState(false);
@@ -34,23 +32,14 @@ export default function GallerySections({ locale, dictionary }: { locale: Locale
   </>;
 }
 
-function CommunityGallery({ locale }: { locale: Locale }) {
-  const [viewer, setViewer] = useState<User | null>();
-  useEffect(() => onAuthStateChanged(auth, setViewer), []);
-  return viewer === undefined
-    ? <p role="status" className="my-10 text-center text-[var(--dd-muted)]">{dreamersGalleryCopy[locale].loading}</p>
-    : <CommunityGalleryPage key={viewer?.uid ?? "guest"} locale={locale} viewer={viewer} />;
-}
-
-async function fetchPage(viewer: User | null, cursor: string | null, signal?: AbortSignal): Promise<Page> {
-  const token = await viewer?.getIdToken();
-  const url = "/api/gallery/dreams" + (cursor ? `?cursor=${encodeURIComponent(cursor)}` : "");
-  const response = await fetch(url, { signal, headers: token ? { Authorization: `Bearer ${token}` } : {} });
+async function fetchPage(cursor: string | null, signal?: AbortSignal): Promise<Page> {
+  const url = "/api/gallery/dreams?hearts=visible" + (cursor ? `&cursor=${encodeURIComponent(cursor)}` : "");
+  const response = await fetch(url, { signal, credentials: "omit" });
   if (!response.ok) throw new Error("GALLERY_UNAVAILABLE");
   return response.json();
 }
 
-function CommunityGalleryPage({ locale, viewer }: { locale: Locale; viewer: User | null }) {
+function CommunityGallery({ locale }: { locale: Locale }) {
   const copy = dreamersGalleryCopy[locale];
   const imageCopy = dreamImageCopy[locale];
   const mapLabel = useMessages().nav.map;
@@ -58,19 +47,18 @@ function CommunityGalleryPage({ locale, viewer }: { locale: Locale; viewer: User
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState(false);
   const [reactionFailed, setReactionFailed] = useState(false);
-  const [pending, setPending] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const detail = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
     const controller = new AbortController();
-    fetchPage(viewer, null, controller.signal).then(setPage).catch(() => {
+    fetchPage(null, controller.signal).then(setPage).catch(() => {
       if (!controller.signal.aborted) setFailed(true);
     }).finally(() => {
       if (!controller.signal.aborted) setLoading(false);
     });
     return () => controller.abort();
-  }, [viewer]);
+  }, []);
 
   useEffect(() => {
     if (selected && !detail.current?.open) detail.current?.showModal();
@@ -81,7 +69,7 @@ function CommunityGalleryPage({ locale, viewer }: { locale: Locale; viewer: User
     setLoading(true);
     setFailed(false);
     try {
-      const next = await fetchPage(viewer, page.next);
+      const next = await fetchPage(page.next);
       setPage(current => ({
         images: page.next ? [...current.images, ...next.images] : next.images,
         next: next.next,
@@ -93,31 +81,9 @@ function CommunityGalleryPage({ locale, viewer }: { locale: Locale; viewer: User
     }
   }
 
-  async function toggle(image: Illustration) {
-    if (pending) return;
-    setPending(image.id);
-    setReactionFailed(false);
-    try {
-      const idToken = await viewer?.getIdToken();
-      const response = await fetch("/api/gallery/hearts", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slug: image.id, idToken }),
-      });
-      if (!response.ok) throw new Error("HEART_UNAVAILABLE");
-      const { count, liked } = await response.json() as { count: number; liked: boolean };
-      setPage(current => ({ ...current, images: current.images.map(row => row.id === image.id ? { ...row, count, liked } : row) }));
-    } catch {
-      setReactionFailed(true);
-    } finally {
-      setPending(null);
-    }
-  }
-
   return <section className="mt-8" aria-label={copy.dreamers}>
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
       {page.images.map(image => {
-        const label = image.liked ? copy.unlike : copy.like;
         return <article key={image.id} className="group relative overflow-hidden rounded-[1.15rem] bg-[var(--dd-surface-soft)] ring-1 ring-[var(--dd-border)] sm:rounded-[1.35rem]">
           <button type="button" className="block w-full" onClick={() => setSelected(image.id)}>
             {/* eslint-disable-next-line @next/next/no-img-element -- Public thumbnails are already resized by the gallery route. */}
@@ -125,8 +91,7 @@ function CommunityGalleryPage({ locale, viewer }: { locale: Locale; viewer: User
               className="aspect-[2/3] w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
           </button>
           <div className="absolute end-2 top-2">
-            <GalleryHeartControl liked={image.liked} count={image.count} disabled={pending !== null} label={label}
-              accessibleLabel={`${label} (${image.count})`} onToggle={() => void toggle(image)} />
+            <GalleryHeartButton slug={image.id} labels={copy} onError={setReactionFailed} />
           </div>
           <div className="absolute bottom-2 end-2 rounded-full bg-black/45">
             <DreamOriginGlobe cityId={image.origin?.cityId} city={image.origin?.city} country={image.origin?.country}

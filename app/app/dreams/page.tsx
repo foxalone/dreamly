@@ -57,6 +57,8 @@ import { type DreamLens } from "@/lib/dream-lenses";
 import { requestSharedDreamLang } from "@/lib/requestSharedDreamLang";
 import {
   collection,
+  getDocs,
+  startAfter,
   limit,
   onSnapshot,
   orderBy,
@@ -1105,83 +1107,131 @@ export default function DreamsPage() {
     startRecording();
   }
 
-  // Load dreams when signed in
+  const [journalKey, setJournalKey] = useState("");
+  const [journalCounts, setJournalCounts] = useState<Record<Tab, number> | null>(null);
+  const [pageStatus, setPageStatus] = useState<"loading" | "more" | "done" | "failed">("loading");
+  const pageEnd = useRef<HTMLDivElement>(null);
+  const nextPage = useRef<() => void>(() => {});
+  const [reloadPage, setReloadPage] = useState(0);
+
+  function adjustCount(section: Tab, delta: number) {
+    setJournalCounts(current => current && ({ ...current, [section]: Math.max(0, current[section] + delta) }));
+  }
+
   useEffect(() => {
-    if (!uid) {
-      setDreams([]);
-      setDreamHistoryUid(null);
-      return;
-    }
+    setJournalCounts(null);
+    setPublicReactions({});
+  }, [uid]);
 
-    const q1 = query(
-      collection(firestore, "users", uid, "dreams"),
-      orderBy("createdAtMs", "desc"),
-      limit(200)
-    );
-
-    const unsub = onSnapshot(
-      q1,
-      (snap) => {
-        setDreams((prev) => {
-          const local = new Map(prev.map((item) => [item.id, item]));
-          return snap.docs.map((d) => {
-            const data = d.data() as Omit<Dream, "id">;
-            const kept = local.get(d.id);
-            const serverAnalysis = String(data.analysisText ?? "").trim();
-            if (serverAnalysis || !kept?.analysisText) return { ...data, id: d.id };
-            return {
-              ...data,
-              id: d.id,
-              analysisText: kept.analysisText,
-              analysisAttemptId: kept.analysisAttemptId,
-              yourfitPromo: kept.yourfitPromo,
-              analysisAtMs: kept.analysisAtMs,
-              analysisModel: kept.analysisModel,
-              analysisLens: kept.analysisLens,
-            };
-          });
+  useEffect(() => {
+    setDreams([]);
+    setStories([]);
+    setDreamHistoryUid(null);
+    setJournalKey(uid ? uid + ":" + tab : "");
+    setPageStatus("loading");
+    if (!uid) return;
+    const controller = new AbortController();
+    const current = () => !controller.signal.aborted && auth.currentUser?.uid === uid;
+    let loading = false;
+    let cursor: string | null = null;
+    const apply = (items: Dream[]) => {
+      if (!current()) return;
+      const merge = (old: Dream[], incoming: Dream[]) => {
+        const map = new Map(old.map(row => [row.id, row]));
+        for (const row of incoming) {
+          const kept = map.get(row.id);
+          map.set(row.id, kept?.analysisText && !row.analysisText && !row.deleted ? {
+            ...row, analysisText: kept.analysisText, analysisAttemptId: kept.analysisAttemptId,
+            analysisAtMs: kept.analysisAtMs, analysisModel: kept.analysisModel, analysisLens: kept.analysisLens,
+            yourfitPromo: kept.yourfitPromo,
+          } : row);
+        }
+        return [...map.values()].sort((a, b) => (b.createdAtMs ?? 0) - (a.createdAtMs ?? 0) || b.id.localeCompare(a.id));
+      };
+      const incomingDreams = items.filter(row => row.sourceType === "dream");
+      const incomingStories = items.filter(row => row.sourceType !== "dream");
+      if (incomingDreams.length) setDreams(old => merge(old, incomingDreams));
+      if (incomingStories.length) setStories(old => merge(old, incomingStories));
+    };
+    const load = async (totalsOnly = false) => {
+      if (!current() || loading) return;
+      loading = true;
+      if (!totalsOnly) setPageStatus("loading");
+      try {
+        const token = await auth.currentUser!.getIdToken();
+        const response = await fetch("/api/dreams/journal", {
+          method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+          body: JSON.stringify({ section: tab.toLowerCase(), cursor, totalsOnly }),
+          signal: controller.signal, cache: "no-store",
         });
-        setDreamHistoryUid(uid);
-      },
-      (err) => {
-        console.error("dreams onSnapshot error:", err);
-        setError(locale === "fr" || locale === "ja" ? uiCopy.loadDreamsFailed : err?.message ?? uiCopy.loadDreamsFailed);
-      }
-    );
-
-    return () => unsub();
-  }, [uid, locale, uiCopy.loadDreamsFailed]);
-
-  useEffect(() => {
-    if (!uid) {
-      setStories([]);
-      return;
+        if (!response.ok) throw new Error("JOURNAL_UNAVAILABLE");
+        const result = await response.json();
+        if (!current()) return;
+        if (result.totals) {
+          const { dreams, stories, journal, shared } = result.totals;
+          setJournalCounts({ DREAMS: dreams, STORIES: stories, JOURNAL: journal, SHARED: shared });
+        }
+        if (totalsOnly) return;
+        apply(result.items);
+        cursor = result.next;
+        setPageStatus(cursor ? "more" : "done");
+      } catch {
+        if (current() && !totalsOnly) setPageStatus("failed");
+      } finally { loading = false; }
+    };
+    if (tab !== "DREAMS") {
+      nextPage.current = () => void load();
+      void load();
+      return () => controller.abort();
     }
 
-    const q1 = query(
-      collection(firestore, "users", uid, "stories"),
-      orderBy("createdAtMs", "desc"),
-      limit(200)
-    );
-
-    const unsub = onSnapshot(
-      q1,
-      (snap) => {
-        const items: Dream[] = snap.docs.map((d) => ({
-          id: d.id,
-          sourceType: "story",
-          ...(d.data() as any),
-        }));
-        setStories(items);
-      },
-      (err) => {
-        console.error("stories onSnapshot error:", err);
-        setError(locale === "fr" || locale === "ja" ? uiCopy.loadStoriesFailed : err?.message ?? uiCopy.loadStoriesFailed);
+    // Only the newest page is live. Keep its original boundary when a new dream pushes an older one out.
+    void load(true);
+    const base = query(collection(firestore, "users", uid, "dreams"), orderBy("createdAtMs", "desc"));
+    let last: import("firebase/firestore").QueryDocumentSnapshot | undefined;
+    let reading = false;
+    let initialized = false;
+    nextPage.current = async () => {
+      if (!last || reading || !current()) return;
+      reading = true;
+      setPageStatus("loading");
+      try {
+        const snap = await getDocs(query(base, startAfter(last), limit(20)));
+        if (!current()) return;
+        apply(snap.docs.map(d => ({ ...d.data(), id: d.id, sourceType: "dream" })));
+        last = snap.docs.at(-1);
+        setPageStatus(snap.size === 20 ? "more" : "done");
+      } catch { if (current()) setPageStatus("failed"); }
+      finally { reading = false; }
+    };
+    const unsub = onSnapshot(query(base, limit(20)), { includeMetadataChanges: true }, snap => {
+      if (!current()) return;
+      if (snap.metadata.fromCache && !initialized && navigator.onLine) {
+        // A cached subset is not a safe cursor. Wait for a confirmed boundary.
+        return;
       }
-    );
+      if (!initialized || snap.docChanges().length) {
+        apply(snap.docs.map(d => ({ ...d.data(), id: d.id, sourceType: "dream" })));
+      }
+      if (!initialized || (!last && snap.size === 20)) {
+        last = snap.docs.at(-1);
+        setPageStatus(snap.size === 20 ? "more" : "done");
+        initialized = true;
+      }
+      setDreamHistoryUid(uid);
+    }, () => { if (current()) setPageStatus("failed"); });
+    return () => { controller.abort(); unsub(); };
+  }, [uid, tab, reloadPage]);
 
-    return () => unsub();
-  }, [uid, locale, uiCopy.loadStoriesFailed]);
+  useEffect(() => {
+    const node = pageEnd.current;
+    if (!node || !uid || journalKey !== uid + ":" + tab || pageStatus !== "more") return;
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) nextPage.current();
+    });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [uid, tab, pageStatus, journalKey]);
 
   useEffect(() => {
     if (!uid) {
@@ -1428,8 +1478,8 @@ export default function DreamsPage() {
       setUsedVoice(false);
       if (!saved?.id) return null;
       const id = String(saved.id);
-      if (type === "journal") return null;
-      freshDreamText.current.set(id, v);
+      adjustCount(type === "journal" ? "JOURNAL" : type === "story" ? "STORIES" : "DREAMS", 1);
+      if (type !== "journal") freshDreamText.current.set(id, v);
       const seeded: Dream = {
         id,
         platform: "web",
@@ -1443,10 +1493,10 @@ export default function DreamsPage() {
         shared: false,
         sourceType: type,
       };
-      seededDreams.current.set(id, seeded);
+      if (type !== "journal") seededDreams.current.set(id, seeded);
       if (type === "dream") setDreams((prev) => prev.some((item) => item.id === id) ? prev : [seeded, ...prev]);
       else setStories((prev) => prev.some((item) => item.id === id) ? prev : [seeded, ...prev]);
-      return id;
+      return type === "journal" ? null : id;
     } catch (e: any) {
       if (e?.message === "SAVE_IP_LIMIT") {
         // Keep the exact draft through the Offerwall navigation.
@@ -1610,6 +1660,7 @@ export default function DreamsPage() {
         content_type: type,
       });
 
+      adjustCount("SHARED", 1);
       const up = shareBadgeLevelUp(sharedBefore, sharedBefore + 1);
       if (up) setLevelUp(up);
       if (opts?.stay) autoSharedIds.current.add(itemId);
@@ -1813,6 +1864,19 @@ export default function DreamsPage() {
     void saveRef.current();
   }, [resumeAdSave, uid]);
 
+  // A reward can return to an older dream outside the live page.
+  useEffect(() => {
+    if (!uid || tab !== "DREAMS" || dreamHistoryUid !== uid) return;
+    const id = resumeAnalysis?.id ?? peekAdUnlockPending("analysis")?.dreamId;
+    if (!id || id.includes("/") || dreams.some(d => d.id === id)) return;
+    let cancelled = false;
+    void getDoc(doc(firestore, "users", uid, "dreams", id)).then(snapshot => {
+      if (cancelled || auth.currentUser?.uid !== uid || !snapshot.exists() || snapshot.get("deleted")) return;
+      setDreams(old => old.some(row => row.id === id) ? old : [...old, { ...snapshot.data(), id, sourceType: "dream" }]);
+    }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [uid, tab, dreamHistoryUid, resumeAnalysis, dreams]);
+
   useEffect(() => {
     if (!uid || billingLoading) return;
     const resumeAd = () => {
@@ -1910,6 +1974,8 @@ export default function DreamsPage() {
         analysisIsPreview: true,
         updatedAt: serverTimestamp(),
       }).catch(() => {});
+      adjustCount(type === "dream" ? "DREAMS" : type === "story" ? "STORIES" : "JOURNAL", -1);
+      if ((type === "dream" ? dreams : stories).find(row => row.id === itemId)?.shared) adjustCount("SHARED", -1);
     } catch (e: any) {
       const rollback = (d: Dream) => (d.id === itemId ? { ...d, deleted: false } : d);
       if (type === "dream") setDreams((prev) => prev.map(rollback));
@@ -1972,17 +2038,17 @@ export default function DreamsPage() {
     () => [...aliveDreams, ...aliveStories].filter((d) => d.shared === true),
     [aliveDreams, aliveStories]
   );
-  const visibleItems =
+  const visibleItems = journalKey !== uid + ":" + tab ? [] :
     tab === "SHARED" ? sharedItems : tab === "STORIES" ? aliveStories : tab === "JOURNAL" ? aliveJournal : aliveDreams;
 
   useEffect(() => {
     if (!uid) return;
-    if (tab !== "SHARED") return;
+    if (tab !== "SHARED" || journalKey !== uid + ":" + tab) return;
 
     let cancelled = false;
 
     (async () => {
-      const shared = sharedItems;
+      const shared = sharedItems.filter(row => !publicReactions[row.id]);
 
       const pairs = await Promise.all(
         shared.map(async (d) => {
@@ -2007,13 +2073,13 @@ export default function DreamsPage() {
       const map: Record<string, { heart: number; like: number; star: number }> = {};
       for (const [itemId, r] of pairs) map[itemId] = r;
 
-      setPublicReactions(map);
+      setPublicReactions(old => ({ ...old, ...map }));
     })().catch((e) => console.error(e));
 
     return () => {
       cancelled = true;
     };
-  }, [uid, tab, sharedItems]);
+  }, [uid, tab, sharedItems, journalKey]);
 
   if (!uid) {
     return <GuestDreamJournal />;
@@ -2038,7 +2104,7 @@ export default function DreamsPage() {
         <DiaryTabs
           tab={tab}
           onTab={setTab}
-          counts={{ DREAMS: aliveDreams.length, STORIES: aliveStories.length, JOURNAL: aliveJournal.length, SHARED: sharedItems.length }}
+          counts={journalCounts ?? { DREAMS: aliveDreams.length, STORIES: aliveStories.length, JOURNAL: aliveJournal.length, SHARED: sharedItems.length }}
           extra={canAccess ? (
             <button
               onClick={() => router.push(localePath("/app/upgrade", locale))}
@@ -2052,7 +2118,7 @@ export default function DreamsPage() {
 
         {uid ? (() => {
           // Creature level from shared (not deleted) dreams — lib/shareBadges.ts
-          const n = sharedItems.length;
+          const n = journalCounts?.SHARED ?? sharedItems.length;
           const badge = shareBadgeFor(n);
           const next = nextShareBadge(n);
           return (
@@ -2133,7 +2199,7 @@ export default function DreamsPage() {
       )}
 
       {/* List */}
-      {!uid ? null : visibleItems.length === 0 ? (
+      {!uid || (!visibleItems.length && pageStatus !== "done") ? null : visibleItems.length === 0 ? (
         <div className="mt-8 p-5 rounded-2xl bg-[var(--card)] text-[var(--muted)] border border-[var(--border)]">
           {tab === "JOURNAL" ? t.app.noJournal : tab === "SHARED" || tab === "STORIES" ? t.app.noStories : t.app.noDreams}
         </div>
@@ -2153,7 +2219,7 @@ export default function DreamsPage() {
               (Array.isArray(d.emojis) && d.emojis.length > 0) ||
               (Array.isArray(d.iconsEn) && d.iconsEn.length > 0);
 
-            const itemNum = visibleItems.length - index;
+            const itemNum = Math.max(visibleItems.length, journalCounts?.[tab] ?? 0) - index;
 
             return (
               <div key={d.id} className="p-5 rounded-2xl bg-[var(--card)] border border-[var(--border)]">
@@ -2350,6 +2416,12 @@ export default function DreamsPage() {
           })}
         </div>
       )}
+
+      <div ref={pageEnd} className="h-2" />
+      {pageStatus === "loading" && <LoaderCircle aria-hidden className="mx-auto my-3 animate-spin" />}
+      {pageStatus === "failed" && <button className="dream-btn dream-btn--neutral" onClick={() => setReloadPage(n => n + 1)}>
+        {{ en: "Retry", es: "Reintentar", pt: "Tentar novamente", de: "Erneut versuchen", ar: "إعادة المحاولة", ru: "Повторить", ja: "再試行", fr: "Réessayer" }[locale]}
+      </button>}
 
       {/* Bottom sheet modal */}
       <div className={["fixed inset-0 z-50 transition", open ? "pointer-events-auto" : "pointer-events-none"].join(" ")}>

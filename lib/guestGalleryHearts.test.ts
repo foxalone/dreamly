@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import type { Firestore } from "firebase-admin/firestore";
 
-import { claimGuestGalleryHearts, guestGalleryLikes, toggleGuestGalleryHeart } from "./guestGalleryHearts";
+import { claimGuestGalleryHearts, toggleGuestGalleryHeart } from "./guestGalleryHearts";
 
 function memoryDb(seed: Record<string, Record<string, unknown>>) {
   const docs = new Map(Object.entries(seed));
@@ -36,9 +36,9 @@ function memoryDb(seed: Record<string, Record<string, unknown>>) {
 test("a guest can heart and unheart gallery art with a persisted choice", async () => {
   const { db, docs } = memoryDb({});
   assert.deepEqual(await toggleGuestGalleryHeart(db, "guest-a", "stairs"), { slug: "stairs", liked: true, count: 1 });
-  assert.deepEqual(await guestGalleryLikes(db, "guest-a"), { stairs: true });
+  assert.equal(docs.has("guestQuickSymbol/guest-a/galleryHearts/stairs"), true);
   assert.deepEqual(await toggleGuestGalleryHeart(db, "guest-a", "stairs"), { slug: "stairs", liked: false, count: 0 });
-  assert.deepEqual(await guestGalleryLikes(db, "guest-a"), {});
+  assert.equal(docs.has("guestQuickSymbol/guest-a/galleryHearts/stairs"), false);
   assert.equal(docs.has("gallery_hearts/stairs/guests/guest-a"), false);
 });
 

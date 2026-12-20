@@ -127,3 +127,5 @@ export const socialPublishTick = onSchedule(
     });
   },
 );
+
+export { invalidateMoonPin } from "./moonPins";

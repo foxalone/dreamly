@@ -1,4 +1,4 @@
-import { localDayKey, shiftDayKey, type DaySnapshot } from "./contentCounts";
+import { startOfLocalDayMs, localDayKey, shiftDayKey, type DaySnapshot } from "./contentCounts";
 
 export const METRIC_KEYS = [
   "moon",
@@ -95,6 +95,7 @@ export function buildMetricSeries(input: {
   currentClicks: Record<ClickKey, number>;
   byDay: Partial<Record<ClickKey, Record<string, number>>>;
   windowDays?: number;
+  keepQuietDays?: boolean;
 }): MetricDay[] {
   const window = dayWindow(input.todayKey, input.windowDays ?? SERIES_DAYS);
   const start = window[0];
@@ -147,5 +148,17 @@ export function buildMetricSeries(input: {
     }
     return row;
   });
-  return trimLeadingQuiet(rows);
+  return input.keepQuietDays ? rows : trimLeadingQuiet(rows);
+}
+
+export function metricPage(now: number, offset: number, before: string | null) {
+  const day = 86_400_000;
+  const end = startOfLocalDayMs(now, offset) + day;
+  const earliest = end - SERIES_DAYS * day;
+  const until = before === null ? end : Date.parse(before + "T00:00:00Z") + offset * 60_000;
+  if (!Number.isFinite(until) || until > end || until <= earliest ||
+      (before !== null && localDayKey(until, offset) !== before)) return null;
+  const from = Math.max(earliest, until - 14 * day);
+  const first = localDayKey(from, offset);
+  return { from, until, first, next: from > earliest ? first : null };
 }

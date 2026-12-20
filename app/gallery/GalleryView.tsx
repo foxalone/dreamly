@@ -23,11 +23,9 @@ import GallerySections from "./GallerySections";
 export default function GalleryView({
   locale,
   images,
-  heartCounts = {},
 }: {
   locale: Locale;
   images: DreamPageImageAssignment[];
-  heartCounts?: Record<string, number>;
 }) {
   const t = getMessages(locale);
   const items = sortDreamPageImages(images).flatMap((image) => {
@@ -80,12 +78,12 @@ export default function GalleryView({
         <h1 className="text-3xl font-semibold tracking-tight text-[var(--dd-text)] sm:text-4xl">{t.gallery.h1}</h1>
       </header>
 
+      <GalleryHeartsProvider>
       <GallerySections locale={locale} dictionary={<>
       <p className="mx-auto mt-4 max-w-2xl text-center text-base leading-7 text-[var(--dd-muted)] sm:text-lg">{t.gallery.lead}</p>
       {items.length === 0 ? (
         <p className="mx-auto mt-16 max-w-md text-center text-sm leading-6 text-[var(--dd-muted)]">{t.gallery.empty}</p>
       ) : (
-        <GalleryHeartsProvider initialCounts={heartCounts}>
         <section className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4" aria-label={t.gallery.h1}>
           {items.map((item, index) => (
             <Fragment key={item.slug}>
@@ -124,9 +122,9 @@ export default function GalleryView({
             </Fragment>
           ))}
         </section>
-        </GalleryHeartsProvider>
       )}
       </>} />
+      </GalleryHeartsProvider>
     </main>
       <SiteLegalFooter locale={locale} />
     </div>

@@ -80,26 +80,14 @@ export async function claimGuestReactionForDream(db: Firestore, guestId: string,
   });
 }
 
-/** New reactions have an index; one legacy scan covers reactions saved before it existed. */
+/** Legacy entries are indexed once by scripts/backfill-guest-reactions.ts. */
 export async function claimGuestReactions(db: Firestore, guestId: string, uid: string): Promise<number> {
   const guestRoot = db.doc(`guestQuickSymbol/${guestId}`);
-  const [metadata, indexed] = await Promise.all([guestRoot.get(), guestRoot.collection("reactions").get()]);
+  const indexed = await guestRoot.collection("reactions").select().get();
   const ids = new Set(indexed.docs.map((doc) => doc.id).filter((id) => SHARED_DREAM_ID_RE.test(id)));
-  const needsLegacyScan = !metadata.data()?.reactionsLegacyScannedAtMs;
-  if (needsLegacyScan) {
-    const shared = await db.collection("shared_dreams").select().get();
-    for (let start = 0; start < shared.docs.length; start += 100) {
-      const batch = shared.docs.slice(start, start + 100);
-      const reactions = await db.getAll(...batch.map((doc) => doc.ref.collection("reactions").doc(`guest_${guestId}`)));
-      reactions.forEach((reaction, index) => {
-        if (reaction.exists) ids.add(batch[index].id);
-      });
-    }
-  }
   let moved = 0;
   for (const id of ids) {
     if (await claimGuestReactionForDream(db, guestId, uid, id)) moved++;
   }
-  if (needsLegacyScan) await guestRoot.set({ reactionsLegacyScannedAtMs: Date.now() }, { merge: true });
   return moved;
 }

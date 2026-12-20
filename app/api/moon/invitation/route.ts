@@ -38,7 +38,7 @@ export async function POST(request: Request) {
         if (!ownsAttempt || completed?.status !== "succeeded") return { status: "ineligible" };
       }
 
-      const shares = await tx.get(moonPublications(db, visitor));
+      const shares = await tx.get(moonPublications(db, visitor).select("ownerUid", "ownerDreamId", "ownerStoryId", "text", "deleted", "sourceType"));
       const count = publishedDreamCount(moonPublicationRows(shares.docs, visitor));
       if (count < MOON_THRESHOLD) return { status: "ineligible" };
 

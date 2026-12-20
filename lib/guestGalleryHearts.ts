@@ -3,11 +3,6 @@ import { FieldValue } from "firebase-admin/firestore";
 
 import { galleryHeartCollection, USER_GALLERY_HEARTS_COLLECTION, safeHeartCount } from "./galleryHearts";
 
-export async function guestGalleryLikes(db: Firestore, guestId: string): Promise<Record<string, boolean>> {
-  const snap = await db.doc(`guestQuickSymbol/${guestId}`).collection("galleryHearts").get();
-  return Object.fromEntries(snap.docs.map((doc) => [doc.id, true]));
-}
-
 export async function toggleGuestGalleryHeart(db: Firestore, guestId: string, slug: string): Promise<{ slug: string; liked: boolean; count: number }> {
   const countRef = db.collection(galleryHeartCollection(slug)).doc(slug);
   const guestHeartRef = countRef.collection("guests").doc(guestId);

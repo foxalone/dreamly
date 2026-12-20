@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { jerusalemDayKey } from "./clickDay";
-import { buildMetricSeries, dailyFromCumulative, readByDay } from "./metricSeries";
+import { metricPage, buildMetricSeries, dailyFromCumulative, readByDay } from "./metricSeries";
 import type { DaySnapshot } from "./contentCounts";
 
 const clicks = { moon: 0, earth: 0, translation: 0, horoscopeMore: 0, tarotMore: 0 };
@@ -93,4 +93,32 @@ test("quiet history collapses to the last two weeks", () => {
   assert.equal(rows.at(-1)?.date, "2026-11-08");
   assert.equal(rows[0].moon, null);
   assert.equal(rows[0].dreams, 0);
+});
+
+test("chart pages cover 90 local days once, including midnight and year boundaries", () => {
+  for (const offset of [-840, -120, 0, 330, 840]) {
+    const now = Date.UTC(2027, 0, 1) + offset * 60000;
+    let until = now + 86400000;
+    let cursor: string | null = null;
+    const sizes = [];
+    do {
+      const page = metricPage(now, offset, cursor);
+      assert.ok(page);
+      assert.equal(page.until, until);
+      sizes.push((until - page.from) / 86400000);
+      until = page.from;
+      cursor = page.next;
+    } while (cursor && sizes.length < 10);
+    assert.deepEqual(sizes, [14, 14, 14, 14, 14, 14, 6]);
+    assert.equal(cursor, null);
+  }
+});
+
+test("reject invalid or expired chart cursors and retain inactive days", () => {
+  for (const key of ["bad", "2026-02-30", "2027-01-01", "2025-01-01"]) {
+    assert.equal(metricPage(Date.UTC(2026, 2, 10), 0, key), null);
+  }
+  const days = buildMetricSeries({ todayKey: "2026-03-10", tzOffsetMin: 0, events: [],
+    xpEvents: [], storedDays: {}, byDay: {}, currentClicks: clicks, keepQuietDays: true });
+  assert.equal(days.length, 90);
 });

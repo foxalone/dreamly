@@ -62,7 +62,13 @@ export default function MetricCharts({ user }: { user: User }) {
   const [days, setDays] = useState<MetricDay[] | null>(null);
   const [error, setError] = useState(false);
   const [loading, setLoading] = useState(true);
-  const [revision, setRevision] = useState(0);
+  const [request, setRequest] = useState<{ before: string | null }>({ before: null });
+  const [next, setNext] = useState<string | null>(null);
+  const older = {
+    en: "Load earlier days", es: "Cargar días anteriores", ar: "تحميل الأيام السابقة",
+    pt: "Carregar dias anteriores", de: "Frühere Tage laden", ru: "Загрузить предыдущие дни",
+    ja: "以前の日を読み込む", fr: "Charger les jours précédents",
+  }[locale];
   const [hidden, setHidden] = useState<MetricKey[] | null>(null);
   const [hover, setHover] = useState<number | null>(null);
 
@@ -81,7 +87,9 @@ export default function MetricCharts({ user }: { user: User }) {
       setLoading(true);
       setError(false);
       try {
-        const response = await fetch(`/api/admin/metric-series?tzOffsetMin=${new Date().getTimezoneOffset()}`, {
+        const params = new URLSearchParams({ tzOffsetMin: String(new Date().getTimezoneOffset()) });
+        if (request.before) params.set("before", request.before);
+        const response = await fetch(`/api/admin/metric-series?${params}`, {
           headers: { Authorization: `Bearer ${await user.getIdToken()}` },
           cache: "no-store",
           signal: controller.signal,
@@ -89,7 +97,10 @@ export default function MetricCharts({ user }: { user: User }) {
         if (!response.ok) throw new Error("SERIES_FAILED");
         const data = await response.json();
         if (controller.signal.aborted) return;
-        setDays(Array.isArray(data.days) ? data.days : []);
+        if (!Array.isArray(data.days)) throw new Error("SERIES_FAILED");
+        setHover(null);
+        setNext(data.next ?? null);
+        setDays(previous => request.before ? [...data.days, ...(previous ?? [])] : data.days);
       } catch {
         if (!controller.signal.aborted) setError(true);
       } finally {
@@ -98,7 +109,7 @@ export default function MetricCharts({ user }: { user: User }) {
     }
     void load();
     return () => controller.abort();
-  }, [user, revision]);
+  }, [user, request]);
 
   const visible = hidden == null ? [] : METRIC_KEYS.filter((key) => !hidden.includes(key));
   const chart = useMemo(() => buildChart(days ?? [], visible), [days, visible]);
@@ -115,7 +126,7 @@ export default function MetricCharts({ user }: { user: User }) {
     <section className="mt-6 rounded-2xl border border-[var(--border)] p-4" aria-label={copy.title} dir={locale === "ar" ? "rtl" : undefined}>
       <div className="flex items-center justify-between gap-3">
         <h2 className="font-semibold">{copy.title}</h2>
-        <button type="button" onClick={() => setRevision((value) => value + 1)} disabled={loading} className="rounded-full border border-[var(--border)] px-3 py-1 text-sm disabled:opacity-50">
+        <button type="button" onClick={() => setRequest({ before: null })} disabled={loading} className="rounded-full border border-[var(--border)] px-3 py-1 text-sm disabled:opacity-50">
           {copy.refresh}
         </button>
       </div>
@@ -139,10 +150,16 @@ export default function MetricCharts({ user }: { user: User }) {
           );
         })}
       </div>
+      {days && next ? (
+        <button type="button" disabled={loading} onClick={() => setRequest({ before: next })}
+          className="mt-3 rounded-full border border-[var(--border)] px-3 py-1 text-sm disabled:opacity-50">
+          {loading ? copy.loading : older}
+        </button>
+      ) : null}
       {error ? <p role="alert" className="mt-4 text-sm">{copy.error}</p> : null}
       {!error && loading && !days ? <p className="mt-4 text-sm text-[var(--muted)]">{copy.loading}</p> : null}
-      {!error && days && hidden != null && visible.length === 0 ? <p className="mt-4 text-sm text-[var(--muted)]">{copy.empty}</p> : null}
-      {!error && days && hidden != null && visible.length > 0 ? (
+      {days && hidden != null && visible.length === 0 ? <p className="mt-4 text-sm text-[var(--muted)]">{copy.empty}</p> : null}
+      {days && hidden != null && visible.length > 0 ? (
         <div className="mt-4" dir="ltr">
           <svg
             viewBox={`0 0 ${chart.w} ${chart.h}`}
