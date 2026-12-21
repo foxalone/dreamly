@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { brandRender } from "./dreamly-stardust.mjs";
 import { randomUUID } from "node:crypto";
 import { createWriteStream, existsSync, readFileSync, readdirSync, rmSync, statSync } from "node:fs";
 import { hostname, homedir } from "node:os";
@@ -987,6 +988,7 @@ async function processJob(job) {
     }
     await reference.update({ stage: `enforcing-${maxSeconds}-second-limit`, localTaskId: rendered.taskId });
     const finalPath = await enforceDuration(job.id, rendered, maxSeconds);
+    await brandRender(finalPath);
     await reference.update({ stage: "uploading" });
     const videoUrl = await uploadVideo(job.id, finalPath);
     let thumbnailUrl = "";

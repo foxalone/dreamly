@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { brandRender } from "./dreamly-stardust.mjs";
 import { randomUUID } from "node:crypto";
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
@@ -953,6 +954,7 @@ async function processJob(job) {
     const rendered = await composeVideo(job, clips, narrationPath, generated.script, generated.youtubeMetadata.thumbnailText, directory);
     await updateJob(reference, { stage: "validating-video", progress: 90 });
     await validateFinalVideo(rendered.finalPath);
+    await brandRender(rendered.finalPath);
     await updateJob(reference, { stage: "uploading-private-assets", progress: 93 });
     const [video, thumbnail] = await Promise.all([
       uploadAsset(job.id, rendered.finalPath, "video"),
