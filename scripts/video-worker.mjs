@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { youtubeDownloads } from "../lib/youtubeDownloads.mjs";
 import { brandRender } from "./dreamly-stardust.mjs";
 import { randomUUID } from "node:crypto";
 import { createWriteStream, existsSync, readFileSync, readdirSync, rmSync, statSync } from "node:fs";
@@ -63,7 +64,7 @@ function withYoutubeSiteLink(description) {
     .replace(/\n*Get your dream meaning(?: free)? → https:\/\/dreamly\.art\/?\S*/gi, "")
     .trim();
   const combined = body ? `${YOUTUBE_SITE_LINK_LINE}\n\n${body}` : YOUTUBE_SITE_LINK_LINE;
-  return combined.slice(0, 5_000);
+  return youtubeDownloads(combined);
 }
 
 const VIDEO_PACKAGE_SCHEMA = {

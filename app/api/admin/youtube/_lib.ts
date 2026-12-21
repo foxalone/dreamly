@@ -24,6 +24,7 @@ import { AI_VIDEO_COLLECTION } from "@/lib/adminAiVideo";
 import { adminDb } from "@/app/api/admin/_lib/firebaseAdmin";
 import { loadLibraryVideo } from "@/app/api/admin/_lib/libraryVideo";
 import { trackDreamlyPublish } from "@/app/api/admin/_lib/notionPublishLog";
+import { youtubeDownloads } from "@/lib/youtubeDownloads.mjs";
 import { appendDreamlySocialCta } from "@/lib/socialCta";
 
 const YOUTUBE_PUBLISH_LOCK_MS = 30 * 60 * 1000;
@@ -317,9 +318,9 @@ export function buildYouTubeTitle(title: string, topic: string) {
 // for older jobs that never had a generated description.
 export function buildYouTubeDescription(generatedDescription: string, hashtags: string, fallbackCaption: string) {
   const body = sanitize(generatedDescription);
-  if (!body) return appendDreamlySocialCta(sanitize(fallbackCaption), YOUTUBE_DESCRIPTION_LIMIT);
+  if (!body) return youtubeDownloads(appendDreamlySocialCta(sanitize(fallbackCaption), YOUTUBE_DESCRIPTION_LIMIT));
   const tags = sanitize(hashtags);
-  return appendDreamlySocialCta(tags ? `${body}\n\n${tags}` : body, YOUTUBE_DESCRIPTION_LIMIT);
+  return youtubeDownloads(appendDreamlySocialCta(tags ? `${body}\n\n${tags}` : body, YOUTUBE_DESCRIPTION_LIMIT));
 }
 
 export function buildYouTubeTags(hashtags: string) {
