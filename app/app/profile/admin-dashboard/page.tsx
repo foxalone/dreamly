@@ -351,6 +351,15 @@ function dreamEvents(d: DreamAdmin): DreamEvent[] {
   return ev.sort((a, b) => b.atMs - a.atMs);
 }
 
+type GuestCity = Pick<DreamAdmin, "guestId" | "createdAtMs" | "city" | "admin1" | "country" | "deleted">;
+
+function withLastKnownCity(d: DreamAdmin, history: GuestCity[]): DreamAdmin {
+  if (!isGuestRow(d) || !d.guestId || d.city?.trim() || !d.createdAtMs) return d;
+  const before = d.createdAtMs;
+  const last = history.find(h => h.guestId === d.guestId && h.createdAtMs && h.createdAtMs < before);
+  return last ? { ...d, city: last.city, admin1: last.admin1, country: last.country, citySource: "last known" } : d;
+}
+
 function dreamCityLabel(d: DreamAdmin) {
   const label = fmtUserCity(d.city ?? "", d.country ?? "", d.admin1 ?? "");
   return label === "—" ? "" : label;
@@ -932,6 +941,43 @@ export default function AdminDashboardPage() {
     if (onlyShared) r = r.filter((x) => !!x.shared);
     return r;
   }, [items, guestItems, guestShared, showDeleted, onlyShared, dreamSearchQ, dreamSearchRes]);
+
+  const missingGuests = useMemo(() => JSON.stringify([...new Set(filtered.flatMap(d =>
+    isGuestRow(d) && d.guestId && !d.city?.trim() && d.createdAtMs ? [d.guestId] : []
+  ))].sort()), [filtered]);
+  const [cityHistory, setCityHistory] = useState<GuestCity[]>([]);
+  useEffect(() => {
+    setCityHistory([]);
+    if (!isAdmin || tab !== "DREAMS" || missingGuests === "[]") return;
+    const controller = new AbortController();
+    const { signal } = controller;
+    const timer = setTimeout(async () => {
+      try {
+        const ids: string[] = JSON.parse(missingGuests);
+        const token = await auth.currentUser?.getIdToken();
+        if (!token) return;
+        for (let i = 0; i < ids.length && !signal.aborted; i += 30) {
+          const res = await fetch("/api/admin/dreams/guest-cities", {
+            method: "POST", signal,
+            headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+            body: JSON.stringify(ids.slice(i, i + 30)),
+          });
+          if (!res.ok) continue;
+          const batch: GuestCity[] = await res.json();
+          if (!signal.aborted) setCityHistory(prev => prev.concat(batch));
+        }
+      } catch {
+        // The live list still provides local history when the lookup is unavailable.
+      }
+    }, 300);
+    return () => { clearTimeout(timer); controller.abort(); };
+  }, [isAdmin, tab, missingGuests, guestItems]);
+
+  const displayDreams = useMemo(() => {
+    const history = [...guestItems, ...cityHistory].filter(d => !d.deleted && d.city?.trim())
+      .sort((a, b) => (b.createdAtMs ?? 0) - (a.createdAtMs ?? 0));
+    return filtered.map(d => withLastKnownCity(d, history));
+  }, [filtered, guestItems, cityHistory]);
 
   async function hideFromShared(d: DreamAdmin) {
     if (!isAdmin) return;
@@ -1938,7 +1984,7 @@ async function loadUsers() {
           ) : null}
 
           <div className="mt-6 space-y-3">
-            {filtered.map((d) => (
+            {displayDreams.map((d) => (
               <div key={`${d.userId}_${d.id}`} className={`${card} p-4`}>
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
