@@ -20,6 +20,7 @@ export default function AnalysisPromoVideo({
   onPlay: () => void; onEarned: () => void; onContinue: () => void; onDailyLimit: () => void; onCancel: () => void; onFailure: (status: number) => void;
   onCloseClick: () => void; onLeaveWithoutClick: () => void;
 }) {
+  const [endCard, setEndCard] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const closeClicked = useRef(false);
@@ -178,14 +179,17 @@ export default function AnalysisPromoVideo({
 
   return (
     <main lang={locale} dir={LOCALE_META[locale].dir} className="fixed inset-0 z-50 overflow-hidden bg-black text-white">
-      <video ref={video} aria-label="YourFit" muted playsInline
+      <div style={{position:"absolute",inset:0,margin:"auto",width:"min(100vw,56.25dvh)",aspectRatio:"9 / 16",height:"fit-content"}}>
+      <video onTimeUpdate={e=>setEndCard(e.currentTarget.currentTime >= 10.65)} ref={video} aria-label="YourFit" muted playsInline
         disablePictureInPicture disableRemotePlayback preload="metadata"
-        className="absolute inset-0 size-full object-contain"
+        className="block w-full aspect-[9/16] object-contain"
         onPlaying={() => { setPhase((before) => before === "confirming" ? before : "playing"); void recordPlayback(); }}
         onPause={() => setPhase((before) => before === "playing" ? "ready" : before)}
         onEnded={() => { if (!failed) void earnReward(); }}
         onError={() => { setFailed(true); setPhase("ready"); }}
       />
+      {endCard && !failed && <YourFitLinks />}
+      </div>
       {closeAvailable ? (
         <button ref={closeButton} type="button" aria-label={close} disabled={phase === "confirming"}
           className="absolute z-10 grid size-12 place-items-center rounded-full bg-black/75 text-white [inset-inline-end:max(1rem,env(safe-area-inset-right),env(safe-area-inset-left))] [inset-block-start:max(1rem,env(safe-area-inset-top))]"
@@ -215,4 +219,13 @@ export default function AnalysisPromoVideo({
       ) : null}
     </main>
   );
+}
+
+export function YourFitLinks() {
+  return <>{[
+    ["Google Play","https://play.google.com/store/apps/details?id=com.dbokov.gymapp"],
+    ["App Store","https://apps.apple.com/app/id6840541200"],
+    ["yourfit.space","https://yourfit.space/"],
+  ].map(([name,url],i)=><a key={name} href={url} aria-label={name} target="_blank" rel="noopener noreferrer"
+    style={{position:"absolute",left:"29.166667%",width:"41.666667%",top:(1240+i*170)/19.2+"%",height:"7.8125%",borderRadius:"8px"}} />)}</>;
 }
