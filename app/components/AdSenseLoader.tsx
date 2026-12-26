@@ -11,6 +11,7 @@ export default function AdSenseLoader() {
     script.id = "adsense-loader";
     script.async = true;
     script.crossOrigin = "anonymous";
+    script.setAttribute("data-overlays", "bottom");
     script.src = adSenseUrl;
     document.head.append(script);
   }, []);
